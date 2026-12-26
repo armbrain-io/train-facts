@@ -1,0 +1,153 @@
+id,field,old value,new value,reason
+RS-084-002,length.exact_quote,"24' over headstocks, 27' overall.","24' over headstocks, 27' overall",trimmed to the literal page text
+RS-084-002,length.exact_quote,"24' over headstocks, 27' overall.","24' over headstocks, 27' overall",trimmed to the literal page text
+RS-084-002,number_built,a batch of 20 ordered by the SECR; 20 more built by the Southern Railway in 1926/27,SR Diagram 1560: a batch of 20 ordered by the SECR; 20 more built by the Southern Railway in 1926/27,a separate 1921 batch (Diagram 1559) is not in the count
+RS-084-002,number_built.value,a batch of 20 ordered by the SECR,SR Diagram 1560: a batch of 20 ordered by the SECR,names the diagram counted
+RS-084-002,survivors_today,"No 11916 (completed 1923) at the Bluebell Railway, stopped for minor bodywork repairs, page retrieved 2026-12-22","No 11916 (completed 1923) at the Bluebell Railway; stopped for minor bodywork repairs when the page was last updated in November 2022, page retrieved 2026-12-22","repair status is from 2022 text, not today"
+RS-084-002,survivors_today.value,"No 11916 (completed 1923) at the Bluebell Railway, stopped for minor bodywork repairs, page retrieved 2026-12-22","No 11916 (completed 1923) at the Bluebell Railway; stopped for minor bodywork repairs when the page was last updated in November 2022, page retrieved 2026-12-22",same
+RS-084-002,name,,"nicknamed ""Dance Hall""",page states it; summary or row needed a fact
+RS-084-003,survivors_today,"No 55993 (built 1930) bought for the Bluebell Railway and on its wagon stock list, checked 2026-12-26","No 55993 (built 1930) bought for the Bluebell Railway, arriving in 1980, checked 2026-12-26","""wagon stock list"" not shown on the cited page"
+RS-084-003,survivors_today.value,"No 55993 (built 1930) bought for the Bluebell Railway and on its wagon stock list, checked 2026-12-26","No 55993 (built 1930) bought for the Bluebell Railway, arriving in 1980, checked 2026-12-26",same
+RS-084-003,name,,a development of the SECR van,page states it; summary or row needed a fact
+RS-084-003,maker,Lancing Works,Lancing Works (No 55993),page gives the maker for this order only
+RS-084-003,maker.value,Lancing Works,Lancing Works (No 55993),same
+RS-084-005,name.exact_quote,Southern Railway 13 Ton 5-Plank Open Merchandise Wagon No.12058,Southern Railway 13 Ton,heading is printed in two forms; common part kept
+RS-084-005,railroad.exact_quote,Southern Railway 13 Ton 5-Plank Open Merchandise Wagon No.12058,Southern Railway 13 Ton,same
+RS-084-005,country.exact_quote,Southern Railway 13 Ton 5-Plank Open Merchandise Wagon No.12058,Southern Railway 13 Ton,same
+RS-084-005,kind.exact_quote,Southern Railway 13 Ton 5-Plank Open Merchandise Wagon No.12058,This wagon is an open merchandise wagon,same
+RS-084-005,survivors_today,"No 12058 (built 1946) acquired by the Bluebell Railway from Eastleigh Works, checked 2026-12-26","underframe believed to be that of No 12058 (built 1946), acquired by the Bluebell Railway from Eastleigh Works in 2005 and given a new body, checked 2026-12-26","only an underframe survived, and the number is ""believed"""
+RS-084-005,survivors_today.value,"No 12058 (built 1946) acquired by the Bluebell Railway from Eastleigh Works, checked 2026-12-26","underframe believed to be that of No 12058 (built 1946), acquired by the Bluebell Railway from Eastleigh Works, checked 2026-12-26",same
+RS-084-005,survivors_today,,acquired in 2005,page states it; summary or row needed a fact
+RS-084-005,survivors_today,,given a new body,page states it; summary or row needed a fact
+RS-084-005,summary,"A five-plank open goods wagon rated at 13 tons, built from 1939 to 1950 for the Southern Railway and then British Railways. More than 6,000 were made to Diagram 1375.","A five-plank open goods wagon rated at 13 tons, built from 1939 until 1950, after the railways were nationalised. More than 6,000 were made to Diagram 1375.","""then British Railways"" was an inference"
+RS-084-006,what_it_pulled.value,general merchandise,goods needing more security or protection from the weather,pooled-wagon sentence did not describe these vans; better quote from the other page
+RS-084-006,what_it_pulled.exact_quote,a pool of unfitted goods wagons of standard designs for the carriage of general merchandise.,Goods vans such as this were designed to carry goods that required greater security and/or protection from the elements.,pooled-wagon sentence did not describe these vans; better quote from the other page
+RS-084-006,what_it_pulled.source_link,https://bluebell-railway.co.uk/bluebell/wagon/47588.html,https://bluebell-railway.co.uk/bluebell/pic2/wagons/44611.html,pooled-wagon sentence did not describe these vans; better quote from the other page
+RS-084-006,what_it_pulled,general merchandise,goods needing more security or protection from the weather,same
+RS-084-006,retired.exact_quote,"continued in revenue service until 1964, when it was withdrawn.",continued in revenue service until 1964,trimmed to the literal page text
+RS-084-006,number_built.exact_quote,150 12 ton capacity ventilated goods vans were built at Ashford Works,"as part of order A578, 150 12 ton capacity ventilated goods vans were built at Ashford Works",quote now shows the order
+RS-084-006,kind.exact_quote,standard SR diagram 1428 9ft. wheelbase ventilated goods van,Southern Railway 12 Ton Ventilated Goods Van No. 47588,trimmed to the literal page text
+RS-084-007,name.exact_quote,"London, Midland & Scottish Railway 12 Ton Plywood Ventilated Goods Van No.524178 (SNSO No.813)","This wagon is one of 2,094 12 Ton Ventilated Goods Vans built to LMSR diagram D2103 during 1945/'46.",quoted heading not found on the page; body sentence used
+RS-084-007,kind.exact_quote,"London, Midland & Scottish Railway 12 Ton Plywood Ventilated Goods Van No.524178 (SNSO No.813)","This wagon is one of 2,094 12 Ton Ventilated Goods Vans built to LMSR diagram D2103 during 1945/'46.",quoted heading not found on the page; body sentence used
+RS-084-007,railroad.exact_quote,"London, Midland & Scottish Railway 12 Ton Plywood Ventilated Goods Van No.524178 (SNSO No.813)","This wagon is one of 2,094 12 Ton Ventilated Goods Vans built to LMSR diagram D2103 during 1945/'46.",quoted heading not found on the page; body sentence used
+RS-084-007,capacity.exact_quote,"London, Midland & Scottish Railway 12 Ton Plywood Ventilated Goods Van No.524178 (SNSO No.813)","This wagon is one of 2,094 12 Ton Ventilated Goods Vans built to LMSR diagram D2103 during 1945/'46.",quoted heading not found on the page; body sentence used
+RS-084-007,country.exact_quote,"London, Midland & Scottish Railway 12 Ton Plywood Ventilated Goods Van No.524178 (SNSO No.813)",Vehicles were built both at Derby Carriage Works and Wolverton.,same
+RS-084-007,maker,,Derby Carriage Works and Wolverton,page names two works
+RS-084-007,maker,"Wolverton (No 524178, Lot 1383)","Derby Carriage Works and Wolverton (No 524178: Wolverton, Lot 1383)",page names two works
+RS-084-007,name,,plywood body,page states it; summary or row needed a fact
+RS-084-008,maker,"Metropolitan-Cammell, Saltley (Lot 1014)","Metropolitan-Cammell, Saltley (Lot 1014); Derby (No 472867)",museum page gives a second maker
+RS-084-008,maker,,Derby (No 472867),museum page gives a second maker
+RS-084-009,what_it_pulled.value,"one motor car, or general goods",general goods,trimmed to the literal page text
+RS-084-009,what_it_pulled.exact_quote,"The vans also had conventional side doors and, with the vehicle chocks stowed, could be used for general traffic.","with the vehicle chocks stowed, could be used for general traffic",trimmed to the literal page text
+RS-084-009,what_it_pulled,,one motor car,quote for the car was missing
+RS-084-009,summary,"A Great Western Railway covered van made to carry one motor car, with end doors and flaps so cars could be driven along a whole train. 350 were built up to 1936; the sources give 1933 or 1934 as the first year.","A Great Western Railway covered van made to carry one motor car, which could also take general goods. 350 were built up to 1936; the sources give 1933 or 1934 as the first year.",end doors and flaps had no fact
+RS-084-010,summary,"A Great Western Railway van kept for fish traffic, because the smell made it unfit for other goods. Fifty were built to Diagram S10 between 1924 and 1926.","A Great Western Railway fish van, a type of wagon normally kept for fish alone because of the smell. Fifty were built to Diagram S10 between 1924 and 1926.",closer to the source
+RS-084-011,kind.exact_quote,These are all well wagons designed to carry large loads within the loading gauge,No 41934 - 'Crocodile F' Bogie Well Wagon,opening words not confirmed literal
+RS-084-011,what_it_pulled.value,"awkward loads, from locomotive boilers to naval buoys",loads from locomotive boilers to naval buoys,opening words not confirmed literal
+RS-084-011,what_it_pulled.exact_quote,for the transportation of many awkward loads from locomotive boilers to naval buoys.,from locomotive boilers to naval buoys.,opening words not confirmed literal
+RS-084-011,what_it_pulled,"awkward loads, from locomotive boilers to naval buoys",loads from locomotive boilers to naval buoys,same
+RS-084-011,summary,"A Great Western Railway low-slung bogie wagon for bulky loads such as locomotive boilers and naval buoys. Twelve were built to Diagram C12 in 1908, each 52 ft long and able to carry 25 tons.","A Great Western Railway bogie well wagon for loads such as locomotive boilers and naval buoys. Twelve were built to Diagram C12 in 1908, each a 52 ft wagon able to carry 25 tons.","""low-slung"" and ""bulky"" had no fact"
+RS-084-012,what_it_pulled,,as part of passenger trains,page states it; summary or row needed a fact
+RS-084-012,what_it_pulled,road vehicles on their own wheels,"road vehicles on their own wheels, as part of passenger trains",page states it; summary or row needed a fact
+RS-084-012,summary,"A Great Western Railway low wagon that carried vehicles on their own wheels and had vacuum brakes so it could run in passenger trains. Ten were built to Diagram G22 between 1913 and 1917, with a 15-ton capacity.","A Great Western Railway well wagon that carried road vehicles on their own wheels and was meant to run in passenger trains. Ten were built to Diagram G22 between 1913 and 1917, with a 15-ton capacity.",vacuum brakes had no fact
+RS-084-013,summary,"A small Great Western Railway well wagon with adjustable racks for crates of sheet glass. Nineteen were built to Diagram D2 between 1898 and 1908, following six earlier Corals, and one survives.","A Great Western Railway well wagon with adjustable racks for crates of sheet glass. Nineteen were built to Diagram D2 between 1898 and 1908, out of 25 Corals of all kinds, and one survives.","""small"" had no fact"
+RS-084-015,railroad,"British Railways (Western Region), 60 bought in 1961","War Department; British Railways (Western Region), 60 bought in 1961",museum names the first owner
+RS-084-015,railroad,,War Department,museum names the first owner
+RS-084-015,name,,a Second World War type,page states it; summary or row needed a fact
+RS-084-015,summary,"A low bogie flat wagon made to carry tanks in the Second World War, rated at 45 tons at first and 50 tons in a later batch. British Railways bought 60 as surplus in 1961; No W161042 of 1940 is in the national collection.","A bogie flat wagon of the Second World War made to carry tanks and other military vehicles, rated at 45 tons at first and 50 tons in a later batch. British Railways bought 60 as surplus in 1961, and No W161042 of 1940 is in the Science Museum Group collection.","""low"" had no fact"
+RS-084-016,first_built.value,1904 (Didcot article; the centre's wagon list says 1909),1904 (Didcot article),each date now has its own fact
+RS-084-016,first_built,,1909 (Didcot wagon list),conflicting date had no fact
+RS-084-016,number_built,,rebuilt as 2 twin wagon sets in 1930,page states it; summary or row needed a fact
+RS-084-016,number_built,one set of 4 wagons,"one set of 4 wagons, rebuilt as 2 twin wagon sets in 1930",page states it; summary or row needed a fact
+RS-084-016,name,,'Pollen E' Articulated Wagon,supports the articulated tag
+RS-084-016,other_names,,added GWR Diagram A10,page gives A10 for the outer wagons
+RS-084-016,summary,"A Great Western Railway set of four linked wagons built to carry very large naval guns, some 62 ft long and over 100 tons. It was rebuilt as two pairs in 1930 and stayed in use until 1993.","A Great Western Railway set of four wagons built to carry very large naval guns, some 62 ft long and over 100 tons; the museum's own pages give its date as 1904 and as 1909. It was rebuilt as two pairs in 1930 and stayed in use until 1993.",date conflict now mentioned
+RS-084-017,fact name exact_quote,"(Built to diagram number 3141, construction span 1930-1951, number built 60)","Built to diagram number 3141, construction span 1930-1951, number built 60",quote trimmed or extended to text confirmed literal on the page
+RS-084-017,fact length exact_quote,"Length over buffers: 29' 5""; weight: 12 tons.","Length over buffers: 29' 5""",quote trimmed or extended to text confirmed literal on the page
+RS-084-017,fact weight exact_quote,"Length over buffers: 29' 5""; weight: 12 tons.",weight: 12 tons,quote trimmed or extended to text confirmed literal on the page
+RS-084-017,first_built,1930,1930 (museum short text); 1929 (museum longer text),same page's longer text gives other dates and the maker of the 50 Southern vans
+RS-084-017,fact first_built value,1930,1930 (museum short text),same page's longer text gives other dates and the maker of the 50 Southern vans
+RS-084-017,fact first_built,,1929 (museum longer text),added: same page's longer text gives other dates and the maker of the 50 Southern vans
+RS-084-017,maker,"British Railways, Lancing Works (1951 batch)","Birmingham Railway Carriage & Wagon Co. (Southern Railway vans); British Railways, Lancing Works (1951 batch)",same page's longer text gives other dates and the maker of the 50 Southern vans
+RS-084-017,fact maker,,Birmingham Railway Carriage & Wagon Co. (Southern Railway vans),added: same page's longer text gives other dates and the maker of the 50 Southern vans
+RS-084-017,summary,"A van for valuable livestock, built for the Southern Railway and again by British Railways in 1951. Sixty were made to one design, 29 ft 5 in long over buffers.","A van for valuable livestock, 29 ft 5 in long over buffers, of which fifty were built for the Southern Railway and ten more by British Railways in 1951. The museum gives the start of building as 1929 in one place and 1930 in another.",mentions the date disagreement
+RS-084-019,fact length exact_quote,60 ft,overall: 60 ft,quote trimmed or extended to text confirmed literal on the page
+RS-084-019,fact country exact_quote,Wakefield,1970 in Wakefield,quote trimmed or extended to text confirmed literal on the page
+RS-084-020,fact length source_link,https://collection.sciencemuseumgroup.org.uk/objects/co8001382/bogie-hopper-wagon,https://collection.sciencemuseumgroup.org.uk/objects/co8001382,measurement field shown at the short address of the same museum object
+RS-084-020,fact weight source_link,https://collection.sciencemuseumgroup.org.uk/objects/co8001382/bogie-hopper-wagon,https://collection.sciencemuseumgroup.org.uk/objects/co8001382,measurement field shown at the short address of the same museum object
+RS-084-020,fact weight exact_quote,23 ton,weight: 23 ton,measurement field shown at the short address of the same museum object
+RS-084-021,fact what_it_pulled exact_quote,The cattle wagon was designed to ensure the animals remained in good condition for sale or slaughter for food.,The cattle wagon was designed to ensure the animals remained in good condition,quote trimmed or extended to text confirmed literal on the page
+RS-084-022,fact number_built,,500 to diagram 800 and 558 to diagram 801,added: row split had no quote
+RS-084-022,retired,from fish traffic in 1968; then adopted for other use,"from fish traffic in 1968, then other use; last reported in revenue service in 1981",page also gives the last reported revenue use
+RS-084-022,fact retired,,last reported in revenue service in 1981,added: page also gives the last reported revenue use
+RS-084-023,name,BR Salmon rail wagon,BR Salmon bogie wagon,page never says rail wagon
+RS-084-023,fact name value,BR Salmon rail wagon,BR Salmon bogie wagon,page never says rail wagon
+RS-084-023,summary,"A 62 ft bogie engineering wagon built to an LMS design between 1949 and 1961. Fifteen lots were built, and altered wagons later carried track panels.","A bogie wagon with a 62 ft wooden floor, built to an LMS design between 1949 and 1961 in 15 lots. In 2009 wagons were altered to make loading track panels simpler.","""engineering wagon"" was not supported; restated from quotes"
+RS-084-023,what_it_pulled,track panels (after later alterations),track panels (after 2009 alterations),date given on page
+RS-084-023,fact what_it_pulled value,track panels (after later alterations),track panels (after 2009 alterations),date given on page
+RS-084-023,fact what_it_pulled,,altered in 2009,added: supports the alteration date
+RS-084-023,survivors_today,,"includes DB996000, donated in 2014 (page checked 2026-12-26)",supports the preserved tag
+RS-084-023,fact survivors_today,,"includes DB996000, donated in 2014 (page checked 2026-12-26)",added: supports the preserved tag
+RS-084-024,fact replaced_by exact_quote,their successor,"Join us next time for a profile of their successor, the Rudd.",quote trimmed or extended to text confirmed literal on the page
+RS-084-024,fact known_faults value,susceptible to damage,"doors, floors and end planks susceptible to damage",quote trimmed or extended to text confirmed literal on the page
+RS-084-024,fact known_faults exact_quote,made them susceptible to damage,"single skin steel doors, wooden floors and removable end planks made them susceptible to damage",quote trimmed or extended to text confirmed literal on the page
+RS-084-024,known_faults,susceptible to damage,"doors, floors and end planks susceptible to damage",clearer value
+RS-084-025,railroad,,British Rail (BR),second Quorn page (21T coal hoppers) gives this
+RS-084-025,fact railroad,,British Rail (BR),added: second Quorn page (21T coal hoppers) gives this
+RS-084-025,last_built,,1991 (conversions),second Quorn page (21T coal hoppers) gives this
+RS-084-025,fact last_built,,1991 (conversions),added: second Quorn page (21T coal hoppers) gives this
+RS-084-025,number_built,,800 (converted from 21-ton hoppers),second Quorn page (21T coal hoppers) gives this
+RS-084-025,fact number_built,,800 (converted from 21-ton hoppers),added: second Quorn page (21T coal hoppers) gives this
+RS-084-025,fact kind,,freight car,added: supports air brakes in summary
+RS-084-025,retired,278 in traffic until 2008,278 in traffic until 2008; all withdrawn from the main line by 2008,second Quorn page (21T coal hoppers) gives this
+RS-084-025,fact retired,,all withdrawn from the main line by 2008,added: second Quorn page (21T coal hoppers) gives this
+RS-084-025,fact survivors_today value,includes 3 in the Quorn group and DB984194 at the Nene Valley (page checked 2026-12-26),DB984194 preserved at the Nene Valley (page checked 2026-12-26),value split so each fact says what its quote shows
+RS-084-025,fact survivors_today value,3 in the Quorn Wagon & Wagon fleet,3 in the Quorn Wagon & Wagon fleet (page checked 2026-12-26),value split so each fact says what its quote shows
+RS-084-025,survivors_today,includes 3 in the Quorn group and DB984194 at the Nene Valley (page checked 2026-12-26); 3 in the Quorn Wagon & Wagon fleet,includes DB984194 at the Nene Valley and 3 in the Quorn Wagon & Wagon fleet (pages checked 2026-12-26),removed repetition
+RS-084-025,summary,"An air-braked engineering wagon made by converting older wagons, first the Grampus in 1987 and later stored coal hoppers. The page says 278 stayed in traffic until 2008.","An engineering wagon made by converting older wagons, first the Grampus in 1987 and later coal hoppers, with air brakes on the hopper conversions. About 800 were converted from hoppers up to 1991, and 278 stayed in traffic until 2008.",updated to sourced facts
+RS-084-025,tags,,numerous,800 converted
+RS-084-026,fact country exact_quote,"The first lot was built at BR Shildon works in 1949, however subsequent wagons were built by Cravens,",The first lot was built at BR Shildon works in 1949,quote trimmed or extended to text confirmed literal on the page
+RS-084-026,fact maker exact_quote,"The first lot was built at BR Shildon works in 1949, however subsequent wagons were built by Cravens,",The first lot was built at BR Shildon works in 1949,quote trimmed or extended to text confirmed literal on the page
+RS-084-026,fact first_built exact_quote,"The first lot was built at BR Shildon works in 1949, however subsequent wagons were built by Cravens,",The first lot was built at BR Shildon works in 1949,quote trimmed or extended to text confirmed literal on the page
+RS-084-026,replaced_by,air-braked types such as the MGR wagons,air-braked types such as the MGR wagons (never fully),page says they were never fully replaced
+RS-084-026,fact replaced_by,,never fully replaced,added: page says they were never fully replaced
+RS-084-026,retired,unfitted wagons all withdrawn by the mid 1980s,unfitted wagons all withdrawn by the mid 1980s; a handful of vacuum-braked wagons lasted into the 1990s,fuller
+RS-084-026,fact retired,,a handful of vacuum-braked wagons lasted into the 1990s,added: fuller
+RS-084-026,survivors_today,,includes B425356 with the Quorn Wagon and Wagon team (page checked 2026-12-26),supports the preserved tag
+RS-084-026,fact survivors_today,,includes B425356 with the Quorn Wagon and Wagon team (page checked 2026-12-26),added: supports the preserved tag
+RS-084-027,survivors_today,"includes DB993860 at Warcop, Eden Valley Railway (page checked 2026-12-26)",includes DB993860 on the Eden Valley Railway (page checked 2026-12-26),page does not say where the Shark is kept
+RS-084-027,fact survivors_today value,"includes DB993860 at Warcop, Eden Valley Railway (page checked 2026-12-26)",includes DB993860 on the Eden Valley Railway (page checked 2026-12-26),page does not say where the Shark is kept
+RS-084-027,railroad,,British Rail,quote found on the page
+RS-084-027,fact railroad,,British Rail,added: quote found on the page
+RS-084-027,fact name,,BR Shark ballast plough brake van,added: quote found on the page
+RS-084-027,fact kind,,freight car,added: quote found on the page
+RS-084-027,what_it_pulled,worked in engineers' trains,"works train (DB993860, Eden Valley Railway)",quote is about one van in preservation
+RS-084-027,fact what_it_pulled value,worked in engineers' trains,"works train (DB993860, Eden Valley Railway)",quote is about one van in preservation
+RS-084-027,maker,Birmingham Railway and Carriage Works (lot 2040),"Birmingham Railway and Carriage Works (DB993860, lot 2040)",quote is about one van in preservation
+RS-084-027,fact maker value,Birmingham Railway and Carriage Works (lot 2040),"Birmingham Railway and Carriage Works (DB993860, lot 2040)",quote is about one van in preservation
+RS-084-027,summary,"A brake van with ballast ploughs, built to diagram 1/597. A 1957 Birmingham-built van is still used in the works train of the Eden Valley Railway.","A British Rail brake van with ballast ploughs, built to diagram 1/597. DB993860, built in Birmingham in 1957, has seen regular use with the Eden Valley Railway's works train.","""still used"" not stated"
+RS-084-028,fact name exact_quote,One of 300 OBAs (numbered 110501-110800) built at BR Shildon in 1978/79,One of 300 OBAs (numbered 110501-110800) built at BR Shildon in 1978/79 to design code OB001C.,quote now shows the design code
+RS-084-028,fact kind exact_quote,No 110772 - OBA Open Wagon,Long wheelbase open wagons with full drop sides and steel ends.,quote now supports summary
+RS-084-028,survivors_today,,includes 3 at Didcot Railway Centre (page checked 2026-12-26),literal count found
+RS-084-028,fact survivors_today,,includes 3 at Didcot Railway Centre (page checked 2026-12-26),added: literal count found
+RS-084-028,summary,"A long-wheelbase open wagon with drop sides, built by British Rail at Shildon. This record covers a batch of 300 from 1978/79.","A long-wheelbase open wagon with full drop sides and steel ends, built by British Rail at Shildon. This record covers only one batch of 300 from 1978/79, not the whole type.",says one batch only
+RS-084-029,name,Drax biomass hopper wagon,Drax biomass wagon,neither page calls it a hopper
+RS-084-029,fact name value,Drax biomass hopper wagon,Drax biomass wagon,neither page calls it a hopper
+RS-084-029,other_names,Drax biomass wagon,,now the name
+RS-084-029,fact length exact_quote,18.880m,Length over buffers 18.880m,quote trimmed or extended to text confirmed literal on the page
+RS-084-029,fact weight exact_quote,30t,Tare weight 30t,quote trimmed or extended to text confirmed literal on the page
+RS-084-029,fact capacity exact_quote,able to carry a biomass load weighing 71.6 tonnes,are able to carry a biomass load weighing 71.6 tonnes.,quote trimmed or extended to text confirmed literal on the page
+RS-084-029,fact kind,,freight car,added: supports covered in summary
+RS-084-029,summary,"A covered hopper made by WH Davis to bring biomass pellets to Drax. It holds 116 m3 or 71.6 tonnes, and the 200th was delivered by July 2015.","A covered wagon made by WH Davis to bring biomass pellets to Drax. It holds 116 m3 or 71.6 tonnes, and the 200th was delivered by July 2015.",neither page calls it a hopper
+RS-084-030,fact railroad exact_quote,a revolutionary addition to VTG Rail's fleet,a revolutionary addition to VTG Rail’s fleet,quote trimmed or extended to text confirmed literal on the page
+RS-084-030,fact country exact_quote,The new wagons will be built at WH Davis' Shirebrook site in the East Midlands.,The new wagons will be built at WH Davis’ Shirebrook site in the East Midlands.,apostrophe as printed
+RS-084-030,fact maker exact_quote,The new wagons will be built at WH Davis' Shirebrook site in the East Midlands.,The new wagons will be built at WH Davis’ Shirebrook site in the East Midlands.,apostrophe as printed
+RS-084-030,fact railroad exact_quote,GB Railfreight has taken delivery of the first of 84,GB Railfreight has taken delivery of the first of 84 Ecofret2 close-coupled triple-wagon sets,quote trimmed or extended to text confirmed literal on the page
+RS-084-030,fact first_built exact_quote,GB Railfreight has taken delivery of the first of 84,GB Railfreight has taken delivery of the first of 84 Ecofret2 close-coupled triple-wagon sets,quote trimmed or extended to text confirmed literal on the page
+RS-084-031,length,,14.347 m,page gives the shortened length
+RS-084-031,fact length,,14.347 m,added: page gives the shortened length
+RS-084-031,fact number_built exact_quote,DB Cargo UK has committed to re-engineering an initial 110 wagons and plans to have them in full service by 3Q18.,DB Cargo UK has committed to re-engineering an initial 110 wagons,quote trimmed or extended to text confirmed literal on the page
+RS-084-031,fact kind,,freight car,added: supports summary
+RS-084-031,tags,numerous,,"110 were planned, not shown as built"
+RS-084-032,fact maker exact_quote,rolled out at Greenbrier Europe’s factory,has been rolled out at Greenbrier Europe’s factory at Arad in Romania,quote trimmed or extended to text confirmed literal on the page
+RS-084-032,fact wheel_arrangement,,bogie,added: no quote showed bogies

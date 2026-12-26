@@ -2596,3 +2596,31 @@ RS-082-029,CKD7 (Myanmar),CKD7,82,diesel,Myanmar,Myanma Railways (printed as Mya
 RS-082-030,Ceylon Government Railway class M1,Brush Bagnall; CGR class M1,82,diesel,Sri Lanka,Ceylon Government Railway,1950s,A1A-A1A,5 ft 6 in,passenger; broad-gauge; preserved,2,no,no,batch-82.csv
 RS-082-031,Ceylon Government Railway class M2 (EMD G12),EMD G12; Canadians; M2A; M2B; M2C; M2D,82,diesel,Sri Lanka,Ceylon Government Railway,1950s,(A1A)(A1A); Bo′Bo′ (M2C),5 ft 6 in,goods; broad-gauge,1,no,no,batch-82.csv
 RS-082-032,Sri Lanka Railways class M11,M11,82,diesel,Sri Lanka,Sri Lanka Railways,2010s,Co'Co',5 ft 6 in,broad-gauge,1,no,yes,batch-82.csv
+RS-083-001,Canadian National Railways Nos. 9000 and 9001,CNR 9000 and 9001; class V-1-a,83,diesel,Canada,Canadian National Railways,1920s,,,passenger; one-off,0,no,no,batch-83.csv
+RS-083-002,Canadian National Railways No. 7700,CNR 77; CN 77,83,diesel,Canada,Canadian National Railways,1920s,,,shunting; preserved,1,no,no,batch-83.csv
+RS-083-003,Canadian Pacific Railway No. 7000,CPR 7000; CP 7000,83,diesel,Canada,Canadian Pacific Railway,1930s,B-B (two four-motor trucks),,shunting; preserved; one-off,0,no,no,batch-83.csv
+RS-083-004,GMD GMDH-1,GMDH1; Blue Goose (No. 1001),83,diesel,Canada,builder's demonstrators; No. 1001 was the maker's plant switcher,1950s,,,goods; shunting; preserved,0,no,no,batch-83.csv
+RS-083-006,GMD GMD-1,GMD1; GMD-1u (rebuilt),83,diesel,Canada,Canadian National Railways; Northern Alberta Railways,1950s,A1A-A1A (83 engines); B-B (18 engines),,passenger; preserved; numerous,0,no,no,batch-83.csv
+RS-083-007,GMD SW1200RS,SW-1200RS; GR-12 classes (Canadian National),83,diesel,Canada,Canadian National (192 ordered); Canadian Pacific,1950s,B-B,,goods; numerous,1,no,no,batch-83.csv
+RS-083-008,GMD GP40-2LW,GP40-2L; GP40-2L(W); GP40-2W; GP40-2(W),83,diesel,Canada,Canadian National; GO Transit,1970s,B-B,,goods; suburban; numerous,2,no,no,batch-83.csv
+RS-083-009,GMD SD40-2W,SD40-2(W),83,diesel,Canada,Canadian National,1970s,C-C,,numerous,0,no,no,batch-83.csv
+RS-083-010,GMD SD50F,,83,diesel,Canada,Canadian National,1980s,C-C,,goods,1,yes,no,batch-83.csv
+RS-083-011,GMD SD60F,,83,diesel,Canada,Canadian National,1980s,C-C,,goods,1,no,no,batch-83.csv
+RS-083-012,GMD SD40-2F,SD40-2F; Red Barn,83,diesel,Canada,Canadian Pacific (CP Rail),1980s,C-C,4 ft 8 1/2 in,,0,no,no,batch-83.csv
+RS-083-013,GMD/EMD F59PH,F59PH; GO Transit 520 series,83,diesel,Canada,"GO Transit, Toronto",1980s,B-B,,passenger; suburban,2,no,no,batch-83.csv
+RS-083-014,EMD/GMD SD70I,,83,diesel,Canada,Canadian National,1990s,,,,1,no,no,batch-83.csv
+RS-083-018,MLW RS-18,RS-11M; CN MR-18; CP RS-18u (rebuilt); CRS20 (rebuilt),83,diesel,Canada,Canadian National (225 units); Canadian Pacific,1950s,B-B,4 ft 8 1/2 in,standard-gauge; numerous,1,no,no,batch-83.csv
+RS-083-019,MLW RS-23,RS23; CP DRS-10c,83,diesel,Canada,Canadian Pacific (largest fleet),,B-B,4 ft 8 1/2 in,standard-gauge,0,no,no,batch-83.csv
+RS-083-020,MLW FPA-4 and FPB-4,DL-218 (A unit); DL-219 (B unit); CN 6760-6793 and 6860-6871,83,diesel,Canada,Canadian National; later VIA Rail,,,,passenger; standard-gauge; preserved,1,no,no,batch-83.csv
+RS-083-021,MLW RSD-17 (Canadian Pacific 8921),Empress of Agincourt; CP 7007; CN 3899; PGE 624; CP 8921,83,diesel,Canada,"Canadian Pacific (loan 1957, bought 1959); on trial or rent: Canadian National and Pacific Great Eastern",1950s,,,one-off; preserved,1,no,no,batch-83.csv
+RS-083-022,Canadian Locomotive Company H-12-46,FM H-12-46; H12-46; CN 7600-7629,83,diesel,Canada,Canadian National,,A1A-A1A,4 ft 8 1/2 in,standard-gauge,0,no,no,batch-83.csv
+RS-083-023,"White Pass & Yukon 90 class (General Electric ""Shovelnose"")",Shovelnose; WP&YR 90-100; GE 90 class,83,diesel,"Canada (also Alaska, USA)",White Pass & Yukon Route,1950s,,3 ft,narrow-gauge; mountain,2,no,no,batch-83.csv
+RS-083-024,MLW M-630,M630; CP DRF-30; CP 4500 series,83,diesel,Canada,Canadian Pacific (CP Rail),,,,standard-gauge; preserved,1,no,no,batch-83.csv
+RS-083-025,MLW M-636,"M636; CP 4700-4743; CN 2300-2339, class MF-36; MLW Big M",83,diesel,Canada,"Canadian Pacific (44, Nos. 4700-4743); Canadian National (40, Nos. 2300-2339); Quebec Cartier Mining and others",1960s,C-C,4 ft 8 1/2 in,standard-gauge; numerous; preserved,2,yes,no,batch-83.csv
+RS-083-026,MLW M-640 (CP Rail 4744),M640; M640m; CP 4744,83,diesel,Canada,Canadian Pacific (CP Rail),,C-C as built; A1A-A1A from 1984,4 ft 8 1/2 in,one-off; standard-gauge; preserved,2,no,no,batch-83.csv
+RS-083-027,MLW M-420,M420; M-420W; CN MR-20; M-420B (cabless); M-420R,83,diesel,Canada,"Canadian National (80, Nos. 2500-2579)",1970s,,4 ft 8 1/2 in,standard-gauge,1,no,no,batch-83.csv
+RS-083-028,MLW M-420TR,M420TR; M-420TR road transfer unit,83,diesel,Canada,Canadian National (named in a 1972 journal); Roberval & Saguenay (2) and Ferrocarril del Pacífico (15) per Wikipedia,,,,,0,no,no,batch-83.csv
+RS-083-029,Bombardier HR-412,"HR412; MLW HR-412; CN MR-20d; CN 2580-2589, later 3580-3589; BBD 7000",83,diesel,Canada,Canadian National,,B-B,4 ft 8 1/2 in,standard-gauge,0,no,no,batch-83.csv
+RS-083-030,Bombardier HR-616,HR616; CN 2100-2119; CN MF-32a,83,diesel,Canada,Canadian National,,C-C,4 ft 8 1/2 in,standard-gauge,0,no,no,batch-83.csv
+RS-083-031,LRC locomotive (LRC-2 and LRC-3),LRC; Light Rapid Comfortable; M429LRC (prototype JV-1); M437 (Amtrak 38-39); VIA 6900-6930,83,diesel,Canada,VIA Rail Canada; Amtrak (two on lease 1980-1982),1970s,B-B,,passenger; preserved,2,yes,no,batch-83.csv
+RS-083-032,White Pass & Yukon 101 class (MLW DL-535E),"DL-535E; DL535E; DL-535EW (Bombardier, Nos. 111-114); WP&YR 101-110; Alco DL-535",83,diesel,"Canada (also Alaska, USA)",White Pass & Yukon Route,1960s,C-C,3 ft,narrow-gauge; mountain,2,no,no,batch-83.csv

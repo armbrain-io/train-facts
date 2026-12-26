@@ -1,0 +1,150 @@
+
+## Checking (2026-12-25 21:29 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-83-check.csv. Dropped: RS-083-005 (no railway shown) and 017 (every fact rested on a volunteer modelling group page that cites no sources). That group was also removed as a source elsewhere in the batch.
+- 17 records have a usable picture (Commons only was searched).
+- Four pictures that could not be tied to their type were removed (006, 012, 019).
+- 008 (GP40-2L(W)) is a Canadian variant of the US GP40-2 held as RS-013-003.
+- Many specifications rest on single Wikipedia table cells.
+
+## Calls and gaps by record
+
+- RS-083-001: Type of ton for 325 tons is not stated, so no conversion was given.
+- RS-083-001: A trha.ca page also reports a brief 73 mph and engine vibration and brake trouble; only paraphrased text was returned, so left out.
+- RS-083-001: The journal says 9001 retired 1939; trha.ca says both units were retired and stored in 1939, and 9000 was re-engined for wartime use.
+- RS-083-001: searched, none found: cab interior, drawing
+- RS-083-001 (pictures): The page gives a public-domain tag on a railway photo taken from a private collection site; nothing shows the tagger held the rights, and the tag may cover one country only, so DO NOT USE.
+- RS-083-001 (pictures): The page also gives class V-1-a in the file name, as in the record.
+- RS-083-002: No source opened gives a number built, so number_built is empty.
+- RS-083-002: Built 1929 (journal 1998) and placed in service 1930 (journal 2000) are different events.
+- RS-083-002: Builder, 400 hp Beardmore engine and later Caterpillar engine appear only on an enthusiast page, so left out.
+- RS-083-002: searched, none found: cab interior, drawing
+- RS-083-002 (pictures): Shown with its later number 77, not 7700.
+- RS-083-003: Power: the Wikipedia page says 600 hp in its text and 550 hp in its table; both kept.
+- RS-083-003: WebFetch returned a stored copy retrieved 2026-12-21 for the Wikipedia page.
+- RS-083-003: searched, none found: any picture
+- RS-083-003 (pictures): Commons searches for CP 7000, CPR 7000 and diesels at the museum found no picture of this engine.
+- RS-083-004: Ingenium lists storage sizes of 9.9 m by 2.7 m by 3.6 m, which are not true dimensions, so Wikipedia's 31 ft length is used.
+- RS-083-004: The museum dates its engine 1956; Trains and Wikipedia start production in December 1955; Canadian Rail 358 says 1956 to 1960 for GMDH-1 and GMDH-3 together.
+- RS-083-004: The maker built these on speculation, so railroad names their first use rather than a buyer.
+- RS-083-004: WebFetch returned a stored copy retrieved 2026-12-21 for the Wikipedia page.
+- RS-083-004: Check: the Trains page says No. 1001 is with a private collector; the museum has its own catalog record for the engine, so the museum is followed.
+- RS-083-004: searched, none found: cab interior, drawing
+- RS-083-004 (pictures): The page says the picture was published in a magazine; nothing shows the uploader held the rights, so DO NOT USE.
+- RS-083-004 (pictures): The caption ties No. 600 to a Brazilian railway; the record says the type was meant for export.
+- RS-083-005: dropped. GMD GMDH-3 (one built 1960, C, 275 hp per Wikipedia list): no opened source names a railroad or shows it was first built for Canada.
+- RS-083-006: Rebuild counts disagree: Wikipedia says 39 remanufactured in 1988-89, Trains says 31; left out of the row.
+- RS-083-006: Canadian Rail 453 gives CN's share as 78 A1A engines and 18 on B-B trucks with steam generators.
+- RS-083-006: WebFetch returned a stored copy retrieved 2026-12-21 for the Wikipedia page.
+- RS-083-006: searched, none found: cab interior, drawing
+- RS-083-006 (pictures): Checker: picture(s) removed: caption gives only "Ex-CN 1435"; the record has no number 1435, so the type rests on the page category alone.
+- RS-083-007: Canadian National's count differs by source: 192 (Canadian Rail 453) and 208 (Wikipedia SW1200 page).
+- RS-083-007: Wikipedia's SW1200 page dates the RS to the mid-1960s, which conflicts with Canadian Rail's 1955-1960; the journal was followed.
+- RS-083-007: Canadian Rail 453 gives normal weights of 223,000 to 226,000 lb and a table with 222,000 lb; only the paraphrase was returned, so weight is empty.
+- RS-083-007: First month and last month come from two issues of Canadian Rail: August 1960 (453) and September 1960 (358).
+- RS-083-007: searched, none found: cab interior, drawing
+- RS-083-007 (pictures): The page date of June 2013 does not fit the snow and the CP Rail paint, and may be a scan date, so the year is left blank.
+- RS-083-008: The US GP40-2 record RS-013-003 lists GP40-2W only as another name; this record is the Canadian wide-cab version.
+- RS-083-008: Sources disagree on years: 1973-1975 (Canadian Rail 444) and 1974-1976 (Wikipedia). GO Transit had 11 and Canadian National 268 per Wikipedia.
+- RS-083-008: The checker should confirm the 279 quote: the scan is garbled at the word 'built'.
+- RS-083-008: General GP40-2 weight and length on Wikipedia are not stated to apply to the Canadian version, so left out.
+- RS-083-008: Check: batch 013 record RS-013-003 (EMD GP40-2) lists GP40-2W as another name and may count these engines in its total; kept because the wide-cab version was built only for two Canadian buyers.
+- RS-083-008: searched, none found: cab interior, drawing
+- RS-083-008 (pictures): Both engines are shown with a later owner in the United States, not the first buyers.
+- RS-083-009: The US SD40-2 is record RS-013-001; this is the Canadian wide-cab version.
+- RS-083-009: Quotes from tables are single cells.
+- RS-083-009: Check: cnrha.ca (Canadian National Railways Historical Association) began as the CN Lines Special Interest Group, is partly about modelling and cites no sources for its roster, so nothing rests on it.
+- RS-083-009: searched, none found: any picture
+- RS-083-009 (pictures): Commons searches for SD40-2W and SD40-2(W) returned other SD40-2 engines only.
+- RS-083-010: The US SD50 is record RS-013-004; this is the Canadian cowl version.
+- RS-083-010: Wikipedia's 71 ft 2 in length is for the SD50 generally, so left out.
+- RS-083-010: WebFetch returned a stored copy retrieved 2026-12-21 for the Wikipedia page.
+- RS-083-010: Check: cnrha.ca (Canadian National Railways Historical Association) began as the CN Lines Special Interest Group, is partly about modelling and cites no sources for its roster, so nothing rests on it.
+- RS-083-010: searched, none found: cab interior, drawing
+- RS-083-010 (pictures): Pictures of CN 5449 (2018) and 5416 (2013) were rejected: their numbers fall in the record range, but both have narrow hoods with outside walkways, one caption says SD60, and the record has the class retired by 2017 with a full-width body.
+- RS-083-010 (pictures): The only page date is January 2008, given as the date on the page; it may be a posting date, so the year is left blank.
+- RS-083-011: The US SD60 is record RS-013-005; this is the Canadian cowl version.
+- RS-083-011: Wikipedia's 71 ft 2 in and 368,000 lb are for the whole SD60 series, so left out.
+- RS-083-011: Check: cnrha.ca (Canadian National Railways Historical Association) began as the CN Lines Special Interest Group, is partly about modelling and cites no sources for its roster, so nothing rests on it.
+- RS-083-011: searched, none found: cab interior, drawing
+- RS-083-011 (pictures): Only the third locomotive in the picture is the SD60F; crop to it.
+- RS-083-012: The US SD40-2 is record RS-013-001; this is the Canadian cowl version.
+- RS-083-012: first_built is the 1988 build year in Wikipedia and the order year in Railfan & Railroad; Wikipedia's GMD list says 1988-1989.
+- RS-083-012: The ten sold engines returned to Canadian Pacific ownership in 2020; how many still exist was not found.
+- RS-083-012: searched, none found: cab interior, drawing
+- RS-083-012 (pictures): Checker: picture(s) removed: caption gives only the number; the record names no number range (only 9024), so the type rests on the page category alone.
+- RS-083-013: The later F59PHI is record RS-013-014; the F59PH is a separate, earlier type.
+- RS-083-013: GO Transit bought 49 of the 72 (Wikipedia; Railway Age also says 49 but gives 156 as the total for all versions).
+- RS-083-013: Wikipedia names a 12-cylinder engine in the text; its GMD list says 16-710G3. Canadian Rail 444 confirms 12 cylinders.
+- RS-083-013: searched, none found: cab interior, drawing
+- RS-083-014: Batch 013 holds the SD70MAC and SD70ACe but no SD70I.
+- RS-083-014: The cab detail is quoted on Wikipedia: '"WhisperCab" that is isolated from the frame of the locomotive with rubber gaskets.'
+- RS-083-014: Check: cnrha.ca (Canadian National Railways Historical Association) began as the CN Lines Special Interest Group, is partly about modelling and cites no sources for its roster, so nothing rests on it.
+- RS-083-014: searched, none found: cab interior, drawing
+- RS-083-017: dropped. True
+- RS-083-018: The DL-718 name comes from Canadian Rail 270 (DL 718 B units of the Arnaud Railway) and is an inferred match.
+- RS-083-018: Wikipedia used for fields no better opened page gave.
+- RS-083-018: searched, none found: cab interior, drawing
+- RS-083-018 (pictures): P02: the public-domain mark was put on by a re-poster and the page does not show a release by the rights holder, so DO NOT USE.
+- RS-083-018 (pictures): P01 has a low short hood and P02 a high one; the record lists a rebuilt RS-18u, but the P01 caption does not say it was rebuilt.
+- RS-083-019: Only Wikipedia found among allowed sources; other pages seen in search are hobby sites or a hobby-site copy of a Canadian Pacific staff magazine.
+- RS-083-019: Checker: Ingenium gives class DRS-10D for No. 8037 (built 1960); Wikipedia gives DRS-10c. Wikipedia’s buyers table (34 + 3 + 3) adds up to 40.
+- RS-083-019: searched, none found: cab interior, drawing
+- RS-083-019 (pictures): Checker: picture(s) removed: caption gives only No. 8033 of the Sartigan Railway; the record names only 8037, so the type rests on the page category alone.
+- RS-083-020: Canadian Rail 280 says four FPA-2 units were re-engined to be equivalent to the FPA-4; not counted here.
+- RS-083-020: The magazine says the units accelerated quickly and were popular with engine crews, but names no crew member, so crew_opinion is empty.
+- RS-083-020: searched, none found: cab interior, drawing
+- RS-083-020 (pictures): No picture of the cabless FPB-4 was sought separately.
+- RS-083-021: The short nose is not original: the museum says the front hood was cut down in 1988. Build notes should date this.
+- RS-083-021: Repainted 2007 by the museum.
+- RS-083-021: searched, none found: cab interior, drawing
+- RS-083-022: Only Wikipedia found for most fields. Canadian Rail 464 (1998), page opened, also tabulates 30 H-12-46 built.
+- RS-083-022: Checker: The CNRHA roster lists CN 7600-7629 as "H12-64", evidently a slip; Canadian Rail 464 and Wikipedia say H-12-46.
+- RS-083-022: searched, none found: any picture
+- RS-083-022 (pictures): A Commons search for H-12-46 found no locomotive picture.
+- RS-083-023: Country follows the project’s earlier White Pass rows; the line runs from Alaska into Canada. The country and railroad quotes name the White Pass only.
+- RS-083-023: Article is from Railways Illustrated, October 2005, hosted by the railway. Present-day whereabouts not checked.
+- RS-083-023: searched, none found: cab interior, drawing
+- RS-083-024: Batch 12 holds the Alco C630, of which MLW built early units for Canada; the M-630 is MLW’s own later model, so kept separately.
+- RS-083-024: The 65-84 mph and engine sentences in Canadian Rail 232 cover the M-630, M-636 and M-640 together.
+- RS-083-024: Other buyers not found on an allowed page.
+- RS-083-024: The scan quotes were tidied for reading errors by the fetch tool; checker should compare.
+- RS-083-024: searched, none found: cab interior, drawing
+- RS-083-025: First-built: Wikipedia says September 1969; the 1971 magazine dates the hand-over of the first unit to December 10, 1969. Both kept.
+- RS-083-025: Wikipedia used for fields no better opened page gave.
+- RS-083-025: Checker: The CNRHA roster lists CN 2300-2339 (40) as MLW C-636; Wikipedia as M-636.
+- RS-083-025: searched, none found: cab interior, drawing
+- RS-083-025 (pictures): Both are photographs of prints and are slightly soft.
+- RS-083-025 (pictures): A clear 1971 picture of CN 2335 exists on Commons, but its public-domain mark was put on by a re-poster, so it was not listed.
+- RS-083-026: Retirement: Canadian Rail 511 lists No. 4744 among units retired in spring 1992; Wikipedia gives 1998, the year the museum took it. The magazine is followed.
+- RS-083-026: The 1971 magazine passes on the claim "the most powerful single-engine locomotive to enter revenue service on any railroad"; left out of the row as a maker-era claim.
+- RS-083-026: searched, none found: cab interior, drawing
+- RS-083-027: Wikipedia adds a second building period, July 1980 to August 1981, and 72 M-424 units; its sentences count 90 for Canadian railways and 7 sold abroad, which do not add up to 112, so the total needs a better source.
+- RS-083-027: Wikipedia used for fields no better opened page gave.
+- RS-083-027: Checker: Totals checked. Wikipedia’s owner table (CN 80, BC Rail 16, Venezuela 2, Providence & Worcester 5, Roberval & Saguenay 2, Ferrocarril del Pacífico 15) adds up to 120 = 112 + 8, so the infobox total includes the 17 M-420TR of record 028. Its sentence "90 units were built for Canadian railways" does not match its own table (98).
+- RS-083-027: searched, none found: cab interior, drawing
+- RS-083-027 (pictures): Shown with a later owner, not Canadian National.
+- RS-083-028: Source is a journal abstract (Railway Locomotives and Cars, September 1972). It names the engine as MLW/Alco but not the locomotive maker in so many words, so maker is empty.
+- RS-083-028: Build date and number built not found on an allowed page.
+- RS-083-028: It could round a 30-degree curve when coupled, per the abstract.
+- RS-083-028: Checker: Buyer disagreement kept. Length, power and tank come from the 1972 design description; whether they fit the 15 later units is not stated.
+- RS-083-028: searched, none found: any picture
+- RS-083-028 (pictures): Commons searches that covered M-420 and M-420TR found no picture of the TR type.
+- RS-083-029: Only Wikipedia found among allowed sources for the figures; the CN historical association confirms CN bought M-420W and HR412 locomotives, 90 together.
+- RS-083-029: searched, none found: any picture
+- RS-083-029 (pictures): Commons searches for HR-412 and HR412 found no locomotive picture.
+- RS-083-030: The CN historical association page describes a "fully cowled body with Draper taper" and lists retirements from October 1995 to April 1998.
+- RS-083-030: That page also says No. 2119 was the "first locomotive on CN with desktop control stand."
+- RS-083-030: Wikipedia used for fields no better opened page gave.
+- RS-083-030: searched, none found: any picture
+- RS-083-030 (pictures): Commons searches for HR-616 and HR616 found no locomotive picture.
+- RS-083-031: LRC coach is already held in batch 21; this row is the locomotive only.
+- RS-083-031: Lengths disagree: magazine 66 ft 4 in, Wikipedia 63 ft 8 in (Amtrak units were 32 inches shorter than the prototype, per Canadian Rail). Wikipedia weight 250,000-256,000 lb also not used in the row.
+- RS-083-031: Deliveries of 6921-6930: Trains says 1983; Canadian Rail says June 1983 to mid-1984.
+- RS-083-031: Amtrak engine output 3,750 hp, or 3,725 hp in some sources, per Canadian Rail.
+- RS-083-031: searched, none found: cab interior, drawing
+- RS-083-032: Wikipedia’s two pulling-force figures look swapped (continuous higher than starting), so neither is used.
+- RS-083-032: Nos. 111-114 were ordered in 1982 before the line closed; No. 114 reached White Pass in 1995 and Nos. 111-113 went to U.S. Gypsum, per Trains.
+- RS-083-032: Country follows the project’s earlier White Pass rows.
+- RS-083-032: Checker: A Trains news item of the 2020 sale calls the units DL535C; the other sources say DL-535E.
+- RS-083-032: searched, none found: cab interior, drawing

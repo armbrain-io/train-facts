@@ -1,0 +1,531 @@
+id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
+RS-085-001,name,SNCF Y 7400,,,https://en.wikipedia.org/wiki/SNCF_Class_Y_7400,Wikipedia,SNCF Class Y 7400,
+RS-085-001,kind,diesel,,,https://en.wikipedia.org/wiki/SNCF_Class_Y_7400,Wikipedia,150 kW diesel engines,
+RS-085-001,country,France,,,https://www.cfd.group/machines/y-7400-shunter,maker,the largest series of locotractors ever made in France,
+RS-085-001,railroad,SNCF,,,https://en.wikipedia.org/wiki/SNCF_Class_Y_7400,Wikipedia,SNCF Class Y 7400,
+RS-085-001,maker,"Decauville, De Dietrich and Moyse",,,https://www.cfd.group/machines/y-7400-shunter,maker,"they were successively built by Decauville, De Dietrich then Moyse.",
+RS-085-001,first_built,1959 (prototype); production from 1963,,,https://en.wikipedia.org/wiki/SNCF_Class_Y_7400,Wikipedia,"1959, 1963-72",
+RS-085-001,last_built,1972,,,https://en.wikipedia.org/wiki/SNCF_Class_Y_7400,Wikipedia,"1959, 1963-72",
+RS-085-001,number_built,"489 (whole class, all makers)",,,https://www.cfd.group/machines/y-7400-shunter,maker,"With 489 units, the Y 7400 is the largest series of locotractors ever made in France.",
+RS-085-001,number_built,"1 + 488 (prototype + production: Decauville 120, De Dietrich 105, Moyse 263)",,,https://en.wikipedia.org/wiki/SNCF_Class_Y_7400,Wikipedia,"The first 120 were built by Decauville, with further batches built by De Dietrich (105) and Moyse (263).",
+RS-085-001,wheel_arrangement,0-4-0 (B),,,https://en.wikipedia.org/wiki/SNCF_Class_Y_7400,Wikipedia,"They have the 0-4-0 (""B"") wheel arrangement",
+RS-085-001,track_gauge,"1,435 mm (4 ft 8+1⁄2 in)",,,https://en.wikipedia.org/wiki/SNCF_Class_Y_7400,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-085-001,length,8940 (unit not printed),,,https://www.cfd.group/machines/y-7400-shunter,maker,8940,
+RS-085-001,weight,"32 tonnes (engine only, total weight)",tonnes,,https://www.cfd.group/machines/y-7400-shunter,maker,32 tonnes,
+RS-085-001,power,156 kW (Poyaud 6PYT engine),kW,,https://www.cfd.group/machines/y-7400-shunter,maker,156 kw,
+RS-085-001,power,129 kW (173 hp) (infobox),kW,,https://en.wikipedia.org/wiki/SNCF_Class_Y_7400,Wikipedia,129 kW (173 hp),
+RS-085-001,power,150 kW engines (article text),kW,,https://en.wikipedia.org/wiki/SNCF_Class_Y_7400,Wikipedia,150 kW diesel engines,
+RS-085-001,top_speed,60 km/h (maximum speed),km/h,,https://www.cfd.group/machines/y-7400-shunter,maker,60 km/h,
+RS-085-001,fuel_or_current,diesel (Poyaud 6PYT engine),,,https://www.cfd.group/machines/y-7400-shunter,maker,Diesel Poyaud 6PYT,
+RS-085-001,survivors_today,some kept by tourist railways (page copy of 2026-12-21),,,https://en.wikipedia.org/wiki/SNCF_Class_Y_7400,Wikipedia,Some of them are preserved by tourist railroads.,
+RS-085-002,name,SNCF BB 71000,,,https://www.cfd.group/documents/s.n.c.f.-bb-71000-locomotives.,maker,S.N.C.F. BB 71000 locomotives.,
+RS-085-002,kind,diesel,,,https://pop.culture.gouv.fr/notice/palissy/PM17002692,other site,"locomotive diesel BB 710008, deux bogies, Fives-Lille CFD","diesel locomotive BB 710008, two bogies, Fives-Lille CFD"
+RS-085-002,country,France,,,https://www.cfd.group/documents/s.n.c.f.-bb-71000-locomotives.,maker,the Clermont-Ferrand depot,
+RS-085-002,railroad,SNCF,,,https://www.cfd.group/machines/bb-71000-locomotives,maker,The SNCF chose this machine following comparative tests,
+RS-085-002,maker,Fives-Lille,,,https://www.cfd.group/machines/bb-71000-locomotives,maker,designed by CFD but manufactured by Fives-Lille,
+RS-085-002,designer,CFD (Chemins de fer Départementaux),,,https://www.cfd.group/machines/bb-71000-locomotives,maker,designed by CFD but manufactured by Fives-Lille,
+RS-085-002,first_built,1965,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_71000,Wikipedia,1965–1966,
+RS-085-002,last_built,1966,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_71000,Wikipedia,1965–1966,
+RS-085-002,number_built,30 (whole class),,,https://www.cfd.group/documents/s.n.c.f.-bb-71000-locomotives.,maker,the company FIVES LILLE to build a series of 30 machines of the same design.,
+RS-085-002,wheel_arrangement,B′B′,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_71000,Wikipedia,30 centre-cab B′B′ diesel shunting locomotives,
+RS-085-002,track_gauge,"1,435 mm (4 ft 8+1⁄2 in)",,,https://en.wikipedia.org/wiki/SNCF_Class_BB_71000,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-085-002,length,11.900 m (total),m,,https://www.cfd.group/documents/s.n.c.f.-bb-71000-locomotives.,maker,"Total length: 11,900 m.",
+RS-085-002,length,11850 (unit not printed),,,https://www.cfd.group/machines/bb-71000-locomotives,maker,11850,
+RS-085-002,weight,"52.50 t (curb weight, engine only)",t,,https://www.cfd.group/documents/s.n.c.f.-bb-71000-locomotives.,maker,"Curb weight : 52,50 T.",
+RS-085-002,weight,55 tons (total weight),tons,,https://www.cfd.group/machines/bb-71000-locomotives,maker,55 tons,
+RS-085-002,power,"640 hp (470 kW), rated",hp,,https://www.cfd.group/documents/s.n.c.f.-bb-71000-locomotives.,maker,Its rated power is 640 HP (470 kw).,
+RS-085-002,power,615 kW (825 hp),kW,,https://en.wikipedia.org/wiki/SNCF_Class_BB_71000,Wikipedia,615 kW (825 hp),
+RS-085-002,pulling_force,"16,700 kg at the hook on starting",kg,,https://www.cfd.group/documents/s.n.c.f.-bb-71000-locomotives.,maker,"Maximum hook effort on starting: 16,700 kg.",
+RS-085-002,pulling_force,16.3 tons at the hook on starting,tons,,https://www.cfd.group/machines/bb-71000-locomotives,maker,16.3 tons,
+RS-085-002,top_speed,80 km/h (maximum speed),km/h,,https://www.cfd.group/machines/bb-71000-locomotives,maker,80 km/h,
+RS-085-002,fuel_or_current,diesel (Poyaud A12150 S engine),,,https://www.cfd.group/machines/bb-71000-locomotives,maker,Diesel Poyaud A12150 S,
+RS-085-002,what_it_pulled,secondary-line freight and marshalling-yard shunting,,,https://www.cfd.group/documents/s.n.c.f.-bb-71000-locomotives.,maker,for the operation of its secondary lines and for shunting in its marshalling yards.,
+RS-085-002,what_it_pulled,test loads: 170 tonnes of freight or 400 tonnes of passenger stock at 80 km/h,,,https://www.cfd.group/documents/s.n.c.f.-bb-71000-locomotives.,maker,170 tonnes of freight or 400 tonnes of passenger equipment at 80 km/h.,
+RS-085-002,known_faults,poor reliability,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_71000,Wikipedia,their lack of reliability led to 21 of them being resold to various companies.,
+RS-085-002,retired,1998-1999,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_71000,Wikipedia,The class was withdrawn from traffic between 1998 and 1999.,
+RS-085-002,survivors_today,one kept by the Trains et Traction association at Saujon (register read 2026-12-26),,,https://pop.culture.gouv.fr/notice/palissy/PM17002692,other site,Appartenant à l'association Trains et Traction.,Belonging to the Trains et Traction association.
+RS-085-003,name,"CFD 400 hp, 34-ton twin-engine tractor",,,https://www.cfd.group/documents/diesel-locomotives-for-branch-line-operation,maker,"400hp, 34-ton diesel tractors",
+RS-085-003,kind,diesel,,,https://www.cfd.group/documents/diesel-locomotives-for-branch-line-operation,maker,"400 hp, 34-tonne diesel locomotive for normal track use",
+RS-085-003,country,France,,,https://www.cfd.group/documents/diesel-locomotives-for-branch-line-operation,maker,Excerpt from the Revue Générale des Chemins de fer N° of September 1950,
+RS-085-003,railroad,Chemins de fer Départementaux (CFD),,,https://www.cfd.group/documents/diesel-locomotives-for-branch-line-operation,maker,"the Chemins de Fer Départementeaux has, in order to make 400hp, 34-ton diesel tractors, been led to make them twin-engine",
+RS-085-003,maker,Chemins de fer Départementaux (CFD),,,https://www.cfd.group/documents/diesel-locomotives-for-branch-line-operation,maker,"the Chemins de Fer Départementeaux has, in order to make 400hp, 34-ton diesel tractors, been led to make them twin-engine",
+RS-085-003,track_gauge,"standard (""normal track"")",,,https://www.cfd.group/documents/diesel-locomotives-for-branch-line-operation,maker,"400 hp, 34-tonne diesel locomotive for normal track use",
+RS-085-003,length,"10 m, excluding buffers",m,,https://www.cfd.group/documents/description-of-the-tractor-400-ch-34-t.,maker,Length excluding buffer 10 m,
+RS-085-003,weight,34 t without ballast (engine only),t,,https://www.cfd.group/documents/description-of-the-tractor-400-ch-34-t.,maker,Weight without ballast 34 t,
+RS-085-003,power,400 hp (two engines of 200 hp),hp,,https://www.cfd.group/documents/diesel-locomotives-for-branch-line-operation,maker,the 200hp Willème 8-cylinder Diesel engine,
+RS-085-003,fuel_or_current,diesel (two Willème F 8 M 517 R engines),,,https://www.cfd.group/documents/description-of-the-tractor-400-ch-34-t.,maker,The Willème-Diesel engine type F 8 M 517 R is a 4-stroke pre-combustion chamber engine.,
+RS-085-004,name,CFD BB 400,,,https://www.cfd.group/documents/series-tractors-type-bb-400,maker,Series tractors; type BB 400,
+RS-085-004,kind,diesel,,,https://www.cfd.group/documents/series-tractors-type-bb-400,maker,"two 207-horsepower Poyaud engines, each housed under a hood at each end of the chassis",
+RS-085-004,country,France,,,https://www.cfd.group/documents/series-tractors-type-bb-400,maker,sold in 1962 to the Société Générale des Chemins de Fer Economiques,
+RS-085-004,railroad,Société Générale des Chemins de fer Economiques; CFD Vivarais network,,,https://www.cfd.group/documents/series-tractors-type-bb-400,maker,the first two tractors were sold in 1962 to the Société Générale des Chemins de Fer Economiques (S.E.),
+RS-085-004,maker,CFD,,,https://www.cfd.group/documents/series-tractors-type-bb-400,maker,"a device, developed and patented by the C.F.D., called the Asynchro transmission.",
+RS-085-004,first_built,by 1962 (first two sold that year),,1962,https://www.cfd.group/documents/series-tractors-type-bb-400,maker,the first two tractors were sold in 1962 to the Société Générale des Chemins de Fer Economiques (S.E.),
+RS-085-004,wheel_arrangement,two bogies of two rod-coupled axles,,,https://www.cfd.group/documents/series-tractors-type-bb-400,maker,each controlling a bogie with two axles connected by a connecting rod.,
+RS-085-004,track_gauge,chassis designed for narrow or standard gauge,,,https://www.cfd.group/documents/series-tractors-type-bb-400,maker,The chassis and buffer ties were designed for both narrow and normal track operation.,
+RS-085-004,power,two 207 hp engines,hp,,https://www.cfd.group/documents/series-tractors-type-bb-400,maker,two 207-horsepower Poyaud engines,
+RS-085-004,fuel_or_current,diesel (two Poyaud engines),,,https://www.cfd.group/documents/series-tractors-type-bb-400,maker,two 207-horsepower Poyaud engines,
+RS-085-004,what_it_pulled,goods and market trains; heavy timber trains between Lamastre and Tournon,,,https://www.cfd.group/documents/series-tractors-type-bb-400,maker,particularly suitable for towing heavy timber trains between Lamastre and Tournon.,
+RS-085-004,known_faults,too slow for other work,,,https://www.cfd.group/documents/series-tractors-type-bb-400,maker,its too slow speed made it confine itself to the service of goods and market trains,
+RS-085-005,name,"CFD standard tractor, Indre-et-Loire type (Nos. 11 to 16)",,,https://www.cfd.group/documents/standard-tractors-type-indre-et-loire-series-11-to-16-,maker,Standard tractors; type Indre-et-Loire (Series 11 to 16),
+RS-085-005,kind,diesel,,,https://www.cfd.group/documents/standard-tractors-type-indre-et-loire-series-11-to-16-,maker,Conversion to diesel traction,
+RS-085-005,country,France,,,https://www.cfd.group/documents/standard-tractors-type-indre-et-loire-series-11-to-16-,maker,to equip the North and South networks.,
+RS-085-005,railroad,"CFD (Chemins de fer Départementaux), Indre-et-Loire networks",,,https://www.cfd.group/documents/standard-tractors-type-indre-et-loire-series-11-to-16-,maker,to equip the North and South networks.,
+RS-085-005,maker,CFD depot workshops,,,https://www.cfd.group/documents/standard-tractors-type-indre-et-loire-series-11-to-16-,maker,built by the depots-workshops directly concerned.,
+RS-085-005,first_built,No. 11: 1940-1941,,1941,https://www.cfd.group/documents/standard-tractors-type-indre-et-loire-series-11-to-16-,maker,This tractor was started on 2 January 1940 and finished on 30 January 1941.,
+RS-085-005,number_built,5 of 6 planned (the sixth was not started),,,https://www.cfd.group/documents/standard-tractors-type-indre-et-loire-series-11-to-16-,maker,The sixth model was never undertaken.,
+RS-085-005,power,150 hp (Berliet MDK 2 C engine),hp,,https://www.cfd.group/documents/standard-tractors-type-indre-et-loire-series-11-to-16-,maker,the Berliet MDK 2 C 6-cylinder 150 HP engines were used.,
+RS-085-005,what_it_pulled,"No. 12 on test: 9 wagons, 100 t, at 35 km/h",,,https://www.cfd.group/documents/standard-tractors-type-indre-et-loire-series-11-to-16-,maker,towed a convoy of 9 wagons representing a load of 100 t at a speed of 35 km/h,
+RS-085-005,known_faults,engine failures on No. 11,,,https://www.cfd.group/documents/standard-tractors-type-indre-et-loire-series-11-to-16-,maker,had suffered several damages and had to be replaced three times.,
+RS-085-005,known_faults,No. 12's engine too weak,,,https://www.cfd.group/documents/standard-tractors-type-indre-et-loire-series-11-to-16-,maker,weak engine suffered numerous damages,
+RS-085-005,retired,sold off in the 1950s; No. 11 went on 20 February 1952,,1952,https://www.cfd.group/documents/standard-tractors-type-indre-et-loire-series-11-to-16-,maker,"It was sold on February 20, 1952 to the Chemin de Fer du Blanc in Argent.",
+RS-085-005,survivors_today,"No. 12, according to the maker's page (page copy of 2026-10-17)",,,https://www.cfd.group/documents/standard-tractors-type-indre-et-loire-series-11-to-16-,maker,where it still stands today.,
+RS-085-006,name,"CFD prototype tractor No. 204, Saône-et-Loire",,,https://www.cfd.group/documents/the-prototype-tractor-no.-204-from-saone-et-loire,maker,The prototype tractor No. 204 from Saône-et-Loire,
+RS-085-006,kind,diesel,,,https://www.cfd.group/documents/the-prototype-tractor-no.-204-from-saone-et-loire,maker,Of the DV 85 Diesel type with 6 cylinders of 150 HP,
+RS-085-006,country,France,,,https://www.cfd.group/documents/the-prototype-tractor-no.-204-from-saone-et-loire,maker,the particular case of the Saône-et-Loire network,
+RS-085-006,railroad,"CFD (Chemins de fer Départementaux), Saône-et-Loire network",,,https://www.cfd.group/documents/the-prototype-tractor-no.-204-from-saone-et-loire,maker,the particular case of the Saône-et-Loire network,
+RS-085-006,maker,"CFD workshops, Toulon-sur-Arroux",,,https://www.cfd.group/documents/the-prototype-tractor-no.-204-from-saone-et-loire,maker,"Tractor n° 204, when it left the workshops of Toulon-sur-Arroux",
+RS-085-006,designer,"Mr. Strobino, head of the Toulon-sur-Arroux depot (asked for the project)",,,https://www.cfd.group/documents/the-prototype-tractor-no.-204-from-saone-et-loire,maker,"Mr. Strobino, Head of the Toulon-sur-Arroux depot was therefore asked to present a project",
+RS-085-006,first_built,1936 (conversion); in regular service 1940,,1936,https://www.cfd.group/documents/the-prototype-tractor-no.-204-from-saone-et-loire,maker,These operations were carried out in 1936.,
+RS-085-006,power,"150 hp (first engine, C.L.M. DV 85)",hp,,https://www.cfd.group/documents/the-prototype-tractor-no.-204-from-saone-et-loire,maker,Of the DV 85 Diesel type with 6 cylinders of 150 HP,
+RS-085-006,fuel_or_current,"diesel (C.L.M. DV 85, later Willème engines)",,,https://www.cfd.group/documents/the-prototype-tractor-no.-204-from-saone-et-loire,maker,Of the DV 85 Diesel type with 6 cylinders of 150 HP,
+RS-085-006,what_it_pulled,freight from the Gueugnon ironworks,,,https://www.cfd.group/documents/the-prototype-tractor-no.-204-from-saone-et-loire,maker,it provided freight train traffic from the Forges de Gueugnon.,
+RS-085-006,what_it_pulled,test: 105 t at 38 km/h,,,https://www.cfd.group/documents/the-prototype-tractor-no.-204-from-saone-et-loire,maker,was made at a speed of 38 km/h with a load of 105 t,
+RS-085-006,known_faults,first engine too weak,,,https://www.cfd.group/documents/the-prototype-tractor-no.-204-from-saone-et-loire,maker,the engine was considered too weak and had to be replaced by a 6-cylinder Willème 316 with 150 HP.,
+RS-085-006,retired,sold 13 December 1954 to a factory in Tunisia,,1954,https://www.cfd.group/documents/the-prototype-tractor-no.-204-from-saone-et-loire,maker,it was sold to the Stephos factory in La Goulette (Tunisia) on 13 December 1954.,
+RS-085-007,name,"CFD prototype tractor No. 4, Indre-et-Loire",,,https://www.cfd.group/documents/prototype-tractor-n-4-from-indre-et-loire,maker,Prototype tractor No. 4 from Indre-et-Loire,
+RS-085-007,kind,diesel,,,https://www.cfd.group/documents/prototype-tractor-n-4-from-indre-et-loire,maker,convert little by little its networks to diesel traction for the service of goods,
+RS-085-007,country,France,,,https://www.cfd.group/documents/prototype-tractor-n-4-from-indre-et-loire,maker,Prototype tractor No. 4 from Indre-et-Loire,
+RS-085-007,railroad,"CFD (Chemins de fer Départementaux), Indre-et-Loire network",,,https://www.cfd.group/documents/prototype-tractor-n-4-from-indre-et-loire,maker,convert little by little its networks to diesel traction for the service of goods,
+RS-085-007,maker,"CFD workshops, Neuillé-Pont-Pierre",,,https://www.cfd.group/documents/prototype-tractor-n-4-from-indre-et-loire,maker,"left the Neuillé-Pont-Pierre workshops on January 2, 1940.",
+RS-085-007,first_built,1940 (left the workshops 2 January),,1940,https://www.cfd.group/documents/prototype-tractor-n-4-from-indre-et-loire,maker,"left the Neuillé-Pont-Pierre workshops on January 2, 1940.",
+RS-085-007,power,150 hp (replacement Willème engine),hp,,https://www.cfd.group/documents/prototype-tractor-n-4-from-indre-et-loire,maker,an 8-cylinder Willème 316 with 150 HP,
+RS-085-007,power,80 hp (Panhard engine fitted 1949),hp,1949,https://www.cfd.group/documents/prototype-tractor-n-4-from-indre-et-loire,maker,a Pan-hard 4 HL 80 HP engine.,
+RS-085-007,what_it_pulled,freight trains,,,https://www.cfd.group/documents/prototype-tractor-n-4-from-indre-et-loire,maker,pull freight convoys,
+RS-085-007,what_it_pulled,50-tonne train at 30 km/h on a 15 per mille climb,,,https://www.cfd.group/documents/prototype-tractor-n-4-from-indre-et-loire,maker,it towed a 50-tonne oar at a speed of 30 km/h on a 15°/°° ramp.,
+RS-085-007,known_faults,frequent transmission breakdowns (chain drive),,,https://www.cfd.group/documents/prototype-tractor-n-4-from-indre-et-loire,maker,Very often stopped for transmission breakdowns,
+RS-085-007,retired,sold 24 November 1952 to the Mines de Carmaux,,1952,https://www.cfd.group/documents/prototype-tractor-n-4-from-indre-et-loire,maker,"sold it to the Mines de Carmaux on November 24, 1952.",
+RS-085-008,name,"Brissonneau et Lotz diesel-electric tractor, Tramways des Deux-Sèvres",,,https://pop.culture.gouv.fr/notice/palissy/PM95000941,other site,locotracteur diesel-électrique Brissonneau et Lotz,Brissonneau et Lotz diesel-electric tractor
+RS-085-008,kind,diesel,,,https://pop.culture.gouv.fr/notice/palissy/PM95000941,other site,Equipé d'un moteur diesel MAN W8 à 8 cylindres,Fitted with an 8-cylinder MAN W8 diesel engine
+RS-085-008,country,France,,,https://pop.culture.gouv.fr/notice/palissy/PM95000941,other site,Il a été construit par l'entreprise Brissonneau et Lotz à Nantes,It was built by the Brissonneau et Lotz company in Nantes
+RS-085-008,railroad,Tramways des Deux-Sèvres,,,https://pop.culture.gouv.fr/notice/palissy/PM95000941,other site,Ce véhicule provient du réseau des anciens Tramways des Deux-Sèvres.,This vehicle comes from the former Deux-Sèvres Tramways network.
+RS-085-008,maker,"Brissonneau et Lotz, Nantes",,,https://pop.culture.gouv.fr/notice/palissy/PM95000941,other site,Il a été construit par l'entreprise Brissonneau et Lotz à Nantes,It was built by the Brissonneau et Lotz company in Nantes
+RS-085-008,first_built,1937,,1937,https://pop.culture.gouv.fr/notice/palissy/PM95000941,other site,"C'est en 1937 qu'apparaît le locotracteur diesel-électrique, commandé pour remplacer la traction à vapeur.","The diesel-electric tractor appeared in 1937, ordered to replace steam traction."
+RS-085-008,length,645 (unit not printed),,,https://pop.culture.gouv.fr/notice/palissy/PM95000941,other site,l = 645 ; la = 220 ; h = 344,length = 645; width = 220; height = 344
+RS-085-008,power,"240 CH (French horsepower), diesel engine",CH,,https://pop.culture.gouv.fr/notice/palissy/PM95000941,other site,à démarrage pneumatique d'une puissance de 240 CH,"air-started, with a power of 240 CH"
+RS-085-008,fuel_or_current,diesel-electric (MAN W8 8-cylinder engine),,,https://pop.culture.gouv.fr/notice/palissy/PM95000941,other site,Equipé d'un moteur diesel MAN W8 à 8 cylindres,Fitted with an 8-cylinder MAN W8 diesel engine
+RS-085-008,survivors_today,"one, at Valmondois station, Butry-sur-Oise (register read 2026-12-26)",,,https://pop.culture.gouv.fr/notice/palissy/PM95000941,other site,Île-de-France ; Val-d'Oise (95) ; Butry-sur-Oise ; gare de Valmondois,Île-de-France; Val-d'Oise (95); Butry-sur-Oise; Valmondois station
+RS-085-009,name,Decauville 10 CV industrial tractor (type of No. 643),,,https://pop.culture.gouv.fr/notice/palissy/PM92000272,other site,locomotive : locotracteur Decauville n° 643,locomotive: Decauville tractor No. 643
+RS-085-009,kind,diesel,,,https://pop.culture.gouv.fr/notice/palissy/PM92000272,other site,"Le moteur d'origine est un Diesel monocylindre à 2 temps CLM, type CR1.","The original engine is a single-cylinder two-stroke CLM diesel, type CR1."
+RS-085-009,country,France,,,https://pop.culture.gouv.fr/notice/palissy/PM92000272,other site,Villeneuve-la-Garenne ; gare de chemin de fer touristique des Chanteraines,Villeneuve-la-Garenne; Chanteraines tourist railway station
+RS-085-009,railroad,industrial users (No. 643 came from a brickworks),,,https://pop.culture.gouv.fr/notice/palissy/PM92000272,other site,Monsieur Henri Gaumont l'acquiert auprès d'une briqueterie,Mr Henri Gaumont acquired it from a brickworks
+RS-085-009,maker,Decauville (engine by Compagnie Lilloise de Moteurs),,,https://pop.culture.gouv.fr/notice/palissy/PM92000272,other site,Decauville (constructeur),Decauville (builder)
+RS-085-009,first_built,1926 (series),,,https://pop.culture.gouv.fr/notice/palissy/PM92000272,other site,produits de 1926 à 1939,produced from 1926 to 1939
+RS-085-009,last_built,1939 (series),,,https://pop.culture.gouv.fr/notice/palissy/PM92000272,other site,produits de 1926 à 1939,produced from 1926 to 1939
+RS-085-009,number_built,89 (the series),,,https://pop.culture.gouv.fr/notice/palissy/PM92000272,other site,une série de 89 petits locotracteurs industriels à voie de 60 cm,a series of 89 small industrial tractors for 60 cm gauge
+RS-085-009,wheel_arrangement,two axles,,,https://pop.culture.gouv.fr/notice/palissy/PM92000272,other site,Le tracteur à 2 essieux a une puissance de 10 CV,The two-axle tractor has a power of 10 CV
+RS-085-009,track_gauge,60 cm,cm,,https://pop.culture.gouv.fr/notice/palissy/PM92000272,other site,petits locotracteurs industriels à voie de 60 cm,small industrial tractors for 60 cm gauge
+RS-085-009,length,2.83 m,m,,https://pop.culture.gouv.fr/notice/palissy/PM92000272,other site,"h = 2,26 m, l = 2,83 m, la = 1,20 m, empattement = 0,67 m.","height 2.26 m, length 2.83 m, width 1.20 m, wheelbase 0.67 m"
+RS-085-009,weight,about 2 tonnes (engine only),tonnes,,https://pop.culture.gouv.fr/notice/palissy/PM92000272,other site,une puissance de 10 CV pour une masse d'environ 2 tonnes,a power of 10 CV for a mass of about 2 tonnes
+RS-085-009,power,10 CV (French horsepower),CV,,https://pop.culture.gouv.fr/notice/palissy/PM92000272,other site,une puissance de 10 CV,a power of 10 CV
+RS-085-009,fuel_or_current,"diesel (CLM type CR1, one-cylinder two-stroke)",,,https://pop.culture.gouv.fr/notice/palissy/PM92000272,other site,"Le moteur d'origine est un Diesel monocylindre à 2 temps CLM, type CR1.","The original engine is a single-cylinder two-stroke CLM diesel, type CR1."
+RS-085-009,survivors_today,No. 643 at the Chanteraines railway plus three others known to the register (page copy of 2026-10-23),,,https://pop.culture.gouv.fr/notice/palissy/PM92000272,other site,ne subsistent à notre connaissance que trois autres exemplaires identifiés,to our knowledge only three other identified examples survive
+RS-085-010,name,SNCF CC 72000,,,https://en.wikipedia.org/wiki/SNCF_Class_CC_72000,Wikipedia,The SNCF Class CC 72000 was a class of C′C′ diesel-electric locomotives,
+RS-085-010,kind,diesel,,,https://en.wikipedia.org/wiki/SNCF_Class_CC_72000,Wikipedia,The SNCF Class CC 72000 was a class of C′C′ diesel-electric locomotives,
+RS-085-010,country,France,,,https://en.wikipedia.org/wiki/SNCF_Class_CC_72000,Wikipedia,the most powerful class of diesel locomotives to be built in France.,
+RS-085-010,railroad,SNCF,,,https://en.wikipedia.org/wiki/SNCF_Class_CC_72000,Wikipedia,The SNCF Class CC 72000 was a class of C′C′ diesel-electric locomotives,
+RS-085-010,maker,"Alsthom, Belfort",,,https://en.wikipedia.org/wiki/SNCF_Class_CC_72000,Wikipedia,"The type was manufactured at Alsthom's works in Belfort, eastern France, between 1967 and 1974.",
+RS-085-010,first_built,1967,,,https://en.wikipedia.org/wiki/SNCF_Class_CC_72000,Wikipedia,Ninety-two locomotives were produced between 1967 and 1974,
+RS-085-010,last_built,1974,,,https://en.wikipedia.org/wiki/SNCF_Class_CC_72000,Wikipedia,Ninety-two locomotives were produced between 1967 and 1974,
+RS-085-010,number_built,92 (SNCF class),,,https://en.wikipedia.org/wiki/SNCF_Class_CC_72000,Wikipedia,"Ninety-two locomotives were produced between 1967 and 1974, numbered CC 72001 to CC 72092.",
+RS-085-010,wheel_arrangement,C′C′,,,https://en.wikipedia.org/wiki/SNCF_Class_CC_72000,Wikipedia,The SNCF Class CC 72000 was a class of C′C′ diesel-electric locomotives,
+RS-085-010,track_gauge,"1,435 mm (4 ft 8+1⁄2 in)",,,https://en.wikipedia.org/wiki/SNCF_Class_CC_72000,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-085-010,length,20.19 m,m,,https://en.wikipedia.org/wiki/SNCF_Class_CC_72000,Wikipedia,20.19 m (66 ft 2+7⁄8 in),
+RS-085-010,weight,114 t (engine only),t,,https://en.wikipedia.org/wiki/SNCF_Class_CC_72000,Wikipedia,114 t (112 long tons; 126 short tons),
+RS-085-010,power,"2,650 kW; 2,250 kW continuous",kW,,https://en.wikipedia.org/wiki/SNCF_Class_CC_72000,Wikipedia,"2,650 kW (3,550 hp) 2,250 kW (continuous)",
+RS-085-010,top_speed,"maximum: 140 km/h (72001-16, 18-20); 160 km/h (72017, 72021-92)",km/h,,https://en.wikipedia.org/wiki/SNCF_Class_CC_72000,Wikipedia,"140 km/h (87 mph) (CC 72001-16, 18-20) 160 km/h (CC 72017, 72021-92)",
+RS-085-010,fuel_or_current,diesel-electric (SACM AGO V16 ESHR engine),,,https://en.wikipedia.org/wiki/SNCF_Class_CC_72000,Wikipedia,SACM AGO V16 ESHR,
+RS-085-010,capacity,"5,500 L fuel",L,,https://en.wikipedia.org/wiki/SNCF_Class_CC_72000,Wikipedia,"5,500 L (1,200 imp gal; 1,500 US gal)",
+RS-085-010,what_it_pulled,heavy express trains on non-electrified main lines,,,https://en.wikipedia.org/wiki/SNCF_Class_CC_72000,Wikipedia,for heavy express trains on its non-electrified major lines,
+RS-085-010,known_faults,original engines noisy and smoky,,,https://en.wikipedia.org/wiki/SNCF_Class_CC_72000,Wikipedia,The original power units had been considered to be noisy and smoky,
+RS-085-010,retired,last regular workings August 2019,,2019,https://en.wikipedia.org/wiki/SNCF_Class_CC_72000,Wikipedia,"During August 2019, the CC72000 performed its last regular workings.",
+RS-085-010,why_replaced,electrification cut the need for diesel expresses,,,https://en.wikipedia.org/wiki/SNCF_Class_CC_72000,Wikipedia,resulted in a gradual but permanent decline in the need for diesel-hauled express passenger services,
+RS-085-010,survivors_today,"CC 72029 at the Cité du Train, Mulhouse, among those preserved (page copy of 2026-12-21)",,,https://en.wikipedia.org/wiki/SNCF_Class_CC_72000,Wikipedia,"CC 72029 is preserved at Cité du Train, Mulhouse.",
+RS-085-011,name,SNCF A1AA1A 68000,,,https://en.wikipedia.org/wiki/SNCF_Class_A1AA1A_68000,Wikipedia,The SNCF Class A1AA1A 68000 is a class of diesel-electric locomotives of the SNCF.,
+RS-085-011,kind,diesel,,,https://en.wikipedia.org/wiki/SNCF_Class_A1AA1A_68000,Wikipedia,The SNCF Class A1AA1A 68000 is a class of diesel-electric locomotives of the SNCF.,
+RS-085-011,country,France,,,https://en.wikipedia.org/wiki/SNCF_Class_A1AA1A_68000,Wikipedia,diesel-electric locomotives of the SNCF.,
+RS-085-011,railroad,SNCF,,,https://en.wikipedia.org/wiki/SNCF_Class_A1AA1A_68000,Wikipedia,diesel-electric locomotives of the SNCF.,
+RS-085-011,first_built,1963,,,https://en.wikipedia.org/wiki/SNCF_Class_A1AA1A_68000,Wikipedia,1963–1968,
+RS-085-011,last_built,1968,,,https://en.wikipedia.org/wiki/SNCF_Class_A1AA1A_68000,Wikipedia,1963–1968,
+RS-085-011,number_built,80 (original class),,,https://en.wikipedia.org/wiki/SNCF_Class_A1AA1A_68000,Wikipedia,Originally a class of 80 locomotives,
+RS-085-011,wheel_arrangement,A1A-A1A,,,https://en.wikipedia.org/wiki/SNCF_Class_A1AA1A_68000,Wikipedia,A1A-A1A,
+RS-085-011,track_gauge,"1,435 mm (4 ft 8+1⁄2 in)",,,https://en.wikipedia.org/wiki/SNCF_Class_A1AA1A_68000,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-085-011,length,"18,010 mm",mm,,https://en.wikipedia.org/wiki/SNCF_Class_A1AA1A_68000,Wikipedia,"18,010 mm (59 ft 1.1 in)",
+RS-085-011,weight,105 t (engine only),t,,https://en.wikipedia.org/wiki/SNCF_Class_A1AA1A_68000,Wikipedia,105 t (103 long tons; 116 short tons),
+RS-085-011,top_speed,130 km/h (maximum speed),km/h,,https://en.wikipedia.org/wiki/SNCF_Class_A1AA1A_68000,Wikipedia,130 km/h (81 mph),
+RS-085-011,fuel_or_current,diesel-electric (Sulzer 12LVA 24 engine),,,https://en.wikipedia.org/wiki/SNCF_Class_A1AA1A_68000,Wikipedia,Sulzer 12LVA 24,
+RS-085-011,what_it_pulled,passenger and freight trains,,,https://en.wikipedia.org/wiki/SNCF_Class_A1AA1A_68000,Wikipedia,for both passenger and freight service.,
+RS-085-011,retired,last one withdrawn 2005,,2005,https://en.wikipedia.org/wiki/SNCF_Class_A1AA1A_68000,Wikipedia,The last was withdrawn from traffic in 2005,
+RS-085-011,survivors_today,68081 at the Cité du Train (page copy of 2026-12-21),,,https://en.wikipedia.org/wiki/SNCF_Class_A1AA1A_68000,Wikipedia,68081 which has been preserved at the Cité du Train,
+RS-085-012,name,SNCF BB 67400,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_67400,Wikipedia,The SNCF Class BB 67400 diesel locomotives were built by Brissonneau and Lotz between 1969–1975.,
+RS-085-012,kind,diesel,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_67400,Wikipedia,The SNCF Class BB 67400 diesel locomotives were built by Brissonneau and Lotz between 1969–1975.,
+RS-085-012,country,France,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_67400,Wikipedia,The SNCF Class BB 67400 diesel locomotives,
+RS-085-012,railroad,SNCF,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_67400,Wikipedia,The SNCF Class BB 67400 diesel locomotives,
+RS-085-012,maker,Brissonneau et Lotz,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_67400,Wikipedia,The SNCF Class BB 67400 diesel locomotives were built by Brissonneau and Lotz between 1969–1975.,
+RS-085-012,first_built,1969,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_67400,Wikipedia,built by Brissonneau and Lotz between 1969–1975.,
+RS-085-012,last_built,1975,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_67400,Wikipedia,built by Brissonneau and Lotz between 1969–1975.,
+RS-085-012,number_built,232 (whole class),,,https://en.wikipedia.org/wiki/SNCF_Class_BB_67400,Wikipedia,232,
+RS-085-012,wheel_arrangement,B′B′,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_67400,Wikipedia,B′B′,
+RS-085-012,track_gauge,"1,435 mm (4 ft 8+1⁄2 in)",,,https://en.wikipedia.org/wiki/SNCF_Class_BB_67400,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-085-012,length,17.090 m,m,,https://en.wikipedia.org/wiki/SNCF_Class_BB_67400,Wikipedia,17.090 m (56 ft 7⁄8 in),
+RS-085-012,weight,83 t (engine only),t,,https://en.wikipedia.org/wiki/SNCF_Class_BB_67400,Wikipedia,83 t (82 long tons; 91 short tons),
+RS-085-012,power,"1,765 kW",kW,,https://en.wikipedia.org/wiki/SNCF_Class_BB_67400,Wikipedia,"1,765 kW (2,367 hp)",
+RS-085-012,top_speed,140 km/h (maximum speed),km/h,,https://en.wikipedia.org/wiki/SNCF_Class_BB_67400,Wikipedia,140 km/h (87 mph),
+RS-085-012,fuel_or_current,diesel (SEMT Pielstick 16 PA 4 engine),,,https://en.wikipedia.org/wiki/SNCF_Class_BB_67400,Wikipedia,SEMT Pielstick 16 PA 4,
+RS-085-012,what_it_pulled,freight and passenger trains,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_67400,Wikipedia,on both freight and passenger trains.,
+RS-085-013,name,SNCF CC 65000,,,https://en.wikipedia.org/wiki/SNCF_Class_CC_65000,Wikipedia,"The SNCF Class CC 65000 diesel locomotives were built by Alsthom, CAFL and SACM",
+RS-085-013,kind,diesel,,,https://en.wikipedia.org/wiki/SNCF_Class_CC_65000,Wikipedia,"The SNCF Class CC 65000 diesel locomotives were built by Alsthom, CAFL and SACM",
+RS-085-013,country,France,,,https://en.wikipedia.org/wiki/SNCF_Class_CC_65000,Wikipedia,"triangle Nantes-Tours, Tours-Bordeaux and Bordeaux-La Rochelle-Nantes",
+RS-085-013,railroad,SNCF,,,https://en.wikipedia.org/wiki/SNCF_Class_CC_65000,Wikipedia,The SNCF Class CC 65000 diesel locomotives,
+RS-085-013,maker,"Alsthom, CAFL and SACM",,,https://en.wikipedia.org/wiki/SNCF_Class_CC_65000,Wikipedia,"The SNCF Class CC 65000 diesel locomotives were built by Alsthom, CAFL and SACM",
+RS-085-013,first_built,1957 (delivered),,,https://en.wikipedia.org/wiki/SNCF_Class_CC_65000,Wikipedia,1957–58,
+RS-085-013,last_built,1958 (delivered),,,https://en.wikipedia.org/wiki/SNCF_Class_CC_65000,Wikipedia,1957–58,
+RS-085-013,number_built,20 (whole class),,,https://en.wikipedia.org/wiki/SNCF_Class_CC_65000,Wikipedia,20,
+RS-085-013,wheel_arrangement,Co′Co′,,,https://en.wikipedia.org/wiki/SNCF_Class_CC_65000,Wikipedia,Co′Co′,
+RS-085-013,track_gauge,"1,435 mm (4 ft 8+1⁄2 in)",,,https://en.wikipedia.org/wiki/SNCF_Class_CC_65000,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-085-013,length,"19,814 mm",mm,,https://en.wikipedia.org/wiki/SNCF_Class_CC_65000,Wikipedia,"19,814 mm (65 ft 1⁄8 in)",
+RS-085-013,weight,112 tonnes (engine only),tonnes,,https://en.wikipedia.org/wiki/SNCF_Class_CC_65000,Wikipedia,112 tonnes (110 long tons; 123 short tons),
+RS-085-013,power,"970 kW (1,320 CV) continuous",kW,,https://en.wikipedia.org/wiki/SNCF_Class_CC_65000,Wikipedia,"970 kW (1,320 CV; 1,300 hp)",
+RS-085-013,top_speed,maximum: 80 or 130 km/h (two settings listed),km/h,,https://en.wikipedia.org/wiki/SNCF_Class_CC_65000,Wikipedia,80 or 130 km/h (50 or 81 mph),
+RS-085-013,fuel_or_current,diesel (two SACM MGO VSHR engines),,,https://en.wikipedia.org/wiki/SNCF_Class_CC_65000,Wikipedia,"SACM MGO VSHR, 2 off",
+RS-085-013,retired,1981-1988,,,https://en.wikipedia.org/wiki/SNCF_Class_CC_65000,Wikipedia,The series was withdrawn from service between 1981 and 1988 but two examples were preserved,
+RS-085-013,survivors_today,"two: CC 65001 at the Cité du Train, CC 65005 with the Train des Mouettes (page copy of 2026-12-21)",,,https://en.wikipedia.org/wiki/SNCF_Class_CC_65000,Wikipedia,CC 65001 at the Cité du Train in Mulhouse and CC 65005 by the Train des Mouettes,
+RS-085-014,name,SNCF BB 63000,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_63000,Wikipedia,The BB 63000 is a diesel-powered centre cab freight shunting locomotive used by French rail operator SNCF.,
+RS-085-014,kind,diesel,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_63000,Wikipedia,The BB 63000 is a diesel-powered centre cab freight shunting locomotive used by French rail operator SNCF.,
+RS-085-014,country,France,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_63000,Wikipedia,used by French rail operator SNCF.,
+RS-085-014,railroad,SNCF,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_63000,Wikipedia,used by French rail operator SNCF.,
+RS-085-014,maker,Brissonneau et Lotz,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_63000,Wikipedia,Brissonneau et Lotz,
+RS-085-014,first_built,1953,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_63000,Wikipedia,1953–1964,
+RS-085-014,last_built,1964,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_63000,Wikipedia,1953–1964,
+RS-085-014,wheel_arrangement,Bo′Bo′,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_63000,Wikipedia,Bo′Bo′,
+RS-085-014,track_gauge,"1,435 mm (4 ft 8+1⁄2 in)",,,https://en.wikipedia.org/wiki/SNCF_Class_BB_63000,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-085-014,length,14.68 m,m,,https://en.wikipedia.org/wiki/SNCF_Class_BB_63000,Wikipedia,14.68 m (48.2 ft),
+RS-085-014,weight,64-69 t (engine only),t,,https://en.wikipedia.org/wiki/SNCF_Class_BB_63000,Wikipedia,64–69 t (63–68 long tons; 71–76 short tons),
+RS-085-014,power,440-550 kW,kW,,https://en.wikipedia.org/wiki/SNCF_Class_BB_63000,Wikipedia,440–550 kW (590–740 hp),
+RS-085-014,pulling_force,167 kN,kN,,https://en.wikipedia.org/wiki/SNCF_Class_BB_63000,Wikipedia,167 kN,
+RS-085-014,top_speed,80 km/h (maximum speed),km/h,,https://en.wikipedia.org/wiki/SNCF_Class_BB_63000,Wikipedia,80 km/h (50 mph),
+RS-085-014,fuel_or_current,diesel (Sulzer 6LDA22 engine),,,https://en.wikipedia.org/wiki/SNCF_Class_BB_63000,Wikipedia,Sulzer 6LDA22,
+RS-085-014,what_it_pulled,freight shunting,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_63000,Wikipedia,centre cab freight shunting locomotive,
+RS-085-014,survivors_today,two of the class with the Chemin de Fer à vapeur des Trois Vallées (Belgium) (page copy of 2026-12-21),,,https://en.wikipedia.org/wiki/SNCF_Class_BB_63000,Wikipedia,Two examples of the class have been preserved at the Chemin de Fer à vapeur des Trois Vallées,
+RS-085-015,name,SNCF BB 66000,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_66000,Wikipedia,The SNCF Class BB 66000 is a class of 318 centre cab diesel locomotives built for SNCF,
+RS-085-015,kind,diesel,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_66000,Wikipedia,The SNCF Class BB 66000 is a class of 318 centre cab diesel locomotives built for SNCF,
+RS-085-015,country,France,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_66000,Wikipedia,centre cab diesel locomotives built for SNCF,
+RS-085-015,railroad,SNCF,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_66000,Wikipedia,centre cab diesel locomotives built for SNCF,
+RS-085-015,maker,"CAFL, CEM, Alsthom, Fives-Lille and SACM",,,https://en.wikipedia.org/wiki/SNCF_Class_BB_66000,Wikipedia,"built for SNCF by a consortium of CAFL, CEM, Alsthom, Fives-Lille and SACM between 1960 and 1968",
+RS-085-015,first_built,1960,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_66000,Wikipedia,"CAFL, CEM, Alsthom, Fives-Lille and SACM between 1960 and 1968",
+RS-085-015,last_built,1968,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_66000,Wikipedia,"CAFL, CEM, Alsthom, Fives-Lille and SACM between 1960 and 1968",
+RS-085-015,number_built,318 (whole class),,,https://en.wikipedia.org/wiki/SNCF_Class_BB_66000,Wikipedia,a class of 318 centre cab diesel locomotives built for SNCF,
+RS-085-015,wheel_arrangement,Bo-Bo,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_66000,Wikipedia,Bo-Bo,
+RS-085-015,track_gauge,"1,435 mm (4 ft 8+1⁄2 in)",,,https://en.wikipedia.org/wiki/SNCF_Class_BB_66000,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-085-015,length,14.898 m,m,,https://en.wikipedia.org/wiki/SNCF_Class_BB_66000,Wikipedia,14.898 m (48.88 ft),
+RS-085-015,weight,66-67 t (engine only),t,,https://en.wikipedia.org/wiki/SNCF_Class_BB_66000,Wikipedia,66–67 t (65–66 long tons; 73–74 short tons),
+RS-085-015,power,"1,030 kW",kW,,https://en.wikipedia.org/wiki/SNCF_Class_BB_66000,Wikipedia,"1,030 kW (1,380 hp)",
+RS-085-015,pulling_force,167 kN,kN,,https://en.wikipedia.org/wiki/SNCF_Class_BB_66000,Wikipedia,167 kN,
+RS-085-015,top_speed,120 km/h (maximum speed),km/h,,https://en.wikipedia.org/wiki/SNCF_Class_BB_66000,Wikipedia,120 km/h (75 mph),
+RS-085-015,fuel_or_current,diesel (MGO V16BSHR engine),,,https://en.wikipedia.org/wiki/SNCF_Class_BB_66000,Wikipedia,Powered by an MGO V16BSHR diesel engine,
+RS-085-015,what_it_pulled,shunting and trip freights; passenger trains with boiler vans,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_66000,Wikipedia,They were intended for shunting and trip working.,
+RS-085-015,known_faults,could not heat passenger trains,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_66000,Wikipedia,they had no provision for train heating,
+RS-085-015,survivors_today,9 preserved (page copy of 2026-12-21),,,https://en.wikipedia.org/wiki/SNCF_Class_BB_66000,Wikipedia,9 examples have been preserved:,
+RS-085-016,name,PLM 4.DMD (SNCF BB 60031),,,https://en.wikipedia.org/wiki/SNCF_Class_BB_60031,Wikipedia,The SNCF Class BB 60030 diesel locomotives were built by FAMH / Jeumont,
+RS-085-016,kind,diesel,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_60031,Wikipedia,The SNCF Class BB 60030 diesel locomotives were built by FAMH / Jeumont,
+RS-085-016,country,France,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_60031,Wikipedia,for the Chemin de Fer Paris-Lyon-Méditerranée (PLM) in 1938.,
+RS-085-016,railroad,"Chemin de fer Paris-Lyon-Méditerranée (PLM), later SNCF",,,https://en.wikipedia.org/wiki/SNCF_Class_BB_60031,Wikipedia,for the Chemin de Fer Paris-Lyon-Méditerranée (PLM) in 1938.,
+RS-085-016,maker,FAMH (mechanical) and Jeumont (electrical),,,https://en.wikipedia.org/wiki/SNCF_Class_BB_60031,Wikipedia,FAMH (mechanical); Jeumont (electrical);,
+RS-085-016,first_built,1938,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_60031,Wikipedia,for the Chemin de Fer Paris-Lyon-Méditerranée (PLM) in 1938.,
+RS-085-016,number_built,3 (whole class),,,https://en.wikipedia.org/wiki/SNCF_Class_BB_60031,Wikipedia,Three locomotives were built.,
+RS-085-016,wheel_arrangement,Bo′Bo′,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_60031,Wikipedia,Bo′Bo′,
+RS-085-016,track_gauge,"1,435 mm (4 ft 8+1⁄2 in)",,,https://en.wikipedia.org/wiki/SNCF_Class_BB_60031,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-085-016,length,12.200 m,m,,https://en.wikipedia.org/wiki/SNCF_Class_BB_60031,Wikipedia,12.200 m (40 ft 0.3 in),
+RS-085-016,weight,68.5 tonnes (engine only),tonnes,,https://en.wikipedia.org/wiki/SNCF_Class_BB_60031,Wikipedia,68.5 tonnes (67.4 long tons; 75.5 short tons),
+RS-085-016,power,550 CV,CV,,https://en.wikipedia.org/wiki/SNCF_Class_BB_60031,Wikipedia,550 CV (400 kW; 540 hp),
+RS-085-016,top_speed,50 km/h (maximum speed),km/h,,https://en.wikipedia.org/wiki/SNCF_Class_BB_60031,Wikipedia,50 km/h (31 mph),
+RS-085-016,fuel_or_current,diesel (Sulzer 6LDA25 engine),,,https://en.wikipedia.org/wiki/SNCF_Class_BB_60031,Wikipedia,Sulzer 6LDA25,
+RS-085-016,retired,1969-1973,,,https://en.wikipedia.org/wiki/SNCF_Class_BB_60031,Wikipedia,1969–1973,
+RS-085-016,survivors_today,"one, BB 60032, at the national railway museum in Mulhouse (page copy of 2026-12-21)",,,https://en.wikipedia.org/wiki/SNCF_Class_BB_60031,Wikipedia,"One locomotive, BB 60032, survives in preservation at the French National Railway Museum in Mulhouse.",
+RS-085-017,name,FS D.341,,,https://www.ferrovie.it/portale/articoli/677/pdf,magazine,le D.341 sono state le prime locomotive Diesel-elettriche da treno costruite alla fine degli anni '50,"the D.341s were the first diesel-electric train locomotives, built at the end of the 1950s"
+RS-085-017,kind,diesel,,,https://www.ferrovie.it/portale/articoli/6918/pdf,magazine,motore Diesel 2312 SF a 12 cilindri,2312 SF 12-cylinder diesel engine
+RS-085-017,country,Italy,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.341,Wikipedia,"La prima Diesel-elettrica italiana, la D.341.101, venne consegnata dalla Fiat","The first Italian diesel-electric, D.341.101, was delivered by Fiat"
+RS-085-017,railroad,Ferrovie dello Stato (FS),,,https://www.ferrovie.it/portale/articoli/6918/pdf,magazine,Quel giorno la Fiat consegnava alle FS,On that day Fiat delivered to the FS
+RS-085-017,maker,"Fiat, OM and Reggiane (first series); Fiat (series 1000) and Breda (series 2000)",,,https://www.ferrovie.it/portale/articoli/6918/pdf,magazine,"la prima serie di macchine prodotta da Fiat, Om e Reggiane","the first series of machines produced by Fiat, OM and Reggiane"
+RS-085-017,maker,Fiat (series 1000) and Breda (series 2000),,,https://www.ferrovie.it/portale/articoli/677/pdf,magazine,Costruite dalla Fiat (serie 1000) e dalla Breda (serie 2000),Built by Fiat (series 1000) and Breda (series 2000)
+RS-085-017,first_built,1957,,,https://en.wikipedia.org/wiki/FS_Class_D.341,Wikipedia,1957-1963,
+RS-085-017,last_built,1963,,,https://en.wikipedia.org/wiki/FS_Class_D.341,Wikipedia,1957-1963,
+RS-085-017,number_built,105 (whole class: 20 early units and 85 series units),,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.341,Wikipedia,"vennero ordinate a partire dal 1960 le unità di serie, che furono 85, portando il totale a 105","the series units were ordered from 1960; there were 85, bringing the total to 105"
+RS-085-017,wheel_arrangement,Bo'Bo',,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.341,Wikipedia,avevano rodiggio Bo' Bo',they had the Bo' Bo' wheel arrangement
+RS-085-017,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/FS_Class_D.341,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-085-017,length,14.54 m,m,,https://en.wikipedia.org/wiki/FS_Class_D.341,Wikipedia,14.54 m (47 ft 8+1⁄2 in),
+RS-085-017,weight,locomotive: 66.5 t or 67 t,t,,https://en.wikipedia.org/wiki/FS_Class_D.341,Wikipedia,66.5 t (65.4 long tons; 73.3 short tons)/ 67 t (66 long tons; 74 short tons),
+RS-085-017,power,"first series, installed: 970 kW at 1,000 rpm",kW,,https://www.ferrovie.it/portale/articoli/6918/pdf,magazine,potenza installata di 970 kW a 1.000 giri/min,"installed power of 970 kW at 1,000 rpm"
+RS-085-017,power,"later units 1022, 1029 and 1066, at the shaft: 1400 CV",CV,,https://www.ferrovie.it/portale/articoli/677/pdf,magazine,con una potenza all'albero di 1400 CV,with a shaft power of 1400 CV
+RS-085-017,top_speed,"first series, maximum: 100 km/h",km/h,,https://www.ferrovie.it/portale/articoli/6918/pdf,magazine,velocità massima di 100 km/h,maximum speed of 100 km/h
+RS-085-017,top_speed,"later units 1022, 1029 and 1066, maximum: 110 km/h",km/h,,https://www.ferrovie.it/portale/articoli/677/pdf,magazine,potevano sviluppare una velocità massima di 110 km/h,they could reach a maximum speed of 110 km/h
+RS-085-017,fuel_or_current,"diesel, electric transmission",,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.341,Wikipedia,"La prima Diesel-elettrica italiana, la D.341.101, venne consegnata dalla Fiat","The first Italian diesel-electric, D.341.101, was delivered by Fiat"
+RS-085-017,what_it_pulled,freight and passenger trains,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.341,Wikipedia,"Le D.341 vennero adibite al traino sia di treni merci, sia di treni passeggeri",The D.341s were used to haul both freight and passenger trains
+RS-085-017,retired,1985 to 1991 (FS),,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.341,Wikipedia,La loro dismissione venne avviata nel 1985 e completata nel 1991,Their withdrawal began in 1985 and was completed in 1991
+RS-085-017,survivors_today,"No. 1016 at the Pietrarsa national railway museum, Naples, per an article of December 2017; three more (1022, 1029, 1066) recovered for Fondazione FS in 2015 (checked 2026-12-26)",,,https://www.ferrovie.it/portale/articoli/6918/pdf,magazine,"è preservata presso il Museo Nazionale Ferroviario di Pietrarsa, a Napoli","it is preserved at the National Railway Museum of Pietrarsa, Naples"
+RS-085-017,survivors_today,"1022, 1029 and 1066 to Fondazione FS",,,https://www.ferrovie.it/portale/articoli/677/pdf,magazine,Tre D.341 di FCU a Fondazione FS,Three FCU D.341s to Fondazione FS
+RS-085-018,name,FS D.342,,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,Le D.342 sono l'unico gruppo di locomotive Diesel-idrauliche del parco FS,The D.342s are the only group of diesel-hydraulic locomotives in the FS fleet
+RS-085-018,kind,diesel,,,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,gruppo sperimentale di locomotive diesel-idrauliche,experimental group of diesel-hydraulic locomotives
+RS-085-018,country,Italy,,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,hanno a lungo percorso i binari della Toscana,they long ran on the tracks of Tuscany
+RS-085-018,railroad,Ferrovie dello Stato (FS),,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,Le D.342 sono l'unico gruppo di locomotive Diesel-idrauliche del parco FS,The D.342s are the only group of diesel-hydraulic locomotives in the FS fleet
+RS-085-018,maker,"Ansaldo (series 4000); Breda (2001); OM, Milan (series 3000)",,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,Fabbrica Ansaldo,Factory: Ansaldo
+RS-085-018,maker,"OM, Milan (series 3000)",,,https://www.ferrovie.it/portale/articoli/4112/pdf,magazine,costruite dalle OM di Milano,built by OM of Milan
+RS-085-018,maker,Breda (2001),,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.342,Wikipedia,D.342.2001 Breda consegnata nel,D.342.2001 Breda delivered in
+RS-085-018,first_built,1958 (Ansaldo machines),,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,Anno 1958-62,Year 1958-62
+RS-085-018,first_built,"1957 (the two OM machines, by Italian Wikipedia)",,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.342,Wikipedia,Le due macchine furono costruite nel 1957,The two machines were built in 1957
+RS-085-018,last_built,1962,,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,Anno 1958-62,Year 1958-62
+RS-085-018,number_built,"20 (whole class, in three subgroups)",,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.342,Wikipedia,comprendeva 20 locomotive divise in tre sottogruppi,it comprised 20 locomotives divided into three subgroups
+RS-085-018,number_built,2 (OM series 3000),,,https://www.ferrovie.it/portale/articoli/4112/pdf,magazine,si componeva di due sole unità,it consisted of only two units
+RS-085-018,wheel_arrangement,B'B' (Ansaldo series),,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,Rodiggio UIC B'B',UIC wheel arrangement B'B'
+RS-085-018,length,"15,2 metri (OM series 3000)",m,,https://www.ferrovie.it/portale/articoli/4112/pdf,magazine,"Lunghe 15,2 metri",15.2 metres long
+RS-085-018,weight,"Ansaldo series, in service: 62.000 kg",kg,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,Massa in servizio 62.000 kg,"Mass in service 62,000 kg"
+RS-085-018,weight,OM series 3000: 64 tonnellate,t,,https://www.ferrovie.it/portale/articoli/4112/pdf,magazine,con una massa di 64 tonnellate,with a mass of 64 tonnes
+RS-085-018,power,"Ansaldo series, rated: 2x515kW",kW,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,Potenza di taratura 2x515kW,Rated power 2x515 kW
+RS-085-018,top_speed,maximum: 120 km/h,km/h,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,Velocità max. 120 km/h,Max. speed 120 km/h
+RS-085-018,fuel_or_current,"diesel, hydraulic transmission",,,https://www.ferrovie.it/portale/articoli/98/pdf,magazine,Trasmissione idromeccanica,Hydromechanical transmission
+RS-085-018,what_it_pulled,freight and passenger trains on non-electrified lines,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.342,Wikipedia,per il traino di treni merci e passeggeri sulle linee non elettrificate,for hauling freight and passenger trains on non-electrified lines
+RS-085-018,known_faults,gearbox trouble on the OM series 3000,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.342,Wikipedia,Proprio il cambio fu il tallone di Achille della macchina,The gearbox itself was the machine's Achilles heel
+RS-085-018,retired,OM machines set aside and scrapped in the second half of the 1970s; last Ansaldo machines 1990,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.342,Wikipedia,si conclusero nel 1990 con le ultime unità in Toscana,ended in 1990 with the last units in Tuscany
+RS-085-018,retired,OM machines: second half of the 1970s,,,https://www.ferrovie.it/portale/articoli/4112/pdf,magazine,per poi essere accantonate e demolite nella seconda metà degli anni settanta,then to be set aside and scrapped in the second half of the 1970s
+RS-085-018,survivors_today,D.342.4011 listed at the Pietrarsa museum in its March 2017 guide; D.342.4010 in the FS historic fleet per Italian Wikipedia (2025 copy) (checked 2026-12-26),,,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,"D 342.4011, costr. Ansaldo, 1961, gruppo sperimentale di locomotive diesel-idrauliche","D 342.4011, built by Ansaldo, 1961, experimental group of diesel-hydraulic locomotives"
+RS-085-018,survivors_today,D.342.4010,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.342,Wikipedia,"La D.342.4010, funzionante ed entrata a far parte del parco storico FS","D.342.4010, working and now part of the FS historic fleet"
+RS-085-019,name,FS D.343,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/04_locomotive_diesel.pdf,other site,D 343/345,
+RS-085-019,kind,diesel,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/04_locomotive_diesel.pdf,other site,le prime locomotive diesel-elettriche delle FS,the first diesel-electric locomotives of the FS
+RS-085-019,country,Italy,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.343,Wikipedia,3 unità del gruppo D.343 sono state inserite nel parco dei rotabili storici italiani,3 units of the D.343 group have been placed in the Italian historic rolling stock fleet
+RS-085-019,railroad,Ferrovie dello Stato (FS),,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/04_locomotive_diesel.pdf,other site,le prime locomotive diesel-elettriche delle FS,the first diesel-electric locomotives of the FS
+RS-085-019,maker,Fiat (40) and Breda (35),,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.343,Wikipedia,Ne vennero ordinate 40 unità alla Fiat e 35 alla Breda,40 units were ordered from Fiat and 35 from Breda
+RS-085-019,first_built,1967,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/04_locomotive_diesel.pdf,other site,1967 - 1970,
+RS-085-019,last_built,1970,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/04_locomotive_diesel.pdf,other site,1967 - 1970,
+RS-085-019,number_built,"75 (whole class, two series)",,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.343,Wikipedia,in 75 esemplari suddivisi in due serie con motorizzazione differente,in 75 examples divided into two series with different engines
+RS-085-019,wheel_arrangement,B'B',,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/04_locomotive_diesel.pdf,other site,B’ B’,
+RS-085-019,length,13.240 mm,mm,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/04_locomotive_diesel.pdf,other site,13.240 mm,
+RS-085-019,power,hourly: 785 kW,kW,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/04_locomotive_diesel.pdf,other site,785 kW,
+RS-085-019,top_speed,maximum: 130 km/h,km/h,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/04_locomotive_diesel.pdf,other site,130 km/h,
+RS-085-019,fuel_or_current,"diesel, electric transmission",,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/04_locomotive_diesel.pdf,other site,le prime locomotive diesel-elettriche delle FS,the first diesel-electric locomotives of the FS
+RS-085-019,what_it_pulled,"freight and passenger trains on light, non-electrified lines",,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/04_locomotive_diesel.pdf,other site,alla testa di treni merci e viaggiatori,at the head of freight and passenger trains
+RS-085-019,what_it_pulled,"light, non-electrified lines",,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.343,Wikipedia,su linee con armamento leggero e non elettrificate,on lines with light track and no electrification
+RS-085-019,known_faults,bogies tended to crack at the swan-neck,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.343,Wikipedia,tendenza a lesionarsi in corrispondenza del collo di cigno,a tendency to crack at the swan-neck
+RS-085-019,retired,set aside from the 1990s,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.343,Wikipedia,Negli anni novanta si è cominciato l'accantonamento del gruppo,In the 1990s the group began to be set aside
+RS-085-019,survivors_today,3 in the historic fleet per Italian Wikipedia (2025 copy); D.343.1030 seen in the Fondazione FS fleet in March 2019 (checked 2026-12-26),,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.343,Wikipedia,3 unità del gruppo D.343 sono state inserite nel parco dei rotabili storici italiani,3 units of the D.343 group have been placed in the Italian historic rolling stock fleet
+RS-085-019,survivors_today,D.343.1030,,,https://www.ferrovie.it/portale/articoli/8328/pdf,magazine,D.343.1030 del parco storico di Fondazione FS,D.343.1030 of the Fondazione FS historic fleet
+RS-085-020,name,FS D.345,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/04_locomotive_diesel.pdf,other site,D 343/345,
+RS-085-020,kind,diesel,,,https://en.wikipedia.org/wiki/FS_Class_D.345,Wikipedia,further 70 diesel locomotives,
+RS-085-020,country,Italy,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.345,Wikipedia,L'ultimo esemplare della serie venne consegnato alle FS a metà del 1979,The last example of the series was delivered to the FS in mid-1979
+RS-085-020,railroad,Ferrovie dello Stato (FS),,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.345,Wikipedia,L'ultimo esemplare della serie venne consegnato alle FS a metà del 1979,The last example of the series was delivered to the FS in mid-1979
+RS-085-020,maker,"Fiat, Breda and SOFER",,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.345,Wikipedia,"Le industrie commissionarie furono la Fiat, la Breda, e la SOFER","The contracted firms were Fiat, Breda and SOFER"
+RS-085-020,first_built,1970,,,https://en.wikipedia.org/wiki/FS_Class_D.345,Wikipedia,1970-1979,
+RS-085-020,last_built,1979,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.345,Wikipedia,L'ultimo esemplare della serie venne consegnato alle FS a metà del 1979,The last example of the series was delivered to the FS in mid-1979
+RS-085-020,number_built,145 (whole class),,,https://en.wikipedia.org/wiki/FS_Class_D.345,Wikipedia,145,
+RS-085-020,wheel_arrangement,B'B',,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/04_locomotive_diesel.pdf,other site,B’ B’,
+RS-085-020,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/FS_Class_D.345,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-085-020,length,13.240 mm,mm,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/04_locomotive_diesel.pdf,other site,13.240 mm,
+RS-085-020,weight,locomotive: 62 t,t,,https://en.wikipedia.org/wiki/FS_Class_D.345,Wikipedia,62 t (61 long tons; 68 short tons),
+RS-085-020,power,"engine: 1 350 CV (993 kW) at 1,500 rpm",CV,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.345,Wikipedia,della potenza di 1 350 CV (993 kW) a 1 500 giri/min,"with a power of 1,350 CV (993 kW) at 1,500 rpm"
+RS-085-020,power,hourly: 785 kW,kW,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/04_locomotive_diesel.pdf,other site,785 kW,
+RS-085-020,top_speed,maximum: 130 km/h,km/h,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/04_locomotive_diesel.pdf,other site,130 km/h,
+RS-085-020,fuel_or_current,diesel (Fiat 218SSF engine),,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.345,Wikipedia,Il motore installato è il Fiat tipo 218SSF a iniezione diretta,The engine fitted is the direct-injection Fiat type 218SSF
+RS-085-020,what_it_pulled,freight and also passenger trains,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.345,Wikipedia,"furono utilizzate, oltre che per il trasporto delle merci, anche per il trasporto passeggeri",they were used not only for freight but also for passenger transport
+RS-085-020,survivors_today,some in the Fondazione FS historic fleet per Italian Wikipedia (2025 copy) (checked 2026-12-26),,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.345,Wikipedia,Ad oggi risultano inserite nell'asset storico di Fondazione FS Italiane,To date they are included in the historic assets of Fondazione FS Italiane
+RS-085-021,name,FS D.443,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.443,Wikipedia,Le D.443 furono costruite dal 1967 al 1970,The D.443s were built from 1967 to 1970
+RS-085-021,kind,diesel,,,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,PADIGLIONE DELLE LOCOMOTIVE DIESEL,DIESEL LOCOMOTIVE HALL
+RS-085-021,country,Italy,,,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,"la D 443, il cui prototipo fu costruito nel 1966 per essere impiegato su linee non elettrificate","the D 443, whose prototype was built in 1966 for use on non-electrified lines"
+RS-085-021,railroad,Ferrovie dello Stato (FS),,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.443,Wikipedia,carrello monomotore di progettazione FS,single-motor bogie of FS design
+RS-085-021,maker,Fiat (30) and Breda (20),,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.443,Wikipedia,Ne vennero ordinate 30 unità alla Fiat e 20 alla Breda,30 units were ordered from Fiat and 20 from Breda
+RS-085-021,designer,FS (bogie design),,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.443,Wikipedia,carrello monomotore di progettazione FS,single-motor bogie of FS design
+RS-085-021,first_built,1966 (prototype); class built 1967-1970,,,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,"la D 443, il cui prototipo fu costruito nel 1966 per essere impiegato su linee non elettrificate","the D 443, whose prototype was built in 1966 for use on non-electrified lines"
+RS-085-021,first_built,1967,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.443,Wikipedia,Le D.443 furono costruite dal 1967 al 1970,The D.443s were built from 1967 to 1970
+RS-085-021,last_built,1970,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.443,Wikipedia,Le D.443 furono costruite dal 1967 al 1970,The D.443s were built from 1967 to 1970
+RS-085-021,number_built,"50 (whole class, two series)",,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.443,Wikipedia,in 50 esemplari suddivisi in due serie,in 50 examples divided into two series
+RS-085-021,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/FS_Class_D.443,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-085-021,length,14.1 m,m,,https://en.wikipedia.org/wiki/FS_Class_D.443,Wikipedia,14.1 m (46 ft 3+1⁄8 in),
+RS-085-021,weight,locomotive: 72.1 t,t,,https://en.wikipedia.org/wiki/FS_Class_D.443,Wikipedia,72.1 t (71.0 long tons; 79.5 short tons),
+RS-085-021,power,"traction motors, hourly/continuous: 2 × 622 kW",kW,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.443,Wikipedia,forniscono la potenza oraria continuativa di 2 × 622 kW,they provide a continuous hourly power of 2 × 622 kW
+RS-085-021,top_speed,maximum: 130 km/h,km/h,,https://en.wikipedia.org/wiki/FS_Class_D.443,Wikipedia,130 km/h (81 mph),
+RS-085-021,fuel_or_current,diesel,,,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,PADIGLIONE DELLE LOCOMOTIVE DIESEL,DIESEL LOCOMOTIVE HALL
+RS-085-021,what_it_pulled,long passenger trains (among other work),,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.443,Wikipedia,alla trazione di treni viaggiatori di elevata composizione,to the haulage of long passenger trains
+RS-085-021,known_faults,bogies had a marked tendency to crack at the swan-neck,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.443,Wikipedia,una spiccata tendenza a lesionarsi in corrispondenza del collo di cigno,a marked tendency to crack at the swan-neck
+RS-085-021,retired,by 2016,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.443,Wikipedia,hanno formalmente terminato la loro vita operativa entro il 2016,they formally ended their working life by 2016
+RS-085-021,survivors_today,one shown at the Pietrarsa museum in its March 2017 guide; two others restored by 2020 per Italian Wikipedia (2025 copy) (checked 2026-12-26),,,https://www.fsitaliane.it/content/dam/fsitaliane/Documents/old-media-ed-eventi/comunicati-stampa-e-news/archivio-2/Guida_Museo_Pietrarsa_24mar2017.pdf,museum,"la D 443, il cui prototipo fu costruito nel 1966 per essere impiegato su linee non elettrificate","the D 443, whose prototype was built in 1966 for use on non-electrified lines"
+RS-085-021,survivors_today,two restored,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.443,Wikipedia,al 2020 due locomotori del gruppo D.443 sono stati restaurati,as of 2020 two locomotives of the D.443 group have been restored
+RS-085-022,name,FS D.445,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/04_locomotive_diesel.pdf,other site,D 445,
+RS-085-022,kind,diesel,,,https://www.ferrovie.it/portale/articoli/14041/pdf,magazine,le locomotive Diesel D.445,the D.445 diesel locomotives
+RS-085-022,country,Italy,,,https://www.ferrovie.it/portale/articoli/15604/pdf,magazine,la trazione dei treni Intercity jonici Taranto - Reggio Calabria,hauling the Ionian Intercity trains Taranto - Reggio Calabria
+RS-085-022,railroad,"Ferrovie dello Stato (FS), later Trenitalia",,,https://www.ferrovie.it/portale/articoli/14041/pdf,magazine,locomotive soccorso per i treni ad alta velocità di Trenitalia,rescue locomotives for Trenitalia's high-speed trains
+RS-085-022,maker,Fiat,,,https://en.wikipedia.org/wiki/FS_Class_D.445,Wikipedia,FIAT,
+RS-085-022,first_built,1974,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/04_locomotive_diesel.pdf,other site,1974 - 1988,
+RS-085-022,last_built,1988,,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/04_locomotive_diesel.pdf,other site,1974 - 1988,
+RS-085-022,number_built,"150 (whole class, three series)",,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/04_locomotive_diesel.pdf,other site,in 150 esemplari,in 150 examples
+RS-085-022,wheel_arrangement,B'B',,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/04_locomotive_diesel.pdf,other site,B’ B’,
+RS-085-022,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/FS_Class_D.445,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-085-022,length,14.100 mm,mm,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/04_locomotive_diesel.pdf,other site,14.100 mm,
+RS-085-022,weight,units 1036-1150: 76 t,t,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.445,Wikipedia,76 t (1036-1150),
+RS-085-022,power,hourly: 1250 kW to 1560 kW depending on series,kW,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/04_locomotive_diesel.pdf,other site,da 1250 kW a 1560 kW,from 1250 kW to 1560 kW
+RS-085-022,pulling_force,tractive effort: 220 kN,kN,,https://en.wikipedia.org/wiki/FS_Class_D.445,Wikipedia,"220 kN (49,000 lb",
+RS-085-022,top_speed,maximum: 130 km/h,km/h,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/04_locomotive_diesel.pdf,other site,130 km/h,
+RS-085-022,fuel_or_current,"diesel, electric transmission",,,https://www.fondazionefs.it/content/dam/fondazionefs/fondazione-fs-new/pdf/cataloghi-rotabili/04_locomotive_diesel.pdf,other site,Fiat A2212 SSF,
+RS-085-022,fuel_or_current,diesel-electric,,,https://www.ferrovie.it/portale/articoli/14041/pdf,magazine,le locomotive Diesel D.445,the D.445 diesel locomotives
+RS-085-022,what_it_pulled,"nearly every kind of train, from freight to Intercity",,,https://www.ferrovie.it/portale/articoli/14041/pdf,magazine,"praticamente ogni tipo di treno, dai merci agli Intercity","practically every type of train, from freight to Intercity"
+RS-085-022,replaced_by,Hitachi Blues hybrid trains (Ionian Intercity services),,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.445,Wikipedia,completamente sostituite dai nuovi treni ibridi Hitachi Blues,completely replaced by the new Hitachi Blues hybrid trains
+RS-085-022,survivors_today,1063 and 1104 joined Fondazione FS in September 2024; others there per Italian Wikipedia (2025 copy) (checked 2026-12-26),,,https://www.ferrovie.it/portale/articoli/15604/pdf,magazine,Due ''nuove'' D.445 per Fondazione FS,Two 'new' D.445s for Fondazione FS
+RS-085-022,survivors_today,several,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.445,Wikipedia,Alcune D.445 sono entrate a far parte dell'asset storico di Fondazione FS Italiane,Some D.445s have joined the historic assets of Fondazione FS Italiane
+RS-085-023,name,FS D.141,,,https://www.ferrovie.it/portale/articoli/8328/pdf,magazine,D 141.1011 unica superstite di questo importante gruppo di locomotive da manovra,"D 141.1011, sole survivor of this important group of shunting locomotives"
+RS-085-023,kind,diesel,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.141,Wikipedia,i motori Diesel su licenza Daimler-Benz,the diesel engines under Daimler-Benz licence
+RS-085-023,country,Italy,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.141,Wikipedia,l'Ufficio Studi Materiale e Trazione di Firenze a curare i progetti,the Materials and Traction Design Office in Florence handled the designs
+RS-085-023,railroad,Ferrovie dello Stato (FS),,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.141,Wikipedia,Locomotiva FS D.141,FS locomotive D.141
+RS-085-023,maker,"Fiat, with Tecnomasio Italiano-Brown-Boveri and Reggiane",,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.141,Wikipedia,"la Fiat, il Tecnomasio Italiano-Brown-Boveri e le Officine Meccaniche Reggiane","Fiat, Tecnomasio Italiano-Brown-Boveri and Officine Meccaniche Reggiane"
+RS-085-023,designer,"FS Materials and Traction Design Office, Florence",,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.141,Wikipedia,l'Ufficio Studi Materiale e Trazione di Firenze a curare i progetti,the Materials and Traction Design Office in Florence handled the designs
+RS-085-023,first_built,1962,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.141,Wikipedia,Furono costruite dal 1962 al 1964,They were built from 1962 to 1964
+RS-085-023,last_built,1964,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.141,Wikipedia,Furono costruite dal 1962 al 1964,They were built from 1962 to 1964
+RS-085-023,number_built,29 (whole class),,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.141,Wikipedia,un totale di 29 unità,a total of 29 units
+RS-085-023,power,"7 units re-engined in 1980-1981, rated: 515 kW",kW,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.141,Wikipedia,sovralimentato tarato alla potenza di 515 kW,"supercharged, rated at 515 kW"
+RS-085-023,top_speed,maximum: 80 km/h,km/h,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.141,Wikipedia,La velocità massima venne stabilita in 80 km/h,The maximum speed was set at 80 km/h
+RS-085-023,fuel_or_current,"diesel, electric transmission",,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.141,Wikipedia,adottare la trasmissione elettrica per il trasferimento della potenza alle ruote,to adopt electric transmission to carry power to the wheels
+RS-085-023,what_it_pulled,yard shunting; passenger and freight trains on secondary lines,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.141,Wikipedia,in testa a treni passeggeri e merci sulle linee secondarie,at the head of passenger and freight trains on secondary lines
+RS-085-023,what_it_pulled,shunting,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.141,Wikipedia,affidabili nell'esercizio di manovra negli scali,reliable in yard shunting work
+RS-085-023,survivors_today,"1 (D.141.1011), called the sole survivor in a March 2019 article (checked 2026-12-26)",,,https://www.ferrovie.it/portale/articoli/8328/pdf,magazine,D 141.1011 unica superstite di questo importante gruppo di locomotive da manovra,"D 141.1011, sole survivor of this important group of shunting locomotives"
+RS-085-024,name,FS D.145,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.145,Wikipedia,Locomotiva FS D.145,FS locomotive D.145
+RS-085-024,kind,diesel,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.145,Wikipedia,I due motori Diesel a 4 tempi e ad iniezione diretta,The two 4-stroke direct-injection diesel engines
+RS-085-024,country,Italy,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.145,Wikipedia,I primi impianti di assegnazione furono Torino Smistamento,The first depots to which they were assigned were Torino Smistamento
+RS-085-024,railroad,Ferrovie dello Stato (FS),,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.145,Wikipedia,Locomotiva FS D.145,FS locomotive D.145
+RS-085-024,maker,Fiat Ferroviaria Savigliano and its affiliate Elettromeccanica Parizzi,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.145,Wikipedia,da parte della FIAT Ferroviaria Savigliano e della sua consociata,by FIAT Ferroviaria Savigliano and its affiliate
+RS-085-024,designer,Fiat Ferroviaria Savigliano,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.145,Wikipedia,Il progetto venne sviluppato dalla Fiat Ferroviaria Savigliano alla fine degli anni settanta,The design was developed by Fiat Ferroviaria Savigliano at the end of the 1970s
+RS-085-024,first_built,1982 (first deliveries),,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.145,Wikipedia,le prime consegne iniziarono nel 1982,the first deliveries began in 1982
+RS-085-024,wheel_arrangement,Bo'Bo',,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.145,Wikipedia,Queste locomotive a quattro assi motori con rodiggio Bo'Bo',These locomotives with four driven axles and Bo'Bo' wheel arrangement
+RS-085-024,power,"engines, UIC rating: 2 x 515 kW at 2,100 rpm",kW,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.145,Wikipedia,la potenza UIC di 515 kW ciascuno a 2100 g/m,the UIC power of 515 kW each at 2100 rpm
+RS-085-024,top_speed,maximum: 100 km/h,km/h,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.145,Wikipedia,raggiungere la velocità massima di 100 km/h,to reach the maximum speed of 100 km/h
+RS-085-024,fuel_or_current,"diesel, with three-phase asynchronous traction motors",,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.145,Wikipedia,del tipo trifase asincrono a 6 poli alimentati alla tensione massima di 800 volt,of the 6-pole three-phase asynchronous type fed at a maximum voltage of 800 volts
+RS-085-024,what_it_pulled,mainly yard shunting,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.145,Wikipedia,Svolgono principalmente operazioni di manovra negli scali,They mainly carry out shunting in yards
+RS-085-024,survivors_today,41 with Mercitalia Rail in January 2017; not a present-day count (checked 2026-12-26),,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.145,Wikipedia,per un totale di 41 locomotori,for a total of 41 locomotives
+RS-085-025,name,FS D.461,,,https://www.cr.piemonte.it/dwd/pubblicazioni/tascabili/museo.pdf,museum,2 locomotive diesel (D 461.1001 - D 234.2012),2 diesel locomotives (D 461.1001 - D 234.2012)
+RS-085-025,kind,diesel,,,https://www.cr.piemonte.it/dwd/pubblicazioni/tascabili/museo.pdf,museum,2 locomotive diesel (D 461.1001 - D 234.2012),2 diesel locomotives (D 461.1001 - D 234.2012)
+RS-085-025,country,Italy,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.461,Wikipedia,acquisita dal Museo Ferroviario Piemontese,acquired by the Piedmont Railway Museum
+RS-085-025,railroad,Ferrovie dello Stato (FS),,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.461,Wikipedia,Locomotiva FS D.461,FS locomotive D.461
+RS-085-025,maker,"Fiat, railway equipment division",,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.461,Wikipedia,dalla FIAT Sezione Materiale Ferroviario,by the FIAT Railway Equipment Section
+RS-085-025,first_built,1961,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.461,Wikipedia,costruita nel 1961,built in 1961
+RS-085-025,number_built,1 (one-off),,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.461,Wikipedia,Pur rimasta un esemplare unico,Although it remained a one-off
+RS-085-025,wheel_arrangement,Co'Co',,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.461,Wikipedia,con rodiggio Co'Co',with Co'Co' wheel arrangement
+RS-085-025,power,rating after 1966 reduction: 736 kW (1 000 CV),kW,1966,https://it.wikipedia.org/wiki/Locomotiva_FS_D.461,Wikipedia,la potenza di taratura fu ridotta a 736 kW (1 000 CV),"the rated power was reduced to 736 kW (1,000 CV)"
+RS-085-025,top_speed,limit from 1966: 130 km/h,km/h,1966,https://it.wikipedia.org/wiki/Locomotiva_FS_D.461,Wikipedia,la velocità massima limitata a 130 km/h,the maximum speed limited to 130 km/h
+RS-085-025,fuel_or_current,diesel (two Fiat MB 820 Db engines under Daimler-Benz licence),,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.461,Wikipedia,Due motori Diesel FIAT (su licenza Daimler Benz) tipo MB 820 Db,Two FIAT diesel engines (Daimler-Benz licence) type MB 820 Db
+RS-085-025,capacity,fuel tank: 4000 l,l,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.461,Wikipedia,Serbatoio di gasolio con capacità di 4000 l,Diesel fuel tank with a capacity of 4000 l
+RS-085-025,what_it_pulled,fast express trains,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.461,Wikipedia,al traino di due coppie di direttissimi,hauling two pairs of fast express trains
+RS-085-025,known_faults,defects appeared that caused major problems,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.461,Wikipedia,cominciarono a manifestarsi difetti che causarono grossi problemi,defects began to appear that caused major problems
+RS-085-025,retired,withdrawal ordered 22 April 1978,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.461,Wikipedia,l'ordine di radiazione il 22 aprile 1978,the withdrawal order on 22 April 1978
+RS-085-025,survivors_today,"1, acquired by the Museo Ferroviario Piemontese, per Italian Wikipedia (2025 copy) (checked 2026-12-26)",,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.461,Wikipedia,acquisita dal Museo Ferroviario Piemontese,acquired by the Piedmont Railway Museum
+RS-085-026,name,FS D.442,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.442,Wikipedia,La D.442 venne costruita nel 1957,The D.442 was built in 1957
+RS-085-026,kind,diesel,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.442,Wikipedia,due motori Ansaldo-Maybach MD 650 da 880 kW ciascuno,two Ansaldo-Maybach MD 650 engines of 880 kW each
+RS-085-026,country,Italy,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.442,Wikipedia,la scelta delle FS fu in favore della trasmissione elettrica,the choice of the FS was in favour of electric transmission
+RS-085-026,railroad,Ferrovie dello Stato (FS),,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.442,Wikipedia,Locomotiva FS D.442,FS locomotive D.442
+RS-085-026,maker,Ansaldo,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.442,Wikipedia,Progettata e costruita autonomamente a scopo sperimentale dall'Ansaldo,Designed and built independently for experimental purposes by Ansaldo
+RS-085-026,designer,Ansaldo,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.442,Wikipedia,La D.442 fu una macchina sperimentale progettata e costruita dalla Ansaldo,The D.442 was an experimental machine designed and built by Ansaldo
+RS-085-026,first_built,1957,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.442,Wikipedia,La D.442 venne costruita nel 1957,The D.442 was built in 1957
+RS-085-026,number_built,1 (one-off),,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.442,Wikipedia,rimasta unico esemplare,it remained the only example
+RS-085-026,power,"engines, combined: 2400 CV",CV,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.442,Wikipedia,una potenza complessiva di ben 2400 CV,a total power of fully 2400 CV
+RS-085-026,fuel_or_current,diesel (two Ansaldo-Maybach MD 650 engines),,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.442,Wikipedia,due motori Ansaldo-Maybach MD 650 da 880 kW ciascuno,two Ansaldo-Maybach MD 650 engines of 880 kW each
+RS-085-026,what_it_pulled,"fast, heavy passenger trains",,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.442,Wikipedia,nel traino di treni viaggiatori veloci e di massa elevata,hauling fast passenger trains of great weight
+RS-085-026,known_faults,limits of its transmission system,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.442,Wikipedia,evidenziarono i limiti del suo sistema di trasmissione,showed the limits of its transmission system
+RS-085-026,retired,end of the 1970s,,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.442,Wikipedia,ritirata dal servizio alla fine degli anni settanta,withdrawn from service at the end of the 1970s
+RS-085-026,survivors_today,0; scrapped in 1999 (checked 2026-12-26),,,https://it.wikipedia.org/wiki/Locomotiva_FS_D.442,Wikipedia,nel 1999 venne demolita,in 1999 it was scrapped
+RS-085-027,name,FS Class 214,,,https://en.wikipedia.org/wiki/FS_Class_214,Wikipedia,FS Class 214 are small shunting locomotives that are used all across Italy.,
+RS-085-027,kind,diesel,,,https://en.wikipedia.org/wiki/FS_Class_214,Wikipedia,Power type: Diesel,
+RS-085-027,country,Italy,,,https://en.wikipedia.org/wiki/FS_Class_214,Wikipedia,FS Class 214 are small shunting locomotives that are used all across Italy.,
+RS-085-027,railroad,Ferrovie dello Stato (FS),,,https://en.wikipedia.org/wiki/FS_Class_214,Wikipedia,Operators: FS,
+RS-085-027,maker,"CNR, Aerosicula, ABL and Greco",,,https://en.wikipedia.org/wiki/FS_Class_214,Wikipedia,CNR Aerosicula ABL Greco,
+RS-085-027,first_built,1964,,,https://en.wikipedia.org/wiki/FS_Class_214,Wikipedia,1964-1986,
+RS-085-027,last_built,1986,,,https://en.wikipedia.org/wiki/FS_Class_214,Wikipedia,1964-1986,
+RS-085-027,number_built,"156 (214.1000), 314 (214.4000) and 20 (214.7000)",,,https://en.wikipedia.org/wiki/FS_Class_214,Wikipedia,214.1000: 156 214.4000: 314 214.7000: 20,
+RS-085-027,wheel_arrangement,B (0-4-0),,,https://en.wikipedia.org/wiki/FS_Class_214,Wikipedia,AAR: 0-4-0DH,
+RS-085-027,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/FS_Class_214,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-085-027,length,"over couplers: 6,958–7,168 mm",mm,,https://en.wikipedia.org/wiki/FS_Class_214,Wikipedia,"6,958–7,168 mm (22.828–23.517 ft)",
+RS-085-027,weight,locomotive: 21–22 tonnes,t,,https://en.wikipedia.org/wiki/FS_Class_214,Wikipedia,21–22 tonnes (21–22 long tons; 23–24 short tons),
+RS-085-027,power,67–75 kW,kW,,https://en.wikipedia.org/wiki/FS_Class_214,Wikipedia,67–75 kW (90–101 hp),
+RS-085-027,top_speed,maximum: 35 km/h,km/h,,https://en.wikipedia.org/wiki/FS_Class_214,Wikipedia,35 km/h (22 mph),
+RS-085-027,fuel_or_current,"diesel, hydraulic transmission",,,https://en.wikipedia.org/wiki/FS_Class_214,Wikipedia,Hydraulic Voith L 33 U,
+RS-085-027,what_it_pulled,shunting work,,,https://en.wikipedia.org/wiki/FS_Class_214,Wikipedia,FS Class 214 are small shunting locomotives that are used all across Italy.,
+RS-085-028,name,FNM DE 510,,,https://museo.ferrovienord.it/en/header/railway-vehicles/internal-combustion-engine-traction/de-500-e-de-510,museum,one still exists at the MILS museum in Saronno,
+RS-085-028,name,FNM DE 510 (preserved unit 510.02),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/SW6t1-00007,other site,Trattasi di locomotore diesel elettrico,This is a diesel-electric locomotive
+RS-085-028,kind,diesel,,,https://museo.ferrovienord.it/en/header/railway-vehicles/internal-combustion-engine-traction/de-500-e-de-510,museum,2-axle electric diesel shunting locomotives,
+RS-085-028,country,Italy,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/SW6t1-00007,other site,In un primo tempo le Nord noleggiarono 2 unità ( 1967 ),At first the Nord hired 2 units (1967)
+RS-085-028,railroad,Ferrovie Nord Milano (FNM),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/SW6t1-00007,other site,In un primo tempo le Nord noleggiarono 2 unità ( 1967 ),At first the Nord hired 2 units (1967)
+RS-085-028,maker,Tecnomasio Italiano Brown Boveri (TIBB),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/SW6t1-00007,other site,T.I.B.B.Tecnomasio Italiano Brown Boveri (officina),T.I.B.B. Tecnomasio Italiano Brown Boveri (works)
+RS-085-028,first_built,1967 (hired by FNM),,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/SW6t1-00007,other site,In un primo tempo le Nord noleggiarono 2 unità ( 1967 ),At first the Nord hired 2 units (1967)
+RS-085-028,number_built,2 (FNM units only),,,https://museo.ferrovienord.it/en/header/railway-vehicles/internal-combustion-engine-traction/de-500-e-de-510,museum,purchase two small 2-axle electric diesel shunting locomotives,
+RS-085-028,wheel_arrangement,two axles,,,https://museo.ferrovienord.it/en/header/railway-vehicles/internal-combustion-engine-traction/de-500-e-de-510,museum,2-axle electric diesel shunting locomotives,
+RS-085-028,length,624 cm,cm,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/SW6t1-00007,other site,Lunghezza: 624,Length: 624
+RS-085-028,weight,17 tons (heritage register); about 18 tons (railway museum),t,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/SW6t1-00007,other site,Peso: 17,Weight: 17
+RS-085-028,weight,about 18 tons,t,,https://museo.ferrovienord.it/en/header/railway-vehicles/internal-combustion-engine-traction/de-500-e-de-510,museum,locomotives weighing approximately 18 tons,
+RS-085-028,power,"continuous at 2,000 rpm: 103 KW",kW,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/SW6t1-00007,other site,potenza continuativa a 2000 giri di 103 KW,continuous power of 103 kW at 2000 rpm
+RS-085-028,fuel_or_current,"diesel, electric transmission (Fiat 203 A engine)",,,https://museo.ferrovienord.it/en/header/railway-vehicles/internal-combustion-engine-traction/de-500-e-de-510,museum,Fiat 203 A diesel engine,
+RS-085-028,what_it_pulled,shunted passenger coaches at Milano Cadorna,,,https://museo.ferrovienord.it/en/header/railway-vehicles/internal-combustion-engine-traction/de-500-e-de-510,museum,shunting passenger coaches in the non-electrified shunting yard,
+RS-085-028,survivors_today,"1 at the Saronno museum (MILS), kept outdoors in poor condition per the register (checked 2026-12-26)",,,https://museo.ferrovienord.it/en/header/railway-vehicles/internal-combustion-engine-traction/de-500-e-de-510,museum,one still exists at the MILS museum in Saronno,
+RS-085-028,survivors_today,poor condition,,,https://lombardiabeniculturali.it/scienza-tecnologia/schede-complete/SW6t1-00007,other site,Stato di conservazione: cattivo,State of conservation: poor
+RS-085-029,name,FNM DE 500,,,https://museo.ferrovienord.it/en/header/railway-vehicles/internal-combustion-engine-traction/de-500-e-de-510,museum,"Between 1971 and 1974, FNM purchased 5 new locomotives",
+RS-085-029,kind,diesel,,,https://museo.ferrovienord.it/en/header/railway-vehicles/internal-combustion-engine-traction/de-500-e-de-510,museum,Number of diesel engines: N. 2 FIAT,
+RS-085-029,country,Italy,,,https://museo.ferrovienord.it/en/header/railway-vehicles/internal-combustion-engine-traction/de-500-e-de-510,museum,pulling goods trains on the Castellanza-Cairate line,
+RS-085-029,railroad,Ferrovie Nord Milano (FNM),,,https://museo.ferrovienord.it/en/header/railway-vehicles/internal-combustion-engine-traction/de-500-e-de-510,museum,"Between 1971 and 1974, FNM purchased 5 new locomotives",
+RS-085-029,maker,"Tecnomasio Italiano Brown Boveri (TIBB), Vado Ligure",,,https://museo.ferrovienord.it/en/header/railway-vehicles/internal-combustion-engine-traction/de-500-e-de-510,museum,TIBB – Vado L.re,
+RS-085-029,first_built,1971 (bought new),,,https://museo.ferrovienord.it/en/header/railway-vehicles/internal-combustion-engine-traction/de-500-e-de-510,museum,"Between 1971 and 1974, FNM purchased 5 new locomotives",
+RS-085-029,last_built,1974 (bought new),,,https://museo.ferrovienord.it/en/header/railway-vehicles/internal-combustion-engine-traction/de-500-e-de-510,museum,"Between 1971 and 1974, FNM purchased 5 new locomotives",
+RS-085-029,number_built,5 (FNM units),,,https://museo.ferrovienord.it/en/header/railway-vehicles/internal-combustion-engine-traction/de-500-e-de-510,museum,"Between 1971 and 1974, FNM purchased 5 new locomotives",
+RS-085-029,wheel_arrangement,Bo-Bo,,,https://museo.ferrovienord.it/en/header/railway-vehicles/internal-combustion-engine-traction/de-500-e-de-510,museum,Bo-Bo,
+RS-085-029,length,"10,440 mm overall",mm,,https://museo.ferrovienord.it/en/header/railway-vehicles/internal-combustion-engine-traction/de-500-e-de-510,museum,"Overall length: 10,440 mm",
+RS-085-029,weight,"in service: 47,800 kg",kg,,https://museo.ferrovienord.it/en/header/railway-vehicles/internal-combustion-engine-traction/de-500-e-de-510,museum,"Service mass: 47,800 kg",
+RS-085-029,power,"engine power, as printed: 191-198 Kw (two engines fitted)",kW,,https://museo.ferrovienord.it/en/header/railway-vehicles/internal-combustion-engine-traction/de-500-e-de-510,museum,Engine power: 191-198 Kw,
+RS-085-029,top_speed,maximum: 75 Km/h,km/h,,https://museo.ferrovienord.it/en/header/railway-vehicles/internal-combustion-engine-traction/de-500-e-de-510,museum,Maximum speed: 75 Km/h,
+RS-085-029,fuel_or_current,"diesel, electric transmission (two Fiat engines)",,,https://museo.ferrovienord.it/en/header/railway-vehicles/internal-combustion-engine-traction/de-500-e-de-510,museum,Number of diesel engines: N. 2 FIAT,
+RS-085-029,what_it_pulled,"goods trains on the Castellanza-Cairate line, then shunting",,,https://museo.ferrovienord.it/en/header/railway-vehicles/internal-combustion-engine-traction/de-500-e-de-510,museum,pulling goods trains on the Castellanza-Cairate line,
+RS-085-030,name,"SNFT CnE 510 class (Breda type, Nos. 510-516)",,,https://museo.ferrovienord.it/en/header/railway-vehicles/diesel/cne-510/,museum,"During 1961, six units (numbered 511-516) were delivered and put into service",
+RS-085-030,kind,diesel,,,https://museo.ferrovienord.it/en/header/railway-vehicles/diesel/cne-510/,museum,6 diesel locomotives were also ordered from Breda,
+RS-085-030,country,Italy,,,https://museo.ferrovienord.it/en/header/railway-vehicles/diesel/cne-510/,museum,hauling heavy goods trains to the Valcamonica,
+RS-085-030,railroad,S.N.F.T. (Brescia-Iseo-Edolo line),,,https://museo.ferrovienord.it/en/header/railway-vehicles/diesel/cne-510/,museum,the S.N.F.T. launched a major programme for modernising infrastructure,
+RS-085-030,maker,Breda,,,https://museo.ferrovienord.it/en/header/railway-vehicles/diesel/cne-510/,museum,6 diesel locomotives were also ordered from Breda,
+RS-085-030,first_built,1961 (delivered),,,https://museo.ferrovienord.it/en/header/railway-vehicles/diesel/cne-510/,museum,"During 1961, six units (numbered 511-516) were delivered and put into service",
+RS-085-030,number_built,"7 (six ordered in 1960, one more in 1963)",,,https://museo.ferrovienord.it/en/header/railway-vehicles/diesel/cne-510/,museum,"followed in 1963 by an additional order for a seventh, numbered 510",
+RS-085-030,wheel_arrangement,0-3-0 as printed (three driven axles),,,https://museo.ferrovienord.it/en/header/railway-vehicles/diesel/cne-510/,museum,Wheel arrangement: 0-3-0,
+RS-085-030,length,"9,800 mm overall",mm,,https://museo.ferrovienord.it/en/header/railway-vehicles/diesel/cne-510/,museum,"Overall length: 9,800 mm",
+RS-085-030,weight,"in service: 42,720 kg",kg,,https://museo.ferrovienord.it/en/header/railway-vehicles/diesel/cne-510/,museum,"Service mass: 42,720 kg",
+RS-085-030,power,overall: 520 hp,hp,,https://museo.ferrovienord.it/en/header/railway-vehicles/diesel/cne-510/,museum,Overall power: 520 hp,
+RS-085-030,pulling_force,"tractive effort: 7,300 Kg at 4 km/h",kg,,https://museo.ferrovienord.it/en/header/railway-vehicles/diesel/cne-510/,museum,"Tractive effort: 7,300 Kg at 4Km/h",
+RS-085-030,top_speed,maximum: 80 Km/h,km/h,,https://museo.ferrovienord.it/en/header/railway-vehicles/diesel/cne-510/,museum,Maximum speed: 80 Km/h,
+RS-085-030,fuel_or_current,diesel,,,https://museo.ferrovienord.it/en/header/railway-vehicles/diesel/cne-510/,museum,Fuel: diesel,
+RS-085-030,what_it_pulled,heavy goods trains and passenger trains,,,https://museo.ferrovienord.it/en/header/railway-vehicles/diesel/cne-510/,museum,hauling heavy goods trains to the Valcamonica,
+RS-085-030,what_it_pulled,passenger trains,,,https://museo.ferrovienord.it/en/header/railway-vehicles/diesel/cne-510/,museum,pulling passenger trains,
+RS-085-030,retired,five of the first batch in the early 1990s,,,https://museo.ferrovienord.it/en/header/railway-vehicles/diesel/cne-510/,museum,A shortage of spare parts in the early 1990s caused five of the units from the first batch to be retired,
+RS-085-030,why_replaced,shortage of spare parts,,,https://museo.ferrovienord.it/en/header/railway-vehicles/diesel/cne-510/,museum,A shortage of spare parts in the early 1990s caused five of the units from the first batch to be retired,
+RS-085-031,name,FSE BB 150 (Nos. BB 151-163),,,https://www.ferrovie.it/portale/articoli/246/pdf,magazine,"Le ""Reggiane"" delle FSE",The 'Reggiane' locomotives of the FSE
+RS-085-031,kind,diesel,,,https://www.ferrovie.it/portale/articoli/246/pdf,magazine,il motore diesel è stato costruito sempre dalle Reggiane su licenza della ditta MAN di Augsburg,the diesel engine was also built by Reggiane under licence from MAN of Augsburg
+RS-085-031,country,Italy,,,https://www.ferrovie.it/portale/articoli/246/pdf,magazine,queste macchine vengono impiegate sulla Lecce - Gagliano Via Zollino,these machines are used on the Lecce - Gagliano line via Zollino
+RS-085-031,railroad,Ferrovie del Sud Est (FSE),,,https://www.ferrovie.it/portale/articoli/246/pdf,magazine,"Le ""Reggiane"" delle FSE",The 'Reggiane' locomotives of the FSE
+RS-085-031,maker,"Reggiane, Reggio Emilia; electrical equipment by Ercole Marelli",,,https://www.ferrovie.it/portale/articoli/246/pdf,magazine,Reggiane Officine Meccaniche Italiane SpA di Reggio Emilia,Reggiane Officine Meccaniche Italiane SpA of Reggio Emilia
+RS-085-031,maker,electrical equipment: Ercole Marelli,,,https://www.ferrovie.it/portale/articoli/246/pdf,magazine,L'equipaggiamento elettrico è stato progettato e costruito dalla Ercole Marelli e C. SpA,The electrical equipment was designed and built by Ercole Marelli e C. SpA
+RS-085-031,first_built,1959,,,https://www.ferrovie.it/portale/articoli/246/pdf,magazine,costruita nel 1959,built in 1959
+RS-085-031,number_built,13 (whole class; down to 5 by January 2004),,,https://www.ferrovie.it/portale/articoli/246/pdf,magazine,"Il gruppo, che inizialmente contava 13 unità, oggi è ridotto a 5 esemplari","The group, which at first numbered 13 units, is today reduced to 5"
+RS-085-031,weight,52 tonnellate (13 tonnes per axle),t,,https://www.ferrovie.it/portale/articoli/246/pdf,magazine,"è di 52 tonnellate, a cui corrisponde un carico per asse di 13 tonnellate","it is 52 tonnes, corresponding to an axle load of 13 tonnes"
+RS-085-031,power,installed: 825 CV,CV,,https://www.ferrovie.it/portale/articoli/246/pdf,magazine,La potenza installata è di 825 CV,The installed power is 825 CV
+RS-085-031,power,at the wheel rims: over 620 CV,CV,,https://www.ferrovie.it/portale/articoli/246/pdf,magazine,una potenza resa ai cerchioni di oltre 620 CV,a power at the rims of over 620 CV
+RS-085-031,fuel_or_current,"diesel, electric transmission",,,https://www.ferrovie.it/portale/articoli/246/pdf,magazine,il motore diesel è stato costruito sempre dalle Reggiane su licenza della ditta MAN di Augsburg,the diesel engine was also built by Reggiane under licence from MAN of Augsburg
+RS-085-031,what_it_pulled,mixed line service and shunting of goods wagons,,,https://www.ferrovie.it/portale/articoli/246/pdf,magazine,"un servizio di linea promiscuo, e un servizio di manovra per lo smistamento di carri merci","mixed line service, and shunting service for sorting goods wagons"
+RS-085-031,replaced_by,"new Fiat paired railcars (planned for passenger service, 2004)",,,https://www.ferrovie.it/portale/articoli/246/pdf,magazine,pronte ad essere sostituite nel servizio viaggiatori dai nuovi binati tipo Fiat 1400,ready to be replaced in passenger service by the new Fiat 1400 type paired railcars
+RS-085-032,name,Diesel-Zarlatti locomotive,,,https://en.wikipedia.org/wiki/Diesel-Zarlatti_locomotive,Wikipedia,The Diesel-Zarlatti locomotive was a prototype railway locomotive,
+RS-085-032,kind,diesel,,,https://en.wikipedia.org/wiki/Diesel-Zarlatti_locomotive,Wikipedia,"A six-cylinder, two-stroke, diesel engine built by Fiat-San Giorgio",
+RS-085-032,country,Italy,,,https://en.wikipedia.org/wiki/Diesel-Zarlatti_locomotive,Wikipedia,built in Italy in 1929,
+RS-085-032,railroad,tested on the Rome-Lido railway,,,https://en.wikipedia.org/wiki/Diesel-Zarlatti_locomotive,Wikipedia,The tests took place on the Rome–Lido railway,
+RS-085-032,maker,Fiat-San Giorgio (diesel engine),,,https://en.wikipedia.org/wiki/Diesel-Zarlatti_locomotive,Wikipedia,"A six-cylinder, two-stroke, diesel engine built by Fiat-San Giorgio",
+RS-085-032,designer,Fausto Zarlatti and Umberto Simoni,,,https://en.wikipedia.org/wiki/Diesel-Zarlatti_locomotive,Wikipedia,based on the patents of the inventors Fausto Zarlatti and Umberto Simoni,
+RS-085-032,first_built,1929 (rebuilt from steam locomotive 910.042),,,https://en.wikipedia.org/wiki/Diesel-Zarlatti_locomotive,Wikipedia,built in Italy in 1929,
+RS-085-032,first_built,rebuilt from steam locomotive 910.042,,,https://en.wikipedia.org/wiki/Diesel-Zarlatti_locomotive,Wikipedia,steam locomotive number 910.042,
+RS-085-032,power,diesel engine: 325 hp at 450 rpm,hp,,https://en.wikipedia.org/wiki/Diesel-Zarlatti_locomotive,Wikipedia,This engine produced 325 hp at 450 rpm,
+RS-085-032,top_speed,reached on test with 101 tonnes: 74 km/h,km/h,1929,https://en.wikipedia.org/wiki/Diesel-Zarlatti_locomotive,Wikipedia,The maximum speed reached with a tail load of 101 tonnes was 74 km/h.,
+RS-085-032,fuel_or_current,diesel,,,https://en.wikipedia.org/wiki/Diesel-Zarlatti_locomotive,Wikipedia,"A six-cylinder, two-stroke, diesel engine built by Fiat-San Giorgio",
+RS-085-032,what_it_pulled,test train of 101 tonnes,,,https://en.wikipedia.org/wiki/Diesel-Zarlatti_locomotive,Wikipedia,The maximum speed reached with a tail load of 101 tonnes was 74 km/h.,
+RS-085-032,known_faults,"on test, the cooling-water pump piston broke and a brake compressor pipe came off",,,https://en.wikipedia.org/wiki/Diesel-Zarlatti_locomotive,Wikipedia,"On 17 April, the piston of the engine water circulation pump broke",
+RS-085-032,known_faults,brake compressor pipe came off,,,https://en.wikipedia.org/wiki/Diesel-Zarlatti_locomotive,Wikipedia,on 23 April a pipe attached to the Westinghouse brake compressor became detached,
