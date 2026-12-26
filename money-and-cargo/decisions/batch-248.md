@@ -12,3 +12,7 @@
 - Average pay outside transport is in costs as "everyday price". Transport branch pay is in wages, as in batch 096.
 - No site refused access and no human check appeared.
 - Gaps: no freight rates, no fares, no railway pay by job, nothing for Austria outside 1937-1938. See leads-248.csv.
+- Independent check: every figure was read again on its page and matched. Batch 064 had already used the same parliament print, so seven repeated rows (six fuel prices, the 48 local lines) were removed, and the repeated freight and passenger income was taken out of the 1919 to 1924 accounts. Two passenger-income rows without a quantity were removed because rows 021 and 026 hold the same figures. The Austrian tonne-kilometers cover goods trains only. Wagons "supplied" are wagons placed for shippers to load, not rolling stock bought, so those rows stay. Changes are in batch-248-check.csv.
+
+## After the check
+- 104 records kept, 9 removed. `tools/build.py` must not be rerun for this batch from the old data file.
