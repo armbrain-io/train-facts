@@ -1,0 +1,145 @@
+id,field,old value,new value,reason
+RS-092-001,number_built,12 for Victorian Railways: 2 steeplecab and 10 boxcab [https://en.wikipedia.org/wiki/Victorian_Railways_E_class_(electric)],10 boxcab (second batch) [https://newportrailwaymuseum.org.au/?p=467],re-sourced to museum
+RS-092-001,number_built,,2 steeplecab and 10 boxcab,kept from Wikipedia for body types
+RS-092-001,what_it_pulled,,light local freights; shunting at Warragul,museum source added
+RS-092-001,what_it_pulled,suburban goods trains; shunting,suburban goods trains and light local freights; shunting,museum source added
+RS-092-001,retired,,early 1980s (museum),museum source added
+RS-092-001,retired,,early 1980s (museum); two still shunting at Jolimont until replaced by mid-1988 (Wikipedia),new sourced field
+RS-092-001,retired,,two still shunting at Jolimont until replaced by mid-1988 (Wikipedia),disagreement kept
+RS-092-001,summary,"The Victorian Railways built this 1.5 kV DC Bo-Bo electric class in its own workshops between 1923 and 1929, two as steeplecabs and ten as boxcabs. The engines worked suburban goods trains and shunted, and four are preserved.","The Victorian Railways built this 1.5 kV DC Bo-Bo electric class in its own workshops between 1923 and 1929, two as steeplecabs and ten as boxcabs, for suburban goods trains and shunting. The Newport museum says the class was withdrawn in the early 1980s, while Wikipedia has two engines shunting until 1988, and four are preserved.",summary restated from checked facts
+RS-092-002,summary,"English Electric supplied 25 of these 1.5 kV DC Co-Co engines to the Victorian Railways in 1953-1954 for coal, passenger and goods trains. They were withdrawn by the late 1980s, and four are preserved.","English Electric supplied 25 of these 1.5 kV DC Co-Co engines to the Victorian Railways in 1953-1954 for coal, passenger and goods trains. Wikipedia says they were withdrawn by June 1987 and the museum says by 1988, and four are preserved.",disagreement now stated
+RS-092-003,railroad,,New South Wales Department of Railways,sourced field filled
+RS-092-003,railroad,,New South Wales Department of Railways,sourced field filled
+RS-092-003,designer,,New South Wales Department of Railways,sourced field filled
+RS-092-003,designer,,New South Wales Department of Railways,sourced field filled
+RS-092-004,country (quote),ordered and designed for the electrification of the Sydney to Wallerawang route over the Blue Mountains.,ordered and designed for the electrification of the Sydney to Wallerawang route over the Blue Mountains,page sentence goes on after Blue Mountains
+RS-092-004,retired,,17 January 1996,sourced field filled
+RS-092-004,retired,,17 January 1996 was the last day for the class,sourced field filled
+RS-092-004,retired,,17 January 1996 (last day of service for the class),sourced field filled
+RS-092-004,what_it_pulled,,commuter expresses The Fish and The Chips,sourced field filled
+RS-092-004,what_it_pulled,,goods trains,supports goods tag
+RS-092-004,what_it_pulled,,goods trains; commuter expresses The Fish and The Chips,sourced field filled
+RS-092-004,survivors_today,,4615 sold for preservation in 1998 (page checked 26 Dec 2026),supports preserved tag
+RS-092-004,survivors_today,,4615 sold for preservation in 1998 (page checked 26 Dec 2026),sourced field filled
+RS-092-004,tags,goods;standard-gauge;preserved,goods;passenger;standard-gauge;preserved,passenger use now sourced
+RS-092-004,summary,"Metropolitan-Vickers and Beyer-Peacock built 40 of these 1,500 V DC engines in Britain for the New South Wales Government Railways. The first entered service in June 1956.","Metropolitan-Vickers and Beyer-Peacock built 40 of these 1,500 V DC engines in Britain for the New South Wales Government Railways, and the first entered service in June 1956. They hauled goods trains and commuter expresses until the class's last day on 17 January 1996, and 4615 was sold for preservation.",summary restated from checked facts
+RS-092-006,what_it_pulled,,"Indian Pacific and Grafton Express passenger trains, up to 1994",sourced field filled
+RS-092-006,what_it_pulled,,goods trains,sourced field filled
+RS-092-006,what_it_pulled,,"goods trains; Indian Pacific and Grafton Express passenger trains, up to 1994",sourced field filled
+RS-092-006,retired,,"a farewell charter ran on 7 September 2002, after the withdrawal date",later run noted
+RS-092-006,retired,30 June 2002,30 June 2002 (a farewell charter ran on 7 September 2002),later run noted
+RS-092-006,tags,standard-gauge;preserved,goods;passenger;standard-gauge;preserved,uses now sourced
+RS-092-006,summary,"Commonwealth Engineering built 50 of these 1,500 V DC engines with Mitsubishi electrical equipment for the State Rail Authority of New South Wales, delivered from 1983 to 1986. The last one, 8650, had a Bo-Bo-Bo layout instead of Co-Co, and the class was withdrawn on 30 June 2002.","Commonwealth Engineering built 50 of these 1,500 V DC engines with Mitsubishi electrical equipment for the State Rail Authority of New South Wales, delivered from 1983 to 1986; the last, 8650, was Bo-Bo-Bo instead of Co-Co. They hauled goods and passenger trains until withdrawal on 30 June 2002, with a farewell charter that September.",summary restated from checked facts
+RS-092-007,track_gauge,"1,067 mm (3 ft 6 in) [https://en.wikipedia.org/wiki/Queensland_Railways_3100/3200_class]",3 ft 6 in (1067 mm) [https://www.siliconchip.com.au/Issue/SC/1988/October/The+Evolution+of+Electric+Railways],re-sourced to trade magazine
+RS-092-007,track_gauge,"1,067 mm (3 ft 6 in)",3 ft 6 in (1067 mm),matches new source
+RS-092-007,power,"2,900 kW (basis not stated) [https://en.wikipedia.org/wiki/Queensland_Railways_3100/3200_class]",continuous: 2.9 MW at the rail [https://www.siliconchip.com.au/Issue/SC/1988/October/The+Evolution+of+Electric+Railways],re-sourced; basis now stated
+RS-092-007,power,"2,900 kW (basis not stated)",continuous: 2.9 MW at the rail,re-sourced; basis now stated
+RS-092-007,top_speed,80 km/h (maximum; basis not stated) [https://en.wikipedia.org/wiki/Queensland_Railways_3100/3200_class],80 km/h (geared maximum) [https://www.siliconchip.com.au/Issue/SC/1988/October/The+Evolution+of+Electric+Railways],re-sourced to trade magazine
+RS-092-007,fuel_or_current,25 kV AC overhead [https://en.wikipedia.org/wiki/Queensland_Railways_3100/3200_class],25 kV 50 Hz AC overhead [https://www.siliconchip.com.au/Issue/SC/1988/October/The+Evolution+of+Electric+Railways],re-sourced to trade magazine
+RS-092-007,fuel_or_current,25 kV AC overhead,25 kV 50 Hz AC overhead,matches new source
+RS-092-007,pulling_force,,starting (short time): 375 kN,sourced field filled
+RS-092-007,pulling_force,,continuous: 260 kN at 40 km/h,sourced field filled
+RS-092-007,pulling_force,,starting (short time): 375 kN; continuous: 260 kN at 40 km/h,sourced field filled
+RS-092-008,track_gauge,"1,067 mm (3 ft 6 in) [https://en.wikipedia.org/wiki/Queensland_Railways_3500/3600_class]",3 ft 6 in (1067 mm) [https://www.siliconchip.com.au/Issue/SC/1988/October/The+Evolution+of+Electric+Railways],re-sourced to trade magazine
+RS-092-008,track_gauge,"1,067 mm (3 ft 6 in)",3 ft 6 in (1067 mm),matches new source
+RS-092-008,power,"2,890 kW (basis not stated) [https://en.wikipedia.org/wiki/Queensland_Railways_3500/3600_class]",continuous: 2.9 MW at the rail [https://www.siliconchip.com.au/Issue/SC/1988/October/The+Evolution+of+Electric+Railways],re-sourced; basis now stated
+RS-092-008,power,"2,890 kW (basis not stated)",continuous: 2.9 MW at the rail,re-sourced; basis now stated
+RS-092-008,top_speed,80 km/h (3500/3600 maximum; basis not stated) [https://en.wikipedia.org/wiki/Queensland_Railways_3500/3600_class],80 km/h (3500/3600 geared maximum) [https://www.siliconchip.com.au/Issue/SC/1988/October/The+Evolution+of+Electric+Railways],re-sourced to trade magazine
+RS-092-008,fuel_or_current,25 kV AC overhead [https://en.wikipedia.org/wiki/Queensland_Railways_3500/3600_class],25 kV 50 Hz AC overhead [https://www.siliconchip.com.au/Issue/SC/1988/October/The+Evolution+of+Electric+Railways],re-sourced to trade magazine
+RS-092-008,fuel_or_current,25 kV AC overhead,25 kV 50 Hz AC overhead,matches new source
+RS-092-008,pulling_force,,starting (short time): 375 kN,sourced field filled
+RS-092-008,pulling_force,,continuous: 260 kN at 40 km/h,sourced field filled
+RS-092-008,pulling_force,,starting (short time): 375 kN; continuous: 260 kN at 40 km/h,sourced field filled
+RS-092-007,top_speed,80 km/h (maximum; basis not stated),80 km/h (geared maximum),matches new source
+RS-092-008,top_speed,80 km/h (3500/3600 maximum; basis not stated); 100 km/h (3900 maximum; basis not stated),80 km/h (3500/3600 geared maximum); 100 km/h (3900 maximum; basis not stated),matches new source
+RS-092-007,number_built,,86 (Wikipedia),disagreement kept as a fact
+RS-092-007,number_built,76 (Queensland Railways class),76 (Queensland Museum); 86 (Wikipedia),disagreement shown
+RS-092-007,summary,"Comeng built 76 of these 25 kV AC Bo-Bo-Bo engines at Rocklea, Brisbane, between 1986 and 1989, with electrical parts by Hitachi. They hauled coal trains on the Blackwater and Goonyella lines of Queensland Railways.","Comeng built these 25 kV AC Bo-Bo-Bo engines at Rocklea, Brisbane, between 1986 and 1989, with electrical parts by Hitachi; the Queensland Museum counts 76 and Wikipedia 86. They were ordered for coal trains on the Blackwater and Goonyella lines of Queensland Railways.",summary restated from checked facts
+RS-092-008,number_built,,70 planned as the 3500 class (1988 report),disagreeing contemporary figure
+RS-092-008,number_built,"50 (3500/3600, Queensland Railways); 30 more to a modified design (3900 class)","50 (3500/3600, Queensland Railways); 30 more to a modified design (3900 class); a 1988 report gave 70 planned",disagreement shown
+RS-092-008,summary,Walkers Limited and ASEA built 50 of these 25 kV AC Bo-Bo-Bo engines for Queensland Railways coal trains from 1986 to 1988. Another 30 were built to a modified design as the 3900 class for passenger and general freight work.,"Walkers Limited and ASEA built 50 of these 25 kV AC Bo-Bo-Bo engines, ordered for Queensland Railways coal trains, from 1986 to 1988, though a 1988 magazine gave 70 as the planned total. Another 30 were built to a modified design as the 3900 class for passenger and general freight work.",summary restated from checked facts
+RS-092-009,other_names,"Stockrington Nos 55, 56 and 57; Jeffrey Serial Nos 8855-8857 and 9065","Stockrington Nos 55, 56 and 57; Jeffrey Serial Nos 8855-8857","9065 (No. 4) is a later engine with different motors, not one of the three counted"
+RS-092-010,country (quote),To provide more locomotives with the impending opening of the Ensham coal mine.,To provide more locomotives with the impending opening of the Ensham coal mine,"page has a comma, not a full stop, after mine"
+RS-092-010,what_it_pulled,,bought for traffic from the Ensham coal mine,supports goods tag
+RS-092-010,what_it_pulled,,bought for traffic from the Ensham coal mine,supports goods tag
+RS-092-011,railroad,Pacific National; BHP Mitsubishi Alliance (later orders) [https://assets.new.siemens.com/siemens/assets/api/uuid:ff2d2dd0-d11d-4867-9ea6-c3a218b21ac2/queensland-e40ac-narrow-gauge.pdf],BHP Mitsubishi Alliance (later orders) [https://assets.new.siemens.com/siemens/assets/api/uuid:ff2d2dd0-d11d-4867-9ea6-c3a218b21ac2/queensland-e40ac-narrow-gauge.pdf],quote covered only one of two operators
+RS-092-011,railroad,,Pacific National (later orders),second operator now quoted
+RS-092-011,number_built,42 ordered or in service for a second operator [https://assets.new.siemens.com/siemens/assets/api/uuid:ff2d2dd0-d11d-4867-9ea6-c3a218b21ac2/queensland-e40ac-narrow-gauge.pdf],42 ordered or in service for Pacific National [https://assets.new.siemens.com/siemens/assets/api/uuid:ff2d2dd0-d11d-4867-9ea6-c3a218b21ac2/queensland-e40ac-narrow-gauge.pdf],operator named on the page
+RS-092-011,number_built,45 ordered for Queensland Rail; 42 ordered or in service for a second operator; 12 ordered by BHP Mitsubishi Alliance,45 ordered for Queensland Rail; 42 ordered or in service for Pacific National; 12 ordered by BHP Mitsubishi Alliance,operator named on the page
+RS-092-012,fuel_or_current,,trolley wire,sourced field filled
+RS-092-012,fuel_or_current,,generator voltage 250 at no load to 285 at full load,sourced field filled
+RS-092-012,fuel_or_current,,trolley wire; generator voltage 250 at no load to 285 at full load,sourced field filled
+RS-092-013,railroad (quote),to support its iron ore operations in the Pilbara region of Western Australia,Fortescue ordered the units in 2022,old quote did not name the railroad
+RS-092-015,number_built,"8 operated by BHP, all makers [https://natrailmuseum.org.au/collections/31-search-our-collections/230-locomotives]",3 original engines (E1-E3) [https://natrailmuseum.org.au/collections/31-search-our-collections/230-locomotives],eight included four Perry-built engines (record 016); limited to this maker
+RS-092-015,number_built,,"a fourth, E4, from the same maker in 1935",limited to this maker
+RS-092-015,last_built,,1935 (E4 joined the fleet),sourced field filled
+RS-092-015,last_built,,1935 (E4 joined the fleet),sourced field filled
+RS-092-015,number_built,"8 operated by BHP, all makers","4 by Metropolitan-Vickers (E1-E3, then E4); BHP ran 8 of the type, 4 of them by Perry",limited to this maker
+RS-092-015,number_built,,"8 operated by BHP, all makers",kept total
+RS-092-015,other_names,BHP E1 to E8; Metropolitan-Vickers Iron Knob quarry locomotive,BHP E1 to E4; Metropolitan-Vickers Iron Knob quarry locomotive,E5 to E8 are the Perry engines
+RS-092-015,summary,"Metropolitan-Vickers built this 600 V DC Bo-Bo quarry engine, and E1 entered service in October 1928 hauling ore wagons at BHP's Iron Knob quarry. It was the first of eight in the fleet and is now at the National Railway Museum.","Metropolitan-Vickers built four of these 600 V DC Bo-Bo quarry engines, and E1 entered service in October 1928 hauling ore wagons at BHP's Iron Knob quarry. E1 was the first of eight that BHP operated and is now at the National Railway Museum.",summary restated from checked facts
+RS-092-016,first_built,,1942 (supplied to BHP),sourced field filled
+RS-092-016,first_built,,1942 (supplied to BHP),sourced field filled
+RS-092-016,last_built,,1954 (second pair),sourced field filled
+RS-092-016,last_built,,1954 (second pair),sourced field filled
+RS-092-016,other_names,EL1; EL2; Perry/Metropolitan-Vickers quarry electric,EL1; EL2; Perry/Metropolitan-Vickers quarry electric; BHP E5 to E8,museum fleet numbers for the Perry engines
+RS-092-016,summary,"Perry Engineering of South Australia built two of these 22-ton, 600 V DC engines for the Rapid Bay limestone quarry, and later two almost identical ones. They ran on 3 ft 6 in gauge track with nine cars in each rake.","Perry Engineering of South Australia supplied two of these 22-ton, 600 V DC engines in 1942 for BHP's Rapid Bay limestone quarry, and two almost identical ones in 1954. They ran on 3 ft 6 in gauge track with nine cars in each rake.",summary restated from checked facts
+RS-092-020,name,"General Electric 2 1/2-ton mine locomotive, Mount Morgan","General Electric mine locomotive, Mount Morgan (type TMM-5-A)",tonnage fraction is garbled at every mention in the scan
+RS-092-020,name,"General Electric 2 1/2-ton mine locomotive, Mount Morgan [http://media.lrrsa.org.au/ampo099/Light_Railways_099.pdf]","General Electric mine locomotive, Mount Morgan (type TMM-5-A) [http://media.lrrsa.org.au/ampo099/Light_Railways_099.pdf]",garbled tonnage removed from name
+RS-092-020,maker (quote),a 2~ ton machine built by the General Electric Co of the USA,machine built by the General Electric Co of the USA,garbled fraction dropped from quote
+RS-092-020,weight,2 1/2 ton,,"fraction is garbled at every mention in the scan (""2~ ton"")"
+RS-092-020,weight,2 1/2 ton,,fraction is garbled at every mention in the scan
+RS-092-020,retired (quote),at least5 of the 2~ ton locomotives were listed as being in use by the new company in 1946.,locomotives were listed as being in use by the new company in 1946,garbled fraction dropped from quote
+RS-092-020,summary,"The Mount Morgan mine in Queensland bought its first 2 1/2-ton General Electric trolley engine in 1899 and 13 more by 1911, for its 2 ft 2 in gauge tramways. Sparks from the trolley pole started fires, and electric haulage underground ended in 1914.","The Mount Morgan mine in Queensland bought its first General Electric trolley engine of this type in 1899 and 13 more by 1911, for its 2 ft 2 in gauge tramways. Sparks from the trolley pole started fires, and electric haulage underground ended in 1914.",summary restated from checked facts
+RS-092-021,number_built.exact_quote,"E class no 1, battery-electric locomotive","E 1, a sixth small battery-electric locomotive for maintenance duties",clearer quote for the single locomotive
+RS-092-022,known_faults.value,heavy sparking when three locomotives ran with only two pantographs up,heavy sparking when each locomotive ran with its own pantograph up,"page says the sparking followed the change to one pantograph per locomotive, not the two-pantograph arrangement"
+RS-092-022,known_faults.exact_quote,This often resulted in heavy sparking,This was deemed dangerous and soon each locomotive ran with its own pantograph up. This often resulted in heavy sparking,"page says the sparking followed the change to one pantograph per locomotive, not the two-pantograph arrangement"
+RS-092-022,known_faults,heavy sparking when three locomotives ran with only two pantographs up,heavy sparking when each locomotive ran with its own pantograph up,"page says the sparking followed the change to one pantograph per locomotive, not the two-pantograph arrangement"
+RS-092-022,maker.exact_quote,"The English Electric Company, of London, won the contract to supply six electric locomotives","English Electric; Dick Kerr Works, Preston, United Kingdom",quote now shows the works
+RS-092-022,first_built,1922,1922 (first run 4 August 1923),first run date added so the summary is supported
+RS-092-022,first_built.value,1922,1922,match row
+RS-092-022,first_built (fact added),,first run 4 August 1923,supports the summary
+RS-092-023,top_speed.value,maximum: 20 km/h (12 mph); kind not stated,maximum: 20 km/h; kind not stated,museum page replaces Wikipedia
+RS-092-023,top_speed.source_link,https://en.wikipedia.org/wiki/New_Zealand_EB_class_locomotive,https://collection.motat.org.nz/objects/8471,museum page replaces Wikipedia
+RS-092-023,top_speed.source_type,Wikipedia,museum,museum page replaces Wikipedia
+RS-092-023,top_speed.exact_quote,20 km/h (12 mph),were capable of speeds of 20 kph,museum page replaces Wikipedia
+RS-092-023,top_speed,maximum: 20 km/h (12 mph); kind not stated,maximum: 20 km/h; kind not stated,museum page replaces Wikipedia
+RS-092-023,summary,"The five EB class locomotives were battery-electric shunters for the workshops of New Zealand Railways, the earliest ordered in 1925 and four more in 1929. They were rebuilt as diesel-electrics from 1953, and Eb 25 and Eb 26 survive.","The five EB class locomotives were battery-electric shunters for the workshops of New Zealand Railways, the earliest ordered in 1925 and four more in 1929, and they were later rebuilt as diesel-electrics. Sources disagree on who built the last four: the Museum of Transport and Technology names Goodman of the USA, while Silver Stream Railway says Eb 26 was built at the Hutt Workshops with Goodman parts.",maker conflict now stated; 1953 is only given for single engines
+RS-092-024,wheel_arrangement (fact added),,Bo-Bo,infobox cell read on the page
+RS-092-024,wheel_arrangement,,Bo-Bo,infobox cell read on the page
+RS-092-024,what_it_pulled.value,all trains between Christchurch and Lyttelton,all duties between Christchurch and Lyttelton,"page gives 600 tons as a capability, and says duties, not trains"
+RS-092-024,what_it_pulled.value,freight trains of 600 long tons,capable of 600-long-ton freight trains,"page gives 600 tons as a capability, and says duties, not trains"
+RS-092-024,what_it_pulled.exact_quote,handling 600-long-ton (610 t; 670-short-ton) freight trains,They were capable of handling 600-long-ton (610 t; 670-short-ton) freight trains,"page gives 600 tons as a capability, and says duties, not trains"
+RS-092-024,what_it_pulled,all trains between Christchurch and Lyttelton; freight trains of 600 long tons,all duties between Christchurch and Lyttelton; capable of 600-long-ton freight trains,"page gives 600 tons as a capability, and says duties, not trains"
+RS-092-024,survivors_today.exact_quote,5 scrapped 1 preserved,Sole preserved member of the class,quote now names the engine and place
+RS-092-024,survivors_today (fact added),,EC 7 operated at Ferrymead (page as of 2026-12-21),supports the place
+RS-092-025,known_faults.exact_quote,They were shut down or removed in 1950 due to,"They were shut down or removed in 1950 due to ""ongoing reliability problems""",fuller quote
+RS-092-025,retired.exact_quote,"After being withdrawn in 1981,",After being withdrawn in 1981,comma not on page
+RS-092-025,replaced_by.value,EW class on passenger services,EW class on the Johnsonville Line,quote that states the replacement
+RS-092-025,replaced_by.exact_quote,The EW class was considered more suited to passenger services than the ED,replacement by EW class locomotives on the Johnsonville Line,quote that states the replacement
+RS-092-025,replaced_by,EW class on passenger services,EW class on the Johnsonville Line,matches the page
+RS-092-025,summary,"The ten ED class electrics for the Wellington area came from English Electric, which made one, and from the Hutt and Addington workshops of New Zealand Railways. They were hard on the track, which led to speed restrictions, and two are preserved.","The ten ED class electrics for the Wellington area came from English Electric, which made one, and from the Hutt and Addington workshops of New Zealand Railways; sources put the start of building in 1937 or 1938. They were hard on the track, which led to speed restrictions, and two are preserved.",date disagreement added
+RS-092-026,summary,"The seven EW class electrics were ordered from English Electric for New Zealand Railways and entered service around Wellington in 1952. They hauled heavy suburban trains and helped freight trains to Paekakariki, and two are preserved.","The seven EW class electrics were ordered from English Electric for New Zealand Railways and entered service around Wellington in 1952, hauling heavy suburban trains and helping freight trains to Paekakariki. A 2005 press release says they were retired between 1981 and 1990 while Wikipedia gives a last run on 20 December 1983, and two are preserved.",date disagreement added
+RS-092-027,name,New Zealand Railways EA class (1968),New Zealand EA class (1968),page does not name New Zealand Railways as operator
+RS-092-027,name.value,New Zealand Railways EA class (1968),New Zealand EA class (1968),page does not name New Zealand Railways as operator
+RS-092-027,railroad,"New Zealand Railways, Otira line; later Tranz Rail and Tranz Metro",Tranz Rail and Tranz Metro (later operators; the 1968 operator is not named),page does not name New Zealand Railways as operator
+RS-092-027,railroad.value,"New Zealand Railways, Otira line; later Tranz Rail and Tranz Metro",Tranz Rail and Tranz Metro (later operators; the 1968 operator is not named),page does not name New Zealand Railways as operator
+RS-092-027,maker (fact added),,"Toshiba Heavy Industries, Japan",supports Japan
+RS-092-027,maker,"Toshiba, Japan","Toshiba Heavy Industries, Japan",builder cell on the page
+RS-092-027,maker.value,"Toshiba, Japan",Toshiba,cited page does not say Japan
+RS-092-027,retired.exact_quote,1 November 1997 (Otira); 10 November 2011 (Wellington),10 November 2011 (Wellington),split cell; semicolon not literal
+RS-092-027,what_it_pulled (fact added),,"suburban passenger trains in Wellington, 2008 to 2011",supports the summary
+RS-092-027,what_it_pulled,"mostly freight trains, with occasional passenger trains","mostly freight trains, with occasional passenger trains; suburban passenger trains in Wellington, 2008 to 2011",supports the summary
+RS-092-028,survivors_today (fact added),,refurbishment of 15 locomotives funded in 2018,supports the figure 15
+RS-092-028,survivors_today,"13 in service, 2 under overhaul, 3 laid up, 4 scrapped (page as of 2026-12-21); work complete on 12 of the 15 refurbished locomotives (October 2025)","13 in service, 2 under overhaul, 3 laid up, 4 scrapped (page as of 2026-12-21); refurbishment of 15 funded in 2018, complete on 12 (October 2025)",split so each part has a quote
+RS-092-028,survivors_today.value,work complete on 12 of the 15 refurbished locomotives (October 2025),refurbishment complete on 12 (October 2025),quote gives only 12
+RS-092-028,summary,The 22 EF class electrics were built by Brush Traction from 1986 to 1988 and carry freight on the electrified part of the North Island Main Trunk. A plan to replace them with diesels was dropped in favour of refurbishing 15 of them.,"The 22 EF class electrics were built by Brush Traction from 1986 to 1988 and carry freight on the electrified part of the North Island Main Trunk. They became unreliable, and the refurbishment of 15 of them was funded in 2018.",dropped diesel plan had no fact in the record
+RS-092-029,weight (fact added),,20 tons each (main locomotives; loading state not stated),better source found: 1909 engineering article by C. J. Holroyde
+RS-092-029,weight,,20 tons each (main locomotives; loading state not stated),better source found: 1909 engineering article by C. J. Holroyde
+RS-092-029,top_speed (fact added),,8.2 mph when pulling (main locomotives); kind not stated,better source found: 1909 engineering article by C. J. Holroyde
+RS-092-029,top_speed,,8.2 mph when pulling (main locomotives); kind not stated,better source found: 1909 engineering article by C. J. Holroyde
+RS-092-029,track_gauge (fact added),,36 in,better source found: 1909 engineering article by C. J. Holroyde
+RS-092-029,track_gauge,915 mm,36 in; also given as 915 mm,better source found: 1909 engineering article by C. J. Holroyde
+RS-092-029,number_built (fact added),,5 at work in 1909 (three main and two gathering locomotives),better source found: 1909 engineering article by C. J. Holroyde
+RS-092-029,number_built,7 (locomotives on this railway),7 (locomotives on this railway); 5 at work in 1909 (three main and two gathering),better source found: 1909 engineering article by C. J. Holroyde
+RS-092-029,summary,"The Westport-Stockton Coal Company's electric mine railway used seven low-built mine-type locomotives fed at 275 V DC from an overhead line. The line carried coal to the railhead at Ngakawau from 1908 to 1953, when an aerial cableway replaced it.","The Westport-Stockton Coal Company's electric mine railway carried coal to the railhead at Ngakawau from 1908 to 1953, when an aerial cableway replaced it. A 1909 article describes three main locomotives of 20 tons each and two smaller gathering locomotives, while a later account counts seven low-built locomotives in all.",better source found: 1909 engineering article by C. J. Holroyde

@@ -1,0 +1,156 @@
+
+## Checking (2026-12-26 02:31 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-91-check.csv. No record was removed.
+- 10 records have a usable picture. Picture searches covered several types at a time, so some pictures may have been missed.
+- 013: no source ties the two museum cars together, so only one is used.
+- 016 rests mostly on Wikipedia, as do the class totals of 025, 027, 028, 031 and 032.
+- 027 and 032 pictures were removed: the type could not be seen.
+
+## Calls and gaps by record
+
+- RS-091-001: Top speed is the figure in the museum's data table; the page does not say whether it is a design or a service speed.
+- RS-091-001: The museum car was rebuilt at Vorchdorf after its 1963 sale, so seats and weight may not be as built.
+- RS-091-001: The page prints the buyer's name as 'Stren & Haffel'; other names give the usual spelling Stern & Hafferl.
+- RS-091-001 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-091-002: Top speed is the figure in the museum's data table; the page does not say whether it is a design or a service speed.
+- RS-091-002: The museum car itself was taken out of use in 1963; the series ran until 1966. The museum page's image name mentions Ce 36-469, an unexplained difference.
+- RS-091-002: searched, none found: all views
+- RS-091-002 (pictures): Wikimedia Commons only: Strasshof museum coach category listed by title. No picture confirmed as this type.
+- RS-091-003: Top speed is the figure in the museum's data table; the page does not say whether it is a design or a service speed.
+- RS-091-003: The museum files the car under baggage and post cars, so kind follows the batch rule.
+- RS-091-003: searched, none found: all views
+- RS-091-003 (pictures): Wikimedia Commons only: title search for Dpgh and the Strasshof museum coach category. No picture confirmed as this type.
+- RS-091-004: The page disagrees with itself on WR 1881: its text says built 1909, its table says 1908. The series years are the table's.
+- RS-091-004: Country set to Germany because the car was made in Nuremberg and first worked between Berlin and Warnemünde.
+- RS-091-004: ÖBB rebuilt the car as a service vehicle in 1952, so its present interior is not evidence of the dining car.
+- RS-091-004: searched, none found: all views
+- RS-091-004 (pictures): Wikimedia Commons only: title search for Speisewagen and the Strasshof museum coach category. No picture confirmed as this type.
+- RS-091-005: Top speed is the figure in the museum's data table; the page does not say whether it is a design or a service speed.
+- RS-091-005: This is the baggage car companion of the Donnerbüchse coach Ci 29 (RS-027-017); a different car type, so not a duplicate.
+- RS-091-005: The page's figure of more than 8250 cars by 1930 covers the whole standard coach family, so number_built is left blank.
+- RS-091-005: The page's 'driver's compartment' looks like a translation of the train guard's (Zugführer) compartment; wording kept as printed.
+- RS-091-005: The drone remark on the page is about the steel bodies of the standard coach family. The page does not say in words that the car is preserved, so survivors_today is blank.
+- RS-091-005 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-091-006: Top speed is the figure in the museum's data table; the page does not say whether it is a design or a service speed.
+- RS-091-006: The page also says the Saxon State Railway bought 65 similar cars; they are not counted here.
+- RS-091-006: The page calls the CAAE number 'ca. 33' in one place and 'alle 33' in another.
+- RS-091-006: searched, none found: all views
+- RS-091-006 (pictures): Wikimedia Commons only: searches for Csa75, Chemnitz-Aue-Adorf and Aumühle museum pictures. No picture confirmed as this type.
+- RS-091-007: The museum is unsure whether its car followed pattern sheet I 18 or I 19, does not know the maker and prints the year as '189?'.
+- RS-091-007: The page describes a preserved body with underframe but does not clearly say where it stands, so no place is given.
+- RS-091-007: searched, none found: all views
+- RS-091-007 (pictures): Wikimedia Commons only: title and text searches for C3pr and Abteilwagen. A Prussian class C3 coach, No. 1254 at Heringsdorf, was opened: its notice gives 1902 and Hofmann, Breslau, but nothing ties it to C3pr91, so it was left out. No picture confirmed as this type.
+- RS-091-008: Top speed is the figure in the museum's data table; the page does not say whether it is a design or a service speed.
+- RS-091-008: The first-class compartment car M Ib1 (RS-027-009) is a four-axle type, so this is not a duplicate.
+- RS-091-008: searched, none found: all views
+- RS-091-008 (pictures): Wikimedia Commons only: searches for AB3pr and Abteilwagen. Two inside pictures of an unnamed Prussian coach were not opened, as no type is given. No picture confirmed as this type.
+- RS-091-009: Top speed is the figure in the museum's data table; the page does not say whether it is a design or a service speed.
+- RS-091-009: Different design from RS-027-010 (pattern sheet Ib4): the VVM page says sheets D.I.21-23 came out around 1900 (700 cars, 18.55 m long), and that new sheets Ib1-Ib4 followed in 1904/5 with a higher-arched clerestory roof and 450 third-class cars.
+- RS-091-009: The museum page calls Magdeburg 1306 the last of the low-roof cars but also mentions one other four-axle compartment car with the low roof.
+- RS-091-009: searched, none found: all views
+- RS-091-009 (pictures): Wikimedia Commons only: searches for C4pr and Abteilwagen. Coach Essen 2317 at Bochum was opened; no type is given, so it was left out. No picture confirmed as this type.
+- RS-091-010: Top speed is the figure in the museum's data table; the page does not say whether it is a design or a service speed.
+- RS-091-010: The museum itself says the design 'can be regarded as' an early standard steel type; that claim is not repeated in the row.
+- RS-091-010: 331 cars in total would be a sum made here, so only the two printed figures are given.
+- RS-091-010: searched, none found: all views
+- RS-091-010 (pictures): Wikimedia Commons only: searches for Pw4pr, Gepäckwagen and Packwagen. No picture confirmed as this type.
+- RS-091-011: Top speed is the figure in the museum's data table; the page does not say whether it is a design or a service speed.
+- RS-091-011: The page speaks of side corridors and bellows gangways only for Prussian express cars in general ("mostly"), so they are not claimed for this design.
+- RS-091-011: The seat figure is in brackets on the page, which does not explain them; the car later served as an office car, so it is read as the original number.
+- RS-091-011: searched, none found: all views
+- RS-091-011 (pictures): Wikimedia Commons only: searches for C4ü and C4üpr. No picture confirmed as this type.
+- RS-091-012: Top speed is the figure in the museum's data table; the page does not say whether it is a design or a service speed.
+- RS-091-012: The page says it is not clear why the museum car stands on Görlitz II heavy bogies, so its present bogies may not be original.
+- RS-091-012: Seat figures are in brackets because the car was rebuilt in 1964; read as the original numbers.
+- RS-091-012: searched, none found: all views
+- RS-091-012 (pictures): Wikimedia Commons only: searches for Hechtwagen and AB4ü; results were mostly Dresden trams and Swiss cars. No picture confirmed as this type.
+- RS-091-013: Top speed is the figure in the museum's data table; the page does not say whether it is a design or a service speed.
+- RS-091-013: The Strasshof museum car A4üh 11 326 (type "E 28", 1930, 48 seats, series of 236) may be the same type, but no source ties it to AB4ü-28, so it is left out.
+- RS-091-013: The VVM page says there are growing calls to pass car 11516 on, so its location may change.
+- RS-091-013: Withdrawal statements cover all riveted express cars, not this class alone.
+- RS-091-013: searched, none found: all views
+- RS-091-013 (pictures): Wikimedia Commons only: searches for AB4ü and AB4ü-28. A Polish museum coach, 05 701 at Chabówka, was opened; it is not named as this type, so it was left out. No picture confirmed as this type.
+- RS-091-014: Top speed is the figure in the museum's data table; the page does not say whether it is a design or a service speed.
+- RS-091-014: '2x10' is kept as printed. The museum car was rebuilt later at its baggage end, so its present body is not fully as built.
+- RS-091-014: searched, none found: all views
+- RS-091-014 (pictures): Wikimedia Commons only: searches for Pw Post 4ü and Postwagen. No picture confirmed as this type.
+- RS-091-015: Top speed is the figure in the museum's data table; the page does not say whether it is a design or a service speed.
+- RS-091-015: The original BBÖ class letters are not on the page, so the later ÖBB number is used in the name.
+- RS-091-015: The museum also uses 'N28' for the baggage and post car Dpgh 53 714 (RS-091-003).
+- RS-091-015: searched, none found: all views
+- RS-091-015 (pictures): Wikimedia Commons only: the Strasshof museum coach category listed by title. No picture confirmed as this type.
+- RS-091-016: Wikipedia is used for type, makers, weight and withdrawal because no museum or railway page with those facts could be opened; the Dresden transport museum record supports the customer, year and gauge. The Wikipedia text came from a copy stored 9 Apr 2025.
+- RS-091-016: Wikipedia also has a further small series; only the two series confirmed word for word are recorded, and they are not added up.
+- RS-091-016: Length is the figure Wikipedia calls binding for the cars made from 1939, not a measured car.
+- RS-091-016: 3seenbahn.de (page on Mitropa dining car 1198) did not load; not tried elsewhere.
+- RS-091-016: The skirted seating cars AB4ü-38 and C4ü-38 are not recorded: only Wikipedia tables covered them.
+- RS-091-016 (pictures): The year series cannot be read from the picture; the match rests on the caption, the skirt, the class code and the painted 23.50 m length.
+- RS-091-016 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-091-017: Preserved Bghw coaches are also dated 1969 (OSEF), 1971/72 (Berlin macht Dampf), 1975 and 1977 (Leipzig).
+- RS-091-017: OSEF gives 54 seats after a 1998 modernisation; the 64-seat layout is recorded.
+- RS-091-017: The society page still reads as an older text; the coach's present location was not checked elsewhere.
+- RS-091-017 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-091-018: Top speed disagrees: Darmstadt-Kranichstein and Meiningen give 120 km/h, the Fränkische Museumseisenbahn lists 140 km/h for its 1975 WRg. Both kept.
+- RS-091-018: Weight disagrees (29 t and 33 t); different cars.
+- RS-091-018: Meiningen's 1975 car, a bistro car since 1987, has 15 seats.
+- RS-091-018 (pictures): The caption gives 87-15 602 while the short number on the side looks like 15603; not settled.
+- RS-091-018 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-091-019: Meiningen's page names the maker 'VEB Waggonbau Halberstadt'; two other societies say RAW Halberstadt, which is used.
+- RS-091-019: The Thüringer Eisenbahnverein gives its coach 66 (88) second-class seats, depending on 3 or 4 a side.
+- RS-091-019: Total built not found on an allowed page.
+- RS-091-019: searched, none found: all views
+- RS-091-019 (pictures): Wikimedia Commons only: searches for ABom and Bomz. Pictures titled Bomz520 were not opened, as the title does not tie them to this DR coach. No picture confirmed as this type.
+- RS-091-020: The museum table gives the weight as 14 t, not believable for a 23 m bogie car, so weight is left empty.
+- RS-091-020: railroad left empty: the museum page does not name the Deutsche Bundesbahn.
+- RS-091-020: The donor MCi-43 is a separate record, RS-027-022.
+- RS-091-020: searched, none found: all views
+- RS-091-020 (pictures): Wikimedia Commons only: searches for MDyg and MPw4yg. No picture confirmed as this type.
+- RS-091-021: The letters a and b mark different interior fittings, says the museum; treated as one type.
+- RS-091-021: Mail cars count as passenger cars here, as the guide says.
+- RS-091-021 (pictures): This is a Bochum car, not the Darmstadt-Kranichstein car in the record.
+- RS-091-021 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-091-022: railroad left empty: the page speaks only of 'the post' as user.
+- RS-091-022: searched, none found: all views
+- RS-091-022 (pictures): Wikimedia Commons only: searches for Post2, Post 2-a and Bahnpostwagen. No picture confirmed as this type.
+- RS-091-023: The museum also has a first-class Ame of 1969 (Städteexpress coach, type Y/B 70).
+- RS-091-023: searched, none found: all views
+- RS-091-023 (pictures): Wikimedia Commons only: searches for Y-Wagen, ABme and Bautzen. No picture confirmed as this type.
+- RS-091-024: The dates describe one car; the size of the series was not found.
+- RS-091-024: searched, none found: all views
+- RS-091-024 (pictures): Wikimedia Commons only: searches for WR4g and Mitropa Speisewagen. A 1991 picture of a red Mitropa dining car was opened, but its type is not given, so it was left out. No picture confirmed as this type.
+- RS-091-025: Weights differ by source and bogie type; Wikipedia gives 28,6 t or 31,2 t.
+- RS-091-025: The three-axle B3yg is a separate record, RS-027-025.
+- RS-091-025: Wikipedia is used only for facts the society pages lack.
+- RS-091-025 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-091-026: Maker and railway fields are blank on the operator's page, so both are left empty.
+- RS-091-026: Wikipedia says such a car ran in the Rheingold until 1980.
+- RS-091-026: searched, none found: all views
+- RS-091-026 (pictures): Wikimedia Commons only: searches for ARDmh and Barwagen. No picture confirmed as this type.
+- RS-091-027: Wikipedia (copy stored 2025-04-08) is used for the class totals; the maker's successor page could not be read.
+- RS-091-027: Many were later rebuilt or sold abroad, so more survive than the one listed.
+- RS-091-027 (pictures): A close view of lettering on Bmh 50 50 21-12 113-0 was removed at checking, as it shows no view of the coach.
+- RS-091-027 (pictures): Pictures 13-05-14-mitteleinstieg-1 and -4 on Commons are tagged GFDL 1.2 only and were left out.
+- RS-091-027 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-091-028: ÖBB prints 200 as the seat total, which is one control car plus one intermediate car, not a full set.
+- RS-091-028: The year of the 85 million schilling price is not given.
+- RS-091-028: Wikipedia copy stored 2025-04-09.
+- RS-091-028 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-091-029: Numbers are orders reported in January 2011 and March 2017, not counted deliveries.
+- RS-091-029: first_built left empty: the 2011 article gives only a planned start at the end of 2013.
+- RS-091-029: The 2017 article counts 124 cars in the 25 trainsets.
+- RS-091-029 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-091-030: The page describes one prototype; whether a series followed was not found.
+- RS-091-030: 'Velin' and 'duch' are the page's own spellings.
+- RS-091-030: searched, none found: all views
+- RS-091-030 (pictures): Wikimedia Commons only: searches for WLABme. No picture confirmed as this type.
+- RS-091-031: Wikipedia dates the type 1962, the owner dates car 11 105 to 1963; both kept.
+- RS-091-031: The kitchen layout comes from the Wikipedia quote: 'bei dem sich Küche und Spülküche voneinander getrennt auf zwei Ebenen befanden'.
+- RS-091-031: Rheingold dome car is a separate record, RS-027-029.
+- RS-091-031: searched, none found: all views
+- RS-091-031 (pictures): Wikimedia Commons only: searches for WR4üm and Buckelspeisewagen. No picture confirmed as this type.
+- RS-091-032: Building dates, makers, totals and length rest on Wikipedia, whose article carries a single-source notice; copy stored 2026-11-30.
+- RS-091-032: ÖBB's Cityshuttle page does not name the Schlieren type; the link is Wikipedia's "currently branded as the CityShuttle". Seats are from ÖBB.
+- RS-091-032: searched, none found: all views
+- RS-091-032 (pictures): A 2004 CityShuttle train led by control car 80-73 009-7 was removed at checking: neither caption nor record ties it to the Long Schlieren.
+- RS-091-032 (pictures): Older Schlierenwagen pictures on Commons may show the short type and were left out.
