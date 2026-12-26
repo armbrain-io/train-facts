@@ -1,0 +1,158 @@
+
+## Checking (2026-12-26 06:49 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-98-check.csv. No record was removed. 024 to 030 were never used.
+- 12 records have a usable picture.
+- 001 to 003 and 006 to 009 have no wheel arrangement or weight; 006/007 and 008/009 may be the same types.
+- 023 rests almost wholly on Wikipedia. 021: the sources disagree on power.
+- No citable source was found for South American countries other than Brazil and Chile.
+- 014 and 022: one picture each was removed because the class could not be seen.
+
+## Calls and gaps by record
+
+- RS-098-001: The power list is table X-4 of E. Romero de Oliveira's chapter, credited to the railway's mechanical engineering department (1935). Dates there are the railway's list years, not proven building years.
+- RS-098-001: The chapter's text says 5 GE passenger and 7 GE freight engines at the opening; its own table lists 4 and 8. The table is used, the text noted.
+- RS-098-001: Checker: the 1929 annual report counts 41 electric locomotives, all in the 1.60 m gauge column, which equals the sum of the list for 1922-1929.
+- RS-098-001: searched, none found: side, front, interior, drawing
+- RS-098-001 (pictures): Shared Commons listing of the electric locomotives of Brazil category (201 titles; the 92 not from Paranapiacaba, Catavento, Bauru or the Gentile series read in full, plus the first 50 overall).
+- RS-098-001 (pictures): Caption dates the engine 1921, the record's list 1922. License: Commons marks the permission as confirmed.
+- RS-098-002: The power list is table X-4 of E. Romero de Oliveira's chapter, credited to the railway's mechanical engineering department (1935). Dates there are the railway's list years, not proven building years.
+- RS-098-002: The chapter's text says 5 GE passenger and 7 GE freight engines at the opening; its own table lists 4 and 8. The table is used, the text noted.
+- RS-098-002: Checker: the 1929 annual report counts 41 electric locomotives, all in the 1.60 m gauge column, which equals the sum of the list for 1922-1929.
+- RS-098-002: searched, none found: side, front, interior, drawing
+- RS-098-002 (pictures): Shared Commons listing of the electric locomotives of Brazil category (201 titles; the 92 not from Paranapiacaba, Catavento, Bauru or the Gentile series read in full, plus the first 50 overall).
+- RS-098-002 (pictures): Caption dates the engine 1921, the record's list 1922. License: Commons marks the permission as confirmed.
+- RS-098-003: The power list is table X-4 of E. Romero de Oliveira's chapter, credited to the railway's mechanical engineering department (1935). Dates there are the railway's list years, not proven building years.
+- RS-098-003: The 1926 engine is joined to the 1922 pair because maker, use and power match; the source does not call them one class.
+- RS-098-003: Checker: the 1929 annual report counts 41 electric locomotives, all in the 1.60 m gauge column, which equals the sum of the list for 1922-1929.
+- RS-098-003: searched, none found: front, interior, drawing
+- RS-098-003 (pictures): Shared Commons listing of the electric locomotives of Brazil category (201 titles; the 92 not from Paranapiacaba, Catavento, Bauru or the Gentile series read in full, plus the first 50 overall).
+- RS-098-003 (pictures): Tagged public domain for Brazil only, with a GFDL tag but no sign that the tagger held the rights: DO NOT USE.
+- RS-098-004: The power list is table X-4 of E. Romero de Oliveira's chapter, credited to the railway's mechanical engineering department (1935). Dates there are the railway's list years, not proven building years.
+- RS-098-004: Decree 16.315 (9 Jan 1924) approves the first five, decree 17.191-A (13 Jan 1926) four more 'duplicates with agreed modifications'. The price is printed only with '$', without naming the currency; kept as printed.
+- RS-098-004: Decree also states 'Steple type cab' (steeple cab), useful for the build note; the 1926 text mentions a central cab, GE-255 motors and a spring pantograph.
+- RS-098-004: searched, none found: side, front, interior, drawing
+- RS-098-004 (pictures): Shared Commons listing of the electric locomotives of Brazil category (201 titles; the 92 not from Paranapiacaba, Catavento, Bauru or the Gentile series read in full, plus the first 50 overall).
+- RS-098-004 (pictures): The caption says four were built but gives nine numbers; the record's 5 + 4 agrees with the numbers. License: Commons marks the permission as confirmed.
+- RS-098-005: The power list is table X-4 of E. Romero de Oliveira's chapter, credited to the railway's mechanical engineering department (1935). Dates there are the railway's list years, not proven building years.
+- RS-098-005: Power differs: 2,130 HP (railway list) and 2,340 hp (Science Museum Group caption); both kept.
+- RS-098-005: The museum caption is undated and names no builder in the line itself; it is matched on railway and builder's photo box, one engine only in the railway's list.
+- RS-098-005: Museu Catavento's page dates its engine 1899, which cannot be reconciled, so nothing from it is used as fact.
+- RS-098-005: searched, none found: front, interior, drawing
+- RS-098-005 (pictures): Shared Commons listing of the electric locomotives of Brazil category (201 titles; the 92 not from Paranapiacaba, Catavento, Bauru or the Gentile series read in full, plus the first 50 overall).
+- RS-098-005 (pictures): Another picture of No. 330 (GFDL only) was not used; a close view of a wheel and gear was opened and left out: at most two per type.
+- RS-098-006: The power list is table X-4 of E. Romero de Oliveira's chapter, credited to the railway's mechanical engineering department (1935). Dates there are the railway's list years, not proven building years.
+- RS-098-006: Kept apart from the 1928 Westinghouse freight engines because the power differs (1,610 against 1,590 HP).
+- RS-098-006: Checker: the 1929 annual report counts 41 electric locomotives, all in the 1.60 m gauge column, which equals the sum of the list for 1922-1929.
+- RS-098-006: searched, none found: all views
+- RS-098-006 (pictures): Shared Commons listing of the electric locomotives of Brazil category (201 titles; the 92 not from Paranapiacaba, Catavento, Bauru or the Gentile series read in full, plus the first 50 overall).
+- RS-098-006 (pictures): The preserved Fepasa 6413 (caption: Baldwin-Westinghouse, built between 1927 and 1928, once no. 218) could belong to this record or to its neighbor; the caption does not decide it, so it was not used.
+- RS-098-007: The power list is table X-4 of E. Romero de Oliveira's chapter, credited to the railway's mechanical engineering department (1935). Dates there are the railway's list years, not proven building years.
+- RS-098-007: Checker: the 1929 annual report counts 41 electric locomotives, all in the 1.60 m gauge column, which equals the sum of the list for 1922-1929.
+- RS-098-007: searched, none found: all views
+- RS-098-007 (pictures): Shared Commons listing of the electric locomotives of Brazil category (201 titles; the 92 not from Paranapiacaba, Catavento, Bauru or the Gentile series read in full, plus the first 50 overall).
+- RS-098-007 (pictures): The preserved Fepasa 6413 (caption: Baldwin-Westinghouse, built between 1927 and 1928, once no. 218) could belong to this record or to its neighbor; the caption does not decide it, so it was not used.
+- RS-098-008: The power list is table X-4 of E. Romero de Oliveira's chapter, credited to the railway's mechanical engineering department (1935). Dates there are the railway's list years, not proven building years.
+- RS-098-008: The 1930 freight engines have the same power but another use, so they have their own record (RS-098-009); the source does not say whether they shared a design.
+- RS-098-008: Checker: the 1929 annual report counts 41 electric locomotives, all in the 1.60 m gauge column, which equals the sum of the list for 1922-1929.
+- RS-098-008: searched, none found: all views
+- RS-098-008 (pictures): Shared Commons listing of the electric locomotives of Brazil category (201 titles; the 92 not from Paranapiacaba, Catavento, Bauru or the Gentile series read in full, plus the first 50 overall).
+- RS-098-008 (pictures): The five "Russas" 450-454 on Commons are GE engines too, but nothing on their pages ties them to this record; not used.
+- RS-098-009: The power list is table X-4 of E. Romero de Oliveira's chapter, credited to the railway's mechanical engineering department (1935). Dates there are the railway's list years, not proven building years.
+- RS-098-009: Same power as RS-098-008; the source does not say whether they shared a design.
+- RS-098-009: searched, none found: all views
+- RS-098-009 (pictures): Shared Commons listing of the electric locomotives of Brazil category (201 titles; the 92 not from Paranapiacaba, Catavento, Bauru or the Gentile series read in full, plus the first 50 overall).
+- RS-098-009 (pictures): No title or caption read names the 1930 GE freight engines.
+- RS-098-010: The power list is table X-4 of E. Romero de Oliveira's chapter, credited to the railway's mechanical engineering department (1935). Dates there are the railway's list years, not proven building years.
+- RS-098-010: Checker: the 1929 annual report counts 41 electric locomotives, all in the 1.60 m gauge column, which equals the sum of the list for 1922-1929.
+- RS-098-010: Checker: the journal also prints 110 km/h, 540 HP per motor and 1500 V in one sentence, which does not fit this 3,000 V railway and may describe another engine, so not used.
+- RS-098-010: searched, none found: side, front, interior, drawing
+- RS-098-010 (pictures): Shared Commons listing of the electric locomotives of Brazil category (201 titles; the 92 not from Paranapiacaba, Catavento, Bauru or the Gentile series read in full, plus the first 50 overall).
+- RS-098-010 (pictures): Published by SBB Historic from its own collection of maker's sheets.
+- RS-098-010 (pictures): Two other pictures of the engine (unknown author) were not used.
+- RS-098-010 (pictures): TIFF file; viewed as the JPEG preview.
+- RS-098-011: The newspaper calls the engines 'locomotivas V8'.
+- RS-098-011: Matched by wheel arrangement and class name: the 1939 report names neither maker nor 'V8'; the newspaper names maker, V8 and the total of 22.
+- RS-098-011: The newspaper says the engines date from the end of the 1950s, which conflicts with the railway's report on 1939 (dated May 1940); first_built left empty.
+- RS-098-011: The archive.org item title says 1940 fiscal year, but the text itself covers 1939.
+- RS-098-011: Capital account figure for the four engines (about 4,088 contos) is poor OCR, not used as a price.
+- RS-098-011: searched, none found: side, interior, drawing
+- RS-098-011 (pictures): Shared Commons listing of the electric locomotives of Brazil category (201 titles; the 92 not from Paranapiacaba, Catavento, Bauru or the Gentile series read in full, plus the first 50 overall).
+- RS-098-012: Power differs: 440 HP 'normal' (decree 17.235, 3 March 1926) and 600 hp (Science Museum Group caption); ratings may differ, both kept.
+- RS-098-012: No. 400 is matched to the contract by railway, year and 1,500 V; the caption itself names no maker.
+- RS-098-012: The decree does not use the word electric in item g; the contract is for electrification.
+- RS-098-012: searched, none found: all views
+- RS-098-012 (pictures): Shared Commons listing of the electric locomotives of Brazil category (201 titles; the 92 not from Paranapiacaba, Catavento, Bauru or the Gentile series read in full, plus the first 50 overall).
+- RS-098-012 (pictures): A 1950s picture of Metropolitan-Vickers engines of the Rede Mineira (unknown author) is captioned as new engines of that decade; not this type and not opened.
+- RS-098-013: The brochure is a scan of a Vulcan Foundry publication hosted by a Newton-le-Willows local-history site; treated as a maker's document. The website itself is not used as an authority.
+- RS-098-013: Tons taken as British long tons (British maker).
+- RS-098-013: 'This was completed in 1950' may refer to the electrification, so first_built is empty; a museum photo entry is dated 1953.
+- RS-098-013: Brochure also says for build notes: streamlined nose-ends, finish painted in maroon with chromium bands, 15 ft 9 in bogie wheelbase.
+- RS-098-013: 'Pimentinha' is a nickname from enthusiast pages, listed only for searching.
+- RS-098-013: searched, none found: side, interior, drawing
+- RS-098-013 (pictures): Shared Commons listing of the electric locomotives of Brazil category (201 titles; the 92 not from Paranapiacaba, Catavento, Bauru or the Gentile series read in full, plus the first 50 overall).
+- RS-098-013 (pictures): The road number 9007 is not in the record. The 1964 picture (public-domain tag for Brazil only) was opened for comparison and not listed.
+- RS-098-014: Only the journal abstracts were open. The maker is not in the abstract's quoted words, so maker is empty.
+- RS-098-014: A 1943 abstract says the engines 'will be the most powerful 3,000-volt narrow-gauge units ever built'; a forecast by the railway's author, kept here only.
+- RS-098-014: 1-C+C-1 and Loba come from hobby pages: search terms only.
+- RS-098-014: searched, none found: all views confirmed for this class
+- RS-098-014 (pictures): Shared Commons listing of the electric locomotives of Brazil category (201 titles; the 92 not from Paranapiacaba, Catavento, Bauru or the Gentile series read in full, plus the first 50 overall).
+- RS-098-014 (pictures): The record covers the first twenty; that 2013 was one of them is not proved. License: Commons marks the permission as confirmed.
+- RS-098-014 (pictures): Small picture (500 pixels wide).
+- RS-098-014 (pictures): Checker removed P01: Class not confirmed: the record gives no road numbers, maker, wheel arrangement or 'Loba' name, the caption does not name the Sorocabana, and nothing shows that 2013 was one of the first twenty
+- RS-098-015: Stadler gives 760 kN starting effort; the 2012 trade article gives 700 kN. Stadler's figure used.
+- RS-098-015: The article says seven engines replace nine dating from 1972 (the Hitachi rack engines); no record made for those because no citable source gave their data.
+- RS-098-015: searched, none found: side, front, interior, drawing
+- RS-098-015 (pictures): Shared Commons listing of the electric locomotives of Brazil category (201 titles; the 92 not from Paranapiacaba, Catavento, Bauru or the Gentile series read in full, plus the first 50 overall).
+- RS-098-015 (pictures): A second, more distant picture of the same engine was opened and left out.
+- RS-098-016: Vale's 2022 page says received July 2020, while the July 2020 announcement only expected a pilot in the second half of the year; the operator's later date is used.
+- RS-098-016: 24 hours of running before recharging is a maker's expectation, left out of the row.
+- RS-098-016: searched, none found: all views
+- RS-098-016 (pictures): One Commons search for the EMD Joule by its names: no results.
+- RS-098-017: The sheet describes one engine, E-2803. The class label E-28 follows its number; number built, weight, power and wheels were not found in an allowed source.
+- RS-098-017: The sheet cites Decreto Exento 768 of 20 July 1998 as the monument decree.
+- RS-098-017: uchile.cl (Anales del Instituto de Ingenieros) returned an access check on eight addresses on several of its subdomains; the whole site was then left alone and no copy was sought.
+- RS-098-017: libraryarchives.metro.net (Electric Railway Journal, 22 April 1922) failed to load and was not sought elsewhere.
+- RS-098-017: searched, none found: all views
+- RS-098-017 (pictures): Shared Commons listing of the electric locomotives of Chile category (40 titles, all read).
+- RS-098-017 (pictures): One search for E-28 and E-2803: no results.
+- RS-098-018: Arrival years 1961-1962 are delivery, not building, so first_built and last_built are empty.
+- RS-098-018: The 130 to 140 km/h figure comes from a general magazine; it does not say whether it is a design or a working speed. It is given here as a running speed.
+- RS-098-018: The Breda archive photos (3000 V, about 1961) do not name the class, so voltage is left out.
+- RS-098-018: uchile.cl (Anales del Instituto de Ingenieros) returned an access check on eight addresses on several of its subdomains; the whole site was then left alone and no copy was sought.
+- RS-098-018: searched, none found: side, interior, drawing
+- RS-098-018 (pictures): Shared Commons listing of the electric locomotives of Chile category (40 titles, all read).
+- RS-098-019: Scanned text splits numbers ("85-6 0" = 85.60, "4 0" = 40, "20 0" = 200, "74 0" = 740, hyphen = decimal point); quotes are left as the scan gives them.
+- RS-098-019: The length over buffers is garbled in the scan and is left out.
+- RS-098-019: Four motors drive the wheels and two the rack pinions, one motor per pinion; the rack is Abt, three bars. The body is two halves joined by bellows with a cab at each outer end.
+- RS-098-019: No building or entry-into-service date is given in the article. Wikipedia says the line was electrified in 1927.
+- RS-098-019: The E-100 class label comes from a photo-collection category title seen in search results only.
+- RS-098-019: uchile.cl (Anales del Instituto de Ingenieros) returned an access check on eight addresses on several of its subdomains; the whole site was then left alone and no copy was sought.
+- RS-098-019: searched, none found: front, interior, drawing
+- RS-098-019 (pictures): Shared Commons listing of the electric locomotives of Chile category (40 titles, all read).
+- RS-098-019 (pictures): P01 is a printed halftone with false color specks: treated as black and white. P01 date is the one on the file page.
+- RS-098-019 (pictures): P02 is a TIFF; viewed as the JPEG preview.
+- RS-098-019 (pictures): Two public-domain-tagged pictures (one unknown author, one maker's) were not opened: better licensed ones exist.
+- RS-098-020: The year 1927 and the 2016 retirement are single table cells on the Wikipedia page (row GE, electric, BoBo, 601-607), so their quotes are one number each. Another Wikipedia page says the railway closed in 2015.
+- RS-098-020: 2009 magazine says "80-year-old", which fits the late 1920s.
+- RS-098-020: A power figure of 970 in the Wikipedia table has no clear unit and is left out. Wikipedia also says No. 602 was wrecked in the 1990s, against seven at work in 2009 in the magazine: unresolved.
+- RS-098-020: The plate reading 134/134 may be the weight in thousands of pounds; no source says so, so weight is empty.
+- RS-098-020: searched, none found: front, drawing
+- RS-098-020 (pictures): Shared Commons listing of the electric locomotives of Chile category (40 titles, all read).
+- RS-098-021: The two articles disagree on power: four 600 kW motors in one, a 1,600 kW motor in the 2013 supplement. Both kept.
+- RS-098-021: The total of 10 is added up from the article. The article page shows no date; the latest unit came after 2012.
+- RS-098-021: The 2013 supplement gives width 2.9 m and height 4 m, and names Codelco but not El Teniente; the weight, maker and 2,400 t train match.
+- RS-098-021: The 2013 supplement prints 256 kN for a different engine, the 108 mt type for LKAB, while the other article prints 256 kN for the 130 mt type. Kept as the second article has it; treat with care.
+- RS-098-021: searched, none found: all views
+- RS-098-021 (pictures): One Commons search for El Teniente locomotives: nothing fitting in the first 20 titles except a smaller Schalke engine (see RS-098-022).
+- RS-098-022: The article speaks of 22 units bought in all; taking away ten 130 t engines would leave twelve, but the article does not say so, so number_built is empty.
+- RS-098-022: searched, none found: all views confirmed for this class
+- RS-098-022 (pictures): One Commons search for El Teniente locomotives.
+- RS-098-022 (pictures): "Copyrighted free use" is not one of the accepted licenses, and the page data read does not show that the maker gave it: DO NOT USE.
+- RS-098-022 (pictures): The date is the one on the file page and may not be the date of the photograph.
+- RS-098-022 (pictures): Checker removed P01: Class not confirmed: the record is a battery and trolley type; the caption gives trolley wire only, the page files it under diesel locomotives, and the picture shows a tank with a filler or outlet on the side
+- RS-098-023: Only Wikipedia was found; enthusiast photo pages were not used. The quotes are single cells of the fleet table row for 651-656.
+- RS-098-023: The table's power figure 1200 has no clear unit and is left out.
+- RS-098-023: Wikipedia's claim that these were the first made in Chile is not checked elsewhere.
+- RS-098-023: searched, none found: drawing
+- RS-098-023 (pictures): Shared Commons listing of the electric locomotives of Chile category (40 titles, all read).
