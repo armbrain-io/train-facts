@@ -2,7 +2,7 @@
 
 Sourced railroad money and cargo figures, 1830 to today, for game designers: freight rates, passenger fares, wages, running costs, company earnings and what was shipped where.
 
-**Rows are unchecked until their batch's file in `progress/` says `done`.** An empty field means the source did not give it. Nothing is guessed. Amounts are as printed, in their own currency and year, with no inflation adjustment and no currency conversion. Where the currency reads like `$ (as printed)` or `£ (as printed)`, the cited page shows only the sign; read it with the row's country and year.
+**Rows are unchecked until their batch's file in `progress/` says `done`.** An empty field means the source did not give it. Nothing is guessed. That includes `country`: it is left empty on purpose where no opened page names the country (see that batch's file in `decisions/`). Amounts are as printed, in their own currency and year, with no inflation adjustment and no currency conversion. Where the currency reads like `$ (as printed)` or `£ (as printed)`, the cited page shows only the sign; read it with the row's country and year.
 
 ## Files
 
