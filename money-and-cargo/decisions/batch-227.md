@@ -5,9 +5,9 @@
 ## Choices
 - Fares have no year: the guide is dated 1905 on its title page but does not date the fares. The summaries say so.
 - Fractions of a piastre are given as decimals (35½ is 35.5) and the printed form is in the summary and quote.
-- "Pi. Gold" and "Pi. G." are entered as gold piastres. The Budscha fare is printed "Pi. S."; the key to that mark was not found on the pages read, so the currency keeps the mark.
+- "Pi. Gold" and "Pi. G." are entered as gold piastres. The Budscha fare is printed "Pi. S.", which page 194 of the guide explains as silver piastres.
 - Where the guide prints the class names once and then a list of prices, the class follows the printed order and the summary says so.
-- Budscha and the inland lines from Smyrna leave from the Punta station, which the guide ties to the Ottoman Smyrna and Aidin Railway. Burnabad, Soma and Menemen are put under the French company because the guide starts them from its Basma Chané station or runs them over its Magnesia line.
+- Page 194 of the guide names the railways at Smyrna: the Ottoman Smyrna and Aidin Railway (Punta station) for Budscha, Ephesus and the Maeander valley, and the Smyrna-Kassaba-Bahn (Basma Chané station) for Magnesia, Bergama, Sart, Afiun Karahissar and Burnabad. Page 236 calls the second a French company. Soma and Menemen are stops on its routes to Bergama.
 - The Smyrna to Sardes distance is blurred on the scan (124 or 121 km), so it is left out.
 - Adrianople to Constantinople: three fares are printed without class names. Only the dearest is a record; the other two are in its summary.
 - Country quote for the fares comes from the guide's introduction (Türkei).
@@ -25,3 +25,6 @@
 - memoriachilena.gob.cl report files and HathiTrust: not opened.
 ## Gaps
 - No freight rates were found for either country in this batch. The 1930 report says the private Chilean lines had no uniform freight rates and gives no price list on the pages found. No Chile fares were found beyond those in batch 057.
+
+## After the check
+- 106 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
