@@ -12,9 +12,9 @@
 - The Colombian tariffs print only "$", so the currency follows batch 071.
 - The La Vela-Coro fare is printed "$1.25 bolivares". The word is followed and the summary says so.
 - Brazilian legs of the Montevideo to Rio route keep the printed form, such as 29$200.
-- Antioquia freight: the tonne-kilometer unit is printed once, beside second-class goods of the Nus section. The Porce column prints only class names, so those rows name no goods.
+- Antioquia freight: the tonne-kilometer unit is printed once, beside second-class goods of the Nus section. It is read as covering the rest of the list, and each summary says so. The Porce column prints only class names, so those rows name no goods.
 - Antioquia first-class freight (gold, silver, money) is left out: "% ad valorem..$ 0.03" does not say clearly what is charged.
-- Car and river steamer tickets are under costs as everyday price. Boats run by the Santa Marta Railway itself are under fares.
+- Car and river steamer tickets are under costs as everyday price. Boats run by the Santa Marta Railway itself are there too (moved from fares by the checker).
 - Repeats of the same fare in other town entries (Tucacas, La Guaira, Quito) are not entered twice.
 - Left out as rough or converted figures: 1920 fares to La Paz from Antofagasta ("approximate fare, $20") and Arica ("about $13"), hotel price ranges, and the "about $80" total from Buenos Aires to La Paz. The 38.90-boliviano Atocha to La Paz fare is already in batch 240.
 
@@ -31,3 +31,9 @@
 ## Gaps
 - No railway pay found. A few searches and one 1894 bulletin gave nothing, so pay is still thin for all these countries.
 - No rows for El Salvador, Honduras, Costa Rica, Panama or Haiti. No fares before about 1909 or after 1922.
+
+## After the independent check
+- Removed: the 1920 Buenos Aires to Uyuni fare (it includes a car stage) and the Villazon to Atocha car fare (already in batch 240), with the Bolivia game note that rested on it.
+
+## After the check
+- 91 records kept, 2 removed. `tools/build.py` must not be rerun for this batch from the old data file.
