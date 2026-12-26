@@ -1,0 +1,16 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-242-001,Jamaica,,1921,everyday price,bus seat between Danks and Chapelton,1/6,GBP (s d),other: seat,Buses met the trains at Danks station.
+COST-242-002,Jamaica,,1921,everyday price,buggy hire in Clarendon,20,"s. (shillings, as printed)",day,For more than a day the price was 18 shillings a day.
+COST-242-003,Jamaica,,1921,everyday price,motor car hire in Clarendon,1/6,GBP (s d),mile,"Rate asked by a list of car owners, among them May Pen and Chapelton people."
+COST-242-004,Jamaica,,1921,everyday price,bus ride in Spanish Town,6,"d. (pence, as printed)",other: person,Buses met each train. Just outside the town the fare was 1/ a person.
+COST-242-005,Jamaica,,1920,everyday price,hackney carriage ride within one district of Kingston,6,"d. (pence, as printed)",other: person,"Set by a town regulation of April 12, 1920, for rides between 6 a.m. and 10 p.m."
+COST-242-006,Jamaica,Jamaica Government Railway,1921,everyday price,"storage of an article of baggage at the station, not exceeding 56 lbs.",2,"d. (pence, as printed)",other: 24 hours or part,Charge for leaving bags at the station before the hour when baggage was checked.
+COST-242-007,Trinidad,,1932,everyday price,"day's pay, unskilled Agricultural work",40,"c. (as printed, beside $)",day,"The range ran from 40 cents to $1.20 a day, for a 54-hour week."
+COST-242-008,Trinidad,,1932,everyday price,"day's pay, skilled Agricultural work",1.20,$ (as printed),day,"The range ran from $1.20 to $3.00 a day, for a 54-hour week."
+COST-242-009,Trinidad,,1932,everyday price,"month's pay, Domestic Service",4.00,$ (as printed),month,"The range ran from $4 to $12 a month with board, for days of 12 to 15 hours."
+COST-242-010,Trinidad,,1932,everyday price,"day's pay, Public Works Department men",66,"c. (as printed, beside $)",day,"Average daily pay for a 9-hour day, 52 officers and 3 messengers not counted."
+COST-242-011,Trinidad,,1913-14,everyday price,"day's pay, Labourer on the land",10d.,GBP (s d),day,Average pay. Farm labourers averaged 10d. to 2/1 a day.
+COST-242-012,Trinidad,,1913-14,everyday price,"day's pay, Driver on the land",2/1,GBP (s d),day,"Average pay. Listed with farm work, so not a train driver. The range ran from 2/1 to 3/4 a day."
+COST-242-013,Trinidad,,1913-14,everyday price,"day's pay, Carpenter",2/6,GBP (s d),day,Average pay. The range ran from 2/6 to 3/4 a day.
+COST-242-014,Trinidad,,1913-14,everyday price,"pay for making a suit, Journeyman tailor",1,£ (as printed),other: suit,Average pay. Tailors were paid by the suit.
+COST-242-015,Trinidad,,1913-14,everyday price,"year's pay, Cook (female)",15,£ (as printed),year,Average pay. The range ran from £15 to £20 a year.
