@@ -1,0 +1,192 @@
+
+## Checking (2026-12-26 17:56 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-117-check.csv.
+- RS-117-032 was never filled. Its number is not used.
+- 30 records have a usable picture. The Soo Line F-22 (019) has none.
+- RS-117-004, 008, 015 and 016 describe single engines.
+- Survivor status is dated, not rechecked, for 009, 010, 014 and 015.
+- RS-117-014 and 029 rest partly on Wikipedia.
+
+## Calls and gaps by record
+
+- RS-117-001: Museum's weight figure is in tons, kind of ton and loading not stated; no metric conversion given.
+- RS-117-001: Name William Mason was given only in 1927; driver diameter 60 in on the same page.
+- RS-117-001: searched, none found: front, drawing
+- RS-117-001 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-001 (pictures): The record says the engine was altered in 1927 for exhibition, so its look may differ from 1856.
+- RS-117-002: The dataset holds camelbacks (CNJ 592) and other B&O engines but no Camel type. Page says Samuel J. Hayes joined the Camel body to a 4-6-0 in 1853.
+- RS-117-002: searched, none found: cab, drawing
+- RS-117-002 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-003: Museum's weight figure is in tons, kind of ton and loading not stated; no metric conversion given.
+- RS-117-003: Class was named after Presidents; colours olive green with gold and maroon trim until 1944, then blue, per the page.
+- RS-117-003: conv for speed uses the upper figure of 80-85 mph
+- RS-117-003: searched, none found: side, three-quarter, cab, drawing
+- RS-117-003 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-003 (pictures): Only the front is seen in the two pictures used, so the notes cover no other part.
+- RS-117-004: number_built left empty: the page calls the engine one-of-a-kind but also speaks of a class.
+- RS-117-004: The maker line names A.J. Cromwell with the railroad; read as designer.
+- RS-117-004: searched, none found: cab, drawing
+- RS-117-004 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-005: Page: streamlined shell painted C&O Orange; meant for the proposed Chessie train, which was dropped. Retirement year not given clearly, so left out.
+- RS-117-005: searched, none found: side, cab, drawing
+- RS-117-005 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-005 (pictures): The wide lens in the 2017 picture bends shapes; do not take proportions from it.
+- RS-117-006: Weight and pull appear under a heading of 1927 (Original 1830); treated as the replica's. The page's Speed line says 13 mph.
+- RS-117-006: Upright boiler and geared drive per the page.
+- RS-117-006: The page calls the horse race a legend; not used as a fact.
+- RS-117-006: searched, none found: side, front, drawing
+- RS-117-006 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-006 (pictures): Three Commons files titled or captioned Tom Thumb (November 2012, October 2017, September 2025) were opened and show the engine lettered Atlantic, 1832; not used.
+- RS-117-006 (pictures): The pictures are dark; fine detail is hard to see.
+- RS-117-007: The page says No. 147 was retired and shown at the Chicago exposition, without a clear year, so retired is empty.
+- RS-117-007: searched, none found: cab, drawing
+- RS-117-007 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-007 (pictures): The file name says January 2015, but the caption gives April 17, 2015.
+- RS-117-008: The museum says it was the largest locomotive ever produced at the time; kept here as a claim only.
+- RS-117-008: number_built left empty: the page's 'over 1,000 improved units' is unclear.
+- RS-117-008: nationalrailroad.org is the museum's new address.
+- RS-117-008: searched, none found: cab, drawing
+- RS-117-008 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-008 (pictures): The wide lens in the side view bends shapes; do not take proportions from it.
+- RS-117-009: Form printed length is garbled by the scan (70 ft 11 1/2 in or similar), so length left out.
+- RS-117-009: Class letter differs between sources (K-1, K-2, K-2A); the form's K-2A used.
+- RS-117-009: The form's claim to be the oldest Pacific left was not used.
+- RS-117-009: Survivor status dated 1974; not rechecked.
+- RS-117-009: searched, none found: cab, drawing
+- RS-117-009 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-010: Earlier H-6 engines from Alco are not covered here.
+- RS-117-010: Order was first 25, cut to 10.
+- RS-117-010: Survivor status dated 2002; not rechecked (No. 1309 may have moved since).
+- RS-117-010: Form speaks of about 20-25 mph for Mallets.
+- RS-117-010: searched, none found: side, cab, drawing
+- RS-117-010 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-011: The museum gives 272,900 lb and the nomination 272,940 lb.
+- RS-117-011: Museum lists 205 psi, the nomination 200 psi.
+- RS-117-011: goods tag rests on the nomination's line 'painted the traditional black for freight locomotives'.
+- RS-117-011: Museum text says 484 more 2-8-2s of various designs followed; not counted as this class.
+- RS-117-011: The nomination scan garbles the length; left out.
+- RS-117-011: searched, none found: cab, drawing
+- RS-117-011 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-012: Page status line reads Under Restoration while the text says restored in 2011 and back in service.
+- RS-117-012: 1917 rebuild quote: 'it was rebuilt to include superheaters'.
+- RS-117-012: number_built unknown.
+- RS-117-012: Page lists 1967 as revenue retirement (later owner) and June 1952 for the Southern.
+- RS-117-012: searched, none found: side, cab, drawing
+- RS-117-012 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-012 (pictures): A 2012 picture (Southern 630.jpg) was opened and left out: small and blurred, the number cannot be read.
+- RS-117-013: Trains magazine gives 399,000 lb as total engine weight but does not say for which batch; not used.
+- RS-117-013: The owner page reprints a long historical article; table figures are cell values from the J3 column.
+- RS-117-013: Earlier J2 class (5, 1930) is separate.
+- RS-117-013: searched, none found: side, cab, drawing
+- RS-117-013 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-013 (pictures): The slide has no reliable date; the page gives only the time of the digital copy.
+- RS-117-013 (pictures): The slide colors look shifted toward blue.
+- RS-117-014: Weights, pull, gauge and tender capacity rest on Wikipedia only; no better open page found.
+- RS-117-014: Three-cylinder compound quote: 'its use of a two-stage, three-cylinder compound engine'; boiler 350 psi, same article.
+- RS-117-014: searched, none found: side, cab, drawing
+- RS-117-014 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-014 (pictures): A maker's photo on Commons is tagged public domain with an unknown author, so it was not used.
+- RS-117-015: Recorded as the type of No. 153; the form does not name sisters or a class letter.
+- RS-117-015: Sold secondhand to United States Sugar for $8,000 in 1939; not a new price.
+- RS-117-015: Survivor status dated 1984; not rechecked.
+- RS-117-015: searched, none found: side, cab, drawing
+- RS-117-015 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-016: Form says 'five drivers', apparently five-foot drivers; not used.
+- RS-117-016: The General is already in the dataset as its own record; Texas was not found there.
+- RS-117-016: searched, none found: cab, drawing
+- RS-117-016 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-017: Source is a scanned National Register nomination; the scan's odd characters (Ibs., l for 1) are kept as the fetch tool returned them.
+- RS-117-017: Page says sixty Soo Line Pacifics of all classes; that is not the H-23 count, so number_built is empty.
+- RS-117-017: The page's location (Carson Park, Eau Claire) is as of the nomination; the engine may have moved, so survivors_today is empty.
+- RS-117-017: The two weights leave only 38,820 lb for an empty tender; printed as found.
+- RS-117-017: searched, none found: side, cab, drawing
+- RS-117-017 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-018: Source is a scanned National Register nomination; the scan's odd characters (Ibs., l for 1) are kept as the fetch tool returned them.
+- RS-117-018: The page gives the engine as 78 tons and 96 tons with tender; the pair looks too close for a loaded tender and the page states no loading, so weight is left empty.
+- RS-117-018: The top_speed conversion uses the upper end of the printed range.
+- RS-117-018: Survivor statements (710, 715, 719) are as of the undated nomination, so survivors_today is empty.
+- RS-117-018: searched, none found: front, cab, drawing
+- RS-117-018 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-018 (pictures): The panoramio page gives only an upload date (March 4, 2012), so no year is given.
+- RS-117-019: Source is a scanned National Register nomination; the scan's odd characters (Ibs., l for 1) are kept as the fetch tool returned them.
+- RS-117-019: Class F-22 may hold engines beyond this order of 15; the count is only the 1911 purchase.
+- RS-117-019: Page describes the engine in Wildwood Park, Marshfield, at the time of nomination; not rechecked for today, so survivors_today is empty.
+- RS-117-019: searched, none found: side, front, three-quarter, cab, drawing
+- RS-117-019 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-019 (pictures): No Commons picture of No. 2442 or class F-22 came up in two grouped searches.
+- RS-117-020: Source is a scanned National Register nomination; the scan's odd characters (Ibs., l for 1) are kept as the fetch tool returned them.
+- RS-117-020: The length is a loose figure ('over 110 feet').
+- RS-117-020: Related to, but not the same class as, the Northern Pacific class A already in the dataset (RS-011).
+- RS-117-020: Survivor status of No. 700 not dated on the page, so survivors_today is empty.
+- RS-117-020: searched, none found: cab, drawing
+- RS-117-020 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-021: The page also states: "As built, the locomotive featured a Vauclain compound mechanism with Stephenson inside valve gear." and "the Vauclains were converted from a compound to a simple arrangement" (between 1910 and 1916); no row field fits these.
+- RS-117-021: Separate from RS-010-031 (Union Pacific No. 428, Harriman-standard class C-57), a different engine group.
+- RS-117-021: The page mentions sister engines without a count.
+- RS-117-021: The tender class capacity is that of the paired tender 9-C-118.
+- RS-117-021: searched, none found: front, cab, drawing
+- RS-117-021 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-021 (pictures): A second picture (No. 02) shows mostly the information board, so it is not listed. The board says compound to simple 1915 and coal to oil 1950; the record has oil from about 1952.
+- RS-117-022: Source is a scanned National Register nomination; the scan's odd characters (Ibs., l for 1) are kept as the fetch tool returned them.
+- RS-117-022: The $110,849 for the Baldwin engines is not clearly per engine or for the order, so it is not entered as a price.
+- RS-117-022: The scan garbles the engine-and-tender length (99 ft 8 and a fraction), so length is empty.
+- RS-117-022: First and last build years for the class are not stated in a usable quote; No. 819 is 1942 and the Baldwin order was decided in 1930.
+- RS-117-022: searched, none found: side, cab, drawing
+- RS-117-022 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-022 (pictures): A second picture (St. Louis Southwestern 819.jpg) is tagged public domain, but the photographer named is not shown to be the uploader who released it, so it was not opened or used.
+- RS-117-023: Source is a scanned National Register nomination; the scan's odd characters (Ibs., l for 1) are kept as the fetch tool returned them.
+- RS-117-023: The page prints oil capacity as both 7,107 (text) and 7101 (table) gallons; the text figure is used.
+- RS-117-023: The page gives no date for the length and working-order weights; the tender weight suggests the rebuilt form with the later large tender.
+- RS-117-023: About 94 ft 10 in on the page is the total wheelbase, not the length.
+- RS-117-023: searched, none found: side, cab, drawing
+- RS-117-023 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-023 (pictures): The 2004 picture is black and white and says nothing about color.
+- RS-117-024: Source is a scanned National Register nomination; the scan's odd characters (Ibs., l for 1) are kept as the fetch tool returned them.
+- RS-117-024: Page lists survivors 3415, 3416, 3417, 3423 and 3424 at the time of nomination; not rechecked for today, so survivors_today is empty.
+- RS-117-024: The page says 72-inch drivers were later replaced with 79-inch ones; its table disagrees.
+- RS-117-024: Checker: 41,400 pounds sits in the page's table, whose value order (class, builder, tractive effort, weight, tender capacity) and only pounds figure without its own label fit the printed label Tractive Effort; 25 x 28 in cylinders, 79-inch drivers and about 220 psi work out to the same figure. Kept.
+- RS-117-024: searched, none found: side, front, cab, drawing
+- RS-117-024 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-024 (pictures): The engine is in the background; the cattle hide the wheels.
+- RS-117-025: Source is a scanned National Register nomination; the scan's odd characters (Ibs., l for 1) are kept as the fetch tool returned them.
+- RS-117-025: The $2,800 paid by the museum in 1961 is a second-hand price, so not entered as price new.
+- RS-117-025: Page names other survivors No. 175 and No. 444 at the time of nomination (about 2000); not rechecked, so survivors_today is empty.
+- RS-117-025: Different from RS-010 Chicago & North Western class D.
+- RS-117-025: searched, none found: cab, drawing
+- RS-117-025 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-025 (pictures): The page dates the second picture December 13, 2008, but the trees are in full leaf, so the date may be wrong.
+- RS-117-025 (pictures): P02: the page dates the picture December 13, 2008, but the trees are in full leaf, so it was taken earlier than that day.
+- RS-117-026: Source is a scanned National Register nomination; the scan's odd characters (Ibs., l for 1) are kept as the fetch tool returned them.
+- RS-117-026: A Union Pacific No. 428 record (RS-010-031, class C-57) covers another railroad's similar 2-8-0; the weight and tractive effort differ, so this is kept as its own Southern Pacific class.
+- RS-117-026: Page shows the engine at the Arizona Railway Museum, Chandler, at nomination; not rechecked, so survivors_today is empty.
+- RS-117-026: searched, none found: cab, drawing
+- RS-117-026 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-026 (pictures): The 2010 picture is heavily edited and looks blue; do not take color from it.
+- RS-117-026 (pictures): The Commons caption says built 1900; the record has 1906.
+- RS-117-027: Museum gives Dunkirk as the works; other sources may name another Alco plant.
+- RS-117-027: Museum page lists 247 tons beside 495,000 lb.
+- RS-117-027: searched, none found: cab, drawing
+- RS-117-027 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-028: The page prints the class as I-A1, used here; it is also written I-1a (other names).
+- RS-117-028: The 1925 to 1949 dates cover Lima's 'superpower' engines generally, not this class.
+- RS-117-028: The page names William E. Woodard as chief design engineer; no literal quote was returned, so designer is empty.
+- RS-117-028: searched, none found: front, cab, drawing
+- RS-117-028 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-028 (pictures): A postcard of the engine as Southern 610 is tagged public domain by someone who bought the card; not used.
+- RS-117-029: Table-only owner-society page (Pacific Locomotive Association, Niles Canyon Railway); kind and class count come from Wikipedia, the only better-worded page opened.
+- RS-117-029: Different from class P-10 (RS-117-030).
+- RS-117-029: Checker: the 457,800 lb gross weight probably includes the tender: Wikipedia gives 297,000 lb for the engine.
+- RS-117-029: searched, none found: side, cab, drawing
+- RS-117-029 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-030: Table-only page of the California Trolley and Railroad Corporation; quotes are the cell texts.
+- RS-117-030: The axle weights on the page add up to 305,000 lb against a printed total of 300,000 lb.
+- RS-117-030: The 14 is headed as the total number of engines and the page mentions three sub-classes; it is not clear whether it counts one sub-class or all.
+- RS-117-030: searched, none found: cab, drawing
+- RS-117-030 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-031: Kind rests on the page's account of steaming the engine up in 2001.
+- RS-117-031: One engine rather than a class; sister engines are not described on the page.
+- RS-117-031: Restoration status is not dated on the page, so survivors_today is empty.
+- RS-117-031: searched, none found: side, cab, drawing
+- RS-117-031 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-117-032: dropped. No further western class with a citable non-enthusiast source that is not already in the dataset. Frisco 1630 Russian Decapod is already covered as RS-038-013 (class Ye); Santa Fe 5000 nomination page failed to load.
