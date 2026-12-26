@@ -13,3 +13,6 @@
 - Sites skipped: the Gautrain fare poster of June 2016 on the Citizen newspaper site is gone (page not found). A long archive.org search address was refused by the page fetcher as too long and was not tried another way. A 1870s handbook by a London outfitter shows up only on HathiTrust and was not opened.
 - Statistics South Africa's December 2010 release was opened but does not split rail from road in the table seen, so it was not used.
 - Gaps: no fares, no freight rates, no railway pay by job after 1990, and nothing for the 1990s and 2000s. Natal, the Transvaal and the Orange Free State before 1880 are not covered.
+
+## After the check
+- 79 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
