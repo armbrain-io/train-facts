@@ -73,7 +73,7 @@ batch,country_or_region,from_year,to_year,scope,run_order
 072,Canada,1900,1969,thin decades,72
 073,United States,1900,1939,missing wages and fares,73
 074,Unusual cargo worldwide,1830,2026,,74
-075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",316
+075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",330
 076,United States,2000,2026,thin decades,75
 077,Britain,1990,2026,thin decades,76
 078,France,1950,2001,thin decades,77
@@ -315,3 +315,17 @@ batch,country_or_region,from_year,to_year,scope,run_order
 314,Britain,1840,1919,railway pay by job,313
 315,Older batches,1830,2026,second recheck of early Texas records,314
 316,"Cuba, Puerto Rico and Dominican Republic",1850,1975,"railway pay, rates and accounts",315
+317,"Finland, Denmark and Sweden",1855,1975,"railway pay by job, second search",316
+318,Japan,1872,1975,railway pay by job,317
+319,Europe,1875,1886,railway pay by job in US consul reports not yet taken,318
+320,Ottoman Empire and Turkey,1856,1975,railway pay by job and fares,319
+321,Korea and Taiwan,1899,1975,railway pay by job,320
+322,New Zealand,1896,1945,railway pay from Acts and other yearbooks,321
+323,"French Indochina, Thailand, Vietnam and the Dutch East Indies",1880,1975,railway pay by job,322
+324,"Colombia, Bolivia, Venezuela, Uruguay and Peru",1860,1975,railway pay by job,323
+325,"Switzerland, Austria and Hungary",1850,1975,railway pay by job,324
+326,United States,1861,1866,railway pay from state railroad returns,325
+327,"Romania, Bulgaria, Greece and Serbia",1860,1975,railway pay by job and fares,326
+328,Older batches,1830,2026,second recheck of early Britain records,327
+329,Older batches,1830,2026,second recheck of early France records,328
+330,Older batches,1830,2026,fix country quotes that do not name the country,329

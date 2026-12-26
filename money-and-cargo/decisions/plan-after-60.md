@@ -35,3 +35,6 @@ All planned batches through 230 are finished apart from 075, which waits for 3 J
 
 ## Batches 297 to 316
 - Pay by job in large countries, countries still with no rows, and more second rechecks.
+
+## Batches 317 to 330
+- Added from the leads and the thinnest pay rows: pay by job where there is little, US consul pay tables not yet taken, more second rechecks, and a repair of country quotes that do not name the country.
