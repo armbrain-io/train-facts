@@ -1,0 +1,144 @@
+
+## Checking (2026-12-26 12:50 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-108-check.csv.
+- RS-108-018 was merged into RS-108-017 (same EMD type). Its number is not reused.
+- 17 records have a usable picture.
+- Facts that rested on a reprinted newspaper report were removed, including a price.
+- RS-108-013 is kept as the Turkish PowerHaul class, apart from the British one (RS-003-032).
+- RS-108-001 to 004, 023 to 027 and 030 to 032 rest on Wikipedia.
+- One picture removed: the number shown is a different class.
+
+## Calls and gaps by record
+
+- RS-108-001: Dimensions rest on Wikipedia, which cites no references for them; no maker or TCDD source was found.
+- RS-108-001: Checker: 1963-64 claims in parliament about the class removed; only a hobby site reprints the newspaper reports.
+- RS-108-001: searched, none found: left side, three-quarter, front, cab, interior, drawing
+- RS-108-001 (pictures): Only the Commons listing of Turkish diesel locomotives was checked; it shows no picture of this type
+- RS-108-002: Wikipedia only; no Krauss-Maffei or TCDD document was found online.
+- RS-108-002: Power left blank: the page rates each engine at 1,350 hp but gives no single figure for the locomotive.
+- RS-108-002: searched, none found: front, cab, interior, drawing
+- RS-108-002 (pictures): Commons file page credits trainsofturkey.com and does not show that the named author released it, so the licence tag is not relied on
+- RS-108-003: Checker: the March 1964 contract date and the reported 8.3 million dollar price were removed; only a hobby site reprints the newspaper report. The class now rests on Wikipedia alone.
+- RS-108-003: searched, none found: front, cab, interior, drawing
+- RS-108-003 (pictures): Commons file page credits trainsofturkey.com and does not show that the named author released it, so the licence tag is not relied on
+- RS-108-004: Wikipedia only; no maker or operator source with dimensions was found.
+- RS-108-004: searched, none found: left side, three-quarter, front, cab, interior, drawing
+- RS-108-004 (pictures): Only the Commons listing of Turkish diesel locomotives was checked; it shows no picture of this type
+- RS-108-004 (pictures): Files there show DE18100, a different class; not used
+- RS-108-005: Maker says 431 built at Eskişehir by 1985; Wikipedia says 430 between 1970 and 1984. Both kept.
+- RS-108-005: The catalogue's lower power and pulling force describe today's version with the TLM16V185 engine, not the 1971 build.
+- RS-108-005: searched, none found: front, cab, interior, drawing
+- RS-108-006: Wikipedia names Tüvasaş as builder and gives 24 in the box but 38 in the text; the maker's own history (Eskişehir, 25 built) is preferred.
+- RS-108-006: Wheel arrangement left blank: the Wikipedia cell reads 'AhB', which looks garbled.
+- RS-108-006: searched, none found: front, three-quarter, cab, interior, drawing
+- RS-108-006 (pictures): Commons file page credits trainsofturkey.com and does not show that the named author released it, so the licence tag is not relied on
+- RS-108-007: Wikipedia's counts do not add up (20 from Krauss-Maffei plus 70 from TÜLOMSAŞ, but 85 in all); only the maker's 70 is firm.
+- RS-108-007: searched, none found: front, cab, interior, drawing
+- RS-108-007 (pictures): P02 is marked public domain by its photographer (own work)
+- RS-108-008: The maker's 39 plus 48 makes 87; Wikipedia's running numbers make 86. Both kept.
+- RS-108-008: searched, none found: front, cab, interior, drawing
+- RS-108-009: The maker gives 700 HP in its catalogue and 709 hp in its history page; both kept.
+- RS-108-009: searched, none found: front, three-quarter, cab, interior, drawing
+- RS-108-009 (pictures): Marked public domain by its photographer (own work)
+- RS-108-010: The catalogue prints Bo-Bo, though a hydraulic drive would normally be written B'B' as on Wikipedia. Both kept.
+- RS-108-010: No fuel tank size is given in the maker's catalogue.
+- RS-108-010: searched, none found: front, cab, interior, drawing
+- RS-108-010 (pictures): P01 is marked public domain by its photographer (own work)
+- RS-108-011: Railroad left blank: no opened source names the buyer of these 14.
+- RS-108-011: The maker gives 1050 HP in its catalogue and 1000 hp in its history page; both kept.
+- RS-108-011: No fuel tank size is given in the maker's catalogue.
+- RS-108-011: searched, none found: left side, three-quarter, front, cab, interior, drawing
+- RS-108-011 (pictures): Only the Commons listing of Turkish diesel locomotives was checked; it shows no picture of this type
+- RS-108-012: The maker's catalogue lists 131 km/h, but a badge beside it reads 140 km/h; the listed figure is used.
+- RS-108-012: Last year built: the maker says 2009, Wikipedia 2010.
+- RS-108-012: searched, none found: front, cab, interior, drawing
+- RS-108-013: A Turkish journal article says a first PowerHaul was assembled at Eskişehir in 2011; the TCDD class dates from 2014. Later units for private operator Körfez Ulaştırma are not counted here.
+- RS-108-013: Checker: kept apart from RS-003-032 (British Class 70). Railway Gazette (10 September 2012) says the European-profile version has a full-width body, unlike the narrower British one; Wikipedia names the TCDD type PH37ACi.
+- RS-108-013: searched, none found: front, cab, interior, drawing
+- RS-108-014: First-built year and number built left blank: none of the opened sources gives them.
+- RS-108-014: Power disagrees: the maker's fuller catalogue says 950 HP, a second TÜRASAŞ catalogue says 950 kW-1140 HP, and the International Railway Journal of 5 August 2026 says 950 kW.
+- RS-108-014: The DE10000K with a Caterpillar C32 engine (12830 mm long) is a separate variant and is not mixed in here.
+- RS-108-014: searched, none found: left side, three-quarter, front, cab, interior, drawing
+- RS-108-014 (pictures): Only the Commons listing of Turkish diesel locomotives was checked; it shows no picture of this type
+- RS-108-015: JICA report values are cells of Table 3.2.1 on page 3-26, row LDE 3200. Its section 3.2.4 also mentions 30 units planned from France.
+- RS-108-015: Total weight and length were not found; only the axle load is known.
+- RS-108-015: The JICA table heads its speed column 'km/m', plainly a misprint for km/h.
+- RS-108-015: searched, none found: front, cab, interior, drawing
+- RS-108-015 (pictures): Commons details call returned no author, source or date for this file, so not marked usable
+- RS-108-016: JICA report values are cells of Table 3.2.1 (page 3-26, row LDE 2800) and Table 3.2.2 (page 3-27, rows LDE2800 old and new: 29 on the books, 0 available, 29 under repair; 77, 22 and 55).
+- RS-108-016: The count is the fleet left in June 2000, not the number delivered.
+- RS-108-016: Hobby sources link this class to the Soviet TE114 export type; no acceptable source was found to confirm it, so the name is not used.
+- RS-108-016: searched, none found: cab, interior, drawing
+- RS-108-016 (pictures): P02: Commons details call returned no author, source or date for this file, so not marked usable
+- RS-108-016 (pictures): A cab picture (file CFS Führerstand LDE 2800) was also viewed; left out because of the two-picture limit and the same missing author
+- RS-108-017: Fetched quotes are capped near 125 characters, so long sentences were cut into literal parts.
+- RS-108-017: The 2026 order is an order, not proof of building.
+- RS-108-017: arabnews.com page on ten further locomotives failed to load.
+- RS-108-017: RS-108-018 (Etihad Rail) merged here: the same EMD type. Its later 38 engines are left out because the opened pages call them SD70, not SD70ACS.
+- RS-108-017: Length, weight and power are from a report on the Etihad Rail engines; none was found for the Saudi ones.
+- RS-108-017: searched, none found: left side, three-quarter, front, cab, interior, drawing
+- RS-108-017 (pictures): Commons search on SD70ACS: first 30 of 57 titles read, none names Saudi Arabia; the follow-up search of Saudi locomotives was refused for rate limiting and not retried
+- RS-108-018: dropped. True
+- RS-108-019: Fetched quotes are capped near 125 characters, so long sentences were cut into literal parts.
+- RS-108-019: Sources disagree on number (100 or 120) and on order value and currency; all kept.
+- RS-108-019: The 1998 report gives 140 km/h passenger trains; the later table gives 150 km/h design speed.
+- RS-108-019: searched, none found: left side, three-quarter, front, cab, interior, drawing
+- RS-108-019 (pictures): One Commons file matches AD43C: a view of the Wagon Pars works at Arak in 2009 with unfinished bodies. Its caption does not name the type and no number is visible, so it was left out
+- RS-108-020: Fetched quotes are capped near 125 characters, so long sentences were cut into literal parts.
+- RS-108-020: Contract value disagrees between sources (450 million euros or 450 million dollars); both kept.
+- RS-108-020: The Siemens leaflet is dated 2016. Wikipedia gives length 18590mm against 18,600 mm.
+- RS-108-020: searched, none found: front, cab, interior, drawing
+- RS-108-021: Fetched quotes are capped near 125 characters, so long sentences were cut into literal parts.
+- RS-108-021: Power differs between two trade reports; both kept.
+- RS-108-021: The railmarket page address carries another article's title but showed the MAP24 story.
+- RS-108-021: Railway Gazette calls the MAP24 a diesel locomotive in plain words.
+- RS-108-021: searched, none found: left side, three-quarter, front, cab, interior, drawing
+- RS-108-021 (pictures): Commons search on Mapna locomotive found only files titled with the company site; none names this type; pictures not opened
+- RS-108-022: Fetched quotes are capped near 125 characters, so long sentences were cut into literal parts.
+- RS-108-022: Rollingstock World (10 April 2024) already reports the prototype; Railway Gazette dates the unveiling May 13 and Railway Supply May 2024. Both kept as 2024.
+- RS-108-022: Rollingstock World gives 3 MW in a caption and 3.6 MW in its text; Railway Gazette's 2,950 kW used.
+- RS-108-022: searched, none found: left side, three-quarter, front, cab, interior, drawing
+- RS-108-022 (pictures): Commons search on Mapna locomotive found only files titled with the company site; none names this type; pictures not opened
+- RS-108-023: Wikipedia only: no maker or railway page with these figures was found.
+- RS-108-023: The later GT26CW-2 group (915-994, 80 engines, 1984) is a separate row in the source and is left out of the count.
+- RS-108-023: searched, none found: front, cab, interior, drawing
+- RS-108-023 (pictures): A second file (60-878 at Veresk) was viewed but the engine is too small in it to be useful
+- RS-108-024: Wikipedia only.
+- RS-108-024: Other railways' G12 classes are already in the dataset (Ceylon M2, New Zealand DA); this is Iran's own class.
+- RS-108-024: Tractive effort basis (starting or continuous) not stated.
+- RS-108-024: searched, none found: front, cab, interior, drawing
+- RS-108-024 (pictures): A second file (40-12 at Sepid Dasht) was viewed but the engine is too small in it to be useful
+- RS-108-025: Wikipedia only, and thin.
+- RS-108-025: The number range 601-638 would hold 38 engines but the source counts 37; printed count kept.
+- RS-108-025: Two Hitachi Hyoron papers opened were for Bolivia and Thailand, not Iran.
+- RS-108-025: searched, none found: front, cab, interior, drawing
+- RS-108-026: Wikipedia used: the maker's data sheet is no longer on its own site and was not opened.
+- RS-108-026: searched, none found: front, cab, interior, drawing
+- RS-108-027: Wikipedia only.
+- RS-108-027: The fleet table's Number cell reads 7 while the class page says 8 built; the count is in a separate cell beside the quoted series cell.
+- RS-108-027: Built 1996 per the box, but the text says ordered in 1996 and in service 1998.
+- RS-108-027: searched, none found: front, cab, interior, drawing
+- RS-108-028: Fetched quotes are capped near 125 characters, so long sentences were cut into literal parts.
+- RS-108-028: The €100 million first contract also covered 14 Euro 4000 locomotives, so only the nine-engine option price is recorded.
+- RS-108-028: The Israeli Euro 4000 fleet (14) is not recorded separately: the Euro 4000 type is already in the dataset and was first built for others.
+- RS-108-028: searched, none found: three-quarter, front, cab, interior, drawing
+- RS-108-028 (pictures): No picture of Nos. 1301-1324 identified in the Commons listing of Israeli diesels or by a search on Euro 3000; Nos. 1403 and 1406 are another type
+- RS-108-029: Built with remanufactured engines and reconditioned bogies, so a rebuild rather than wholly new.
+- RS-108-029: Six were in the first order, with an option for more; Wikipedia counts thirteen in all (710-722). Both kept.
+- RS-108-029: The older No. 701 (EMD, 1989) is a different engine and is left out.
+- RS-108-029: searched, none found: cab, drawing, front, interior, left side, three-quarter
+- RS-108-029 (pictures): File showing No. 604 is a different series; not used
+- RS-108-029 (pictures): Checker: Commons file captioned 715 and 703 shows No. 615, outside the 710-722 series; removed
+- RS-108-030: Wikipedia only for the class facts.
+- RS-108-030: A JTA report of 25 May 1954 says Israel ordered five diesel locomotives worth $800,000 from an unnamed US maker. It may be the first G12s, but it names neither maker nor type, so the price is not entered.
+- RS-108-030: searched, none found: front, cab, interior, drawing
+- RS-108-031: Wikipedia only.
+- RS-108-031: The engine code 3RSW is printed as in the source and looks like a misreading of another code.
+- RS-108-031: searched, none found: front, cab, interior, drawing
+- RS-108-032: Wikipedia only.
+- RS-108-032: Kind rests on the comparison with DB Class V 60, a German diesel shunter; the page's own wording does not say diesel in the quoted cell.
+- RS-108-032: Fact strength is low: no better public page was found.
+- RS-108-032: Checker: no opened page calls these 18 engines diesel in plain words; kind rests on Wikipedia calling them very similar to DB Class V 60, a German diesel.
+- RS-108-032: searched, none found: front, cab, interior, drawing
+- RS-108-032 (pictures): P02: public-domain claim appears to rest on Israeli law only, so not marked usable

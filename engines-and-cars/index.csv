@@ -3361,3 +3361,34 @@ RS-107-029,SNCB/NMBS Class 15 (Type 150),SNCB Type 150; NMBS reeks 15; 1501-1505
 RS-107-030,SNCB/NMBS Class 16 (Type 160),SNCB Type 160; NMBS reeks 16,107,electric,Belgium,SNCB/NMBS,1960s,Bo-Bo,"1,435 mm",passenger; preserved; standard-gauge,2,no,no,batch-107.csv
 RS-107-031,SNCB/NMBS Class 20,NMBS reeks 20; SNCB série 20,107,electric,Belgium,SNCB/NMBS,1970s,Co′Co′,"1,435 mm",passenger; preserved; standard-gauge,2,yes,no,batch-107.csv
 RS-107-032,SNCB/NMBS Class 27,NMBS reeks 27; SNCB série 27,107,electric,Belgium,SNCB/NMBS,1980s,Bo-Bo,"1,435 mm",mixed-traffic; standard-gauge,2,no,no,batch-107.csv
+RS-108-001,TCDD DE20000,DE20000; DE 20001-DE 20005; GE U18C,108,diesel,Turkey,Turkish State Railways (TCDD),1950s,Co'Co',"1,435 mm (4 ft 8+1⁄2 in)",standard-gauge,0,no,no,batch-108.csv
+RS-108-002,TCDD DH27000,DH27000; DH27001-DH27003; Krauss-Maffei ML 2700 C'C' (related type),108,diesel,Turkey,Turkish State Railways (TCDD),1960s,C′C′,"1,435 mm (4 ft 8+1⁄2 in)",standard-gauge,0,no,no,batch-108.csv
+RS-108-003,TCDD DE21500,DE21500; DE 21501-DE 21540; GE U20C (related type),108,diesel,Turkey,Turkish State Railways (TCDD),1960s,C-C (Co'Co'),"1,435 mm (4 ft 8+1⁄2 in)",standard-gauge,0,no,no,batch-108.csv
+RS-108-004,TCDD DE18000,DE18000; DE18001-DE18005,108,diesel,Turkey,Turkish State Railways (TCDD),1970s,B-B (Bo'Bo'),"1,435 mm (4 ft 8+1⁄2 in)",standard-gauge,0,no,no,batch-108.csv
+RS-108-005,TCDD DE24000,DE24000; DE 24 000; DE24001-DE24430,108,diesel,Turkey,Turkish State Railways (TCDD),1970s,Co-Co,1435 mm,express; passenger; standard-gauge; numerous,2,no,no,batch-108.csv
+RS-108-006,TCDD DH3600,DH3600; DH 3600,108,diesel,Turkey,Turkish State Railways (TCDD),1960s,,"1,435 mm (4 ft 8+1⁄2 in)",shunting; standard-gauge,0,no,no,batch-108.csv
+RS-108-007,TCDD DE11000,DE11000; DE 11000; DE11001-DE11085,108,diesel,Turkey,Turkish State Railways (TCDD),1980s,Bo'Bo',"1,435 mm (4 ft 8+1⁄2 in)",shunting; standard-gauge,2,yes,no,batch-108.csv
+RS-108-008,TCDD DE22000,DE22000; DE 22000; DE22001-DE22086; EMD G26 (related type),108,diesel,Turkey,Turkish State Railways (TCDD),1980s,C-C (Co'Co'),"1,435 mm (4 ft 8+1⁄2 in)",standard-gauge,2,no,no,batch-108.csv
+RS-108-009,TCDD DH7000,DH7000; DH 7000,108,diesel,Turkey,Turkish State Railways (TCDD),1990s,C (3 axles),1435 mm,shunting; standard-gauge,1,yes,no,batch-108.csv
+RS-108-010,TCDD DH9500,DH9500; DH 9500; DH9501-DH9526,108,diesel,Turkey,Turkish State Railways (TCDD),1990s,Bo-Bo (catalogue); B'B' (Wikipedia),1435 mm,shunting; standard-gauge,2,yes,no,batch-108.csv
+RS-108-011,TÜLOMSAŞ DH10000,DH10000; DH 10000,108,diesel,Turkey,,2000s,Bo-Bo (as printed),1435 mm,shunting; standard-gauge,0,no,no,batch-108.csv
+RS-108-012,TCDD DE33000,DE33000; DE 33000; DE33001-DE33089; EMD GT26CW-2 (related type),108,diesel,Turkey,Turkish State Railways (TCDD),2000s,Co-Co,1435 mm,standard-gauge,2,no,no,batch-108.csv
+RS-108-013,TCDD DE36000 (GE PowerHaul),DE36000; DE 36000; DE36001-DE36020; GE PowerHaul (Turkish version); PH37ACi (related type),108,diesel,Turkey,Turkish State Railways (TCDD),2010s,Co-Co,1435 mm,standard-gauge,1,no,no,batch-108.csv
+RS-108-014,TÜRASAŞ DE10000,DE10000; DE 10000; Millî Dizel Elektrikli Manevra Lokomotifi,108,diesel,Turkey,"Tanzania Railways Corporation (export purchase, reported August 2026)",,Bo-Bo,1435 mm,shunting; standard-gauge,0,no,no,batch-108.csv
+RS-108-015,Syrian Railways LDE 3200,LDE3200; DE 32 C AC; DE32C; AD 33,108,diesel,Syria,General Establishment of Syrian Railways (GESR / CFS),1990s,Co'Co',,,0,no,no,batch-108.csv
+RS-108-016,Syrian Railways LDE 2800,LDE2800,108,diesel,Syria,General Establishment of Syrian Railways (GESR / CFS),1970s,,,passenger; goods; mixed-traffic; numerous,1,no,no,batch-108.csv
+RS-108-017,EMD SD70ACS (Saudi Arabia and United Arab Emirates),SAR SD70ACS; North-South Railway SD70ACS; EMD SD70ACS Saudi Arabia; Etihad Rail SD70ACS; EMD SD70ACS UAE,108,diesel,Saudi Arabia; United Arab Emirates,"Saudi Railway Company (SAR), North-South Railway; Etihad Rail",2010s,,,goods,0,no,no,batch-108.csv
+RS-108-019,Iranian Railways AD43C,Prima AD43C; Alstom AD43C; GEC Alsthom AD43C; RAI AD43C,108,diesel,Iran,Islamic Republic of Iran Railways (RAI),,Co-Co,"1,435 mm",passenger; goods; mixed-traffic; standard-gauge,0,no,yes,batch-108.csv
+RS-108-020,Siemens ER24PC (IranRunner),ER24PC; IranRunner; Iran Safir; Eurorunner ER24PC,108,diesel,Iran,Islamic Republic of Iran Railways (RAI),2010s,Bo'Bo',"1,435 mm",passenger; numerous; standard-gauge,2,no,yes,batch-108.csv
+RS-108-021,Mapna MAP24,MAP24; MLC MAP24; Mapna MAP 24,108,diesel,Iran,Mobarakeh Steel,,,,goods; industrial,0,no,no,batch-108.csv
+RS-108-022,Mapna MAP30,MAP30; MLC MAP30,108,diesel,Iran,ordered by Sepahran Rail Rasa and the mining company Chadormello,,,,goods,0,no,no,batch-108.csv
+RS-108-023,Iranian Railways EMD GT26CW (class 60),GT26CW Iran; RAI class 60.5 and 60.8; 60.501-60.569; 60.801-60.914,108,diesel,Iran,Islamic Republic of Iran Railways (RAI),1970s,Co-Co,,numerous,1,no,no,batch-108.csv
+RS-108-024,Iranian Railways EMD G12 (class 40),G12 Iran; RAI class 40; 40.001-40.137,108,diesel,Iran,Islamic Republic of Iran Railways (RAI),1950s,,,numerous,1,no,no,batch-108.csv
+RS-108-025,Iranian Railways Hitachi HD10C,HD10C; Hitachi HD10C; RAI 40.601-40.638,108,diesel,Iran,Islamic Republic of Iran Railways (RAI),1970s,,,,1,no,no,batch-108.csv
+RS-108-026,Israel Railways JT 42BW,JT42BW; Prima JT 42BW; IR 731-778,108,diesel,Israel,Israel Railways,1990s,Bo'Bo',"1,435 mm",passenger; standard-gauge,2,no,no,batch-108.csv
+RS-108-027,Israel Railways JT 42CW,JT42CW; Prima JT 42CW; IR 702-709,108,diesel,Israel,Israel Railways,1990s,Co'Co',"1,435 mm",goods; standard-gauge,2,no,no,batch-108.csv
+RS-108-028,Israel Railways Vossloh Euro 3200 (Euro 3000 AC),Euro 3000 AC; Euro3000 Israel; Euro 3200; IR 1301-1324,108,diesel,Israel,Israel Railways,2010s,Bo'Bo',,passenger; standard-gauge,0,no,yes,batch-108.csv
+RS-108-029,Israel Railways Gredelj GT26CW-2 (NGT26CW-3),GT26CW-2 Israel; NGT26CW-3; IR 710-722,108,diesel,Israel,Israel Railways,,,,goods,0,no,yes,batch-108.csv
+RS-108-030,Israel Railways EMD G12,G12 Israel; IR 104-126,108,diesel,Israel,Israel Railways,1950s,Bo-Bo,,preserved,2,no,no,batch-108.csv
+RS-108-031,Israel Railways SAFB 101-103,SAFB (GM-EMD) B-B; IR 101-103,108,diesel,Israel,Israel Railways,1950s,Bo-Bo,,preserved,1,no,no,batch-108.csv
+RS-108-032,Israel Railways Esslingen 211-228,Esslingen V 60 type; IR 211-228,108,diesel,Israel,Israel Railways,1950s,,,preserved,1,no,no,batch-108.csv
