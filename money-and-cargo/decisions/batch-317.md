@@ -25,3 +25,8 @@
 
 ## Sites skipped
 - No site refused or blocked. HathiTrust, core.ac.uk, FRASER, doria.fi, finlex.fi, the heritage.cvt.dk site and folketingstidende.dk came up in searches or were on the barred list and were not opened.
+
+## Independent check
+- Terms: no rights notice, licence or ban on copying was seen on the ekeving.se home page, its background page or its list of railways, nor on the cover of the TGOJ agreement or the first page of the Kalmar chapter. The site does not offer the works for reuse either. The Kalmar scan holds only chapter XII, so the title page of that book could not be read. Rows kept.
+- The time unit was emptied for rows 038-049, 053-059 and 069-072: their tables print none, and the "per year" quotes came from other pay plans. This replaces the choice described above.
+- All cited pages were read again and all amounts match. The TGOJ join was redone for each of the 14 jobs, first and top class. Changes are in batch-317-check.csv.
