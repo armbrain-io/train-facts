@@ -129,3 +129,7 @@
 - RS-095-030: Peoplerail.com's article on its development failed to load, and Guangming Daily's opens only an archive notice; no copies were sought.
 - RS-095-030: No current status was checked.
 - RS-095-030: searched, none found: cab, interior, drawing
+
+## Kind label (2026-12-26 08:45 CST)
+
+- Eight rows were labeled "railcar and multiple unit (electric)". They now read "railcar and multiple unit".

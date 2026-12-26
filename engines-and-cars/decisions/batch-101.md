@@ -1,0 +1,172 @@
+
+## Checking (2026-12-26 08:45 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-101-check.csv.
+- RS-101-020 (a Deutz engine) was removed: it is German-built and no source says it was first built for Japan. The ID is not reused.
+- 16 records have a usable picture.
+- Many facts rest on Japanese Wikipedia; 001 to 018 quotes from journals keep scan errors.
+- 019 has a hot-bulb engine, which the source calls semi-diesel.
+- 032 is a maker group, not clearly one class.
+- One picture that rested on its caption alone was removed (013).
+- No price was found.
+
+## Calls and gaps by record
+
+- RS-101-001: Power differs: 2,000 PS nominal in Hitachi's 1963 paper on the first locomotive, 2,200 hp on Wikipedia for the class. Both kept.
+- RS-101-001: Maximum tractive force and fuel tank size are unreadable in the scan's text, so left empty.
+- RS-101-001: The Hitachi Hyoron scan has machine-read text with errors; quotes keep the errors as printed there. Check the page image if in doubt.
+- RS-101-001: Wikipedia is used for some fields because no museum, maker or operator page with them was found.
+- RS-101-001: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-101-001 (pictures): Commons only, by category listing and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-101-002: The JR West page gives No. 33's scrapping date (15 March 1984), after storage; no class retirement year with a clean quote, so retired is empty.
+- RS-101-002: The Japanese Wikipedia page came as a copy stored 9 April 2025, so its present-day statements are dated to that.
+- RS-101-002: Wikipedia is used for some fields because no museum, maker or operator page with them was found.
+- RS-101-002: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-101-002 (pictures): Commons only, by category listing and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-101-003: No page opened states how many were built or the exact completion date, so both are empty. The June 1957 paper describes it as finished.
+- RS-101-003: The Hitachi Hyoron scan has machine-read text with errors; quotes keep the errors as printed there. Check the page image if in doubt.
+- RS-101-003: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-101-003 (pictures): No picture found on Commons; searched by name: DF90
+- RS-101-004: Hitachi's 1957 table seems to give 81 t locomotive weight for a DF50, but the scan text is garbled; Wikipedia's 85.1 t is used. A 1961 Hitachi paper gives about 82 t.
+- RS-101-004: Wikipedia is used for some fields because no museum, maker or operator page with them was found.
+- RS-101-004: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-101-004 (pictures): Commons only, by category listing and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-101-005: Retired covers the class except those rebuilt as Class 912, which the source excludes.
+- RS-101-005: The Japanese Wikipedia page came as a copy stored 9 April 2025, so its present-day statements are dated to that.
+- RS-101-005: The Hitachi Hyoron scan has machine-read text with errors; quotes keep the errors as printed there. Check the page image if in doubt.
+- RS-101-005: Wikipedia is used for some fields because no museum, maker or operator page with them was found.
+- RS-101-005: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-101-005 (pictures): Commons only, by category listing and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-101-006: JR Hokkaido's July 2026 comparison table shows 14150mm, 65.0t, 19.5tf and 85km/h for its DE10s; pulling force left empty because the table cells could not be tied to one version.
+- RS-101-006: Wikipedia is used for some fields because no museum, maker or operator page with them was found.
+- RS-101-006: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-101-006 (pictures): Commons only, by category listing and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-101-007: Wikipedia is used for some fields because no museum, maker or operator page with them was found.
+- RS-101-007: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-101-007 (pictures): Commons only, by category listing and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-101-008: The source says it was developed from the Class DE10 design.
+- RS-101-008: Wikipedia is used for some fields because no museum, maker or operator page with them was found.
+- RS-101-008: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-101-008 (pictures): Commons only, by category listing and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-101-009: The page disagrees with itself: its text dates the last run to 24 February 2014, its data box to 24 February 2015; and the box counts 4 preserved, the text three. The text's 'from 1961 to 2015' and 'three' are used.
+- RS-101-009: Wikipedia is used for some fields because no museum, maker or operator page with them was found.
+- RS-101-009: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-101-009 (pictures): Commons only, by category listing and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-101-010: Wikipedia is used for some fields because no museum, maker or operator page with them was found.
+- RS-101-010: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-101-010 (pictures): Commons only, by category listing and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-101-011: Wikipedia is used for some fields because no museum, maker or operator page with them was found.
+- RS-101-011: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-101-011 (pictures): Commons only, by category listing and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-101-012: A 1961 Hitachi paper dates the appearance of the class to 1952; Wikipedia's building year of 1953 is used.
+- RS-101-012: The Japanese Wikipedia page came as a copy stored 9 April 2025, so its present-day statements are dated to that.
+- RS-101-012: Wikipedia is used for some fields because no museum, maker or operator page with them was found.
+- RS-101-012: searched, none found: left side, right side, rear, cab, drawing
+- RS-101-012 (pictures): P02 carries a Japan-only public-domain tag for old photographs: DO NOT USE.
+- RS-101-012 (pictures): Commons only, by category listing and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-101-013: Weight (about 75 t and about 80 t) and engine output are left empty: the text returned did not show what each figure covers. Only the snow-clearing speed is given.
+- RS-101-013: The Japanese Wikipedia page came as a copy stored 9 April 2025, so its present-day statements are dated to that.
+- RS-101-013: Wikipedia is used for some fields because no museum, maker or operator page with them was found.
+- RS-101-013: searched, none found: left side, right side, rear, cab, drawing
+- RS-101-013 (pictures): Commons only, by category listing and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-101-014: The Japanese Wikipedia page came as a copy stored 9 April 2025, so its present-day statements are dated to that.
+- RS-101-014: Wikipedia is used for some fields because no museum, maker or operator page with them was found.
+- RS-101-014: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-101-014 (pictures): Commons only, by category listing and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-101-015: Built in Germany for Japan; country is where it worked. The build year is not in a clean quote, so left empty.
+- RS-101-015: Not the same as the steam Class C11 (RS-044-021).
+- RS-101-015: The Japanese Wikipedia page came as a copy stored 9 April 2025, so its present-day statements are dated to that.
+- RS-101-015: Wikipedia is used for some fields because no museum, maker or operator page with them was found.
+- RS-101-015: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-101-015 (pictures): P01 carries a Japan-only public-domain tag: DO NOT USE. No other picture found.
+- RS-101-015 (pictures): Commons only, by category listing and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-101-016: The count of 50 comes from Wikipedia, which also mentions one DF200-7000 built for JR Kyushu in 2013.
+- RS-101-016: The Kawasaki product page once listed for the DF200 now holds only a general company page.
+- RS-101-016: Wikipedia is used for some fields because no museum, maker or operator page with them was found.
+- RS-101-016: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-101-016 (pictures): Commons only, by category listing and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-101-017: Weight differs: 60 t (Wikipedia) against 65 tonnes (Railway Gazette, 2010 prototype). Both kept.
+- RS-101-017: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-101-017 (pictures): Commons only, by category listing and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-101-018: JR Hokkaido's table for the 500 series shows 16440mm, 61.0t and 20.0tf; these differ from JR Freight's version and are only noted here.
+- RS-101-018: Number built is empty: the count on Wikipedia (2) is out of date.
+- RS-101-018: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-101-018 (pictures): Commons only, by category listing and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-101-019: Hot-bulb engine: the source heading calls it a 'B Semi-Diesel Locomotive'. Kept as kind 'diesel' because it was made in Japan for Japanese lines; the summary says it is a semi-diesel.
+- RS-101-019: 1905 is the year of first use, not a stated building year.
+- RS-101-019: Quotes are the scanned page's own text layer, with its misread characters kept (for example J for the litre sign, Km/br for km/h).
+- RS-101-019: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-101-019 (pictures): No picture found. Only general Commons checks were made (the first 200 other titles in the Japanese diesel category and one search for Hitachi industrial diesels), no search for this type alone.
+- RS-101-020: dropped. Not first built for Japan as far as any source shows: a 1920 German Deutz semi-diesel whose gauge the JSME booklet thinks was altered from 610 or 762 mm to 1,067 mm.
+- RS-101-021: The source does not state how many were built or whether 20 t is empty or working weight.
+- RS-101-021: Quotes are the scanned page's own text layer, with its misread characters kept (for example J for the litre sign, Km/br for km/h).
+- RS-101-021: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-101-021 (pictures): No picture found. Only general Commons checks were made (the first 200 other titles in the Japanese diesel category and one search for Hitachi industrial diesels), no search for this type alone.
+- RS-101-022: Height is misread in the scan as 1,5qOmm (1,500 mm).
+- RS-101-022: The delivery list (2+7+2) is added up here to 11.
+- RS-101-022: The January 1954 issue describes a later type, MCX-6BIII; it is not covered by this record.
+- RS-101-022: Quotes are the scanned page's own text layer, with its misread characters kept (for example J for the litre sign, Km/br for km/h).
+- RS-101-022: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-101-022 (pictures): No picture found. Only general Commons checks were made (the first 200 other titles in the Japanese diesel category and one search for Hitachi industrial diesels), no search for this type alone.
+- RS-101-023: The prototype's delivery year is not printed, so first_built is empty.
+- RS-101-023: The length is misread in the scan (5,70り); 5,700 mm is also the printed length of the closely matching MR-25C (RS-101-024).
+- RS-101-023: The pulling-force line is badly garbled and was left out.
+- RS-101-023: Quotes are the scanned page's own text layer, with its misread characters kept (for example J for the litre sign, Km/br for km/h).
+- RS-101-023: The type is printed as Hitachi standard DMR-20C-42; the last figures are misread in the scan (DMR一-20C一隻2型).
+- RS-101-023: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-101-023 (pictures): No picture found. Only general Commons checks were made (the first 200 other titles in the Japanese diesel category and one search for Hitachi industrial diesels), no search for this type alone.
+- RS-101-024: The source gives no delivery year or number built; it is in the January 1954 yearly review.
+- RS-101-024: Close in size and speed to the Ministry of Construction type (RS-101-023), but heavier and separately named, so kept apart.
+- RS-101-024: Quotes are the scanned page's own text layer, with its misread characters kept (for example J for the litre sign, Km/br for km/h).
+- RS-101-024: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-101-024 (pictures): No picture found. Only general Commons checks were made (the first 200 other titles in the Japanese diesel category and one search for Hitachi industrial diesels), no search for this type alone.
+- RS-101-025: Sources disagree on the fuel tank: 700 L in January 1953 and 750 L in May 1953. Both kept.
+- RS-101-025: Hitachi's May 1953 paper calls it, in English, the first diesel-electric locomotive in postwar Japan; the January 1953 table gives a central cab.
+- RS-101-025: 9.55 km/h is the one-hour rated speed, not a top speed, so top_speed is empty.
+- RS-101-025: Width x height printed as 2,500 x 3,150 mm in January 1953 and 2,500 x 3,290 mm in January 1954.
+- RS-101-025: Quotes are the scanned page's own text layer, with its misread characters kept (for example J for the litre sign, Km/br for km/h).
+- RS-101-025: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-101-025 (pictures): No picture found. Only general Commons checks were made (the first 200 other titles in the Japanese diesel category and one search for Hitachi industrial diesels), no search for this type alone.
+- RS-101-026: Engine power is left out: the scanned table is garbled and the figures (225/1,400, 220/2,000, 175/1,000) could not be tied to a type with certainty.
+- RS-101-026: Type I is only 1,830 mm wide and 2,700 mm high against 2,525 by 3,231 mm for type II.
+- RS-101-026: No delivery year is printed; the paper is dated October 1954, so first_built is empty.
+- RS-101-026: Quotes are the scanned page's own text layer, with its misread characters kept (for example J for the litre sign, Km/br for km/h).
+- RS-101-026: 32.4 and 32 stand last in the performance table and may be top speeds in km/h, but the row labels are lost in the scan; top_speed left empty.
+- RS-101-026: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-101-026 (pictures): No picture found. Only general Commons checks were made (the first 200 other titles in the Japanese diesel category and one search for Hitachi industrial diesels), no search for this type alone.
+- RS-101-027: No customer, year of building or number built is given.
+- RS-101-027: The same article pictures 8-ton MC-8B and 12-ton MC-12B sisters without data.
+- RS-101-027: Quotes are the scanned page's own text layer, with its misread characters kept (for example J for the litre sign, Km/br for km/h).
+- RS-101-027: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-101-027 (pictures): No picture found. Only general Commons checks were made (the first 200 other titles in the Japanese diesel category and one search for Hitachi industrial diesels), no search for this type alone.
+- RS-101-028: Weight disagreement kept: about 50 t in working order (1957 paper) against 45 t (own weight, 1958). They may be loaded and empty weights, but the sources do not say so together.
+- RS-101-028: The country quote is cut short in the scan ('Hokkaido ...').
+- RS-101-028: The 1958 scan misreads the railway's first character (産山渓 for 定山渓).
+- RS-101-028: The number built is not stated.
+- RS-101-028: Quotes are the scanned page's own text layer, with its misread characters kept (for example J for the litre sign, Km/br for km/h).
+- RS-101-028: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-101-028 (pictures): No picture found on Commons; searched by name: the Jozankei Railway
+- RS-101-029: No owner named, so railroad is empty. The completion year is not printed separately from the paper's date (April 1961), so first_built is empty.
+- RS-101-029: A figure of 1,500 L is probably the fuel tank but its label could not be read; left out.
+- RS-101-029: Quotes are the scanned page's own text layer, with its misread characters kept (for example J for the litre sign, Km/br for km/h).
+- RS-101-029: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-101-029 (pictures): No picture found. Only general Commons checks were made (the first 200 other titles in the Japanese diesel category and one search for Hitachi industrial diesels), no search for this type alone.
+- RS-101-030: Source: Yoneo Oguma's 1959 paper on Hokkaido forest railway diesels. It counts Kyosan's locomotives in Hokkaido by wheel arrangement and weight, not by this type, so number_built is empty.
+- RS-101-030: The PS sign is misread in the scan as IP.
+- RS-101-030: The same paper says a Kyosan B 5-ton engine was the first there to get a torque converter, in 1955.
+- RS-101-030: Quotes are the scanned page's own text layer, with its misread characters kept (for example J for the litre sign, Km/br for km/h).
+- RS-101-030: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-101-030 (pictures): No picture found on Commons; searched by name: Kyosan Kogyo
+- RS-101-031: The page's data heading also carries '昭和3年製造' beside the 1956 date; two other places on the page say 1956 (昭和31年), which is used.
+- RS-101-031: Whether the restoration was finished was not confirmed.
+- RS-101-031: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-101-031 (pictures): No picture found on Commons; searched by name: Kyosan Kogyo and Maruseppu
+- RS-101-032: The paper's own totals disagree: 16 B-B engines in one place, but 13 Sakai and 5 Kyosan in another.
+- RS-101-032: The paper covers bogie engines of 5, 8 and 15 tons but the text read does not tie a weight to every Sakai engine, so weight is empty.
+- RS-101-032: The paper calls the bogie type a step forward for forest railways.
+- RS-101-032: The country and railroad quote is the paper's title; its scanned text may spell ジーゼル differently.
+- RS-101-032: The paper says early bogie engines had transmission failures from vibration; no literal quote was obtained, so known_faults is empty.
+- RS-101-032: Quotes are the scanned page's own text layer, with its misread characters kept (for example J for the litre sign, Km/br for km/h).
+- RS-101-032: A maker's type, not one standard design: a photo caption shows an 8-ton example, but the paper gives no weight for all 13.
+- RS-101-032: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing
+- RS-101-032 (pictures): No picture found on Commons; searched by name: Hokkaido forest railway diesels; it gave only a Sakai F42, not shown to be this bogie type, so left out
