@@ -3235,3 +3235,33 @@ RS-103-029,SŽ series 342,JŽ 342; Tsar,103,electric,Slovenia (then part of Yugo
 RS-103-030,JŽ series 362 (HŽ 1061),HŽ 1061; SŽ 362,103,electric,Yugoslavia,Yugoslav Railways (JŽ),1960s,Bo'Bo'Bo',"1,435 mm",articulated; preserved; standard-gauge,2,no,no,batch-103.csv
 RS-103-031,BDŽ class 46,BDZ 46; class 46.2,103,electric,Bulgaria,Bulgarian State Railways (BDŽ),1980s,Co'Co',,,1,no,no,batch-103.csv
 RS-103-032,OSE class 120 (HellasSprinter),HellasSprinter; Hellas Sprinter; Hellenic Train class 120,103,electric,Greece,"Hellenic Railways (OSE), later Hellenic Train",1990s,Bo'Bo',"1,435 mm",standard-gauge,2,no,yes,batch-103.csv
+RS-104-001,Sr3 electric section,Ср3; Cp3; Sr3 elektrosektsiya; СР3,104,railcar and multiple unit,,,,,,passenger; preserved,2,no,no,batch-104.csv
+RS-104-002,ER1 electric train,ЭР1; ER-1,104,railcar and multiple unit,Soviet Union,,1950s,,"1,520 mm",suburban; passenger; broad-gauge; numerous,1,no,no,batch-104.csv
+RS-104-003,ER2 electric train,ЭР2; ER-2,104,railcar and multiple unit,Soviet Union,,1960s,,"1,520 mm",suburban; passenger; broad-gauge; numerous,1,no,no,batch-104.csv
+RS-104-004,ER7 electric train,ЭР7; ER-7,104,railcar and multiple unit,Soviet Union,,1950s,,,passenger,1,no,no,batch-104.csv
+RS-104-005,ER9 electric train,ЭР9; ER-9,104,railcar and multiple unit,Soviet Union,,1960s,,"1,520 mm; 1,435 mm (also listed)",passenger; broad-gauge,2,no,no,batch-104.csv
+RS-104-006,ER10 electric train,ЭР10; ER-10,104,railcar and multiple unit,Soviet Union,,1960s,,,passenger,1,no,no,batch-104.csv
+RS-104-007,ER11 electric train,ЭР11; ER-11,104,railcar and multiple unit,Soviet Union,,1960s,,,passenger,0,no,no,batch-104.csv
+RS-104-008,ER22 electric train,ЭР22; ER-22; ER22M; ЭР22М,104,railcar and multiple unit,Soviet Union,,,,,passenger; preserved,2,no,no,batch-104.csv
+RS-104-009,ER200 high-speed electric train,ЭР200; ER-200,104,railcar and multiple unit,Soviet Union,,1970s,,"1,520 mm",express; passenger; broad-gauge; preserved,1,no,no,batch-104.csv
+RS-104-010,ED4 electric train,ЭД4; ED4M; ЭД4М; ED4MKM; ЭД4МКМ,104,railcar and multiple unit,Russia,Russian Railways,1990s,,"1,520 mm",passenger; broad-gauge; numerous,2,no,no,batch-104.csv
+RS-104-011,EM4 Sputnik electric train,ЭМ4; Sputnik; Спутник; EM4 Sputnik,104,railcar and multiple unit,Russia,Russian Railways,2000s,,"1,520 mm",suburban; express; passenger; broad-gauge,2,no,no,batch-104.csv
+RS-104-012,EP2DM electric train,ЭП2ДМ,104,railcar and multiple unit,Russia,,2020s,,,suburban; passenger,1,no,no,batch-104.csv
+RS-104-013,ES1 Lastochka (Siemens Desiro RUS),ЭС1; Desiro RUS; Lastochka; Ласточка; Siemens Desiro RUS,104,railcar and multiple unit,Russia,Russian Railways,,,"1,520 mm",suburban; passenger; broad-gauge,1,no,yes,batch-104.csv
+RS-104-014,ES2G Lastochka,ЭС2Г; ES2GP; ЭС2ГП; Lastochka; Ласточка,104,railcar and multiple unit,Russia,Russian Railways,2010s,,"1,520 mm",suburban; passenger; broad-gauge; numerous,2,no,yes,batch-104.csv
+RS-104-015,ES104 Finist,ЭС104; Finist; Финист; Lastochka ES104,104,railcar and multiple unit,Russia,,,,,suburban; passenger,0,no,no,batch-104.csv
+RS-104-016,Velaro RUS (Sapsan),ЭВС1; ЭВС2; EVS1; EVS2; Sapsan; Сапсан; Siemens Velaro RUS,104,railcar and multiple unit,Russia,Russian Railways,,,"1,520 mm",express; passenger; broad-gauge,1,no,yes,batch-104.csv
+RS-104-017,Sokol high-speed train (Sokol-250),Сокол-250; Sokol; ES250; ЭС250,104,railcar and multiple unit,Russia,,1990s,,,express; passenger; one-off,2,no,no,batch-104.csv
+RS-104-018,EG2Tv Ivolga,ЭГ2Тв; ЭГЭ2Тв; EGE2Tv; Ivolga; Иволга,104,railcar and multiple unit,Russia,,2010s,,"1,520 mm",suburban; passenger; broad-gauge; numerous,2,no,no,batch-104.csv
+RS-104-019,ESh2 double-deck train (Stadler KISS for Aeroexpress),ЭШ2; ESh2; Stadler KISS; Eurasia; Евразия; Aeroexpress double-deck train,104,railcar and multiple unit,Russia,Aeroexpress,,,1520 mm,express; passenger; broad-gauge,2,no,yes,batch-104.csv
+RS-104-021,ACh2 diesel motor unit (Vagonka Studénka),ACh2; AČ2; АЧ2; AC2,104,railcar and multiple unit,Soviet Union,Soviet Union Railways (SŽD),1980s,,1520 mm,passenger; broad-gauge; numerous,2,no,no,batch-104.csv
+RS-104-022,RA-3 diesel railbus,RA3; РА-3; РА3; Orlan; Орлан,104,railcar and multiple unit,Russia,"Central Suburban Passenger Company (TsPPK), first order",2010s,,,passenger; suburban,2,yes,no,batch-104.csv
+RS-104-023,RA-2 diesel railbus (model 750),RA2; РА-2; РА2; model 750; модель 750,104,railcar and multiple unit,Russia,,2000s,,,passenger; suburban; numerous,2,no,no,batch-104.csv
+RS-104-024,RA-1 diesel railbus,RA1; РА-1; РА1; model 730; модель 730,104,railcar and multiple unit,Russia,South-Eastern Railway (first unit),1990s,,"1,520 mm",passenger; broad-gauge; numerous,2,no,no,batch-104.csv
+RS-104-025,AS-1A service railcar,"AS1A; АС1А; АС-1А; Service Railcar, Type 1, Version A",104,railcar and multiple unit,Soviet Union,Belarusian Railway (donor of the displayed car),1960s,,,preserved; numerous,2,no,no,batch-104.csv
+RS-104-026,DP-M diesel multiple unit,DPM; ДП-М; ДПМ; GTW+,104,railcar and multiple unit,Russia,Central Suburban Passenger Company,2010s,power section with four axles,,passenger; suburban,0,no,no,batch-104.csv
+RS-104-027,SVL turbojet laboratory railcar,SVL; СВЛ; скоростной вагон-лаборатория; turbojet train; high-speed laboratory car,104,railcar and multiple unit,Soviet Union,,1970s,,1520 mm,one-off; broad-gauge,2,no,no,batch-104.csv
+RS-104-028,Abakovsky aerowagon,Aerowagon; Aeromotowagon; аэровагон; аэромотовагон,104,railcar and multiple unit,Russia,,1920s,,,one-off; passenger,0,no,no,batch-104.csv
+RS-104-029,D1 diesel train (Ganz-MÁVAG),D1; Д1; D1M (rebuilt),104,railcar and multiple unit,Soviet Union,Soviet railways,1960s,,"1,520 mm",passenger; broad-gauge,1,no,no,batch-104.csv
+RS-104-030,DR1 diesel train family (Riga),DR1; ДР1; DR1A; ДР1А; DR1P; DR1M; DR1B,104,railcar and multiple unit,Soviet Union,"commuter services in Russia (Samara, Kaliningrad)",1960s,,"1,520 mm",passenger; suburban; broad-gauge; preserved,1,no,no,batch-104.csv
+RS-104-031,DP2D push-pull diesel train,DP2D; ДП2Д,104,railcar and multiple unit,Russia,"Saint Petersburg-Ivangorod line (planned, as reported September 2025)",,,,passenger; suburban,1,no,no,batch-104.csv

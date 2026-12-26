@@ -1,0 +1,158 @@
+
+## Checking (2026-12-26 10:30 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-104-check.csv. No record was removed. 020 and 032 were never used.
+- 26 records have a usable picture.
+- D1, ED4 and EM4 rest on Wikipedia alone; RA-1 and DR1 mostly.
+- Riga-era figures come from a 1981 handbook reproduced on a document site; its columns were checked.
+- Sr3 has no country-of-origin fact beyond its series; the field is blank.
+- Three pictures shown only by caption were removed, and four were marked DO NOT USE because the license is not proven.
+
+## Calls and gaps by record
+
+- RS-104-001: Handbook table of electric trains on dnaop.com (page 95 of a manual on designing stations and junctions; second edition, Transport, Moscow 1981, from the title page of the same document). Values were read by column position; column heads: Срз ЭР1 ЭР2 ЭР7 ЭР9П ЭР10 ЭР11 ЭР22 ЭР22М ЭР200
+- RS-104-001: The table's footnote says the starred figures (length, power, seats) are for one section.
+- RS-104-001: Country left blank: no allowed page states it for the Sr3.
+- RS-104-001: searched, none found: side, front, cab, interior, drawing
+- RS-104-001 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-001 (pictures): P01: the file name says 1775, the painted number is 21775.
+- RS-104-002: Handbook table of electric trains on dnaop.com (page 95 of a manual on designing stations and junctions; second edition, Transport, Moscow 1981, from the title page of the same document). Values were read by column position; column heads: Срз ЭР1 ЭР2 ЭР7 ЭР9П ЭР10 ЭР11 ЭР22 ЭР22М ЭР200
+- RS-104-002: Wikipedia's 259 is taken as trains, since it is followed by separate head carriages.
+- RS-104-002: searched, none found: side, front, cab, interior, drawing
+- RS-104-002 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-003: Handbook table of electric trains on dnaop.com (page 95 of a manual on designing stations and junctions; second edition, Transport, Moscow 1981, from the title page of the same document). Values were read by column position; column heads: Срз ЭР1 ЭР2 ЭР7 ЭР9П ЭР10 ЭР11 ЭР22 ЭР22М ЭР200
+- RS-104-003: The Ruwiki article on this train could not be opened (site error); no copy of it was sought.
+- RS-104-003: The page calls 100 km/h the maximum speed from January 2008; recorded as a later limit, not the design speed.
+- RS-104-003: searched, none found: side, front, cab, interior, drawing
+- RS-104-003 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-003 (pictures): P01 is a set rebuilt for railway staff and later as a museum, so it does not show the plain ER2 as built.
+- RS-104-004: Handbook table of electric trains on dnaop.com (page 95 of a manual on designing stations and junctions; second edition, Transport, Moscow 1981, from the title page of the same document). Values were read by column position; column heads: Срз ЭР1 ЭР2 ЭР7 ЭР9П ЭР10 ЭР11 ЭР22 ЭР22М ЭР200
+- RS-104-004: The article on the Riga works says 1957 for the ER7, the same year as the ER1; no second source was opened.
+- RS-104-004: searched, none found: side, front, cab, interior, drawing
+- RS-104-004 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-004 (pictures): P02: a 1957 photo shared through a gallery site; the page does not show that the person named held the rights, so DO NOT USE.
+- RS-104-004 (pictures): P01 is an ER7K, a variant by its letter; the record does not describe it.
+- RS-104-005: Handbook table of electric trains on dnaop.com (page 95 of a manual on designing stations and junctions; second edition, Transport, Moscow 1981, from the title page of the same document). Values were read by column position; column heads: Срз ЭР1 ЭР2 ЭР7 ЭР9П ЭР10 ЭР11 ЭР22 ЭР22М ЭР200
+- RS-104-005: Table figures are for the ER9P version.
+- RS-104-005: Wikipedia also lists 1,435 mm gauge beside Bulgarian State Railways without explaining it.
+- RS-104-005: Wikipedia swaps the seat counts of the motor and trailer cars compared with the handbook; per-car seats were left out.
+- RS-104-005: searched, none found: side, front, cab, interior, drawing
+- RS-104-005 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-006: Handbook table of electric trains on dnaop.com (page 95 of a manual on designing stations and junctions; second edition, Transport, Moscow 1981, from the title page of the same document). Values were read by column position; column heads: Срз ЭР1 ЭР2 ЭР7 ЭР9П ЭР10 ЭР11 ЭР22 ЭР22М ЭР200
+- RS-104-006: searched, none found: side, front, cab, interior, drawing
+- RS-104-006 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-006 (pictures): Another file of the same car names no author, so it was not used. A model of the train was also left out.
+- RS-104-007: Handbook table of electric trains on dnaop.com (page 95 of a manual on designing stations and junctions; second edition, Transport, Moscow 1981, from the title page of the same document). Values were read by column position; column heads: Срз ЭР1 ЭР2 ЭР7 ЭР9П ЭР10 ЭР11 ЭР22 ЭР22М ЭР200
+- RS-104-007: searched, none found: side, front, cab, interior, drawing
+- RS-104-007 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-007 (pictures): A 1965 photo shared through a gallery site; the page does not show that the person named held the rights, so DO NOT USE.
+- RS-104-007 (pictures): A second file (ER11-1 at Belarus station) is tagged public domain with an unknown author; left out, not opened.
+- RS-104-008: Handbook table of electric trains on dnaop.com (page 95 of a manual on designing stations and junctions; second edition, Transport, Moscow 1981, from the title page of the same document). Values were read by column position; column heads: Срз ЭР1 ЭР2 ЭР7 ЭР9П ЭР10 ЭР11 ЭР22 ЭР22М ЭР200
+- RS-104-008: Build years and maker left blank: the works article lists the ER22 only in its operator table, undated, and the Russian Wikipedia page would not open.
+- RS-104-008: Country rests on the article about the Riga works, which lists the ER22 among its trains.
+- RS-104-008: searched, none found: side, cab, interior, drawing
+- RS-104-008 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-009: Handbook table of electric trains on dnaop.com (page 95 of a manual on designing stations and junctions; second edition, Transport, Moscow 1981, from the title page of the same document). Values were read by column position; column heads: Срз ЭР1 ЭР2 ЭР7 ЭР9П ЭР10 ЭР11 ЭР22 ЭР22М ЭР200
+- RS-104-009: Power differs between the handbook (10320 kW) and Wikipedia (11,520 kW); both kept.
+- RS-104-009: The article on the Riga works says building ran 1973 to 1988, while the ER200 article runs to 1994; the later date is used.
+- RS-104-009: searched, none found: side, front, cab, interior, drawing
+- RS-104-009 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-009 (pictures): The picture is only 320 by 240 pixels, so small details are uncertain.
+- RS-104-009 (pictures): P01 is released by its named author, who uploaded it to the Russian Wikipedia.
+- RS-104-010: All facts from Wikipedia: no maker's data sheet was found, and the works' site (dmzavod.ru) and the Ruwiki article would not open.
+- RS-104-010: The page does not say what the 475 counts (trains or cars).
+- RS-104-010: searched, none found: side, front, cab, interior, drawing
+- RS-104-010 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-011: All facts from Wikipedia; nothing better was found.
+- RS-104-011: The page lists fast suburban routes from Moscow to Pushkino, Bolshevo and Ramenskoye.
+- RS-104-011: searched, none found: side, front, cab, interior, drawing
+- RS-104-011 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-012: The maker's sheet gives six cars as the basic train; power and seats are taken to be for that train.
+- RS-104-012: EP2D and EP3D (the AC version) have no record of their own: the maker's booklet gives only speed, train lengths and service life, and other pages would not open.
+- RS-104-012: searched, none found: side, cab, interior, drawing
+- RS-104-012 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-013: The trade article of the time planned 38 trains at Krefeld and 16 in Yekaterinburg; Wikipedia says all 54 were built in Germany.
+- RS-104-013: The trade article gives almost €1.1 billion for manufacture and maintenance together; the price row uses the trains-only figure.
+- RS-104-013: Car lengths are given for the whole Lastochka family.
+- RS-104-013: searched, none found: side, front, cab, interior, drawing
+- RS-104-013 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-013 (pictures): P01: the page gives no date.
+- RS-104-014: Wikipedia gives a speed range of 140 to 160 km/h for the whole family only, so top speed was left blank.
+- RS-104-014: The 2011 order was reported as 87.3 billion roubles, rising to 118 billion by 2015 (Vedomosti).
+- RS-104-014: searched, none found: side, cab, interior, drawing
+- RS-104-014 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-015: The maker's fact sheet (sinaratm.ru, Word file) opened as unreadable binary; not used.
+- RS-104-015: The eight-car train is described as twice as powerful as the five-car one, but no power figure was found.
+- RS-104-015: searched, none found: side, front, three-quarter, cab, interior, drawing
+- RS-104-015 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-015 (pictures): No picture of the ES104 turned up in two joint name searches.
+- RS-104-016: Numbers are orders, not confirmed deliveries; delivery of the 13 trains ordered in 2019 was not checked.
+- RS-104-016: First build year left blank: Siemens says only that the trains have run in Russia since 2009.
+- RS-104-016: A 2019 Siemens release says around 550 passengers; the data sheet's 604 seats is used.
+- RS-104-016: searched, none found: side, front, cab, drawing
+- RS-104-016 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-017: Magazine says trials ran in 2001 and 2002; Rubin says 2000 to 2002.
+- RS-104-017: The maker was left blank: the opened pages name only Rubin and more than 50 partner companies.
+- RS-104-017: searched, none found: side, front, cab, interior, drawing
+- RS-104-017 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-017 (pictures): P01: the date on the page is the upload date.
+- RS-104-018: The maker's booklet gives 160 km/h for Ivolga 2.0; Railvolution says the design speed rose from 120 to 160 km/h with Ivolga 3.0.
+- RS-104-018: All versions are kept in one record.
+- RS-104-018: searched, none found: side, front, cab, interior, drawing
+- RS-104-018 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-019: Railway Gazette says the 2016 cut left two four-car and nine six-car trains, 11 in all, and that surplus trains went to Azerbaijan and Georgia.
+- RS-104-019: Power, length and capacity on Wikipedia do not say which train length they cover, so they were left out.
+- RS-104-019: Sources disagree on the original price: €350m (Railway Gazette), 385.31 million euros (Wikipedia) and €685m (railwaynews.net); all kept.
+- RS-104-019: searched, none found: side, cab, interior, drawing
+- RS-104-019 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-021: Length is printed as 75000 with no unit; probably millimetres, but left as printed.
+- RS-104-021: The page gives two end dates: delivery term to 1991 and series deliveries 1988-1990; both kept.
+- RS-104-021: searched, none found: front, cab, interior, drawing
+- RS-104-021 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-022: Weight left out: Railvolution prints a 135 t tare for the two-car train and a 16 t maximum axle load, which do not fit together on an eight-axle train.
+- RS-104-022: number_built is a 2020 count and production may have gone on.
+- RS-104-022: searched, none found: front, cab, interior, drawing
+- RS-104-022 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-023: Tatarstan table cells are quoted as shown; their row labels are 'Длина рельсового автобуса основной составности, м', 'Масса тары, т', 'Мощность силовой установки, кВт', 'Конструкционная скорость, км/ч' and 'Количество мест для сидения'.
+- RS-104-023: The Tatarstan text also says over 150 km/h, against 100 km/h in its own table; the table figure is used.
+- RS-104-023: Power differs between sources, as does trailer car weight; both kept.
+- RS-104-023: searched, none found: side, front, cab, interior, drawing
+- RS-104-023 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-024: Wikipedia is used where no better page was found.
+- RS-104-024: searched, none found: side, front, cab, interior, drawing
+- RS-104-024 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-025: The page does not name the fuel, so only the engine is given.
+- RS-104-025: The page gives load capacity but no seat count.
+- RS-104-025: searched, none found: side, cab, interior, drawing
+- RS-104-025 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-026: The 1188 figure in the magazine is passengers, not seats, so capacity uses the 652 seats in Railway Gazette.
+- RS-104-026: The magazine says the train could carry passengers at 160 km/h; it does not say whether this is a design or a measured figure.
+- RS-104-026: searched, none found: side, front, cab, interior, drawing
+- RS-104-026 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-026 (pictures): The page gives only a general attribution license for company press pictures, not CC BY, so DO NOT USE.
+- RS-104-027: Research vehicle, not a passenger service railcar.
+- RS-104-027: searched, none found: side, cab, interior, drawing
+- RS-104-027 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-028: Country given as Russia because the Soviet Union was formed in December 1922.
+- RS-104-028: Build date disagrees: Wikipedia table 1917, Russia Beyond early 1920s, Rodina a 1921 proposal; all noted.
+- RS-104-028: Techinsider says 7 of 22 died; Wikipedia says a seventh died later of injuries.
+- RS-104-028: Russia Beyond appears to mix this car with the jet railcar when it describes its fate; not used.
+- RS-104-028: searched, none found: side, front, cab, interior, drawing
+- RS-104-028 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-028 (pictures): The author is unknown and the source is a web page, so DO NOT USE. A second file of about 1920 has the same problem; left out, not opened.
+- RS-104-029: Thin record: Wikipedia was the only allowed source that opened, and it gives no power, seats, speed or count.
+- RS-104-029: ruwiki.ru could not be fetched (robots.txt unreadable); no copy of it was opened elsewhere.
+- RS-104-029: searched, none found: side, cab, drawing
+- RS-104-029 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-030: The family is one record; DR1, DR1P, DR1A and others are variants with different figures. The page does not say which variant its length and weight cover.
+- RS-104-030: Country rests on a US report of a 1977 visit to Soviet car works, which describes the Riga plant developing a diesel train in 1963.
+- RS-104-030: ruwiki.ru could not be fetched (robots.txt unreadable); no copy of it was opened elsewhere.
+- RS-104-030: The Great Russian Encyclopedia page on diesel trains could not be fetched (robots.txt unreadable).
+- RS-104-030: searched, none found: side, cab, interior, drawing
+- RS-104-030 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-030 (pictures): P02 also shows electric train ER2 2107 on the right.
+- RS-104-031: Borderline type: a locomotive with cars run as a fixed push-pull train; kept because the Russian sources class it as a diesel train.
+- RS-104-031: No page opened confirms that passenger service had begun as of 2026-12-26.
+- RS-104-031: searched, none found: side, front, cab, interior, drawing
+- RS-104-031 (pictures): Commons only, by joint name searches for several types; at most two pictures per type, so not every listed view was looked for.
+- RS-104-031 (pictures): The picture shows mainly the locomotive end; the far cab car is not visible.

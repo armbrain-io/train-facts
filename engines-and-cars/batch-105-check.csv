@@ -1,0 +1,206 @@
+id,field,old value,new value,reason
+RS-105-003,fact:railroad:exact_quote,国鉄トラ1形貨車,かつて鉄道省及び1949年(昭和24年)6月1日以降は日本国有鉄道(国鉄)に在籍した無蓋貨車である。,old quote did not name the railway owners
+RS-105-003,fact:railroad:english_translation,JNR Tora 1 class freight wagon,"An open freight wagon once on the books of the Ministry of Railways and, from 1 June 1949, Japanese National Railways.",old quote did not name the railway owners
+RS-105-010,fact:railroad:exact_quote,国鉄シキ100形貨車,日本国有鉄道(国鉄)およびその前身である鉄道省ならびに日本貨物鉄道(JR貨物)に車籍を有した,old quote did not name the railway owners
+RS-105-010,fact:railroad:english_translation,JNR Shiki 100 class freight wagon,"Registered with JNR, its predecessor the Ministry of Railways, and Japan Freight Railway (JR Freight).",old quote did not name the railway owners
+RS-105-014,fact:railroad:exact_quote,国鉄キ100形貨車,かつて鉄道省、日本国有鉄道(国鉄)及び1987年(昭和62年)4月の国鉄分割民営化後は北海道旅客鉄道(JR北海道)に在籍した,old quote did not name the railway owners
+RS-105-014,fact:railroad:english_translation,JNR Ki 100 class freight wagon,"Once with the Ministry of Railways, JNR and, after the April 1987 privatisation, JR Hokkaido.",old quote did not name the railway owners
+RS-105-015,fact:railroad:exact_quote,国鉄キ600形貨車,かつて日本国有鉄道(国鉄)およびその前身である鉄道省等に在籍した事業用貨車,old quote did not name the railway owners
+RS-105-015,fact:railroad:english_translation,JNR Ki 600 class freight wagon,A service freight wagon once with JNR and its predecessor the Ministry of Railways and others.,old quote did not name the railway owners
+RS-105-009,fact:railroad:exact_quote,鉄道院,日本国有鉄道の前身である鉄道院・鉄道省に在籍した28トン積み平床式大物車である。,old quote did not name the railway owners
+RS-105-009,fact:railroad:english_translation,Railway Agency,"A 28 t flat-deck heavy-load wagon of the Railway Agency and Ministry of Railways, forerunners of JNR.",old quote did not name the railway owners
+RS-105-016,fact:railroad:exact_quote,国鉄キ800形貨車,かつて日本国有鉄道(国鉄)に在籍した事業用貨車,old quote did not name the railway owners
+RS-105-016,fact:railroad:english_translation,JNR Ki 800 class freight wagon,A service freight wagon once with Japanese National Railways.,old quote did not name the railway owners
+RS-105-009,railroad,"Railway Agency (鉄道院), then Ministry of Railways (鉄道省), later JNR","Railway Agency (鉄道院), then Ministry of Railways (鉄道省)","page does not name the other owners, or names more"
+RS-105-009,fact:railroad:value,"Railway Agency (鉄道院), then Ministry of Railways (鉄道省), later JNR","Railway Agency (鉄道院), then Ministry of Railways (鉄道省)",match row
+RS-105-016,railroad,"Ministry of Railways (鉄道省), later JNR",Japanese National Railways,"page does not name the other owners, or names more"
+RS-105-016,fact:railroad:value,"Ministry of Railways (鉄道省), later JNR",Japanese National Railways,match row
+RS-105-010,railroad,"Ministry of Railways (鉄道省), later JNR","Ministry of Railways (鉄道省), later JNR and JR Freight","page does not name the other owners, or names more"
+RS-105-010,fact:railroad:value,"Ministry of Railways (鉄道省), later JNR","Ministry of Railways (鉄道省), later JNR and JR Freight",match row
+RS-105-014,railroad,"Ministry of Railways (鉄道省), later JNR","Ministry of Railways (鉄道省), later JNR and JR Hokkaido","page does not name the other owners, or names more"
+RS-105-014,fact:railroad:value,"Ministry of Railways (鉄道省), later JNR","Ministry of Railways (鉄道省), later JNR and JR Hokkaido",match row
+RS-105-004,railroad,"Ministry of Railways (鉄道省), later JNR","state railway (国鉄, later JNR)","page does not name the other owners, or names more"
+RS-105-004,fact:railroad:value,"Ministry of Railways (鉄道省), later JNR","state railway (国鉄, later JNR)",match row
+RS-105-005,railroad,"Ministry of Railways (鉄道省), later JNR","state railway (国鉄, later JNR)","page does not name the other owners, or names more"
+RS-105-005,fact:railroad:value,"Ministry of Railways (鉄道省), later JNR","state railway (国鉄, later JNR)",match row
+RS-105-006,railroad,"Ministry of Railways (鉄道省), later JNR","state railway (国鉄, later JNR)","page does not name the other owners, or names more"
+RS-105-006,fact:railroad:value,"Ministry of Railways (鉄道省), later JNR","state railway (国鉄, later JNR)",match row
+RS-105-006,fact:railroad:exact_quote,日中戦争の勃発に伴って増加する輸送量に対応するため,本形式の元になったトキ10形、および両形式からの改造による派生形式についても本稿で解説する。,"old quote was about traffic, not the railway"
+RS-105-006,fact:railroad:english_translation,to meet the growing traffic that followed the outbreak of the Sino-Japanese War,This article on JNR Toki 15000 wagons also covers the Toki 10 class it was based on.,"old quote was about traffic, not the railway"
+RS-105-001,fact added:railroad,,later JNR,JNR ownership had no quote
+RS-105-014,fact:kind:exact_quote,国鉄キ100形貨車,に在籍した事業用貨車(単線用ラッセル式雪かき車)である。,page title replaced by defining sentence
+RS-105-014,fact:kind:english_translation,JNR Ki 100 class freight wagon,a service freight wagon (single-track Russell-type snow plough),page title replaced by defining sentence
+RS-105-015,fact:kind:exact_quote,国鉄キ600形貨車,に在籍した事業用貨車(ロータリー式雪かき車)である。,page title replaced by defining sentence
+RS-105-015,fact:kind:english_translation,JNR Ki 600 class freight wagon,a service freight wagon (rotary snow plough),page title replaced by defining sentence
+RS-105-016,fact:kind:exact_quote,国鉄キ800形貨車,に在籍した事業用貨車(マックレー式除雪車)である。,page title replaced by defining sentence
+RS-105-016,fact:kind:english_translation,JNR Ki 800 class freight wagon,a service freight wagon (Mackray-type snow remover),page title replaced by defining sentence
+RS-105-001,first_built,1914 (14 t type),"1914 (14 t type); 1915 (15 t type, though one museum passage says 1914)",second type and museum disagreement added
+RS-105-001,fact added:first_built,,1915 (15 t type),supports row
+RS-105-001,fact added:first_built,,"1914 (15 t type, one museum passage)",source disagreement kept as a fact
+RS-105-001,summary,"This wooden-sided covered four-wheel wagon came in 1914 as a 14 t type and from 1915 as a wider 15 t type. Together 1,700 were built by 1917, and withdrawal in earnest began about 1956.","This covered four-wheel wagon came in 1914 as a 14 t type, followed by a wider 15 t type dated 1915, or 1914 in one passage of a museum report. Together 1,700 were built by 1917, and withdrawal in earnest began about 1956.","""wooden-sided"" had no fact; disagreement added"
+RS-105-002,summary,"This 15 t steel covered four-wheel wagon was built from 1938 to 1954, before and after the war. Counting conversions the class reached 15,305 wagons, and the last unconverted ones were withdrawn by fiscal 1971.","This 15 t steel covered four-wheel wagon was built from 1938 to 1954. Counting conversions the class reached 15,305 wagons, and the last unconverted ones were withdrawn by fiscal 1971.",plain restatement of facts
+RS-105-003,maker,"Kisha Seizo, Nippon Sharyo, Kawasaki Dockyard, Niigata Iron Works, Kyushu Sharyo","Kisha Seizo, Nippon Sharyo, Kawasaki Dockyard, Niigata Iron Works, Kyushu Sharyo (first 1,000 wagons)","page names these five for the 1927 batch of 1,000 only"
+RS-105-003,fact:maker:value,"Kisha Seizo, Nippon Sharyo, Kawasaki Dockyard, Niigata Iron Works, Kyushu Sharyo","Kisha Seizo, Nippon Sharyo, Kawasaki Dockyard, Niigata Iron Works, Kyushu Sharyo (first 1,000 wagons)",same
+RS-105-003,summary,"This wooden-bodied 17 t open four-wheel wagon came in 1927, after the army asked for a wagon to carry field guns. Five makers built it, 3,429 were on the books, and the class was gone from the national railway in fiscal 1969.","This 17 t open four-wheel wagon came in 1927, after the army asked for a wagon to carry field guns. Five makers built the first 1,000, 3,429 were on the books in all, and the class was gone from the national railway in fiscal 1969.","""wooden-bodied"" had no fact; makers limited to first batch"
+RS-105-004,maker,"Kisha Seizo (Tokyo), Nippon Sharyo, Kawasaki Sharyo and others","Kisha Seizo (Tokyo), Nippon Sharyo, Kawasaki Sharyo and others (3,342 standard-type wagons)",page gives the makers for the standard type only
+RS-105-004,fact:maker:value,"Kisha Seizo (Tokyo), Nippon Sharyo, Kawasaki Sharyo and others","Kisha Seizo (Tokyo), Nippon Sharyo, Kawasaki Sharyo and others (3,342 standard-type wagons)",same
+RS-105-004,fact:maker:exact_quote,汽車製造東京支店、日本車輌製造本店・支店、川崎車輛、,"3,342両が汽車製造東京支店、日本車輌製造本店・支店、川崎車輛、田中車輛、帝國車輛工業、日立製作所、新潟鐵工所で製造された。",same
+RS-105-004,fact:maker:english_translation,"Kisha Seizo Tokyo branch, Nippon Sharyo head and branch works, Kawasaki Sharyo,","3,342 were built by Kisha Seizo Tokyo branch, Nippon Sharyo main works and branch, Kawasaki Sharyo, Tanaka Sharyo, Teikoku Sharyo, Hitachi and Niigata Iron Works.",same
+RS-105-004,summary,"This 17 t open wagon was 9,550 mm long and weighed 9.1 t empty. 6,122 were newly built from fiscal 1941 to fiscal 1954 by Kisha Seizo, Nippon Sharyo, Kawasaki Sharyo and others.","This 17 t open wagon was 9,550 mm long and weighed 9.1 t empty. 6,122 were newly built from fiscal 1941 to fiscal 1954, the standard type by Kisha Seizo, Nippon Sharyo, Kawasaki Sharyo and others.",makers limited to standard type
+RS-105-005,survivors_today,"one wagon, To 111, had survived unscrapped (page as stored 2025-04-09)","To 111, moved in 2016 to the Shin-Hikida Mini Railway Park, Tsuruga (page as stored 2025-04-09)",page names where it is kept
+RS-105-005,fact:survivors_today:value,"one wagon, To 111, had survived unscrapped (page as stored 2025-04-09)","To 111, moved in 2016 to the Shin-Hikida Mini Railway Park, Tsuruga (page as stored 2025-04-09)",same
+RS-105-005,fact:survivors_today:exact_quote,ト111の1両が解体されずに残存していた,福井県敦賀市の「新疋田ミニ鉄道公園」(新疋田駅付近)に保存された。,same
+RS-105-005,fact:survivors_today:english_translation,"one wagon, To 111, had survived without being scrapped","It was preserved at the ""Shin-Hikida Mini Railway Park"" (near Shin-Hikida station) in Tsuruga, Fukui.",same
+RS-105-006,what_it_pulled,"general goods; with the ends taken off, long military loads","with the ends taken off, long military loads","""general goods"" not in the quote"
+RS-105-006,fact:what_it_pulled:value,"general goods; with the ends taken off, long military loads","with the ends taken off, long military loads",same
+RS-105-006,summary,"This 35 t bogie open wagon of the early 1940s could be turned into a long-load flat wagon for the army by taking off its ends. Sources give 1942 or 1943 for the first wagons, and 150 were built.","This 35 t bogie open wagon could be turned at once into a long-load wagon for military transport by taking off its ends. A museum report gives 1942 for the class and Wikipedia gives 1943, and 150 were built.",state which source says which year
+RS-105-007,first_built,1948,1948 (Wikipedia); 1947 (museum report caption),sources disagree
+RS-105-007,fact:first_built:value,1948,1948 (Wikipedia),name the source
+RS-105-007,fact added:first_built,,1947 (museum report caption),disagreement kept as a fact
+RS-105-007,summary,"This 35 t bogie open wagon was the national railway's first new bogie freight wagon after the war, and it carried timber, coal and other rebuilding materials. 5,617 were built, and the later Toki 25000 took over from it.","This 35 t bogie open wagon was the first bogie freight wagon after the war, dated 1947 by a museum report and 1948 by Wikipedia, and it carried timber, coal and other rebuilding materials. 5,617 were built, and the later Toki 25000 took over from it.",disagreement added; wording matched to quote
+RS-105-008,fact added:name,,built as Otese 9500 (オテセ9500形),summary uses the older name
+RS-105-010,summary,"This single ten-axle low-deck wagon was built in 1940 for wartime industry and could carry 80 t. It was altered in wartime to be able to carry an anti-aircraft gun, and it lasted until June 1994.","This single ten-axle low-deck wagon was built in 1940 to meet wartime demand from heavy industry and the military, and could carry 80 t. Sources give its length as 25,200 mm or 26 m; it was altered so that it could carry an anti-aircraft gun, and it was withdrawn in June 1994.",length disagreement added; date of alteration not in source
+RS-105-011,maker,"Kawasaki Sharyo, Iino Heavy Industries, Mitsubishi Heavy Industries, Nippon Sharyo, Teikoku Sharyo, Shinko Zoki","Kawasaki Sharyo, Iino Heavy Industries, Mitsubishi Heavy Industries, Nippon Sharyo, Teikoku Sharyo, Shinko Zoki, Hitachi and others",list was cut short
+RS-105-011,fact:maker:value,"Kawasaki Sharyo, Iino Heavy Industries, Mitsubishi Heavy Industries, Nippon Sharyo, Teikoku Sharyo, Shinko Zoki","Kawasaki Sharyo, Iino Heavy Industries, Mitsubishi Heavy Industries, Nippon Sharyo, Teikoku Sharyo, Shinko Zoki, Hitachi and others",same
+RS-105-011,fact:maker:exact_quote,川崎車輛、飯野重工業、三菱重工業、日本車輌製造、帝國車輛工業、振興造機,川崎車輛、飯野重工業、三菱重工業、日本車輌製造、帝國車輛工業、振興造機、日立製作所、汽車製造、新潟鐵工所、東急車輛製造、富士重工業、東洋工機、富士車輌、近畿車輛で製造された。,same
+RS-105-011,fact:maker:english_translation,"Kawasaki Sharyo, Iino Heavy Industries, Mitsubishi Heavy Industries, Nippon Sharyo, Teikoku Sharyo Kogyo, Shinko Zoki","Built by Kawasaki Sharyo, Iino Heavy Industries, Mitsubishi Heavy Industries, Nippon Sharyo, Teikoku Sharyo, Shinko Zoki, Hitachi, Kisha Seizo, Niigata, Tokyu Car, Fuji Heavy Industries, Toyo Koki, Fuji Sharyo and Kinki Sharyo.",same
+RS-105-011,last_built,,1964,found on the same page
+RS-105-011,fact added:last_built,,1964,new fact
+RS-105-011,summary,"This 30 t bogie tank wagon for petrol was built from 1947. Most of the 1,594 belonged to oil companies, and all had gone by 2002.","This 30 t bogie tank wagon for petrol was built from 1947 to 1964. Most of the 1,594 belonged to oil companies, and all had gone by 2002.",last year added
+RS-105-012,first_built,1914,1914 (tank wagon chapter); 1915 design year (overview),museum report disagrees with itself
+RS-105-012,fact:first_built:value,1914,1914 (tank wagon chapter),name the passage
+RS-105-012,fact added:first_built,,1915 design year (overview),disagreement kept as a fact
+RS-105-012,what_it_pulled,"crude oil from the Kurokawa oilfield gusher, Akita","oil from the great gusher at the Kurokawa oilfield, Akita","""crude"" not in the quote"
+RS-105-012,fact:what_it_pulled:value,"crude oil from the Kurokawa oilfield gusher, Akita","oil from the great gusher at the Kurokawa oilfield, Akita",same
+RS-105-013,length,,6.2 m overall,found in the same report
+RS-105-013,fact added:length,,6.2 m overall,new fact
+RS-105-015,weight,70.1 t,70.1 t (first two),page gives it for the imported pair
+RS-105-015,fact:weight:value,70.1 t,70.1 t (first two),same
+RS-105-015,fact:survivors_today:exact_quote,ロータリー式雪かき車（準鉄道記念物）,キ６０１ 1923（昭和12） ロータリー式雪かき車（準鉄道記念物）,show the number in the quote
+RS-105-015,fact:survivors_today:english_translation,rotary snow plough (associate railway monument),"Ki 601, 1923 (Showa 12), rotary snow plough (semi-railway monument)",show the number in the quote
+RS-105-015,summary,"This rotary snow plough has its own boiler and steam engine to spin a bladed wheel at the front. The first two came from the United States in 1923, the class reached 16, and self-propelled diesel ploughs replaced it by 1974.","This rotary snow plough has its own boiler and steam engine to spin a bladed wheel at the front. The first two came from the United States in 1923, the class reached 16, and with self-propelled diesel ploughs taking its work the last was withdrawn in 1974.",matches what the page says of the diesels
+RS-105-016,fact:name:exact_quote,かき寄せ式雪かき車（準鉄道記念物）,キ８００ 1928（昭和３） かき寄せ式雪かき車（準鉄道記念物）,show the number in the quote
+RS-105-016,fact:name:english_translation,gathering-type snow plough (associate railway monument),"Ki 800, 1928 (Showa 3), snow-gathering plough (semi-railway monument)",show the number in the quote
+RS-105-016,fact:survivors_today:exact_quote,かき寄せ式雪かき車（準鉄道記念物）,キ８００ 1928（昭和３） かき寄せ式雪かき車（準鉄道記念物）,show the number in the quote
+RS-105-016,fact:survivors_today:english_translation,gathering-type snow plough (associate railway monument),"Ki 800, 1928 (Showa 3), snow-gathering plough (semi-railway monument)",show the number in the quote
+RS-105-016,what_it_pulled,"gathered snow in a snow-clearing train, coupled next to the locomotive","snow-gathering work, coupled next to the locomotive","""snow-clearing train"" not in the quote"
+RS-105-016,fact:what_it_pulled:value,"gathered snow in a snow-clearing train, coupled next to the locomotive","snow-gathering work, coupled next to the locomotive",same
+RS-105-016,summary,"This one-off plough of 1928 from Naebo works gathered snow in a snow-clearing train, coupled next to the locomotive. It was withdrawn in 1959 and is on Otaru City Museum's list of preserved vehicles.",This one-off snow-gathering plough of 1928 from Naebo works was coupled next to the locomotive in use. It was withdrawn in 1959 and is on Otaru City Museum's list of preserved vehicles.,same
+RS-105-001,fact:name:exact_quote,ワム19780形およびワム23000形(初代)を[改番]したものである。,ワム19780形およびワム23000形(初代)を改番したものである。,link brackets removed
+RS-105-002,fact:railroad:exact_quote,その前身である[鉄道省]が製作した15 t 積み鋼製二軸貨車,その前身である鉄道省が製作した15 t 積み鋼製二軸貨車,link brackets removed
+RS-105-018,wheel_arrangement (value),"two bogies, type TR63B","two bogies, type TR63B (7000 number series)",quote is about the 7000 number series
+RS-105-018,wheel_arrangement,"two bogies, type TR63B","two bogies, type TR63B (7000 number series)",quote is about the 7000 series
+RS-105-018,top_speed (exact_quote),台車は TR63B で速度は 85km/h である。,"974 1960 85 34 17,800 5500",old quote was about the 7000 series; table row covers the class
+RS-105-018,top_speed (english_translation),The bogie is the TR63B and the speed 85 km/h.,"table row, reversed: 974 built; 1960; 85 km/h; 34 t; 17,800 mm; 5500",old quote was about the 7000 series; table row covers the class
+RS-105-019,top_speed (exact_quote),最高速度 100 km/h での走行が可能である,ワキ10000形・レサ10000形などとともに最高速度 100 km/h での走行が可能な貨車として開発され,old wording not confirmed on page
+RS-105-019,top_speed (english_translation),can run at a maximum speed of 100 km/h,"developed, with the Waki 10000, Resa 10000 and others, as a wagon able to run at a maximum speed of 100 km/h",old wording not confirmed on page
+RS-105-019,first_built (fact added),,prototype: 1965 (museum report),source gives earlier prototype
+RS-105-019,first_built,1966,1966; prototype: 1965 (museum report),museum report has a 1965 prototype
+RS-105-019,retired (value),1996 (whole 10000 family),1996 (whole Koki 10000 family),page covers the Koki and Kokifu 10000 family only
+RS-105-019,retired (fact added),,replaced by 1994 (museum report),sources differ on end date
+RS-105-019,retired,1996 (whole 10000 family),1996 (whole Koki 10000 family); replaced by 1994 (museum report),sources differ
+RS-105-019,summary,"The Koki 10000 was JNR's 100 km/h container wagon of 1966 to 1969, running on air-spring bogies and carrying five 5-ton containers. It cost more to build and maintain than usual, and the family was gone by 1996.","The Koki 10000 was JNR's 100 km/h container wagon of 1966 to 1969, running on air-spring bogies, carrying five 5-ton containers and dear to build and maintain. The museum report counts 456 in its text but 495 in its table, and has them replaced by 1994 where Wikipedia ends the family in 1996.",disagreements now mentioned
+RS-105-020,what_it_pulled (exact_quote),わが国初の国際コンテナ輸送専用車,高さ 8ft6in・長さ 40ft の XA 形コンテナを積載可能で,quote now carries the 40 ft and 8 ft 6 in claim
+RS-105-020,what_it_pulled (english_translation),this country's first wagon only for international containers,can carry an XA type container 8 ft 6 in high and 40 ft long,quote now carries the 40 ft and 8 ft 6 in claim
+RS-105-021,country (exact_quote),JR貨物コキ100系貨車,日本貨物鉄道(JR貨物)が1987年度から製作する貨車(コンテナ車)である。,title wording not confirmed; definition sentence used
+RS-105-021,country (english_translation),JR Freight Koki 100 family wagon (page title),a goods wagon (container wagon) built by Japan Freight Railway (JR Freight) from the 1987 financial year (said of the Koki 100 family),title wording not confirmed; definition sentence used
+RS-105-021,railroad (exact_quote),JR貨物コキ100系貨車,日本貨物鉄道(JR貨物)が1987年度から製作する貨車(コンテナ車)である。,title wording not confirmed; definition sentence used
+RS-105-021,railroad (english_translation),JR Freight Koki 100 family wagon (page title),a goods wagon (container wagon) built by Japan Freight Railway (JR Freight) from the 1987 financial year (said of the Koki 100 family),title wording not confirmed; definition sentence used
+RS-105-022,country (exact_quote),JR貨物コキ100系貨車,日本貨物鉄道(JR貨物)が1987年度から製作する貨車(コンテナ車)である。,title wording not confirmed; definition sentence used
+RS-105-022,country (english_translation),JR Freight Koki 100 family wagon (page title),a goods wagon (container wagon) built by Japan Freight Railway (JR Freight) from the 1987 financial year (said of the Koki 100 family),title wording not confirmed; definition sentence used
+RS-105-022,railroad (exact_quote),JR貨物コキ100系貨車,日本貨物鉄道(JR貨物)が1987年度から製作する貨車(コンテナ車)である。,title wording not confirmed; definition sentence used
+RS-105-022,railroad (english_translation),JR Freight Koki 100 family wagon (page title),a goods wagon (container wagon) built by Japan Freight Railway (JR Freight) from the 1987 financial year (said of the Koki 100 family),title wording not confirmed; definition sentence used
+RS-105-023,country (exact_quote),JR貨物コキ100系貨車,日本貨物鉄道(JR貨物)が1987年度から製作する貨車(コンテナ車)である。,title wording not confirmed; definition sentence used
+RS-105-023,country (english_translation),JR Freight Koki 100 family wagon (page title),a goods wagon (container wagon) built by Japan Freight Railway (JR Freight) from the 1987 financial year (said of the Koki 100 family),title wording not confirmed; definition sentence used
+RS-105-023,railroad (exact_quote),JR貨物コキ100系貨車,日本貨物鉄道(JR貨物)が1987年度から製作する貨車(コンテナ車)である。,title wording not confirmed; definition sentence used
+RS-105-023,railroad (english_translation),JR Freight Koki 100 family wagon (page title),a goods wagon (container wagon) built by Japan Freight Railway (JR Freight) from the 1987 financial year (said of the Koki 100 family),title wording not confirmed; definition sentence used
+RS-105-021,wheel_arrangement (value),"two bogies, run in fixed four-wagon units","two bogies, type FT1; run in fixed four-wagon units",old quote did not show bogies
+RS-105-021,wheel_arrangement (source_link),https://ja.wikipedia.org/wiki/JR%E8%B2%A8%E7%89%A9%E3%82%B3%E3%82%AD100%E7%B3%BB%E8%B2%A8%E8%BB%8A,https://sts.kahaku.go.jp/albums/abm.php?d=5027&f=abm00010752.pdf&n=049.pdf,old quote did not show bogies
+RS-105-021,wheel_arrangement (source_type),Wikipedia,museum report,old quote did not show bogies
+RS-105-021,wheel_arrangement (exact_quote),海上コンテナ輸送のための低床車体、拠点間輸送に適応した4両ユニット方式,軸バネに防振ゴムを装備した FT1 台車を採用した。,old quote did not show bogies
+RS-105-021,wheel_arrangement (english_translation),"a low-floor body for sea containers, and a four-wagon unit system suited to base-to-base transport","The FT1 bogie, with vibration-damping rubber on the axle springs, was adopted.",old quote did not show bogies
+RS-105-021,wheel_arrangement (fact added),,"fixed four-wagon unit: Koki 101, 100, 100, 101",sources the unit claim
+RS-105-021,wheel_arrangement,"two bogies, run in fixed four-wagon units","two bogies, type FT1; run in fixed four-wagon units (Koki 101, 100, 100, 101)",re-sourced
+RS-105-022,number_built (value),"2,908 (main number series, Wikipedia)","2,948 (whole class, Wikipedia)","2,908 is only one number series; same page gives the class total"
+RS-105-022,number_built (exact_quote),"1989年から1996年までに2,908両 (1 - 2908) が製作された。","コキ5500形・コキ10000系など従来車の置き換え用として2,948両が製作された。","2,908 is only one number series; same page gives the class total"
+RS-105-022,number_built (english_translation),"2,908 (1 to 2908) were built from 1989 to 1996.","2,948 were built to replace older wagons such as the Koki 5500 class and Koki 10000 family.","2,908 is only one number series; same page gives the class total"
+RS-105-022,number_built (fact added),,"2,944 (table in the same museum report)",third count kept
+RS-105-022,number_built,"2,936 (museum report); 2,908 (main number series, Wikipedia)","2,936 (museum report text); 2,944 (table in the same report); 2,948 (whole class, Wikipedia)",whole-class totals
+RS-105-022,last_built (value),1996 (Wikipedia),"1996 (main number series, Wikipedia)",date is for the main number series
+RS-105-022,last_built,2007 (museum report); 1996 (Wikipedia),"2007 (museum report); 1996 (main number series, Wikipedia)",clarified
+RS-105-022,name (exact_quote),"コキ 104 形式が平成元年～ 19（1989 ～ 2007）年に 2,936 両作られた。","メンテナンス面を考慮して単独使用が可能なコキ 104 形式が平成元年～ 19（1989 ～ 2007）年に 2,936 両作られた。",full sentence also supports single use
+RS-105-022,name (english_translation),"2,936 Koki 104 class wagons were made from 1989 to 2007.","2,936 of the Koki 104 class, which can be used singly for ease of maintenance, were made from 1989 to 2007.",full sentence also supports single use
+RS-105-022,summary,"The Koki 104 is JR Freight's 40.5 t, 110 km/h container wagon that can be used singly, 20,400 mm long and first built in 1989. Counts differ: 2,936 in a museum report and 2,908 for the main number series on Wikipedia.","The Koki 104 is JR Freight's 40.5 t, 110 km/h container wagon that can be used singly, 20,400 mm long and first built in 1989. Counts differ (2,936 or 2,944 in a museum report, 2,948 on Wikipedia), and so does the last year built, 2007 or 1996.",counts corrected
+RS-105-023,kind (source_link),https://sts.kahaku.go.jp/albums/abm.php?d=5027&f=abm00010752.pdf&n=049.pdf,https://ja.wikipedia.org/wiki/JR%E8%B2%A8%E7%89%A9%E3%82%B3%E3%82%AD100%E7%B3%BB%E8%B2%A8%E8%BB%8A,"sentence is on Wikipedia, not in the museum report"
+RS-105-023,kind (source_type),museum report,Wikipedia,"sentence is on Wikipedia, not in the museum report"
+RS-105-023,last_built (fact added),,2006 (JR Freight),row value had no fact
+RS-105-023,summary,"The Koki 106 of 1997 is an improved Koki 104 with a stronger body and FT2 bogies, raising the load to 40.7 t so that two 20 ft international containers fit. JR Freight had 1,162 built, for up to 110 km/h.","The Koki 106 of 1997 is an improved Koki 104 with a stronger body and FT2 bogies, raising the load to 40.7 t so that two 20 ft international containers fit. JR Freight had 1,162 built, for up to 110 km/h; the last came in 2007 by the museum report or 2006 by JR Freight's own page.",disagreement mentioned
+RS-105-023,last_built (value),2007 (JR Freight's own page says 2006),2007 (museum report),value matches source
+RS-105-024,summary,"The Koki 200 is a short 48 t container wagon built from 2000 for two heavy 20 ft sea containers or one 40 ft, with a 15,000 mm body and an empty mass of 16.9 t. Hardened axle-spring rubber was blamed when two derailed on the Narita Line in March 2011.","The Koki 200 is a 48 t container wagon built from 2000 for two heavy 20 ft sea containers or one 40 ft, with a 15,000 mm body and an empty mass of 16.9 t; counts differ, 153 or 154. Axle-spring rubber hardened with age was blamed for the Narita Line derailment of March 2011.",count disagreement mentioned; 'short' dropped
+RS-105-025,name (exact_quote),低床貨車：コキ73形式（床面高さ740㎜）,低床貨車：コキ73形式,height is a separate line on the page
+RS-105-025,name (english_translation),Low-floor wagon: Koki 73 class (floor height 740 mm),Low-floor wagon: Koki 73 class,height is a separate line on the page
+RS-105-025,kind (exact_quote),低床貨車：コキ73形式（床面高さ740㎜）,低床貨車：コキ73形式,height is a separate line on the page
+RS-105-025,kind (english_translation),Low-floor wagon: Koki 73 class (floor height 740 mm),Low-floor wagon: Koki 73 class,height is a separate line on the page
+RS-105-025,what_it_pulled (value),"sea containers on a low floor, in a set of four wagons from 2022",sea containers (low-floor wagons brought up to four in 2022),source does not say a fixed set
+RS-105-025,what_it_pulled (english_translation),"sea container transport, low-floor wagons made up to four (2022)","sea container transport, low-floor wagons brought up to four (2022)",source does not say a fixed set
+RS-105-025,what_it_pulled,"sea containers on a low floor, in a set of four wagons from 2022",sea containers (low-floor wagons brought up to four in 2022),source does not say a fixed set
+RS-105-025,summary,"The Koki 73 is JR Freight's low-floor container wagon, built from 2019 to 2022 with a load of 48.0 t and a maximum speed of 110 km/h. The transport ministry reports low-floor wagons for sea containers made up to four in 2022.","The Koki 73 is JR Freight's low-floor container wagon, built from 2019 to 2022 with a load of 48.0 t and a maximum speed of 110 km/h. The transport ministry lists low-floor wagons for sea containers as brought up to four in 2022.",wording
+RS-105-026,what_it_pulled (value),general covered goods; 250 were marked for express goods service from August 1955,express goods service: 250 were marked for it from August 1955,'general covered goods' not in quote
+RS-105-026,what_it_pulled,general covered goods; 250 were marked for express goods service from August 1955,express goods service: 250 were marked for it from August 1955,'general covered goods' not in quote
+RS-105-027,top_speed (fact added),,maximum: 75 km/h,literal sentence found on page
+RS-105-027,top_speed,,maximum: 75 km/h,literal sentence found
+RS-105-027,summary,"The Wamu 70000 was a lighter 15-ton covered wagon with 2300 mm double doors that took over from the Wamu 90000 as JNR's standard type. JNR had 5,710 built from 1958 to 1960 and all were gone by 1987.","The Wamu 70000 was a 15-ton covered wagon with 2300 mm double doors that took over from the Wamu 90000 as JNR's standard type. JNR had 5,710 built from 1958 to 1960 and all were gone by 1987.",no fact supports 'lighter'
+RS-105-028,maker (value),"Kawasaki Sharyo, Fuji Sharyo, Naniwa Koki and Hitachi","Kawasaki Sharyo, Fuji Sharyo, Naniwa Koki and Hitachi (first 100, 1965)",sentence is about the first 100
+RS-105-028,maker (year),,1965,sentence is about the first 100
+RS-105-028,maker (exact_quote),川崎車輛、富士車輌、ナニワ工機、日立製作所にて製作された。,1965年(昭和40年)に100両(ワキ5000 - ワキ5099)が川崎車輛、富士車輌、ナニワ工機、日立製作所にて製作された。,sentence is about the first 100
+RS-105-028,maker (english_translation),"Built by Kawasaki Sharyo, Fuji Sharyo, Naniwa Koki and Hitachi.","In 1965, 100 wagons (Waki 5000 to 5099) were built by Kawasaki Sharyo, Fuji Sharyo, Naniwa Koki and Hitachi.",sentence is about the first 100
+RS-105-028,maker,"Kawasaki Sharyo, Fuji Sharyo, Naniwa Koki and Hitachi","Kawasaki Sharyo, Fuji Sharyo, Naniwa Koki and Hitachi (first 100, 1965)",sentence is about the first 100
+RS-105-028,top_speed (exact_quote),混載貨物を主とする特急貨物列車(最高速度 85 km/h )で使用を開始した。,最高速度は 85 km/h である。,old quote was the train's speed
+RS-105-028,top_speed (english_translation),began to be used in limited-express goods trains (maximum speed 85 km/h) mainly carrying mixed consignments.,The maximum speed is 85 km/h.,old quote was the train's speed
+RS-105-028,known_faults (value),"brake response fell off as joints wore, and vibration brought on metal fatigue and broken parts","bogie brake gear: response fell off as joints wore, and vibration brought on metal fatigue and broken parts",page says this of the TR63 bogie brake gear
+RS-105-028,known_faults,"brake response fell off as joints wore, and vibration brought on metal fatigue and broken parts","bogie brake gear: response fell off as joints wore, and vibration brought on metal fatigue and broken parts",page says this of the bogie brake gear
+RS-105-028,summary,"The Waki 5000 was a 30-ton bogie covered wagon with sides that open fully, taking 24 standard pallets at up to 85 km/h. JNR had 1,515 built from 1965; most went when goods moved to containers, and the last was struck off in 2018.","The Waki 5000 was a 30-ton bogie covered wagon with sides that open fully, taking 24 standard pallets at up to 85 km/h. JNR had 1,515 built from 1965 to 1970 (1969 on Wikipedia); most went when goods moved to containers, and the last was struck off in 2018.",disagreement mentioned
+RS-105-029,kind (source_link),https://sts.kahaku.go.jp/albums/abm.php?d=5027&f=abm00010752.pdf&n=049.pdf,https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%89%84%E3%83%AF%E3%82%AD10000%E5%BD%A2%E8%B2%A8%E8%BB%8A,re-sourced to the page on this class
+RS-105-029,kind (source_type),museum report,Wikipedia,re-sourced to the page on this class
+RS-105-029,kind (exact_quote),台車はワキ 10000 形式高速有蓋車で試作した空気バネ台車 TR93 を改良した TR203 が使われた。,日本国有鉄道(国鉄)が高速貨物列車用として1965年(昭和40年)から製作した 30 t 積の貨車(有蓋車)である。,re-sourced to the page on this class
+RS-105-029,kind (english_translation),"The bogie was the TR203, improved from the TR93 air-spring bogie tried on the Waki 10000 high-speed covered wagon.",It is a goods wagon (covered wagon) of 30 t load built by Japanese National Railways (JNR) from 1965 for high-speed goods trains.,re-sourced to the page on this class
+RS-105-029,country (source_link),https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%89%84%E3%82%B3%E3%82%AD10000%E5%BD%A2%E8%B2%A8%E8%BB%8A,https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%89%84%E3%83%AF%E3%82%AD10000%E5%BD%A2%E8%B2%A8%E8%BB%8A,re-sourced to the page on this class
+RS-105-029,country (exact_quote),国鉄コキ10000形貨車,日本国有鉄道(国鉄)が高速貨物列車用として1965年(昭和40年)から製作した 30 t 積の貨車(有蓋車)である。,re-sourced to the page on this class
+RS-105-029,country (english_translation),JNR Koki 10000 class wagon (title of the page on the 10000 family),It is a goods wagon (covered wagon) of 30 t load built by Japanese National Railways (JNR) from 1965 for high-speed goods trains.,re-sourced to the page on this class
+RS-105-029,railroad (source_link),https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%89%84%E3%82%B3%E3%82%AD10000%E5%BD%A2%E8%B2%A8%E8%BB%8A,https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%89%84%E3%83%AF%E3%82%AD10000%E5%BD%A2%E8%B2%A8%E8%BB%8A,re-sourced to the page on this class
+RS-105-029,railroad (exact_quote),国鉄コキ10000形貨車,日本国有鉄道(国鉄)が高速貨物列車用として1965年(昭和40年)から製作した 30 t 積の貨車(有蓋車)である。,re-sourced to the page on this class
+RS-105-029,railroad (english_translation),JNR Koki 10000 class wagon (title of the page on the 10000 family),It is a goods wagon (covered wagon) of 30 t load built by Japanese National Railways (JNR) from 1965 for high-speed goods trains.,re-sourced to the page on this class
+RS-105-029,first_built (value),1966 (production; the class was used to try the bogies beforehand),production: 1966,clarified
+RS-105-029,first_built (source_link),https://sts.kahaku.go.jp/albums/abm.php?d=5027&f=abm00010752.pdf&n=049.pdf,https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%89%84%E3%83%AF%E3%82%AD10000%E5%BD%A2%E8%B2%A8%E8%BB%8A,clarified
+RS-105-029,first_built (source_type),museum report,Wikipedia,clarified
+RS-105-029,first_built (exact_quote),昭和 41（1966）年にワキ 10000 形式のほかにレサ 10000 形式,1966年(昭和41年)に40両 (ワキ10001 - ワキ10040) が川崎車輛(兵庫工場)で製作された。,clarified
+RS-105-029,first_built (english_translation),"In 1966, besides the Waki 10000 class, the Resa 10000 class","In 1966, 40 wagons (Waki 10001 to 10040) were built by Kawasaki Sharyo (Hyogo works).",clarified
+RS-105-029,first_built (fact added),,prototype: March 1965,prototype year found
+RS-105-029,first_built,1966 (production; the class was used to try the bogies beforehand),prototype: March 1965; production: 1966,prototype year found
+RS-105-029,maker (fact added),,Kisha Seizo (prototype),found on class page
+RS-105-029,maker (fact added),,Kawasaki Sharyo (first 40 production wagons),found on class page
+RS-105-029,maker,,Kisha Seizo (prototype); Kawasaki Sharyo (first 40 production wagons),found on class page
+RS-105-029,last_built (fact added),,1968,found on class page
+RS-105-029,last_built,,1968,found on class page
+RS-105-029,number_built (fact added),,191 (whole class),confirms table
+RS-105-029,number_built,191 (table entry),191 (whole class),confirmed by class page
+RS-105-029,retired (value),1996 (whole 10000 family),"last 6 scrapped by June 2007, class extinct","1996 was for the Koki 10000 family, not this class"
+RS-105-029,retired (year),1996,2007,"1996 was for the Koki 10000 family, not this class"
+RS-105-029,retired (source_link),https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%89%84%E3%82%B3%E3%82%AD10000%E5%BD%A2%E8%B2%A8%E8%BB%8A,https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%89%84%E3%83%AF%E3%82%AD10000%E5%BD%A2%E8%B2%A8%E8%BB%8A,"1996 was for the Koki 10000 family, not this class"
+RS-105-029,retired (exact_quote),全廃は1996年(平成8年)である。,残存6両は保留車のまま2007年(平成19年)6月までに廃車され、形式消滅している。,"1996 was for the Koki 10000 family, not this class"
+RS-105-029,retired (english_translation),Complete withdrawal was in 1996.,"The remaining 6 were scrapped by June 2007 while in store, and the class is extinct.","1996 was for the Koki 10000 family, not this class"
+RS-105-029,retired,1996 (whole 10000 family),"last 6 scrapped by June 2007, class extinct",1996 was for the Koki 10000 family
+RS-105-029,summary,"The Waki 10000 was JNR's 30 t high-speed covered wagon, with air-spring bogies and aluminium side doors, limited to 100 km/h in service. From October 1966 it ran in express goods trains between Tokyo and northern Kyushu.","The Waki 10000 was JNR's 30 t high-speed covered wagon, with air-spring bogies and aluminium side doors, limited to 100 km/h in service; 191 were built from 1965 to 1968. From October 1966 it ran in express goods trains between Tokyo and northern Kyushu, and the last six were scrapped by June 2007.",facts updated
+RS-105-030,kind (exact_quote),わが国初のアルミ車体の有蓋車,有蓋車にアルミ合金が使われたわが国最初の設計である,old quote not found in the report
+RS-105-030,kind (english_translation),this country's first covered wagon with an aluminium body,It is this country's first design in which aluminium alloy was used for a covered wagon,old quote not found in the report
+RS-105-030,summary,"The Chichibu Railway's Wara 100 of 1962 was a covered wagon of aluminium alloy, called this country's first with an aluminium body in a museum report. Its 7.7-ton tare was about 2 tons less than a steel wagon's, so it could carry 17 tons.","The Chichibu Railway's Wara 100 of 1962 was a covered wagon of aluminium alloy, called in a museum report this country's first covered wagon design to use it. Its 7.7-ton tare was about 2 tons less than a steel wagon's, so it could carry 17 tons.",reworded to the report
+RS-105-031,kind (source_link),https://sts.kahaku.go.jp/albums/abm.php?d=5027&f=abm00010752.pdf&n=049.pdf,https://ja.wikipedia.org/wiki/%E5%9B%BD%E9%89%84%E3%82%BF%E3%82%AD9900%E5%BD%A2%E8%B2%A8%E8%BB%8A,"sentence is on Wikipedia, not in the museum report"
+RS-105-031,kind (source_type),museum report,Wikipedia,"sentence is on Wikipedia, not in the museum report"
+RS-105-031,number_built (fact added),,546 (Taki 9900 alone),class count found
+RS-105-031,number_built,"1,042 (Taki 9900 and Taki 9800 together)","546 (Taki 9900 alone); 1,042 (Taki 9900 and Taki 9800 together)",class count found
+RS-105-031,maker (value),"Nippon Sharyo, Mitsubishi Heavy Industries and nine others","Nippon Sharyo, Mitsubishi Heavy Industries and nine others (Taki 9900 and 9800 together)",covers both classes
+RS-105-031,maker,"Nippon Sharyo, Mitsubishi Heavy Industries and nine others","Nippon Sharyo, Mitsubishi Heavy Industries and nine others (Taki 9900 and 9800 together)",covers both classes
+RS-105-032,survivors_today (exact_quote),本系列は現在も石油専用列車の主力形式として、名古屋地区から東北地区でタキ1000形とともに汎用的に使用されている。,石油専用列車の主力形式として、名古屋地区から東北地区でタキ1000形とともに汎用的に使用されている。,page has a [when?] tag inside the old quote
+RS-105-032,survivors_today (english_translation),"This family is still widely used, with the Taki 1000, as a main type in oil trains from the Nagoya area to Tohoku.","[It is now] widely used, with the Taki 1000, as a main type in oil trains from the Nagoya area to Tohoku.",page has a [when?] tag inside the old quote
+RS-105-032,known_faults (value),"early wagons had high rolling resistance when loaded, which hampered long trains; from no. 43100 on the bogies had sealed roller bearings","early wagons had high rolling resistance when loaded, which hampered long trains; from the 100 number series on the bogies had sealed roller bearings",source says 100 series only
+RS-105-032,known_faults,"early wagons had high rolling resistance when loaded, which hampered long trains; from no. 43100 on the bogies had sealed roller bearings","early wagons had high rolling resistance when loaded, which hampered long trains; from the 100 number series on the bogies had sealed roller bearings",source says 100 series only

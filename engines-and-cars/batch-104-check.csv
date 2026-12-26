@@ -64,3 +64,30 @@ RS-104-031,name (quote),ДП2Д состоит из тепловоза ТЭП70�
 RS-104-031,kind (quote),ДП2Д состоит из тепловоза ТЭП70БС и модифицированных вагонов электропоезда,Новый российский дизель-поезд ДП2Д допущен к подготовке серийного выпуска.,source calls it a diesel train
 RS-104-031,power (fact added),,power comes from a TEP70BS diesel locomotive,supports the summary
 RS-104-031,maker (fact added),,push-pull train,supports name and summary
+RS-104-002,P02 use_status,"OK, SHARE-ALIKE",DO NOT USE,tag set by an uploader who is not the photographer; source is a photo-sharing page and nothing seen shows the photographer gave this license
+RS-104-013,P01 use_status,"OK, SHARE-ALIKE",DO NOT USE,tag set by an uploader who is not the photographer; source is a photo-sharing page and nothing seen shows the photographer gave this license
+RS-104-008,P02 rights_holder,Novoklimov,LIght Dim,"page names this uploader as author, not Novoklimov"
+RS-104-008,P02 credit_line,"Novoklimov / Wikimedia Commons, CC0","LIght Dim / Wikimedia Commons, CC0",author as on the page
+RS-104-009,P01 how_confirmed,Caption gives ER-200; 20 ЛЕТ painted on the nose; no number readable,"Caption gives ER-200; 20 ЛЕТ (20 years) on the nose in a photo dated 1 March 2004, and the record gives service from 1 March 1984; no number readable",date match ties the picture to the type
+RS-104-009,looks chimney_domes_or_roof_gear,Lamp at the front roof edge,"Two small round lamps at the front roof edge, one on each side; antenna frame on the roof","two lamps are visible, not one"
+RS-104-016,P02,https://commons.wikimedia.org/wiki/File:Interior_of_Sapsan_rapid_train_02.jpg,,caption only; no class name or number in the picture
+RS-104-016,looks picture_ids_seen,RS-104-016-P01;RS-104-016-P02,RS-104-016-P01,picture removed
+RS-104-016,looks years,2014 and 2024,2014,interior picture removed
+RS-104-016,looks interior_layout,"Seats two and two beside a center aisle, beige seat backs with dark edges; open luggage racks above the windows; ribbed white ceiling; displays over the aisle (2024)",,interior picture removed
+RS-104-029,P02,https://commons.wikimedia.org/wiki/File:RZD_D1-590_2025-05_Kaliningrad_Railway_Museum_00221.JPG,,"caption only; no class name or number in the picture, strong reflections"
+RS-104-029,looks picture_ids_seen,RS-104-029-P01;RS-104-029-P02,RS-104-029-P01,picture removed
+RS-104-029,looks years,2007 and 2025,2007,interior picture removed
+RS-104-029,looks interior_layout,"Entrance area with double doors, white wall panels, patterned metal floor and curved grab rails; slatted wooden bench beyond (2025)",,interior picture removed
+RS-104-030,P02,https://commons.wikimedia.org/wiki/File:Diesel_Multiple_unit_DR1B-3716_Tallinn-Narva_at_Balti_Jaam_in_Tallinn_1_July_2013.jpg,,caption only; class and number not readable
+RS-104-030,looks picture_ids_seen,RS-104-030-P01;RS-104-030-P02,RS-104-030-P01,picture removed
+RS-104-030,looks look,"In service, two versions",In service (DR1A),P02 removed
+RS-104-030,looks years,2011 and 2013,2011,P02 removed
+RS-104-030,looks body_shape,Cab cars with ribbed sides; No. 290 has a front that leans out below the windows and an overhanging roof brow,Cab cars with ribbed sides; front leans out below the windows and has an overhanging roof brow,P02 removed
+RS-104-030,looks chimney_domes_or_roof_gear,"No. 290: square lamp in the brow, slatted openings in the roof side, vents; No. 3716: round headlight on the roof edge and a display above the windows",Square lamp in the brow; slatted openings in the roof side; vents,P02 removed
+RS-104-030,looks colors_and_lettering,"No. 290 yellow over dark blue with white and orange bands, RVR badge (2011); No. 3716 blue-green, white and dark blue with a yellow band (2013)","Yellow over dark blue with white and orange bands, RVR badge (No. 290, 2011)",P02 removed
+RS-104-030,looks windows_and_doors,"Two large front windows, wrapped round the corners on No. 290; crew door; four narrow windows behind the cab, then doors and wider side windows (No. 290)","Two large front windows wrapped round the corners; crew door; four narrow windows behind the cab, then doors and wider side windows",P02 removed
+RS-104-027,looks chimney_domes_or_roof_gear,Two jet engine casings side by side on a wide pylon above the roof,Two jet engine casings side by side on a crossbar held by one upright pylon above the roof,pylon is narrow from the front
+RS-104-022,looks chimney_domes_or_roof_gear,Large angular equipment boxes on the roof; exhaust pipe; lamp unit set in the front roof,Large angular equipment boxes on the roof; short metal pipe between them; lamp unit set in the front roof,use of the pipe is not stated
+RS-104-021,P01 view,right side,three-quarter,front and side both visible
+RS-104-003,P01 use_status,"OK, SHARE-ALIKE",DO NOT USE,photographer is not the uploader; source is a photo-sharing page and nothing seen shows the photographer gave this license
+RS-104-012,P01 use_status,OK,DO NOT USE,photographer is not the uploader; source is a photo-sharing page and nothing seen shows the photographer gave this license
