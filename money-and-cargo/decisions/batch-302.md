@@ -16,3 +16,12 @@
 - Labor Organizations in Chile (US labor bulletin 461, 1928): the page fetcher found no railway pay in the part it read; not opened.
 - US consular reports on labor in America (1884-85): one search gave only library catalogues.
 - HathiTrust catalogue pages: not opened.
+
+## Independent check
+- All 83 rows were compared with the tables on the two linked pages; every amount, job and unit fits. No row was removed.
+- 1911, article 63: long service adds 10 percent (more than 10 years), 20 percent (20 years), 30 percent (25 years) or 40 percent (30 years). Article 80: overtime is extra for day-wage staff. The figures here are base rates.
+- 1896, general notes after the tables: a quarterly bonus of up to a third of monthly pay for service without faults, 20 percent more after 20 years, and daily allowances. The figures here leave these out.
+- The Senate portal's use policy (www12.senado.leg.br) allows use of its content for lawful purposes if the source is named.
+
+## After the check
+- 83 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
