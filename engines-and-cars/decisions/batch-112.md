@@ -1,0 +1,158 @@
+
+## Checking (2026-12-26 14:52 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-112-check.csv. No record was removed.
+- 10 records have a usable picture.
+- RS-112-015 and 016 rest mainly on Wikipedia.
+- Conflicting dates, seats and numbers are stated.
+- RS-112-032 is a heating and brake van that ran in passenger trains; that it carried no passengers is inferred.
+- RS-112-007 has a picture confirmed by caption, place and door count only.
+
+## Calls and gaps by record
+
+- RS-112-001: Page gives width over door handles as 9'3"; no width field in this batch.
+- RS-112-001: Page says decoration was by Sibthorpes of Molesworth Street, Dublin, and that the coach replaced an earlier six-wheel state coach built in 1851.
+- RS-112-001: Tagged one-off because the page describes a single vehicle built for the state visit; the page gives no number built.
+- RS-112-001: Page also reports 26 first class seats in a 1961 CIE register; the 18 seat figure is the one quoted.
+- RS-112-001: searched, none found: any usable picture
+- RS-112-001 (pictures): The grouped Commons listings (Railway coaches of Ireland, and the direct files of museum and railway categories, first 250 of 402) showed no title naming this car. One broad text search returned nothing. No search by the number of this car was made.
+- RS-112-002: Page gives width over door handles as 9'2½" and height over rail as 12'7"; no fields for these.
+- RS-112-002: Later numbers 1285 and 4012 come from the same page.
+- RS-112-002: The fate of 1143 is not stated in what was read.
+- RS-112-002: searched, none found: any usable picture
+- RS-112-002 (pictures): The grouped Commons listings (Railway coaches of Ireland, and the direct files of museum and railway categories, first 250 of 402) showed no title naming this car. One broad text search returned nothing. No search by the number of this car was made.
+- RS-112-003: Page gives body width 9' and height 12'10"; also describes gas lighting and a high clerestory roof.
+- RS-112-003: The 1906 date and dimensions are given for No. 861; taken as the type.
+- RS-112-003: searched, none found: any usable picture
+- RS-112-003 (pictures): The grouped Commons listings (Railway coaches of Ireland, and the direct files of museum and railway categories, first 250 of 402) showed no title naming this car. One broad text search returned nothing. No search by the number of this car was made.
+- RS-112-004: The 10 and 44 counts are not in conflict: one is a numbered batch, the other the design.
+- RS-112-004: The Downpatrick page's table gives 1985 as the withdrawal date of 836, which is its departmental withdrawal; the text gives 1963 for passenger use.
+- RS-112-004: 72 seats is nine times eight.
+- RS-112-004: searched, none found: interior, drawing
+- RS-112-005: Page gives width 9ft 6in and a "high elliptical" roof; the open end balconies were enclosed about 1924.
+- RS-112-005: Page says the saloon ran in the Royal Train of 19 July 1945.
+- RS-112-005: searched, none found: any usable picture
+- RS-112-005 (pictures): The grouped Commons listings (Railway coaches of Ireland, and the direct files of museum and railway categories, first 250 of 402) showed no title naming this car. One broad text search returned nothing. No search by the number of this car was made.
+- RS-112-006: Page gives width 9'1½".
+- RS-112-006: The page heads the maker line "LMS NCC, Derby, 1922"; the LMS only existed from 1923, so the owner's label is a later name.
+- RS-112-006: The page heads the coach First/Second, its later classes, and describes the batch as First/Third.
+- RS-112-006: searched, none found: any usable picture
+- RS-112-006 (pictures): The grouped Commons listings (Railway coaches of Ireland, and the direct files of museum and railway categories, first 250 of 402) showed no title naming this car. One broad text search returned nothing. No search by the number of this car was made.
+- RS-112-007: Counts differ slightly: 70 (RPSI) and over 70 (Downpatrick); both kept.
+- RS-112-007: No. 25 (Ashbury, 1894, second class with toilets, first class from 1914) is described as built to the same design as 53, so it is covered here and not as its own record.
+- RS-112-007: searched, none found: interior, drawing
+- RS-112-007 (pictures): No running number was seen, so the type rests on the caption, the place and the five doors.
+- RS-112-008: The page came from a stored copy of unknown date, so the survivor date is the day it was read.
+- RS-112-008: Page says it had three compartments, later fixed seating and drop-leaf tables, and that the body was found in Hillsborough in 1984; it now stands on a wagon underframe, so its wheels are not original.
+- RS-112-008: searched, none found: any usable picture
+- RS-112-008 (pictures): A photo of Nos. 153 and 39 together (File:Downpatrick 8.jpg) was opened and not used: both cars are wrapped in plastic sheet and which is which is not stated.
+- RS-112-009: Page says the coaches were used mainly on Donaghadee boat trains and main line trains to Newcastle and Castlewellan.
+- RS-112-009: The page's table prints the withdrawal date as 19523, a misprint; the text gives 1953.
+- RS-112-009: searched, none found: interior, drawing
+- RS-112-010: 1918 is the date of No. 154, which the page calls one of the last to be built, so earlier coaches of the type may be older.
+- RS-112-010: Page notes that it needs an unusually long underframe; no length is given.
+- RS-112-010: searched, none found: any usable picture
+- RS-112-010 (pictures): The grouped Commons listings (Railway coaches of Ireland, and the direct files of museum and railway categories, first 250 of 402) showed no title naming this car. One broad text search returned nothing. No search by the number of this car was made.
+- RS-112-011: The body was sold to a farmer after withdrawal and recovered in 1987 according to the page.
+- RS-112-011: searched, none found: any usable picture
+- RS-112-011 (pictures): A photo of Nos. 153 and 39 together (File:Downpatrick 8.jpg) was opened and not used: both cars are wrapped in plastic sheet and which is which is not stated.
+- RS-112-012: The page's table gives 1967 as the withdrawal date.
+- RS-112-012: searched, none found: interior, drawing
+- RS-112-013: The page dates the change to six wheels to the 1880s, after the line joined the Great Northern Railway.
+- RS-112-013: The body lost its original wheels and was placed on a horsebox underframe in 2013, so the present underframe is not original.
+- RS-112-013: searched, none found: interior, drawing
+- RS-112-014: The page's state of work is as of 2023.
+- RS-112-014: RailAdvent (opened) reports that the carriage ran until 1939 and then in West Clare until the mid-1950s; not entered because no literal quotation was obtained.
+- RS-112-014: searched, none found: any usable picture
+- RS-112-014 (pictures): The grouped Commons listings (Railway coaches of Ireland, and the direct files of museum and railway categories, first 250 of 402) showed no title naming this car. One broad text search returned nothing. No search by the number of this car was made.
+- RS-112-015: Wikipedia used because no museum object page for the carriage was found; the National Museums NI page confirms an 1838 carriage but not its number.
+- RS-112-015: Wikipedia says third class carriages were blue and are understood to have had roofs, citing Kullmann (2018) pp. 46-47.
+- RS-112-015: searched, none found: interior, drawing
+- RS-112-016: Only Wikipedia was found for this carriage; its paragraph on No. 38 has no citation there.
+- RS-112-016: Wikipedia says the open second class carriages were green and used only in summer.
+- RS-112-016: The article says No. 38 was itself re-gauged in 1857.
+- RS-112-016: Listowel and Ballybunion (Lartigue) monorail carriages were considered and left out: the pages opened gave only the maker.
+- RS-112-016: searched, none found: any usable picture
+- RS-112-016 (pictures): The 1835 Dublin Penny Journal print of second class carriage No. 20 was opened and not used: it shows a closed carriage with windows, not the open type.
+- RS-112-017: The 12 Bredin open suburban cars of 1936 are a separate design and are not counted.
+- RS-112-017: The page quotes 'one of the few' and 'one of only two'; not repeated as our own claim.
+- RS-112-017: Withdrawal year 1973 comes from the page's table.
+- RS-112-017: searched, none found: any usable picture
+- RS-112-017 (pictures): The grouped Commons listings (Railway coaches of Ireland, and the direct files of museum and railway categories, first 250 of 402) showed no title naming this car. One broad text search returned nothing. No search by the number of this car was made.
+- RS-112-018: The page also says the cars were 'distinguished by their unusually large windows', useful for modelling.
+- RS-112-018: The page's claim about the fastest single-track express is about the train, not the cars, and only reports a reputation, so it is left out.
+- RS-112-018: searched, none found: any usable picture
+- RS-112-018 (pictures): The grouped Commons listings (Railway coaches of Ireland, and the direct files of museum and railway categories, first 250 of 402) showed no title naming this car. One broad text search returned nothing. No search by the number of this car was made.
+- RS-112-019: Width 9 ft 5 3/4 in over door handles and height 12 ft 4 3/4 in from rail are on the page but have no field here.
+- RS-112-019: The page says it used a surplus underframe from a 1936/40 batch.
+- RS-112-019: Weight basis (empty or loaded) is not stated.
+- RS-112-019: searched, none found: any usable picture
+- RS-112-019 (pictures): The grouped Commons listings (Railway coaches of Ireland, and the direct files of museum and railway categories, first 250 of 402) showed no title naming this car. One broad text search returned nothing. No search by the number of this car was made.
+- RS-112-020: Width is 10 ft 2 in for most of the body, narrowing to 9 ft 6 in at the vestibule ends (RPSI page); no field for width.
+- RS-112-020: Seats: DCDR gives 70 in total for suburban No. 1944; RPSI gives 70 for the main-line cars and says suburban cars had an extra six seats in each vestibule.
+- RS-112-020: The claim 'widest coaches in Ireland' is DCDR's wording, seen only in the country quote.
+- RS-112-020: searched, none found: interior, drawing
+- RS-112-020 (pictures): P01: the page names no author, so DO NOT USE. P02: the page names Dawgz only as original uploader, so DO NOT USE to be safe.
+- RS-112-021: Body is 10 ft 2 in wide on pillars of laminated timber (page text); no field for width.
+- RS-112-021: The page also says 'The first of these entered service on 4th October 1964', which conflicts with 'introduced in late 1958'; the 1964 date is left out.
+- RS-112-021: An earlier batch of second opens of 1956 used the same body design with 3+2 seats and is not counted.
+- RS-112-021: searched, none found: any usable picture
+- RS-112-021 (pictures): File:CIE Laminate.JPG was opened and not used: no number is readable, and Laminate coaches were built in several types.
+- RS-112-022: First and last years cover the two cars sourced, not the whole class; class total not found, so number_built is empty.
+- RS-112-022: Brake conversion date: DCDR says 1971 for 1918, RPSI says 1972 for the group.
+- RS-112-022: No. 1916 withdrawal: 1985 in the RPSI table, around 1986 in its text.
+- RS-112-022: 76 seats is the sum of the two printed figures.
+- RS-112-022: Three doors a side when new: one at each end and one in the centre (RPSI).
+- RS-112-022: searched, none found: interior, drawing
+- RS-112-023: Identity conflict: the magazine calls the survivor 638a, ex No. 2971; the owning railway now says it is really 639a and is still tracing its original number.
+- RS-112-023: The nickname comes from the aluminium panelling.
+- RS-112-023: The magazine calls it the last survivor of its type; number built not found.
+- RS-112-023: searched, none found: interior, drawing
+- RS-112-023 (pictures): The caption says No. 638a; the record says the owner now gives No. 639a.
+- RS-112-024: Number built is given only as 'several', so the field is empty.
+- RS-112-024: No. 2978 was preserved but its body was scrapped in 2022 and the underframe on 7 May 2025.
+- RS-112-024: Timber body with steel cladding; mail-catching gear ('snatchers') removed in the 1970s; letterbox for the public.
+- RS-112-024: searched, none found: interior, drawing
+- RS-112-025: It first ran in an AEC railcar set, then in locomotive-hauled trains, so it is kept in this batch.
+- RS-112-025: The page status says stored while its text says it is still used in the Santa train season.
+- RS-112-025: searched, none found: interior, drawing
+- RS-112-025 (pictures): File:CIE Laminate Buffet 2422.JPG was not used: the record does not say that No. 2422 is one of the four cars.
+- RS-112-026: Last batch: RPSI says kits arrived in 1967; the Irish Railway Record Society sheet says the third series was introduced in 1966. Both facts kept.
+- RS-112-026: Length and weight are printed in metric; whether length is over buffers is not stated.
+- RS-112-026: RPSI bought ten cars in 2006 and 2007, but the page does not date their present state, so survivors_today is empty.
+- RS-112-026: searched, none found: any usable picture
+- RS-112-026 (pictures): A Commons details request covering this type was refused for too many requests and was not repeated; candidate files are listed by title only and none was opened: Craven Carriage, Ballina.JPG; Preserved Cravens carriage at Inchicore; IE Mk1 Craven.JPG.
+- RS-112-027: The RPSI has owned it since the 2000s (preservation career from 2008); the page gives no dated present status, so survivors_today is empty.
+- RS-112-027: Integral steel body on B4 bogies (page text).
+- RS-112-027: New NIR Enterprise set entered service on 4 July 1970.
+- RS-112-027: searched, none found: any usable picture
+- RS-112-027 (pictures): The grouped Commons listings (Railway coaches of Ireland, and the direct files of museum and railway categories, first 250 of 402) showed no title naming this car. One broad text search returned nothing. No search by the number of this car was made.
+- RS-112-028: No. 5408 began as a dining car and was converted into a Presidential Saloon in 1977 (RPSI page).
+- RS-112-028: The total of 72 rests on Wikipedia; no better source was found.
+- RS-112-028: The order date is given as 1972 by Wikipedia and March 1972 by RPSI.
+- RS-112-028: searched, none found: any usable picture
+- RS-112-028 (pictures): A Commons details request covering this type was refused for too many requests and was not repeated; candidate files are listed by title only and none was opened: Irish Rail MkII's, Whitehead.JPG; Mk2 colbert.JPG.
+- RS-112-029: Build years: The Railway Magazine says 'between 1980 and 1989' for ten later-converted cars; the Record Society sheet says the first entered service in 1984. The 1984 service date is used as the start.
+- RS-112-029: The 1983 plan in the Dáil was 94 standard cars, 15 catering cars and 15 generator vans; the finished split differed.
+- RS-112-029: £ is as printed in the Dáil record, so Irish pounds are presumed.
+- RS-112-029: Ten cars withdrawn in 2009 became the Belmond Grand Hibernian luxury train in 2016 (five sleepers for 40 guests, two dining cars, observation, crew and generator cars); refit cost is £2.5m in Railway Gazette and €7 million in The Railway Magazine, so it is not entered as a price.
+- RS-112-029: The British Mark 3 is a separate record elsewhere in the dataset.
+- RS-112-029: searched, none found: any usable picture
+- RS-112-029 (pictures): A Commons details request covering this type was refused for too many requests and was not repeated; candidate files are listed by title only and none was opened: IE Mk3.JPG; BREL Mk 3 Coach, North wall, Dublin.jpg; IE MK3 standard interior.jpg.
+- RS-112-030: Build year: the Northern Ireland vehicle register (October 2022) prints 1996; Railway Gazette says built in 1997. Both facts kept.
+- RS-112-030: 28 is the fleet in 2024 and agrees with the 28 car numbers in the 2022 register; no source seen gives an original order size.
+- RS-112-030: The four generator vans are Mark 3 vehicles and are not counted.
+- RS-112-030: The refurbishment cost of up to £150000 each is not a new price.
+- RS-112-030: searched, none found: any usable picture
+- RS-112-030 (pictures): A Commons details request covering this type was refused for too many requests and was not repeated; candidate files are listed by title only and none was opened: Enterprise train Newry.JPG; Inside the Enterprise Express.
+- RS-112-031: Delivery: The Irish Times reported delivery on 28 July 2005; Wikipedia's Irish coaching stock article says 2006. The 2005 news report is used.
+- RS-112-031: Wikipedia's length of 189.43 m is for a whole train, and its weight of 63 tonnes per car looks doubtful, so both are left out.
+- RS-112-031: The train includes a driving trailer but no power of its own; locomotives haul or push it.
+- RS-112-031: searched, none found: any usable picture
+- RS-112-031 (pictures): A Commons details request covering this type was refused for too many requests and was not repeated; candidate files are listed by title only and none was opened: Mallow IE-Mk4-4130.JPG; Mallow IE-Mk4-4402.JPG; IE MK4.JPG.
+- RS-112-032: A passenger-train service vehicle with a guard's compartment and no passenger seats; kept under passenger car because the batch guide includes heating and brake vans. Drop it if only seated cars are wanted.
+- RS-112-032: The page's table gives CIÉ 1969 as builder, while its text names S & S Engineering; the text is followed.
+- RS-112-032: Guard's compartment described as very small.
+- RS-112-032: Checker: the page shows a heating and brake van with a very small guard's compartment and names no passenger seating; that it carried no passengers is read from this.
+- RS-112-032: searched, none found: any usable picture
+- RS-112-032 (pictures): A Commons details request covering this type was refused for too many requests and was not repeated; candidate files are listed by title only and none was opened: Generating steam van at Inchicore Works.
