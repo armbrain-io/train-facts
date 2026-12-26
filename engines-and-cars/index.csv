@@ -2752,3 +2752,35 @@ RS-087-029,HXD3D,Hexie 3D; 和谐3D型,87,electric,China,China Railway,2010s,Co-
 RS-087-030,FXD2BA,Fuxing 2BA,87,electric,China,,,2(Bo-Bo),,goods,0,no,no,batch-87.csv
 RS-087-031,Permanent Magnet Direct-drive Electric Locomotive for Passenger Operations,,87,electric,China,,,Co-Co,,passenger,0,no,no,batch-87.csv
 RS-087-032,Permanent Magnet Direct-drive Freight Electric Locomotive,,87,electric,China,,,Bo-Bo (as printed),,goods,0,no,no,batch-87.csv
+RS-088-001,DSB class MY,MY; Litra MY; MY 1100,88,diesel,Denmark,Danish State Railways (DSB),1950s,(A1A)'(A1A)',"1,435 mm",mixed-traffic; express; goods; standard-gauge; preserved,2,no,no,batch-88.csv
+RS-088-002,DSB class MY Nos. 1201 and 1202 (Frichs),MY 1201; MY 1202; Frichs MY,88,diesel,Denmark,Danish State Railways (DSB),1950s,(A1A)'(A1A)',"1,435 mm",standard-gauge; unsuccessful,0,no,no,batch-88.csv
+RS-088-003,DSB class MX,MX; Litra MX; MX 1000,88,diesel,Denmark,Danish State Railways (DSB),1960s,(A1A)(A1A),,standard-gauge; preserved,2,yes,no,batch-88.csv
+RS-088-004,DSB class MZ,MZ; Litra MZ; MZ 1400,88,diesel,Denmark,Danish State Railways (DSB),1960s,Co'Co',"1,435 mm",standard-gauge; preserved,2,no,no,batch-88.csv
+RS-088-005,DSB class ME,ME; Litra ME; ME 1500,88,diesel,Denmark,Danish State Railways (DSB),1980s,Co'Co',"1,435 mm",passenger; standard-gauge; preserved,2,no,no,batch-88.csv
+RS-088-006,SJ class T43,T43; Litt T43; Littera T43,88,diesel,Sweden,Swedish State Railways (SJ),1960s,Bo'Bo',"1,435 mm",mixed-traffic; standard-gauge; preserved,2,yes,no,batch-88.csv
+RS-088-007,SJ class T41,T41; SJ T41,88,diesel,Sweden,Swedish State Railways (SJ),1950s,A1A-A1A,"1,435 mm",mixed-traffic; standard-gauge; preserved,2,yes,no,batch-88.csv
+RS-088-008,SJ class T44,T44; Littera T44,88,diesel,Sweden,Swedish State Railways (SJ),1960s,Bo'Bo',"1,435 mm",mixed-traffic; shunting; standard-gauge; numerous,2,no,no,batch-88.csv
+RS-088-009,SJ class V3,V3; Littera V3,88,diesel,Sweden,Swedish State Railways (SJ); also TGOJ,1950s,0C0 (six-coupled),,shunting; standard-gauge; preserved,0,no,no,batch-88.csv
+RS-088-010,NSB type Di 3,Di 3; Di 3a; Di 3b; Di3,88,diesel,Norway,Norwegian State Railways (NSB),1950s,Co'Co' (a-series); (A1A)(A1A) (b-series),"1,435 mm",standard-gauge; preserved,2,yes,no,batch-88.csv
+RS-088-011,NSB type Di 2,Di 2; Di2,88,diesel,Norway,Norwegian State Railways (NSB),1950s,C,,shunting; goods; standard-gauge; preserved,1,yes,no,batch-88.csv
+RS-088-012,VR class Dv12,Dv12; VR Dv12,88,diesel,Finland,VR (Finnish State Railways),1960s,B-B (the table also prints Bo'Bo'),"1,524 mm",mixed-traffic; shunting; broad-gauge; numerous,2,no,no,batch-88.csv
+RS-088-013,VR class Dr13 (Hr13),Dr13; Hr13; Kymen Huru; Huru,88,diesel,Finland,VR (Finnish State Railways),1960s,C'C',"1,524 mm",broad-gauge; preserved,2,no,no,batch-88.csv
+RS-088-014,VR class Dr16,Dr16; Dr 16,88,diesel,Finland,VR (Finnish State Railways),1980s,Bo'Bo',"1,524 mm",goods; broad-gauge,2,yes,no,batch-88.csv
+RS-088-015,VR class Dr19,Dr19; Stadler Dr19; VR Dr19,88,diesel,Finland,VR Group,2020s,Bo'Bo',1524 mm,mixed-traffic; goods; shunting; broad-gauge,2,no,yes,batch-88.csv
+RS-088-016,Siemens ER 20 CF (Lithuanian Railways),ER20 CF; ER20CF; Siemens Eurorunner ER20 CF,88,diesel,Lithuania,Lithuanian Railways (LG),2000s,six axles (exact arrangement not stated),1 520 mm,goods; broad-gauge,2,no,yes,batch-88.csv
+RS-088-017,ČKD BN 60,"BN60; BN 60 no. 3848; ČKD BN series, middle size",88,diesel,Czechoslovakia,"Industrial sidings, for example the Brno starch works (Škrobárny Brno)",,two axles,,shunting; industrial; preserved,1,no,no,batch-88.csv
+RS-088-018,ČSD class TU 47.0,TU47.0; T 47.0; 705.9; TU 47.017; 705.917,88,diesel,Czechoslovakia,ČSD (Czechoslovak State Railways),1950s,four axles,,narrow-gauge; preserved,1,no,no,batch-88.csv
+RS-088-019,ČSD class T 444.0,T444.0; T 444.0101; 725.1; 725,88,diesel,Czechoslovakia,ČSD (Czechoslovak State Railways) and industrial sidings,1950s,four axles,,shunting; numerous; preserved,1,no,no,batch-88.csv
+RS-088-020,ČKD class T 435.0,T435.0; 720; Malý Hektor (Little Hector); T 435.0087; 720.087,88,diesel,Czechoslovakia,"České dráhy (ČD), last service",,four axles,,shunting; goods; preserved,2,yes,no,batch-88.csv
+RS-088-021,ČSD class T 466.0,T466.0; 735; T 466.0057; 735.057,88,diesel,Czechoslovakia,ČSD (Czechoslovak State Railways),1970s,four axles,,shunting; numerous; preserved,2,no,no,batch-88.csv
+RS-088-022,ČSD class T 478.3,T478.3; 753; 749.2 / 750 (later rebuilt groups); Brejlovec (Goggles); T 478.3016,88,diesel,Czechoslovakia,ČSD (Czechoslovak State Railways),1960s,Bo'Bo',,express; goods; mixed-traffic; numerous; preserved,2,no,no,batch-88.csv
+RS-088-023,ČKD class T 458.1,T458.1; 721; Velký Hektor (Big Hector),88,diesel,Czechoslovakia,"ČSD (Czechoslovak State Railways); exported to the Soviet Union, Germany, Poland, Albania, India and Iraq",1960s,Bo'Bo',"1,435 mm; 1,676 mm for India; 1,524 mm for two engines bought by Poland in 1971",shunting; goods; numerous,2,no,no,batch-88.csv
+RS-088-024,PKP class SM42 (Fablok 6D),Fablok 6D; Ls800E; SM42; SU42 / SP42 (heating and passenger versions); Stonka (Colorado beetle); Wibrator,88,diesel,Poland,PKP (Polish State Railways); Polish industry; 37 exported to Morocco,1960s,Bo'Bo',"1,435 mm",shunting; goods; industrial; numerous,2,yes,no,batch-88.csv
+RS-088-025,PKP class SM03 (Ls150),Fablok Ls150; Ls150; 2Ls150; Kogucik; Kaczka,88,diesel,Poland,PKP (Polish State Railways) and Polish industry,1950s,B (two axles),"1,435 mm",shunting; industrial; standard-gauge; numerous; preserved,2,yes,no,batch-88.csv
+RS-088-026,PKP class SP45,SP45; SU45 (after rebuilding); Fiat (nickname),88,diesel,Poland,PKP (Polish State Railways),1970s,Co'Co',"1,435 mm",passenger; standard-gauge; numerous,2,no,no,batch-88.csv
+RS-088-027,CFR class 060-DA,060-DA; CFR class 60; CFR classes 60 to 68; LDE 2100; PKP ST43; BDŽ class 06 (export),88,diesel,Romania,"CFR (Romanian Railways); exported to Poland, China and Bulgaria",1960s,Co'Co',,goods; shunting; numerous,1,no,no,batch-88.csv
+RS-088-028,FAUR L45H,L45H; FAUR L45H; 23 August L45H,88,diesel,Romania,"Various narrow-gauge railways; exports to Iraq, Tunisia and Egypt",,,"750, 760, 785, 790 and 1,000 mm",narrow-gauge; numerous,2,yes,no,batch-88.csv
+RS-088-029,MÁV class M44,M44; Ganz-MÁVAG DVM2; A25 (MOL); PKP SM41; ŽS 641; Bobó,88,diesel,Hungary,MÁV (Hungarian State Railways),1950s,Bo'Bo',"1,435 mm",shunting; standard-gauge; numerous; preserved,2,yes,no,batch-88.csv
+RS-088-030,Ganz-MÁVAG class M63,"MÁV M63; M63; M63,003",88,diesel,Hungary,,1970s,Co'Co',,express; preserved,2,no,no,batch-88.csv
+RS-088-031,Ganz-MÁVAG class M31,"MÁV M31; M31; M31,2035",88,diesel,Hungary,,1950s,C,,shunting; preserved,2,yes,no,batch-88.csv
+RS-088-032,JŽ class 731 (Jenbacher licence),JŽ 731; SŽ 731; HŽ 2131; Jembah; Jenbach; ĐĐ DHL 400,88,diesel,Yugoslavia,"Yugoslav Railways (JŽ), later Slovenian (SŽ 731) and Croatian (HŽ 2131) railways",1950s,C,"1,435 mm",shunting; standard-gauge,1,no,no,batch-88.csv

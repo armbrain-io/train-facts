@@ -1,0 +1,133 @@
+
+## Checking (2026-12-26 00:46 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-88-check.csv. No record was removed.
+- 30 records have a usable picture. None found for 002 and 009.
+- 031: the pictures are from Fortepan, which releases its archive under CC BY-SA 3.0 on its own site. The photographer is not named.
+- T44 rests on Wikipedia alone; MX, MZ, the Frichs MY and Dr13 rest mostly on it.
+- Unconfirmed: when Dr16 retired, full delivery of Dr19, and the last ten ER20 CF.
+
+## Calls and gaps by record
+
+- RS-088-001: Wikipedia used only for fields for which no museum, maker or operator page was found. Quotes from Wikipedia come from a stored copy retrieved 2026-12-21.
+- RS-088-001: The two Frichs-built MY 1201-1202 are a different machine and are kept as RS-088-002.
+- RS-088-001: The survivors field covers the museum collection only, on the date of its list.
+- RS-088-001: searched, none found: side, front, cab, drawing
+- RS-088-002: Wikipedia used only for fields for which no museum, maker or operator page was found. Quotes from Wikipedia come from a stored copy retrieved 2026-12-21.
+- RS-088-002: The article gives two sets of withdrawal dates; both kept.
+- RS-088-002: The Ingeniøren article says the diesel engines came from B&W; there is no field for this. Reader comments on that page were not used.
+- RS-088-002: searched, none found: side, front, three-quarter, cab, drawing
+- RS-088-002 (pictures): Two Commons title searches for MY 1201 and 1202 found no picture. Pictures of the NOHAB-built MY do not show these Frichs engines.
+- RS-088-003: Wikipedia used only for fields for which no museum, maker or operator page was found. Quotes from Wikipedia come from a stored copy retrieved 2026-12-21.
+- RS-088-003: Track gauge and top speed were not shown in the text read, so they are left empty.
+- RS-088-003: searched, none found: front, cab, drawing
+- RS-088-004: Wikipedia used only for fields for which no museum, maker or operator page was found. Quotes from Wikipedia come from a stored copy retrieved 2026-12-21.
+- RS-088-004: searched, none found: side, front, cab, drawing
+- RS-088-005: Wikipedia used only for fields for which no museum, maker or operator page was found. Quotes from Wikipedia come from a stored copy retrieved 2026-12-21.
+- RS-088-005: Where the 26 sold engines run today was not checked, so the survivors field gives only the dated sale and the museum engine.
+- RS-088-005: searched, none found: side, front, cab, drawing
+- RS-088-006: Wikipedia used only for fields for which no museum, maker or operator page was found. Quotes from Wikipedia come from a stored copy retrieved 2026-12-21.
+- RS-088-006: Top speed differs: museum 95 km/h, Wikipedia 90 km/h; both kept.
+- RS-088-006: The museum page is undated, so its statement on engines still in use carries the date it was read.
+- RS-088-006: searched, none found: three-quarter, cab, drawing
+- RS-088-007: Wikipedia used only for fields for which no museum, maker or operator page was found. Quotes from Wikipedia come from a stored copy retrieved 2026-12-21.
+- RS-088-007: The museum's two pages give 1,425 and 1,445 hp, and 1955 and 1956 for No. 204; all kept.
+- RS-088-007: searched, none found: front, cab, drawing
+- RS-088-008: All data fields rest on Wikipedia (stored copy retrieved 2026-12-21); a railway museum photo page supports the name and railway. No museum or maker page with data was found.
+- RS-088-008: searched, none found: side, front, cab, drawing
+- RS-088-009: Maker is given for No. 18 only; the page does not say whether Esslingen built all 50.
+- RS-088-009: The page prints the maker as "Machinenfabrik Esslingen"; normal spelling used in the value.
+- RS-088-009: Track gauge not shown in the text read; left empty. The standard-gauge tag rests on use by SJ and TGOJ at ordinary yards.
+- RS-088-009: searched, none found: side, front, three-quarter, cab, drawing
+- RS-088-009 (pictures): Two Commons title searches for the V3 found no picture of the class.
+- RS-088-010: Wikipedia used only for fields for which no museum, maker or operator page was found. Quotes from Wikipedia come from a stored copy retrieved 2026-12-21.
+- RS-088-010: The museum gives 18,900 mm for No. 602 and 18,600 mm for No. 616; both kept.
+- RS-088-010: The entry for No. 602 gives two works numbers (2246 in the text, 2264 in the table); neither is used.
+- RS-088-010: 35 for NSB agrees with 32 plus 3 Di 3b.
+- RS-088-010: searched, none found: front, cab, drawing
+- RS-088-011: Wikipedia used only for fields for which no museum, maker or operator page was found. Quotes from Wikipedia come from a stored copy retrieved 2026-12-21.
+- RS-088-011: Track gauge is not stated in either page; left empty. The standard-gauge tag rests on NSB main-line use.
+- RS-088-011: searched, none found: front, three-quarter, cab, drawing
+- RS-088-011 (pictures): Only one still picture of the type found on Commons by title.
+- RS-088-012: Wikipedia used only for fields for which no museum, maker or operator page was found. Quotes from Wikipedia come from a stored copy retrieved 2026-12-21.
+- RS-088-012: Weight differs: VR sale page 66 t, Wikipedia 62.2 t; both kept.
+- RS-088-012: VR explains neither T nor M on its page; kept as printed.
+- RS-088-012: Wikipedia prints both B-B and Bo'Bo'; both recorded.
+- RS-088-012: searched, none found: side, front, cab, drawing
+- RS-088-013: Wikipedia used only for fields for which no museum, maker or operator page was found. Quotes from Wikipedia come from a stored copy retrieved 2026-12-21.
+- RS-088-013: The source prints the maker as Alstom; the museum prints Alsthom, the spelling of the period, which is used here.
+- RS-088-013: searched, none found: side, cab, drawing
+- RS-088-014: Wikipedia used only for fields for which no museum, maker or operator page was found. Quotes from Wikipedia come from a stored copy retrieved 2026-12-21.
+- RS-088-014: Power and first year differ between VR's sale page and Wikipedia; both kept.
+- RS-088-014: No page read says the retirement was completed, so only the plan is recorded.
+- RS-088-014: searched, none found: front, cab, drawing
+- RS-088-015: Whether all 60 had been delivered by late 2026 was not confirmed.
+- RS-088-015: The newspaper report on the order is dated 11 March 2019; it expected delivery by 2025, while VR in 2023 said the end of 2026.
+- RS-088-015: searched, none found: side, front, cab, drawing
+- RS-088-016: The handover year 2007 comes from the date of the reports, 5 October 2007; the Railway Gazette sentence gives only the day.
+- RS-088-016: 44 is the sum of the order and the option; delivery of the last ten was not confirmed.
+- RS-088-016: searched, none found: side, cab, drawing
+- RS-088-017: The museum paper is hosted by the trade news site zdopravy.cz; its author is the documentalist of the National Technical Museum's railway museum. Fleet and survivor statements are as of January 6, 2021.
+- RS-088-017: First year of the type is not stated, so first_built is empty; No. 3848 was built in 1956. The paper calls the BN60 'naší první hromadně (sériově) vyráběnou' (our first mass-produced) locomotive; not used as a value.
+- RS-088-017: searched, none found: side, front, cab, drawing
+- RS-088-017 (pictures): Only one still picture of the type found on Commons by title.
+- RS-088-018: The museum paper is hosted by the trade news site zdopravy.cz; its author is the documentalist of the National Technical Museum's railway museum. Fleet and survivor statements are as of January 6, 2021.
+- RS-088-018: The paper prints the length as '12,69 t', plainly a slip for metres; recorded as m.
+- RS-088-018: The track gauge is not stated on the opened page, so left empty.
+- RS-088-018: searched, none found: side, front, cab, drawing
+- RS-088-018 (pictures): Only one still picture of the type found on Commons by title.
+- RS-088-019: The museum paper is hosted by the trade news site zdopravy.cz; its author is the documentalist of the National Technical Museum's railway museum. Fleet and survivor statements are as of January 6, 2021.
+- RS-088-019: Builder Turčianske strojárne became known under other names; only the name printed is used. The museum's engine 0101 is described as from the oldest production period.
+- RS-088-019: searched, none found: side, front, cab, drawing
+- RS-088-019 (pictures): Pictures of T 444.1 engines renumbered 0294 and 0298 were left out: they were built as another type.
+- RS-088-020: The museum paper is hosted by the trade news site zdopravy.cz; its author is the documentalist of the National Technical Museum's railway museum. Fleet and survivor statements are as of January 6, 2021.
+- RS-088-020: No. 0087 was set aside at the works to test a new swing-arm bogie, later used under several thousand four-axle locomotives (same paper). Its length and weight may differ from the ordinary T 435.0 because of its test bogies.
+- RS-088-020: First year, power and total built were not stated on opened pages, so left empty. A Polish journal article on ČKD types says the first locomotives went to the USSR in 1958, but which class is meant was not certain, so it is not used.
+- RS-088-020: cdmuzeum.cz and m.cd.cz (Czech Railways museum exhibits) could not be opened by the fetch tool.
+- RS-088-020: searched, none found: front, cab, drawing
+- RS-088-021: The museum paper is hosted by the trade news site zdopravy.cz; its author is the documentalist of the National Technical Museum's railway museum. Fleet and survivor statements are as of January 6, 2021.
+- RS-088-021: The survivor count covers the Czech Republic only; Slovakia was not checked. The Czech Railways museum page for T 466.0286 (m.cd.cz) could not be opened.
+- RS-088-021: searched, none found: side, front, cab, drawing
+- RS-088-022: The museum paper is hosted by the trade news site zdopravy.cz; its author is the documentalist of the National Technical Museum's railway museum. Fleet and survivor statements are as of January 6, 2021.
+- RS-088-022: Start year (1968 or 1972) and weight (64 t or 73 t) differ between sources; both kept.
+- RS-088-022: searched, none found: side, front, drawing
+- RS-088-023: Technical values come from cells of Table 1 in the Polish journal article, so the quotes are bare numbers; the row headings are given in the translation field.
+- RS-088-023: The two Polish broad-gauge engines are the article's own example.
+- RS-088-023: Survivors: the ČD press release of October 2, 2024 lists T 458.1091 among engines attending a Lužná museum event; no count, so left empty.
+- RS-088-023: searched, none found: side, front, cab, drawing
+- RS-088-024: Totals differ; all three kept. Wikipedia's infobox gives 1964 as the first build year, its text 1963.
+- RS-088-024: The fetch of the English journal article returned table rows in Polish as printed there.
+- RS-088-024: Checker: conflicting totals or dates are now in the row as separate facts.
+- RS-088-024: searched, none found: front, cab, drawing
+- RS-088-025: SM03-620, restored after being sent to a scrap yard, is the magazine's example; no survivor count, so survivors_today is empty.
+- RS-088-025: Checker: conflicting totals or dates are now in the row as separate facts.
+- RS-088-025: searched, none found: front, cab, drawing
+- RS-088-026: Wikipedia gives 265 in its text and 268 in its infobox; the Polish journal gives 266.
+- RS-088-026: The Fiat licence is from a journal article: 'wyposażonych w silniki spalinowe na licencji Fiata' (Czarnecki, https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-3061-1956/c/Czarnecki.pdf), said there of the Cegielski main-line diesels as a group.
+- RS-088-026: Checker: conflicting totals or dates are now in the row as separate facts.
+- RS-088-026: searched, none found: side, cab, drawing
+- RS-088-027: DB Cargo writes '17.000 mm' with a point as thousands separator.
+- RS-088-027: The pre-production Swiss engine was not a separate record because no opened page gave its data.
+- RS-088-027: Checker: conflicting totals or dates are now in the row as separate facts.
+- RS-088-027: searched, none found: side, front, cab, drawing
+- RS-088-028: The page's engine, No. 60002, was converted to metre gauge with a Caterpillar 735 hp engine; only the type's original values are in the row.
+- RS-088-028: First year of building is not stated, so left empty.
+- RS-088-028: searched, none found: front, cab, drawing
+- RS-088-029: Wikipedia's infobox length is 11,278 mm and weight 62 t; the museum's figures are used.
+- RS-088-029: The museum dates M44,209 to 1954. This is doubtful for so high a number, so first_built rests on Wikipedia's text.
+- RS-088-029: Overhaul of seven MOL engines: https://www.mavcsoport.hu/node/17799 ('A MOL két év alatt hét darab dízel-villamos tolatómozdonyt újíttat fel').
+- RS-088-029: The Hungaricana 1985 catalogue of Hungarian locomotives (page 356) opened with front matter only; its class pages did not open.
+- RS-088-029: Checker: conflicting totals or dates are now in the row as separate facts.
+- RS-088-029: searched, none found: front, three-quarter, cab, drawing
+- RS-088-030: A 1974 journal abstract (trid.trb.org/View/19180) on Ganz-MÁVAG 2,700 hp Co-Co diesels does not name M63, so nothing from it is used.
+- RS-088-030: No opened page names MÁV as owner of the M63, so railroad is empty.
+- RS-088-030: Years and number are cells of the M63 row in Wikipedia's list.
+- RS-088-030: searched, none found: side, front, cab, drawing
+- RS-088-031: Years and number are cells of the M31 row in Wikipedia's list.
+- RS-088-031: No opened page names MÁV as owner of the M31, so railroad is empty.
+- RS-088-031: searched, none found: front, cab, drawing
+- RS-088-031 (pictures): Both pictures come from Fortepan, which releases its archive under CC BY-SA 3.0 with the credit FORTEPAN / donor. The photographer is not named.
+- RS-088-032: The Slovenian catalogue is by Klemen Ponikvar (covering 1945 to 2021). It lists SŽ 731-022 of 1960 as set aside in 1993 at Jesenice.
+- RS-088-032: JŽ 731 is stated by the Slovenian catalogue heading and by Wikipedia (ex JŽ 731).
+- RS-088-032: searched, none found: side, front, cab, drawing
+- RS-088-032 (pictures): Only one still picture of the type found on Commons by title.
