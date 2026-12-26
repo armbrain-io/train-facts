@@ -29,3 +29,6 @@ All planned batches through 230 are finished apart from 075, which waits for 3 J
 
 ## Batches 261 to 276
 - Leads are running low, so these follow the order the job gives: countries with almost no pay or fare rows, unusual cargo, thin early pay, and second rechecks of older records.
+
+## Batches 277 to 296
+- Countries still thin on pay and fares get a second search, then pay by job in large countries, then more second rechecks.

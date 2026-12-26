@@ -31,3 +31,6 @@
 - 1869 average journey: printed 2.79 Meilen (Ludwigsbahn) and 2.36 (Maximiliansbahn), but the report's own figures give about 2.70 and 2.28. Kept as printed.
 
 `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
+
+## Second recheck (batch 276)
+- All 85 records were compared again with the page images. No amount was wrong and no record was removed. `rate_kind` was emptied for RATE-030-015; country, railway, rate-kind and ditto-mark quotes were corrected; printed conditions were added to summaries; game notes were trimmed to what their rows show. Details are in `decisions/batch-276.md`.

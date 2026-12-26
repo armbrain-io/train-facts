@@ -73,7 +73,7 @@ batch,country_or_region,from_year,to_year,scope,run_order
 072,Canada,1900,1969,thin decades,72
 073,United States,1900,1939,missing wages and fares,73
 074,Unusual cargo worldwide,1830,2026,,74
-075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",276
+075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",296
 076,United States,2000,2026,thin decades,75
 077,Britain,1990,2026,thin decades,76
 078,France,1950,2001,thin decades,77
@@ -275,3 +275,23 @@ batch,country_or_region,from_year,to_year,scope,run_order
 274,"South Asia: Bangladesh, Pakistan, Nepal and Afghanistan",1855,2026,"passenger fares, railway pay and accounts",273
 275,Central Asia and the Caucasus,1880,2026,"passenger fares, pay and freight",274
 276,Older batches,1830,2026,second recheck of early Germany records,275
+277,"French Indochina, Siam and Burma",1880,1975,"passenger fares and railway pay, second search",276
+278,"Yugoslavia, Bulgaria and the Baltic states",1870,1970,"passenger fares, second search",277
+279,"Iran, Iraq, the Hejaz and Transjordan",1900,1980,"fares, freight and pay",278
+280,"Korea, Taiwan and Manchuria",1900,1975,railway pay and fares,279
+281,"El Salvador, Honduras, Costa Rica, Panama and Haiti",1860,1975,"fares, freight and pay",280
+282,Mexico,1873,1975,railway pay by job,281
+283,Canada,1850,1970,railway pay by job and cargo,282
+284,Italy,1850,1970,railway pay by job and fares,283
+285,Spain,1855,1975,railway pay by job,284
+286,Austria-Hungary and Austria,1840,1970,railway pay by job,285
+287,Japan,1872,1970,railway pay by job and fares,286
+288,Older batches,1830,2026,second recheck of early United States records,287
+289,United States,1870,1919,cargo carried by small lines,288
+290,"Belgium, the Netherlands, Luxembourg and Switzerland",1840,1975,railway pay by job,289
+291,Norway and Sweden,1854,1975,railway pay by job and fares,290
+292,Older batches,1830,2026,second recheck of early India records,291
+293,United States,1920,1975,freight rates by cargo,292
+294,Australia and New Zealand,1854,1900,railway pay by job from government gazettes,293
+295,"Greece, Romania, Portugal and Hungary",1860,1970,passenger fares and railway pay,294
+296,Older batches,1830,2026,second recheck of early China records,295
