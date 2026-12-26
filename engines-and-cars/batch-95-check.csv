@@ -88,3 +88,19 @@ RS-095-029,summary,"Changchun Railway Vehicles built two of these nine-car elect
 RS-095-030,name,,NDJ3 / NDJ3型柴油动车组,no fact carried the NDJ3 designation
 RS-095-030,railroad,,line S2 / 行走北京城市铁路S2线的近郊旅游线路,S2 had no quote
 RS-095-030,railroad,,Beijing North-Badaling-Yanqing / 来往北京北、八达岭与延庆南菜园火车站之间,route had no quote
+RS-095-005-P01,picture,https://commons.wikimedia.org/wiki/File:CRH2G-0001@BCR_(20170927150440).jpg,,"Type rests on the caption alone: no number readable at full size, and the caption names another works (Puzhen) than the record (Sifang)"
+RS-095-005-P02,how_confirmed,File name and caption say CRH2G-4072; number too small to read,"Car number ZE 407204 readable on the side at full size, which fits set 4072 in the caption",Read by zooming on the full-size picture
+RS-095-005,looks.look,"CRH2G in service or on test, two sets","CRH2G in service, middle cars only",Came only from the removed picture P01
+RS-095-005,looks.years,2017 and 2024,2024,Came only from the removed picture P01
+RS-095-005,looks.body_shape,"Smooth cars; end car with a rounded, fairly full nose and raised shoulders",Smooth cars with rounded roof edges; end car not seen,Came only from the removed picture P01
+RS-095-005,looks.chimney_domes_or_roof_gear,Slatted fairings on the roof; pantograph gear on dark red insulators,Slatted fairing near a car end; pantograph gear on dark red insulators,Came only from the removed picture P01
+RS-095-005,looks.cab_shape,One large rounded windshield in a dark gray panel; round split nose cover below,,Came only from the removed picture P01
+RS-095-005,looks.windows_and_doors,Passenger windows in a dark band; single doors; small angular cab side window; three slanted dark stripes behind it on P01,Passenger windows in a dark band; doors seen open near the car ends,Came only from the removed picture P01
+RS-095-005,looks.lights_and_couplers,Slanted lamp units on both sides under the windshield; coupler hidden behind the nose cover,,Came only from the removed picture P01
+RS-095-005,looks.colors_and_lettering,"P01: silver-white with a dark gray front panel, blue line that dips to a point at the nose, gray lower edge, white Hexie lettering. P02: white with a dark window band and a blue line below it",White with a dark window band and a blue line below it; small dark car number low on the side,Came only from the removed picture P01
+RS-095-005,looks.picture_ids_seen,RS-095-005-P01;RS-095-005-P02,RS-095-005-P02,Came only from the removed picture P01
+RS-095-014-P01,how_confirmed,File name and caption say CR200J-6002; CR mark on the power car; number not readable,"Coach number beginning WY 6002 readable at full size, which fits set 6002; CR mark and Fuxing lettering on the power car",Read by zooming on the full-size picture
+RS-095-014,looks.colors_and_lettering,Bright green with a black window band and a yellow line below it; CR mark on the band; yellow line rises at the front of the power car,Bright green with a black window band and a yellow line below it; CR mark on the band and dark Fuxing lettering above it on the power car; yellow line rises at the front of the power car,Lettering seen on the full-size picture
+RS-095-026-P01,how_confirmed,"Caption says Xianfeng; red Chinese lettering on the nose, partly worn",Red Chinese lettering on the nose shows part of the name Xianfeng; caption says Xianfeng,Name on the nose confirms the type
+RS-095-026-P02,how_confirmed,Caption says Xianfeng at the same place and day as P01,"No name or number visible; caption says Xianfeng, taken five minutes after P01 by the same person, same paint and same place between freight cars",States plainly what the match rests on
+RS-095-026,looks.windows_and_doors,Round-cornered window near the car end; folding-type step below the car end,Round-cornered window near the car end; hanging metal step with a grille tread below the car end,Nothing in the picture shows that the step folds

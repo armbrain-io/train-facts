@@ -1,0 +1,140 @@
+id,field,old value,new value,reason
+RS-096-001,railroad,New South Wales Government Railways,New South Wales Railways,"page wording is ""NSW Railways"""
+RS-096-001,railroad fact value,New South Wales Government Railways,New South Wales Railways,"page wording is ""NSW Railways"""
+RS-096-001,capacity fact exact_quote,21 First Class,The No.1 End accommodated 21 First Class while the No.2 End accommodated 24 Second Class.,literal wording on the page
+RS-096-001,capacity fact,24 second class,,merged into the first seat fact; quote was a table-style fragment
+RS-096-001,fuel_or_current fact value,"petrol as built, with a 4-speed manual gearbox; diesel engines later","petrol as built, with a 4-speed manual gearbox",quote covers petrol only
+RS-096-001,fuel_or_current fact,,diesel engines later (1945 General Motors engine),added from the opened page
+RS-096-001,capacity,21 first class seats and 24 second class seats (one car),"21 first class seats and 24 second class seats (one car, as built)",source says as built
+RS-096-001,capacity fact value,21 first class seats and 24 second class seats (one car),"21 first class seats and 24 second class seats (one car, as built)",source says as built
+RS-096-001,summary,"The CPH class was a group of 37 single-car rail motors assembled at Eveleigh in Sydney from 1923. They started with petrol engines, later received diesels, and Transport Heritage NSW still operates two of them.","The CPH class was a group of 37 single-car rail motors, the earliest assembled at Eveleigh in Sydney in 1923, which began with petrol engines and later received diesels. Transport Heritage NSW still operates two of them; the sources disagree on weight, giving under 15 tons and 23 tons.",mention disagreement
+RS-096-002,source_link (all facts),https://nrm.org.au/?p=376,https://nrm.org.au/collection/brill-railcar-no-8/,old address opened without the data list; same collection page at its full address shows every quote
+RS-096-002,track_gauge fact exact_quote,Cars 4 and 10 were active on the narrow-gauge lines in the South East.,Cars 4 and 10 were active on the narrow-gauge lines in the South East,literal end of quote
+RS-096-002,survivors_today fact exact_quote,"Built by: Brill Car Co, USA",Entered the museum: 22nd October 1968,museum entry line proves the survivor
+RS-096-002,summary,"The South Australian Railways bought twelve small Brill Model 55 railcars, and car No. 8 entered service in 1924. They were disliked for rough riding, and their petrol engines were later replaced with diesels.","The South Australian Railways had twelve Brill Model 55 railcars, and car No. 8 entered service in June 1924. They were disliked for very rough riding, and their petrol engines were later replaced, mostly by Gardiner diesels.","""small"" not sourced; No. 7 had a different engine"
+RS-096-003,first_built,,1928 (No. 41 entered service),data line on museum page
+RS-096-003,first_built fact,,1928 (No. 41 entered service),added from the opened page
+RS-096-003,length,58 ft 6 in over coupling points (No. 41),58 ft 6 in over coupling points (No. 41); 59 ft (Pichi Richi Railway),second source differs
+RS-096-003,length fact,,59 ft (Pichi Richi Railway),added from the opened page
+RS-096-003,capacity,34 seats (No. 41 as listed by the museum),61 seats as built; 34 seats (No. 41 as listed by the museum),museum gives as-built figure
+RS-096-003,capacity fact,,61 seats as built,added from the opened page
+RS-096-003,known_faults,,rough riding,museum page
+RS-096-003,known_faults fact,,rough riding,added from the opened page
+RS-096-003,survivors_today,No. 106 listed as operational by the Pichi Richi Railway (page checked 26 December 2026),"No. 106 listed as operational by the Pichi Richi Railway; No. 41 is in the National Railway Museum, Port Adelaide (pages checked 26 December 2026)",museum entry line
+RS-096-003,survivors_today fact,,"No. 41 is in the National Railway Museum, Port Adelaide (page checked 26 December 2026)",added from the opened page
+RS-096-003,summary,"The Model 75 was a large Brill railcar design; the first came complete from America and the rest were assembled at Islington. Petrol engines gave way to diesels, the last ran in October 1971, and No. 106 is listed as operational.","The Model 75 railcars began with a car built by Brill in America, and later ones were assembled at Islington; sources disagree on the total, giving 39 and 35. Petrol engines gave way to diesels, the last working was in October 1971, and No. 106 is listed as operational.","""large"" not sourced; total disagreement mentioned"
+RS-096-004,survivors_today fact exact_quote,Built by: S.A.R. Islington Workshops,Entered the museum: 3rd May 1995,museum entry line proves the survivor
+RS-096-004,length fact exact_quote,Length (over coupling points): 78' 3'' (23.85 metres),Length (over coupling points): 78’ 3’’ (23.85 metres),typographic marks as printed
+RS-096-004,summary,"The Bluebirds were long-distance diesel railcars built at Islington for South Australian country lines, starting in October 1954. The figures here are for No. 257, a 52-seat Model 250 car now in the museum at Port Adelaide.","The Bluebirds were diesel railcars built at Islington for the South Australian Railways, and regular service began on the Morgan line in October 1954. The figures here are for No. 257, a 52-seat Model 250 car now in the museum at Port Adelaide.","""long-distance"" not covered by a fact"
+RS-096-005,fuel_or_current fact,,two GM 110 two-stroke engines,added from the opened page
+RS-096-005,fuel_or_current fact value,two GM 110 two-stroke engines; 210 gallon tank,210 gallon tank,split so each quote covers its value
+RS-096-006,summary,"The Jumbos were large Comeng diesel railcars for Adelaide, with twelve power cars; No. 2006 entered service in November 1980. Their first engines performed poorly and were replaced, and two power cars and two trailers were kept after withdrawal.","The Jumbos were Comeng diesel railcars for Adelaide, with twelve power cars; No. 2006 entered service in November 1980. Their original engines performed poorly and were replaced, and two power cars and two trailers were kept when the rest were scrapped.","""large"" not sourced"
+RS-096-007,survivors_today fact exact_quote,Withdrawn: 15th December 1996,Entered the museum: 15th December 1996,museum entry line proves the survivor
+RS-096-008,power,670 hp as listed for set 623/723 (Cummins engine),"670 hp as listed for set 623/723, from two 335 hp Cummins engines fitted later",page text explains the 670 total
+RS-096-008,power fact value,670 hp as listed for set 623/723 (Cummins engine),670 hp as listed for set 623/723,page text explains the 670 total
+RS-096-008,power fact,,two 335 hp Cummins engines fitted later,added from the opened page
+RS-096-008,first_built fact exact_quote,1961,"This design received a revision in 1961, with improved engines and transmissions",fuller literal quote
+RS-096-009,number_built,225 control motor carriages (operator's count); 222 motor carriages (operator's count),number built not stated; operator's fleet listing: 225 control motor carriages; 222 motor carriages,"operator's own published numbers; a 2025 Transport for NSW flyer gives other fleet totals, so not proved to be number built"
+RS-096-009,number_built fact value,225 control motor carriages (operator's count),operator's fleet listing (not stated as number built): 225 control motor carriages,"operator's own published numbers; a 2025 Transport for NSW flyer gives other fleet totals, so not proved to be number built"
+RS-096-009,number_built fact value,222 motor carriages (operator's count),operator's fleet listing (not stated as number built): 222 motor carriages,"operator's own published numbers; a 2025 Transport for NSW flyer gives other fleet totals, so not proved to be number built"
+RS-096-011,number_built,71 control trailer carriages (operator's count); 70 non-control motor carriages (operator's count),number built not stated; operator's fleet listing: 71 control trailer carriages; 70 non-control motor carriages,"operator's own published numbers; a 2025 Transport for NSW flyer gives other fleet totals, so not proved to be number built"
+RS-096-011,number_built fact value,71 control trailer carriages (operator's count),operator's fleet listing (not stated as number built): 71 control trailer carriages,"operator's own published numbers; a 2025 Transport for NSW flyer gives other fleet totals, so not proved to be number built"
+RS-096-011,number_built fact value,70 non-control motor carriages (operator's count),operator's fleet listing (not stated as number built): 70 non-control motor carriages,"operator's own published numbers; a 2025 Transport for NSW flyer gives other fleet totals, so not proved to be number built"
+RS-096-012,number_built,110 control trailer carriages (operator's count); 55 motor carriages and 55 motor carriages with toilet (operator's count),number built not stated; operator's fleet listing: 110 control trailer carriages; 55 motor carriages and 55 motor carriages with toilet,"operator's own published numbers; a 2025 Transport for NSW flyer gives other fleet totals, so not proved to be number built"
+RS-096-012,number_built fact value,110 control trailer carriages (operator's count),operator's fleet listing (not stated as number built): 110 control trailer carriages,"operator's own published numbers; a 2025 Transport for NSW flyer gives other fleet totals, so not proved to be number built"
+RS-096-012,number_built fact value,55 motor carriages and 55 motor carriages with toilet (operator's count),operator's fleet listing (not stated as number built): 55 motor carriages and 55 motor carriages with toilet,"operator's own published numbers; a 2025 Transport for NSW flyer gives other fleet totals, so not proved to be number built"
+RS-096-013,number_built,14 cars with toilet and 14 with luggage area (operator's count),number built not stated; operator's fleet listing: 14 cars with toilet and 14 with luggage area,"operator's own published numbers; a 2025 Transport for NSW flyer gives other fleet totals, so not proved to be number built"
+RS-096-013,number_built fact value,14 cars with toilet and 14 with luggage area (operator's count),operator's fleet listing (not stated as number built): 14 cars with toilet and 14 with luggage area,"operator's own published numbers; a 2025 Transport for NSW flyer gives other fleet totals, so not proved to be number built"
+RS-096-009,summary,The Tangara trains were built in Newcastle by Goninan and entered service from 1988 to 1995. In November 2025 the state government said 55 eight-carriage trains were being refurbished to run longer.,The Tangara trains were built in Newcastle by Goninan and entered service from 1988 to 1995. In November 2025 the state government said a life extension program would upgrade 55 eight-carriage trains.,reworded to the release
+RS-096-009,country fact exact_quote,Built in Newcastle,Built in Newcastle and entered service 1988 – 1995.,full literal line
+RS-096-009,railroad fact exact_quote,55 eight-carriage trains,Tangara trains,fuller quote
+RS-096-009,railroad fact source_link,https://www.nsw.gov.au/ministerial-releases/refurbished-tangara-a-step-to-re-establishing-nsw-train-manufacturing,https://transportnsw.info/travel-info/ways-to-get-around/train/fleet-facilities/tangara-trains,fuller quote
+RS-096-009,railroad fact source_type,government release,operator,fuller quote
+RS-096-013,number_built fact,,14 two-car railcars announced in April 1992,added from the opened page
+RS-096-013,number_built fact,,one more two-car set added in November 1994,added from the opened page
+RS-096-013,number_built,number built not stated; operator's fleet listing: 14 cars with toilet and 14 with luggage area,"14 two-car railcars announced in 1992, and one more two-car set added in 1994; operator's fleet listing: 14 cars with toilet and 14 with luggage area",order history from Rail Motor Society
+RS-096-013,summary,"The Endeavour is a New South Wales intercity railcar that entered service from 1994 to 1996. The operator lists 14 cars of each of two types, each 25,250 mm long and weighing 57 tonnes.","The Endeavour is a New South Wales intercity railcar that entered service from 1994 to 1996, and each car is 25,250 mm long and weighs 57 tonnes. Fourteen two-car sets were announced in 1992 and one more was added in 1994, while the operator lists 28 cars.",disagreement mentioned
+RS-096-010,railroad fact,,CityRail,added from the opened page
+RS-096-010,railroad fact value,CityRail; Sydney Trains,Sydney Trains,split so each quote covers its value
+RS-096-014,number_built,7 control motor carriages and 7 motor carriages with toilet (operator's count),seven two-car sets (contract of December 2002); 7 control motor carriages and 7 motor carriages with toilet,contract confirms the count
+RS-096-014,number_built fact value,7 control motor carriages and 7 motor carriages with toilet (operator's count),7 control motor carriages and 7 motor carriages with toilet,contract confirms the count
+RS-096-014,number_built fact,,seven two-car sets (contract of December 2002),added from the opened page
+RS-096-014,maker,United Group Rail,"United Group Rail (operator); United Goninan, Broadmeadow (contract, 2002)",contract names the builder
+RS-096-014,maker fact,,"United Goninan, Broadmeadow (contract, 2002)",added from the opened page
+RS-096-014,summary,"The Hunter railcars were built by United Group Rail and entered service in 2006 and 2007. The operator lists seven of each of two car types, seating 77 and 69.","Seven Hunter railcar sets were ordered from United Goninan in December 2002 and entered service in 2006 and 2007; the operator names the builder as United Group Rail. Each set pairs two car types, seating 77 and 69.",order and builder names added
+RS-096-015,number_built fact value,"first two cars, then ten two-car sets (2002 to 2021), then five two-car units ordered in 1962; more followed",five two-car units ordered in 1962,literal; value covers only this quote
+RS-096-015,number_built fact exact_quote,A further five two-car units were ordered in 1962.,A further five two-car units were ordered in 1962,literal; value covers only this quote
+RS-096-015,number_built fact,,"first two cars, then ten two-car sets (2002 to 2021)",added from the opened page
+RS-096-015,number_built fact,,10 more cars in 1971,added from the opened page
+RS-096-015,number_built,"first two cars, then ten two-car sets (2002 to 2021), then five two-car units ordered in 1962; more followed","first two cars, then ten two-car sets (2002 to 2021), five two-car units ordered in 1962 and 10 more cars in 1971 (class total not stated)","""more followed"" replaced by the page figure"
+RS-096-015,survivors_today,Zig Zag Railway bought seven cars between 1994 and 1997; No. 2016 was destroyed in the 2013 bush fires (page checked 26 December 2026); No. 2016 destroyed in 2013,Zig Zag Railway bought seven cars between 1994 and 1997; No. 2016 was destroyed in the 2013 bush fires (page checked 26 December 2026),duplicate wording
+RS-096-015,survivors_today fact value,Zig Zag Railway bought seven cars between 1994 and 1997; No. 2016 was destroyed in the 2013 bush fires (page checked 26 December 2026),Zig Zag Railway bought seven cars between 1994 and 1997 (page checked 26 December 2026),quote covers the purchase only
+RS-096-018,number_built,12 three-car trains (36 cars) in the 2022 order alone,"118 trains ordered since 2001 (maker, September 2022); 12 three-car trains (36 cars) in the 2022 order",maker states the total ordered
+RS-096-018,number_built fact,,"118 trains ordered since 2001 (maker, September 2022)",added from the opened page
+RS-096-018,number_built fact value,12 three-car trains (36 cars) in the 2022 order alone,12 three-car trains (36 cars) in the 2022 order,reworded
+RS-096-018,track_gauge,,standard and broad gauge,maker
+RS-096-018,track_gauge fact,,standard and broad gauge,added from the opened page
+RS-096-018,summary,"The VLocity is a diesel multiple unit for regional lines in Victoria, made at Dandenong. A 2020 government release gives 222 seats in each three-carriage train, and 12 more trains were ordered in 2022.","The VLocity is a diesel multiple unit for regional lines in Victoria, and Alstom said in September 2022 that 118 had been ordered since 2001. The 12 trains announced that month were to be made at Dandenong, and a 2020 government release gives 222 seats in each three-carriage train.",total added; Dandenong statement covers the 2022 trains
+RS-096-020,maker,,Martin & King and Newport Workshops (bodies); Clyde Engineering Co (electric traction gear),museum page names them
+RS-096-020,maker fact,,Martin & King and Newport Workshops (bodies),added from the opened page
+RS-096-020,maker fact,,Clyde Engineering Co (electric traction gear),added from the opened page
+RS-096-020,fuel_or_current,,electric,museum page
+RS-096-020,fuel_or_current fact,,electric,added from the opened page
+RS-096-020,summary,Fifty stainless steel Hitachi suburban train sets were built for Melbourne between 1972 and 1978. Museums Victoria says they were the first standard suburban trains there with power-closing doors.,"Fifty stainless steel Hitachi suburban train sets were built for Melbourne between 1972 and 1978, with bodies by Martin & King and the Newport Workshops. Museums Victoria says they were the first standard suburban trains to be fitted with power-closing doors.",maker added
+RS-096-020,country fact exact_quote,They were the first standard suburban trains to be fitted with power-closing doors for improved safety.,The first modern stainless steel bodied suburban electric trains in Victoria,quote that shows the place
+RS-096-018,tags,,numerous,supported by the maker figure
+RS-096-018,tags,,broad-gauge,supported by the maker figure
+RS-096-018,tags,,standard-gauge,supported by the maker figure
+RS-096-014,number_built,seven two-car sets (contract of December 2002); 7 control motor carriages and 7 motor carriages with toilet,seven sets (contract of December 2002); 7 control motor carriages and 7 motor carriages with toilet,"quote says ""seven sets"""
+RS-096-022,top_speed (fact),,design maximum: 80 km/h,same page gives a second figure
+RS-096-022,top_speed,maximum: 45 mph; comfortable running: 60 km/h (37 mph),"maximum: 45 mph (72 km/h) in one place, 80 km/h design in another; comfortable running: 60 km/h (37 mph)",source disagrees with itself
+RS-096-022,fuel_or_current (fact),,Edison storage battery,earlier quote does not name Edison
+RS-096-022,summary,A battery-electric railcar with Edison equipment began running between Christchurch and Lyttelton in 1926 and could seat 60 people. It was destroyed in a depot fire in Christchurch on 25 May 1934.,A battery-electric railcar with Edison equipment began running between Christchurch and Lyttelton in 1926 and could seat 60 people; its source gives the top speed both as 45 mph and as 80 km/h. It was destroyed in a depot fire in Christchurch on 25 May 1934.,disagreement stated
+RS-096-023,number_built (exact_quote),7,RM 4–RM 10,quote now shows the number range
+RS-096-023,number_built (fact),,6 (RM 4 to RM 9),society disagrees with Wikipedia
+RS-096-023,number_built (fact),,6,disagreement; also supports the Incline
+RS-096-023,number_built,7 railcars (RM 4 to RM 10),6 (RM 4 to RM 9) by the owning society and the NZ Herald; 7 (RM 4 to RM 10) by Wikipedia,sources disagree
+RS-096-023,capacity (exact_quote),Seating:49,It could seat 49 people.,label: value quote replaced
+RS-096-023,capacity (source_link),https://railcars.co.nz/wairarapa-railcars/,https://www.nzherald.co.nz/the-country/news/bring-back-the-past-historic-railcar-restoration-nears-completion/6ZAVJBJEMDEZJBW3CEAKCC5XVM,label: value quote replaced
+RS-096-023,capacity (source_type),owning society,news,label: value quote replaced
+RS-096-023,capacity (fact),,RM 10: 20 passengers and 3 tons of freight,RM 10 differs
+RS-096-023,capacity,49 seats (one railcar),49 seats (one railcar); RM 10: 20 passengers and 3 tons of freight,RM 10 differs
+RS-096-023,survivors_today (fact),,RM 5 restored at Pahiatua,earlier quote did not show the restoration
+RS-096-023,summary,"New Zealand Railways built these 49-seat diesel railcars at its Hutt Workshops in 1936 for the line over the Rimutaka Incline to the Wairarapa. They ran until a tunnel opened in 1955, and RM 5 is the only survivor.","New Zealand Railways built these 49-seat diesel railcars at its Hutt Workshops from 1936 for the line over the Rimutaka Incline; the owning society counts six, while Wikipedia counts seven by including RM 10, which had 20 seats and a freight space. They ran until a tunnel opened in 1955, and RM 5 is the only survivor.",disagreement stated
+RS-096-025,weight (exact_quote),36 long tons (37 tonnes or 40 short tons),Ready for service: 36 long tons (37 tonnes or 40 short tons),quote now shows the loading
+RS-096-025,retired (exact_quote),1940–1978,"The last use of a Vulcan was on the Greymouth– Christchurch evening service on 9 September 1978,",fuller quote
+RS-096-025,survivors_today (value),"RM 56 among three kept at Ferrymead, Christchurch","RM 56 went with two others to Ferrymead, Christchurch, after 1978","source describes what happened after 1978, not today"
+RS-096-025,survivors_today,"4 preserved; RM 50, RM 51 and RM 56 in regular use (page copy of 21 December 2026); RM 56 among three kept at Ferrymead, Christchurch","4 preserved; RM 50, RM 51 and RM 56 in regular use (page copy of 21 December 2026); RM 56 went with two others to Ferrymead, Christchurch, after 1978",source describes the past
+RS-096-025,decisions,First year built left blank: the opened source gives only service years (1940-1978); Te Papa's maker's model is dated 1939.,"First year built left blank: Wikipedia's box says 'Constructed: 1938–1942', but the order was only announced in May 1938 and Te Papa's maker's model is dated 1939.",page does give a building range
+RS-096-026,track_gauge (fact),,3 ft 6 in,gauge was missing; tag narrow-gauge needs it
+RS-096-026,track_gauge,,3 ft 6 in,in society table
+RS-096-026,first_built (value),1955,1955 (introduced),society table gives year introduced; building period in museum title was an inference
+RS-096-026,first_built (exact_quote),"NZR 210 bhp articulated twinset second-class diesel railcar, 1955-7",1955,society table gives year introduced; building period in museum title was an inference
+RS-096-026,first_built (source_link),https://collection.motat.org.nz/objects/75795,https://railcars.co.nz/twinset-railcars/,society table gives year introduced; building period in museum title was an inference
+RS-096-026,first_built (source_type),museum,owning society,society table gives year introduced; building period in museum title was an inference
+RS-096-026,first_built,1955,1955 (introduced),society table gives year introduced
+RS-096-026,last_built (fact),1957,,museum title range not said to be the building period
+RS-096-026,last_built,1957,,not proved
+RS-096-026,retired (value),none left running as railcars by 1978,1978,society gives the span directly
+RS-096-026,retired (exact_quote),"By 1978, the only remaining railcars in NZR service were the Silver Ferns.",to serve on most provincial and mainline routes throughout New Zealand between 1955 and 1978.,society gives the span directly
+RS-096-026,retired (source_link),https://en.wikipedia.org/wiki/NZR_RM_class_(88_seater),https://railcars.co.nz/twinset-railcars/,society gives the span directly
+RS-096-026,retired (source_type),Wikipedia,owning society,society gives the span directly
+RS-096-026,retired,none left running as railcars by 1978,1978,'none left by 1978' conflicts with units withdrawn during 1978
+RS-096-026,capacity (fact),,88 seats (whole set),total was not in a quote
+RS-096-026,decisions,MOTAT's '1955-7' is taken as the building period; the title does not spell that out.,"MOTAT's title says '1955-7' without saying whether that is the building period, so no last year built is given.",changed with the row
+RS-096-026,summary,"Thirty-five two-car articulated diesel sets designed by the Drewry Car Company and made in Birmingham seated 88 people each. Weak crankcases, overheating and fires troubled them, and none was still running as a railcar by 1978.","Thirty-five two-car articulated diesel sets, designed by the Drewry Car Company and made by the Birmingham Railway Carriage and Wagon Co, seated 88 people each and served from 1955 to 1978; the owning society gives 187 hp per engine, a museum drawing title 210 bhp. Weak crankcases, overheating and fires troubled them.",agrees with changed facts; disagreement stated
+RS-096-027,railroad (fact),,New Zealand Railways (ordered them),first owner is on the page
+RS-096-027,railroad,KiwiRail (last operator),New Zealand Railways (ordered them); KiwiRail (last operator),first owner is on the page
+RS-096-027,first_built (exact_quote),The 3 Silver Fern Railcars entered service in December 1972,The 3 Silver Fern Railcars entered service in December 1972 on the Wellington to Auckland daylight run.,fuller quote supports the summary
+RS-096-027,tags,express,,no source text says express
+RS-096-029,survivors_today (fact),,34 cars in the first shipment to Africa,disagrees with council's 32 cars
+RS-096-029,survivors_today,"one carriage given to the National Railway Museum, Christchurch (council page dated 29 May 2018); 16 units went for reuse in Africa; 26 units scrapped; 2 listed as preserved (page copy of 30 November 2026)","one carriage given to the National Railway Museum, Christchurch (council page dated 29 May 2018); 16 units (32 cars) went for reuse in Africa by the council, 34 cars by Railway Gazette; 26 units scrapped; 2 listed as preserved (page copy of 30 November 2026)",sources disagree
+RS-096-029,summary,"Hungary's Ganz-Mavag built 44 two-car electric units for Wellington's commuter lines, and they ran from 1982 to 2016. Matangi trains replaced them; 16 units were sold for use in Africa and 26 were scrapped.","Hungary's Ganz-Mavag built 44 two-car electric units for Wellington's commuter lines, and they ran from 1982 until 2016, when Matangi trains replaced them. The council says 32 cars went to Africa while Railway Gazette says 34, and 26 units were scrapped.",disagreement stated
+RS-096-030,railroad (fact),,Greater Wellington Regional Council,council was not in a quote
+RS-096-030,number_built (fact),,83 two-car units,total was not in a quote
+RS-096-030,power (fact),,4 x 170 kW motors,motor figure was not in a quote
+RS-096-030,summary,"Hyundai Rotem in South Korea built 83 two-car Matangi units for Wellington's suburban lines in two orders. The first order of 48 cost NZ$235m, and the second replaced the Ganz-Mavag trains.","Hyundai Rotem built 83 two-car Matangi electric units for Wellington's suburban lines in two orders, of 48 and 35. The first order, placed in 2007, cost NZ$235m.",claims without a fact removed
+RS-096-031,capacity (fact),,"230 seated, 143 standing (three-car train)",second figure
+RS-096-031,capacity,232 seats plus standing room (three-car train),"232 seats plus standing room (three-car train); Wikipedia: 230 seated, 143 standing",sources disagree
+RS-096-031,summary,"CAF built these three-car 25 kV electric trains for Auckland, beginning with an order for 57. Later orders brought the fleet to 95 by February 2026, each train seating 232 people with a top speed of 110 km/h.","CAF built these three-car 25 kV electric trains for Auckland, beginning with an order for 57, and later orders brought the fleet to 95 by February 2026. Their top speed is 110 km/h, and each seats 232 people by Auckland Transport's sheet or 230 by Wikipedia.",disagreement stated
+RS-096-032,record,Tūhono battery-electric train,,"Ordered type, none built: the guide covers types first built for Australia or New Zealand and does not allow an ordered one; first train due mid 2028."

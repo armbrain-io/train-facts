@@ -1,0 +1,131 @@
+
+## Checking (2026-12-26 05:11 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-95-check.csv. No record was removed.
+- 27 records have a usable picture. None for 017, 018 or 019.
+- 018 and 020 rest on Wikipedia alone, as do many lengths, weights and power figures.
+- 025 is kept as one type: a source says both names use the same unit number.
+- CR200J: the price is a tender estimate, and its seat counts come from a report that does not name the type.
+- 005: one picture was removed because its number could not be read.
+
+## Calls and gaps by record
+
+- RS-095-001: bombardier.com pages for the 2004-2009 orders returned a bot-protection page; not used and no copies fetched.
+- RS-095-001: Dimensions and weights rest on Wikipedia: no maker page could be opened.
+- RS-095-001: CRH1E and CRH1A-A are separate records because their bodies differ; CRH1A and CRH1B are kept together.
+- RS-095-001: maker is blank: the maker statement was only read in paraphrase.
+- RS-095-001: searched, none found: front, cab, interior, drawing
+- RS-095-002: bombardier.com pages for the 2004-2009 orders returned a bot-protection page; not used and no copies fetched.
+- RS-095-002: The 2015 order and the original type share this record; each value says which it covers.
+- RS-095-002: searched, none found: cab, interior, drawing
+- RS-095-003: Weight left blank: Wikipedia prints one 435 t figure for CRH1A and CRH1A-A together.
+- RS-095-003: number_built covers one contract, not the whole class.
+- RS-095-003: searched, none found: cab, interior, drawing
+- RS-095-004: The Kawasaki release misspells the Chinese maker as 'Nache Sifang' in the quoted sentence.
+- RS-095-004: The remaining nine sets (3 finished, 6 as kits) come from the same Kawasaki release, read in paraphrase.
+- RS-095-004: CRH2B, CRH2C and CRH2E are not separate records: only Wikipedia was found for them.
+- RS-095-004: searched, none found: cab, interior, drawing
+- RS-095-005: The Huanqiu page also says it is an eight-car set able to work from -40 to +40 degrees C ('能在零下40℃到零上40℃极端气候环境下正常运营').
+- RS-095-005: Service start is given as expected, not confirmed.
+- RS-095-005: searched, none found: three-quarter, front, cab, interior, drawing
+- RS-095-005 (pictures): P01 removed by the checker: number not readable even at full size and its caption names another works than the record.
+- RS-095-006: The Siemens data sheet prints two columns (8-car and 16-car); the first number is the eight-car train.
+- RS-095-006: The data sheet dates from 2014 and may describe later eight-car sets too: Wikipedia lists 8.8 MW and 556-601 seats for CNR-built CRH3C.
+- RS-095-006: Siemens data sheet read from a stored copy of 2026-12-16.
+- RS-095-006: searched, none found: cab, interior, drawing
+- RS-095-007: Alstom's 2004 release says the business was 'expected to be worth over 620 million euros for ALSTOM'; the 2006 release gives 620 million euros for the global order.
+- RS-095-007: Alstom calls the CRH5 a regional train. The Alstom releases do not use the name CRH5; identity rests on the 60-train Changchun contract.
+- RS-095-007: searched, none found: cab, interior, drawing
+- RS-095-008: Two news reports give 1,471 and 1,488 passengers; both kept.
+- RS-095-008: The Beijing Sub-Center Line set rolled out on November 3, 2017 (Huanqiu page dated November 4, 2017).
+- RS-095-008: searched, none found: cab, interior, drawing
+- RS-095-008 (pictures): The caption of P02 suggests that 0601 came from the Puzhen works; the record names CRRC Qingdao Sifang.
+- RS-095-009: Seats, power, length and counts rest on Wikipedia; no maker page found.
+- RS-095-009: The 486.1 km/h set was reported simply as CRH380A.
+- RS-095-009: Railway Gazette (34522) reports a 45bn yuan order for 140 trains 'based on the Japanese E2-1000 design'; it does not name CRH380A, so no price is recorded.
+- RS-095-009: searched, none found: cab, interior, drawing
+- RS-095-010: Record date: Huanqiu says January 9, 2011; Wikipedia says January 10, 2011.
+- RS-095-010: Seats differ by source (1,004; 1,043; Siemens' 16-car column says 1,026).
+- RS-095-010: The 2009 order for 140 'CRH3 trainsets' at 40.8bn yuan (Railway Gazette 34522) is a lead, since the article does not say CRH380B.
+- RS-095-010: The CRH380CL (nose and Hitachi equipment changed) is not a separate record: only Wikipedia found.
+- RS-095-010: searched, none found: front, cab, interior, drawing
+- RS-095-011: bombardier.com pages for the 2004-2009 orders returned a bot-protection page; not used and no copies fetched.
+- RS-095-011: The 2009 order (80 trains, 27.4bn yuan) was later changed to a mix of CRH380D and 250 km/h trains with no change in value (Railway Gazette, September 2012), so it is not used as a unit price.
+- RS-095-011: searched, none found: cab, interior, drawing
+- RS-095-012: A December 2018 report (The Paper) gives 439.9 m, 1,283 seats and 1,193 seats for a 16-car set without naming the type, so it is not used.
+- RS-095-012: Wikipedia gives first service as August 15, 2016; press gives the Fuxing launch as June 26, 2017.
+- RS-095-012: The CR400AF nickname in Railway Gazette is Blue Dolphin.
+- RS-095-012: searched, none found: cab, interior, drawing
+- RS-095-013: Wikipedia gives first service as August 15, 2016; Xinhua gives the named Fuxing launch as June 2017.
+- RS-095-013: The Beijing-Zhangjiakou smart train (December 2019) is a version of this type with a reshaped nose; not a separate record.
+- RS-095-013: searched, none found: cab, interior, drawing
+- RS-095-014: The 40亿 (4 billion) yuan figure is a tender estimate from May 2026, not a signed contract.
+- RS-095-014: The December 2018 report describes the 160 km/h power-car Fuxing without using the name CR200J.
+- RS-095-014: searched, none found: front, cab, interior, drawing
+- RS-095-015: Wikipedia also lists Sifang Bombardier and Nanjing Puzhen as makers.
+- RS-095-015: Kunming sets seen in December 2020 were light blue (China Daily Chinese edition).
+- RS-095-015: searched, none found: front, three-quarter, cab, interior, drawing
+- RS-095-016: Xinhua's text prints the type as 'R300BF' (a missing C).
+- RS-095-016: searched, none found: cab, interior, drawing
+- RS-095-017: Built in 1958, just before the batch's 1960 start; kept because the batch guide names the Dongfeng DMU and its Beijing-Liulihe service is dated from June 1960 by Wikipedia.
+- RS-095-017: Qingdao News calls it the first hydraulic-transmission diesel locomotive in China; that claim is quoted, not adopted.
+- RS-095-017: searched, none found: three-quarter, side, front, cab, interior, drawing
+- RS-095-017 (pictures): Commons was searched by title and by the Chinese and English names; nothing found.
+- RS-095-018: Only Wikipedia (stored copy of 2026-09-04) could be opened; every fact rests on it.
+- RS-095-018: The name fact has no better sentence than the page's own text; the page title carries the designation.
+- RS-095-018: number_built left empty in the row: the page's infobox count of 1 came back only as a label and value.
+- RS-095-018: searched, none found: three-quarter, side, front, cab, interior, drawing
+- RS-095-018 (pictures): Commons was searched by title and by the Chinese and English names; nothing found.
+- RS-095-019: The name Lushan (庐山号) is from search terms and was not confirmed on an opened page; it is only in other_names.
+- RS-095-019: A first-hand article by a self-described Nanchang train crew member on NetEase's self-media platform (lead) gives a 105 m length and maintenance complaints; the author is unnamed, so it was not used.
+- RS-095-019: searched, none found: three-quarter, side, front, cab, interior, drawing
+- RS-095-019 (pictures): Not used: Commons file "Stored double decker train NZJ at Nanchang.jpg" (2007, CC BY-SA 3.0). It shows a stored double-deck diesel trainset at Nanchang and may be this type, but its caption calls it NZJ1 and the number cannot be read, so the type is not confirmed.
+- RS-095-020: Only Wikipedia (stored copy of 2026-12-14) was usable; enthusiast and encyclopedia-mirror pages were not cited.
+- RS-095-020: The page gives 16 sets in all, but the batches it describes add up to 13.
+- RS-095-020: searched, none found: cab, interior, drawing
+- RS-095-021: Kunming Railway and Yunnan Daily both call it China's first electric trainset in commercial service; the words are quoted in the facts, not claimed in the row.
+- RS-095-021: Wikipedia contradicts itself on where the surviving cars are shown (Yunnan or Hunan Railway Museum), so no place is given.
+- RS-095-021: The maker's sentence was returned in pieces; the piece naming Changchun is quoted.
+- RS-095-021: yndaily.yunnan.cn refused the 30 March 2024 article; no copy was opened.
+- RS-095-021: searched, none found: cab, interior, drawing
+- RS-095-022: Completion is given as April 1999 (Dazhong), March 1999 (CRRC article) and May 1999 (Xinhua Daily Telegraph); the row says only 1999.
+- RS-095-022: "First" claims appear only inside quotes. Dazhong's page is from December 2009.
+- RS-095-022: One of the infobox power figures (1,000 kW) is probably per motor and was not used.
+- RS-095-022: searched, none found: cab, interior, drawing
+- RS-095-023: The first_built quote is a fragment naming the month; the joint-development quote comes from the same sentence.
+- RS-095-023: sciengine.com showed an access check; left alone.
+- RS-095-023: searched, none found: cab, interior, drawing
+- RS-095-023 (pictures): P02: the page credits one name as author and quotes another in "photo by Xundaogong", so the right to license is not proved: DO NOT USE. It is also a retouched copy.
+- RS-095-024: Design speed differs: 305 km/h (Chinese Academy of Engineering page, for the power car) and 200 km/h (Yicai, for the set). Both are in the facts.
+- RS-095-024: No printed price: Southern Metropolis Daily only compares it with the X2000. The paper blamed no agreed cause for the failures.
+- RS-095-024: The paper prints 交流转动, a misprint for 交流传动 (AC drive); quoted as printed.
+- RS-095-024: Retirement and survivors are only on an enthusiast page, kept as a lead.
+- RS-095-024: searched, none found: cab, interior, drawing
+- RS-095-025: Shenzhou and Jinlun share the NZJ2 designation (Dazhong, 2009), so they are one record.
+- RS-095-025: CRRC's catalogue prints 200 km/h as operating speed; no page opened confirms that speed in real service.
+- RS-095-025: Guangming Daily's 10 August 2001 report now opens only an archive notice; not worked round. Shenzhou's build year was not found on a usable page.
+- RS-095-025: searched, none found: cab, interior, drawing
+- RS-095-026: Dazhong (2009) says it left the works in 2000; the Yangtse Evening Post of 25 May 2001 says two days before. The period paper is used.
+- RS-095-026: Test speed: 270 km/h (book, November 2002 test) against 250 km/h (Kepu China); both kept.
+- RS-095-026: The Kepu China page once lists it among concentrated-power trains; the other sources say distributed.
+- RS-095-026: searched, none found: cab, interior, drawing
+- RS-095-027: Facts rest on one published book, read on the publisher platform's page (QQ Reading); the page does not name the author.
+- RS-095-027: The DJF1 designation comes from search results and Wikipedia titles; the book uses only the name.
+- RS-095-027: Checker: Wikipedia (stored copy of 2026-09-04) lists one set of 14 cars (8M6T) and a 178 km/h maximum; the book describes six cars. Not used in the row, as the page contradicts itself on capacity.
+- RS-095-027: searched, none found: front, cab, interior, drawing
+- RS-095-028: The book also prints 312.5 km/h once, evidently a slip; Yicai, Xinhua Daily Telegraph and the book itself elsewhere give 321.5.
+- RS-095-028: Trial distance differs: over 500,000 km (Yicai) and 800,000 km (book).
+- RS-095-028: Storage place: Shenyang locomotive depot (book), Shenyang car depot (Dazhong).
+- RS-095-028: The book says it never entered regular passenger service; Dazhong gives temporary trains L517/8 from 1 August 2005.
+- RS-095-028: Dazhong and Yicai disagree in tone over the faults: Yicai stresses policy reasons for ending the project.
+- RS-095-028: The book also names Datong and Changchun works as partners, in paraphrase only.
+- RS-095-028: searched, none found: cab, interior, drawing
+- RS-095-029: The page speaks of the vehicle cost without saying one set or two, so the price scope is stated as unclear.
+- RS-095-029: Number built is as of the page's date, 30 December 2009.
+- RS-095-029: Kepu China says it was developed on the basis of Germany's ICE 3, while both pages also call it self-developed.
+- RS-095-029: searched, none found: side, interior, drawing
+- RS-095-029 (pictures): Public domain: the named author marked both files as own work.
+- RS-095-030: The S2 article is dated 8 August 2008; the build year was not stated on an opened page and is left empty.
+- RS-095-030: Peoplerail.com's article on its development failed to load, and Guangming Daily's opens only an archive notice; no copies were sought.
+- RS-095-030: No current status was checked.
+- RS-095-030: searched, none found: cab, interior, drawing
