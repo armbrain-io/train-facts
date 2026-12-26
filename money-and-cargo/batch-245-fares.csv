@@ -1,0 +1,4 @@
+id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
+FARE-245-001,Thailand,State Railway of Thailand,,"third class, greater Bangkok area",,,,6,satangs,other: km,Third class passengers paid 6 satangs a kilometer in the greater Bangkok area. The page gives no year for the figure; the report is dated April 1973.
+FARE-245-002,Thailand,State Railway of Thailand,,"third class, rest of the network",,,,10,satangs,other: km,Third class passengers paid 10 satangs a kilometer outside the greater Bangkok area. The page gives no year for the figure; the report is dated April 1973.
+FARE-245-003,Thailand,State Railway of Thailand,,,,,,12,satangs,other: passenger-km,"The railway earned 12 satangs (given as 0.6 US cents) on average for each passenger carried one kilometer. An average, not a ticket price. The page gives no year for the figure; the report is dated April 1973."
