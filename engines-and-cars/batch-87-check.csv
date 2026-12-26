@@ -1,0 +1,138 @@
+id,field,old value,new value,reason
+RS-087-001,railroad quote,1959年8月15日，宝成线的宝鸡至凤州电气化区段正式通车，1号车参加了通车典礼，正式牵引运行。,同年8月15日，宝成线的宝鸡至凤州电气化区段正式通车，1号车参加了通车典礼，正式牵引运行。,"page prints ""the same year"" (1959), not the year"
+RS-087-001,retired,all withdrawn from the national railway,all withdrawn from the national railway (last run 19 September 2014),page gives the date
+RS-087-001,retired quote,中国国铁所持有的韶山1型电力机车彻底退出运行,"2014年9月19日晚21时59分,韶山1型309号电力机车完成牵引镇城底-太原的6806次客车牵引任务返回太原机务段后,中国国铁所持有的韶山1型电力机车彻底退出运行。",full sentence holds the date
+RS-087-001,retired,all withdrawn from the national railway,all withdrawn from the national railway (last run 19 September 2014),date sourced
+RS-087-001,length,,"19,400 mm (college page; reference points not stated)",added from opened page
+RS-087-001,length,"20,368 mm (between coupler centres)","20,368 mm (between coupler centres); 19,400 mm (college page, reference points not stated)",second source differs
+RS-087-001,number_built,,"819 (SS1, Wikipedia infobox)",added from opened page
+RS-087-001,number_built,"826 (all, to 1988)","826 (all, to 1988); 819 (SS1, Wikipedia infobox)",sources differ
+RS-087-001,summary,"The first engine of this Chinese electric type was completed on 28 December 1958 as the 6Y1, and the improved form was renamed Shaoshan 1 in 1968. A railway college gives 826 built by 1988, with Co-Co wheels, 3,780 kW and 90 km/h.","The first engine of this Chinese electric type was completed on 28 December 1958 as the 6Y1, and the improved form was renamed Shaoshan 1 in 1968. A railway college gives 826 built by 1988 with Co-Co wheels, 3,780 kW and 90 km/h, while Wikipedia lists 819, and sources also differ on the length and on the 6Y1 top speed.",mention disagreements
+RS-087-001,top_speed,,"maximum: 100 km/h (6Y1, Wikipedia)",added from opened page
+RS-087-001,top_speed,"maximum: 90 km/h (SS1); maximum: 110 km/h (first 6Y1, newspaper)","maximum: 90 km/h (SS1); maximum: 110 km/h (first 6Y1, newspaper) or 100 km/h (Wikipedia)",sources differ
+RS-087-002,railroad quote,中华人民共和国铁道部决定从法国阿尔斯通公司累计进口了25台电力机车作为过渡,配属宝鸡电力机务段,quote must show the depot
+RS-087-003,known_faults,frequent rectifier-system failures,frequent rectifier-system failures by the late 1980s,page dates the trouble to the late 1980s
+RS-087-003,known_faults,frequent rectifier-system failures,frequent rectifier-system failures by the late 1980s,as above
+RS-087-003,known_faults quote,整流系统故障频发，造成机破、临修大幅度增加,"至1980年代后期,随着机车经过长年运用、设备老化,机车部分部件本身设计的缺陷和维修保养存在的问题开始集中浮现,尤其整流系统故障频发",literal text with date
+RS-087-004,wheel_arrangement,,Co-Co,added from opened page
+RS-087-004,wheel_arrangement,,Co-Co,sourced
+RS-087-004,retired,put out of use and stored in 1982,put out of use and stored in 1982; scrapped 1994,full sentence read
+RS-087-004,summary,"The SS2 was a single Chinese trial electric locomotive of 1969, developed at Zhuzhou using technology from the French 6Y2. It was rated at 4,440 kW continuous and 100 km/h, and was put out of use in 1982.","The SS2 was a single Chinese trial electric locomotive of 1969, developed at Zhuzhou using technology from the French 6Y2. It was a Co-Co rated at 4,440 kW continuous and 100 km/h, was put out of use in 1982 and scrapped in 1994.",added sourced facts
+RS-087-006,track_gauge,,"1,435 mm",added from opened page
+RS-087-006,track_gauge,,"1,435 mm",maker table
+RS-087-006,fuel_or_current,,"AC 25 kV, 50 Hz",added from opened page
+RS-087-006,fuel_or_current,,"AC 25 kV, 50 Hz",maker table
+RS-087-006,length,,"2 x 16,416 mm between coupler centres (SS4G)",added from opened page
+RS-087-006,pulling_force,,"2 x 628 kN starting (SS4G, as printed by the maker)",added from opened page
+RS-087-006,pulling_force,,"2 x 436.5 kN continuous (SS4G, as printed by the maker)",added from opened page
+RS-087-006,pulling_force,628 kN starting; 436.5 kN continuous,"628 kN starting, 436.5 kN continuous (Wikipedia, whole engine); the maker prints 2 x 628 kN and 2 x 436.5 kN for the SS4G",sources differ
+RS-087-006,first_built,1985; improved SS4G completed April 1993; 1985,1985; improved SS4G completed April 1993,duplicate year removed
+RS-087-006,summary,"The SS4 is an eight-axle, two-unit freight electric locomotive first built at Zhuzhou in 1985. The maker rates the improved SS4G at 2 x 3,200 kW and 100 km/h, and Wikipedia gives 1,577 built from 1985 to 2006.","The SS4 is an eight-axle, two-unit freight electric locomotive first built at Zhuzhou in 1985; the maker rates the improved SS4G at 2 x 3,200 kW and 100 km/h. Wikipedia gives 1,577 built from 1985 to 2006, and its pulling-force figures are half those printed by the maker.",mention disagreement
+RS-087-006,country translation,The SS4 is an eight-axle freight electric locomotive designed and trial-built by the Ministry of Railways' Zhuzhou works in 1985.,,quote is English
+RS-087-006,railroad translation,The SS4 is an eight-axle freight electric locomotive designed and trial-built by the Ministry of Railways' Zhuzhou works in 1985.,,quote is English
+RS-087-007,wheel_arrangement,,2 x (Bo-Bo),added from opened page
+RS-087-007,wheel_arrangement,,2 x (Bo-Bo),sourced
+RS-087-007,survivors_today,"one kept for display at Fengtai depot, Beijing (page copy of 9 April 2025)","no. 001 kept for display at Fengtai depot, Beijing (page copy of 9 April 2025)",number read on page
+RS-087-007,survivors_today,,no. 091 on display at the depot museum in the north yard of Taiyuan depot (page copy of 9 April 2025),added from opened page
+RS-087-007,survivors_today,"one kept for display at Fengtai depot, Beijing (page copy of 9 April 2025)","no. 001 kept for display at Fengtai depot, Beijing; no. 091 on display at Taiyuan depot (page copy of 9 April 2025)",numbers read on page
+RS-087-008,railroad,China Railways (Luoyang depot),"China Railways (Luoyang depot, Zhengzhou Railway Bureau)",better quote
+RS-087-008,railroad quote,洛阳机务段开始批量报废6K型电力机车,全部配属郑州铁路局洛阳机务段使用,quote now shows whole allocation
+RS-087-008,railroad,China Railways (Luoyang depot),"China Railways (Luoyang depot, Zhengzhou Railway Bureau)",better quote
+RS-087-009,survivors_today,display at the north yard of Taiyuan depot (page copy of 9 April 2025),no. 076 on display in the north yard of Taiyuan depot (page copy of 9 April 2025),number read on page
+RS-087-009,survivors_today,display at the north yard of Taiyuan depot (page copy of 9 April 2025),no. 076 on display in the north yard of Taiyuan depot (page copy of 9 April 2025),number read on page
+RS-087-010,top_speed,record: 185.3 km/h on main-line test,,"the page gives this speed for the SS8 (November 1996), not the SS5"
+RS-087-010,top_speed,maximum: 140 km/h; record: 185.3 km/h on main-line test,maximum: 140 km/h,record belongs to SS8
+RS-087-010,summary,"The SS5 was a fast passenger electric locomotive from the Zhuzhou works, of which only two were trial-built in 1990. It was a 3,200 kW Bo-Bo with a 140 km/h top speed, and reached 185.3 km/h on test.","The SS5 was a fast passenger electric locomotive from the Zhuzhou works, of which only two were trial-built in 1990. It was a 3,200 kW Bo-Bo with a 140 km/h top speed, suffered from severe wheelslip and was written off in 2002.",185.3 km/h removed
+RS-087-012,pulling_force,351 kN continuous,351 kN continuous (passenger version),page cell says passenger version
+RS-087-012,pulling_force quote,351 kN(持续),"351 kN(持续,客运型)",literal cell
+RS-087-012,pulling_force,351 kN continuous,351 kN continuous (passenger version),as above
+RS-087-012,number_built,113,113 (to 2007),page date
+RS-087-012,number_built,113,113 (to 2007),page date
+RS-087-012,number_built quote,累计生产了113台,截至2007年，大同电力机车厂累计生产了113台韶山7型电力机车。,full sentence
+RS-087-012,wheel_arrangement quote,机车轴式Bo-Bo-Bo,由于韶山7型电力机车采用Bo-Bo-Bo轴式转向架,literal text returned
+RS-087-012,designer,,bogie design drew on the imported 6K,added from opened page
+RS-087-012,designer,Datong works with Zhuzhou Electric Locomotive Research Institute,Datong works with Zhuzhou Electric Locomotive Research Institute; bogie design drew on the imported 6K,supports summary
+RS-087-012,summary,"The Datong works and the Zhuzhou institute developed the SS7 for mountain railways with tight curves, drawing on the imported 6K. The first came out in 1992, batch production began in 1996, and 113 were built with a Bo-Bo-Bo wheel arrangement.","The Datong works and the Zhuzhou institute developed the SS7 for mountain railways with tight curves, with bogies that drew on the imported 6K. The first came out in 1992, batch production began in 1996, and 113 with a Bo-Bo-Bo wheel arrangement were built by 2007.",matched to sources
+RS-087-013,maker source,https://en.wikipedia.org/wiki/China_Railways_SS8,https://finance.sina.cn/2025-06-17/detail-infakyez6441399.d.html?vt=4,re-sourced from Wikipedia to maker
+RS-087-013,designer,,Zhuzhou works with Zhuzhou Electric Locomotive Research Institute,added from opened page
+RS-087-013,designer,,Zhuzhou works with Zhuzhou Electric Locomotive Research Institute,maker article
+RS-087-013,first_built,,developed 1994,added from opened page
+RS-087-013,first_built,developed 1994; no. 0001 completed February 1995,no. 0001 completed February 1995,quote holds only 1995
+RS-087-013,wheel_arrangement,,Bo-Bo,added from opened page
+RS-087-013,wheel_arrangement,,Bo-Bo,sourced
+RS-087-013,track_gauge,,"1,435 mm",added from opened page
+RS-087-013,track_gauge,,"1,435 mm",sourced
+RS-087-013,top_speed,,"record: 239.6 km/h on test, 24 June 1998 (Wikipedia)",added from opened page
+RS-087-013,top_speed,maximum: 170 km/h; record: 240 km/h on test (no. 0001),"maximum: 170 km/h; record: 240 km/h on test, 24 June 1998 (no. 0001; Wikipedia gives 239.6)",sources differ slightly
+RS-087-013,summary,"The SS8 is a passenger electric locomotive from Zhuzhou, developed from the SS5, and no. 0001 left the works in February 1995. It has a 170 km/h maximum speed, and no. 0001 reached 240 km/h on test.","The SS8 is a passenger electric locomotive from Zhuzhou, developed from the SS5, and no. 0001 left the works in February 1995. It has a 170 km/h maximum speed, and no. 0001 reached 240 km/h on test in 1998, which Wikipedia gives as 239.6 km/h.",mention disagreement
+RS-087-014,known_faults,control system often froze,"system often froze on some Shenyang bureau engines when new, worst in winter",narrowed to the source
+RS-087-014,known_faults quote,曾经常发生系统死机问题,沈阳铁路局的部分韶山9型机车在配属初期，曾经常发生系统死机问题，导致整辆机车无法启动，尤以冬天最为严重,full sentence
+RS-087-014,known_faults,control system often froze,"system often froze on some Shenyang bureau engines when new, worst in winter",narrowed to the source
+RS-087-014,number_built,"43 (original form, nos. 0001 to 0043)","43 (nos. 0001 to 0043, to May 2002)",page date
+RS-087-014,number_built quote,共制造了43台(0001~0043),至2002年5月间共制造了43台（0001~0043），并全部交付沈阳铁路局沈阳机务段运用。,full sentence
+RS-087-014,number_built,"43 (original form, nos. 0001 to 0043)","43 (nos. 0001 to 0043, to May 2002)",page date
+RS-087-014,summary,"The SS9 is a Co-Co passenger electric locomotive from the Zhuzhou works, whose first two were completed on 26 December 1998. The maker lists 4,800 kW continuous and 170 km/h, and 43 of the original form were built.","The SS9 is a Co-Co passenger electric locomotive from the Zhuzhou works, whose first two were completed on 26 December 1998. The maker lists 4,800 kW continuous and 170 km/h, and 43 had been built by May 2002.",matched to source
+RS-087-015,name quote,是中国湖南湘潭电机在1960年代出产的直流准轨工矿用电力机车,"韶峰型 ZG150-1500型电力机车,是中国湖南湘潭电机在1960年代出产的直流准轨工矿用电力机车","fuller literal sentence, holds the name"
+RS-087-015,kind quote,是中国湖南湘潭电机在1960年代出产的直流准轨工矿用电力机车,"韶峰型 ZG150-1500型电力机车,是中国湖南湘潭电机在1960年代出产的直流准轨工矿用电力机车","fuller literal sentence, holds the name"
+RS-087-015,country quote,是中国湖南湘潭电机在1960年代出产的直流准轨工矿用电力机车,"韶峰型 ZG150-1500型电力机车,是中国湖南湘潭电机在1960年代出产的直流准轨工矿用电力机车","fuller literal sentence, holds the name"
+RS-087-015,railroad quote,是中国湖南湘潭电机在1960年代出产的直流准轨工矿用电力机车,"韶峰型 ZG150-1500型电力机车,是中国湖南湘潭电机在1960年代出产的直流准轨工矿用电力机车","fuller literal sentence, holds the name"
+RS-087-015,maker quote,是中国湖南湘潭电机在1960年代出产的直流准轨工矿用电力机车,"韶峰型 ZG150-1500型电力机车,是中国湖南湘潭电机在1960年代出产的直流准轨工矿用电力机车","fuller literal sentence, holds the name"
+RS-087-015,first_built quote,是中国湖南湘潭电机在1960年代出产的直流准轨工矿用电力机车,"韶峰型 ZG150-1500型电力机车,是中国湖南湘潭电机在1960年代出产的直流准轨工矿用电力机车","fuller literal sentence, holds the name"
+RS-087-015,track_gauge quote,是中国湖南湘潭电机在1960年代出产的直流准轨工矿用电力机车,"韶峰型 ZG150-1500型电力机车,是中国湖南湘潭电机在1960年代出产的直流准轨工矿用电力机车","fuller literal sentence, holds the name"
+RS-087-016,maker,,Zhuzhou Electric Locomotive Works (developer; other builders not stated),added from opened page
+RS-087-016,maker,,Zhuzhou Electric Locomotive Works (developer; other builders not stated),maker article
+RS-087-016,designer,,Zhuzhou works with Zhuzhou Electric Locomotive Research Institute,added from opened page
+RS-087-016,designer,,Zhuzhou works with Zhuzhou Electric Locomotive Research Institute,maker article
+RS-087-016,what_it_pulled,,"heavy freight, with several engines working together",added from opened page
+RS-087-016,what_it_pulled,,"heavy freight, with several engines working together",maker page
+RS-087-016,summary,"The SS6B is a six-axle electric locomotive developed from the SS4 and SS6, in batch production from 2000 according to the maker. It weighs 138 t, is rated at 4,800 kW continuous and has a 100 km/h top speed.","The SS6B is a Co-Co electric locomotive developed by the Zhuzhou works and research institute from the SS4 and SS6, in batch production from 2000. It weighs 138 t, is rated at 4,800 kW continuous and has a 100 km/h top speed.",maker now sourced
+RS-087-017,maker fact added,,Siemens and Zhuzhou Electric Locomotive Works | Siemens / Zhuzhou Electric Locomotive Works,supporting quote found on opened page
+RS-087-017,what_it_pulled fact added,,Coal trains; later freight trains between Baoji and Qinling | The locomotives were used to haul coal trains on the Daqin line.,supporting quote found on opened page
+RS-087-018,number_built,"271 (Wikipedia's class total, including the Shenhua and Shen 24 derivatives it lists)",271 (Wikipedia's class total),Wikipedia's batches (180+40+50+1) reach 271 without the Shenhua and Shen 24 units; the page never says they are included
+RS-087-018,number_built fact: value,"271 (Wikipedia's class total, including the Shenhua and Shen 24 derivatives it lists)",271 (Wikipedia's class total),Wikipedia's batches (180+40+50+1) reach 271 without the Shenhua and Shen 24 units; the page never says they are included
+RS-087-018,price_new fact: exact_quote,The 7.34 billion Yuan order for 180 locomotives.,The 7.34 billion Yuan order for 180 locomotives was given in 2004,quote ended early; made literal
+RS-087-018,summary,"The HXD1 is an eight-axle, two-section freight electric built by Zhuzhou with Siemens from 2006. The maker's page gives 9,600 kW at the wheel rim and a running speed of 120 km/h.","The HXD1 is an eight-axle, two-section freight electric built by Zhuzhou with Siemens from 2006, rated at 9,600 kW with a running speed of 120 km/h. The maker's page and Wikipedia disagree slightly on its length and give different weights, 200 t and 184 t.",mentions the disagreement
+RS-087-021,country fact: source_link,https://www.railwaygazette.com/traction-and-rolling-stock/288-mw-freight-locomotive-unveiled/57096.article,https://www.chinadaily.com.cn/a/202007/30/WS5f2283c2a31083481725d2f0.html,better quote for the country
+RS-087-021,country fact: source_type,trade magazine,newspaper,better quote for the country
+RS-087-021,country fact: exact_quote,mining company China Shenhua Energy Co has ordered,China develops high-power electric locomotive,better quote for the country
+RS-087-021,first_built fact: exact_quote,"On Wednesday, an electric locomotive","On Wednesday, an electric locomotive with a single-unit power of 28,800 kW and a traction force of 2,280 kN rolled off",quote lengthened to show the fact; year is from the page date line
+RS-087-021,first_built fact added,,2020 | Updated: 2020-07-30 16:24,supporting quote found on opened page
+RS-087-021,summary,"The Shen 24 is a six-section coal locomotive unveiled by CRRC Zhuzhou in July 2020. It is rated at 28,800 kW and is meant for 10,000-tonne trains on the Shenmu-Shuozhou line.","The Shen 24 is a six-section coal locomotive that came off CRRC Zhuzhou's production line in July 2020. It is rated at 28,800 kW and is meant for 10,000-tonne trains on the Shenmu-Shuozhou line.","July 2020 source says rolled off the line, not unveiled"
+RS-087-022,first_built,2006 (first locomotive left Belfort),2006 (first locomotive left for China in December 2006),page gives no departure place
+RS-087-022,first_built fact: value,2006 (first locomotive left Belfort),2006 (first locomotive left for China in December 2006),page gives no departure place
+RS-087-022,what_it_pulled,"Heavy coal and freight trains, up to 20,000 t in multiple","Heavy coal and freight trains, up to 20,000 t","""in multiple"" is not on the page"
+RS-087-022,what_it_pulled fact: value,"Heavy coal and freight trains, up to 20,000 t in multiple","Heavy coal and freight trains, up to 20,000 t","""in multiple"" is not on the page"
+RS-087-022,length,"18,975 mm between couplers, one section","18,975 mm between couplers, one section (CRRC Datong page); 2 x 19.025 m (Wikipedia)",sources disagree; both kept
+RS-087-022,length fact added,,2 x 19.025 m (Wikipedia) | 2x19.025 m (62 ft 5.0 in),supporting quote found on opened page
+RS-087-022,price_new,"374.5 million euros, stated by Alstom in 2006 for its contract for 180 double locomotives","374.5 million euros, stated by Alstom in 2006 for 180 double locomotives; 350 million euros (Wikipedia)",sources disagree; both kept
+RS-087-022,price_new fact added,,"350 million euros for 180 locomotives, order placed 2005 (Wikipedia) | An (€350 million) order for 180 locomotives was placed (2005),",supporting quote found on opened page
+RS-087-022,name fact added,,HXD2 (first described as DJ4-6000) | The HXD2 was originally described as the DJ4-6000 class.,supporting quote found on opened page
+RS-087-022,maker fact added,,Alstom and Datong Electric Locomotive | The locomotives designs are based on the Alstom Prima electric locomotives,supporting quote found on opened page
+RS-087-022,other_names,DJ4 (Alstom/Datong); Prima 2U; Hexie 2; 和谐2型,DJ4 (Alstom/Datong); Hexie 2; 和谐2型,Prima is the design it is based on; no cited page uses Prima 2U as its name
+RS-087-022,other_names,,DJ4-6000,on Wikipedia HXD2 page
+RS-087-022,summary,"The HXD2 is a two-section, eight-axle coal locomotive developed from Alstom's Prima and built by Alstom and Datong. The first one left France in December 2006 for the Datong-Qinhuangdao line.","The HXD2 is a two-section, eight-axle coal locomotive based on Alstom's Prima and built by Alstom and Datong for the Datong-Qinhuangdao line; the first left for China in December 2006. Sources differ on its power (9,600 or 10,000 kW), its length and the price of the 180-locomotive order.",Departure from France not stated; disagreements mentioned
+RS-087-023,price_new,around 1.1 billion euros for the contract for 500 locomotives (2007),"around 1.1 billion euros for the contract for 500 locomotives (Alstom, 2007); 1.2 billion euros (Wikipedia)",sources disagree; both kept
+RS-087-023,price_new fact added,,"1.2 billion euros for 500 locomotives, ordered 2006 (Wikipedia) | An order worth €1.2billion (25% Alstom, 75% Datong) for 500 units was made in 2006",supporting quote found on opened page
+RS-087-023,maker fact added,,"CRRC Datong with Alstom | An order worth €1.2billion (25% Alstom, 75% Datong) for 500 units was made in 2006",supporting quote found on opened page
+RS-087-023,other_names,Prima 6000 (Alstom); Hexie 2B; 和谐2B型,Hexie 2B; 和谐2B型,"Prima 6000 is the platform the order was based on, not a name of the class"
+RS-087-023,summary,"The HXD2B is a six-axle freight electric of 9,600 kW from Datong, designed with Alstom. The 2007 contract for 500 locomotives was valued at around 1.1 billion euros.","The HXD2B is a six-axle freight electric of 9,600 kW from Datong, designed with Alstom. Alstom valued the contract for 500 locomotives at around 1.1 billion euros in 2007, while Wikipedia gives 1.2 billion euros.",price disagreement mentioned
+RS-087-024,railroad fact: source_link,https://en.wikipedia.org/wiki/China_Railways_HXD2C,https://en.wikipedia.org/wiki/China_Railways_HXD2,string is not on the HXD2C page; it is on the HXD2 page
+RS-087-025,what_it_pulled fact: exact_quote,6-axle 7200kW passenger electric locomotive for railway trunk lines.,6-axle 7200kW passenger electric locomotive for railway trunk lines,quote continues on page; false full stop removed
+RS-087-026,number_built fact: exact_quote,"MOR later increased the order from 60 to 240, than to 640, and finally to 1040 locomotives.",1 (SSJ3) 1040 (HXD3),old quote was about orders; the built count is in the infobox
+RS-087-026,maker fact added,,"CRRC Dalian, with Toshiba; some at CRRC Datong and Beijing February 7th | It was jointly developed by CNR Dalian Locomotives and Toshiba.",supporting quote found on opened page
+RS-087-027,pulling_force fact: exact_quote,they have a starting tractive effort of 570 kN and a maximum speed of 120 km/h.,they have a starting tractive effort of 570 kN and a maximum speed of 120 km/h,sentence continues on page; false full stop removed
+RS-087-027,top_speed fact: exact_quote,they have a starting tractive effort of 570 kN and a maximum speed of 120 km/h.,they have a starting tractive effort of 570 kN and a maximum speed of 120 km/h,sentence continues on page; false full stop removed
+RS-087-027,summary,"The HXD3B is a single-body, six-axle freight electric of 9,600 kW, based on Bombardier's IORE ore locomotives. Dalian rolled out the first in December 2008 from an order for 500.","The HXD3B is a single-unit, six-axle freight electric of 9,600 kW, a variant of the IORE twin locomotive, built with Bombardier. Dalian rolled out the first in December 2008 from an order for 500.",wording kept to the source
+RS-087-028,what_it_pulled,Passenger and freight trains,"Dual service (passenger and freight), as Wikipedia describes it",page says only dual-service
+RS-087-028,what_it_pulled fact: value,Passenger and freight trains,"Dual service (passenger and freight), as Wikipedia describes it",page says only dual-service
+RS-087-028,summary,"The HXD3C is a six-axle electric of 7,200 kW from Dalian, first built in 2010 for both passenger and freight work. Wikipedia counts more than 2,000 with the HXD3CA variant.","The HXD3C is a six-axle, dual-service electric of 7,200 kW built by CNR at Dalian and Beijing from 2010. Wikipedia counts more than 2,000 with the HXD3CA variant.",wording kept to the source
+RS-087-029,what_it_pulled fact: exact_quote,quickly pull direct and express passenger trains on all electrified lines in China.,quickly pull direct and express passenger trains on all electrified lines in China,false full stop removed
+RS-087-029,pulling_force,324 kN at 80 km/h,starting: 420 kN; 324 kN at 80 km/h,starting figure is in the same infobox cell
+RS-087-029,pulling_force fact added,,starting: 420 kN | starting 420 kN,supporting quote found on opened page
+RS-087-030,country fact: exact_quote,"The FXD2BA electric locomotive is a freight locomotive independently developed by CRRC Datong Co., Ltd.",It can meet the demand for hauling freight trains on heavy-haul railway lines with an axle load of 25t and above in China.,quote now shows the country
+RS-087-032,wheel_arrangement,2(Bo-Bo) (page prints Bo-Bo; length is given for two sections),Bo-Bo (as printed),page does not say it has two sections
+RS-087-032,wheel_arrangement fact: value,2(Bo-Bo) (page prints Bo-Bo; length is given for two sections),Bo-Bo (as printed),page does not say it has two sections
+RS-087-032,length,"2 x 18,675 mm over coupler centres","18,675 mm x 2 over coupler centres (as printed)",page does not say it has two sections
+RS-087-032,length fact: value,"2 x 18,675 mm over coupler centres","18,675 mm x 2 over coupler centres (as printed)",page does not say it has two sections
+RS-087-032,summary,"This is a two-section freight electric from CRRC Datong with permanent magnet direct drive. It is rated at 9,600 kW with a design speed of 120 km/h.","This is a freight electric from CRRC Datong with permanent magnet direct drive. It is rated at 9,600 kW with a design speed of 120 km/h.",page does not say it has two sections
+RS-087-032,maker fact: exact_quote,has developed permanent magnet direct-drive freight electric locomotives with higher power,"CRRC Datong Co., Ltd. (hereinafter referred to as",quote now names the builder

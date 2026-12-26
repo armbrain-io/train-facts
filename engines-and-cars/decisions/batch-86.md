@@ -1,0 +1,125 @@
+
+## Checking (2026-12-25 23:22 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-86-check.csv. No record was removed.
+- 10 records have a usable picture. 026 to 029 were not searched for pictures yet. 014, 015 and 018 had only a general museum search.
+- Many Illinois Railway Museum figures are bare table values with no words around them.
+- 007 combines three Southern Railway coaches; each figure is labeled.
+
+## Calls and gaps by record
+
+- RS-086-001: Checker: weight not totalled: the source gives Carnegie's weight and the difference only. Jamestown is RS-016-034.
+- RS-086-001: searched, none found: side, front, three-quarter, interior, drawing
+- RS-086-001 (pictures): searched by name on Commons, nothing of this type returned
+- RS-086-002: Specifications are quoted as the value cell only from the museum's table (label left out).
+- RS-086-002: One individual car; the page names no plan number and does not give the size of any class. The dimensions are for the car as preserved, after the 1931 rebuild.
+- RS-086-002: searched, none found: side, front, three-quarter, interior, drawing
+- RS-086-002 (pictures): named in the general Illinois Railway Museum search (first 40 titles read); not in them
+- RS-086-003: Specifications are quoted as the value cell only from the museum's table (label left out).
+- RS-086-003: The museum roster also lists sister Pullman car Glen Alta (1925); its page was not opened.
+- RS-086-003: Checker: the page names no place in the United States where the car ran; the country rests on the Pullman network quote and the American museum.
+- RS-086-003: searched, none found: side, front, three-quarter, interior, drawing
+- RS-086-003 (pictures): named in the general Illinois Railway Museum search (first 40 titles read); not in them
+- RS-086-004: Specifications are quoted as the value cell only from the museum's table (label left out).
+- RS-086-004: searched, none found: side, front, interior, drawing
+- RS-086-005: Specifications are quoted as the value cell only from the museum's table (label left out).
+- RS-086-005: The museum page gives no dimensions or weight.
+- RS-086-005: searched, none found: side, front, three-quarter, interior, drawing
+- RS-086-005 (pictures): named in the general Illinois Railway Museum search (first 40 titles read); not in them
+- RS-086-006: The 1942 rebuilding date is from the nomination's account; armor is quoted there as 'sheathed in 5/8-inch steel' and glass as 3 inches thick.
+- RS-086-006: The nomination text is a machine-read scan; quotes were kept short to avoid misread characters.
+- RS-086-006: searched, none found: side, front, drawing
+- RS-086-007: The nomination says No. 1211 was most likely partitioned in 1939; the Smithsonian gives segregated seating in a 1940 refurbishment of No. 1200.
+- RS-086-007: The two weights for No. 1200 are for different dates; whether 77 tons means short tons is not stated, so it is not converted.
+- RS-086-007: Checker: the nomination calls Nos. 1211 and 1212 nearly identical, and does not say that of No. 1200, which is two numbers in one record by role (partitioned coach), not by drawing. Dimensions must not be moved from one car to the other.
+- RS-086-007: searched, none found: side, front, three-quarter, interior, drawing
+- RS-086-007 (pictures): searched by name on Commons, nothing of this type returned
+- RS-086-008: The Prairie Village page also says Emmanuel is one of two wooden-bodied chapel cars left; that can agree with three survivors in all if one is steel, which the page does not say.
+- RS-086-008: The page prints 'or Dayton, Ohio' for 'of Dayton, Ohio'; the quote stops before it.
+- RS-086-008: The publisher is called Publication Company in the quoted sentence and Publication Society elsewhere in the nomination.
+- RS-086-008: searched, none found: front, interior, drawing
+- RS-086-008 (pictures): Public-domain picture marked DO NOT USE: the tag wording and the tagger's rights were not established
+- RS-086-009: The Gold Coast page's total of 320 Army hospital cars includes 120 rebuilt older Pullman cars, which leaves the 200 new ones the Deseret News reports.
+- RS-086-009: The Deseret News gives the length as 85 ft and 30 bunks in the main ward; the museum figures are used.
+- RS-086-009: The Deseret News also reports a car at the Utah State Railroad Museum in 2003; not rechecked, so not listed.
+- RS-086-009: Checker: the pages name American Car & Foundry for the surviving cars and Lot 2792 (100 cars); none says outright that it built all 200.
+- RS-086-009: searched, none found: side, front, three-quarter, interior, drawing
+- RS-086-009 (pictures): File:US Army HospitalCar1944.jpg was opened and rejected: it shows ward car 8906, not the 89400 series in the record
+- RS-086-010: Specifications are quoted as the value cell only from the museum's table (label left out).
+- RS-086-010: The museum roster lists other Rock Island cars of 1922, 1927 and 1929; the page does not say how many were built, so number_built is blank.
+- RS-086-010: searched, none found: side, front, three-quarter, interior, drawing
+- RS-086-010 (pictures): general museum search returned No. 2524 of 1927 (CC0); not opened, and not shown to be the same type as No. 2612
+- RS-086-011: Specifications are quoted as the value cell only from the museum's table (label left out).
+- RS-086-011: The page lists the height as 11 ft 5 in; not used as a row field.
+- RS-086-011: searched, none found: side, front, interior, drawing
+- RS-086-011 (pictures): Public-domain picture marked DO NOT USE: the tag wording and the tagger's rights were not established
+- RS-086-012: Specifications are quoted as the value cell only from the museum's table (label left out).
+- RS-086-012: 1923 is the car's number, not its year. It carried mail and baggage in passenger trains; filed under passenger car like RS-016-031.
+- RS-086-012: searched, none found: side, front, interior, drawing
+- RS-086-013: Checker: facts from a magazine review of a model were removed (four builders, 1925 to 1930, more than 500 built, 60 ft body). The kind follows RS-086-012 and RS-016-031.
+- RS-086-013: searched, none found: side, front, three-quarter, interior, drawing
+- RS-086-013 (pictures): searched by name on Commons, nothing of this type returned
+- RS-086-014: Specifications are quoted as the value cell only from the museum's table (label left out).
+- RS-086-014: The museum page gives both 1906 and 1907 as the building year; both are kept.
+- RS-086-014: searched, none found: side, front, three-quarter, interior, drawing
+- RS-086-014 (pictures): covered only by one general Illinois Railway Museum search (first 40 titles read); not searched by name
+- RS-086-015: Specifications are quoted as the value cell only from the museum's table (label left out).
+- RS-086-015: searched, none found: side, front, three-quarter, interior, drawing
+- RS-086-015 (pictures): covered only by one general Illinois Railway Museum search (first 40 titles read); not searched by name
+- RS-086-016: The state register dates No. 280 to 1881 and a City of Boulder report to 1880; both kept.
+- RS-086-016: None of the opened pages gives the gauge in feet for these coaches, nor their length, weight or seats, so those are blank or worded as printed.
+- RS-086-016: Checker: the City of Boulder report says No. 280 has been on display at the museum since 2012; the state register says it moved there in 2001.
+- RS-086-016: searched, none found: side, front, interior, drawing
+- RS-086-017: Dome height is garbled in the scanned text (printed '15% feet'), so it is not used.
+- RS-086-017: The 1953 article gives no building year; Trains places the order in 1952 but no literal quote with the year was captured, so first_built is blank.
+- RS-086-017: searched, none found: side, front, interior, drawing
+- RS-086-018: Width 10 ft 7 in and height 13 ft 11 in are on the same page; there is no row field for them. They are useful for build notes.
+- RS-086-018: number_built left blank: the page describes one car.
+- RS-086-018: searched, none found: side, front, three-quarter, interior, drawing
+- RS-086-018 (pictures): covered only by one general Illinois Railway Museum search (first 40 titles read); not searched by name
+- RS-086-019: The Caltrain fleet table lists 26 + 10 + 6 + 10 + 14 trailers and 21 + 6 cab cars. That adds to 93, but no source states a total, so number_built is blank.
+- RS-086-019: Table cells are quoted exactly as single cells.
+- RS-086-019: Checker: the operator's release says the cars were 'built in San Francisco by Nippon Sharyo'; the fleet table gives only the maker, so the place is not used in the row.
+- RS-086-019: searched, none found: front, interior, drawing
+- RS-086-019 (pictures): P01 view is "side" because the picture does not show which side it is
+- RS-086-020: Nine 5-car sets make 45 cars; the source says 46 in the fleet and does not explain the extra car.
+- RS-086-020: Entry into service (June 1, 2000) is in the source, but no building year is given; first_built says so.
+- RS-086-020: California Car (RS-017-032) is a different, earlier type.
+- RS-086-020: searched, none found: side, front, interior, drawing
+- RS-086-021: searched, none found: side, front, three-quarter, interior, drawing
+- RS-086-021 (pictures): two searches; the pictures returned are not labeled Series 6 (one is labeled Talgo VIII); none opened
+- RS-086-022: Kind of ton is not stated, so no metric conversion for weight.
+- RS-086-022: The locomotive (LWT12) is not part of this record.
+- RS-086-022: First year not filled: no opened page gives a plain building-year sentence for the coaches.
+- RS-086-022: searched, none found: side, front, interior, drawing
+- RS-086-022 (pictures): No clear picture of an Aerotrain coach found; pictures of the engine alone left out
+- RS-086-022 (pictures): No usable coach picture: the one found shows the locomotive.
+- RS-086-023: Seat counts differ: the museum's three areas add to 52 for No. 8003; Union Pacific gives 44 for rebuilt No. 8008.
+- RS-086-023: The museum says 'nearly 12 feet high'; other dome cars are taller above the rail, so the height basis is unclear and is not used.
+- RS-086-023: searched, none found: side, front, three-quarter, drawing
+- RS-086-023 (pictures): Public-domain picture marked DO NOT USE: the tag wording and the tagger's rights were not established
+- RS-086-024: Seat count is for the car as it is now; the as-built count is not given.
+- RS-086-024: number_built is blank: no opened page gives it.
+- RS-086-024: searched, none found: side, front, interior, drawing
+- RS-086-024 (pictures): Public-domain picture marked DO NOT USE: the tag wording and the tagger's rights were not established
+- RS-086-025: Building year: Arizona Railway Museum says 1950 (delivered December 1950); Western Maryland Scenic Railroad says 1951. Both kept.
+- RS-086-025: searched, none found: side, front, drawing
+- RS-086-025 (pictures): Public-domain picture marked DO NOT USE: the tag wording and the tagger's rights were not established
+- RS-086-026: Number in the series is not given, so number_built is blank.
+- RS-086-026: The page also covers Slumbercoach 'Southland', already in RS-017-013.
+- RS-086-026 (pictures): not searched: time ran out
+- RS-086-027: The 10-6 layout is shared with Union Pacific's Pacific series (RS-017-014); this is the Santa Fe's own series.
+- RS-086-027 (pictures): not searched: time ran out
+- RS-086-028 (pictures): not searched: time ran out
+- RS-086-029 (pictures): not searched: time ran out
+- RS-086-030: 200 is the number ordered in 2002, not a confirmed final count.
+- RS-086-030: Width printed as 10.5 feet; no row field for it.
+- RS-086-030: Building years left blank: the release gives only the unveiling date and planned deliveries.
+- RS-086-030: searched, none found: side, front, drawing
+- RS-086-031: Cab car 791 was built in 1965, a later version.
+- RS-086-031: Checker: 30 is the number TIME said were being built in September 1950, not a confirmed total for the class.
+- RS-086-031: searched, none found: side, front, three-quarter, interior, drawing
+- RS-086-031 (pictures): search returned two 1981 Burlington Northern pictures with no car type given; not opened
+- RS-086-032: Separate from the 1995 production cars (RS-017-024) because the shells came from a different maker.
+- RS-086-032: searched, none found: side, front, three-quarter, interior, drawing
+- RS-086-032 (pictures): one search, unrelated pictures only

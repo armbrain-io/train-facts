@@ -1,0 +1,569 @@
+id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
+RS-088-001,name,DSB class MY,,,https://www.jernbanemuseet.dk/media/3467/13-glimt-af-dansk-jernbanehistorie.pdf,museum,"I 1954 modtog DSB det første af den nye type lokomotiver, MY.","In 1954 DSB received the first of the new type of locomotive, MY."
+RS-088-001,kind,diesel,,,https://www.jernbanemuseet.dk/media/3467/13-glimt-af-dansk-jernbanehistorie.pdf,museum,"Det blev kaldt dieselelektrisk, fordi en stor dieselmotor lavede strøm",It was called diesel-electric because a large diesel engine made electricity
+RS-088-001,country,Denmark,,,https://en.wikipedia.org/wiki/DSB_Class_MY,Wikipedia,a new type of motive power that could replace steam locomotives in Denmark,
+RS-088-001,railroad,Danish State Railways (DSB),,,https://www.jernbanemuseet.dk/media/3745/rullende-materiel-inkl-udskilte-foer-og-efter-2013-v-2022-04-04.pdf,museum,MY 1101* NOHAB 1954 DSB,
+RS-088-001,maker,Nydqvist & Holm AB (NOHAB),,,https://en.wikipedia.org/wiki/DSB_Class_MY,Wikipedia,Nydqvist & Holm AB,
+RS-088-001,first_built,1954,,1954,https://www.jernbanemuseet.dk/media/3467/13-glimt-af-dansk-jernbanehistorie.pdf,museum,"I 1954 modtog DSB det første af den nye type lokomotiver, MY.","In 1954 DSB received the first of the new type of locomotive, MY."
+RS-088-001,last_built,1965,,1965,https://en.wikipedia.org/wiki/DSB_Class_MY,Wikipedia,"1954–1958, 1964–1965",
+RS-088-001,number_built,59 (DSB class MY),,,https://en.wikipedia.org/wiki/DSB_Class_MY,Wikipedia,59,
+RS-088-001,wheel_arrangement,(A1A)'(A1A)',,,https://en.wikipedia.org/wiki/DSB_Class_MY,Wikipedia,(A1A)′(A1A)′,
+RS-088-001,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DSB_Class_MY,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-088-001,length,18.90 m,m,,https://en.wikipedia.org/wiki/DSB_Class_MY,Wikipedia,18.90 m (62 ft 1⁄8 in),
+RS-088-001,weight,101.60 t (locomotive),t,,https://en.wikipedia.org/wiki/DSB_Class_MY,Wikipedia,101.60 t (100.00 long tons; 111.99 short tons),
+RS-088-001,power,"1,700 hp or 1,950 hp",hp,,https://en.wikipedia.org/wiki/DSB_Class_MY,Wikipedia,"1,700 hp (1,300 kW); 1,950 hp (1,450 kW)",
+RS-088-001,pulling_force,235 kN,kN,,https://en.wikipedia.org/wiki/DSB_Class_MY,Wikipedia,"235 kN (53,000 lbf)",
+RS-088-001,top_speed,133 km/h (maximum; design or service not stated),km/h,,https://en.wikipedia.org/wiki/DSB_Class_MY,Wikipedia,133 km/h (83 mph),
+RS-088-001,capacity,"fuel: 3,400 L",L,,https://en.wikipedia.org/wiki/DSB_Class_MY,Wikipedia,"3,400 L (750 imp gal; 900 US gal)",
+RS-088-001,what_it_pulled,"all kinds of train, from long goods trains to long-distance passenger trains",,,https://www.jernbanemuseet.dk/media/3467/13-glimt-af-dansk-jernbanehistorie.pdf,museum,MY'erne kørte alle typer tog lige fra lange godstog til landsdelstog med passagervogne.,"The MYs ran all types of train, from long goods trains to inter-regional trains with passenger coaches."
+RS-088-001,retired,1985-2001 (DSB service),,,https://en.wikipedia.org/wiki/DSB_Class_MY,Wikipedia,"The Class MY locomotives were withdrawn from DSB service between 1985 and 2001,",
+RS-088-001,survivors_today,"Danish Railway Museum list of 4 April 2022 includes MY 1101, MY 1112 and MY 1135",,2022,https://www.jernbanemuseet.dk/media/3745/rullende-materiel-inkl-udskilte-foer-og-efter-2013-v-2022-04-04.pdf,museum,MY 1101* NOHAB 1954 DSB,
+RS-088-001,survivors_today,"Danish Railway Museum list of 4 April 2022 includes MY 1101, MY 1112 and MY 1135",,2022,https://www.jernbanemuseet.dk/media/3745/rullende-materiel-inkl-udskilte-foer-og-efter-2013-v-2022-04-04.pdf,museum,MY 1112 NOHAB 1956 DSB,
+RS-088-001,survivors_today,"Danish Railway Museum list of 4 April 2022 includes MY 1101, MY 1112 and MY 1135",,2022,https://www.jernbanemuseet.dk/media/3745/rullende-materiel-inkl-udskilte-foer-og-efter-2013-v-2022-04-04.pdf,museum,MY 1135* NOHAB 1957 DSB,
+RS-088-002,name,DSB class MY Nos. 1201 and 1202 (Frichs),,,https://en.wikipedia.org/wiki/DSB_Class_MY_1201_and_1202,Wikipedia,1957 (MY 1201); 1960 (MY 1202),
+RS-088-002,kind,diesel,,,https://ing.dk/artikel/1983-danskbyggede-my-lokomotiver-blev-ingen-succes,magazine,"Midt i 1950'erne fik politikerne den idé, at Danmark burde kunne bygge sine diesellokomotiver selv.",In the mid-1950s politicians had the idea that Denmark ought to be able to build its diesel locomotives itself.
+RS-088-002,country,Denmark,,,https://ing.dk/artikel/1983-danskbyggede-my-lokomotiver-blev-ingen-succes,magazine,"Midt i 1950'erne fik politikerne den idé, at Danmark burde kunne bygge sine diesellokomotiver selv.",In the mid-1950s politicians had the idea that Denmark ought to be able to build its diesel locomotives itself.
+RS-088-002,maker,Frichs,,,https://en.wikipedia.org/wiki/DSB_Class_MY_1201_and_1202,Wikipedia,Frichs,
+RS-088-002,first_built,"1957 (delivered, MY 1201)",,1957,https://en.wikipedia.org/wiki/DSB_Class_MY_1201_and_1202,Wikipedia,1957 (MY 1201); 1960 (MY 1202),
+RS-088-002,last_built,"1960 (delivered, MY 1202)",,1960,https://en.wikipedia.org/wiki/DSB_Class_MY_1201_and_1202,Wikipedia,1957 (MY 1201); 1960 (MY 1202),
+RS-088-002,number_built,2,,,https://en.wikipedia.org/wiki/DSB_Class_MY_1201_and_1202,Wikipedia,2,
+RS-088-002,wheel_arrangement,(A1A)'(A1A)',,,https://en.wikipedia.org/wiki/DSB_Class_MY_1201_and_1202,Wikipedia,(A1A)′(A1A)′,
+RS-088-002,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DSB_Class_MY_1201_and_1202,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-088-002,length,18.90 m over buffers,m,,https://en.wikipedia.org/wiki/DSB_Class_MY_1201_and_1202,Wikipedia,18.90 m (62.0 ft),
+RS-088-002,weight,106 t (locomotive),t,,https://en.wikipedia.org/wiki/DSB_Class_MY_1201_and_1202,Wikipedia,106 t (104 long tons; 117 short tons),
+RS-088-002,power,"1,750 hp",hp,,https://en.wikipedia.org/wiki/DSB_Class_MY_1201_and_1202,Wikipedia,"1,750 hp (1,300 kW)",
+RS-088-002,top_speed,133 km/h (maximum; design or service not stated),km/h,,https://en.wikipedia.org/wiki/DSB_Class_MY_1201_and_1202,Wikipedia,133 km/h (83 mph),
+RS-088-002,known_faults,spent most of their time in the workshop,,,https://ing.dk/artikel/1983-danskbyggede-my-lokomotiver-blev-ingen-succes,magazine,"Men de tilbragte det meste af tiden på værksted, inden de blev udrangeret.",But they spent most of the time in the workshop before they were withdrawn.
+RS-088-002,known_faults,unstable and error-prone,,,https://en.wikipedia.org/wiki/DSB_Class_MY_1201_and_1202,Wikipedia,The locomotives were unstable and error-prone and spent longer being serviced than in operation.,
+RS-088-002,retired,"1967 (MY 1202) and 1968 (MY 1201), or both 1969 in the same article's text",,,https://en.wikipedia.org/wiki/DSB_Class_MY_1201_and_1202,Wikipedia,1967 (MY 1202); 1968 (MY 1201),
+RS-088-002,retired,"1967 (MY 1202) and 1968 (MY 1201), or both 1969 in the same article's text",,,https://en.wikipedia.org/wiki/DSB_Class_MY_1201_and_1202,Wikipedia,They were in operation until 1969 after which they were retired in 1969 and scrapped in 1971.,
+RS-088-002,survivors_today,none: both scrapped in 1971,,1971,https://en.wikipedia.org/wiki/DSB_Class_MY_1201_and_1202,Wikipedia,They were in operation until 1969 after which they were retired in 1969 and scrapped in 1971.,
+RS-088-003,name,DSB class MX,,,https://www.jernbanemuseet.dk/media/3745/rullende-materiel-inkl-udskilte-foer-og-efter-2013-v-2022-04-04.pdf,museum,MX 1001 NOHAB 1960 DSB,
+RS-088-003,kind,diesel,,,https://en.wikipedia.org/wiki/DSB_Class_MX,Wikipedia,for some of the smaller stretches on which the MYs were too heavy to run,
+RS-088-003,country,Denmark,,,https://www.jernbanemuseet.dk/media/3745/rullende-materiel-inkl-udskilte-foer-og-efter-2013-v-2022-04-04.pdf,museum,MX 1001 NOHAB 1960 DSB,
+RS-088-003,railroad,Danish State Railways (DSB),,,https://www.jernbanemuseet.dk/media/3745/rullende-materiel-inkl-udskilte-foer-og-efter-2013-v-2022-04-04.pdf,museum,MX 1001 NOHAB 1960 DSB,
+RS-088-003,maker,NOHAB (Nydqvist & Holm),,,https://www.jernbanemuseet.dk/media/3745/rullende-materiel-inkl-udskilte-foer-og-efter-2013-v-2022-04-04.pdf,museum,MX 1001 NOHAB 1960 DSB,
+RS-088-003,first_built,1960,,1960,https://en.wikipedia.org/wiki/DSB_Class_MX,Wikipedia,between 1960 and 1962,
+RS-088-003,last_built,1962,,1962,https://en.wikipedia.org/wiki/DSB_Class_MX,Wikipedia,between 1960 and 1962,
+RS-088-003,number_built,45 (DSB class MX),,,https://en.wikipedia.org/wiki/DSB_Class_MX,Wikipedia,45,
+RS-088-003,wheel_arrangement,(A1A)(A1A),,,https://en.wikipedia.org/wiki/DSB_Class_MX,Wikipedia,(A1A)(A1A),
+RS-088-003,length,18.30 m,m,,https://en.wikipedia.org/wiki/DSB_Class_MX,Wikipedia,18.30 m (60 ft 0 in),
+RS-088-003,weight,89 t (locomotive),t,,https://en.wikipedia.org/wiki/DSB_Class_MX,Wikipedia,89 t (88 long tons; 98 short tons),
+RS-088-003,power,"1,425 hp (first 20)",hp,,https://en.wikipedia.org/wiki/DSB_Class_MX,Wikipedia,"the first 20 units (1001–1020) produced 1,425 horsepower (1,063 kW)",
+RS-088-003,power,"1,445 hp (later units)",hp,,https://en.wikipedia.org/wiki/DSB_Class_MX,Wikipedia,"produced 1,445 horsepower (1,078 kW)",
+RS-088-003,pulling_force,about 208 kN,kN,,https://en.wikipedia.org/wiki/DSB_Class_MX,Wikipedia,"ca 208 kN (47,000 lbf)",
+RS-088-003,what_it_pulled,trains on smaller lines where the MY was too heavy,,,https://en.wikipedia.org/wiki/DSB_Class_MX,Wikipedia,for some of the smaller stretches on which the MYs were too heavy to run,
+RS-088-003,survivors_today,MX 1001 in the Danish Railway Museum list of 4 April 2022,,2022,https://www.jernbanemuseet.dk/media/3745/rullende-materiel-inkl-udskilte-foer-og-efter-2013-v-2022-04-04.pdf,museum,MX 1001 NOHAB 1960 DSB,
+RS-088-004,name,DSB class MZ,,,https://en.wikipedia.org/wiki/DSB_Class_MZ,Wikipedia,DSB class MZ was a series of 61 diesel-electric locomotives operated by Danske Statsbaner.,
+RS-088-004,kind,diesel,,,https://en.wikipedia.org/wiki/DSB_Class_MZ,Wikipedia,DSB class MZ was a series of 61 diesel-electric locomotives operated by Danske Statsbaner.,
+RS-088-004,country,Denmark,,,https://en.wikipedia.org/wiki/DSB_Class_MZ,Wikipedia,DSB class MZ was a series of 61 diesel-electric locomotives operated by Danske Statsbaner.,
+RS-088-004,railroad,Danish State Railways (DSB),,,https://en.wikipedia.org/wiki/DSB_Class_MZ,Wikipedia,DSB class MZ was a series of 61 diesel-electric locomotives operated by Danske Statsbaner.,
+RS-088-004,maker,"NOHAB, under licence from General Motors EMD",,,https://en.wikipedia.org/wiki/DSB_Class_MZ,Wikipedia,They were built by NOHAB between 1967 and 1978 under licence from General Motors EMD,
+RS-088-004,first_built,1967,,1967,https://www.jernbanemuseet.dk/media/3745/rullende-materiel-inkl-udskilte-foer-og-efter-2013-v-2022-04-04.pdf,museum,MZ 1401* NOHAB 1967 DSB,
+RS-088-004,last_built,1978,,1978,https://en.wikipedia.org/wiki/DSB_Class_MZ,Wikipedia,They were built by NOHAB between 1967 and 1978 under licence from General Motors EMD,
+RS-088-004,number_built,61 (all four series for DSB),,,https://en.wikipedia.org/wiki/DSB_Class_MZ,Wikipedia,DSB class MZ was a series of 61 diesel-electric locomotives operated by Danske Statsbaner.,
+RS-088-004,wheel_arrangement,Co'Co',,,https://en.wikipedia.org/wiki/DSB_Class_MZ,Wikipedia,Co′Co′,
+RS-088-004,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DSB_Class_MZ,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-088-004,length,20.800 m (series I-II),m,,https://en.wikipedia.org/wiki/DSB_Class_MZ,Wikipedia,20.800 m (68 ft 2+7⁄8 in) (I – II),
+RS-088-004,length,21.000 m (series III-IV),m,,https://en.wikipedia.org/wiki/DSB_Class_MZ,Wikipedia,21.000 m (68 ft 10+3⁄4 in) (III – IV),
+RS-088-004,weight,"116.5 tonnes (series I-II, locomotive)",tonnes,,https://en.wikipedia.org/wiki/DSB_Class_MZ,Wikipedia,116.5 tonnes (114.7 long tons; 128.4 short tons) (I – II),
+RS-088-004,weight,121.2 tonnes (series III),tonnes,,https://en.wikipedia.org/wiki/DSB_Class_MZ,Wikipedia,121.2 tonnes (119.3 long tons; 133.6 short tons) (III),
+RS-088-004,weight,123 tonnes (series IV),tonnes,,https://en.wikipedia.org/wiki/DSB_Class_MZ,Wikipedia,123 tonnes (121 long tons; 136 short tons) (IV),
+RS-088-004,power,"2,426 kW (series I-II)",kW,,https://en.wikipedia.org/wiki/DSB_Class_MZ,Wikipedia,"2,426 kW (3,253 hp) (I – II)",
+RS-088-004,power,"2,867 kW (series III-IV)",kW,,https://en.wikipedia.org/wiki/DSB_Class_MZ,Wikipedia,"2,867 kW (3,845 hp) (III- IV)",
+RS-088-004,pulling_force,390 kN,kN,,https://en.wikipedia.org/wiki/DSB_Class_MZ,Wikipedia,"390 kN (88,000 lbf)",
+RS-088-004,top_speed,"143 km/h (series I-II; maximum, design or service not stated)",km/h,,https://en.wikipedia.org/wiki/DSB_Class_MZ,Wikipedia,143 km/h (89 mph) (I – II),
+RS-088-004,top_speed,165 km/h (series III-IV),km/h,,https://en.wikipedia.org/wiki/DSB_Class_MZ,Wikipedia,165 km/h (103 mph) (III – IV),
+RS-088-004,survivors_today,MZ 1401 in the Danish Railway Museum list of 4 April 2022,,2022,https://www.jernbanemuseet.dk/media/3745/rullende-materiel-inkl-udskilte-foer-og-efter-2013-v-2022-04-04.pdf,museum,MZ 1401* NOHAB 1967 DSB,
+RS-088-005,name,DSB class ME,,,https://www.dsb.dk/om-dsb/baeredygtighed/indsatser/dsb-udfaser-diesellokomotiver,railway company,"Da ME kom til Danmark i 1981, var det et topmoderne lokomotiv",When ME came to Denmark in 1981 it was an ultra-modern locomotive
+RS-088-005,kind,diesel,,,https://www.dsb.dk/om-dsb/baeredygtighed/indsatser/dsb-saelger-sine-26-resterende-me-lokomotiver,railway company,DSB’s sidste 26 dieseldrevne ME-lokomotiver,DSB's last 26 diesel-powered ME locomotives
+RS-088-005,country,Denmark,,,https://www.dsb.dk/om-dsb/baeredygtighed/indsatser/dsb-udfaser-diesellokomotiver,railway company,"Da ME kom til Danmark i 1981, var det et topmoderne lokomotiv",When ME came to Denmark in 1981 it was an ultra-modern locomotive
+RS-088-005,railroad,Danish State Railways (DSB),,,https://www.jernbanemuseet.dk/media/3745/rullende-materiel-inkl-udskilte-foer-og-efter-2013-v-2022-04-04.pdf,museum,ME 1501 Henschel 1981 DSB,
+RS-088-005,maker,Henschel,,,https://www.jernbanemuseet.dk/media/3745/rullende-materiel-inkl-udskilte-foer-og-efter-2013-v-2022-04-04.pdf,museum,ME 1501 Henschel 1981 DSB,
+RS-088-005,first_built,1981,,1981,https://www.jernbanemuseet.dk/media/3745/rullende-materiel-inkl-udskilte-foer-og-efter-2013-v-2022-04-04.pdf,museum,ME 1501 Henschel 1981 DSB,
+RS-088-005,last_built,1985,,1985,https://en.wikipedia.org/wiki/DSB_Class_ME,Wikipedia,1981–1985,
+RS-088-005,number_built,37 (DSB class ME),,,https://en.wikipedia.org/wiki/DSB_Class_ME,Wikipedia,37,
+RS-088-005,wheel_arrangement,Co'Co',,,https://en.wikipedia.org/wiki/DSB_Class_ME,Wikipedia,Co′Co′,
+RS-088-005,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/DSB_Class_ME,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-088-005,length,21.00 m,m,,https://en.wikipedia.org/wiki/DSB_Class_ME,Wikipedia,21.00 m (68 ft 10+3⁄4 in),
+RS-088-005,weight,115.00 t (locomotive),t,,https://en.wikipedia.org/wiki/DSB_Class_ME,Wikipedia,115.00 t (113.18 long tons; 126.77 short tons),
+RS-088-005,power,"3,300 hp at 900 rpm",hp,,https://en.wikipedia.org/wiki/DSB_Class_ME,Wikipedia,"3,300 hp (2,461 kW) @ 900 RPM",
+RS-088-005,pulling_force,360 kN,kN,,https://en.wikipedia.org/wiki/DSB_Class_ME,Wikipedia,"360 kN (81,000 lbf)",
+RS-088-005,top_speed,design: 180 km/h,km/h,,https://en.wikipedia.org/wiki/DSB_Class_ME,Wikipedia,180 km/h (110 mph) design speed,
+RS-088-005,top_speed,service: 175 km/h,km/h,,https://en.wikipedia.org/wiki/DSB_Class_ME,Wikipedia,175 km/h (109 mph) in service,
+RS-088-005,what_it_pulled,heavier regional trains on Sjælland,,,https://en.wikipedia.org/wiki/DSB_Class_ME,Wikipedia,"The locomotives were designed to haul heavier regional services in Sjælland, Denmark, in the early 1980s.",
+RS-088-005,retired,11 December 2021 (last at DSB),,2021,https://en.wikipedia.org/wiki/DSB_Class_ME,Wikipedia,The last was withdrawn on 11 December 2021.,
+RS-088-005,replaced_by,electric Vectron locomotives,,2021,https://www.dsb.dk/om-dsb/baeredygtighed/indsatser/dsb-saelger-sine-26-resterende-me-lokomotiver,railway company,ME-lokomotiverne erstattes herhjemme af de nye elektriske Vectron-lokomotiver.,The ME locomotives are being replaced here at home by the new electric Vectron locomotives.
+RS-088-005,why_replaced,DSB no longer thought the large diesel engines a sustainable choice,,2021,https://www.dsb.dk/om-dsb/baeredygtighed/indsatser/dsb-udfaser-diesellokomotiver,railway company,de store dieselmotorer ikke længere et bæredygtigt valg,the large diesel engines no longer a sustainable choice
+RS-088-005,survivors_today,ME 1501 in the Danish Railway Museum list of 4 April 2022,,2022,https://www.jernbanemuseet.dk/media/3745/rullende-materiel-inkl-udskilte-foer-og-efter-2013-v-2022-04-04.pdf,museum,ME 1501 Henschel 1981 DSB,
+RS-088-005,survivors_today,DSB's last 26 sold to the Swedish company NRF (2021 DSB article),,2021,https://www.dsb.dk/om-dsb/baeredygtighed/indsatser/dsb-saelger-sine-26-resterende-me-lokomotiver,railway company,Samtlige af dem er købt af den svenske virksomhed NRF.,All of them have been bought by the Swedish company NRF.
+RS-088-006,name,SJ class T43,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/diesel-locomotives2/t43-235,museum,"T43 is a diesel-electric locomotive, built by NOHAB between 1961 and 1963 under licence from GM.",
+RS-088-006,kind,diesel,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/diesel-locomotives2/t43-235,museum,"T43 is a diesel-electric locomotive, built by NOHAB between 1961 and 1963 under licence from GM.",
+RS-088-006,country,Sweden,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/diesel-locomotives2/t43-235,museum,"Over the years, the locomotives have been used on most lines in Sweden that do not have overhead wires,",
+RS-088-006,railroad,Swedish State Railways (SJ),,,https://digitaltmuseum.se/021028367966/diesellok,museum,SJ beställde 50 av dessa diesellok,SJ ordered 50 of these diesel locomotives
+RS-088-006,maker,"NOHAB, under licence from General Motors",,,https://www.jarnvagsmuseet.se/en/explore/our-trains/diesel-locomotives2/t43-235,museum,"T43 is a diesel-electric locomotive, built by NOHAB between 1961 and 1963 under licence from GM.",
+RS-088-006,first_built,1961,,1961,https://www.jarnvagsmuseet.se/en/explore/our-trains/diesel-locomotives2/t43-235,museum,"T43 is a diesel-electric locomotive, built by NOHAB between 1961 and 1963 under licence from GM.",
+RS-088-006,last_built,1963,,1963,https://www.jarnvagsmuseet.se/en/explore/our-trains/diesel-locomotives2/t43-235,museum,"T43 is a diesel-electric locomotive, built by NOHAB between 1961 and 1963 under licence from GM.",
+RS-088-006,number_built,50 (ordered by SJ),,,https://digitaltmuseum.se/021028367966/diesellok,museum,SJ beställde 50 av dessa diesellok,SJ ordered 50 of these diesel locomotives
+RS-088-006,wheel_arrangement,Bo'Bo',,,https://en.wikipedia.org/wiki/SJ_T43,Wikipedia,Bo′Bo′,
+RS-088-006,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SJ_T43,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-088-006,length,14.2 metres,m,,https://www.jarnvagsmuseet.se/en/explore/our-trains/diesel-locomotives2/t43-235,museum,14.2 metres,
+RS-088-006,weight,72 tonnes,tonnes,,https://www.jarnvagsmuseet.se/en/explore/our-trains/diesel-locomotives2/t43-235,museum,72 tonnes,
+RS-088-006,power,"1,425 hp (engine)",hp,,https://www.jarnvagsmuseet.se/en/explore/our-trains/diesel-locomotives2/t43-235,museum,"1,425 hp",
+RS-088-006,pulling_force,210 kN,kN,,https://en.wikipedia.org/wiki/SJ_T43,Wikipedia,"210 kN (47,000 lbf)",
+RS-088-006,top_speed,95 km/h (maximum permitted; museum),km/h,,https://www.jarnvagsmuseet.se/en/explore/our-trains/diesel-locomotives2/t43-235,museum,95 km/h,
+RS-088-006,top_speed,90 km/h (Wikipedia),km/h,,https://en.wikipedia.org/wiki/SJ_T43,Wikipedia,90 km/h (56 mph),
+RS-088-006,what_it_pulled,main-line passenger and freight trains,,,https://en.wikipedia.org/wiki/SJ_T43,Wikipedia,"Until the mid-1980s the T43 was used on main-line services, both for passenger and freight trains.",
+RS-088-006,retired,1990s (SJ),,,https://en.wikipedia.org/wiki/SJ_T43,Wikipedia,SJ took the T43 out of service in the 1990s,
+RS-088-006,replaced_by,T44,,,https://en.wikipedia.org/wiki/SJ_T43,Wikipedia,During the late 1980s the successor T44 took over more and more of the T43's duties.,
+RS-088-006,survivors_today,No. 235 is a museum engine; about half the class still used by operators in Sweden according to the museum page (read 2026-12-26),,2026,https://www.jarnvagsmuseet.se/en/explore/our-trains/diesel-locomotives2/t43-235,museum,and about half of them are still used by different operators in Sweden.,
+RS-088-007,name,SJ class T41,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/diesel-locomotives2/t41-204,museum,The diesel-electric locomotive T41 204 was built by NOHAB in 1956 under licence from GM.,
+RS-088-007,kind,diesel,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/diesel-locomotives2/t41-204,museum,The diesel-electric locomotive T41 204 was built by NOHAB in 1956 under licence from GM.,
+RS-088-007,country,Sweden,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/diesel-locomotives2/t41-204,museum,"The Swedish Railway Museum also owns locomotive T41 200, which is currently kept at the Nässjö Railway Museum.",
+RS-088-007,maker,"NOHAB, Trollhättan, under licence from General Motors",,,https://digitaltmuseum.se/021027851629/diesellok,museum,Det är tillverkat 1956 av NOHAB i Trollhättan på licens av General Motors.,It was made in 1956 by NOHAB in Trollhättan under licence from General Motors.
+RS-088-007,first_built,1956 (No. 204; the museum page's data table says 1955),,1956,https://www.jarnvagsmuseet.se/en/explore/our-trains/diesel-locomotives2/t41-204,museum,The diesel-electric locomotive T41 204 was built by NOHAB in 1956 under licence from GM.,
+RS-088-007,first_built,1956 (No. 204; the museum page's data table says 1955),,1955,https://www.jarnvagsmuseet.se/en/explore/our-trains/diesel-locomotives2/t41-204,museum,"NOHAB and GM, 1955",
+RS-088-007,number_built,5,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/diesel-locomotives2/t41-204,museum,The locomotive was built in a series of five locomotives,
+RS-088-007,wheel_arrangement,A1A-A1A,,,https://en.wikipedia.org/wiki/SJ_T41,Wikipedia,six axles using an A1A-A1A wheel arrangement,
+RS-088-007,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SJ_T41,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-088-007,length,15.4 metres,m,,https://www.jarnvagsmuseet.se/en/explore/our-trains/diesel-locomotives2/t41-204,museum,15.4 metres,
+RS-088-007,weight,84 tonnes (in service),tonnes,,https://digitaltmuseum.se/021027851629/diesellok,museum,Vikt i tjänst: 84 ton,Weight in service: 84 tonnes
+RS-088-007,power,"1,425 hp",hp,,https://www.jarnvagsmuseet.se/en/explore/our-trains/diesel-locomotives2/t41-204,museum,"1,425 hp",
+RS-088-007,power,"1,445 hp (museum catalogue entry)",hp,,https://digitaltmuseum.se/021027851629/diesellok,museum,Motorn var en tolvcylindrig GM-diesel på 1445 hästkrafter.,The engine was a twelve-cylinder GM diesel of 1445 horsepower.
+RS-088-007,top_speed,100 km/h (maximum permitted),km/h,,https://digitaltmuseum.se/021027851629/diesellok,museum,Största tillåtna hastighet: 100 km/h,Maximum permitted speed: 100 km/h
+RS-088-007,what_it_pulled,passenger trains Halmstad-Nässjö and Borås-Alvesta until 1962,,,https://www.jarnvagsmuseet.se/en/explore/our-trains/diesel-locomotives2/t41-204,museum,They were used until 1962 for passenger traffic between Halmstad and Nässjö and between Borås and Alvesta.,
+RS-088-007,what_it_pulled,freight trains around Östersund (No. 204),,,https://www.jarnvagsmuseet.se/en/explore/our-trains/diesel-locomotives2/t41-204,museum,Locomotive T41 204 then pulled freight trains around Östersund,
+RS-088-007,retired,1988 (last),,1988,https://en.wikipedia.org/wiki/SJ_T41,Wikipedia,between 1956 and 1988,
+RS-088-007,survivors_today,"Nos. 204 and 200, owned by the Swedish Railway Museum (page read 2026-12-26)",,2026,https://www.jarnvagsmuseet.se/en/explore/our-trains/diesel-locomotives2/t41-204,museum,"The Swedish Railway Museum also owns locomotive T41 200, which is currently kept at the Nässjö Railway Museum.",
+RS-088-008,name,SJ class T44,,,https://en.wikipedia.org/wiki/SJ_T44,Wikipedia,"It was the successor of T43, and used both for hauling and shunting.",
+RS-088-008,kind,diesel,,,https://en.wikipedia.org/wiki/SJ_T43,Wikipedia,During the late 1980s the successor T44 took over more and more of the T43's duties.,
+RS-088-008,country,Sweden,,,https://en.wikipedia.org/wiki/SJ_T44,Wikipedia,built by Nydqvist & Holm (NOHAB) and Kalmar Verkstad (KVAB) in 123 units between 1968 and 1987.,
+RS-088-008,maker,NOHAB and Kalmar Verkstad (KVAB),,,https://en.wikipedia.org/wiki/SJ_T44,Wikipedia,built by Nydqvist & Holm (NOHAB) and Kalmar Verkstad (KVAB) in 123 units between 1968 and 1987.,
+RS-088-008,first_built,1968,,1968,https://en.wikipedia.org/wiki/SJ_T44,Wikipedia,built by Nydqvist & Holm (NOHAB) and Kalmar Verkstad (KVAB) in 123 units between 1968 and 1987.,
+RS-088-008,last_built,1987,,1987,https://en.wikipedia.org/wiki/SJ_T44,Wikipedia,built by Nydqvist & Holm (NOHAB) and Kalmar Verkstad (KVAB) in 123 units between 1968 and 1987.,
+RS-088-008,number_built,123 (both makers),,,https://en.wikipedia.org/wiki/SJ_T44,Wikipedia,built by Nydqvist & Holm (NOHAB) and Kalmar Verkstad (KVAB) in 123 units between 1968 and 1987.,
+RS-088-008,wheel_arrangement,Bo'Bo',,,https://en.wikipedia.org/wiki/SJ_T44,Wikipedia,Bo′Bo′,
+RS-088-008,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SJ_T44,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-088-008,length,"15,400 mm",mm,,https://en.wikipedia.org/wiki/SJ_T44,Wikipedia,"15,400 mm (50 ft 6 in)",
+RS-088-008,weight,76 t (tare),t,,https://en.wikipedia.org/wiki/SJ_T44,Wikipedia,76 t (75 long tons; 84 short tons) tare weight,
+RS-088-008,power,"1,235 kW",kW,,https://en.wikipedia.org/wiki/SJ_T44,Wikipedia,"1,235 kW (1,656 hp)",
+RS-088-008,pulling_force,220 kN,kN,,https://en.wikipedia.org/wiki/SJ_T44,Wikipedia,"220 kN (49,000 lbf)",
+RS-088-008,top_speed,100 km/h (maximum; design or service not stated),km/h,,https://en.wikipedia.org/wiki/SJ_T44,Wikipedia,100 km/h (62 mph),
+RS-088-008,what_it_pulled,train haulage and shunting,,,https://en.wikipedia.org/wiki/SJ_T44,Wikipedia,"It was the successor of T43, and used both for hauling and shunting.",
+RS-088-009,name,SJ class V3,,,https://digitaltmuseum.se/0210211576925/diesellok,museum,"Dieselhydrauliskt lok för växling, SJ V3 nr 18.","Diesel-hydraulic locomotive for shunting, SJ V3 No. 18."
+RS-088-009,kind,diesel,,,https://digitaltmuseum.se/0210211576925/diesellok,museum,"Dieselhydrauliskt lok för växling, SJ V3 nr 18.","Diesel-hydraulic locomotive for shunting, SJ V3 No. 18."
+RS-088-009,country,Sweden,,,https://digitaltmuseum.se/0210211576925/diesellok,museum,Den första stora serien (50) av diesellok vid SJ. Förekom även vid TGOJ.,The first large series (50) of diesel locomotives at SJ. Also found at TGOJ.
+RS-088-009,railroad,Swedish State Railways (SJ); also TGOJ,,,https://digitaltmuseum.se/0210211576925/diesellok,museum,Den första stora serien (50) av diesellok vid SJ. Förekom även vid TGOJ.,The first large series (50) of diesel locomotives at SJ. Also found at TGOJ.
+RS-088-009,maker,Maschinenfabrik Esslingen (No. 18),,,https://digitaltmuseum.se/0210211576925/diesellok,museum,Machinenfabrik Esslingen,
+RS-088-009,first_built,1952 (No. 18; start of the class not stated),,1952,https://digitaltmuseum.se/0210211576925/diesellok,museum,Produktion: 1952,Production: 1952
+RS-088-009,number_built,50 (SJ series),,,https://digitaltmuseum.se/0210211576925/diesellok,museum,Den första stora serien (50) av diesellok vid SJ. Förekom även vid TGOJ.,The first large series (50) of diesel locomotives at SJ. Also found at TGOJ.
+RS-088-009,wheel_arrangement,0C0 (six-coupled),,,https://digitaltmuseum.se/0210211576925/diesellok,museum,Axelföljd 0C0,Axle arrangement 0C0
+RS-088-009,length,9700.0 mm,mm,,https://digitaltmuseum.se/0210211576925/diesellok,museum,9700.0 mm,
+RS-088-009,weight,50 tonnes (in service),ton,,https://digitaltmuseum.se/0210211576925/diesellok,museum,Tjänstevikt 50 ton,Service weight 50 tonnes
+RS-088-009,power,450 hp (engine),hästkrafter,,https://digitaltmuseum.se/0210211576925/diesellok,museum,Motoreffekt: 450 hästkrafter,Engine power: 450 horsepower
+RS-088-009,top_speed,50 km/h (maximum),km/tim,,https://digitaltmuseum.se/0210211576925/diesellok,museum,Största hastighet 50 km/tim,Maximum speed 50 km/h
+RS-088-009,what_it_pulled,yard shunting,,,https://digitaltmuseum.se/0210211576925/diesellok,museum,Ett typiskt växellok på många bangårdar som kom att ersätta de mindre ångloken.,A typical shunting locomotive at many yards that came to replace the smaller steam locomotives.
+RS-088-009,retired,"1977 (No. 18, then placed in SJ reserve)",,1977,https://digitaltmuseum.se/0210211576925/diesellok,museum,Avställdes som växellok 1977 och ställdes i beredskap av SJ.,Taken out of use as a shunter in 1977 and placed in reserve by SJ.
+RS-088-009,survivors_today,No. 18 in the Swedish Railway Museum collection (page read 2026-12-26),,2026,https://digitaltmuseum.se/0210211576925/diesellok,museum,"Dieselhydrauliskt lok för växling, SJ V3 nr 18.","Diesel-hydraulic locomotive for shunting, SJ V3 No. 18."
+RS-088-010,name,NSB type Di 3,,,https://digitaltmuseum.no/011023074138/diesellokomotiv,museum,NSB diesellokomotiv type Di 3 nr. 602,NSB diesel locomotive type Di 3 No. 602
+RS-088-010,kind,diesel,,,https://digitaltmuseum.no/011023074138/diesellokomotiv,museum,NSB diesellokomotiv type Di 3 nr. 602,NSB diesel locomotive type Di 3 No. 602
+RS-088-010,country,Norway,,,https://digitaltmuseum.no/011023074206/diesellokomotiv,museum,"Bygget av Nydqvist & Holm AB, NOHAB, i 1958 med fabrikknr. 2399 som ett av 35 slike lokomotiver levert til NSB.","Built by Nydqvist & Holm AB, NOHAB, in 1958 with works No. 2399 as one of 35 such locomotives delivered to NSB."
+RS-088-010,railroad,Norwegian State Railways (NSB),,,https://digitaltmuseum.no/011023074206/diesellokomotiv,museum,"Bygget av Nydqvist & Holm AB, NOHAB, i 1958 med fabrikknr. 2399 som ett av 35 slike lokomotiver levert til NSB.","Built by Nydqvist & Holm AB, NOHAB, in 1958 with works No. 2399 as one of 35 such locomotives delivered to NSB."
+RS-088-010,maker,Nydqvist & Holm AB (NOHAB),,,https://digitaltmuseum.no/011023074138/diesellokomotiv,museum,"Nydqvist & Holm AB, NOHAB",
+RS-088-010,first_built,"1954 (No. 602, the demonstrator)",,1954,https://digitaltmuseum.no/011023074138/diesellokomotiv,museum,Produksjon: 1954,Production: 1954
+RS-088-010,number_built,35 (delivered to NSB),,,https://digitaltmuseum.no/011023074206/diesellokomotiv,museum,"Bygget av Nydqvist & Holm AB, NOHAB, i 1958 med fabrikknr. 2399 som ett av 35 slike lokomotiver levert til NSB.","Built by Nydqvist & Holm AB, NOHAB, in 1958 with works No. 2399 as one of 35 such locomotives delivered to NSB."
+RS-088-010,number_built,32 of the main type plus 3 Di 3b,,,https://digitaltmuseum.no/011023074138/diesellokomotiv,museum,32 (samt 3 Di 3b),32 (plus 3 Di 3b)
+RS-088-010,wheel_arrangement,Co'Co' (a-series),,,https://en.wikipedia.org/wiki/NSB_Di_3,Wikipedia,Co′Co′ (a-series),
+RS-088-010,wheel_arrangement,(A1A)(A1A) (b-series),,,https://en.wikipedia.org/wiki/NSB_Di_3,Wikipedia,(A1A)(A1A) (b-series),
+RS-088-010,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/NSB_Di_3,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-088-010,length,18 900 mm over buffers (No. 602),mm,,https://digitaltmuseum.no/011023074138/diesellokomotiv,museum,Lengde over buffere: 18 900 mm,"Length over buffers: 18,900 mm"
+RS-088-010,length,18 600 mm over buffers (No. 616),mm,,https://digitaltmuseum.no/011023074206/diesellokomotiv,museum,Lengde over buffere: 18 600 mm,"Length over buffers: 18,600 mm"
+RS-088-010,weight,"102,0 tonnes (service weight)",tonn,,https://digitaltmuseum.no/011023074138/diesellokomotiv,museum,"Tjenstevekt: 102,0 tonn",Service weight: 102.0 tonnes
+RS-088-010,power,1305 kW / 1775 hk at 835 rpm,kW,,https://digitaltmuseum.no/011023074138/diesellokomotiv,museum,Ytelse: 1305 kW / 1775 hk v/ 835 r/min,Output: 1305 kW / 1775 hp at 835 rpm
+RS-088-010,pulling_force,265 kN (a-series),kN,,https://en.wikipedia.org/wiki/NSB_Di_3,Wikipedia,"265 kN (60,000 lbf) (a-series)",
+RS-088-010,pulling_force,176.5 kN (b-series),kN,,https://en.wikipedia.org/wiki/NSB_Di_3,Wikipedia,"176.5 kN (39,700 lbf) (b-series)",
+RS-088-010,top_speed,105 km/h (Nos. 602 and 616; maximum),km/h,,https://digitaltmuseum.no/011023074138/diesellokomotiv,museum,Største hastighet: 105 km/h,Maximum speed: 105 km/h
+RS-088-010,top_speed,143 km/h (b-series; the same article's table says 146 km/h),km/h,,https://en.wikipedia.org/wiki/NSB_Di_3,Wikipedia,143 kilometres per hour (89 miles per hour) for the b-series.,
+RS-088-010,what_it_pulled,trains on the three non-electrified long-distance lines,,,https://en.wikipedia.org/wiki/NSB_Di_3,Wikipedia,The initial use for the Di 3 was to operate the three non-electrified long-distance lines of NSB.,
+RS-088-010,replaced_by,Di 6 and Di 8 (ordered from 1992); Class 93,,,https://en.wikipedia.org/wiki/NSB_Di_3,Wikipedia,"In 1992, the decision was made to order 12 Di 6 and 20 Di 8 to replace the Di 3.",
+RS-088-010,replaced_by,Di 6 and Di 8 (ordered from 1992); Class 93,,,https://en.wikipedia.org/wiki/NSB_Di_3,Wikipedia,"With the delivery of Class 93, NSB started to retire or sell the Di 3.",
+RS-088-010,survivors_today,"Norwegian Railway Museum keeps Nos. 602, 615, 616 and 642 (Wikipedia, 2026-12-21)",,2026,https://en.wikipedia.org/wiki/NSB_Di_3,Wikipedia,"The Norwegian Railway Museum in Hamar has preserved four units (602, 615, 616 and 642).",
+RS-088-011,name,NSB type Di 2,,,https://digitaltmuseum.no/011023090201/diesellokomotiv,museum,Diesellokomotiv type Di 2 nr. 842 : skiftelokomotiv,Diesel locomotive type Di 2 No. 842: shunting locomotive
+RS-088-011,kind,diesel,,,https://digitaltmuseum.no/011023090201/diesellokomotiv,museum,Diesellokomotiv type Di 2 nr. 842 : skiftelokomotiv,Diesel locomotive type Di 2 No. 842: shunting locomotive
+RS-088-011,country,Norway,,,https://digitaltmuseum.no/011023090201/diesellokomotiv,museum,NSB Di 2.842,
+RS-088-011,railroad,Norwegian State Railways (NSB),,,https://digitaltmuseum.no/011023090201/diesellokomotiv,museum,NSB Di 2.842,
+RS-088-011,maker,Thune mek. verksted (series production),,,https://digitaltmuseum.no/011023090201/diesellokomotiv,museum,Serieproduksjonen kom i gang i 1961 med Thune som leverandør.,Series production started in 1961 with Thune as supplier.
+RS-088-011,maker,"Maschinenbau Kiel (MaK, early engines)",,,https://en.wikipedia.org/wiki/NSB_Di_2,Wikipedia,Maschinenbau Kiel,
+RS-088-011,first_built,1954 (series production from 1961),,1954,https://en.wikipedia.org/wiki/NSB_Di_2,Wikipedia,1954–1973,
+RS-088-011,first_built,1954 (series production from 1961),,1961,https://digitaltmuseum.no/011023090201/diesellokomotiv,museum,Serieproduksjonen kom i gang i 1961 med Thune som leverandør.,Series production started in 1961 with Thune as supplier.
+RS-088-011,last_built,1973,,1973,https://en.wikipedia.org/wiki/NSB_Di_2,Wikipedia,1954–1973,
+RS-088-011,number_built,"54 in all, 46 of them the later series type",,,https://digitaltmuseum.no/011023090201/diesellokomotiv,museum,46 (54 i alt),46 (54 in all)
+RS-088-011,wheel_arrangement,C,,,https://en.wikipedia.org/wiki/NSB_Di_2,Wikipedia,had a C wheel arrangement,
+RS-088-011,length,10 000 mm over buffers,mm,,https://digitaltmuseum.no/011023090201/diesellokomotiv,museum,Lengde over buffere: 10 000 mm,"Length over buffers: 10,000 mm"
+RS-088-011,weight,"47,4 tonnes (service weight, No. 842)",tonn,,https://digitaltmuseum.no/011023090201/diesellokomotiv,museum,"Tjenstevekt: 47,4 tonn",Service weight: 47.4 tonnes
+RS-088-011,weight,45 t (MaK-built engines),t,,https://en.wikipedia.org/wiki/NSB_Di_2,Wikipedia,45 t (44 long tons; 50 short tons) (MaK),
+RS-088-011,power,441 kW / 600 hk at 750 rpm (No. 842),kW,,https://digitaltmuseum.no/011023090201/diesellokomotiv,museum,Ytelse: 441 kW / 600 hk v/750 r/min,Output: 441 kW / 600 hp at 750 rpm
+RS-088-011,power,423 kW (MaK engines),kW,,https://en.wikipedia.org/wiki/NSB_Di_2,Wikipedia,423 kW (567 hp) (MaK),
+RS-088-011,top_speed,"50 km/h shunting, 80 km/h main line (maximum permitted)",km/t,,https://digitaltmuseum.no/011023090201/diesellokomotiv,museum,Største hastighet: 50 /80 km/t,Maximum speed: 50 / 80 km/h
+RS-088-011,top_speed,"50 km/h shunting, 80 km/h main line (maximum permitted)",km/h,,https://en.wikipedia.org/wiki/NSB_Di_2,Wikipedia,a maximum permitted speed of 80 km/h (50 mph) on main line service,
+RS-088-011,what_it_pulled,heavy shunting and short freight trains,,,https://en.wikipedia.org/wiki/NSB_Di_2,Wikipedia,The main task of the Di 2 was heavy shunting and short-haul freight trains.,
+RS-088-011,retired,2000s (last of the standard engines),,,https://en.wikipedia.org/wiki/NSB_Di_2,Wikipedia,the last of the other units were retired in the 2000s,
+RS-088-011,survivors_today,"four preserved at heritage railways (Wikipedia, 2026-12-21)",,2026,https://en.wikipedia.org/wiki/NSB_Di_2,Wikipedia,Four locomotives have been preserved at heritage railways.,
+RS-088-012,name,VR class Dv12,,,https://en.wikipedia.org/wiki/VR_Class_Dv12,Wikipedia,The Dv12 is a general purpose locomotive which was designed for both passenger and cargo train use.,
+RS-088-012,kind,diesel,,,https://rautatiemuseo.fi/rtm-story/dieselinkatkuisia-tuokiokuvia/,museum,"Dv12 erityisen suurilukuisena sarjana 1960-luvun alkupuolelta aina 1980-luvulle,","Dv12 as an especially numerous series from the early 1960s to the 1980s,"
+RS-088-012,country,Finland,,,https://en.wikipedia.org/wiki/VR_Class_Dv12,Wikipedia,"Valmet Oy Tampere / Rauma-Repola Oy Lokomo, Finland",
+RS-088-012,railroad,VR (Finnish State Railways),,,https://en.wikipedia.org/wiki/VR_Class_Dv12,Wikipedia,"In 2009, VR abandoned some of the older units of 2700 series Dv12s.",
+RS-088-012,maker,"Valmet, Tampere, and Rauma-Repola (Lokomo)",,,https://en.wikipedia.org/wiki/VR_Class_Dv12,Wikipedia,"Valmet Oy Tampere / Rauma-Repola Oy Lokomo, Finland",
+RS-088-012,first_built,1963,,1963,https://www.vrgroup.fi/en/vrgroup/in-society/vr-to-sell/locomotives,railway company,1963–1984,
+RS-088-012,last_built,1984,,1984,https://www.vrgroup.fi/en/vrgroup/in-society/vr-to-sell/locomotives,railway company,1963–1984,
+RS-088-012,number_built,192,,,https://en.wikipedia.org/wiki/VR_Class_Dv12,Wikipedia,192,
+RS-088-012,wheel_arrangement,B-B (the table also prints Bo'Bo'),,,https://en.wikipedia.org/wiki/VR_Class_Dv12,Wikipedia,B-B,
+RS-088-012,track_gauge,"1,524 mm",mm,,https://en.wikipedia.org/wiki/VR_Class_Dv12,Wikipedia,"1,524 mm (5 ft)",
+RS-088-012,length,14 metres,m,,https://www.vrgroup.fi/en/vrgroup/in-society/vr-to-sell/locomotives,railway company,14 metres,
+RS-088-012,weight,66 t (axle load 16.5 t),t,,https://www.vrgroup.fi/en/vrgroup/in-society/vr-to-sell/locomotives,railway company,66 t / 16.5 t,
+RS-088-012,weight,62.2 t (Wikipedia),t,,https://en.wikipedia.org/wiki/VR_Class_Dv12,Wikipedia,62.2 t (61.2 long tons; 68.6 short tons),
+RS-088-012,power,"1,000 kW (maximum output)",kW,,https://www.vrgroup.fi/en/vrgroup/in-society/vr-to-sell/locomotives,railway company,"1,000 kW",
+RS-088-012,pulling_force,200 kN,kN,,https://en.wikipedia.org/wiki/VR_Class_Dv12,Wikipedia,"200 kN (45,000 lbf)",
+RS-088-012,top_speed,"85 km/h (T) or 125 km/h (M), maximum",km/h,,https://www.vrgroup.fi/en/vrgroup/in-society/vr-to-sell/locomotives,railway company,"85 km/h (T), 125 km/h (M)",
+RS-088-012,what_it_pulled,"passenger and freight trains, later also shunting",,,https://en.wikipedia.org/wiki/VR_Class_Dv12,Wikipedia,The Dv12 is a general purpose locomotive which was designed for both passenger and cargo train use.,
+RS-088-012,what_it_pulled,"passenger and freight trains, later also shunting",,,https://en.wikipedia.org/wiki/VR_Class_Dv12,Wikipedia,"It has also been put in service as a shunter, replacing older classes Dv15 and Dv16 as they were retired.",
+RS-088-013,name,VR class Dr13 (Hr13),,,https://rautatiemuseo.fi/rtm-exhibition/rautatiekalusto-nayttelyssa/,museum,"Dieselsähköinen linjaveturi Dr13 nro 2349, Alsthom","Diesel-electric main-line locomotive Dr13 No. 2349, Alsthom"
+RS-088-013,kind,diesel,,,https://rautatiemuseo.fi/rtm-exhibition/rautatiekalusto-nayttelyssa/,museum,"Dieselsähköinen linjaveturi Dr13 nro 2349, Alsthom","Diesel-electric main-line locomotive Dr13 No. 2349, Alsthom"
+RS-088-013,country,Finland,,,https://en.wikipedia.org/wiki/VR_Class_Dr13,Wikipedia,The last use of the class was pulling trains on the unelectrified line between Tampere and Turku.,
+RS-088-013,railroad,VR (Finnish State Railways),,,https://en.wikipedia.org/wiki/VR_Class_Dr13,Wikipedia,was purchased to complement the VR Class Dr12 locomotives.,
+RS-088-013,maker,"Alsthom, Lokomo and Valmet",,,https://en.wikipedia.org/wiki/VR_Class_Dr13,Wikipedia,"Alstom, Lokomo, Valmet",
+RS-088-013,first_built,1962,,1962,https://en.wikipedia.org/wiki/VR_Class_Dr13,Wikipedia,1962–1965,
+RS-088-013,last_built,1965,,1965,https://en.wikipedia.org/wiki/VR_Class_Dr13,Wikipedia,1962–1965,
+RS-088-013,number_built,54,,,https://en.wikipedia.org/wiki/VR_Class_Dr13,Wikipedia,54,
+RS-088-013,wheel_arrangement,C'C',,,https://en.wikipedia.org/wiki/VR_Class_Dr13,Wikipedia,C'C',
+RS-088-013,track_gauge,"1,524 mm",mm,,https://en.wikipedia.org/wiki/VR_Class_Dr13,Wikipedia,"1,524 mm (5 ft)",
+RS-088-013,length,18.576 m,m,,https://en.wikipedia.org/wiki/VR_Class_Dr13,Wikipedia,18.576 m (60 ft 11 in),
+RS-088-013,weight,99 tonnes (locomotive),tonnes,,https://en.wikipedia.org/wiki/VR_Class_Dr13,Wikipedia,99 tonnes (97 long tons; 109 short tons),
+RS-088-013,power,"2,060 kW",kW,,https://en.wikipedia.org/wiki/VR_Class_Dr13,Wikipedia,"2,060 kW (2,760 hp)",
+RS-088-013,top_speed,140 km/h (maximum; design or service not stated),km/h,,https://en.wikipedia.org/wiki/VR_Class_Dr13,Wikipedia,140 km/h (87 mph),
+RS-088-013,what_it_pulled,main-line trains; at the end on Tampere-Turku,,,https://en.wikipedia.org/wiki/VR_Class_Dr13,Wikipedia,The last use of the class was pulling trains on the unelectrified line between Tampere and Turku.,
+RS-088-013,known_faults,"early trouble with battery, radiator and power train",,,https://en.wikipedia.org/wiki/VR_Class_Dr13,Wikipedia,"The class initially had a lot of teething problems affecting the battery, radiator and power train.",
+RS-088-013,retired,June 2000 (last),,2000,https://en.wikipedia.org/wiki/VR_Class_Dr13,Wikipedia,the last units were withdrawn by June 2000.,
+RS-088-013,retired,2000,,2000,https://rautatiemuseo.fi/rtm-story/dieselinkatkuisia-tuokiokuvia/,museum,kymiläiset vuosikymmentä myöhemmin vuonna 2000.,the Kymi ones a decade later in 2000.
+RS-088-013,survivors_today,"No. 2349 (Finnish Railway Museum, page read 2026-12-26) and No. 2343 (Wikipedia, 2026-12-21)",,2026,https://rautatiemuseo.fi/rtm-exhibition/rautatiekalusto-nayttelyssa/,museum,"Dieselsähköinen linjaveturi Dr13 nro 2349, Alsthom","Diesel-electric main-line locomotive Dr13 No. 2349, Alsthom"
+RS-088-013,survivors_today,"No. 2349 (Finnish Railway Museum, page read 2026-12-26) and No. 2343 (Wikipedia, 2026-12-21)",,2026,https://en.wikipedia.org/wiki/VR_Class_Dr13,Wikipedia,Two locomotives of the class were preserved: No. 2349 for the Finnish Railway Museum,
+RS-088-014,name,VR class Dr16,,,https://en.wikipedia.org/wiki/VR_Class_Dr16,Wikipedia,VR plans to retire its Dr16 locomotives by the end of 2025.,
+RS-088-014,kind,diesel,,,https://www.vrgroup.fi/en/vrgroup/in-society/vr-to-sell/locomotives,railway company,Dr16,
+RS-088-014,country,Finland,,,https://en.wikipedia.org/wiki/VR_Class_Dr16,Wikipedia,They are presently mainly used on heavy freight services in northern Finland,
+RS-088-014,railroad,VR (Finnish State Railways),,,https://en.wikipedia.org/wiki/VR_Class_Dr16,Wikipedia,VR plans to retire its Dr16 locomotives by the end of 2025.,
+RS-088-014,maker,"Valmet, Tampere (2801-2809)",,,https://en.wikipedia.org/wiki/VR_Class_Dr16,Wikipedia,"Valmet Oy, Tampere (numbers 2801–2809)",
+RS-088-014,maker,Transtech (2810-2823),,,https://en.wikipedia.org/wiki/VR_Class_Dr16,Wikipedia,"Transtech Oy, Otanmäki and Taivalkoski (numbers 2810–2823)",
+RS-088-014,first_built,1985 (Wikipedia); VR's sale page says 1986,,,https://en.wikipedia.org/wiki/VR_Class_Dr16,Wikipedia,1985–1992,
+RS-088-014,first_built,1985 (Wikipedia); VR's sale page says 1986,,,https://www.vrgroup.fi/en/vrgroup/in-society/vr-to-sell/locomotives,railway company,1986–1992,
+RS-088-014,last_built,1992,,1992,https://www.vrgroup.fi/en/vrgroup/in-society/vr-to-sell/locomotives,railway company,1986–1992,
+RS-088-014,number_built,23,,,https://en.wikipedia.org/wiki/VR_Class_Dr16,Wikipedia,23,
+RS-088-014,wheel_arrangement,Bo'Bo',,,https://en.wikipedia.org/wiki/VR_Class_Dr16,Wikipedia,Bo′Bo′,
+RS-088-014,track_gauge,"1,524 mm",mm,,https://en.wikipedia.org/wiki/VR_Class_Dr16,Wikipedia,"1,524 mm (5 ft)",
+RS-088-014,length,17.60 m,m,,https://en.wikipedia.org/wiki/VR_Class_Dr16,Wikipedia,17.60 m (57 ft 9 in),
+RS-088-014,weight,82 t (axle load 20.5 t),t,,https://www.vrgroup.fi/en/vrgroup/in-society/vr-to-sell/locomotives,railway company,82 t / 20.5 t,
+RS-088-014,power,"1,500 kW (maximum output, VR sale page)",kW,,https://www.vrgroup.fi/en/vrgroup/in-society/vr-to-sell/locomotives,railway company,"1,500 kW",
+RS-088-014,power,"1,677 kW, or 1,500 kW for 2803 and 2804 (Wikipedia)",kW,,https://en.wikipedia.org/wiki/VR_Class_Dr16,Wikipedia,"1,677 kW (2,249 hp) (1,500 kW (2,000 hp) 2803/2804)",
+RS-088-014,pulling_force,270 kN,kN,,https://en.wikipedia.org/wiki/VR_Class_Dr16,Wikipedia,"270 kN (61,000 lbf)",
+RS-088-014,top_speed,140 km/h (maximum),km/h,,https://www.vrgroup.fi/en/vrgroup/in-society/vr-to-sell/locomotives,railway company,140 km/h,
+RS-088-014,what_it_pulled,heavy freight in northern Finland,,,https://en.wikipedia.org/wiki/VR_Class_Dr16,Wikipedia,They are presently mainly used on heavy freight services in northern Finland,
+RS-088-014,retired,planned by the end of 2025 (Wikipedia copy of 2026-12-21; completion not confirmed),,,https://en.wikipedia.org/wiki/VR_Class_Dr16,Wikipedia,VR plans to retire its Dr16 locomotives by the end of 2025.,
+RS-088-015,name,VR class Dr19,,,https://www.vrgroup.fi/en/vrgroup/news/vrs-new-diesel-locomotives-introduced-in-freight-traffic-030520231439/,railway company,The first Dr19 locomotive arrived in Finland from Stadler Rail Valencia for testing in February 2022.,
+RS-088-015,kind,diesel,,,https://www.vrgroup.fi/en/vrgroup/news/vrs-new-diesel-locomotives-introduced-in-freight-traffic-030520231439/,railway company,"VR's first brand new diesel locomotives will start operating in commercial traffic on Wednesday, May 3rd",
+RS-088-015,country,Finland,,,https://www.stadlerrail.com/api/docs/x/29247b4ff5/ldvr0621_en.pdf,maker,"VR Group Ltd, Finland",
+RS-088-015,railroad,VR Group,,,https://www.stadlerrail.com/api/docs/x/29247b4ff5/ldvr0621_en.pdf,maker,"VR Group Ltd, Finland",
+RS-088-015,maker,Stadler Rail Valencia,,,https://www.vrgroup.fi/en/vrgroup/news/vrs-new-diesel-locomotives-introduced-in-freight-traffic-030520231439/,railway company,The first Dr19 locomotive arrived in Finland from Stadler Rail Valencia for testing in February 2022.,
+RS-088-015,first_built,2022 (first arrived in Finland; build year not stated),,2022,https://www.vrgroup.fi/en/vrgroup/news/vrs-new-diesel-locomotives-introduced-in-freight-traffic-030520231439/,railway company,The first Dr19 locomotive arrived in Finland from Stadler Rail Valencia for testing in February 2022.,
+RS-088-015,number_built,60 (ordered; delivery due by the end of 2026),,2023,https://www.vrgroup.fi/en/vrgroup/news/vrs-new-diesel-locomotives-introduced-in-freight-traffic-030520231439/,railway company,the complete fleet of 60 locomotives will be delivered by the end of 2026.,
+RS-088-015,price_new,about 200 million euros for 60 locomotives,EUR,,https://www.verkkouutiset.fi/a/vr-ostaa-60-dieselveturia/,magazine,Hankinnan arvo on noin 200 miljoonaa euroa.,The value of the purchase is about 200 million euros.
+RS-088-015,wheel_arrangement,Bo'Bo',,,https://www.stadlerrail.com/api/docs/x/29247b4ff5/ldvr0621_en.pdf,maker,Bo’Bo‘,
+RS-088-015,track_gauge,1524 mm,mm,,https://www.stadlerrail.com/api/docs/x/29247b4ff5/ldvr0621_en.pdf,maker,1524 mm,
+RS-088-015,length,18m,m,,https://www.stadlerrail.com/api/docs/x/29247b4ff5/ldvr0621_en.pdf,maker,18m long,
+RS-088-015,weight,88 tons,tons,,https://www.stadlerrail.com/api/docs/x/29247b4ff5/ldvr0621_en.pdf,maker,88 tons,
+RS-088-015,power,2 x 950 kW,kW,,https://www.stadlerrail.com/api/docs/x/29247b4ff5/ldvr0621_en.pdf,maker,2 x 950 kW,
+RS-088-015,pulling_force,346 kN (starting),kN,,https://www.stadlerrail.com/api/docs/x/29247b4ff5/ldvr0621_en.pdf,maker,346 kN,
+RS-088-015,pulling_force,277 kN (continuous),kN,,https://www.stadlerrail.com/api/docs/x/29247b4ff5/ldvr0621_en.pdf,maker,277 kN,
+RS-088-015,top_speed,120 km/h (maximum),km/h,,https://www.stadlerrail.com/api/docs/x/29247b4ff5/ldvr0621_en.pdf,maker,120 km/h,
+RS-088-015,capacity,fuel tank: 3000 l,l,,https://www.stadlerrail.com/api/docs/x/29247b4ff5/ldvr0621_en.pdf,maker,3000 l,
+RS-088-015,what_it_pulled,shunting and heavy freight,,,https://www.stadlerrail.com/api/docs/x/29247b4ff5/ldvr0621_en.pdf,maker,Multipurpose locomotive for shunting and transport services,
+RS-088-015,what_it_pulled,shunting and heavy freight,,2023,https://www.vrgroup.fi/en/vrgroup/news/vrs-new-diesel-locomotives-introduced-in-freight-traffic-030520231439/,railway company,The new locomotives are especially suitable for heavy freight traffic.,
+RS-088-015,survivors_today,in service from 3 May 2023 (VR news item); 60 due by the end of 2026,,2023,https://www.vrgroup.fi/en/vrgroup/news/vrs-new-diesel-locomotives-introduced-in-freight-traffic-030520231439/,railway company,"VR's first brand new diesel locomotives will start operating in commercial traffic on Wednesday, May 3rd",
+RS-088-016,name,Siemens ER 20 CF (Lithuanian Railways),,,https://railwaygazette.com/news/lithuanian-eurorunner-diesel-loco-unveiled/32350.article,magazine,THE FIRST of 34 type ER 20 CF diesel-electric freight locomotives built by Siemens,
+RS-088-016,kind,diesel,,,https://railwaygazette.com/news/lithuanian-eurorunner-diesel-loco-unveiled/32350.article,magazine,THE FIRST of 34 type ER 20 CF diesel-electric freight locomotives built by Siemens,
+RS-088-016,country,Lithuania,,,https://www.infrasite.nl/?p=8650,magazine,Lithuanian Railways placed a €123 million order for 34 diesel-electric locomotives of this type in 2005.,
+RS-088-016,railroad,Lithuanian Railways (LG),,,https://railwaygazette.com/news/lithuanian-eurorunner-diesel-loco-unveiled/32350.article,magazine,was formally handed over to Lithuanian Railways on October 5.,
+RS-088-016,maker,Siemens,,,https://railwaygazette.com/news/lithuanian-eurorunner-diesel-loco-unveiled/32350.article,magazine,THE FIRST of 34 type ER 20 CF diesel-electric freight locomotives built by Siemens,
+RS-088-016,first_built,2007 (first handed over),,2007,https://railwaygazette.com/news/lithuanian-eurorunner-diesel-loco-unveiled/32350.article,magazine,was formally handed over to Lithuanian Railways on October 5.,
+RS-088-016,number_built,44 ordered by Lithuanian Railways (34 plus an option for 10),,,https://www.railwaygazette.com/news/lg-takes-up-option-on-10-eurorunners/33436.article,magazine,has exercised an option for a further 10 Siemens ER20CF freight locomotives,
+RS-088-016,number_built,44 ordered by Lithuanian Railways (34 plus an option for 10),,,https://www.infrasite.nl/?p=8650,magazine,Lithuanian Railways placed a €123 million order for 34 diesel-electric locomotives of this type in 2005.,
+RS-088-016,price_new,€123 million for 34 (2005),EUR,2005,https://www.infrasite.nl/?p=8650,magazine,Lithuanian Railways placed a €123 million order for 34 diesel-electric locomotives of this type in 2005.,
+RS-088-016,price_new,"more than €35m for the further 10, including maintenance",EUR,,https://www.railwaygazette.com/news/lg-takes-up-option-on-10-eurorunners/33436.article,magazine,which will be delivered between May and September 2010 in a deal worth more than €35m including maintenance.,
+RS-088-016,wheel_arrangement,six axles (exact arrangement not stated),,,https://railwaygazette.com/news/lithuanian-eurorunner-diesel-loco-unveiled/32350.article,magazine,At 138 tonnes the six-axle locomotive is one of the heaviest in Europe.,
+RS-088-016,track_gauge,1 520 mm,mm,,https://railwaygazette.com/news/lithuanian-eurorunner-diesel-loco-unveiled/32350.article,magazine,modern AC three-phase traction built to 1 520 mm gauge,
+RS-088-016,weight,138 tonnes (locomotive),tonnes,,https://railwaygazette.com/news/lithuanian-eurorunner-diesel-loco-unveiled/32350.article,magazine,At 138 tonnes the six-axle locomotive is one of the heaviest in Europe.,
+RS-088-016,power,2 000 kW (engine),kW,,https://www.railwaygazette.com/news/lg-takes-up-option-on-10-eurorunners/33436.article,magazine,The engine is rated at 2 000 kW,
+RS-088-016,pulling_force,450 kN (starting),kN,,https://railwaygazette.com/news/lithuanian-eurorunner-diesel-loco-unveiled/32350.article,magazine,a starting tractive effort of 450 kN,
+RS-088-016,top_speed,120 km/h (maximum),km/h,,https://railwaygazette.com/news/lithuanian-eurorunner-diesel-loco-unveiled/32350.article,magazine,the loco has a maximum speed of 120 km/h,
+RS-088-016,what_it_pulled,freight trains of up to 6 000 tonnes when working in pairs,,,https://www.railwaygazette.com/news/lg-takes-up-option-on-10-eurorunners/33436.article,magazine,in double-heading mode can pull up to 6 000 tonnes,
+RS-088-016,what_it_pulled,freight between Russia and the Baltic ports,,,https://www.infrasite.nl/?p=8650,magazine,"These locomotives will be deployed, above all, in the transportation corridor between Russia and the ports",
+RS-088-017,name,ČKD BN 60,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,historické označení BN 60 výrobní číslo 3848,"historic designation BN 60, works number 3848"
+RS-088-017,kind,diesel,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,motorová lokomotiva pro vlečky,motor locomotive for industrial sidings
+RS-088-017,country,Czechoslovakia,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,výrobce a rok výr. ČKD Praha (1956),maker and year built ČKD Prague (1956)
+RS-088-017,railroad,"Industrial sidings, for example the Brno starch works (Škrobárny Brno)",,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Lokomotiva s výrobním číslem 3848 byla vyrobena v roce 1956 a sloužila tři desítky let na vlečce Škrobáren Brno.,The locomotive with works number 3848 was built in 1956 and served for three decades on the siding of the Brno starch works.
+RS-088-017,maker,ČKD Praha,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Teprve až v padesátých letech přišlo ČKD Praha s typovou řadou malých motorových lokomotiv,Only in the 1950s did ČKD Prague come out with a type range of small motor locomotives
+RS-088-017,number_built,70 (60 hp version),,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,výroba 70 kusů středních lokomotiv o výkonu 60 koní,production of 70 middle-size locomotives of 60 horsepower
+RS-088-017,wheel_arrangement,two axles,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"celková délka 5,47 m (2 nápravy)",overall length 5.47 m (2 axles)
+RS-088-017,length,5.47 m overall,m,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"celková délka 5,47 m (2 nápravy)",overall length 5.47 m (2 axles)
+RS-088-017,weight,11.5 t (weight state not given),t,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"hmotnost 11,5 t",weight 11.5 t
+RS-088-017,power,60 hp,hp,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"Střední lokomotiva o výkonu 60 koní, tedy s označením BN60","The middle locomotive with a power of 60 horsepower, hence designated BN60"
+RS-088-017,what_it_pulled,Shunting on railway sidings,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,BN60 výrobní číslo 3848 je motorová posunovací lokomotiva určená pro posun na železničních vlečkách,BN60 works number 3848 is a motor shunting locomotive meant for shunting on railway sidings
+RS-088-017,survivors_today,"Almost ten, one of them still working on a siding (January 6, 2021)",,2021,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"Zato lokomotiv BN60 se dochovala ještě téměř celá desítka, z toho dokonce jedna ještě doposud slouží na vlečce.","But almost ten BN60 locomotives survive, one of them even still serving on a siding."
+RS-088-018,name,ČSD class TU 47.0,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,historické označení TU47.017,historic designation TU47.017
+RS-088-018,kind,diesel,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,motorová lokomotiva pro úzkorozchodné tratě,motor locomotive for narrow-gauge lines
+RS-088-018,country,Czechoslovakia,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Jde o úzkorozchodnou motorovou univerzální lokomotivu ČSD.,This is a narrow-gauge motor universal locomotive of the ČSD.
+RS-088-018,railroad,ČSD (Czechoslovak State Railways),,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Jde o úzkorozchodnou motorovou univerzální lokomotivu ČSD.,This is a narrow-gauge motor universal locomotive of the ČSD.
+RS-088-018,maker,ČKD Praha,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,výrobce a rok výr. ČKD Praha (1958),maker and year built ČKD Prague (1958)
+RS-088-018,first_built,1954,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Prvních šest bylo dodáno už v roce 1954,The first six were delivered already in 1954
+RS-088-018,last_built,1958 (last ČSD delivery),,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Další patnáctikusová dodávka pak byla v částečně modernizované verzi dodána v roce 1958.,"A further delivery of fifteen, in a partly modernized version, came in 1958."
+RS-088-018,number_built,21 for ČSD (6 in 1954 and 15 in 1958),,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,krom této z původního počtu 21 už jen 11 kusů,"besides this one, of the original 21 only 11 more"
+RS-088-018,number_built,45 exported to the Soviet Union,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"Dalších 45 těchto lokomotiv bylo vyvezeno do Sovětského svazu, kde některé sloužily na pionýrských železnicích.","A further 45 of these locomotives were exported to the Soviet Union, where some served on pioneer railways."
+RS-088-018,wheel_arrangement,four axles,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"celková délka 12,69 t (4 nápravy)",overall length 12.69 t [sic] (4 axles)
+RS-088-018,length,12.69 m overall,m,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"celková délka 12,69 t (4 nápravy)","overall length 12.69 t [sic, metres meant] (4 axles)"
+RS-088-018,weight,31 t (weight state not given),t,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,hmotnost 31 t,weight 31 t
+RS-088-018,what_it_pulled,"All-purpose work on narrow-gauge lines, taking over from steam",,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"typ, který vytlačil z našich úzkorozchodných tratí všechny parní lokomotivy",the type that pushed all steam locomotives off our narrow-gauge lines
+RS-088-018,survivors_today,"Twelve of the ČSD engines counting No. 017, two of the others being stripped wrecks and one an accident wreck (January 6, 2021)",,2021,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,krom této z původního počtu 21 už jen 11 kusů,"besides this one, of the original 21 only 11 more"
+RS-088-019,name,ČSD class T 444.0,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,historické označení T444.0101,historic designation T444.0101
+RS-088-019,kind,diesel,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,motorová lokomotiva pro vedlejší tratě,motor locomotive for secondary lines
+RS-088-019,country,Czechoslovakia,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"Je konstrukcí ČKD Praha, ale výrobkem Turčianských strojíren v Martině",It is a design of ČKD Prague but a product of Turčianske strojárne in Martin
+RS-088-019,railroad,ČSD (Czechoslovak State Railways) and industrial sidings,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"Asi polovina vyrobených lokomotiv byly dodána ČSD, zbytek produkce byl rozdělen mezi provozovatele vleček.","About half of the locomotives built were delivered to ČSD, the rest of production was divided among siding operators."
+RS-088-019,maker,"Turčianske strojárne, Martin",,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Turčianské strojárne Martin (1964),Turčianske strojárne Martin (1964)
+RS-088-019,designer,ČKD Praha,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"Je konstrukcí ČKD Praha, ale výrobkem Turčianských strojíren v Martině",It is a design of ČKD Prague but a product of Turčianske strojárne in Martin
+RS-088-019,first_built,1962 (series production; two prototypes came before),,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Lokomotivy T444.0 se začaly sériově vyrábět v roce 1962 a výroba probíhala až do roku 1967.,T444.0 locomotives began to be series-built in 1962 and production ran until 1967.
+RS-088-019,last_built,1967,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Lokomotivy T444.0 se začaly sériově vyrábět v roce 1962 a výroba probíhala až do roku 1967.,T444.0 locomotives began to be series-built in 1962 and production ran until 1967.
+RS-088-019,number_built,"almost 500 (all versions, all customers)",,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Za tu dobu bylo vyrobeno téměř 500 těchto lokomotiv v několika různých i pohledově odlišných provedeních.,"In that time almost 500 of these locomotives were built in several different versions, some visibly different."
+RS-088-019,wheel_arrangement,four axles,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"celková délka 12,64 m (4 nápravy)",overall length 12.64 m (4 axles)
+RS-088-019,length,12.64 m overall,m,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"celková délka 12,64 m (4 nápravy)",overall length 12.64 m (4 axles)
+RS-088-019,weight,53 t (weight state not given),t,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,hmotnost 53 t,weight 53 t
+RS-088-019,what_it_pulled,Light line service and shunting,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Jde o motorovou univerzální lokomotivu pro lehkou traťovou službu a posun.,This is a motor universal locomotive for light line service and shunting.
+RS-088-019,fuel_or_current,"diesel, hydrodynamic power transmission",,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Byly to lokomotivy s hydrodynamickým přenosem výkonu.,They were locomotives with hydrodynamic power transmission.
+RS-088-019,known_faults,The diesel engine and its cooling were a great weakness,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Ale třeba použitý spalovací motor a jeho chlazení byly velkou slabinou.,"But the engine used, for example, and its cooling were a great weakness."
+RS-088-019,known_faults,prototypes nearly unusable in first tests,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Už první zkoušky měly doslova katastrofální výsledky a prototypy se ukázaly jako téměř nefunkční.,The very first tests had literally catastrophic results and the prototypes proved almost non-functional.
+RS-088-019,retired,No longer used in rail transport service since the end of the 1990s (Czech Republic),,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Žádný z těchto strojů již od konce devadesátých let není využíván pro službu v železniční dopravě.,None of these machines has been used for service in rail transport since the end of the nineties.
+RS-088-019,survivors_today,"About ten in the Czech Republic, in varying condition (January 6, 2021)",,2021,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Lokomotiv řady T444.0 všech možných výrobních verzí v ČR existuje ještě kolem deseti kusů v různém technickém stavu.,Around ten T444.0 locomotives of all production versions still exist in the Czech Republic in varying technical condition.
+RS-088-020,name,ČSD class T 435.0,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,historické označení T435.0087,historic designation T435.0087
+RS-088-020,kind,diesel,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Původně sériovou motorovou univerzální lokomotivu ČKD pro lehkou traťovou službu i posun na vlečkách,Originally a series motor universal locomotive by ČKD for light line service and shunting on sidings
+RS-088-020,country,Czechoslovakia,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,svědkem počátků výroby motorových lokomotiv u nás.,a witness of the beginnings of diesel locomotive building in our country.
+RS-088-020,railroad,"Czechoslovak railways, later České dráhy (ČD)",,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Tato lokomotiva byla oproti ostatním své řady vždy výjimečná a v provozu u ČD dosloužila jako jedna z úplně posledních.,This locomotive was always exceptional compared with others of its class and ended its service with ČD as one of the very last.
+RS-088-020,maker,ČKD Praha,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,ČKD Praha (1960),ČKD Prague (1960)
+RS-088-020,last_built,1962,,,https://www.ceskedrahy.cz/tiskove-centrum/tiskove-zpravy/v-cd-muzeu-v-luzne-u-rakovnika-se-o-vikendu-setkaji-motorove,railway company,"Do roku 1962 se vyráběl první typ T 435.0, kterému se přezdívalo malý Hektor.","Until 1962 the first type T 435.0 was built, which was nicknamed little Hector."
+RS-088-020,wheel_arrangement,four axles,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"celková délka 12,56 m (4 nápravy)",overall length 12.56 m (4 axles)
+RS-088-020,length,12.56 m overall (No. 0087),m,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"celková délka 12,56 m (4 nápravy)",overall length 12.56 m (4 axles)
+RS-088-020,weight,58 t (No. 0087; weight state not given),t,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,hmotnost 58 t,weight 58 t
+RS-088-020,top_speed,maximum: 60 km/h as built; 80 km/h for the test engine No. 0087,km/h,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"Byl jí zvýšen výkon motoru, upravena brzda a zvýšena rychlost z původních 60 na 80 km/h.","Its engine power was raised, the brake altered and the speed raised from the original 60 to 80 km/h."
+RS-088-020,what_it_pulled,Shunting and goods trains on secondary lines,,,https://www.ceskedrahy.cz/tiskove-centrum/tiskove-zpravy/v-cd-muzeu-v-luzne-u-rakovnika-se-o-vikendu-setkaji-motorove,railway company,Lokomotivy určené pro posun a nákladní vlaky na vedlejších tratích,Locomotives meant for shunting and goods trains on secondary lines
+RS-088-020,what_it_pulled,"No. 0087 ran on passenger trains, including light fast trains",,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"Lokomotiva pak byla používána v osobní dopravě, kde vozila i lehké rychlíky na vedlejších tratích.","The locomotive was then used in passenger service, where it also hauled light fast trains on secondary lines."
+RS-088-020,replaced_by,T 458.1 (Big Hector) in production,,,https://www.ceskedrahy.cz/tiskove-centrum/tiskove-zpravy/v-cd-muzeu-v-luzne-u-rakovnika-se-o-vikendu-setkaji-motorove,railway company,"Následně se vyráběly tzv. velké Hektory, tedy lokomotivy řady T 458.1","After that the so-called big Hectors were built, that is, locomotives of class T 458.1"
+RS-088-021,name,ČSD class T 466.0,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,historické označení T466.0057,historic designation T466.0057
+RS-088-021,kind,diesel,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Jde o motorovou univerzální lokomotivu pro lehčí traťovou službu s konstrukční rychlostí 90 km/h.,This is a motor universal locomotive for lighter line service with a design speed of 90 km/h.
+RS-088-021,country,Czechoslovakia,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"Lokomotiv T466.0 bylo ČSD dodáno sice ohromné množství, 299 kusů, ale nestačilo to.","A huge number of T466.0 locomotives, 299, was delivered to ČSD, but it was not enough."
+RS-088-021,railroad,ČSD (Czechoslovak State Railways),,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"Lokomotiv T466.0 bylo ČSD dodáno sice ohromné množství, 299 kusů, ale nestačilo to.","A huge number of T466.0 locomotives, 299, was delivered to ČSD, but it was not enough."
+RS-088-021,maker,"Turčianske strojárne, Martin",,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Turčianské strojárne Martin (1975),Turčianske strojárne Martin (1975)
+RS-088-021,first_built,1972,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"Je výrobkem Turčianských strojíren v Martině, které tyto lokomotivy vyráběly v letech 1972-1979.","It is a product of Turčianske strojárne in Martin, which built these locomotives in 1972-1979."
+RS-088-021,last_built,1979,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"Je výrobkem Turčianských strojíren v Martině, které tyto lokomotivy vyráběly v letech 1972-1979.","It is a product of Turčianske strojárne in Martin, which built these locomotives in 1972-1979."
+RS-088-021,number_built,299 for ČSD,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"Lokomotiv T466.0 bylo ČSD dodáno sice ohromné množství, 299 kusů, ale nestačilo to.","A huge number of T466.0 locomotives, 299, was delivered to ČSD, but it was not enough."
+RS-088-021,number_built,five for industrial sidings,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Poslední z existujících je jednou z pěti lokomotiv této řady dodaných mimo ČSD pro posun na vlečkách.,The last of those in existence is one of five locomotives of this class delivered outside ČSD for shunting on sidings.
+RS-088-021,wheel_arrangement,four axles,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"celková délka 14,18 m (4 nápravy)",overall length 14.18 m (4 axles)
+RS-088-021,length,14.18 m overall,m,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"celková délka 14,18 m (4 nápravy)",overall length 14.18 m (4 axles)
+RS-088-021,weight,60 t (weight state not given),t,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,hmotnost 60 t,weight 60 t
+RS-088-021,top_speed,design: 90 km/h,km/h,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Jde o motorovou univerzální lokomotivu pro lehčí traťovou službu s konstrukční rychlostí 90 km/h.,This is a motor universal locomotive for lighter line service with a design speed of 90 km/h.
+RS-088-021,what_it_pulled,Lighter line service,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Jde o motorovou univerzální lokomotivu pro lehčí traťovou službu s konstrukční rychlostí 90 km/h.,This is a motor universal locomotive for lighter line service with a design speed of 90 km/h.
+RS-088-021,fuel_or_current,diesel; twelve-cylinder engine under Pielstick licence,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,přeplňovaný komůrkový diesel vyráběný v licenci francouzské firmy Pielstick.,supercharged pre-chamber diesel made under licence from the French firm Pielstick.
+RS-088-021,known_faults,Started badly in the winter months and used more fuel,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Díky u nás neobvyklému motoru však špatně v zimních měsících startovaly a měly vyšší spotřebu.,But because of an engine unusual in our country they started badly in the winter months and had higher consumption.
+RS-088-021,retired,2002 (last ones),,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Poslední lokomotivy T466.0 dosloužily v roce 2002 a dodnes krom této v ČR existují jen čtyři další.,The last T466.0 locomotives ended service in 2002 and to this day only four others besides this one exist in the Czech Republic.
+RS-088-021,survivors_today,"Five in the Czech Republic, counting No. 0057 (January 6, 2021)",,2021,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Poslední lokomotivy T466.0 dosloužily v roce 2002 a dodnes krom této v ČR existují jen čtyři další.,The last T466.0 locomotives ended service in 2002 and to this day only four others besides this one exist in the Czech Republic.
+RS-088-022,name,ČSD class T 478.3,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,historické označení T478.3016,historic designation T478.3016
+RS-088-022,kind,diesel,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Jde o motorovou univerzální lokomotivu pro středně těžkou traťovou službu.,This is a motor universal locomotive for medium-heavy line service.
+RS-088-022,country,Czechoslovakia,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"Je výrobkem ČKD Praha, které tyto lokomotivy vyrábělo v letech 1972-1977 výhradně pro ČSD","It is a product of ČKD Prague, which built these locomotives in 1972-1977 exclusively for ČSD"
+RS-088-022,railroad,ČSD (Czechoslovak State Railways),,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"Je výrobkem ČKD Praha, které tyto lokomotivy vyrábělo v letech 1972-1977 výhradně pro ČSD","It is a product of ČKD Prague, which built these locomotives in 1972-1977 exclusively for ČSD"
+RS-088-022,maker,ČKD Praha,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,ČKD Praha (1971),ČKD Prague (1971)
+RS-088-022,first_built,1968 (Wikipedia),,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_T478.3,Wikipedia,Build date: 1968 - 1977,
+RS-088-022,first_built,"1972 (museum paper, whose own example No. 3016 is dated 1971)",,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"Je výrobkem ČKD Praha, které tyto lokomotivy vyrábělo v letech 1972-1977 výhradně pro ČSD","It is a product of ČKD Prague, which built these locomotives in 1972-1977 exclusively for ČSD"
+RS-088-022,last_built,1977,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"Je výrobkem ČKD Praha, které tyto lokomotivy vyrábělo v letech 1972-1977 výhradně pro ČSD","It is a product of ČKD Prague, which built these locomotives in 1972-1977 exclusively for ČSD"
+RS-088-022,number_built,408 for ČSD,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"a dodalo jich ohromné množství, celkem 408 kusů.","and delivered a huge number of them, 408 in all."
+RS-088-022,wheel_arrangement,Bo'Bo',,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_T478.3,Wikipedia,UIC: Bo′Bo′,
+RS-088-022,length,16.54 m overall,m,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"celková délka 16,54 m (4 nápravy)",overall length 16.54 m (4 axles)
+RS-088-022,length,"16,500 mm (Wikipedia)",mm,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_T478.3,Wikipedia,"Length: 16,500 mm",
+RS-088-022,weight,64 t (museum paper; weight state not given),t,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,hmotnost 64 t,weight 64 t
+RS-088-022,weight,73 t (Wikipedia),t,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_T478.3,Wikipedia,Loco weight: 73 t,
+RS-088-022,power,"1,325 kW",kW,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Svou konstrukční rychlostí 100 km/h a výkonem 1325 kW se dobře uplatnila,With its design speed of 100 km/h and power of 1325 kW it proved itself well
+RS-088-022,top_speed,design: 100 km/h,km/h,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Svou konstrukční rychlostí 100 km/h a výkonem 1325 kW se dobře uplatnila,With its design speed of 100 km/h and power of 1325 kW it proved itself well
+RS-088-022,capacity,"fuel: 2,500 L",L,,https://en.wikipedia.org/wiki/%C4%8CSD_Class_T478.3,Wikipedia,"Fuel capacity: 2,500 L",
+RS-088-022,what_it_pulled,Fast trains and heavy goods trains,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,stejně v čele rychlíků i těžkých nákladních vlaků.,equally at the head of fast trains and heavy goods trains.
+RS-088-022,retired,Most ended service in original form in the second half of the 1990s,,,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,Lokomotivy této řady většinou dosluhovaly ve druhé polovině devadesátých let.,Locomotives of this class mostly came to the end of their service in the second half of the nineties.
+RS-088-022,survivors_today,"Rebuilt engines still in service (January 6, 2021; no count given)",,2021,https://zdopravy.cz/wp-content/uploads/2021/02/Historicka_vozidla_pro_NTM.pdf,museum,"Poté nebyly jako poměrně nové rušeny, ale více, či méně modernizovány a v modernizovaných provedeních slouží dodnes.","Then, being fairly new, they were not scrapped but more or less modernized, and in modernized form they serve to this day."
+RS-088-023,name,ČKD class T 458.1,,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-2072-7802/c/Rusak.pdf,engineering journal,Łącznie zakłady ĆKD Praha wyprodukowały 931 lokomotyw serii T458.1.,In all the ČKD Praha works produced 931 locomotives of class T458.1.
+RS-088-023,kind,diesel,,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-2072-7802/c/Rusak.pdf,engineering journal,Lokomotywa miała standardowy silnik 6S310DR,The locomotive had the standard engine 6S310DR
+RS-088-023,country,Czechoslovakia,,,https://www.ceskedrahy.cz/tiskove-centrum/tiskove-zpravy/v-cd-muzeu-v-luzne-u-rakovnika-se-o-vikendu-setkaji-motorove,railway company,"Následně se vyráběly tzv. velké Hektory, tedy lokomotivy řady T 458.1","After that the so-called big Hectors were built, that is, locomotives of class T 458.1"
+RS-088-023,railroad,Czechoslovak railways,,,https://www.ceskedrahy.cz/tiskove-centrum/tiskove-zpravy/v-cd-muzeu-v-luzne-u-rakovnika-se-o-vikendu-setkaji-motorove,railway company,Lokomotivy určené pro posun a nákladní vlaky na vedlejších tratích,Locomotives meant for shunting and goods trains on secondary lines
+RS-088-023,railroad,"exported to the Soviet Union, Germany, Poland, Albania, India and Iraq",,,https://www.ceskedrahy.cz/tiskove-centrum/tiskove-zpravy/v-cd-muzeu-v-luzne-u-rakovnika-se-o-vikendu-setkaji-motorove,railway company,"které se dovážely také do Sovětského svazu, Německa, Polska, Albánie, ale i do Indie či Iráku.","which were also supplied to the Soviet Union, Germany, Poland, Albania, and also to India and Iraq."
+RS-088-023,maker,ČKD Praha,,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-2072-7802/c/Rusak.pdf,engineering journal,Łącznie zakłady ĆKD Praha wyprodukowały 931 lokomotyw serii T458.1.,In all the ČKD Praha works produced 931 locomotives of class T458.1.
+RS-088-023,first_built,1962,,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-2072-7802/c/Rusak.pdf,engineering journal,1962–1970,1962-1970 (table row 'year built')
+RS-088-023,last_built,1970,,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-2072-7802/c/Rusak.pdf,engineering journal,1962–1970,1962-1970 (table row 'year built')
+RS-088-023,number_built,931 (all customers),,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-2072-7802/c/Rusak.pdf,engineering journal,Łącznie zakłady ĆKD Praha wyprodukowały 931 lokomotyw serii T458.1.,In all the ČKD Praha works produced 931 locomotives of class T458.1.
+RS-088-023,wheel_arrangement,Bo'Bo',,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-2072-7802/c/Rusak.pdf,engineering journal,Bo’Bo’,table row 'axle arrangement'
+RS-088-023,track_gauge,"1,676 mm for India",mm,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-2072-7802/c/Rusak.pdf,engineering journal,"Lokomotywy te eksportowano również do Albanii, Indii na tor 1676 mm, Iraku, NRD oraz Polski.","These locomotives were also exported to Albania, India for 1676 mm track, Iraq, East Germany and Poland."
+RS-088-023,track_gauge,"1,524 mm for two engines bought by Poland in 1971",mm,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-2072-7802/c/Rusak.pdf,engineering journal,W 1971 r. zakupiono tylko dwie lokomotywy na tor 1524 mm,In 1971 only two locomotives for 1524 mm track were bought
+RS-088-023,length,"13,280 mm",mm,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-2072-7802/c/Rusak.pdf,engineering journal,13 280,table row 'length [mm]'
+RS-088-023,weight,74 t (working order),t,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-2072-7802/c/Rusak.pdf,engineering journal,74,table row 'Masa służbowa [t]' (service weight)
+RS-088-023,power,552 kW,kW,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-2072-7802/c/Rusak.pdf,engineering journal,552,table row 'power [kW]'
+RS-088-023,pulling_force,186 kN (maximum),kN,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-2072-7802/c/Rusak.pdf,engineering journal,186,table row 'maximum tractive force [kN]'
+RS-088-023,top_speed,maximum: 80 km/h,km/h,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-2072-7802/c/Rusak.pdf,engineering journal,80,table row 'maximum speed [km/h]'
+RS-088-023,what_it_pulled,Shunting and goods trains on secondary lines,,,https://www.ceskedrahy.cz/tiskove-centrum/tiskove-zpravy/v-cd-muzeu-v-luzne-u-rakovnika-se-o-vikendu-setkaji-motorove,railway company,Lokomotivy určené pro posun a nákladní vlaky na vedlejších tratích,Locomotives meant for shunting and goods trains on secondary lines
+RS-088-024,name,PKP class SM42 (Fablok 6D),,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-01d22ac3-8235-4b24-9578-1d3ff48b4b72/c/michalak_Modern_systems_and_assemblies.pdf,engineering journal,"6D, 1LN and 1LNa bogies.",
+RS-088-024,kind,diesel,,,https://en.wikipedia.org/wiki/PKP_class_SM42,Wikipedia,the a8C22 diesel engine with compression ignition with a power of 800 HP,
+RS-088-024,country,Poland,,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-01d22ac3-8235-4b24-9578-1d3ff48b4b72/c/michalak_Modern_systems_and_assemblies.pdf,engineering journal,"about 1,200 for the needs of the PKP (Polish State Railways)",
+RS-088-024,railroad,PKP (Polish State Railways),,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-01d22ac3-8235-4b24-9578-1d3ff48b4b72/c/michalak_Modern_systems_and_assemblies.pdf,engineering journal,"about 1,200 for the needs of the PKP (Polish State Railways)",
+RS-088-024,railroad,Polish industry; 37 exported to Morocco,,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-01d22ac3-8235-4b24-9578-1d3ff48b4b72/c/michalak_Modern_systems_and_assemblies.pdf,engineering journal,600 for industrial plants and 37 were exported to Morocco,
+RS-088-024,maker,Fablok (Locomotive Factory in Chrzanów),,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-01d22ac3-8235-4b24-9578-1d3ff48b4b72/c/michalak_Modern_systems_and_assemblies.pdf,engineering journal,produced by the Locomotive Factory in Chrzanów,
+RS-088-024,designer,"CBK PTK, Poznań",,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-01d22ac3-8235-4b24-9578-1d3ff48b4b72/c/michalak_Modern_systems_and_assemblies.pdf,engineering journal,Designed at CBK PTK in Poznań in the mid-fifties,
+RS-088-024,first_built,1963,,,https://en.wikipedia.org/wiki/PKP_class_SM42,Wikipedia,built from 1963 to 1992 by Fablok in Chrzanów,
+RS-088-024,last_built,1992,,,https://en.wikipedia.org/wiki/PKP_class_SM42,Wikipedia,built from 1963 to 1992 by Fablok in Chrzanów,
+RS-088-024,number_built,"about 2,000 (all customers)",,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-01d22ac3-8235-4b24-9578-1d3ff48b4b72/c/michalak_Modern_systems_and_assemblies.pdf,engineering journal,"In total, about 2,000 of these most popular locomotives were produced",
+RS-088-024,number_built,"over 2,050 including industry and export (another journal article)",,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-1706-6339/c/Marciniak.pdf,engineering journal,wyprodukowano ponad 2050 szt. (wliczając przemysł i eksport),over 2050 were produced (including industry and export)
+RS-088-024,number_built,"1,822 including 1,157 for PKP (Wikipedia)",,,https://en.wikipedia.org/wiki/PKP_class_SM42,Wikipedia,"A total of 1822 locomotives were built, including 1157 for PKP",
+RS-088-024,wheel_arrangement,Bo'Bo',,,https://en.wikipedia.org/wiki/PKP_class_SM42,Wikipedia,4-axle locomotive with Bo′Bo′ wheel arrangement,
+RS-088-024,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/PKP_class_SM42,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-088-024,length,"14,240 mm",mm,,https://en.wikipedia.org/wiki/PKP_class_SM42,Wikipedia,"Length: 14,240 mm",
+RS-088-024,weight,74 Mg (working order),Mg,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-01d22ac3-8235-4b24-9578-1d3ff48b4b72/c/michalak_Modern_systems_and_assemblies.pdf,engineering journal,"Masa służbowa [Mg] 74 70,5±3% 72±3%",Service weight [Mg] 74 / 70.5±3% / 72±3% (first figure: the original engine)
+RS-088-024,power,590 kW (original engine),kW,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-01d22ac3-8235-4b24-9578-1d3ff48b4b72/c/michalak_Modern_systems_and_assemblies.pdf,engineering journal,moc znamionowa [kW] 590 708 671,rated power [kW] 590 / 708 / 671 (first figure: the original engine)
+RS-088-024,pulling_force,228 kN,kN,,https://en.wikipedia.org/wiki/PKP_class_SM42,Wikipedia,Tractive effort: 228 kN,
+RS-088-024,top_speed,maximum: 90 km/h,km/h,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-01d22ac3-8235-4b24-9578-1d3ff48b4b72/c/michalak_Modern_systems_and_assemblies.pdf,engineering journal,Prędkość maksymalna [km/h] 90,Maximum speed [km/h] 90
+RS-088-024,capacity,"fuel: 2,840 L",L,,https://en.wikipedia.org/wiki/PKP_class_SM42,Wikipedia,"Fuel capacity: 2,840 L",
+RS-088-024,what_it_pulled,Shunting and freight work,,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-01d22ac3-8235-4b24-9578-1d3ff48b4b72/c/michalak_Modern_systems_and_assemblies.pdf,engineering journal,The locomotives were designed for shunting and freight work,
+RS-088-024,known_faults,A journal article says the class had serious faults from the start (faults not itemized),,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-3061-1956/c/Czarnecki.pdf,engineering journal,"lokomotywy SM42 krajowej konstrukcji, od początku obarczone istotnymi wadami","SM42 locomotives of home design, burdened from the start with significant faults"
+RS-088-025,name,PKP class SM03 (Ls150),,,https://www.railway.supply/one-of-the-first-diesel-locomotives-manufactured-by-fablok-has-been-restored/,magazine,The production of locomotives of the SM03 series began in 1959 at the Fablok plant in Chrzanow.,
+RS-088-025,kind,diesel,,,https://en.wikipedia.org/wiki/SM03,Wikipedia,"The SM03 is powered by a fourstroke, six-cylinder diesel engine 2DSR 150",
+RS-088-025,country,Poland,,,https://en.wikipedia.org/wiki/SM03,Wikipedia,Serial production was placed in national works Fablok in Chrzanów.,
+RS-088-025,railroad,PKP (Polish State Railways) and Polish industry,,,https://www.railway.supply/one-of-the-first-diesel-locomotives-manufactured-by-fablok-has-been-restored/,magazine,"From 1959 to 1966, the Fablok plant produced 671 SM03 locomotives, only 229 of which were for PKP.",
+RS-088-025,maker,"Fablok, Chrzanów; later Zastal",,,https://www.railway.supply/one-of-the-first-diesel-locomotives-manufactured-by-fablok-has-been-restored/,magazine,"From 1959 to 1966, the Fablok plant produced 671 SM03 locomotives, only 229 of which were for PKP.",
+RS-088-025,first_built,1959,,,https://www.railway.supply/one-of-the-first-diesel-locomotives-manufactured-by-fablok-has-been-restored/,magazine,The production of locomotives of the SM03 series began in 1959 at the Fablok plant in Chrzanow.,
+RS-088-025,last_built,1966 at Fablok,,,https://www.railway.supply/one-of-the-first-diesel-locomotives-manufactured-by-fablok-has-been-restored/,magazine,"From 1959 to 1966, the Fablok plant produced 671 SM03 locomotives, only 229 of which were for PKP.",
+RS-088-025,number_built,"671 by Fablok, 229 of them for PKP",,,https://www.railway.supply/one-of-the-first-diesel-locomotives-manufactured-by-fablok-has-been-restored/,magazine,"From 1959 to 1966, the Fablok plant produced 671 SM03 locomotives, only 229 of which were for PKP.",
+RS-088-025,number_built,40 more after the move to Zastal,,,https://www.railway.supply/one-of-the-first-diesel-locomotives-manufactured-by-fablok-has-been-restored/,magazine,40 more SM03 diesel locomotives were produced.,
+RS-088-025,wheel_arrangement,B (two axles),,,https://en.wikipedia.org/wiki/SM03,Wikipedia,The locomotive has a chassis with two axles.,
+RS-088-025,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SM03,Wikipedia,"Gauge: 1,435 mm (4 ft 8+1⁄2 in)",
+RS-088-025,length,"6,940 mm",mm,,https://en.wikipedia.org/wiki/SM03,Wikipedia,"Length: 6,940 mm",
+RS-088-025,weight,24 t (weight state not given),t,,https://en.wikipedia.org/wiki/SM03,Wikipedia,Loco weight: 24 tonnes,
+RS-088-025,power,150 hp,hp,,https://www.railway.supply/one-of-the-first-diesel-locomotives-manufactured-by-fablok-has-been-restored/,magazine,The cars had a 2DSR 150 Wola engine with a power of 150 hp.,
+RS-088-025,top_speed,"maximum: Ls150 25.7 km/h, 2Ls150 45.8 km/h",km/h,,https://en.wikipedia.org/wiki/SM03,Wikipedia,Ls150: 25.7 km/h (16.0 mph); 2Ls150: 45.8 km/h (28.5 mph);,
+RS-088-025,capacity,fuel: 250 L,L,,https://en.wikipedia.org/wiki/SM03,Wikipedia,Fuel capacity: 250 litres,
+RS-088-025,what_it_pulled,"Light shunting on small sidings, above all on industrial railways",,,https://www.railway.supply/one-of-the-first-diesel-locomotives-manufactured-by-fablok-has-been-restored/,magazine,"They were used for light shunting work on small sidings, especially on industrial railways.",
+RS-088-026,name,PKP class SP45,,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-1706-6339/c/Marciniak.pdf,engineering journal,"Lokomotyw SP45, w latach 1970–1976, wyprodukowano 266 szt.","Of SP45 locomotives, 266 were produced in the years 1970-1976."
+RS-088-026,kind,diesel,,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-d8eb7c77-b76d-4355-8260-fd3a0f897476/c/GraffTTS9.pdf,engineering journal,"liniowe lokomotywy spalinowe do obsługi ruchu pasażerskiego serii SP45, SU46 i SP47 w latach 70.","main-line diesel locomotives for passenger traffic of classes SP45, SU46 and SP47 in the 1970s"
+RS-088-026,country,Poland,,,https://en.wikipedia.org/wiki/PKP_class_SP45,Wikipedia,built by H. Cegielski in Poznań from 1970 to 1976,
+RS-088-026,railroad,PKP (Polish State Railways),,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-1706-6339/c/Marciniak.pdf,engineering journal,W dyspozycji PKP CARGO eksploatowanych jest 157 szt. lokomotyw SU45 i 36 szt. lokomotyw SU46.,PKP CARGO has 157 SU45 and 36 SU46 locomotives in use.
+RS-088-026,maker,"H. Cegielski, Poznań",,,https://en.wikipedia.org/wiki/PKP_class_SP45,Wikipedia,built by H. Cegielski in Poznań from 1970 to 1976,
+RS-088-026,first_built,1970,,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-1706-6339/c/Marciniak.pdf,engineering journal,"Lokomotyw SP45, w latach 1970–1976, wyprodukowano 266 szt.","Of SP45 locomotives, 266 were produced in the years 1970-1976."
+RS-088-026,last_built,1976,,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-1706-6339/c/Marciniak.pdf,engineering journal,"Lokomotyw SP45, w latach 1970–1976, wyprodukowano 266 szt.","Of SP45 locomotives, 266 were produced in the years 1970-1976."
+RS-088-026,number_built,266,,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-1706-6339/c/Marciniak.pdf,engineering journal,"Lokomotyw SP45, w latach 1970–1976, wyprodukowano 266 szt.","Of SP45 locomotives, 266 were produced in the years 1970-1976."
+RS-088-026,number_built,265 (Wikipedia text),,,https://en.wikipedia.org/wiki/PKP_class_SP45,Wikipedia,producing in total 265 locomotives from 1970 to 1976,
+RS-088-026,wheel_arrangement,Co'Co',,,https://en.wikipedia.org/wiki/PKP_class_SP45,Wikipedia,UIC: Co′Co′,
+RS-088-026,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/PKP_class_SP45,Wikipedia,"Gauge: 1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-088-026,length,"18,990 mm",mm,,https://en.wikipedia.org/wiki/PKP_class_SP45,Wikipedia,"Length: 18,990 mm",
+RS-088-026,weight,102 t (weight state not given),t,,https://en.wikipedia.org/wiki/PKP_class_SP45,Wikipedia,Loco weight: 102 t,
+RS-088-026,power,"1,750 hp",hp,,https://en.wikipedia.org/wiki/PKP_class_SP45,Wikipedia,"Power output: 1,750 hp",
+RS-088-026,top_speed,maximum: 120 km/h,km/h,,https://en.wikipedia.org/wiki/PKP_class_SP45,Wikipedia,Maximum speed: 120 km/h,
+RS-088-026,what_it_pulled,Main-line passenger trains,,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-d8eb7c77-b76d-4355-8260-fd3a0f897476/c/GraffTTS9.pdf,engineering journal,"liniowe lokomotywy spalinowe do obsługi ruchu pasażerskiego serii SP45, SU46 i SP47 w latach 70.","main-line diesel locomotives for passenger traffic of classes SP45, SU46 and SP47 in the 1970s"
+RS-088-026,fuel_or_current,diesel; Fiat-licence engine,,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-3061-1956/c/Czarnecki.pdf,engineering journal,wyposażonych w silniki spalinowe na licencji Fiata,equipped with diesel engines under Fiat licence
+RS-088-026,retired,"191 rebuilt as class SU45, 1988 to 1997",,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-1706-6339/c/Marciniak.pdf,engineering journal,w latach 1988–1997 – 191 szt. zostało przebudowanych na SU45,"in the years 1988-1997, 191 were rebuilt as SU45"
+RS-088-027,name,CFR class 060-DA,,,https://ro.dbcargo.com/rail-ro-en/db-cargo-romania-fleet/locomotives/060-DA-Diesel-locomotives,railway company,DB Cargo Romania owns 12 diesel locomotives from the 060 DA series,
+RS-088-027,kind,diesel,,,https://ro.dbcargo.com/rail-ro-en/db-cargo-romania-fleet/locomotives/060-DA-Diesel-locomotives,railway company,DB Cargo Romania owns 12 diesel locomotives from the 060 DA series,
+RS-088-027,country,Romania,,,https://ro.dbcargo.com/rail-ro-en/db-cargo-romania-fleet/locomotives/060-DA-Diesel-locomotives,railway company,"built in Romania, by Electroputere Craiova in collaboration with UCM Resita and Axle Factory Caransebes",
+RS-088-027,railroad,CFR (Romanian Railways),,,https://en.wikipedia.org/wiki/List_of_Electroputere_locomotives,Wikipedia,are known as classes 60 to 68 and originally registered under the series 060-DA,
+RS-088-027,maker,"Electroputere, Craiova, with UCM Reșița and the Caransebeș axle works",,,https://ro.dbcargo.com/rail-ro-en/db-cargo-romania-fleet/locomotives/060-DA-Diesel-locomotives,railway company,"built in Romania, by Electroputere Craiova in collaboration with UCM Resita and Axle Factory Caransebes",
+RS-088-027,designer,"SLM Winterthur, BBC Baden and Sulzer Winterthur",,,https://en.wikipedia.org/wiki/List_of_Electroputere_locomotives,Wikipedia,"They were based on a design created by SLM Winterthur, BBC Baden and Sulzer Winterthur",
+RS-088-027,first_built,1960 (a Swiss locomotive was tested in 1959),,,https://ro.dbcargo.com/rail-ro-en/db-cargo-romania-fleet/locomotives/060-DA-Diesel-locomotives,railway company,Construction of these locomotives started in 1960,
+RS-088-027,number_built,"422 for Poland (PKP class ST43), 1965 to 1978; total not given",,,https://yadda.icm.edu.pl/baztech/element/bwmeta1.element.baztech-article-BGPK-2072-7802/c/Rusak.pdf,engineering journal,"W latach 1965–1978 dostarczono dla PKP 422 egzemplarze tych lokomotyw, które oznaczono serią ST43.","In 1965-1978 PKP was supplied with 422 of these locomotives, which were designated class ST43."
+RS-088-027,wheel_arrangement,Co'Co',,,https://ro.dbcargo.com/rail-ro-en/db-cargo-romania-fleet/locomotives/060-DA-Diesel-locomotives,railway company,Axle formula (UIC): Co’Co’,
+RS-088-027,length,"17,000 mm over buffers",mm,,https://ro.dbcargo.com/rail-ro-en/db-cargo-romania-fleet/locomotives/060-DA-Diesel-locomotives,railway company,Length over buffers: 17.000 mm,
+RS-088-027,weight,117 t (total),t,,https://ro.dbcargo.com/rail-ro-en/db-cargo-romania-fleet/locomotives/060-DA-Diesel-locomotives,railway company,Total mass: 117 t,
+RS-088-027,power,"2,100 hp",hp,,https://ro.dbcargo.com/rail-ro-en/db-cargo-romania-fleet/locomotives/060-DA-Diesel-locomotives,railway company,Rated at 2100 HP,
+RS-088-027,top_speed,maximum: 100 km/h,km/h,,https://ro.dbcargo.com/rail-ro-en/db-cargo-romania-fleet/locomotives/060-DA-Diesel-locomotives,railway company,Top speed: 100 km/h,
+RS-088-027,fuel_or_current,diesel; 12LDA28 engine under Sulzer licence,,,https://ro.dbcargo.com/rail-ro-en/db-cargo-romania-fleet/locomotives/060-DA-Diesel-locomotives,railway company,"Diesel engine: 12LDA28, licensed by Sulzer Winterthur",
+RS-088-027,what_it_pulled,"Trains on secondary lines, and shunting (DB Cargo Romania use)",,,https://ro.dbcargo.com/rail-ro-en/db-cargo-romania-fleet/locomotives/060-DA-Diesel-locomotives,railway company,for train hauling on secondary lines and for shunting,
+RS-088-027,survivors_today,"12 owned by DB Cargo Romania (page checked December 26, 2026); other owners not counted",,2026,https://ro.dbcargo.com/rail-ro-en/db-cargo-romania-fleet/locomotives/060-DA-Diesel-locomotives,railway company,DB Cargo Romania owns 12 diesel locomotives from the 060 DA series,
+RS-088-028,name,FAUR L45H,,,https://chemindefer-baiedesomme.fr/fr/decouvrir-l-association/le-materiel/les-diesels/locomotive-diesel-bb-60002?lng=en,preserved railway,bogie diesel locomotive diesel (L45H type),
+RS-088-028,kind,diesel,,,https://chemindefer-baiedesomme.fr/fr/decouvrir-l-association/le-materiel/les-diesels/locomotive-diesel-bb-60002?lng=en,preserved railway,bogie diesel locomotive diesel (L45H type),
+RS-088-028,country,Romania,,,https://chemindefer-baiedesomme.fr/fr/decouvrir-l-association/le-materiel/les-diesels/locomotive-diesel-bb-60002?lng=en,preserved railway,was built around 1980 by the Romanian company FAUR.,
+RS-088-028,railroad,Various narrow-gauge railways,,,https://chemindefer-baiedesomme.fr/fr/decouvrir-l-association/le-materiel/les-diesels/locomotive-diesel-bb-60002?lng=en,preserved railway,387 units were supplied between 1979 and 1984 to various narrow gauge railways,
+RS-088-028,railroad,"exports to Iraq, Tunisia and Egypt",,,https://chemindefer-baiedesomme.fr/fr/decouvrir-l-association/le-materiel/les-diesels/locomotive-diesel-bb-60002?lng=en,preserved railway,"but also for export (Iraq, Tunisia, Egypt,…).",
+RS-088-028,maker,FAUR,,,https://chemindefer-baiedesomme.fr/fr/decouvrir-l-association/le-materiel/les-diesels/locomotive-diesel-bb-60002?lng=en,preserved railway,was built around 1980 by the Romanian company FAUR.,
+RS-088-028,number_built,387 supplied from 1979 to 1984 (total for all years not given),,,https://chemindefer-baiedesomme.fr/fr/decouvrir-l-association/le-materiel/les-diesels/locomotive-diesel-bb-60002?lng=en,preserved railway,387 units were supplied between 1979 and 1984 to various narrow gauge railways,
+RS-088-028,track_gauge,"750, 760, 785, 790 and 1,000 mm",mm,,https://chemindefer-baiedesomme.fr/fr/decouvrir-l-association/le-materiel/les-diesels/locomotive-diesel-bb-60002?lng=en,preserved railway,"(750, 760, 785, 790 and 1000mm gauge).",
+RS-088-028,weight,32 t (weight state not given),t,,https://chemindefer-baiedesomme.fr/fr/decouvrir-l-association/le-materiel/les-diesels/locomotive-diesel-bb-60002?lng=en,preserved railway,weighing 32 metric tons,
+RS-088-028,power,450 hp,hp,,https://chemindefer-baiedesomme.fr/fr/decouvrir-l-association/le-materiel/les-diesels/locomotive-diesel-bb-60002?lng=en,preserved railway,"They were fitted with a 450hp Maybach motor, a hydraulic transmission and could reach a speed of 40 km/h.",
+RS-088-028,top_speed,maximum: 40 km/h,km/h,,https://chemindefer-baiedesomme.fr/fr/decouvrir-l-association/le-materiel/les-diesels/locomotive-diesel-bb-60002?lng=en,preserved railway,"They were fitted with a 450hp Maybach motor, a hydraulic transmission and could reach a speed of 40 km/h.",
+RS-088-028,known_faults,Limited view from the central cab,,,https://chemindefer-baiedesomme.fr/fr/decouvrir-l-association/le-materiel/les-diesels/locomotive-diesel-bb-60002?lng=en,preserved railway,the only drawback being sub-optimum visibility from its central cab.,
+RS-088-029,name,MÁV class M44,,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,"M44,209",
+RS-088-029,kind,diesel,,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,dízel-villamos tolatómozdony,diesel-electric shunting locomotive
+RS-088-029,country,Hungary,,,https://en.wikipedia.org/wiki/M%C3%81V_Class_M44,Wikipedia,MÁV needed a heavy shunting locomotive to replace the previously used old and obsolete steam locomotives,
+RS-088-029,railroad,MÁV (Hungarian State Railways),,,https://en.wikipedia.org/wiki/M%C3%81V_Class_M44,Wikipedia,MÁV needed a heavy shunting locomotive to replace the previously used old and obsolete steam locomotives,
+RS-088-029,maker,"Ganz, later Ganz-MÁVAG, Budapest",,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,"Ganz, Budapest, 1954","Ganz, Budapest, 1954"
+RS-088-029,first_built,1954,,,https://en.wikipedia.org/wiki/M%C3%81V_Class_M44,Wikipedia,built from 1954 to 1971.,
+RS-088-029,last_built,1971 (Wikipedia text; its data box says 1976),,,https://en.wikipedia.org/wiki/M%C3%81V_Class_M44,Wikipedia,built from 1954 to 1971.,
+RS-088-029,number_built,926 (all customers),,,https://en.wikipedia.org/wiki/M%C3%81V_Class_M44,Wikipedia,Total produced: 926,
+RS-088-029,wheel_arrangement,Bo'Bo',,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,Bo' Bo',
+RS-088-029,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/M%C3%81V_Class_M44,Wikipedia,"Gauge: 1,435 mm (4 ft 8+1⁄2 in)",
+RS-088-029,length,"11,240 mm overall",mm,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,11240 mm,table cell 'full length'
+RS-088-029,weight,"61.8 t (kiszerelt tömeg, weight without supplies)",t,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,"61,8 t",table cell 'weight without supplies'
+RS-088-029,power,440 kW,kW,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,440 kW,table cell 'engine power'
+RS-088-029,top_speed,maximum: 80 km/h,km/h,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,80 km/h,table cell 'highest speed'
+RS-088-029,capacity,fuel: 1 t,t,,https://en.wikipedia.org/wiki/M%C3%81V_Class_M44,Wikipedia,Fuel capacity: 1 t,
+RS-088-029,what_it_pulled,Shunting,,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,dízel-villamos tolatómozdony,diesel-electric shunting locomotive
+RS-088-029,survivors_today,"M44,209 at the Hungarian Railway History Park, Budapest (page checked December 26, 2026); no overall count",,2026,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,"M44,209",
+RS-088-030,name,MÁV class M63,,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,"M63,003",
+RS-088-030,kind,diesel,,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,dízel-villamos gyorsvonati mozdony,diesel-electric express train locomotive
+RS-088-030,country,Hungary,,,https://trid.trb.org/View/19180,engineering journal,"SERIES PRODUCTION FOR HUNGARIAN RAILWAYS OF 2,700 HP DIESEL-ELECTRICS",
+RS-088-030,railroad,MÁV (Hungarian State Railways),,,https://trid.trb.org/View/19180,engineering journal,completed extensive service-trial running on Hungarian State Railways for which it has placed orders.,
+RS-088-030,maker,"Ganz-MÁVAG, Budapest",,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,"Ganz-MÁVAG, Budapest, 1975",
+RS-088-030,first_built,1970,,,https://en.wikipedia.org/wiki/List_of_Hungarian_locomotives,Wikipedia,1970–1975,
+RS-088-030,last_built,1975,,,https://en.wikipedia.org/wiki/List_of_Hungarian_locomotives,Wikipedia,1970–1975,
+RS-088-030,number_built,10,,,https://en.wikipedia.org/wiki/List_of_Hungarian_locomotives,Wikipedia,10,
+RS-088-030,wheel_arrangement,Co'Co',,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,Co' Co',
+RS-088-030,length,"19,540 mm overall",mm,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,19540 mm,table cell 'full length'
+RS-088-030,weight,"120 t (kiszerelt tömeg, weight without supplies)",t,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,120 t,table cell 'weight without supplies'
+RS-088-030,power,"2,700 hp",hp,1974,https://trid.trb.org/View/19180,engineering journal,"Ganz-MAVAG Co-Co designed for 3,000 hp introduced at 2,700 hp in two variants for 130 and 160 km/h",
+RS-088-030,power,"2,000 kW (museum)",kW,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,2000 kW,table cell 'engine power'
+RS-088-030,top_speed,"maximum: 130 km/h (M63,003)",km/h,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,130 km/h,table cell 'highest speed'
+RS-088-030,top_speed,design: variants for 130 and 160 km/h,km/h,1974,https://trid.trb.org/View/19180,engineering journal,"Ganz-MAVAG Co-Co designed for 3,000 hp introduced at 2,700 hp in two variants for 130 and 160 km/h",
+RS-088-030,fuel_or_current,diesel-electric; Pielstick engine,,,https://trid.trb.org/View/19180,engineering journal,Pielstick quick-running engines and Ganz Electric designed-and-built electrics incoporating rheostatic braking,
+RS-088-030,what_it_pulled,Express trains,,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,dízel-villamos gyorsvonati mozdony,diesel-electric express train locomotive
+RS-088-030,survivors_today,"M63,003 at the Hungarian Railway History Park, Budapest (page checked December 26, 2026)",,2026,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,"M63,003",
+RS-088-031,name,MÁV class M31,,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,"M31,2035",
+RS-088-031,kind,diesel,,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,dízel-hidraulikus tolatómozdony,diesel-hydraulic shunting locomotive
+RS-088-031,country,Hungary,,,https://en.wikipedia.org/wiki/List_of_Hungarian_locomotives,Wikipedia,"Ganz–MÁVAG, Budapest",
+RS-088-031,railroad,MÁV (Hungarian State Railways),,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,"M31,2035",MÁV class and running number in the museum's list
+RS-088-031,maker,"Ganz-MÁVAG, Budapest",,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,"Ganz-MÁVAG, 1959",
+RS-088-031,first_built,1958,,,https://en.wikipedia.org/wiki/List_of_Hungarian_locomotives,Wikipedia,1958–1960,
+RS-088-031,last_built,1960,,,https://en.wikipedia.org/wiki/List_of_Hungarian_locomotives,Wikipedia,1958–1960,
+RS-088-031,number_built,53,,,https://en.wikipedia.org/wiki/List_of_Hungarian_locomotives,Wikipedia,53,
+RS-088-031,wheel_arrangement,C,,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,C,table cell 'axle arrangement'
+RS-088-031,length,"10,095 mm overall",mm,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,10095 mm,table cell 'full length'
+RS-088-031,weight,"45 t (kiszerelt tömeg, weight without supplies)",t,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,45 t,table cell 'weight without supplies'
+RS-088-031,power,300 kW,kW,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,300 kW,table cell 'engine power'
+RS-088-031,top_speed,maximum: 31 or 62 km/h (two figures given),km/h,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,31/62 km/h,table cell 'highest speed'
+RS-088-031,what_it_pulled,Shunting,,,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,dízel-hidraulikus tolatómozdony,diesel-hydraulic shunting locomotive
+RS-088-031,survivors_today,"M31,2035 at the Hungarian Railway History Park, Budapest (page checked December 26, 2026)",,2026,https://vasuttortenetipark.hu/dizelmozdonyok/,museum,"M31,2035",
+RS-088-032,name,JŽ class 731 (Jenbacher licence),,,https://dlib.si/stream/URN:NBN:SI:DOC-L6LAJ90R/10411675-beaf-428e-8ca4-8a899a31f66b/PDF,other site,"Prva med njimi je bila dizel-hidravlična lokomotiva SŽ 731 (Jembah),","The first among them was the diesel-hydraulic locomotive SŽ 731 (Jembah),"
+RS-088-032,kind,diesel,,,https://dlib.si/stream/URN:NBN:SI:DOC-L6LAJ90R/10411675-beaf-428e-8ca4-8a899a31f66b/PDF,other site,"Prva med njimi je bila dizel-hidravlična lokomotiva SŽ 731 (Jembah),","The first among them was the diesel-hydraulic locomotive SŽ 731 (Jembah),"
+RS-088-032,country,Yugoslavia,,,https://dlib.si/stream/URN:NBN:SI:DOC-L6LAJ90R/10411675-beaf-428e-8ca4-8a899a31f66b/PDF,other site,"podpisane so bile pogodbe o prenosu licence za gradnjo premikalnih lokomotiv z avstrijskim Jenbacher Werke (SŽ 731),","contracts were signed for the transfer of a licence to build shunting locomotives with the Austrian Jenbacher Werke (SŽ 731),"
+RS-088-032,railroad,"Yugoslav Railways (JŽ), later Slovenian (SŽ 731) and Croatian (HŽ 2131) railways",,,https://en.wikipedia.org/wiki/H%C5%BD_series_2131,Wikipedia,is a diesel locomotive series on Croatian Railways,
+RS-088-032,maker,"Đuro Đaković, Slavonski Brod, under Jenbacher Werke licence",,,https://dlib.si/stream/URN:NBN:SI:DOC-L6LAJ90R/10411675-beaf-428e-8ca4-8a899a31f66b/PDF,other site,"licenčno zgrajenih v tovarni ĐĐ Slavonski Brod (DML 100/180, DHL 200/300/400/600, serije 731, 732, 642 ...).","built under licence at the ĐĐ works in Slavonski Brod (DML 100/180, DHL 200/300/400/600, series 731, 732, 642 ...)."
+RS-088-032,maker,No. 2 131 001 by Jenbacher Werke,,,https://hrcak.srce.hr/file/460794,engineering journal,"proizvedena 1957. godine u tvornici Jenbach Werke AG, a trenutačno se nalazi u depou u Sisku","built in 1957 at the Jenbach Werke AG works, and currently in the depot at Sisak"
+RS-088-032,first_built,"1957 (No. 2 131 001, by Jenbacher Werke)",,,https://hrcak.srce.hr/file/460794,engineering journal,"proizvedena 1957. godine u tvornici Jenbach Werke AG, a trenutačno se nalazi u depou u Sisku","built in 1957 at the Jenbach Werke AG works, and currently in the depot at Sisak"
+RS-088-032,wheel_arrangement,C,,,https://en.wikipedia.org/wiki/H%C5%BD_series_2131,Wikipedia,UIC: C,
+RS-088-032,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/H%C5%BD_series_2131,Wikipedia,"Gauge: 1,435 mm (4 ft 8+1⁄2 in)",
+RS-088-032,length,9.500 m,m,,https://en.wikipedia.org/wiki/H%C5%BD_series_2131,Wikipedia,Length: 9.500 m,
+RS-088-032,weight,42 t (weight state not given),t,,https://dlib.si/stream/URN:NBN:SI:DOC-L6LAJ90R/10411675-beaf-428e-8ca4-8a899a31f66b/PDF,other site,"SŽ 731, 42 ton","SŽ 731, 42 tonnes"
+RS-088-032,power,340 hp,hp,,https://en.wikipedia.org/wiki/H%C5%BD_series_2131,Wikipedia,Power output: 340 hp,
+RS-088-032,top_speed,maximum: 30 or 60 km/h (two figures given),km/h,,https://en.wikipedia.org/wiki/H%C5%BD_series_2131,Wikipedia,Maximum speed: 30/60 km/h,
+RS-088-032,what_it_pulled,Shunting,,,https://dlib.si/stream/URN:NBN:SI:DOC-L6LAJ90R/10411675-beaf-428e-8ca4-8a899a31f66b/PDF,other site,"podpisane so bile pogodbe o prenosu licence za gradnjo premikalnih lokomotiv z avstrijskim Jenbacher Werke (SŽ 731),","contracts were signed for the transfer of a licence to build shunting locomotives with the Austrian Jenbacher Werke (SŽ 731),"
