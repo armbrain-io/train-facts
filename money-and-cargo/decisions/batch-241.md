@@ -4,7 +4,7 @@
 - The line was in New Granada (Colombia) in the 1850s. Its rows are filed under Panama, as in batch 057.
 - The Panama Railroad accounts for 1857 and 1912-13 are not repeated: batches 057 and 087 have them.
 - Costa Rica's book prints "C" for colones; its finance page spells the word. Prices there are undated, so year is empty.
-- The Honduras handbook title page was not reached. Its folded map is copyright 1894. Years are empty and the money stays "$ (as printed)" or "cents (as printed)".
+- The Honduras handbook title page reads 1892, revised to March 1, 1894. It does not date the prices, so years are empty and the money stays "$ (as printed)" or "cents (as printed)".
 - Ranges: the amount is the low end and the summary gives the range.
 - Average income per ton and per passenger is printed by the report. It is not a ticket or rate-sheet price.
 ## Totals checked
@@ -16,4 +16,7 @@
 - Steamship fares and rates in the 1861 book, and Gulf of Nicoya boat fares in the French book, are not railway rates.
 - openknowledge.worldbank.org and HathiTrust were not opened.
 ## Gaps
-- No records for El Salvador. Nothing after 1915. No railway pay, fuel or freight tariff found.
+- No records for El Salvador. Nothing after 1915. No railway pay or freight tariff found. The French book (scan page 64) says the Pacific Railway spent C 100,000 a year on fuel; it is undated and was not added as a record.
+
+## After the check
+- 101 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
