@@ -31,3 +31,6 @@ Read on December 25, 2026. Every cited page was opened in the browser as a page 
 
 ## Gaps
 - Nothing for 1906 and 1907 (see leads: 1906 and 1910 volumes). No goods by kind, no freight tariffs, no pay by single job, no passenger numbers.
+
+## After the check
+- 84 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
