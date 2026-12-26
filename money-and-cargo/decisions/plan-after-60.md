@@ -32,3 +32,6 @@ All planned batches through 230 are finished apart from 075, which waits for 3 J
 
 ## Batches 277 to 296
 - Countries still thin on pay and fares get a second search, then pay by job in large countries, then more second rechecks.
+
+## Batches 297 to 316
+- Pay by job in large countries, countries still with no rows, and more second rechecks.

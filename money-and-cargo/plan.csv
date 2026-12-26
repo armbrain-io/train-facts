@@ -73,7 +73,7 @@ batch,country_or_region,from_year,to_year,scope,run_order
 072,Canada,1900,1969,thin decades,72
 073,United States,1900,1939,missing wages and fares,73
 074,Unusual cargo worldwide,1830,2026,,74
-075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",296
+075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",316
 076,United States,2000,2026,thin decades,75
 077,Britain,1990,2026,thin decades,76
 078,France,1950,2001,thin decades,77
@@ -295,3 +295,23 @@ batch,country_or_region,from_year,to_year,scope,run_order
 294,Australia and New Zealand,1854,1900,railway pay by job from government gazettes,293
 295,"Greece, Romania, Portugal and Hungary",1860,1970,passenger fares and railway pay,294
 296,Older batches,1830,2026,second recheck of early China records,295
+297,"Libya, Suriname, Reunion and other countries with no rows",1850,2026,second search,296
+298,Poland,1845,1990,railway pay by job and fares,297
+299,France,1880,1975,railway pay by job,298
+300,Germany,1850,1945,railway pay by job,299
+301,India,1860,1975,railway pay by job,300
+302,"Argentina, Brazil, Chile and Peru",1860,1975,railway pay by job,301
+303,Egypt and Sudan,1855,1975,railway pay by job and fares,302
+304,American Civil War: Union and Confederate railroads,1861,1865,"pay, rates and prices, second search",303
+305,Texas,1850,1919,railroad pay by job and everyday prices,304
+306,Older batches,1830,2026,second recheck of early Civil War records,305
+307,China,1930,1975,railway pay by job and fares,306
+308,New Zealand,1863,1975,railway pay and fares from official yearbooks,307
+309,Worldwide,1860,1975,"unusual cargo rates, second search outside Australia",308
+310,Older batches,1830,2026,second recheck of early Japan records,309
+311,Russia and the Soviet Union,1860,1990,"railway pay by job, other years",310
+312,"Belgium, Switzerland, Luxembourg and the Netherlands",1920,2026,"fares and accounts, second search",311
+313,United States,1870,1919,passenger fares on small lines,312
+314,Britain,1840,1919,railway pay by job,313
+315,Older batches,1830,2026,second recheck of early Texas records,314
+316,"Cuba, Puerto Rico and Dominican Republic",1850,1975,"railway pay, rates and accounts",315

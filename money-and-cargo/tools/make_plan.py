@@ -294,6 +294,29 @@ EXTRA += [
     ("Older batches", "1830", "2026", "second recheck of early China records"),
 ]
 
+EXTRA += [
+    ("Libya, Suriname, Reunion and other countries with no rows", "1850", "2026", "second search"),
+    ("Poland", "1845", "1990", "railway pay by job and fares"),
+    ("France", "1880", "1975", "railway pay by job"),
+    ("Germany", "1850", "1945", "railway pay by job"),
+    ("India", "1860", "1975", "railway pay by job"),
+    ("Argentina, Brazil, Chile and Peru", "1860", "1975", "railway pay by job"),
+    ("Egypt and Sudan", "1855", "1975", "railway pay by job and fares"),
+    ("American Civil War: Union and Confederate railroads", "1861", "1865", "pay, rates and prices, second search"),
+    ("Texas", "1850", "1919", "railroad pay by job and everyday prices"),
+    ("Older batches", "1830", "2026", "second recheck of early Civil War records"),
+    ("China", "1930", "1975", "railway pay by job and fares"),
+    ("New Zealand", "1863", "1975", "railway pay and fares from official yearbooks"),
+    ("Worldwide", "1860", "1975", "unusual cargo rates, second search outside Australia"),
+    ("Older batches", "1830", "2026", "second recheck of early Japan records"),
+    ("Russia and the Soviet Union", "1860", "1990", "railway pay by job, other years"),
+    ("Belgium, Switzerland, Luxembourg and the Netherlands", "1920", "2026", "fares and accounts, second search"),
+    ("United States", "1870", "1919", "passenger fares on small lines"),
+    ("Britain", "1840", "1919", "railway pay by job"),
+    ("Older batches", "1830", "2026", "second recheck of early Texas records"),
+    ("Cuba, Puerto Rico and Dominican Republic", "1850", "1975", "railway pay, rates and accounts"),
+]
+
 for r, a, b, sc in EXTRA:
     add(r, a, b, sc)
     order.append(len(P))
