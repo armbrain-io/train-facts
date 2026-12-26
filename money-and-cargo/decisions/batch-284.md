@@ -13,3 +13,13 @@
 - Gaps: only 1906 and 1909 are covered. Nothing for 1850 to 1905 or 1920 to 1970, and no single-ticket fares or everyday prices.
 - No site refused in this batch. Sites refused earlier (listed in earlier Italian decisions files) were not tried.
 - The page fetcher was used only to find tables. No figure comes from it.
+
+## Independent check
+- All 88 records were compared with the scanned pages. No amount, job, class, unit or date had to change. Changes are in batch-284-check.csv.
+- All 17 stored page links were loaded exactly as written and each opens the cited page.
+- Two spots on the 1909 page 4 are worn. The 2nd class, 1 month, 19 to 20 km price (36) has a broken first digit; it was read at 400 percent zoom and agrees with the rest of its row (54, 72, 90 ... 234). The "91" in the band 91 to 100 km has a broken 9 and stands between the bands 81 to 90 and 101 to 110.
+- Site terms (home page of gazzettaufficiale.it): "La riproduzione dei testi forniti nel formato elettronico è consentita purché venga menzionata la fonte, il carattere non autentico e gratuito." Reproduction is allowed if the source, and the non-authentic and free nature of the text, are stated. So: the source is the Gazzetta Ufficiale website, whose electronic text is free and not the authentic version; the printed gazette prevails.
+- No duplicates found in the pay and fare files of other batches for Italy, 1900 to 1919.
+
+## After the check
+- 88 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
