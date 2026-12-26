@@ -1,0 +1,25 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-222-001,Bulgaria,,1970,everyday price,mixed bread (Mischbrot),0.15,leva,kilogram,Average state shop price for the year. Lw is the lev.
+COST-222-002,Bulgaria,,1973,everyday price,mixed bread (Mischbrot),0.15,leva,kilogram,Average state shop price for the year. Lw is the lev. It did not change from 1970 to 1973.
+COST-222-003,Bulgaria,,1970,everyday price,pork (Schweinefleisch),2.14,leva,kilogram,Average state shop price for the year. Lw is the lev.
+COST-222-004,Bulgaria,,1974,everyday price,potatoes (Kartoffeln),0.15,leva,kilogram,Average state shop price for the year. Lw is the lev.
+COST-222-005,Bulgaria,,1970,everyday price,men's shoes with leather soles (Herrenschuhe mit Ledersohle),15.00,leva,other: pair (P),Average state shop price for the year. Lw is the lev.
+COST-222-006,Bulgaria,,1970,everyday price,"mixed hard coal (Steinkohle, gemischt)",18.00,leva,metric ton,"Average state shop price for the year. Lw is the lev. The shop price list starts on the page before. This is what a household paid, not the railway."
+COST-222-007,Bulgaria,,1973,everyday price,"mixed hard coal (Steinkohle, gemischt)",18.00,leva,metric ton,"Average state shop price for the year. Lw is the lev. The shop price list starts on the page before. This is what a household paid, not the railway."
+COST-222-008,Bulgaria,,1970,everyday price,"a month's pay on a state farm (Landwirtschaft, Staatsgüter)",104.2,leva,month,Average gross pay per month on state farms. It counts the value of pay in kind and lodging.
+COST-222-009,Bulgaria,,1972,everyday price,"a month's pay on a state farm (Landwirtschaft, Staatsgüter)",116.8,leva,month,Average gross pay per month on state farms. It counts the value of pay in kind and lodging.
+COST-222-010,Yugoslavia,,1970,everyday price,bread (Brot),2.30,dinars,kilogram,Average shop price for the year. Bread from flour type 400 (footnote a).
+COST-222-011,Yugoslavia,,1975,everyday price,bread (Brot),5.08,dinars,kilogram,Average shop price for the year. Bread from flour type 500.
+COST-222-012,Yugoslavia,,1980,everyday price,bread (Brot),11.08,dinars,kilogram,Average shop price for the year. Bread from flour type 500.
+COST-222-013,Yugoslavia,,1970,everyday price,firewood (Brennholz),103.00,dinars,other: cubic meter,"Average shop price for the year. This is what a household paid, not the railway."
+COST-222-014,Yugoslavia,,1975,everyday price,firewood (Brennholz),331.00,dinars,other: cubic meter,"Average shop price for the year. This is what a household paid, not the railway."
+COST-222-015,Yugoslavia,,1980,everyday price,firewood (Brennholz),859.00,dinars,other: cubic meter,"Average shop price for the year. This is what a household paid, not the railway."
+COST-222-016,Yugoslavia,,1970,everyday price,lignite (Lignit),132.00,dinars,metric ton,"Average shop price for the year. This is what a household paid, not the railway."
+COST-222-017,Yugoslavia,,1975,everyday price,lignite (Lignit),406.00,dinars,metric ton,"Average shop price for the year. This is what a household paid, not the railway."
+COST-222-018,Yugoslavia,,1980,everyday price,lignite (Lignit),926.00,dinars,metric ton,"Average shop price for the year. This is what a household paid, not the railway."
+COST-222-019,Yugoslavia,,1970,everyday price,brown coal (Braunkohle),193.00,dinars,metric ton,"Average shop price for the year. This is what a household paid, not the railway."
+COST-222-020,Yugoslavia,,1975,everyday price,brown coal (Braunkohle),602.00,dinars,metric ton,"Average shop price for the year. This is what a household paid, not the railway."
+COST-222-021,Yugoslavia,,1980,everyday price,brown coal (Braunkohle),1390.00,dinars,metric ton,"Average shop price for the year. This is what a household paid, not the railway."
+COST-222-022,Romania,,1970,everyday price,a month's pay of a farm worker (Landwirtschaft),1124,lei,month,Average net pay per month of workers in agriculture.
+COST-222-023,Romania,,1975,everyday price,a month's pay of a farm worker (Landwirtschaft),1446,lei,month,Average net pay per month of workers in agriculture.
+COST-222-024,Romania,,1980,everyday price,a month's pay of a farm worker (Landwirtschaft),2066,lei,month,Average net pay per month of workers in agriculture.
