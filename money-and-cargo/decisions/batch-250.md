@@ -16,3 +16,7 @@
 - The World Bank server gave error 500 twice for links with "?n=" added; the plain links worked. No site refused a page.
 - Page links: the exact stored link was loaded for the profit and loss page, all handbook pages and the Sudan 1982 page 5. The import and export table pages (61 and 62) and the German report pages were seen by turning pages or with another "?n=" value.
 - Gaps: Egypt before 1880, the 1920s, the 1950s and after 1988; freight rates and fares; railway pay by job. The 1951 report on Egypt and the 1914 guide were not opened in this batch for lack of budget.
+- Independent check: every figure was read again on the scan and all column sums were redone. No amount changed and no record was removed. The Sudan 1982 title link pointed to a map page (5) and now points to page 3, where the report's name is printed. All stored links were opened. Changes are listed in batch-250-check.csv.
+
+## After the check
+- 87 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
