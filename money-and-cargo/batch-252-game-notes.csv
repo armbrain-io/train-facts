@@ -1,0 +1,4 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+New Zealand,1930s,"Upkeep of rolling stock cost £1,220,102 in the year to March 1934 and £1,406,685 in the year to March 1936.",,,A yearly repair bill in which rolling stock costs more than track.,COST-252-003 COST-252-006 COST-252-001 COST-252-004,medium
+New Zealand,1940s,"In 1943-44 wool earned 4.53d. a ton-mile and meat 3.91d., while brown coal earned 1.38d. and farm lime 1.47d.",,,Brown coal brings many tons at a low rate; wool brings fewer tons at a high rate.,RATE-252-009 RATE-252-006 RATE-252-013 RATE-252-011 SHIP-252-012 SHIP-252-019,medium
+New Zealand,2020s,Fares rise with the number of zones: an adult paying cash paid $3.00 for one zone and $23.50 for 14 zones in 2026.,,,"Zone fares: price a trip by zones crossed, and sell a 30-day pass beside the single ticket.",FARE-252-001 FARE-252-014 FARE-252-018 FARE-252-025,medium
