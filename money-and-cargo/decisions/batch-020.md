@@ -37,3 +37,7 @@
 
 ## Book date (added later)
 - The railway reform book cited here as 1865 prints 1864 on its title page. Summaries and source labels were corrected.
+
+## Second recheck
+- Logged as batch 270 (see `batch-270.md`). All 99 records kept, no amount changed; 91 records and one game note had quote, summary or field fixes.
+- Two notes above are out of date: the "1865 book" is dated 1864, and the page after the farm table does give bread, meat and butter per pound (they are recorded in batch 092).
