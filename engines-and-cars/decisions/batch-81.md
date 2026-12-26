@@ -1,0 +1,123 @@
+
+## Checking (2026-12-25 19:46 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-81-check.csv. Dropped: 011 (already held as RS-076-012), 012 (a conversion of RS-013-019) and 027 (a general export model, no source that it was first built for Mexico).
+- 13 records have a usable picture (Commons only was searched).
+- 025 and 026 rest only on Wikipedia; 004 rests mostly on it.
+- Two pictures that could not be tied to their type were removed (009, 021).
+- No record for Uruguay, Paraguay, Colombia or Ecuador: nothing solid found.
+
+## Calls and gaps by record
+
+- RS-081-001: The printed page has scanning errors ('pows', 'Buesos'); quotes keep them.
+- RS-081-001: 'Second largest in the world' is the newspaper's claim and was left out of the row.
+- RS-081-001: The New Zealand Herald version of the story did not load (site protection page).
+- RS-081-001: searched, none found: left side, front, cab, drawing
+- RS-081-001 (pictures): Wikimedia Commons searched only; no picture of this type found
+- RS-081-002: The journal reports the weight and size complaint as critics' words.
+- RS-081-002: Sources differ slightly on the end: scrapped 1961 (Ámbito), withdrawn by 1962 (journal).
+- RS-081-002: The body was two units permanently joined (Diario de Cuyo); the locomotive is counted as one.
+- RS-081-002: Power (2,900 HP) and speed (150 km/h) were removed: they appear only in a signed reader comment on the La Capital photo page.
+- RS-081-002: Diario de Cuyo gives the public showing as 16 to 20 October 1951.
+- RS-081-002: searched, none found: left side, front, cab, drawing
+- RS-081-002 (pictures): Wikimedia Commons searched only; no picture of this type found
+- RS-081-003: Wikipedia is used only where no better page was found (gauge, weight, last year, railway).
+- RS-081-003: The build span differs: 1957 (Trains) against 1957-1959 (Wikipedia).
+- RS-081-003: searched, none found: cab, drawing
+- RS-081-004: Mostly Wikipedia, because no better open page was found.
+- RS-081-004: The total is disputed: 280 contracted (Wikipedia), 210 completed (Pasado Abierto journal). Wikipedia's own parts (130 and 145) do not add up to 280, and 6201 to 6350 is 150 numbers.
+- RS-081-004: Infobox power of 1036 HP conflicts with the text (1300 and 1050 HP), so it was left out.
+- RS-081-004: searched, none found: cab, drawing
+- RS-081-004 (pictures): The number on the cab side in P02 is not fully readable.
+- RS-081-004 (pictures): Commons files Gaia locom 1962.jpg (no author) and Gaia pipinas 1978.jpg (copied from another site) were left out because their public-domain tags do not show who held the rights.
+- RS-081-005: Contract date differs: July 2010 (Railway Gazette), December 2009 (Wikipedia).
+- RS-081-005: US$20m for 20 locomotives looks low but is what the page prints.
+- RS-081-005: Wikipedia gives 120 tonnes for the series, not for each version.
+- RS-081-005: searched, none found: drawing
+- RS-081-005 (pictures): A cab-interior file exists on Commons (CNR CKD8 Cabin.jpg); not added because of the two-picture limit.
+- RS-081-006: Weight differs: 111 t part-loaded (maker), 114 tonnes (Wikipedia). The maker's figure is used.
+- RS-081-006: searched, none found: cab, drawing
+- RS-081-007: Total built not found: the maker said in 2014 that ten were in production; the 2021 article covers two.
+- RS-081-007: The 2021 year comes from the magazine issue (November 2021).
+- RS-081-007: Sources give 3,000 HP gross and a 3,300 hp engine; both kept.
+- RS-081-007: searched, none found: cab, drawing
+- RS-081-008: The CDD6A1 product page names no buyer; it is matched to the Belgrano order by gauge, country, engine power and the 80 km/h that the government page also gives. The government fleet page lists the type as 'CMEC DD6-A1'.
+- RS-081-008: Number differs: 20 at first, 30 (International Railway Journal, 2017, with 10 more of standard gauge), 40 for the Belgrano line (government, 2018).
+- RS-081-008: The product page prints the gauge as '1,000m', a misprint, so the Railway Gazette figure is used.
+- RS-081-008: Checker: the type match stands. The product page names CRRC Ziyang as maker, Argentine narrow gauge, and a 2,200 kW engine, as the order reports do. The 40 may include the 10 standard-gauge engines, which the International Railway Journal says Qishuyan was building.
+- RS-081-008: searched, none found: cab, drawing
+- RS-081-008 (pictures): The P01 caption names CSR as maker; the record gives CRRC Ziyang. The locomotive was matched by number, gauge and railway.
+- RS-081-009: Kept apart from the metre-gauge type because a different CRRC works built it on another gauge.
+- RS-081-009: The government fleet page uses the label CMEC DD6-A1 for both the broad-gauge and metre-gauge engines; CMEC is not the builder. The builder's own type name was not found.
+- RS-081-009: The first delivery year is read from a February 2017 article that says mid-December.
+- RS-081-009: searched, none found: cab, drawing
+- RS-081-009 (pictures): P01 removed by the picture checker. Caption names only a CRRC locomotive of Trenes Argentinos Cargas at Rufino. The operator has several CRRC types on three gauges, and neither caption nor record ties this number or place to the broad-gauge type.
+- RS-081-010: Axle load differs: 18 t (Stadler sheet), 16 t (Railvolution); the 16 t agrees with 96 t on six axles.
+- RS-081-010: The order date differs: end of 2017 (Stadler), February 2018 (Railvolution).
+- RS-081-010: High-altitude design (Stadler: over 5,000 m; Railvolution: up to 5,000 m) has no row field, so it is only noted here.
+- RS-081-010: searched, none found: left side, front, cab, drawing
+- RS-081-010 (pictures): Wikimedia Commons searched only; no picture of this type found
+- RS-081-011: dropped. True
+- RS-081-012: dropped. True
+- RS-081-017: The sheet prints 'tons' on a British maker's page; converted as long tons.
+- RS-081-017: The tank gallons are taken as imperial, because the maker is British; the sheet does not say.
+- RS-081-017: The Science Museum photograph list calls No. 702 of this railway a Co-Co; the maker's sheet and the museum model say A1A-A1A, which is used.
+- RS-081-017: searched, none found: cab, front, drawing
+- RS-081-017 (pictures): The caption gives 1953 as the building year; the record gives 1954.
+- RS-081-018: Only the museum archive entry was found and usable. 1938 is the contract year, so first_built is left empty.
+- RS-081-018: 'EE Co' is read as English Electric Company; the list is of its photographs.
+- RS-081-018: searched, none found: front, cab, drawing
+- RS-081-018 (pictures): Public-domain tag rests on a Brazilian rule for old media; nothing shows the English maker gave up its rights, so DO NOT USE.
+- RS-081-018 (pictures): Which end of the locomotive is the front is not sourced; "right side" takes the cab end as the front.
+- RS-081-019: The American ML 4000 is already held as RS-012-003; this is the separate metre-gauge build for Brazil.
+- RS-081-019: No power or weight is given, because the page's figures are for the American version.
+- RS-081-019: Wikipedia ties the end of service in the 1980s to the arrival of the DDM45, but its DDM45 page dates that type to 1970-1976, so no retirement date is given.
+- RS-081-019: Checked: the Niles Canyon Railway's SP 9010 pages now support the dates, the total and the lack of survivors; the rest is Wikipedia.
+- RS-081-019: searched, none found: front, cab, drawing
+- RS-081-019 (pictures): Public-domain tag with an unknown author, so DO NOT USE.
+- RS-081-020: The fleet figure of 71 is dated 2008.
+- RS-081-020: searched, none found: cab, drawing
+- RS-081-021: The thesis is a study of wheel wear on the Vitória a Minas railway, so its fleet table is taken as that railway's.
+- RS-081-021: The page also lists ALL, VLI and Brado as users; the first customer is not stated, so the railroad here is a main user.
+- RS-081-021: first_built left empty: the thesis says only the 1990s.
+- RS-081-021: Checked: the thesis table gives 4,000 hp for every Dash 9 type on the railway, so the power stands whichever row is the BB40-9W; its fleet counts (Dash 9W 72, Dash 9WN 69, Dash 9M 12) are not used.
+- RS-081-021: searched, none found: cab, drawing
+- RS-081-021 (pictures): P01 removed by the picture checker. Caption names only the Vitoria a Minas railway, not the model; the railway has several GE types and the type rests on a Commons category alone.
+- RS-081-022: The standard SD70ACe is held as RS-013-007; this is the separate metre-gauge type.
+- RS-081-022: Wikipedia's table gives 85 for VLI plus two demonstrators built in Brazil; no literal cell text was captured, so that total is not filed.
+- RS-081-022: kind rests on the locomotive series named in the quote.
+- RS-081-022: searched, none found: left side, front, cab, drawing
+- RS-081-022 (pictures): Wikimedia Commons searched only; no picture of this type found
+- RS-081-023: First year not stated, so first_built is empty.
+- RS-081-023: The railmarket article gives BRL 600 million as the ES43BBi investment; Railway Age says that sum covers 27 locomotives from two makers, so it is not filed.
+- RS-081-023: searched, none found: drawing, cab
+- RS-081-023 (pictures): Copied from a VLI press page; the Commons page does not show that VLI gave the licence, so DO NOT USE.
+- RS-081-024: 2026 is the date of the article (October 30, 2026) that reports the first one complete.
+- RS-081-024: Relation to the ES43BBi (RS-081-023) is not stated by the maker's release, so the two are kept apart.
+- RS-081-024: searched, none found: left side, front, cab, drawing
+- RS-081-024 (pictures): Wikimedia Commons searched only; no picture of this type found
+- RS-081-025: Only Wikipedia was found; no maker or railway source opened.
+- RS-081-025: The page title is the source for the model name.
+- RS-081-025: searched, none found: drawing
+- RS-081-025 (pictures): Both pictures show the type later, with a U.S. leasing company. The record says all 60 were built for the Mexican national railway.
+- RS-081-026: Only Wikipedia was found. Wheel arrangement, gauge and power are printed for the U36C family as a whole.
+- RS-081-026: The page dates the whole U36C family to October 1971 - February 1975, with no separate date for the U36CG, so first_built is empty.
+- RS-081-026: searched, none found: cab, drawing
+- RS-081-026 (pictures): Commons has further views of this engine, including a cab-side close-up.
+- RS-081-027: dropped. True
+- RS-081-028: The Chinese DF7G is held as RS-049-019; this is the separate version for Cuba.
+- RS-081-028: The credit is a loan amount, not stated as the exact purchase price.
+- RS-081-028: The first twelve reached Havana in January 2006 (one page says January 15, another reports arrival by January 9); first_built is not stated and is left empty.
+- RS-081-028: Five DF7K-C Bo-Bo shunters in the same 2008 order had too few facts for a record.
+- RS-081-028: searched, none found: cab, drawing, front
+- RS-081-029: The product page does not name Cuba; the TGM8KM model name is the link to the Cuban order.
+- RS-081-029: first_built is the year of the hand-over of the first one.
+- RS-081-029: The fuel figure stands under the table heading "Servicing terminal stocks, kg:".
+- RS-081-029: searched, none found: cab, drawing
+- RS-081-029 (pictures): The uncropped original (Santa Clara freight train.jpg) is also on Commons under CC0.
+- RS-081-030: The Chinese DF8B is held as RS-049-020; this is the separate version for Venezuela.
+- RS-081-030: No year or number built on the maker's page.
+- RS-081-030: The same maker's 2017 DF8B contract for Alpart in Jamaica had no figures or separate model name, so it has no record.
+- RS-081-030: searched, none found: cab, drawing
+- RS-081-031: dropped. no further type with enough allowed sources
+- RS-081-032: dropped. no further type with enough allowed sources

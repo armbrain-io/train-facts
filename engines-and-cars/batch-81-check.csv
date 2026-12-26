@@ -141,3 +141,13 @@ RS-081-028,railroad,Cuba's railways,,no opened page names it
 RS-081-029,number_built (quote),"Under the terms of the contract, the plant is to supply 60 TGM8KM locos to Cuba in 2017-2021.","Under the terms of the contract, the plant is to supply 60 TGM8KM locos to Cuba in 2017-2021",no full stop on the page
 RS-081-029,capacity (fact),,"fuel 4,600 kg",added from page opened in check
 RS-081-029,capacity,,"fuel 4,600 kg",table heading gives the unit (kg)
+RS-081-009,picture P01,https://commons.wikimedia.org/wiki/File:CRRC_tren_cerealero_rufino.jpg,,"Caption names only a CRRC locomotive of Trenes Argentinos Cargas at Rufino. The operator has several CRRC types on three gauges, and neither caption nor record ties this number or place to the broad-gauge type"
+RS-081-009,build notes,"In freight service, No. 9434",,Rested only on the removed picture
+RS-081-021,picture P01,https://commons.wikimedia.org/wiki/File:EFVM_Fund%C3%A3o_3.jpg,,"Caption names only the Vitoria a Minas railway, not the model; the railway has several GE types and the type rests on a Commons category alone"
+RS-081-021,build notes,"In passenger service, No. 1225",,Rested only on the removed picture
+RS-081-003,build notes body_shape,"Narrow hood with walkways and railings on both sides; short high hood ahead of the cab, long hood behind; rounded top edges","Narrow hood with walkways and railings on both sides; a short high hood on one side of the cab and a long hood on the other; rounded top edges. No. 8231 is seen long hood first, No. 8254 short hood first","P01 shows the long hood leading, so ""short hood ahead"" was true of P02 only"
+RS-081-004,build notes body_shape,Long narrow hood behind a cab near one end; short low nose ahead of the cab; walkway with railings,Long hood behind a cab near one end; short low nose ahead of the cab; railings on the front platform,No walkway railing is visible along the hood in either picture
+RS-081-026,build notes colors_and_lettering,"Orange cab, nose and front hood, dark olive green rear hood and pilot, cream lower band and V on the nose, white N de M and 8941","Orange cab sides, nose and front hood; dark olive green cab front, rear hood and pilot; cream lower band and V on the nose; white N de M and 8941",Cab front is dark green in both pictures
+RS-081-029,build notes cab_shape,Full-width cab with a rounded front and arched roof,Full-width cab with angled corner panels at the front and a roof with sloping sides,"Front and roof are made of flat angled panels, not rounded"
+RS-081-028,picture P01 view,right side,three-quarter,The nose and front platform show as well as the side
+RS-081-018,picture decisions,,note on which end is the front,Front end not sourced
