@@ -1,0 +1,4 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Spain,1890s,,,,"A small line whose gross earnings rise from £17,064 to £30,626 in one year (1894 to 1895) but which still swings between a thin profit and a loss.",ACCT-236-037 ACCT-236-038 ACCT-236-039 ACCT-236-040 ACCT-236-041,medium
+Spain,1970s,,,,"Income grows while the load does not: RENFE's goods income rose from 15,050 to 28,685 million pesetas between 1974 and 1978 as its tons fell from 39,667 to 35,823 thousand. A permanent farm worker's day pay rose from 336 to 803 pesetas in the same years.",ACCT-236-001 ACCT-236-005 COST-236-001 COST-236-003,high
+Spain,1980s,,,,"A railway that turns from goods to people: goods earned RENFE more than passengers in 1982, passengers earned more from 1983, and by 1988 the gap was 64,107 to 49,414 million pesetas.",ACCT-236-009 ACCT-236-010 ACCT-236-011 ACCT-236-012 ACCT-236-013 ACCT-236-014 ACCT-236-015,high
