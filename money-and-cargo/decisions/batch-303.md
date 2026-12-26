@@ -17,3 +17,6 @@
 - No railway pay by job was found for either country. Searches in English only; French and Arabic were not tried for lack of budget.
 - No fares for 1855 to 1877, or for 1915 to 1963.
 - The 1885 page with the fare to Ramleh, the Cairo cab and omnibus tables, and the Bedrashen fare were not read.
+
+## After the check
+- 68 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
