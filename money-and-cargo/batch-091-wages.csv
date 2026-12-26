@@ -1,12 +1,12 @@
 id,country,railroad,year,job,amount,currency,per_unit,hours_worked,extras,who_it_covers,summary
 WAGE-091-001,Newfoundland (now part of Canada),,1947,electrician,.90,dollars ($),hour,,,St. John's,"Average pay in St. John's in October 1947. The same job in Halifax, Nova Scotia, paid 1.23 dollars."
 WAGE-091-002,Newfoundland (now part of Canada),,1947,construction labour,.55,dollars ($),hour,,,St. John's,"Average pay in St. John's in October 1947. The same job in Halifax, Nova Scotia, paid .64 dollars."
-WAGE-091-003,Mauritius,,1927,male labourer,1.25,Mauritian rupees (Rs.),day,,,,Average daily wage of a male labourer in 1927. A pound of the cheaper rice cost 0.13 rupees.
-WAGE-091-004,Mauritius,,1928,male labourer,1.25,Mauritian rupees (Rs.),day,,,,Average daily wage of a male labourer in 1928. A pound of the cheaper rice cost 0.10 rupees.
-WAGE-091-005,Mauritius,,1929,male labourer,1.00,Mauritian rupees (Rs.),day,,,,Average daily wage of a male labourer in 1929. A pound of the cheaper rice cost 0.10 rupees.
-WAGE-091-006,Mauritius,,1930,male labourer,0.80,Mauritian rupees (Rs.),day,,,,Average daily wage of a male labourer in 1930. A pound of the cheaper rice cost 0.09 rupees.
-WAGE-091-007,Mauritius,,1931,male labourer,0.75,Mauritian rupees (Rs.),day,,,,Average daily wage of a male labourer in 1931. A pound of the cheaper rice cost 0.08 rupees.
-WAGE-091-008,Mauritius,,1931,agricultural labourer on a monthly contract,10,Mauritian rupees (Rs.),month,40 to 48 per week,"rations, free lodging, and medical attendance",Male agricultural labourers under monthly contract,"Average cash pay in 1931. With food, housing and doctor it was worth 22 rupees a month."
-WAGE-091-009,Mauritius,,1937,labourers under monthly verbal contracts,10,Mauritian rupees (Rs.),month,,"rations, lodgings, medical assistance, etc.",,"Cash pay in 1937, with food and housing on top. Strikes over low wages and a cut in the price of one kind of cane ran until 8 September."
-WAGE-091-010,Mauritius,,1937,chauffeur,35,Mauritian rupees (Rs.),month,,,,Average monthly pay of a private driver.
-WAGE-091-011,Mauritius,,1937,manuring (piece work),15,Mauritian rupees (Rs.),other: acre,,,,Average piece rate for spreading manure on an acre.
+WAGE-091-003,Mauritius,,1927,male labourer,1.25,"rupees (Rs., as printed)",day,,,,Average daily wage of a male labourer in 1927. A pound of the cheaper rice cost 0.13 rupees.
+WAGE-091-004,Mauritius,,1928,male labourer,1.25,"rupees (Rs., as printed)",day,,,,Average daily wage of a male labourer in 1928. A pound of the cheaper rice cost 0.10 rupees.
+WAGE-091-005,Mauritius,,1929,male labourer,1.00,"rupees (Rs., as printed)",day,,,,Average daily wage of a male labourer in 1929. A pound of the cheaper rice cost 0.10 rupees.
+WAGE-091-006,Mauritius,,1930,male labourer,0.80,"rupees (Rs., as printed)",day,,,,Average daily wage of a male labourer in 1930. A pound of the cheaper rice cost 0.09 rupees.
+WAGE-091-007,Mauritius,,1931,male labourer,0.75,"rupees (Rs., as printed)",day,,,,Average daily wage of a male labourer in 1931. A pound of the cheaper rice cost 0.08 rupees.
+WAGE-091-008,Mauritius,,1931,agricultural labourer on a monthly contract,10,"rupees (Rs., as printed)",month,40 to 48 per week,"rations, free lodging, and medical attendance",Male agricultural labourers under monthly contract,"Average cash pay in 1931. With food, housing and doctor it was worth 22 rupees a month."
+WAGE-091-009,Mauritius,,1937,labourers under monthly verbal contracts,10,"rupees (Rs., as printed)",month,,"rations, lodgings, medical assistance, etc.",,"Cash pay in 1937, with food and housing on top. Strikes over low wages and a cut in the price of one kind of cane ran until 8 September."
+WAGE-091-010,Mauritius,,1937,chauffeur,35,"rupees (Rs., as printed)",month,,,,Average monthly pay of a private driver.
+WAGE-091-011,Mauritius,,1937,manuring (piece work),15,"rupees (Rs., as printed)",other: acre,,,,Average piece rate for spreading manure on an acre.

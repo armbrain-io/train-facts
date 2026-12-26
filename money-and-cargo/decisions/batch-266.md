@@ -16,7 +16,10 @@
 
 ## Checks
 - Fares were tested against the printed 3d. a mile. Minna, Zaria, Baro and Naraguta are each 3d lower than that; zoomed in, the digits are as recorded.
-- Luggage by Boat Express is printed cheaper than by ordinary train for all six places. Kept as printed and said in the summaries.
+- Luggage by Boat Express is printed cheaper than by ordinary train for all six places. Kept as printed and said in the summaries, with the page's note that luggage above 22 cwt paid more on the boat train.
+
+- Mauritius pay is in "Rs." The report (page 33) says a new paper rupee based on sterling replaced the Indian rupee by a law of March 1934, and the pay page does not say which rupee it means, so the currency is "as printed".
+- The corrections pasted into the Nigeria handbook do not touch any page used here.
 
 ## Sites and sources skipped
 - archive.org search address (advancedsearch.php): one call refused as too long, three gave a client error. Not used again; pages were found by web search.
@@ -26,3 +29,6 @@
 ## Gaps
 - No fares found for Kenya, Mozambique, Angola, Morocco, Madagascar, Ivory Coast, Nyasaland or Mauritius, and no railway pay for Mauritius (its 1934 report gives none on the pages read).
 - Searches for Castle Line guides, East African handbooks and Moroccan and Malagasy guides gave no readable fare table in the time allowed.
+
+## After the check
+- 96 records kept, none removed. Mauritius currency labels in batch 091 were also changed to "rupees (Rs., as printed)". `tools/build.py` must not be rerun for this batch from the old data file.
