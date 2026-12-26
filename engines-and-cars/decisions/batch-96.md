@@ -1,0 +1,115 @@
+
+## Checking (2026-12-26 05:58 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-96-check.csv.
+- RS-096-032 (Tuhono) was removed: it is ordered, not built. The ID is not reused.
+- 29 records have a usable picture. None for 002 or 022.
+- 021, 022, 025 and 028 lean on Wikipedia. 017 and 019 are thin.
+- 010, 020, 025 and 031 have pictures matched by caption and shape.
+- 002 and 005 share a design with RS-015-004 and RS-015-010; they are kept as separate railway classes.
+
+## Calls and gaps by record
+
+- RS-096-001: Weights disagree (below 15 tons against 23 tons); both kept. The sources do not say which engine fit or loading each covers.
+- RS-096-001: Transport Heritage NSW's side panel says introduced 1927 and withdrawn 1985, against 1923 and 1984 in its own text; the text was used.
+- RS-096-001: Rail Motor Society pages used because the society's collection includes CPH cars.
+- RS-096-001: searched, none found: side, cab, interior, drawing
+- RS-096-002: The survivor is shown by the page itself being the museum's collection entry for Brill Railcar No. 8.
+- RS-096-002: An American Brill Model 55 is RS-015-004; this record covers the South Australian class.
+- RS-096-002: searched, none found: front, side, cab, interior, drawing
+- RS-096-002 (pictures): The page gives a Wikipedia article as the source of the picture, so the tagger's right to license it is not shown: DO NOT USE.
+- RS-096-002 (pictures): Which car is the Model 55 was worked out by comparing with Model 75 No. 41.
+- RS-096-003: Class totals disagree (39 against 35); both kept.
+- RS-096-003: The museum says seating in No. 41 was cut from 61 after a 1940 refit; no literal quote was taken, so it is only noted here.
+- RS-096-003: searched, none found: front, side, cab, interior, drawing
+- RS-096-003 (pictures): P02: tagged public domain for "other reasons" plus a United States tag, photographer not named; the ground outside the United States was not confirmed, so DO NOT USE.
+- RS-096-004: Number built covers Model 250 only, not other Bluebird types.
+- RS-096-004: The survivor is shown by the page being the museum's own collection entry.
+- RS-096-004: searched, none found: side, cab, interior, drawing
+- RS-096-004 (pictures): P02: tagged public domain for "other reasons" plus a United States tag, photographer not named; the ground outside the United States was not confirmed, so DO NOT USE.
+- RS-096-005: The page prints kW beside the pounds of pulling force; that is the source's own slip and the pounds were used.
+- RS-096-005: The general Budd RDC type is RS-015-010; this record covers only the three Commonwealth Railways cars.
+- RS-096-005: searched, none found: front, side, cab, interior, drawing
+- RS-096-006: 2100 class trailer figures are on the museum's page for No. 2112 and are left out here.
+- RS-096-006: searched, none found: side, cab, interior, drawing
+- RS-096-007: The museum lists 219 hp without saying whether that is one engine or both.
+- RS-096-007: The cab arrangement comes from the museum page: 'the 300 class, with a driving station at one end' and 'the 400 class, which had a driving station at each end'.
+- RS-096-007: Page ?p=388 also says cars were constructed in 1954; the 1955 to 1971 range was used.
+- RS-096-007: searched, none found: side, front, cab, interior, drawing
+- RS-096-008: The 670 hp panel figure equals the two 335 hp Cummins engines the page describes.
+- RS-096-008: No builder or total was found on a source allowed by the guide.
+- RS-096-008: searched, none found: cab, interior, drawing
+- RS-096-009: The A$447 million is for life extension, not a new price, so price_new is empty.
+- RS-096-009: The operator's 'Number' row does not say whether it is the number built or the current fleet; labelled as a fleet listing.
+- RS-096-009: searched, none found: cab, interior, drawing
+- RS-096-010: The Waratah entered service about 18 months late according to Railway Gazette.
+- RS-096-010: Railway Technology's 896 seats a train was left out because its page is inconsistent about it.
+- RS-096-010: searched, none found: side, cab, interior, drawing
+- RS-096-011: The operator's 'Number' row does not say whether it is the number built or the current fleet; labelled as a fleet listing.
+- RS-096-011: searched, none found: front, side, cab, interior, drawing
+- RS-096-012: The operator's 'Number' row does not say whether it is the number built or the current fleet; labelled as a fleet listing.
+- RS-096-012: searched, none found: side, cab, interior, drawing
+- RS-096-013: A Transport for NSW fleet update of April 2018 also gives 28 Endeavour cars, due to be replaced by the regional rail project.
+- RS-096-013: The related Xplorer is not a separate record because its operator page gives almost no figures.
+- RS-096-013: The operator's 'Number' row does not say whether it is the number built or the current fleet; labelled as a fleet listing.
+- RS-096-013: searched, none found: side, cab, interior, drawing
+- RS-096-014: searched, none found: side, cab, interior, drawing
+- RS-096-015: The page does not give a class total, so none is stated.
+- RS-096-015: searched, none found: front, side, cab, interior, drawing
+- RS-096-016: The whole project, with track work and signalling, was put at $106 million; only the trains' value is in price_new.
+- RS-096-016: The 2004 accident near Berajondo is reported by the museum only as 'a Tilt Train', so it is not tied to this electric type.
+- RS-096-016: searched, none found: front, cab, interior, drawing
+- RS-096-017: The operator's page is undated, so the fleet count may be older than the date checked.
+- RS-096-017: searched, none found: front, cab, interior, drawing
+- RS-096-018: No speed was found on an official page opened, so none is stated. The maker does not say whether the 118 includes the 12 trains announced in the same release.
+- RS-096-018: The $250 million is described as an investment; it may cover more than the trains.
+- RS-096-018: searched, none found: front, side, cab, interior, drawing
+- RS-096-019: Dimensions, builder and withdrawal were found only on pages the guide does not allow, so they are blank.
+- RS-096-019: searched, none found: front, side, cab, interior, drawing
+- RS-096-020: Dimensions and withdrawal were found only on pages the guide does not allow, so they are blank.
+- RS-096-020: searched, none found: side, cab, interior, drawing
+- RS-096-021: Wikipedia used only where no museum, operator or society page opened gave the fact.
+- RS-096-021: MOTAT's title dates the car 1926; the Pleasant Point museum says 1925. Both kept (built 1925-1926).
+- RS-096-021: The Pleasant Point page was served as a stored copy of unknown date.
+- RS-096-021: searched, none found: front, three-quarter, cab, interior, drawing
+- RS-096-021 (pictures): Marked OK: named author who died in 1949, library source given, and both an age tag and a United States tag on the page. The library asks for the credit Godber Collection, Alexander Turnbull Library.
+- RS-096-022: Wikipedia used only where no museum, operator or society page opened gave the fact.
+- RS-096-022: Papers Past and NZETC pages were left alone because they have shown bot checks.
+- RS-096-022: The library caption prints no year in its text; its date field reads [1926], and the build date in Wikipedia is also 1926.
+- RS-096-022: Wikipedia also lists 'Scrapped: December 1942', after the 1934 fire; the fire date is used for retired.
+- RS-096-022: searched, none found: front, side, cab, interior, drawing
+- RS-096-022 (pictures): The page tags it CC BY-SA 3.0 but gives an unknown author and a library link, so the tagger's rights are not shown: DO NOT USE.
+- RS-096-023: Wikipedia used only where no museum, operator or society page opened gave the fact.
+- RS-096-023: The New Zealand Herald (8 October 2017) says RM 5 was one of six built; Wikipedia gives 7, numbered RM 4 to RM 10. The number range was used.
+- RS-096-023: The society prints '13.35 tons' without saying which ton, so no metric conversion was attached.
+- RS-096-023: searched, none found: front, side, cab, interior, drawing
+- RS-096-024: All facts come from the Pahiatua Railcar Society, which owns two of the class. The power and engine lines in its table describe the later Meadows engines.
+- RS-096-024: searched, none found: front, side, cab, interior, drawing
+- RS-096-025: Wikipedia used only where no museum, operator or society page opened gave the fact.
+- RS-096-025: Papers Past and NZETC pages were left alone because they have shown bot checks.
+- RS-096-025: First year built left blank: Wikipedia's box says 'Constructed: 1938–1942', but the order was only announced in May 1938 and Te Papa's maker's model is dated 1939.
+- RS-096-025: The quote for the maker is Te Papa's maker line for the 1939 model; its page also says the model was given by the makers of the railcars.
+- RS-096-025: searched, none found: front, side, cab, interior, drawing
+- RS-096-026: Wikipedia used only where no museum, operator or society page opened gave the fact.
+- RS-096-026: Engine power differs: the society's table gives 187 hp per engine (original), the MOTAT drawing title 210 bhp. Both kept.
+- RS-096-026: The society page does not say which ton '57.15 tons' means, so no conversion was attached.
+- RS-096-026: MOTAT's title says '1955-7' without saying whether that is the building period, so no last year built is given.
+- RS-096-026: searched, none found: front, side, cab, interior, drawing
+- RS-096-027: All facts come from the society that owns all three railcars.
+- RS-096-027: searched, none found: front, side, cab, interior, drawing
+- RS-096-028: Wikipedia used only where no museum, operator or society page opened gave the fact.
+- RS-096-028: Papers Past and NZETC pages were left alone because they have shown bot checks.
+- RS-096-028: searched, none found: front, side, cab, interior, drawing
+- RS-096-029: Wikipedia used only where no museum, operator or society page opened gave the fact.
+- RS-096-029: A price of NZ$33 million in Wikipedia was left out because the opened text did not show what it covered.
+- RS-096-029: The 1970s owner, New Zealand Railways, is not in a quote taken from the opened pages, so railroad describes the lines worked.
+- RS-096-029: searched, none found: front, side, cab, interior, drawing
+- RS-096-030: Wikipedia used only where no museum, operator or society page opened gave the fact.
+- RS-096-030: RNZ reports of 11 trains withdrawn and of a 2026 derailment were listed but not opened, so the count in service may be out of date.
+- RS-096-030: searched, none found: front, side, cab, interior, drawing
+- RS-096-031: Wikipedia used only where no museum, operator or society page opened gave the fact.
+- RS-096-031: Auckland Transport's 2026 release mentions a $330m investment; the opened text did not show exactly what it covers, so no price was recorded.
+- RS-096-031: The specification sheet describes the first 57 trains.
+- RS-096-031: The CAF project page redirected to a page with no Auckland data.
+- RS-096-031: searched, none found: front, side, cab, interior, drawing
+- RS-096-032: dropped. Ordered type, none built: the guide covers types first built for Australia or New Zealand and does not allow an ordered one; first train due mid 2028.
