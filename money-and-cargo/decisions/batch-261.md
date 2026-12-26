@@ -8,7 +8,7 @@ All pages used were read as page images on December 26, 2026.
 - Travel guide to Norway, Sweden and Denmark, eighth edition, title page dated 1903 (archive.org, item norwayswedendenm00karl): printed pages 433, 435, 441, 443, 446 and 449.
 - The same guide, ninth edition, title page dated 1909 (archive.org, item 02145706.5485.emory.edu): title page and printed page 421.
 
-The title page years of 1903 and 1914 were checked in earlier batches (255 and others) and were not opened again here.
+All three title pages (1903, 1909, 1914) were opened by the checker and print those years.
 
 ## Choices
 
@@ -50,3 +50,6 @@ The title page years of 1903 and 1914 were checked in earlier batches (255 and o
 
 - No Finnish railway pay by job, and no Danish railway pay after 1893.
 - No dated fares, and nothing for 1855 to 1900 or after 1914.
+
+## After the check
+- 83 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
