@@ -1,0 +1,143 @@
+id,field,old value,new value,reason
+RS-081-001,weight (conv),"{'kind': 'long_ton_cwt', 't': 148, 'cwt': 0}",None,page does not say which ton
+RS-081-001,what_it_pulled,,Heavy freight trains in harvest season; fast passenger work (as intended),stated on page
+RS-081-001,what_it_pulled (fact),,Heavy freight trains in harvest season; fast passenger work (as intended) | https://dynamic-rsnz.natlib.govt.nz/newspapers/EP19321124.2.75,added from opened page
+RS-081-001,tags,express;passenger,mixed-traffic;express;passenger,page: geared for both freight and passenger
+RS-081-001,summary,"An oil-electric locomotive of 1,700 brake horsepower, built at the Armstrong Whitworth works in Newcastle for the Buenos Aires Great Southern Railway. It was reported in November 1932 at 148 tons and meant for fast passenger work at 70 mph.","An oil-electric locomotive of 1,700 brake horsepower, built at the Armstrong Whitworth works in Newcastle for the Buenos Aires Great Southern Railway. It was reported in November 1932 at 148 tons and was geared for heavy harvest freight as well as fast passenger work at 70 mph.",freight use added
+RS-081-002,maker (fact),Liniers railway workshops | https://lacapitalmdp.com/contenidos/fotosfamilia/fotos/8828,,"La Capital text is a signed reader comment, not the archive caption"
+RS-081-002,designer (fact),Pedro Saccaggio | https://lacapitalmdp.com/contenidos/fotosfamilia/fotos/8828,,"La Capital text is a signed reader comment, not the archive caption"
+RS-081-002,first_built (fact),1951 | https://lacapitalmdp.com/contenidos/fotosfamilia/fotos/8828,,"La Capital text is a signed reader comment, not the archive caption"
+RS-081-002,power (fact),2900 HP in total (CM1) | https://lacapitalmdp.com/contenidos/fotosfamilia/fotos/8828,,"La Capital text is a signed reader comment, not the archive caption"
+RS-081-002,top_speed (fact),up to 150 km/h (newspaper photo archive; type of figure not stated) | https://lacapitalmdp.com/contenidos/fotosfamilia/fotos/8828,,"La Capital text is a signed reader comment, not the archive caption"
+RS-081-002,power,2900 HP in total (CM1),,"La Capital text is a signed reader comment, not the archive caption; no other source found"
+RS-081-002,top_speed,up to 150 km/h (newspaper photo archive; type of figure not stated),,"La Capital text is a signed reader comment, not the archive caption; no other source found"
+RS-081-002,maker (fact),,Liniers railway workshops | https://www.ambito.com/edicion-impresa/a-60-anos-las-locomotoras-peron-que-se-anticiparon-eeuu-n3707170,added from opened page
+RS-081-002,designer (fact),,Pedro Saccaggio | https://diariodecuyo.com.ar/columnasdeopinion/La-historia-de-la-locomotora-Justicialista-20210118-0076.html,added from opened page
+RS-081-002,first_built,1951,1951 (CM1),clarified
+RS-081-002,first_built (fact),,1951 (CM1) | https://www.ambito.com/edicion-impresa/a-60-anos-las-locomotoras-peron-que-se-anticiparon-eeuu-n3707170,added from opened page
+RS-081-002,last_built,,1953 (CM2),stated by Ámbito
+RS-081-002,last_built (fact),,1953 (CM2) | https://www.ambito.com/edicion-impresa/a-60-anos-las-locomotoras-peron-que-se-anticiparon-eeuu-n3707170,added from opened page
+RS-081-002,railroad (fact),,ran Constitución to Mar del Plata | https://diariodecuyo.com.ar/columnasdeopinion/La-historia-de-la-locomotora-Justicialista-20210118-0076.html,added from opened page
+RS-081-002,retired,"Both out of service by 1962; scrapped 1961, according to the newspaper Ámbito","Both withdrawn by about 1962 (journal); scrapped 1961, according to the newspaper Ámbito","source says ""hacia 1962"""
+RS-081-002,retired (value),Both out of service by 1962,Both withdrawn by about 1962,quote now shows the date
+RS-081-002,retired (exact_quote),ambos prototipos fueron radiados del servicio,hacia 1962 ambos prototipos fueron radiados del servicio,quote now shows the date
+RS-081-002,retired (english_translation),both prototypes were withdrawn from service,by about 1962 both prototypes were withdrawn from service,quote now shows the date
+RS-081-002,summary,"Two diesel-electric prototypes built in Argentina under engineer Pedro Saccaggio, the first shown on 19 October 1951. They worked the El Marplatense express, and both had left service by 1962.","Two diesel-electric prototypes built in Argentina under engineer Pedro Saccaggio, the first presented on 19 October 1951 and the second following in 1953. They worked the El Marplatense express; one source has them scrapped in 1961, another withdrawn by about 1962.","restates remaining facts, shows disagreement"
+RS-081-003,name (exact_quote),1950 HP RSD.16,1950 HP. RSD.16,text as printed has a full stop
+RS-081-003,power (exact_quote),1950 HP RSD.16,1950 HP. RSD.16,text as printed has a full stop
+RS-081-003,railroad (exact_quote),Three contracts were signed for the Ferrocarril Domingo Faustino Sarmiento,"for the Ferrocarril Domingo Faustino Sarmiento, Ferrocarril General Bartolomé Mitre, and the Ferrocarril General San",quote shows all three railways
+RS-081-003,railroad (value),Sarmiento Railway (and others),"Sarmiento, Mitre and San Martín railways",quote shows all three railways
+RS-081-003,railroad,Sarmiento Railway (and others),"Sarmiento, Mitre and San Martín railways",page names three
+RS-081-003,summary,"A broad-gauge diesel-electric type that Alco built at Schenectady for Argentina, 130 in all. It worked commuter trains on the San Martín line until 2012, and freight operators were still using some in April 2023.","A broad-gauge diesel-electric type that Alco built at Schenectady for Argentina, 130 in all; sources give 1957 or 1957 to 1959 for the building. It worked commuter trains on the San Martín line until 2012, and freight operators were still using some in April 2023.",disagreement stated
+RS-081-004,name (source_link),https://www.wikiwand.com/en/articles/GAIA_locomotive,https://en.wikipedia.org/wiki/GAIA_locomotive,mirror replaced by the original page
+RS-081-004,country (source_link),https://www.wikiwand.com/en/articles/GAIA_locomotive,https://en.wikipedia.org/wiki/GAIA_locomotive,mirror replaced by the original page
+RS-081-004,railroad (source_link),https://www.wikiwand.com/en/articles/GAIA_locomotive,https://en.wikipedia.org/wiki/GAIA_locomotive,mirror replaced by the original page
+RS-081-004,maker (source_link),https://www.wikiwand.com/en/articles/GAIA_locomotive,https://en.wikipedia.org/wiki/GAIA_locomotive,mirror replaced by the original page
+RS-081-004,first_built (source_link),https://www.wikiwand.com/en/articles/GAIA_locomotive,https://en.wikipedia.org/wiki/GAIA_locomotive,mirror replaced by the original page
+RS-081-004,last_built (source_link),https://www.wikiwand.com/en/articles/GAIA_locomotive,https://en.wikipedia.org/wiki/GAIA_locomotive,mirror replaced by the original page
+RS-081-004,number_built (source_link),https://www.wikiwand.com/en/articles/GAIA_locomotive,https://en.wikipedia.org/wiki/GAIA_locomotive,mirror replaced by the original page
+RS-081-004,power (source_link),https://www.wikiwand.com/en/articles/GAIA_locomotive,https://en.wikipedia.org/wiki/GAIA_locomotive,mirror replaced by the original page
+RS-081-004,what_it_pulled (source_link),https://www.wikiwand.com/en/articles/GAIA_locomotive,https://en.wikipedia.org/wiki/GAIA_locomotive,mirror replaced by the original page
+RS-081-004,known_faults (source_link),https://www.wikiwand.com/en/articles/GAIA_locomotive,https://en.wikipedia.org/wiki/GAIA_locomotive,mirror replaced by the original page
+RS-081-004,name (fact),GAIA diesel locomotive (1050 and 1300 HP) | https://en.wikipedia.org/wiki/GAIA_locomotive,,quote did not show the name
+RS-081-004,name (fact),,GAIA diesel locomotive (1050 and 1300 HP) | https://argentina.gob.ar/sites/default/files/normas_fat/FAT_LDE_2035.pdf,added from opened page
+RS-081-004,last_built,1970 (article text),"1970 (article text) or 1971 (table), both Wikipedia",page gives both
+RS-081-004,last_built (fact),,1971 (table) | https://en.wikipedia.org/wiki/GAIA_locomotive,added from opened page
+RS-081-004,number_built,280 contracted (all versions),disputed: 280 contracted (Wikipedia) or 210 completed (journal),both totals stated
+RS-081-004,number_built (fact),,210 completed (journal; it calls the maker GAI and does not name the type) | https://fh.mdp.edu.ar/revistas/index.php/pasadoabierto/article/download/4449/4762,added from opened page
+RS-081-004,power,1300 HP (first 130),1300 HP (first 130); 1050 HP (second version),page gives both
+RS-081-004,power (fact),,1050 HP (second version) | https://en.wikipedia.org/wiki/GAIA_locomotive,added from opened page
+RS-081-004,summary,"A broad-gauge Co'Co' diesel family made by the Italian and Argentine GAIA consortium around Fiat engines, with 280 ordered. Deliveries began in 1962, and a late rebuild of the engines did not give the results hoped for.","A broad-gauge Co'Co' diesel family made by the Italian and Argentine GAIA consortium around Fiat engines, with first deliveries in 1962. Sources disagree on the total, 280 contracted or 210 completed, and a later engine modification did not give the results hoped for.",both totals stated
+RS-081-005,railroad,Argentine government (long-distance passenger lines),Argentine government,quote does not mention long-distance lines
+RS-081-005,railroad (value),Argentine government (long-distance passenger lines),Argentine government,quote does not mention long-distance lines
+RS-081-005,what_it_pulled,Passenger and freight trains on the Córdoba-Buenos Aires line,Passenger and freight trains on the Córdoba-Buenos Aires line (planned),"source: ""will be deployed"""
+RS-081-005,what_it_pulled (value),Passenger and freight trains on the Córdoba-Buenos Aires line,Passenger and freight trains on the Córdoba-Buenos Aires line (planned),"source: ""will be deployed"""
+RS-081-005,number_built (fact),,of which 13 CKD8G | https://mtu-solutions.com/na/en/pressreleases/2013/mtu_engines_powering_chinese-built_locomotives_in_argentina.html,added from opened page
+RS-081-005,number_built,20 (both versions); of which seven CKD8H,20 (both versions); 13 CKD8G and seven CKD8H,completed
+RS-081-005,summary,"Twenty Chinese diesels built by CNR Dalian for Argentina's long-distance passenger trains, 13 CKD8G and seven faster CKD8H. Each has one MTU engine of 2,200 kW, and they arrived in 2013.","Twenty Chinese diesels built by CNR Dalian for the Argentine government, 13 CKD8G for 120 km/h and seven CKD8H for 160 km/h. Each has a 2,200 kW engine, and the first batch was due in Buenos Aires by the end of March 2013.",arrival was only expected; long-distance claim had no fact
+RS-081-006,weight,111 t (with 2/3 fuel and sand),"111 t (with 2/3 fuel and sand, maker); 114 tonnes (Wikipedia)",both figures kept
+RS-081-006,weight (fact),,114 tonnes (condition not stated) | https://en.wikipedia.org/wiki/CSR_SDD7,added from opened page
+RS-081-006,summary,"A broad-gauge six-axle Chinese diesel made for Argentina from 2013, with a Caterpillar engine and 1,678 kW for running. The maker gives 320 kN of starting pull, 120 km/h and a 6,000-liter fuel tank.","A broad-gauge six-axle Chinese diesel made for Argentina from 2013, with 1,678 kW for running, 320 kN of starting pull and a top speed of 120 km/h. Its weight is given as 111 t by the maker and 114 tonnes by Wikipedia.",engine make had no fact; disagreement stated
+RS-081-007,summary,"A six-axle diesel built by Materfer in Córdoba with reconditioned 16-cylinder EMD engines, shown in March 2014. It was presented at 120 tonnes, 19.5 metres and 130 km/h, and its bogies can be swapped for any of Argentina's gauges.","A six-axle diesel built by Materfer in Córdoba province with a 16-cylinder EMD engine, shown in March 2014. It was presented at 120 tonnes, 19.5 metres and 130 km/h, sources give 3,000 or 3,300 hp, and its bogies can be swapped for any of Argentina's gauges.","""reconditioned"" had no fact; power difference stated"
+RS-081-008,number_built,40 for the Belgrano line,"30 metre-gauge (magazine, 2017); 40 for the Belgrano line (government, 2018)",both figures kept
+RS-081-008,number_built (fact),,"30 metre-gauge (magazine, 2017) | https://www.railjournal.com/locomotives/chinese-metre-gauge-locomotives-arrive-in-argentina/",added from opened page
+RS-081-008,wheel_arrangement,,C0-C0,on product page
+RS-081-008,wheel_arrangement (fact),,C0-C0 | https://www.railway-technology.com/products/ac-dc-diesel-locomotive-platform-cdd6a1-diesel-locomotive/,added from opened page
+RS-081-008,pulling_force,,295 kN (maximum starting),on product page
+RS-081-008,pulling_force (fact),,295 kN (maximum starting) | https://www.railway-technology.com/products/ac-dc-diesel-locomotive-platform-cdd6a1-diesel-locomotive/,added from opened page
+RS-081-008,power (fact),,"2,200 kW (maximum service output of the engine) | https://www.railway-technology.com/products/ac-dc-diesel-locomotive-platform-cdd6a1-diesel-locomotive/",added from opened page
+RS-081-008,summary,"A metre-gauge freight diesel built by CRRC Ziyang for Argentina's Belgrano network, with an MTU engine of 2,200 kW. It weighs 102 t in service and runs at up to 80 km/h, and 40 had been supplied for the line by November 2018.","A metre-gauge freight diesel built by CRRC Ziyang for Argentina's Belgrano network, with an MTU engine of 2.2 MW, a service weight of 102 t and a top speed of 80 km/h. A magazine counted 30 of them in 2017, while the government counted 40 for the Belgrano line in November 2018.",disagreement stated
+RS-081-009,name,CRRC Qishuyan broad-gauge freight locomotive (San Martín line),"CMEC DD6-A1, broad gauge (San Martín line, CRRC Qishuyan)",government fleet page lists the type and gauge
+RS-081-009,name (fact),CRRC Qishuyan broad-gauge freight locomotive (San Martín line) | https://www.railjournal.com/locomotives/chinese-metre-gauge-locomotives-arrive-in-argentina/,,replaced by the type name on the government page
+RS-081-009,name (fact),,"CMEC DD6-A1, broad gauge (San Martín line, CRRC Qishuyan) | https://www.argentina.gob.ar/transporte/trenes-argentinos-cargas/material",added from opened page
+RS-081-009,track_gauge,broad gauge,1676 mm (broad gauge),government page
+RS-081-009,track_gauge (fact),,1676 mm (broad gauge) | https://www.argentina.gob.ar/transporte/trenes-argentinos-cargas/material,added from opened page
+RS-081-009,first_built,,2016 (first two delivered in mid-December),magazine of 14 February 2017
+RS-081-009,first_built (fact),,2016 (first two delivered in mid-December) | https://www.railjournal.com/locomotives/chinese-metre-gauge-locomotives-arrive-in-argentina/,added from opened page
+RS-081-009,top_speed,,80 km/h (maximum),government page
+RS-081-009,top_speed (fact),,80 km/h (maximum) | https://www.argentina.gob.ar/node/28924,added from opened page
+RS-081-009,summary,"Sixty-seven broad-gauge freight diesels built in China by CRRC at Qishuyan for Argentina's San Martín line. The government gave them as 3,000 hp, twice the old Alcos, and the last arrived in November 2018.","Sixty-seven broad-gauge freight diesels built in China by CRRC at Qishuyan for Argentina's San Martín line, listed by the government as type CMEC DD6-A1. They are given as 3,000 hp and 80 km/h, and deliveries ran from December 2016 to November 2018.",updated to facts
+RS-081-010,kind (exact_quote),SALi is a Co'Co' diesel-electric locomotive with an ultra light-weight design and with forefront technology,diesel-electric locomotive with an ultra light-weight design,apostrophe style on the page differs
+RS-081-010,wheel_arrangement (value),Co' Co',Co'Co',literal quote found here
+RS-081-010,wheel_arrangement (exact_quote),Co' Co',metre gauge Co'Co' diesel locomotives,literal quote found here
+RS-081-010,wheel_arrangement (source_link),https://stadlerrail.com/api/docs/x/b81cf6a2dc/ldesalifca0420_en.pdf,https://www.railvolution.net/news/first-years-of-salis-in-service,literal quote found here
+RS-081-010,wheel_arrangement (source_type),maker,trade magazine,literal quote found here
+RS-081-010,wheel_arrangement,Co' Co',Co'Co',as quoted
+RS-081-010,first_built,2019 (commissioning),2019 (completed in June and July; regular service since November),magazine is more exact
+RS-081-010,first_built (fact),,completed June and July 2019 | https://www.railvolution.net/news/first-years-of-salis-in-service,added from opened page
+RS-081-010,first_built (fact),,regular service since November 2019 | https://www.railvolution.net/news/first-years-of-salis-in-service,added from opened page
+RS-081-010,tags,goods;narrow-gauge;mountain,goods;narrow-gauge,mountain not supported by a fact
+RS-081-010,summary,"Three metre-gauge Co'Co' diesels built by Stadler València for the Bolivian railway FCA, made to work more than 5,000 metres above sea level. They weigh 96 t in working order, make 1,865 kW and entered regular service in November 2019.","Three metre-gauge Co'Co' diesels built by Stadler València for the Bolivian railway FCA and in regular service since November 2019. They weigh 96 t in working order, have a 1,865 kW engine and work from the San Cristóbal mine, limited to 60 km/h by the track.",altitude claim had no fact
+RS-081-011,record,GE C23EMP for FCAB (single-cab),,"dropped: C23EMP type is already held as RS-076-012 (same GE model code, same Contagem plant). The FCAB order is a variant of it, and delivery was not confirmed."
+RS-081-012,record,FCCA dual-fuel conversion of GE C30-7 (No 1004),,"dropped: Conversion of an existing GE C30-7, a type already held as RS-013-019; not a type first built for Peru. The planned seven also included two GE B39 units."
+RS-081-004,country,Argentina,,quote could not be confirmed; removed
+RS-081-004,known_faults,An engine modification did not bring the hoped-for results,,quote could not be confirmed; removed
+RS-081-004,power,1050 HP (second version),,unconfirmed quote removed; other facts support the field
+RS-081-017,what_it_pulled (fact),,mixed traffic on the main line,added from page opened in check
+RS-081-017,what_it_pulled,,mixed traffic on the main line,stated on the sheet
+RS-081-017,tags,,mixed-traffic,stated on the sheet
+RS-081-019,first_built (fact),1966,,"the quote says ordered, not built, in 1966"
+RS-081-019,first_built (fact),,1966 (first group delivered September 1966),added from page opened in check
+RS-081-019,first_built,1966,1966 (first group delivered September 1966),re-sourced to a museum railway page
+RS-081-019,number_built (fact),16 (EFVM units: 4 ordered in 1966 and 12 built in 1969),,re-sourced
+RS-081-019,number_built (fact),,16 (EFVM units; 12 of them shipped in 1969),added from page opened in check
+RS-081-019,number_built,16 (EFVM units: 4 ordered in 1966 and 12 built in 1969),16 (EFVM units; 12 of them shipped in 1969),re-sourced to a museum railway page
+RS-081-019,survivors_today (fact),"none; all scrapped (page as stored Dec 21, 2026)",,re-sourced
+RS-081-019,survivors_today (fact),,"none preserved (page read Dec 26, 2026)",added from page opened in check
+RS-081-019,survivors_today,"none; all scrapped (page as stored Dec 21, 2026)","none preserved (page read Dec 26, 2026)",re-sourced to a museum railway page
+RS-081-019,name (quote),Estrada de Ferro Vitória a Minas of Brazil ordered four units built to meter gauge in 1966.,701–716,quote now shows the running numbers
+RS-081-019,wheel_arrangement (quote),UIC: C′C′,C′C′,label removed from table-cell quote
+RS-081-019,summary,"Krauss-Maffei built sixteen metre-gauge ML 4000 diesel-hydraulics for the Estrada de Ferro Vitória a Minas in Brazil, four ordered in 1966 and twelve built in 1969. They would sometimes slip on the rails, and all of them were scrapped.","Krauss-Maffei built sixteen metre-gauge ML 4000 diesel-hydraulics for the Estrada de Ferro Vitória a Minas in Brazil, the first delivered in September 1966 and twelve more shipped in 1969. They would sometimes slip on the rails, and none were preserved.",matches the new sources
+RS-081-020,railroad (quote),Operators: E. F. Vitória a Minas,E. F. Vitória a Minas,label removed from table-cell quote
+RS-081-020,number_built (quote),Total produced: 83,83,label removed from table-cell quote
+RS-081-020,wheel_arrangement (quote),AAR: D-D,D-D,label removed from table-cell quote
+RS-081-020,length (quote),Length: 22.352 m (73 ft 4 in),22.352 m (73 ft 4 in),label removed from table-cell quote
+RS-081-020,weight (quote),Loco weight: 162 t (159 long tons; 179 short tons),162 t (159 long tons; 179 short tons),label removed from table-cell quote
+RS-081-020,top_speed (quote),Maximum speed: 84.9 km/h (52.8 mph),84.9 km/h (52.8 mph),label removed from table-cell quote
+RS-081-020,capacity (quote),"Fuel capacity: 10,333 L (2,730 US gal; 2,273 imp gal)","10,333 L (2,730 US gal; 2,273 imp gal)",label removed from table-cell quote
+RS-081-021,track_gauge (quote),"1,000 mm (3 ft 3+3⁄8 in)","This is necessary because EFVM tracks are 1,000 mm (3 ft 3+3⁄8 in) narrow gauge.",literal sentence for the narrow-gauge version; the infobox gauge cell reads standard gauge
+RS-081-021,survivors_today (fact),72 in the Vitória a Minas fleet (2008 thesis; not checked since),,the thesis lists 72 as Dash 9W and a separate 69 as Dash 9WN and does not say which are BB40-9W
+RS-081-021,survivors_today,72 in the Vitória a Minas fleet (2008 thesis; not checked since),,"not provable, see fact"
+RS-081-021,other_names,BB40-9WM,,on neither source page
+RS-081-021,summary,"The BB40-9W is GE's narrow-gauge version of the Dash 9-40CW, riding on four two-axle trucks instead of two three-axle ones. Brazil's Vitória a Minas railway had 72 of these 4,000 hp locomotives in 2008.","The BB40-9W is GE's narrow-gauge version of the Dash 9-40CW, riding on four two-axle trucks. It is a 4,000 hp diesel used on the 1,000 mm gauge Vitória a Minas railway in Brazil.",fleet figure removed
+RS-081-022,wheel_arrangement (quote),that it has eight axles instead of six,B+B-B+B wheel arrangement,page states the arrangement
+RS-081-022,wheel_arrangement (value),eight axles,B+B-B+B (eight axles),page states the arrangement
+RS-081-022,wheel_arrangement,eight axles,B+B-B+B (eight axles),page states the arrangement
+RS-081-022,price_new (quote),under a $38 million (R$ 200 million) contract.,Ordered in 2024 under a $38 million (R$ 200 million) contract,literal wording
+RS-081-022,number_built (quote),the delivery of the last of eight EMD SD70ACe-BBs,celebrating the delivery of the last of eight EMD SD70ACe-BBs,literal wording
+RS-081-025,name (quote),General Motors Electro-Motive Division (EMD),"The EMD SW1504 is a 1,500 hp (1,119 kW)",literal text that shows the fact
+RS-081-025,kind (quote),General Motors Electro-Motive Division (EMD),diesel-electric switcher locomotive built by General Motors',literal text that shows the fact
+RS-081-025,maker (quote),General Motors Electro-Motive Division (EMD),diesel-electric switcher locomotive built by General Motors' Electro-Motive Division.,literal text that shows the fact
+RS-081-025,number_built (quote),60,60 examples were built between May and August 1973,literal text that shows the fact
+RS-081-025,wheel_arrangement (quote),AAR: B-B,B-B,label removed from table-cell quote
+RS-081-026,kind (quote),A further 20 units of model U36CG (the passenger service variant of the U36C) were built for use in Mexico.,The GE U36C is a 3600 hp diesel-electric locomotive model built by GE Transportation Systems.,literal text that shows the fact
+RS-081-026,maker (quote),A further 20 units of model U36CG (the passenger service variant of the U36C) were built for use in Mexico.,The GE U36C is a 3600 hp diesel-electric locomotive model built by GE Transportation Systems.,literal text that shows the fact
+RS-081-026,wheel_arrangement (quote),AAR: C-C,C-C,label removed from table-cell quote
+RS-081-026,track_gauge (quote),"Gauge: 4 ft 8+1⁄2 in (1,435 mm)","4 ft 8+1⁄2 in (1,435 mm)",label removed from table-cell quote
+RS-081-026,power (quote),"Power output: 3,600 hp (2,700 kW)","3,600 hp (2,700 kW)",label removed from table-cell quote
+RS-081-027,record,EMD G16,,dropped: general export model for many countries; no source says it was first built for Mexico
+RS-081-028,railroad (fact),Cuba's railways,,no opened page names the Cuban railway company
+RS-081-028,railroad,Cuba's railways,,no opened page names it
+RS-081-029,number_built (quote),"Under the terms of the contract, the plant is to supply 60 TGM8KM locos to Cuba in 2017-2021.","Under the terms of the contract, the plant is to supply 60 TGM8KM locos to Cuba in 2017-2021",no full stop on the page
+RS-081-029,capacity (fact),,"fuel 4,600 kg",added from page opened in check
+RS-081-029,capacity,,"fuel 4,600 kg",table heading gives the unit (kg)

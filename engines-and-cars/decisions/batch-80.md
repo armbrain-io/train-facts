@@ -1,0 +1,160 @@
+
+## Checking (2026-12-25 19:11 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-80-check.csv. No record was removed.
+- 22 records have a usable picture (Commons only was searched; 031 and 032 were not searched).
+- K-28 figures rest on Wikipedia. 023 build dates and gauge rest on Wikipedia.
+- Survival facts for 027 to 029 come from an undated study.
+- No Canadian record: the one candidate turned out to run on compressed air.
+
+## Calls and gaps by record
+
+- RS-080-001: Weight differs: 85,000 lb in the National Register form, 33 tons in the museum brochure; both kept.
+- RS-080-001: The form's cost table shows $26,000 for Nos. 20, 21 and 52, but whether each or together was unclear, so price left empty.
+- RS-080-001: Gallon figures are printed without US or imperial; no metric conversion added.
+- RS-080-001: searched, none found: cab interior, drawing
+- RS-080-001 (pictures): P01 is a scan of a slide; the page date (2001) may be the scan, so year taken is empty
+- RS-080-001 (pictures): P02 has strong color effects; do not use it for paint color
+- RS-080-002: A later page in the same form gives 160 psi and 38-inch drivers after changes to No. 315; the as-built figures are in the row.
+- RS-080-002: No. 315 was lent to Durango for display in 1950 and restored from 2001, per the register form; its present state was not checked.
+- RS-080-002: How many of the twelve became class C-18 was not established.
+- RS-080-002: searched, none found: cab interior, drawing
+- RS-080-003: The two National Register forms differ on weight, length, driver size, pulling force and retirement date; both kept.
+- RS-080-003: No. 168's stack and pilot were changed in the 1930s to look older, so it is not as built.
+- RS-080-003: Present condition of either engine was not checked on an operator's page.
+- RS-080-003: searched, none found: rear, cab interior, drawing
+- RS-080-003 (pictures): A picture of No. 169 at Alamosa (2012) was opened but the engine is hidden by a fence and shelter; not used
+- RS-080-004: Only Wikipedia gave weights, cylinders, pressure and coal and water; the Durango railroad page has none.
+- RS-080-004: The Durango railroad says seven engines went to Alaska in the Second World War and were later scrapped at Seattle; no word-for-word quote was obtained, so this is not a fact row.
+- RS-080-004: Track gauge left empty: no literal quote obtained.
+- RS-080-004: searched, none found: side, cab interior, drawing
+- RS-080-004 (pictures): P02 is a press photo taken from an auction listing; free status not shown: DO NOT USE
+- RS-080-005: Whether $28,000 is for each engine is implied but not printed in the quote; a checker should reread it.
+- RS-080-005: Wikipedia used only for wheel arrangement, pressure, cylinders, drivers and last year.
+- RS-080-005: Track gauge left empty: no literal quote obtained.
+- RS-080-005: Knoob is described from the society's article; his exact job title should be checked.
+- RS-080-005: searched, none found: side, cab interior, drawing
+- RS-080-006: The state form reports about 3,000 gallons of water, but it was not clear whether that is the tender or the boiler, so capacity is empty.
+- RS-080-006: Reused boilers: the state form's words are 'recycled boilers (from standard gauge C-41s)'.
+- RS-080-006: Wikipedia used only for class total, last year and pulling force.
+- RS-080-006: Track gauge left empty: no literal quote obtained.
+- RS-080-006: The 3,000 gallons in the state form is boiler water, not the tender, so capacity stays empty.
+- RS-080-006: searched, none found: side, cab interior, drawing
+- RS-080-007: No official source gave sizes or weights, so those fields are empty.
+- RS-080-007: The state directory says it was restored to running order in 2004-06 and calls it the oldest operating locomotive in Colorado; that text is dated 2019 or earlier and it is now a display engine.
+- RS-080-007: Number built: the history society says eight of its kind; the state directory puts it in a series numbered 4 through 13. Row keeps the printed eight.
+- RS-080-007: searched, none found: all
+- RS-080-007 (pictures): One grouped search and one single search on Commons for No. 9 and Breckenridge found no picture of it
+- RS-080-008: searched, none found: side, rear, cab interior, drawing
+- RS-080-008 (pictures): The engine is small in the picture, so the notes cover the front only
+- RS-080-008 (pictures): A closer picture from the same visit shows Oahu Railway No. 12, a different engine; not used
+- RS-080-009: The museum's overall size is 106 in high x 70 in wide x 232 1/4 in long.
+- RS-080-009: Extra sand boxes were added during its working life because cane juice made the rails slippery.
+- RS-080-009: Wheel arrangement (0-4-2T on other sites) and gauge are not on the Smithsonian page, so left empty.
+- RS-080-009: Filed under United States because Hawaii is included in this batch's scope; Hawaii was a kingdom in 1883.
+- RS-080-009: searched, none found: front, cab interior, drawing
+- RS-080-009 (pictures): Museum paint; the pictures do not show what it wore in plantation service
+- RS-080-010: Grouped as one type because the museum's table gives both the same weight, wheel size, wheel base and pulling force.
+- RS-080-010: Builder's number for Wainiha disagrees: 38311 in the museum's PDF, 42401 in the National Register photo captions.
+- RS-080-010: The museum prints an unexplained star beside the 9,520 lb figure.
+- RS-080-010: Wheel arrangement not stated on the pages read, so left empty.
+- RS-080-010: searched, none found: all
+- RS-080-010 (pictures): Two grouped searches on Commons for the Grove Farm and Kauai engines found no picture of Wainiha or Wahiawa
+- RS-080-011: Restoration year is 1982 on the museum page and 1983 in its PDF.
+- RS-080-011: Wheel arrangement not stated on the pages read, so left empty.
+- RS-080-011: searched, none found: all
+- RS-080-011 (pictures): Two grouped searches on Commons for the Grove Farm and Kauai engines found no picture of Kaipu
+- RS-080-012: Original owner not stated on the pages read.
+- RS-080-012: Hawaii was a kingdom in 1887.
+- RS-080-012: searched, none found: all
+- RS-080-012 (pictures): Two grouped searches on Commons for the Grove Farm and Kauai engines found no picture of Paulo
+- RS-080-013: The railroad's page says outside frame, the Narrow Gauge and Short Line Gazette says inside frame; check photographs before modelling.
+- RS-080-013: Wikipedia's list gives 23,962 lbf and says the engine is stored at the railroad's shops and has not run since 2013; not used as a fact.
+- RS-080-013: Survival left empty because the railroad's page does not date its status.
+- RS-080-013: searched, none found: side, cab interior, drawing
+- RS-080-014: The National Register form names a sister engine, Tahoe; the number built is not stated.
+- RS-080-014: Length quote: the figure 39'-9" stands directly before the quoted words.
+- RS-080-014: searched, none found: rear, cab interior, drawing
+- RS-080-015: The Gazette page is cut off for non-subscribers; only the open part was used.
+- RS-080-015: It also says the compound layout wore the crossheads unevenly and raised upkeep costs, but no word-for-word quote was obtained, so known_faults is empty.
+- RS-080-015: Wikipedia's list gives lower pulling force figures (16,800 and 15,118 lbf); not used.
+- RS-080-015: Track gauge left empty: no literal quote obtained.
+- RS-080-015: The kind quote names only the maker; the Yukon report covers these engines as steam locomotives.
+- RS-080-015: searched, none found: all
+- RS-080-015 (pictures): A 1905 picture of the first Klondike Mines Railway train was found, but the record says this engine was sold to that line in 1906; not used
+- RS-080-015 (pictures): Two grouped searches and one single search on Commons found no picture of Nos. 56 or 57
+- RS-080-016: The federal record says both were sold in 1940, one to California and one to Honduras; other sources say both went to the Sumpter Valley in Oregon as Nos. 250 and 251 first. Sale details need a better source.
+- RS-080-016: The utahrails.net text reprints Our Pioneer Heritage, volume 10, by the Daughters of Utah Pioneers; the site itself is run by a private historian.
+- RS-080-016: Whether 240,000 lb is for each engine is implied but not printed.
+- RS-080-016: collections.lib.utah.edu showed a bot check and was skipped; a trains.com review page would not load.
+- RS-080-016: The Uintah's own engine numbers are not on the two pages cited.
+- RS-080-016: Trains.com p=44102 shows No. 250 at work on the Sumpter Valley in 1946, which fits the Wikipedia account and not the federal record.
+- RS-080-016: searched, none found: side, cab interior, drawing
+- RS-080-016 (pictures): Both pictures come from auction listings with no author: DO NOT USE
+- RS-080-016 (pictures): The page dates (about 1922 and about 1925) are before the 1926 building date in the record, so year taken is empty
+- RS-080-017: Tender water figure is damaged in the scanned text ('3,0~0 gallons'), so it was left out.
+- RS-080-017: Dimensions are for No. 12; the seven 4-6-0s were not necessarily identical.
+- RS-080-017: Nomination form is dated October 30, 1991; present status is from the Tweetsie Railroad page.
+- RS-080-017: searched, none found: side, rear, cab interior, drawing
+- RS-080-018: Weight is in tons as printed; the page does not say which ton, or engine only/loaded, so no conversion was made.
+- RS-080-018: The page gives tractive effort without a unit; kept as printed.
+- RS-080-018: searched, none found: front, cab interior, drawing
+- RS-080-019: Weight is in tons as printed; the page does not say which ton, or engine only/loaded, so no conversion was made.
+- RS-080-019: Separate from No. 8: different year, length and weight.
+- RS-080-019: Track gauge left empty because this page's quoted text does not state it.
+- RS-080-019: searched, none found: all
+- RS-080-019 (pictures): Two grouped searches on Commons found no picture named as No. 7; unnamed pictures from the Portland museum were not used
+- RS-080-020: Wheel arrangement (0-4-4T on photo sites) and gauge left empty: no accepted source opened states them.
+- RS-080-020: searched, none found: rear, cab interior, drawing
+- RS-080-021: Weight is in tons as printed; the page does not say which ton, or engine only/loaded, so no conversion was made.
+- RS-080-021: Trains magazine staff blog used; the museum pages opened gave no specifications.
+- RS-080-021: searched, none found: side, rear, cab interior, drawing
+- RS-080-022: Weight is in tons as printed; the page does not say which ton, or engine only/loaded, so no conversion was made.
+- RS-080-022: Quotes that are only a figure are the exact text of a labelled specification line on the page.
+- RS-080-022: The page prints cylinders as 26 x 24 inches only; high-pressure size not given.
+- RS-080-022: searched, none found: side, rear, cab interior, drawing
+- RS-080-022 (pictures): Only the front of the engine can be seen in both pictures
+- RS-080-023: Build dates and gauge rest on Wikipedia; nothing better was opened.
+- RS-080-023: The Fort Missoula page calls the maker Bingham-Willamette Co.; the patent (Albert Claypoole, 1923) and the Oregon chapter name Willamette Iron and Steel.
+- RS-080-023: Claypoole's patent covers a cylinder frame detail, so he is not entered as designer.
+- RS-080-023: searched, none found: left side, cab interior, drawing
+- RS-080-024: Several rosters disagree: No. 6 is dated 1874 (Trains) and 1878 (1974 roster); No. 2 is 1875 (Trains) and 1883 or 1876 (1974 roster).
+- RS-080-024: Weight and speed come from a 1983 newspaper article reprinted in the railway's roster file, describing the engines then running, including two built in the railway's own shops.
+- RS-080-024: Weight is in tons as printed; the page does not say which ton, or engine only/loaded, so no conversion was made.
+- RS-080-024: No total built is given because the rosters mix renumbered and rebuilt engines.
+- RS-080-024: searched, none found: front, cab interior, drawing
+- RS-080-025: The museum page was reached from the B&O Railroad Museum address, which forwards to nationalrailroad.org.
+- RS-080-025: Different machine from the Heisler geared locomotive already held.
+- RS-080-025: searched, none found: side, drawing
+- RS-080-025 (pictures): Museum paint
+- RS-080-026: Quotes that are only a figure are the exact text of a labelled specification line on the page.
+- RS-080-026: The page does not say whether the weight is charged or empty.
+- RS-080-026: searched, none found: rear, cab interior, drawing
+- RS-080-027: Quotes that are only a figure are the exact text of a labelled specification line on the page.
+- RS-080-027: Coal capacity printed as 2 tons in the same specification list. The study says the driving wheels are 44 in, possibly reduced to 38 in.
+- RS-080-027: The survival fact is as old as the study, not a 2026 check.
+- RS-080-027: searched, none found: cab interior, drawing
+- RS-080-028: Quotes that are only a figure are the exact text of a labelled specification line on the page.
+- RS-080-028: The purchase of June 1963 is quoted in the study as 'purchased the engine in June 1963'.
+- RS-080-028: The survival fact is as old as the study, not a 2026 check.
+- RS-080-028: searched, none found: side, rear, cab interior, drawing
+- RS-080-029: Quotes that are only a figure are the exact text of a labelled specification line on the page.
+- RS-080-029: The survival fact is as old as the study, not a 2026 check.
+- RS-080-029: The condition section of the study once calls the engine a 2-8-2; its specification list says 2-6-2 Prairie, which is used here.
+- RS-080-029: searched, none found: rear, cab interior, drawing
+- RS-080-030: Quotes that are only a figure are the exact text of a labelled specification line on the page.
+- RS-080-030: The page does not say whether the weight is loaded or empty.
+- RS-080-030: searched, none found: all
+- RS-080-030 (pictures): One grouped search and one single search on Commons found no picture of No. 7
+- RS-080-031: The scanned text is damaged in places (Ib. for lb., missing zeros such as '10 ft. in.' for 10 ft. 0 in.) and splits labels from figures; quotes keep the damage. A checker should compare with a page image.
+- RS-080-031: first_built left empty: the catalog shows the type on sale in 1889, not when it began.
+- RS-080-031: Dimensions are for the smallest of six sizes, up to 10 by 14 in cylinders.
+- RS-080-031: The curve statement is printed as 'They can pass around curves of 30 feet, or even less radius; but we advise 50 feet as the very shortest radius desirable.'
+- RS-080-031: Length removed in checking: the inches figure is missing in the scan.
+- RS-080-031: searched, none found: not searched
+- RS-080-031 (pictures): Catalog type of 1889 with no named engine; no separate Commons search made. The catalog cited in the record may hold a maker's drawing
+- RS-080-032: The scanned text is damaged in places (Ib. for lb., missing zeros such as '10 ft. in.' for 10 ft. 0 in.) and splits labels from figures; quotes keep the damage. A checker should compare with a page image.
+- RS-080-032: first_built left empty: the catalog shows the type on sale in 1889, not when it began.
+- RS-080-032: The middle of three sizes is used because its weights add up in the scan (14,000 + 4,500 = 18,500 lb).
+- RS-080-032: searched, none found: not searched
+- RS-080-032 (pictures): Catalog type of 1889 with no named engine; no separate Commons search made. The catalog cited in the record may hold a maker's drawing
