@@ -16,7 +16,7 @@
 - The $178.84 linemen's rate dates from October 1919, just before this batch's years. It was still being argued over in 1922.
 - The same Houston head clerk case is printed twice in volume 5 (Decisions 2587 and 2749). It is used once.
 - The Amarillo 70 and 77 cent rates come from two sides of one court case. Both are kept.
-- The $5 section house rent is on a line that ran through several states; no Texas place is named.
+- The $5 section house rent names no Texas place; the only place in the ruling is Atoka, Oklahoma. It is kept as a true figure for the railroad, not as a Texas-only one.
 - An offer of 13 or 12 cents an hour more and a request for 15 cents more were left out: they are changes, not pay.
 
 ## Sites skipped
@@ -31,3 +31,6 @@
 - Pay is thin: seven rows, all from 1919 to 1922. The Labor Board's general orders print raises and cuts, not full rates, for named Texas roads. No Texas pay table for 1930 to 1980 was found on an allowed site.
 - No fares found for the 1920s to 1940s. No freight rates in these sources.
 - No totals to add up in the fare tables.
+
+## After the check
+- 80 records kept; 9 Flexi-Fare rows removed because the hosting site says its fare tables are copyright and relies on noncommercial historical use. The section house rent row is kept as a United States figure but left out of the Texas game note. `tools/build.py` must not be rerun for this batch from the old data file.
