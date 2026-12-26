@@ -1,2 +1,2 @@
 country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
-Switzerland,1950s,,,,"Shop prices do not all move together: from 1950 to 1958 bread, coal and firewood rose while wheat flour fell. A game could give each good its own price path.",COST-232-002 COST-232-004 COST-232-006 COST-232-008 COST-232-042 COST-232-044 COST-232-046 COST-232-048,high
+Switzerland,1950s,,,,"Shop prices do not all move together: bread, coal and firewood cost more in 1958 than in 1950 while wheat flour cost less. A game could give each good its own price path.",COST-232-002 COST-232-004 COST-232-006 COST-232-008 COST-232-042 COST-232-044 COST-232-046 COST-232-048,high

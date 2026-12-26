@@ -2,7 +2,7 @@
 
 ## Sources used
 - Swiss statistical yearbook 1986 (scan on istmat.org), printed pages 233 and 235 to 238: Federal Railways traffic, balance and accounts; private, general-traffic and mountain railways as groups.
-- West German statistics office booklet on retail prices abroad, file dated 1959-02 (statistischebibliothek.de), printed pages 32 and 33: Swiss shop prices. The title page was not opened; the date is from the file name, and the price tables run to July 1959.
+- West German statistics office booklet on retail prices abroad, Series 9, year 1959, no. 2, published September 1959 (statistischebibliothek.de), printed pages 32 and 33: Swiss shop prices, a national average from 34 communes. Year and number are from the title page and contents page.
 
 ## Choices
 - Money is kept as printed: thousand francs, million francs or francs.
@@ -28,3 +28,6 @@
 
 ## Removed before the check
 - ACCT-232-001 to 035 were removed: they came from one yearbook file that the site then refused to the page fetcher (client error). The file is not opened again, so the rows cannot be checked. Those ID numbers are not reused.
+
+## After the check
+- 48 records kept; 35 were removed before the check (see above). `tools/build.py` must not be rerun for this batch from the old data file.
