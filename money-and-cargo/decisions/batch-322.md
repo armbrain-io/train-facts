@@ -21,7 +21,8 @@ The page was read on December 26, 2026, on the government's own legislation site
 
 - General Manager: printed as "not exceeding" 3,000, an upper limit and not a rate.
 - Maintenance apprentices (five years) and maintenance junior tradesmen: same rates as in the locomotive class, so not repeated.
-- Extra pay for marking off new work, new engine-work and angle-iron smiths (6d. a day) has no row of its own.
+- Extra pay for marking off new work, new engine-work and angle-iron smiths (6d. a day) has no row of its own; it is in the summaries of WAGE-322-034 and WAGE-322-035.
+- Chauffeur in charge, Hanmer Motor Service: £4 to £5 a week, four yearly raises of 5s. Found by the checker; not in batch 172 or here.
 
 ## Pages that did not work
 
@@ -36,3 +37,6 @@ The page was read on December 26, 2026, on the government's own legislation site
 
 - All rows are for one year, 1913. The rest of 1896 to 1945 was not extended: the 1901, 1910 and 1911 Acts were not found, and the leftover jobs of the 1896 and 1907 Acts are in the leads file.
 - No hours of work are printed in the parts read.
+
+## After the check
+- 98 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
