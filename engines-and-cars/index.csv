@@ -3265,3 +3265,35 @@ RS-104-028,Abakovsky aerowagon,Aerowagon; Aeromotowagon; аэровагон; а�
 RS-104-029,D1 diesel train (Ganz-MÁVAG),D1; Д1; D1M (rebuilt),104,railcar and multiple unit,Soviet Union,Soviet railways,1960s,,"1,520 mm",passenger; broad-gauge,1,no,no,batch-104.csv
 RS-104-030,DR1 diesel train family (Riga),DR1; ДР1; DR1A; ДР1А; DR1P; DR1M; DR1B,104,railcar and multiple unit,Soviet Union,"commuter services in Russia (Samara, Kaliningrad)",1960s,,"1,520 mm",passenger; suburban; broad-gauge; preserved,1,no,no,batch-104.csv
 RS-104-031,DP2D push-pull diesel train,DP2D; ДП2Д,104,railcar and multiple unit,Russia,"Saint Petersburg-Ivangorod line (planned, as reported September 2025)",,,,passenger; suburban,1,no,no,batch-104.csv
+RS-105-001,JGR Wamu 1 (ワム1形),ワム1形; ワム19780形; ワ19780形; ワム23000形 (初代),105,freight car,Japan,"Railway Agency (鉄道院), then Ministry of Railways (鉄道省), later JNR",1910s,four-wheel (2 axles),,goods; numerous,0,no,no,batch-105.csv
+RS-105-002,"JGR Wamu 23000 steel covered wagon (ワム23000形, second)",ワム23000形 (2代),105,freight car,Japan,"Ministry of Railways (鉄道省), later JNR",1930s,four-wheel (2 axles),,goods; numerous,1,yes,no,batch-105.csv
+RS-105-003,JGR Tora 1 (トラ1形),トラ1形; ト35000形,105,freight car,Japan,"Ministry of Railways (鉄道省), later JNR",1920s,four-wheel (2 axles),,goods; numerous,0,no,no,batch-105.csv
+RS-105-004,JGR Tora 6000 (トラ6000形),トラ6000形,105,freight car,Japan,"state railway (国鉄, later JNR)",,,,goods; numerous,0,no,no,batch-105.csv
+RS-105-005,JGR To 20000 (ト20000形),ト20000形,105,freight car,Japan,"state railway (国鉄, later JNR)",1930s,,,goods; numerous; preserved,0,no,no,batch-105.csv
+RS-105-006,JGR Toki 10 (トキ10形),トキ10形,105,freight car,Japan,"state railway (国鉄, later JNR)",1940s,bogie (8 wheels),,goods; numerous,0,no,no,batch-105.csv
+RS-105-007,JNR Toki 15000 (トキ15000形),トキ15000形,105,freight car,Japan,Japanese National Railways,1940s,bogie (8 wheels),,goods; numerous,0,no,no,batch-105.csv
+RS-105-008,JGR Seki 1 coal wagon (セキ1形),セキ1形; オテセ9500形,105,freight car,Japan,"Ministry of Railways (鉄道省), later JNR",1910s,,,goods; numerous,0,no,no,batch-105.csv
+RS-105-009,"JGR Shiki 1 heavy-load flat wagon (シキ1形, first)",シキ1形 (初代); オトチ6490形; オシウ35形,105,freight car,Japan,"Railway Agency (鉄道院), then Ministry of Railways (鉄道省)",,bogie wagon,,goods,0,no,no,batch-105.csv
+RS-105-010,JGR Shiki 100 heavy-load wagon (シキ100形),シキ100形,105,freight car,Japan,"Ministry of Railways (鉄道省), later JNR and JR Freight",1940s,10 axles in 4 bogies (2-3-3-2 axles),,goods; one-off,0,no,no,batch-105.csv
+RS-105-011,JNR Taki 3000 petrol tank wagon (タキ3000形),タキ3000形,105,freight car,Japan,oil companies' private wagons registered with JNR; some owned by JNR,1940s,bogie (8 wheels),,goods; numerous,2,yes,no,batch-105.csv
+RS-105-012,"JGR Hua 27200 / Tasa 1 oil tank wagon (フア27200形, later タサ1形)",フア27200形; タサ1形,105,freight car,Japan,Railway Agency (鉄道院),1910s,six-wheel (3 axles),,goods,0,no,no,batch-105.csv
+RS-105-013,A 20 private oil tank wagon (ア20形),ア20形,105,freight car,Japan,"private wagon of the Asano oil department (浅野石油部), Tokyo",1900s,four-wheel (2 axles),,goods,0,no,no,batch-105.csv
+RS-105-014,JNR Ki 100 single-track snow plough (キ100形),キ100形,105,freight car,Japan,"Ministry of Railways (鉄道省), later JNR and JR Hokkaido",,,,numerous; preserved,1,no,no,batch-105.csv
+RS-105-015,JNR Ki 600 steam rotary snow plough (キ600形),キ600形; ロキ600形; ユキ300形,105,freight car,Japan,"Ministry of Railways (鉄道省), later JNR",1920s,,,preserved,1,no,no,batch-105.csv
+RS-105-016,JNR Ki 800 snow-gathering plough (キ800形),キ800形; ユキ500形; マックレー車,105,freight car,Japan,Japanese National Railways,1920s,,,one-off; preserved,1,no,no,batch-105.csv
+RS-105-017,JNR Chiki 5000 container flat wagon (チキ5000形),チキ5000形; コキ5000形; Koki 5000; later Koki 5500 (コキ5500形),105,freight car,Japan,Japanese National Railways (JNR),1950s,"two bogies, type TR63",,goods,0,no,no,batch-105.csv
+RS-105-018,JNR Koki 5500 container wagon (コキ5500形),コキ5500形; チキ5500形; Chiki 5500; 7000番台; 8900番台; 45500番台,105,freight car,Japan,Japanese National Railways (JNR),1960s,"two bogies, type TR63B (7000 number series)",,goods; numerous,2,yes,no,batch-105.csv
+RS-105-019,JNR Koki 10000 high-speed container wagon (コキ10000形),コキ10000形; コキフ10000形 (with guard's compartment); コキ19000形 (related),105,freight car,Japan,Japanese National Railways (JNR),1960s,"two air-spring bogies, type TR203",,goods; numerous,0,no,no,batch-105.csv
+RS-105-020,JNR Koki 1000 sea-container wagon (コキ1000形),コキ1000形; コキ9100形 (prototypes); Koki 9100,105,freight car,Japan,Japanese National Railways (JNR),1960s,"two bogies, type TR215",,goods,0,no,no,batch-105.csv
+RS-105-021,JR Freight Koki 100 container wagon (コキ100形),コキ100形; コキ101形 (partner wagon in the four-wagon unit),105,freight car,Japan,Japan Freight Railway Company (JR Freight),1980s,"two bogies, type FT1; run in fixed four-wagon units (Koki 101, 100, 100, 101)",,goods; numerous,2,yes,no,batch-105.csv
+RS-105-022,JR Freight Koki 104 container wagon (コキ104形),コキ104形,105,freight car,Japan,Japan Freight Railway Company (JR Freight),1980s,,,goods; numerous,2,yes,no,batch-105.csv
+RS-105-023,JR Freight Koki 106 container wagon (コキ106形),コキ106形,105,freight car,Japan,Japan Freight Railway Company (JR Freight),1990s,"two bogies, type FT2",,goods; numerous,2,no,no,batch-105.csv
+RS-105-024,JR Freight Koki 200 container wagon (コキ200形),コキ200形,105,freight car,Japan,Japan Freight Railway Company (JR Freight),2000s,"two bogies, type FT3",,goods; numerous,2,no,no,batch-105.csv
+RS-105-025,JR Freight Koki 73 low-floor container wagon (コキ73形),コキ73形,105,freight car,Japan,Japan Freight Railway Company (JR Freight),2010s,,,goods,1,no,no,batch-105.csv
+RS-105-026,JNR Wamu 90000 covered wagon (ワム90000形),ワム90000形; ワム23000形 (source of conversions); ワム123000 number series,105,freight car,Japan,Japanese National Railways (JNR),1950s,"four-wheel (2 axles), double-link suspension",,goods; numerous,2,no,no,batch-105.csv
+RS-105-027,JNR Wamu 70000 covered wagon (ワム70000形),ワム70000形,105,freight car,Japan,Japanese National Railways (JNR),1950s,four-wheel (2 axles),,goods; numerous,2,yes,no,batch-105.csv
+RS-105-028,JNR Waki 5000 covered bogie wagon (ワキ5000形),ワキ5000形,105,freight car,Japan,Japanese National Railways (JNR),1960s,"two bogies, type TR63B",,goods; numerous,2,yes,no,batch-105.csv
+RS-105-029,JNR Waki 10000 high-speed covered wagon (ワキ10000形),ワキ10000形,105,freight car,Japan,Japanese National Railways (JNR),,"two air-spring bogies, type TR93 on the prototype and TR203 on production wagons",,goods; numerous,2,yes,no,batch-105.csv
+RS-105-030,Chichibu Railway Wara 100 aluminium covered wagon (ワラ100形),ワラ100形; 秩父鉄道ワラ100形,105,freight car,Japan,Chichibu Railway,1960s,,,goods,0,no,no,batch-105.csv
+RS-105-031,Taki 9900 frameless petrol tank wagon (タキ9900形),タキ9900形,105,freight car,Japan,JNR network (JNR-numbered class),1960s,"two two-axle bogies, no underframe",,goods; numerous,2,yes,no,batch-105.csv
+RS-105-032,Taki 43000 petrol tank wagon (タキ43000形),タキ43000形; タキ243000 number series,105,freight car,Japan,JNR and later JR Freight network (JNR-numbered class),1960s,,,goods; numerous,2,yes,no,batch-105.csv

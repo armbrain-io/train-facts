@@ -1,0 +1,146 @@
+
+## Checking (2026-12-26 11:14 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-105-check.csv. No record was removed.
+- 17 records have a usable picture.
+- Most figures rest on Wikipedia copies stored 2025-04-09.
+- Conflicting years, lengths and build counts are kept and stated (001, 006, 007, 010, 012 and several later wagons).
+- Rows read from a garbled museum report table are quoted as digits only.
+- Two pictures were removed because the type could not be confirmed.
+
+## Calls and gaps by record
+
+- RS-105-001: Two original classes that were renumbered as one are kept as one record. Not the same as the steel Wamu 23000 of 1938 (RS-105-002).
+- RS-105-001: The museum report gives 1914 for the first Wamu 23000 in two places and 1915 in two others; 1915 matches the other source.
+- RS-105-001: Wikipedia pages were served as stored copies retrieved 2025-04-09; Wikipedia used only because no better page with these figures was found.
+- RS-105-001: searched, none found: side, front, three-quarter, interior, drawing
+- RS-105-001 (pictures): Only hit was a Seibu Railway photo captioned Wamu 1; that is a private railway class number, not shown to be this class.
+- RS-105-002: Many were later given two-stage link suspension and reclassed as Wamu 90000. 1,600 of the class were rebuilt from Toki 900 open wagons.
+- RS-105-002: Wikipedia pages were served as stored copies retrieved 2025-04-09; Wikipedia used only because no better page with these figures was found.
+- RS-105-002: searched, none found: front, three-quarter, interior, drawing
+- RS-105-002 (pictures): Other Commons pictures found are of wagons already converted and lettered Wamu 90000 (see RS-105-026).
+- RS-105-002 (pictures): License source checked on 2026-12-26 (see check log); use_status set to match.
+- RS-105-003: Wikipedia pages were served as stored copies retrieved 2025-04-09; Wikipedia used only because no better page with these figures was found.
+- RS-105-003: searched, none found: side, front, three-quarter, interior, drawing
+- RS-105-003 (pictures): Commons only has Ibaraki Kotsu wagons captioned Tora 1 (Nos. 15 and 16); a private railway class, not shown to be this class.
+- RS-105-004: The page says the ends and drop sides were made of wood to save steel (鋼材節約のため妻板とあおり戸が木製とされた。).
+- RS-105-004: The museum report says some were rebuilt in 1943 with a third axle as the 28 t Toki 66000 for coal; the other source says most of those were later turned back.
+- RS-105-004: Wikipedia pages were served as stored copies retrieved 2025-04-09; Wikipedia used only because no better page with these figures was found.
+- RS-105-004: searched, none found: side, front, three-quarter, interior, drawing
+- RS-105-004 (pictures): No Commons file found by class name.
+- RS-105-005: The page says bodies were rebuilt in wood before the class ended. It says To 111 came from the Oigawa Railway and is shown at a small railway park at Shin-Hikida, Tsuruga; not confirmed on another page.
+- RS-105-005: Wikipedia pages were served as stored copies retrieved 2025-04-09; Wikipedia used only because no better page with these figures was found.
+- RS-105-005: To 111 carries the invented number To 27409 at the park.
+- RS-105-005: searched, none found: side, front, three-quarter, interior, drawing
+- RS-105-005 (pictures): No Commons file found by class name.
+- RS-105-006: Sources disagree on the first year (1942 or 1943); both kept.
+- RS-105-006: Wikipedia pages were served as stored copies retrieved 2025-04-09; Wikipedia used only because no better page with these figures was found.
+- RS-105-006: searched, none found: side, front, three-quarter, interior, drawing
+- RS-105-006 (pictures): No Commons file found by class name.
+- RS-105-007: A figure caption in the museum report says 1947, the other source 1948; 1948 kept because it matches the numbered series.
+- RS-105-007: The page's table lists a maximum length of 13,800 mm and tare 16.7 t, but table text could not be quoted cleanly, so length and weight are left blank.
+- RS-105-007: Wikipedia pages were served as stored copies retrieved 2025-04-09; Wikipedia used only because no better page with these figures was found.
+- RS-105-007: The museum report counts 2,700 made in one passage about the early post-war years; 5,617 is the whole-class total.
+- RS-105-007: searched, none found: side, front, three-quarter, interior, drawing
+- RS-105-007 (pictures): No Commons file found by class name.
+- RS-105-008: Rebuilt wagons of the related Hoki 150 class are left out.
+- RS-105-008: Wikipedia pages were served as stored copies retrieved 2025-04-09; Wikipedia used only because no better page with these figures was found.
+- RS-105-008: searched, none found: side, front, three-quarter, interior, drawing
+- RS-105-008 (pictures): No Commons file found by class name.
+- RS-105-009: Not the one-off Shiki 1 of 1961, which reused the number.
+- RS-105-009: Wikipedia pages were served as stored copies retrieved 2025-04-09; Wikipedia used only because no better page with these figures was found.
+- RS-105-009: searched, none found: side, front, three-quarter, interior, drawing
+- RS-105-009 (pictures): No Commons file found by class name.
+- RS-105-010: Length differs: 25,200 mm (Wikipedia, whole body) and 26 m (museum report, possibly rounded). Both kept.
+- RS-105-010: Wikipedia pages were served as stored copies retrieved 2025-04-09; Wikipedia used only because no better page with these figures was found.
+- RS-105-010: searched, none found: side, front, three-quarter, interior, drawing
+- RS-105-010 (pictures): No Commons file found by class name.
+- RS-105-011: The museum report says a wagon of the same construction was first ordered from Japanese makers in 1946 by the US Army procurement office; not counted here.
+- RS-105-011: Wikipedia pages were served as stored copies retrieved 2025-04-09; Wikipedia used only because no better page with these figures was found.
+- RS-105-011: searched, none found: front, three-quarter, drawing
+- RS-105-011 (pictures): License source checked on 2026-12-26 (see check log); use_status set to match.
+- RS-105-012: The museum report is inconsistent on the year: 1914 in the tank wagon chapter, 1915 as the design year in the overview.
+- RS-105-012: searched, none found: side, front, three-quarter, interior, drawing
+- RS-105-012 (pictures): No Commons file found by class name.
+- RS-105-013: The report treats it as the start of privately owned wagons on Japanese railways. How many were built is not stated; the application speaks of one wagon.
+- RS-105-013 (pictures): Not searched on Commons by class name (A 20 is too short for a useful text search); no category for it came up in the category listing.
+- RS-105-014: Counted as a freight car because the national railway classed snow ploughs among its freight wagons.
+- RS-105-014: The Konan Railway article calls Ki 104 94 years old, so it dates from about 2023.
+- RS-105-014: Otaru City Museum's list shows Ki 270, a single-track plough of 1944; its number is outside the range given for this class, so it is not claimed here.
+- RS-105-014: Wikipedia pages were served as stored copies retrieved 2025-04-09; Wikipedia used only because no better page with these figures was found.
+- RS-105-014: searched, none found: front, interior, drawing
+- RS-105-014 (pictures): Number on the side reads 27x and the record puts Ki 270 outside this class's range, so the class is not confirmed
+- RS-105-015: Otaru City Museum's list prints the year of Ki 601 as '1923（昭和12）', but Showa 12 is 1937; the Western year agrees with the other source.
+- RS-105-015: The later Ki 620 class (five built 1948-1949) is a separate type, left as a lead.
+- RS-105-015: Counted as a freight car because the national railway classed snow ploughs among its freight wagons.
+- RS-105-015: Wikipedia pages were served as stored copies retrieved 2025-04-09; Wikipedia used only because no better page with these figures was found.
+- RS-105-015: searched, none found: front, interior, drawing
+- RS-105-015 (pictures): Part of the front is hidden by the next vehicle.
+- RS-105-016: The enlarged Ki 900 class (20 built from 1929) is a separate type, left as a lead.
+- RS-105-016: Makkure is only a romanisation of マックレー; the maker's Latin spelling was not found.
+- RS-105-016: Counted as a freight car because the national railway classed snow ploughs among its freight wagons.
+- RS-105-016: Wikipedia pages were served as stored copies retrieved 2025-04-09; Wikipedia used only because no better page with these figures was found.
+- RS-105-016: searched, none found: front, side, interior, drawing
+- RS-105-017: The report's table text is garbled when extracted (reversed or symbol characters), so table quotes use only the readable digits of the row; order is length mm, load t, km/h, year, number (or the reverse).
+- RS-105-017: Kept apart from Koki 5500 (RS-105-018) because it was numbered and counted as its own class when new.
+- RS-105-017: searched, none found: side, front, three-quarter, interior, drawing
+- RS-105-017 (pictures): No Commons file found by class name.
+- RS-105-018: The report's table text is garbled when extracted (reversed or symbol characters), so table quotes use only the readable digits of the row; order is length mm, load t, km/h, year, number (or the reverse).
+- RS-105-018: The 2009 sentence pairs 2009 with Heisei 20 (which is 2008); the printed western year is kept.
+- RS-105-018: Some wagons (45500 series) were rebuilt for 95 km/h in 1988 to 1990 according to the museum report.
+- RS-105-018: searched, none found: front, interior, drawing
+- RS-105-018 (pictures): P01: a hopper wagon and a box-like body show above the frame; it is unclear if they stand behind it or on it, so they are left out of the notes.
+- RS-105-019: The report's table text is garbled when extracted (reversed or symbol characters), so table quotes use only the readable digits of the row; order is length mm, load t, km/h, year, number (or the reverse).
+- RS-105-019: Number built: 456 in the text and 495 in the table of the same report; both kept.
+- RS-105-019: Load: the table prints 28 t while the text has 28.5 t.
+- RS-105-019: searched, none found: side, interior, drawing
+- RS-105-019 (pictures): Wagon nearest is one with a guard's compartment, not a Koki 10000; no class or number readable, caption only names a train of the family
+- RS-105-020: The report's table text is garbled when extracted (reversed or symbol characters), so table quotes use only the readable digits of the row; order is length mm, load t, km/h, year, number (or the reverse).
+- RS-105-020: searched, none found: side, front, three-quarter, interior, drawing
+- RS-105-020 (pictures): No Commons file found by class name.
+- RS-105-021: The report's table text is garbled when extracted (reversed or symbol characters), so table quotes use only the readable digits of the row; order is length mm, load t, km/h, year, number (or the reverse).
+- RS-105-021: Tare is given only by Wikipedia's table (18.5 t); no literal cell quote was obtained, so the field is empty.
+- RS-105-021: searched, none found: front, interior, drawing
+- RS-105-021 (pictures): License source checked on 2026-12-26 (see check log); use_status set to match.
+- RS-105-022: The report's table text is garbled when extracted (reversed or symbol characters), so table quotes use only the readable digits of the row; order is length mm, load t, km/h, year, number (or the reverse).
+- RS-105-022: Last year built: museum report 2007, Wikipedia 1996, and JR Freight's own page gives 1989 to 1997 for classes 102 to 105 together. The report's 2007 may be mixed with Koki 106; both kept.
+- RS-105-022: The table in the museum report gives a third count, 2,944.
+- RS-105-022: The clamp fault is written of the family in general, not of Koki 104 alone.
+- RS-105-022: searched, none found: interior, drawing
+- RS-105-023: The report's table text is garbled when extracted (reversed or symbol characters), so table quotes use only the readable digits of the row; order is length mm, load t, km/h, year, number (or the reverse).
+- RS-105-023: The report's table prints 1999 and 600 built, which disagrees with its own text (1997, 1,162); text used.
+- RS-105-023: Last year: 2007 in the museum report and Wikipedia, 2006 on JR Freight's page (1997年～2006年).
+- RS-105-023: searched, none found: front, interior, drawing
+- RS-105-024: The report's table text is garbled when extracted (reversed or symbol characters), so table quotes use only the readable digits of the row; order is length mm, load t, km/h, year, number (or the reverse).
+- RS-105-024: Count and last year differ: museum report 153 to 2004, Wikipedia 154 to 2005; the report's table extract is unclear on this row and was not used.
+- RS-105-024: English Wikipedia says first deliveries were in 1999; two better-detailed sources say 2000.
+- RS-105-024: searched, none found: front, interior, drawing
+- RS-105-025: The ministry slide prints a floor height of 740 mm beside the class name; there is no field for it.
+- RS-105-025: Number built left empty: the ministry slide speaks of low-floor wagons made up to four in 2022, which is not a build total.
+- RS-105-025: JR Freight's page lists one ISO 40 ft or two ISO 20 ft containers for this class.
+- RS-105-025: searched, none found: front, interior, drawing
+- RS-105-026: Counts are of different things (new builds, and number series that include rebuilt wagons), so all are kept.
+- RS-105-026: The door complaint comes from a named goods handler of 1976-77 quoted in a Wikipedia footnote; not a train crew member, so it is kept as a fault and crew_opinion is empty.
+- RS-105-026: Length is in the report's garbled table (7,850 mm) but the row could not be tied to the class without doubt, so the field is empty.
+- RS-105-026: searched, none found: front, interior, drawing
+- RS-105-027: Length (7,850 mm) sits in a garbled table row and was left out.
+- RS-105-027: A Wikipedia line that Wamu 60000 replaced most of them reads as a change of fleet or of work, so replaced_by was left empty.
+- RS-105-027: searched, none found: front, interior, drawing
+- RS-105-027 (pictures): License source checked on 2026-12-26 (see check log); use_status set to match.
+- RS-105-028: The report's table text is garbled when extracted (reversed or symbol characters), so table quotes use only the readable digits of the row; order is length mm, load t, km/h, year, number (or the reverse).
+- RS-105-028: Wikipedia says all preserved wagons were broken up from May to July 2019, but it is unclear which wagons it means, so survivors_today is empty.
+- RS-105-028: searched, none found: front, interior, drawing
+- RS-105-029: The report's table text is garbled when extracted (reversed or symbol characters), so table quotes use only the readable digits of the row; order is length mm, load t, km/h, year, number (or the reverse).
+- RS-105-029: The museum report's table prints 1967 for the year; its text has the prototype in March 1965 and production in 1966, which agrees with Wikipedia.
+- RS-105-029: searched, none found: front, interior, drawing
+- RS-105-030: Number built, maker and cargo are not in the source, so they are empty.
+- RS-105-030: The report says construction and looks are nearly the same as the JNR Wamu 70000.
+- RS-105-030: 'First' is the report's own wording (わが国最初). The report compares the length with the JNR Wamu 70000 in the sentence just before; no total length is given.
+- RS-105-030: searched, none found: side, front, three-quarter, interior, drawing
+- RS-105-030 (pictures): No Commons file found by class name.
+- RS-105-031: The museum report says Nippon Sharyo developed the design; the maker list covers both classes together.
+- RS-105-031: searched, none found: front, interior, drawing
+- RS-105-032: For the picture and build helper: the museum report gives the tank as 2,200 mm in diameter at the ends and 2,800 mm in the middle, in weather-resisting high-tensile steel.
+- RS-105-032: '100 series' is taken to mean numbers from 43100.
+- RS-105-032: Tare and length were not found in an allowed source.
+- RS-105-032: searched, none found: front, interior, drawing

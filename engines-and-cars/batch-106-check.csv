@@ -1,0 +1,93 @@
+id,field,old value,new value,reason
+RS-106-001,retired,No. 2001 in 2003; Nos. 2002-2014 in the late 1990s and early 2000s; No. 2001 in 2003; Nos. 2002-2014 in the late 1990s and early 2000s,No. 2001 in 2003; Nos. 2002-2014 in the late 1990s and early 2000s,same text printed twice in the row
+RS-106-002,railroad,Korean National Railroad (KNR); Korea Cement Industrial Association; Korean National Railroad (KNR); Korea Cement Industrial Association,Korean National Railroad (KNR); Korea Cement Industrial Association,same text printed twice in the row
+RS-106-004,maker,"EMD, La Grange; Hyundai Heavy Industries under licence; EMD, La Grange; Hyundai Heavy Industries under licence","EMD, La Grange; Hyundai Heavy Industries under licence",same text printed twice in the row
+RS-106-007,first_built,ordered October 2019; previewed in Taiwan July 2023; ordered October 2019; previewed in Taiwan July 2023,ordered October 2019; previewed in Taiwan July 2023,same text printed twice in the row
+RS-106-009,power,"1,600 hp (GE); 1,750 hp (Wikipedia); 1,600 hp (GE); 1,750 hp (Wikipedia)","1,600 hp (GE); 1,750 hp (Wikipedia)",same text printed twice in the row
+RS-106-010,maker,"GE, United States; some rebuilt from class BB203 in Indonesia; GE, United States; some rebuilt from class BB203 in Indonesia","GE, United States; some rebuilt from class BB203 in Indonesia",same text printed twice in the row
+RS-106-010,last_built,1992 (last new batch); 2004 (last rebuilds from BB203); 1992 (last new batch); 2004 (last rebuilds from BB203),1992 (last new batch); 2004 (last rebuilds from BB203),same text printed twice in the row
+RS-106-011,number_built,55 (delivered 2011-2014); 36 more ordered for late 2021; 55 (delivered 2011-2014); 36 more ordered for late 2021,55 (delivered 2011-2014); 36 more ordered for late 2021,same text printed twice in the row
+RS-106-011,power,"1,490 kW (traction output); 1,491 kW (Railway Journal); 1,490 kW (traction output); 1,491 kW (Railway Journal)","1,490 kW (traction output); 1,491 kW (Railway Journal)",same text printed twice in the row
+RS-106-012,weight,"88.2 tons (GE); 90,000 kg (Wikipedia); loading not stated; 88.2 tons (GE); 90,000 kg (Wikipedia); loading not stated","88.2 tons (GE); 90,000 kg (Wikipedia); loading not stated",same text printed twice in the row
+RS-106-013,number_built,5 (Indonesian government order); 8 (all built); 5 (Indonesian government order); 8 (all built),5 (Indonesian government order); 8 (all built),same text printed twice in the row
+RS-106-014,what_it_pulled,plantation goods in North Sumatra; later station shunting; plantation goods in North Sumatra; later station shunting,plantation goods in North Sumatra; later station shunting,same text printed twice in the row
+RS-106-001,summary,"The US Army brought 41 EMD SW8 diesels to South Korea in 1951, and 14 of them later passed to the Korean railway. They moved to switching work after 1957, and No. 2001 is preserved.","The US Army brought 41 EMD SW8 diesels to South Korea in 1951, and the Korean railway came to run 14 of them. They were moved to switching work when road engines arrived in 1957, and No. 2001 is preserved.",closer to source wording
+RS-106-001,number_built fact,,"41 brought by the US Army (14 passed to the Korean railway) | along with Nos. 2005-2014 by the former International Cooperation Administration (ICA, now USAID) in 1957.",fact added from opened page
+RS-106-002,number_built fact,,28 (Korean engines) | one of eight units (Nos. 2121-2128) ordered to tackle ongoing logistics challenges in the Korean cement industry.,fact added from opened page
+RS-106-002,summary,"South Korea had 28 EMD SW1001 yard switchers: 20 bought by the government in 1969 and eight for the cement industry association. All were retired in 2005, and No. 2122 is preserved.","South Korea had 28 EMD SW1001 yard switchers: 20 bought by the government in 1969 and eight ordered for the cement industry. All were retired in 2005, and No. 2122 is preserved.",source says ordered for the cement industry
+RS-106-004,number_built,"40 (US-built engines only, Nos. 7101-7140)","90 of this model in South Korea, including 40 US-built (Nos. 7101-7140)",article does give a total
+RS-106-004,number_built fact,,"90 of this model in South Korea, including 40 US-built (Nos. 7101-7140) | for a total of 90 locomotives of this model operated in South Korea",fact added from opened page
+RS-106-004,summary,"This South Korean road diesel came from EMD in batches of 20 for 1975 and 1978, and EMD later licensed the design to Hyundai. Korail lists 3,000 traction horsepower and a working weight of 132 t, and No. 7115 is preserved.","South Korea ran 90 locomotives of this model: EMD delivered two batches of 20, starting in 1975, and Hyundai built it under licence. Korail lists 3,000 traction horsepower and a working weight of 132 t, and No. 7115 is preserved.",total added
+RS-106-005,maker,Hyundai (infobox: Hyundai Rotem),Hyundai Rotem (as named by Wikipedia),reworded to match quote
+RS-106-005,kind.source_link,https://trains.com/?p=136885,https://en.wikipedia.org/wiki/EMD_FT36HCW-2,old quote was about EMD in Korea generally
+RS-106-005,kind.source_type,trade magazine,Wikipedia,old quote was about EMD in Korea generally
+RS-106-005,kind.exact_quote,EMD was the main provider of diesel power during development of South Korea's national rail network.,Korean semi-high-speed diesel–electric locomotive,old quote was about EMD in Korea generally
+RS-106-005,tags,express;passenger,passenger,no source calls it an express engine
+RS-106-006,kind.source_link,https://railwaygazette.com/traction-and-rolling-stock/first-korean-powerhaul-locomotive-on-test/39099.article,https://www.railwaygazette.com/business/2012/09/10/european-profile-powerhaul-locomotive-to-be-unveiled-at-innotrans/,old quote did not say diesel
+RS-106-006,kind.exact_quote,National operator Korail has begun testing the first of 25 GE Transportation PowerHaul locomotives,The unveiling of the first PH37ACai PowerHaul diesel locomotive designed for continental Europe,old quote did not say diesel
+RS-106-007,top_speed,maximum: 120 km/h (basis not stated); maximum: 100 km/h (engine maker; basis not stated),maximum: 120 km/h (basis not stated),"100 km/h removed: Cummins gives it for another Stadler freight engine for Asia, not the Taiwan order"
+RS-106-007,summary,"Stadler built 34 of these 2,700 hp narrow-gauge diesel-electrics in Spain for Taiwan's railway under a 2019 contract. Sources give the maximum speed as 120 km/h, but the engine maker says 100 km/h.","Taiwan's railway ordered 34 of these 2,700 hp diesel-electrics for 1,067 mm gauge from Stadler, which builds them in Spain, under a 2019 contract. The first two were shown in Taiwan in July 2023, and the maximum speed is 120 km/h.",false speed disagreement removed; whole order not confirmed built
+RS-106-007,number_built,34 (whole order),34 ordered (whole order),completion not confirmed by the sources
+RS-106-011,railroad.source_link,https://en.wikipedia.org/wiki/List_of_Kereta_Api_Indonesia_rolling_stock_classes,https://www.railwaygazette.com/traction-and-rolling-stock/progress-rail-awarded-indonesian-locomotive-contract/56287.article,better source for the railway
+RS-106-011,railroad.source_type,Wikipedia,trade magazine,better source for the railway
+RS-106-011,railroad.exact_quote,List of Kereta Api Indonesia rolling stock classes,National railway PT KAI and Progress Rail have signed a contract,better source for the railway
+RS-106-013,pulling_force,270 kN (basis not stated),270 kN (starting),Wikipedia text gives it for moving from a stop
+RS-106-013,pulling_force.exact_quote,270 kN,"a traction force of 270 kilonewtons (61,000 lbf) when the locomotive moves from a total stop",quote states the basis
+RS-106-013,what_it_pulled.exact_quote,untuk kegiatan evakuasi langsir kereta dan gerbong,untuk melaksanakan kegiatan evakuasi langsir kereta dan gerbong,quote was not word for word
+RS-106-013,what_it_pulled.english_translation,for evacuation shunting of trains and wagons,to carry out evacuation shunting of trains and wagons,quote was not word for word
+RS-106-014,kind.exact_quote,mesin seri MTU (Motoren- und Turbinen-Union),lokomotif diesel seri BB302 sebagai salah satu sarana penggerak paling ikonik,old quote did not say diesel
+RS-106-014,kind.english_translation,MTU (Motoren- und Turbinen-Union) series engine,the BB302 series diesel locomotive as one of the most iconic motive power units,old quote did not say diesel
+RS-106-014,survivors_today,,"one still working in North Sumatra (ANTARA, 26 September 2026)",dated article opened
+RS-106-014,survivors_today fact,,"one still working in North Sumatra (ANTARA, 26 September 2026) | tersisa satu unit lokomotif yang masih aktif beroperasi di Divre I Sumut",fact added from opened page
+RS-106-014,summary,"Henschel built six BB302 diesels for Indonesia, and they arrived in 1970 to help carry plantation goods in North Sumatra. New MTU engines raised them from 900 to 1,200 hp.","Henschel built six BB302 diesels for Indonesia, and they arrived in 1970 to help carry plantation goods in North Sumatra. New MTU engines raised them from 900 to 1,200 hp, and one was still working in September 2026.",survivor added
+RS-106-016,summary,"The 2TE116UM is a two-section freight diesel adapted for dusty, high and mountainous lines in Mongolia. Ulaanbaatar Railway ordered 35, and one hauled an inaugural train in 2010.","The 2TE116UM is a two-section freight diesel adapted for dusty, high and mountainous lines. Ulaanbaatar Railway ordered 35, though how many were delivered is not confirmed, and one hauled an inaugural train in 2010.","says ordered, not built"
+RS-106-012,summary,"The CC206 is a GE diesel of 2,250 hp for Indonesia's 1,067 mm gauge, with 150 built between 2012 and 2016. The 50 ordered in 2014 were planned for coal trains in Sumatra and Java.","The CC206 is a GE diesel of 2,250 hp for Indonesia's 1,067 mm gauge, with 150 built between 2012 and 2016, 50 of them ordered in 2014 for coal trains in Sumatra and Java. GE gives its weight as 88.2 tons, while Wikipedia gives 90,000 kg.",weight disagreement mentioned
+RS-106-017,name (quote),950 PS DieselElectric Locomotive for State Railways of Thailand,950PS DieselElectric Locomotive for State Railways of Thailand,quote made literal
+RS-106-017,kind (quote),950 PS DieselElectric Locomotive for State Railways of Thailand,950PS DieselElectric Locomotive for State Railways of Thailand,quote made literal
+RS-106-017,country (quote),950 PS DieselElectric Locomotive for State Railways of Thailand,950PS DieselElectric Locomotive for State Railways of Thailand,quote made literal
+RS-106-017,railroad (quote),950 PS DieselElectric Locomotive for State Railways of Thailand,950PS DieselElectric Locomotive for State Railways of Thailand,quote made literal
+RS-106-017,track_gauge (quote),軌間ほ1mであり,軌問ほ1mであり,quote made literal
+RS-106-017,pulling_force (quote),"連続定格牽引力ほ14,580kg(粘着重量の20.2%)","定格牽引力ほ14,580kg(粘着重量の20.2%)",quote made literal
+RS-106-017,maker (fact),,Hitachi,maker shown by the article itself
+RS-106-017,maker,,Hitachi,sourced from the article
+RS-106-019,power (fact),"1,320 hp (Thai units)","1,320 hp; basis not stated","GE wording says two engines each delivered 1,320 hp, which is unclear; Wikipedia gives one figure for the type"
+RS-106-019,power (source),ge.com,https://en.wikipedia.org/wiki/GE_UM12C,re-sourced
+RS-106-019,power,"1,320 hp (Thai units)","1,320 hp; basis not stated",matches the fact
+RS-106-019,survivors_today (fact),,none left in the Philippines,row value had no fact for the Philippine half
+RS-106-020,railroad (quote),GE supplied 50 of its GEK locomotives to Thailand's railways half a century ago.,The applied dual diesel engines supplied to the State Railway of Thailand (SRT),names the railway; earlier quote did not
+RS-106-021,what_it_pulled (quote),"12 locomotives were assigned for passenger trains, with 6 among them assigned to pull limited express trains.","12 locomotives were assigned for passenger trains, with 6 among them assigned to pull limited express trains",quote made literal
+RS-106-021,what_it_pulled (fact),,8 on LPG and cement freight trains,freight half of the row value had no fact
+RS-106-021,price_new (fact),"¥7.589 billion for the diesel locomotives (¥345 million per locomotive), 1990s contract",¥7.589 billion for the diesel locomotives (¥345 million per locomotive); contract year not stated,contract year was inferred
+RS-106-021,price_new,"¥7.589 billion for the diesel locomotives (¥345 million per locomotive), 1990s contract",¥7.589 billion for the diesel locomotives (¥345 million per locomotive); contract year not stated,contract year was inferred
+RS-106-022,power (quote),2·8 MW Caterpillar C175-16 ACERT engine.,2·8 MW Caterpillar C175-16 ACERT engine,quote made literal
+RS-106-022,weight (quote),20 tonne axleload.,20 tonne axleload,quote made literal
+RS-106-023,country (quote),ลอตแรก 20 คันให้กับ รฟท. เดือน ก.พ. ปี 65,Thailand took delivery of 20 Chinese diesel-electric locomotives on Friday,old quote was the end of a sentence forecasting delivery; replaced by a report of the delivery
+RS-106-023,railroad (quote),ลอตแรก 20 คันให้กับ รฟท. เดือน ก.พ. ปี 65,แก่รฟท.เมื่อวันที่ 18 พ.ย.ที่ผ่านมา,old quote was the end of a sentence forecasting delivery; replaced by a report of the delivery
+RS-106-023,first_built (fact),first lot handed over by the maker November 2021; delivered in Thailand February 2022,"first lot handed over November 18, 2021",split into two facts
+RS-106-023,first_built (quote),ได้จัดส่งมอบรถจักรดีเซลไฟฟ้าลอตแรกจากทั้งหมด 50 ชุด,แก่รฟท.เมื่อวันที่ 18 พ.ย.ที่ผ่านมา,quote now carries the date
+RS-106-023,first_built (fact),,"first 20 delivered in Thailand February 4, 2022",delivery had no fact
+RS-106-023,first_built,first lot handed over by the maker November 2021; delivered in Thailand February 2022,"first lot handed over November 18, 2021; delivered in Thailand February 4, 2022",dates now sourced
+RS-106-024,name,CRRC Ziyang SDA4,CRRC SDA4,page does not name the Ziyang works
+RS-106-024,name (fact),CRRC Ziyang SDA4,CRRC SDA4,page does not name the Ziyang works
+RS-106-024,summary,"A metre-gauge Co-Co diesel with a 2,060 kW engine that its maker lists as exported to Thailand. It weighs 96 tonnes in service and carries 4,500 litres of fuel.","A metre-gauge Co-Co diesel with a 2,060 kW engine that its maker lists as exported to Thailand, weighing 96 tonnes in service. The maker's page gives its top speed as 120 km/h in the text but 100 km/h in the table.",conflict stated
+RS-106-025,tags,mixed-traffic,,no source says what trains it hauled
+RS-106-025,wheel_arrangement (fact),,Co-Co,infobox cell
+RS-106-025,wheel_arrangement,,Co-Co,infobox cell
+RS-106-025,survivors_today (fact),,three sold to contractors,row value had no fact
+RS-106-028,name (quote),"The D19E, also known as Đổi mới, is a series of diesel locomotives currently used on the Vietnamese railway network.","The D19E, also known as Đổi mới",footnote mark breaks the longer quote
+RS-106-028,maker (fact),,CRRC Ziyang,maker had no fact
+RS-106-028,maker,CRRC; final assembly at Vietnam Railways' Gia Lâm works from No. 941,CRRC Ziyang; final assembly at Vietnam Railways' Gia Lâm works from No. 941,now sourced
+RS-106-028,maker (fact),CRRC; final assembly at Vietnam Railways' Gia Lâm works from No. 941,final assembly at Vietnam Railways' Gia Lâm works from No. 941,quote covers assembly only
+RS-106-028,power (fact),,"engine, Nos. 981-1000: 2,380 kW (3,190 hp)",disagreement recorded
+RS-106-028,power,"service power: 1,455 kW","service power: 1,455 kW (maker); Wikipedia gives the engine of Nos. 981-1000 as 2,380 kW",disagreement recorded
+RS-106-028,summary,"This metre-gauge Co-Co mixed-traffic diesel, the maker's Type CKD7F, has been built for Vietnam since 2001, with later ones assembled at Gia Lâm. It makes 1,455 kW, weighs 81 tonnes and can run at 120 km/h.","This metre-gauge Co-Co mixed-traffic diesel, the maker's Type CKD7F, has been built for Vietnam since 2001, with engines from No. 941 assembled at Gia Lâm. The maker gives 1,455 kW, while Wikipedia gives 2,380 kW for the engine in the 2026 batch.",conflict stated
+RS-106-029,weight (fact),engine only: 108 tonnes (empty or loaded not stated),,page gives 108 tonnes but also a 14 tonne axle load on six axles (84 tonnes); cannot both be right
+RS-106-029,weight,engine only: 108 tonnes (empty or loaded not stated),,self-contradictory source
+RS-106-029,number_built (fact),,"numbered 601-618, which is 18 numbers",disagreement recorded
+RS-106-029,number_built,16 for Vietnam,"16 for Vietnam (numbered 601-618, which is 18 numbers)",disagreement recorded
+RS-106-029,summary,"These 1,800 horsepower Belgian locomotives were built in 1983 and entered service in Vietnam in August 1984. Sixteen were still operational in 2023, though they used more fuel than newer types.","These 1,800 horsepower Belgian locomotives were built in 1983 and entered service in Vietnam in August 1984. Wikipedia counts 16, all still operational in 2023, yet gives their numbers as 601 to 618.",conflict stated
+RS-106-030,first_built (quote),the first of which would be delivered in 2006.,the first of which would be delivered in 2006,quote made literal
+RS-106-030,price_new (quote),a 46 million euro (US$57 million) contract.,a 46 million euro (US$57 million) contract,quote made literal
+RS-106-030,summary,"Siemens won a 46 million euro contract in 2004 to supply 16 of these metre-gauge Co'Co' diesels to Vietnam. They make 1,500 kW and worked passenger and freight trains between Hanoi and Ho Chi Minh City.","Siemens won a 46 million euro contract in 2004 to supply 16 of these 1,500 kW metre-gauge Co'Co' diesels to Vietnam, for passenger and freight trains between Hanoi and Ho Chi Minh City. Wikipedia gives the weight as 81 tonnes, while a 2004 news report printed ""73-4 tonne"".",conflict stated
+RS-106-032,maker (fact),,CRRC Qishuyan,maker named on the page
+RS-106-032,maker,,CRRC Qishuyan,now sourced
