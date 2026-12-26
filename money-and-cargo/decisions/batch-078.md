@@ -23,3 +23,7 @@
 
 ## After the check
 - 101 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
+
+## Removal on 26 December 2026
+- 21 wage rows (WAGE-078-001 to WAGE-078-021) and their 147 facts were removed. They rested only on two articles on numdam.org (Journal de la société statistique de Paris, 1964 and 1969). The cover page of both files says "Toute utilisation commerciale ou impression systématique est constitutive d’une infraction pénale." (Any commercial use or systematic printing is a criminal offence.) Only the cover pages and the site's terms page were opened for this check.
+- The minimum-wage sentence in the 1950s game note was removed, as was the numdam.org lead. 80 records remain. The lines above about the two pay reviews, metal workers' wages and "101 records kept" describe the batch before this removal. The wages file now holds only the two 1995 train driver rows.
