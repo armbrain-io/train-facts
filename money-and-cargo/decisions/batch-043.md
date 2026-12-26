@@ -29,3 +29,6 @@
 
 ## After the check
 - All 106 records kept; the checker changed quotes, summaries and game notes only. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite those fixes.
+
+## Second recheck (recorded as batch 292)
+- All 106 records were compared again with zoomed page images. None removed and no figure changed. Changes to 45 records and 2 game notes: 15 rate_kind fields emptied, missing conditions added to summaries, weak quotes replaced. See decisions/batch-292.md. `tools/build.py` must still not be rerun for this batch.
