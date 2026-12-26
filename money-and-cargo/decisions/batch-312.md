@@ -34,3 +34,8 @@
 
 ## Gaps
 - Still no Swiss, Dutch or Luxembourg fares after 1960, and no money accounts for Belgium 1960 to 1979. Swiss fares seem to sit only on sites that ask for written consent.
+
+## Independent check (2026-12-26)
+- Every number compared with the page images; none had to change. Changes are in batch-312-check.csv.
+- Reuse notices: 1960 and 1967 yearbooks, page 2: "Nachdruck — auch auszugsweise — nur mit Quellenangabe gestattet." The front pages opened for 1926 and 1930 (back of title page) and 1937 and 1941/42 (title area, foreword, abbreviations) print no reuse notice. The 1941/42 foreword says the book was issued "nur für den Dienstgebrauch" (for official use only) because of the war; that is not a ban on reproduction, so its rows were kept.
+- Belgian Chamber: its legal information page shows only "© De Kamer - La Chambre" and a liability disclaimer, with no reuse terms found. One other address tried for a terms page gave a client error. Fare rows kept.
