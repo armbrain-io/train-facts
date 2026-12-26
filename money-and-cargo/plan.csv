@@ -73,7 +73,7 @@ batch,country_or_region,from_year,to_year,scope,run_order
 072,Canada,1900,1969,thin decades,72
 073,United States,1900,1939,missing wages and fares,73
 074,Unusual cargo worldwide,1830,2026,,74
-075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",230
+075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",260
 076,United States,2000,2026,thin decades,75
 077,Britain,1990,2026,thin decades,76
 078,France,1950,2001,thin decades,77
@@ -229,3 +229,33 @@ batch,country_or_region,from_year,to_year,scope,run_order
 228,United States,1861,1909,missing pay by job in the 1800s and 1900s,227
 229,New Zealand,1920,1959,years and fares missing from batch 191,228
 230,Older batches,1830,2026,second recheck of records from early batches,229
+231,Belgium,1920,2025,years after the First World War; railway pay,230
+232,Switzerland,1920,2000,thin decades,231
+233,Sweden,1920,2000,thin decades,232
+234,Denmark and Norway,1920,2000,thin decades; passenger fares,233
+235,Netherlands,1900,1980,thin decades,234
+236,Spain,1890,2000,thin decades,235
+237,Portugal,1950,2010,thin decades; railway pay,236
+238,Argentina and Brazil,1930,2025,thin decades,237
+239,Chile and Peru,1850,1900,early years,238
+240,"Uruguay, Paraguay, Ecuador and Bolivia",1870,1975,thin countries,239
+241,"El Salvador, Honduras, Nicaragua, Costa Rica and Panama",1850,1975,thin countries,240
+242,"Cuba, Trinidad and Jamaica",1837,1975,thin countries; railway pay,241
+243,"Ceylon, Nepal, Afghanistan and Hong Kong",1860,1990,thin countries,242
+244,"Korea, Taiwan and the Philippines",1900,2000,thin countries,243
+245,"Siam, Vietnam and Cambodia",1885,1975,thin countries,244
+246,Morocco and French West Africa,1880,1965,thin countries; fares and pay,245
+247,"Rhodesia, Nyasaland and South West Africa",1897,1975,thin countries,246
+248,Czechoslovakia and Austria,1919,2000,thin decades,247
+249,Hungary and Poland,1950,2025,thin decades,248
+250,Egypt and Sudan,1860,2025,thin decades,249
+251,South Africa,1860,2025,first years and recent decades,250
+252,New Zealand,1933,2025,years missing from batches 191 and 229,251
+253,United States,1861,1885,pay by job in the Civil War years and the 1870s,252
+254,United States and Britain,1840,1960,"unusual cargo: circus trains, ice, milk, bullion, coffins, race horses, excursions",253
+255,Worldwide,1860,1980,"sleeping car, dining car, station food and porter charges",254
+256,Worldwide,1838,1975,mail contracts and parcel or express charges,255
+257,Older batches,1830,2026,second recheck of early Canada records,256
+258,Older batches,1830,2026,second recheck of early France records,257
+259,Germany and France,2000,2025,recent decades,258
+260,Texas,1920,1980,railroad pay by job and fares,259

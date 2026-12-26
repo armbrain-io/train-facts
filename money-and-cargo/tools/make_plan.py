@@ -218,6 +218,40 @@ EXTRA = [
     ('New Zealand', 1920, 1959, 'years and fares missing from batch 191'),
     ('Older batches', 1830, 2026, 'second recheck of records from early batches'),
 ]
+# Batches 231 to 260: decades and countries still thin in the data (see decisions/plan-after-60.md)
+EXTRA += [
+    ("Belgium", "1920", "2025", "years after the First World War; railway pay"),
+    ("Switzerland", "1920", "2000", "thin decades"),
+    ("Sweden", "1920", "2000", "thin decades"),
+    ("Denmark and Norway", "1920", "2000", "thin decades; passenger fares"),
+    ("Netherlands", "1900", "1980", "thin decades"),
+    ("Spain", "1890", "2000", "thin decades"),
+    ("Portugal", "1950", "2010", "thin decades; railway pay"),
+    ("Argentina and Brazil", "1930", "2025", "thin decades"),
+    ("Chile and Peru", "1850", "1900", "early years"),
+    ("Uruguay, Paraguay, Ecuador and Bolivia", "1870", "1975", "thin countries"),
+    ("El Salvador, Honduras, Nicaragua, Costa Rica and Panama", "1850", "1975", "thin countries"),
+    ("Cuba, Trinidad and Jamaica", "1837", "1975", "thin countries; railway pay"),
+    ("Ceylon, Nepal, Afghanistan and Hong Kong", "1860", "1990", "thin countries"),
+    ("Korea, Taiwan and the Philippines", "1900", "2000", "thin countries"),
+    ("Siam, Vietnam and Cambodia", "1885", "1975", "thin countries"),
+    ("Morocco and French West Africa", "1880", "1965", "thin countries; fares and pay"),
+    ("Rhodesia, Nyasaland and South West Africa", "1897", "1975", "thin countries"),
+    ("Czechoslovakia and Austria", "1919", "2000", "thin decades"),
+    ("Hungary and Poland", "1950", "2025", "thin decades"),
+    ("Egypt and Sudan", "1860", "2025", "thin decades"),
+    ("South Africa", "1860", "2025", "first years and recent decades"),
+    ("New Zealand", "1933", "2025", "years missing from batches 191 and 229"),
+    ("United States", "1861", "1885", "pay by job in the Civil War years and the 1870s"),
+    ("United States and Britain", "1840", "1960", "unusual cargo: circus trains, ice, milk, bullion, coffins, race horses, excursions"),
+    ("Worldwide", "1860", "1980", "sleeping car, dining car, station food and porter charges"),
+    ("Worldwide", "1838", "1975", "mail contracts and parcel or express charges"),
+    ("Older batches", "1830", "2026", "second recheck of early Canada records"),
+    ("Older batches", "1830", "2026", "second recheck of early France records"),
+    ("Germany and France", "2000", "2025", "recent decades"),
+    ("Texas", "1920", "1980", "railroad pay by job and fares"),
+]
+
 for r, a, b, sc in EXTRA:
     add(r, a, b, sc)
     order.append(len(P))

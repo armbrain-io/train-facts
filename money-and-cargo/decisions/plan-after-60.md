@@ -22,3 +22,7 @@
 
 ## Batches 211 to 230 (added 2026-12-25 CST)
 - Chosen from a count of records by country and by kind: countries with under 100 records, countries still empty, and pay and fares that are missing.
+
+## Batches 231 to 260 (added 2026-12-25 22:05 CST)
+
+All planned batches through 230 are finished apart from 075, which waits for 3 January. The new batches were picked from a count of records by country and decade: they go to decades and countries with few or no records, to missing pay and fares, to unusual cargo, and to two more rechecks.
