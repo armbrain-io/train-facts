@@ -1,0 +1,159 @@
+
+## Checking (2026-12-26 03:10 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-92-check.csv. No record was removed. 030 to 032 were never used.
+- 16 records have a usable picture.
+- 003 and 010 rest wholly on Wikipedia, and most New Zealand dimensions do too.
+- 015: both pictures were removed, since the class could not be confirmed.
+- 016: tying the classes EL1/EL2 to BHP E5/E6 is a judgement.
+- Papers Past and NZETC showed bot checks and were left alone.
+
+## Calls and gaps by record
+
+- RS-092-001: The Newport museum page says E1102 was the first of the second batch, built in 1928. The boxcab dates of 1928-1929 agree with it.
+- RS-092-001: Infobox cells are quoted as cell text only, without the row label. Dimensions rest on Wikipedia; no better open page was found.
+- RS-092-001: Number 12 is the sum of the two printed counts.
+- RS-092-001 (pictures): The two steeplecab engines of the class are not shown.
+- RS-092-001 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-092-002: Withdrawal date: Wikipedia says June 1987, the museum says by 1988. Both kept.
+- RS-092-002: Infobox cells are quoted as cell text only, without the row label.
+- RS-092-002 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-092-003: Infobox cells are quoted as cell text only, without the row label.
+- RS-092-003: The heritage register page for this engine could not be fetched (site access rules unreadable), so the record rests on Wikipedia.
+- RS-092-003: Number built left empty: the page gives no total. It treats the type as a single engine, 4501, later 7100.
+- RS-092-003: The page's text rounds to 2,000 kW and 110 km/h; the table figures are used.
+- RS-092-003: Checker: looked for a heritage-register source; the TAHE S170 register PDF has no entry for this engine.
+- RS-092-003 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-092-004: The magazine gives about 477 kW per motor, close to the society's one-hour figure.
+- RS-092-004 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-092-005: The contract page prints only a dollar sign; the buyer and builder are Australian, so Australian dollars are assumed.
+- RS-092-005: The page's last status update for 8501 is from 2008.
+- RS-092-005 (pictures): The picture is a scan of a printed page; the uploader's licence does not show who held the rights, so DO NOT USE. No other picture of the class was found.
+- RS-092-005 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-092-006: Silicon Chip (April 1988) gives 119 tonnes and March 1983 introduction; the owning society's figures are used.
+- RS-092-006 (pictures): The one engine with three two-axle trucks, 8650, is not shown.
+- RS-092-006 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-092-007: Number built: Queensland Museum says 76, the Wikipedia infobox says 86. Both kept.
+- RS-092-007: Later rebuilds as the 3700 class are not a separate record because they are rebuilds.
+- RS-092-007: Infobox cells are quoted as cell text only, without the row label.
+- RS-092-007: Checker: Silicon Chip (October 1988) describes the 3100 and 3500 types together: "all locos have the same major specifications".
+- RS-092-007 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-092-008: Much of the record rests on Wikipedia; gauge, power, pulling force, speed and current come from Silicon Chip.
+- RS-092-008: Wikipedia prints 2,890 kW beside the label for tractive effort; the Silicon Chip power figure is used instead.
+- RS-092-008: The 3900 class is kept here as a variant, not a separate record.
+- RS-092-008: Infobox cells are quoted as cell text only, without the row label.
+- RS-092-008: Checker: Silicon Chip (October 1988) describes the 3100 and 3500 types together: "all locos have the same major specifications".
+- RS-092-008 (pictures): The modified 3900 class is not shown.
+- RS-092-008 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-092-009: Light Railways is the journal of the Light Railway Research Society of Australia; the file is a scan, so quotes carry its text-recognition errors as they stand.
+- RS-092-009: The article also describes No. 4 (Serial No. 9065, 1958, 2 x 165 hp), No. 52 from another colliery and a hired Goodman; they are not counted here.
+- RS-092-009: Weight left empty as a field: the 20-ton figure is quoted only for No. 52, and the author doubts it. The name uses the article's 20-ton rating.
+- RS-092-009: searched, none found: all views
+- RS-092-009 (pictures): Wikimedia Commons only: the listing of Australian electric locomotives and a title search for New South Wales colliery electric locomotives. No picture confirmed as this type.
+- RS-092-010: Whole record rests on Wikipedia: no maker, museum or journal page with these facts was found.
+- RS-092-010: The infobox prints 2,970 kW beside the label for tractive effort; it is a power unit, so it is recorded as power and pulling_force is left empty.
+- RS-092-010: Infobox cells are quoted as cell text only, without the row label.
+- RS-092-010: searched, none found: all views
+- RS-092-010 (pictures): Wikimedia Commons only: the listing of Australian electric locomotives and a title search for Queensland Rail 3300 class. No picture confirmed as this type.
+- RS-092-011: The leaflet gives order dates, not building dates, so first_built is left empty. The first contract was in March 2006.
+- RS-092-011: The maker's page is a stored copy dated 28 Oct 2026.
+- RS-092-011 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-092-012: Scanned journal of the Light Railway Research Society of Australia; quotes carry its text-recognition errors.
+- RS-092-012: Gauge is printed as 1 ft 11 and a garbled inch fraction, so track_gauge is left empty.
+- RS-092-012: Type of ton is not stated, so no conversion.
+- RS-092-012: The Wabtec FLXdrive was researched for this ID but is already in the dataset as RS-013-029, so it was replaced.
+- RS-092-012: searched, none found: all views
+- RS-092-012 (pictures): Wikimedia Commons only: the listing of Australian electric locomotives and a search for Zeehan museum locomotives. Two museum pictures were found, but their captions do not name an electric engine, so they were not opened. No picture confirmed as this type.
+- RS-092-013: The article (12 Feb 2026) gives the units' arrival in December but no building year, so first_built is left empty.
+- RS-092-013: The railroad quote names the Pilbara operation; the article's subject is Fortescue.
+- RS-092-013: searched, none found: all views
+- RS-092-013 (pictures): Wikimedia Commons only: a search for Fortescue battery locomotive. No picture confirmed as this type.
+- RS-092-014: Light Railways is the journal of the Light Railway Research Society of Australia; the file is a scan, so quotes carry its text-recognition errors as they stand. 'Yalloum' is Yallourn and 'Shuckert' is as printed.
+- RS-092-014: Source is a letter by W.A. Pearce in issue 97 (July 1987), citing builder's numbers.
+- RS-092-014: Post-war engines Nos 101-113 and 121-123 are left out as a later type. The surviving SEC 37 at the Newport museum is not claimed here, because its number falls outside Nos 21-34.
+- RS-092-014: searched, none found: all views
+- RS-092-014 (pictures): Wikimedia Commons only: the listing of Australian electric locomotives and a search for Yallourn locomotive. SEC 37 at the Newport museum is a 1942 Kelly & Lewis engine outside the record's Nos 21-34; a mine picture of about 1948 has an unknown photographer. Neither was opened. No picture confirmed as this type.
+- RS-092-015: The museum page also credits Perry Engineering with E5 to E8; the Perry engines at Rapid Bay are record RS-092-016.
+- RS-092-015: The page prints 25 tons as 25.50 tonnes; a long ton conversion gives 25.4 t.
+- RS-092-015: Checker: E5 to E8 were built by Perry Engineering to the same original design; they are record RS-092-016.
+- RS-092-015 (pictures): Two Commons pictures of electric engines at Iron Knob were removed by the picture checker: no engine number or maker plate can be read, and the later Perry-built engines followed the same design, so the class is not confirmed.
+- RS-092-015 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-092-016: Light Railways is the journal of the Light Railway Research Society of Australia; the file is a scan, so quotes carry its text-recognition errors as they stand. 'ELI' is EL1.
+- RS-092-016: The article cites a BHP order of 4 April 1940 and a second in 1951; the building years come from the National Railway Museum page.
+- RS-092-016: Wheel arrangement is not stated for these engines, so it is left empty.
+- RS-092-016: Checker: matching EL1/EL2 and the second pair to the museum's E5/E6 (1942) and E7/E8 (1954) is a judgement: same maker, owner, quarry and dates in both sources.
+- RS-092-016: searched, none found: all views
+- RS-092-016 (pictures): Wikimedia Commons only: the listing of Australian electric locomotives and a search for Rapid Bay quarry. One quarry picture was found; its title names no engine and it was not opened. No picture confirmed as this type.
+- RS-092-017: The roster lists fleet Nos 1 to 86 as BHP-built, dated 1947 to 1949, but no single quoted sentence gives the total or last year, so both are left empty.
+- RS-092-017: The roster gives no weight, power or dimensions.
+- RS-092-017: Published by the Light Railway Research Society of Australia.
+- RS-092-017: searched, none found: all views
+- RS-092-017 (pictures): Wikimedia Commons only: the listing of Australian electric locomotives and a title search for New South Wales colliery electric locomotives. No picture confirmed as this type.
+- RS-092-018: Light Railways is the journal of the Light Railway Research Society of Australia; the file is a scan, so quotes carry its text-recognition errors as they stand.
+- RS-092-018: The article says the line was 'electrified in 1897'. That dates the line, not the engine, so first_built is left empty.
+- RS-092-018: The article's author calls it almost certainly the first electric railway to operate in Australia. That is a claim about the line, so it is noted here only.
+- RS-092-018: The number of engines is not stated, so no one-off tag.
+- RS-092-018: searched, none found: all views
+- RS-092-018 (pictures): Wikimedia Commons only: the listing of Australian electric locomotives and a search for the Beaconsfield electric tramway. No picture confirmed as this type.
+- RS-092-019: Light Railways is the journal of the Light Railway Research Society of Australia; the file is a scan, so quotes carry its text-recognition errors as they stand. '7001b' is read as 700 lb.
+- RS-092-019: The article reprints the Australian Mining Standard and Electrical Record of 5 May 1909. No supply date is given, so first_built is left empty.
+- RS-092-019: Other Victorian mines had Weymouth 10 hp engines too (three at Great Southern, Rutherglen, and three at Prentice and Southern); Mt Bischoff in Tasmania also had Weymouth engines (Light Railways 108).
+- RS-092-019: searched, none found: all views
+- RS-092-019 (pictures): Wikimedia Commons only: the listing of Australian electric locomotives; no separate search was made that worked. No picture confirmed as this type.
+- RS-092-020: Light Railways is the journal of the Light Railway Research Society of Australia; the file is a scan, so quotes carry its text-recognition errors.
+- RS-092-020: Overall length is printed as 10 ft and a garbled inch fraction, so length is left empty.
+- RS-092-020: A 1930 sale list priced used engines at £120 each. That is a second-hand price, so price_new is empty.
+- RS-092-020: Checker: weight removed: the ton figure cannot be read with certainty.
+- RS-092-020: searched, none found: all views
+- RS-092-020 (pictures): Wikimedia Commons only: the listing of Australian electric locomotives and a search for Mount Morgan mine electric locomotive, which gave only books; they were not opened. No picture confirmed as this type.
+- RS-092-021: Papers Past pages (and the NZETC railway magazine page) answered with a bot check and were not read; no copy was sought elsewhere.
+- RS-092-021: Many technical figures rest on Wikipedia because the primary sources found could not be opened.
+- RS-092-021: The page lists the locomotive as scrapped but says its cab survives.
+- RS-092-021 (pictures): A second Commons file (E Class battery electric locomotive NZ.jpg) is the same photograph at a small size and was left out.
+- RS-092-021 (pictures): A third file is a copy of an unidentified photographer's picture and was left out.
+- RS-092-021 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-092-022: Papers Past pages (and the NZETC railway magazine page) answered with a bot check and were not read; no copy was sought elsewhere.
+- RS-092-022: Many technical figures rest on Wikipedia because the primary sources found could not be opened.
+- RS-092-022: English Electric's contract for six locomotives covered these five and battery locomotive E 1 (RS-092-021).
+- RS-092-022: Not to be confused with the 1968 EA class, which was later reclassified EO (RS-092-027).
+- RS-092-022 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-092-023: Sources disagree on the last four: MOTAT says ordered from Goodman in 1929, Silver Stream Railway says Eb 26 was built at Hutt with Goodman parts, Wikipedia says all four were built at Hutt and Hillside. All are recorded.
+- RS-092-023: Wikipedia's article text dates all five to 1925 but its table gives 1929 as a second date; the museum's 1929 is used for last_built.
+- RS-092-023: Kind is electric because they were built as battery locomotives; both survivors are in diesel-electric form.
+- RS-092-023: Wikipedia calls the Silver Stream engine serviceable; the railway's own undated page says it was still in final repairs, so no working claim is made.
+- RS-092-023 (pictures): A second Commons file (Eb class battery locomotive NZ.jpg) is the same photograph at a small size and was left out.
+- RS-092-023 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-092-024: Papers Past pages (and the NZETC railway magazine page) answered with a bot check and were not read; no copy was sought elsewhere.
+- RS-092-024: Many technical figures rest on Wikipedia because the primary sources found could not be opened.
+- RS-092-024: Engineering New Zealand says the electric service opened in 1928; the photo caption on the same page and Wikipedia give 14 February 1929 for the first electric train.
+- RS-092-024 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-092-025: Papers Past pages (and the NZETC railway magazine page) answered with a bot check and were not read; no copy was sought elsewhere.
+- RS-092-025: Many technical figures rest on Wikipedia because the primary sources found could not be opened.
+- RS-092-025: First year: Silver Stream Railway says Ed 101 was assembled in 1937, Wikipedia gives building from 1938. Both are kept.
+- RS-092-025: Number built is the one from English Electric plus the seven and two in the quote.
+- RS-092-025 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-092-026: Papers Past pages (and the NZETC railway magazine page) answered with a bot check and were not read; no copy was sought elsewhere.
+- RS-092-026: Many technical figures rest on Wikipedia because the primary sources found could not be opened.
+- RS-092-026: Retirement dates differ: the 2005 press release says 1981 to 1990, Wikipedia says the last run was 20 December 1983.
+- RS-092-026: The press release says these were for 20 years the most powerful locomotives in the New Zealand Rail fleet; not put in the row.
+- RS-092-026: No separate building year was found, so first_built is the year of entry into service.
+- RS-092-026 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-092-027: Papers Past pages (and the NZETC railway magazine page) answered with a bot check and were not read; no copy was sought elsewhere.
+- RS-092-027: Many technical figures rest on Wikipedia because the primary sources found could not be opened.
+- RS-092-027: Reclassified EO in the early 1980s; a different class from the 1923 EO (RS-092-022).
+- RS-092-027: The page gives the end of Otira use as both 16 July 1997 (electrification decommissioned) and 1 November 1997 (last run); the first is used.
+- RS-092-027 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-092-028: Technical figures and the total of 22 rest on Wikipedia; maker and dates are confirmed by Railway Gazette.
+- RS-092-028: replaced_by is blank: replacement by DL class diesels was announced in 2016 but reversed in 2018 when refurbishment was funded.
+- RS-092-028: Railway Gazette counted 16 in the fleet at the time of the 2016 plan, a later count than the 22 built.
+- RS-092-028: A figure of NZ$40 million set aside for a fleet is a budget, not a price, so price_new is blank.
+- RS-092-028 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-092-029: Two sources: Wikipedia (stored copy dated 2026-09-04) and C. J. Holroyde, 'Description of a New Zealand Coal Mine', July 1909, read as scanned text.
+- RS-092-029: Building years are not stated, so they are blank; 1908 is when the railway opened.
+- RS-092-029: The 1909 article gives the trolley potential as 250 volts, Wikipedia 275 V; the 1909 sentence is garbled in the scan, so only the 275 V figure is in the row.
+- RS-092-029: Draw-bar pulls and the gathering locomotive weight are garbled in the scan and were left out.
+- RS-092-029: The 1909 article says General Electric engineers applied the Fell-type centre-rail brake, but does not plainly name the locomotive builder, so maker is blank.
+- RS-092-029: Two types (main and gathering) are covered by this one record.
+- RS-092-029: Papers Past pages were not opened after others on that site showed a bot check.
+- RS-092-029: searched, none found: all views
+- RS-092-029 (pictures): Wikimedia Commons only: the listing of New Zealand electric locomotives and a search for Stockton, Ngakawau and Millerton. Westport coal pictures found there show ships by caption. No picture confirmed as this type.
