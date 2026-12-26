@@ -20,7 +20,7 @@
 - Lahore and East Indian Railway wages were checked against the index table on the same page.
 
 ## Left out
-- South Indian lowest paid labour 1920-21: the page prints 249, but cost divided by staff gives 250.
+- South Indian labour under Rs. 30 a month 1920-21: the page prints 249, but cost divided by staff gives 250.
 - Assam Bengal and Bengal & North Western: only initials are printed on the pages read, so the full name could not be quoted.
 - Cawnpore skilled pay in 1900 and 1901 (29·5 and 36·25): far out of line with the years beside them, with no explanation on the page.
 - Railway staff earnings 1940-41 (US Bureau of Labor Statistics bulletin 755): already in batch 083. The same batch has Lahore and Delhi pay for 1901, 1904 and 1908.
@@ -32,3 +32,6 @@
 
 ## Gaps
 - Nothing after 1929 was added: the 1940-41 table found is already in batch 083, which also has 1947 pay scales and 1956 to 1958 averages.
+
+## After the check
+- 85 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
