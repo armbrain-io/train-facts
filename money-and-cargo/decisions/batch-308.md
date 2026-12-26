@@ -8,7 +8,7 @@ Pages were read on December 26, 2026. The source is the national statistics agen
 
 ## Choices
 
-- The figures are the Year-Book's own unweighted averages of award rates in the four principal districts, at March 31 of each year. They are minimum rates for adults, not pay counted from pay sheets.
+- The figures are the Year-Book's own unweighted averages of rates in the four principal districts, at March 31 of each year. Most are minimum award rates for adults. Two groups are not: the page says railway and farm workers had no awards, so their figures are ruling rates (from the Railways Department and the Labour Department). The summaries say so.
 - The table lists engine-drivers, firemen and guards under "Railways" and names no railway, so the railroad field is empty.
 - Shillings and pence stand in separate columns (112 4 is entered as 112s 4d). Because of that `_words` is set on every row, and the data file checks instead that each row has twelve figures and takes the pair under the right year.
 - The star on the three 1932 railway figures points to a note: a further cut of 10 per cent from April 1, 1932. It is in the summaries.
@@ -29,3 +29,7 @@ Pages were read on December 26, 2026. The source is the national statistics agen
 
 - No fares: the 1920 and 1945 Year-Books were searched for "fares" and showed totals, not ticket prices (the 1945 search listed 14 of 16 hits). No pay was found for 1863 to 1913 or 1933 to 1975.
 - The 1927 and 1939 Year-Books opened but the browser could not read them.
+
+## After the check
+- 49 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
+- legislation.govt.nz: New Zealand Acts carry no copyright (section 27 of the Copyright Act 1994, confirmed on the Intellectual Property Office page https://iponz.govt.nz/get-ip/copyright/crown-copyright), so rows from Acts may be used. The 1912 Government Railways Amendment Act pay schedule is still to be taken.
