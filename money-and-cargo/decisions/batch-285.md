@@ -35,3 +35,17 @@ All rows are wages. All numbers were read on page images in the browser.
 
 ## Gaps
 - One company only. Nothing for 1859-1910 or 1916-1975, no train crew, no fares or everyday prices (these sources give none).
+
+## Independent check (Dec 26, 2026)
+- All 80 rows were compared with the page images; every amount, year and staff count matches. No row was removed. All 15 stored page links open on the right page.
+- The 1915 tables print a rate per person for each job (yearly pay or day pay), not spending totals, so the rows stay as a pay scale.
+- Family bonus of 1911 (WAGE-285-015 to 018): kept in wages because no cost kind fits it and the war bonuses of batch 131 are kept the same way. The job field now says it is an extra and not a wage.
+- WAGE-285-014: "Recaudadora" is now "collector", not "fare collector"; the paper does not say fares.
+- WAGE-285-019: the money quote now comes from the page with the table, which prints "20.000 pesetas anuales".
+- Translations of the yearly pay rows mixed Spanish and English number marks; fixed.
+- Section table (WAGE-285-042 to 051): neither the table nor the text about it prints a money word. Pesetas rests on the head office text on the same page and on the pesetas headings of the other 1915 tables from the same company file.
+- Licence: the 1858 paper prints CC BY 4.0 on its first page. The 1915 article (journal number 18, 2010), its issue page and the asihf.org home page print no licence and no ban on reuse. The journal's site today names CC BY 4.0 on its About page ("all works published") and CC BY-ND 4.0 on its submissions page. Neither has a non-commercial or share-alike condition. Whether they were meant to cover the 2010 number is not stated for that number.
+- Do not rerun `tools/build.py` for this batch from the old data file; it would undo these changes.
+
+## After the check
+- 80 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
