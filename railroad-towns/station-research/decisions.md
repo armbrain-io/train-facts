@@ -118,3 +118,15 @@ All times Central.
 ## Batch 22 done (Dec 24 2026, Canada - East)
 - 14 stations and 10 routes kept, 0 removed. 329 facts, 25 photos; 25 facts removed, 14 added, 1 photo removed. Wikipedia facts were matched on stored copies, not live. Log in batch-22-check.csv.
 - Today's limit of 3 new batches (20, 21, 22) is used. Next: batch 23 on Dec 25. Totals: 22 batches, 302 stations, 245 routes, 9478 facts, 1384 photos (314 OK, 755 share-alike, 315 do not use); 279 stations with exterior and 195 with interior photos.
+
+## Dec 25 2026, 8:07 AM CT
+- Daily summary posted (22 batches, 302 stations, 0 removed, 245 routes, 1,384 photos). Today's batches: 23, 24, 25, one at a time.
+
+## Dec 25 2026, ~9:27 AM CT - Batch 23 (Canada - Ontario) done
+Kept 14 stations and 11 routes. The checker removed 2 photos. 105 facts whose sources are on historicplaces.ca or pc.gc.ca could not be reopened live: both sites timed out on two rounds of tries (a timeout, not a block or human check). They were matched earlier by web fetch, often a stored copy. Kept, and to be retried on a later day (13 pages; see batch-23-check.csv). If those sites show a block then, re-source or remove.
+
+## Dec 25 2026, ~11:22 AM CT - Batch 24 (Canada - West and North) done
+Kept 20 stations and 10 routes; no station records removed. Checker: 45 facts corrected, 21 added, 5 removed; 1 photo removed (showed only the yard), 2 corrected. Nelson's only exterior photo is DO NOT USE (public domain mark covers Canada only). historicplaces.ca and pc.gc.ca pages still timed out: those facts were kept, most matched only on stored copies; retry on a later day. No Northwest Territories or Nunavut station was searched for separately; added as a lead-batch idea.
+
+## Dec 25 2026, 2:01 PM CT - Batch 25 (Mexico) done; today's 3 batches used
+Kept 26 stations and 17 routes; no station records removed. Checker: 151 facts corrected, 48 added, 14 removed; 35 photos kept, 2 corrected, 5 DO NOT USE. 7 photo pages were not reopened live (Commons "Too many requests"), 3 INAH register entries showed "Website is Offline", and several PDFs were read by web fetch only. Facts whose only sources refused the browser were removed. For later batches: space Commons photo pages about 110 seconds apart.

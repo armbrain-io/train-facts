@@ -1,0 +1,18 @@
+route_id,route,railroad,station_ids,towns,opened,closed,status_today
+B25-R01,"Ferrocarril Mexicano, Mexico City to Veracruz, with the Apizaco-Puebla branch",Ferrocarril Mexicano,B25-S01; B25-S15; B25-S16; B25-S17,"Puebla, Puebla; Mexico City; Otumba, Estado de México",1873-01-01 (whole line); 1869 (Puebla branch),,
+B25-R02,"Interoceanic Railway main line, Mexico City to Veracruz",Ferrocarril Interoceánico,B25-S02,"Puebla, Puebla",1891,,
+B25-R03,"Ferrocarril Mexicano del Sur, Puebla to Oaxaca",Ferrocarril Mexicano del Sur; Interoceanic Railway (leased it from January 1910),B25-S03; B25-S19,"Puebla, Puebla; Oaxaca de Juárez, Oaxaca",,,
+B25-R04,"Mexican Central main line, Mexico City to Ciudad Juárez",Ferrocarril Central Mexicano,B25-S05,"Aguascalientes, Aguascalientes",1884-03,,
+B25-R05,"Ferrocarril Nacional Mexicano main line, Mexico City to Nuevo Laredo",Ferrocarril Nacional Mexicano,B25-S04; B25-S06; B25-S20; B25-S21,"Querétaro, Querétaro; San Luis Potosí, San Luis Potosí; Nuevo Laredo, Tamaulipas; Dolores Hidalgo, Guanajuato",1888-11 (through service),,
+B25-R06,"Mexican Central branch, Chicalote to Tampico",Ferrocarril Central Mexicano,B25-S06,"San Luis Potosí, San Luis Potosí",1890 (completed),,
+B25-R07,"Monterrey to the Gulf line, to Tampico",Ferrocarril de Monterrey al Golfo,B25-S10; B25-S12,"Monterrey, Nuevo León; Linares, Nuevo León",1891-09-13 (works finished at Tampico); 1888-10-01 (building began),,
+B25-R08,"México, Cuernavaca and Pacific Railway line at Cuernavaca","Ferrocarril México, Cuernavaca y el Pacífico",B25-S09,"Cuernavaca, Morelos",1897-12-01 (first locomotive reached Cuernavaca),,
+B25-R09,"Ferrocarril de Morelos, Mexico City to Cuautla",Ferrocarril de Morelos,B25-S18,"Cuautla, Morelos",1881-06-18 (to Cuautla),,
+B25-R10,Railway to Chapala,Compañía de Fomento de Chapala,B25-S08,"Chapala, Jalisco",1920-04-08,1926 (Chapala station),
+B25-R11,"Chihuahua-Pacific line, Ojinaga to Topolobampo",Ferrocarril Chihuahua al Pacífico,B25-S22,"Creel, Chihuahua",1961-11-24 (completed),,"open, with Chepe passenger trains at Creel (checked 2026-12-25)"
+B25-R12,"Tehuantepec National Railway, now Line Z of the Tren Interoceánico",Ferrocarril Nacional de Tehuantepec,B25-S25,"Salina Cruz, Oaxaca",1880 (building began),,
+B25-R13,"El Insurgente, Zinacantepec to Observatorio (Mexico City)",,B25-S23,"Toluca (beside Zinacantepec), Estado de México","2023-09-15 (section 1); 2026-02-02 (last section, to Observatorio)",,open (checked 2026-12-25)
+B25-R14,"Tren Maya, Campeche to Cancún section","Tren Maya (34 stations, 2026)",B25-S24,"Kanasín (for Mérida), Yucatán",2023-12-15,,open (checked 2026-12-25)
+B25-R15,"Tren Felipe Ángeles, Buenavista to Felipe Ángeles airport",Banobras (operator),B25-S15,Mexico City,2026-04-26,,open (checked 2026-12-25)
+B25-R16,Mérida to Progreso line,,B25-S07,"Mérida, Yucatán",1881-09-15,,
+B25-R17,"Line to Durango, extended to Tepehuanes",,B25-S13,"Durango, Durango",1892-10-16 (first train at Durango; the same entry also gives 1892-11-12); 1902 (extended to Tepehuanes),,
