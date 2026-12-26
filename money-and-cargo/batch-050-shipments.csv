@@ -2,11 +2,11 @@ id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,
 SHIP-050-001,Canada,Intercolonial Railway,1877,,coal,"103,420",tons,,,,,"103,420 tons of coal moved on the Intercolonial in 1877. The yearbook does not say which ton."
 SHIP-050-002,Canada,Intercolonial Railway,1877,,lumber,"72,620",tons,,,,,"72,620 tons of lumber moved on the Intercolonial in 1877. The yearbook does not say which ton."
 SHIP-050-003,Canada,Intercolonial Railway,1877,,live stock,"6,371",tons,,,,,"6,371 tons of live stock moved on the Intercolonial in 1877. The yearbook does not say which ton."
-SHIP-050-004,Canada,Intercolonial Railway,1890,,coal,"556,546",tons,,,,,"556,546 tons of coal moved on the Intercolonial in 1890. The yearbook does not say which ton."
-SHIP-050-005,Canada,Intercolonial Railway,1897,,coal,"383,362",tons,,,,,"383,362 tons of coal moved on the Intercolonial in 1897. The yearbook does not say which ton."
-SHIP-050-006,Canada,Intercolonial Railway,1897,,lumber,"304,194",tons,,,,,"304,194 tons of lumber moved on the Intercolonial in 1897. The yearbook does not say which ton."
-SHIP-050-007,Canada,Intercolonial Railway,1897,,flour,"84,770",tons,,,,,"84,770 tons of flour moved on the Intercolonial in 1897. The yearbook does not say which ton."
-SHIP-050-008,Canada,Intercolonial Railway,1897,,live stock,"11,578",tons,,,,,"11,578 tons of live stock moved on the Intercolonial in 1897. The yearbook does not say which ton."
+SHIP-050-004,Canada,Intercolonial Railway,1890,,coal,"556,546",tons,,,,,"556,546 tons of coal moved on the Intercolonial in 1890. The yearbook does not say which ton. The Eastern Extension line is listed apart for this year."
+SHIP-050-005,Canada,Intercolonial Railway,1897,,coal,"383,362",tons,,,,,"383,362 tons of coal moved on the Intercolonial in 1897. The yearbook does not say which ton. After 1890 the figures take in the Eastern Extension line, which was joined to the Intercolonial."
+SHIP-050-006,Canada,Intercolonial Railway,1897,,lumber,"304,194",tons,,,,,"304,194 tons of lumber moved on the Intercolonial in 1897. The yearbook does not say which ton. After 1890 the figures take in the Eastern Extension line, which was joined to the Intercolonial."
+SHIP-050-007,Canada,Intercolonial Railway,1897,,flour,"84,770",tons,,,,,"84,770 tons of flour moved on the Intercolonial in 1897. The yearbook does not say which ton. After 1890 the figures take in the Eastern Extension line, which was joined to the Intercolonial."
+SHIP-050-008,Canada,Intercolonial Railway,1897,,live stock,"11,578",tons,,,,,"11,578 tons of live stock moved on the Intercolonial in 1897. The yearbook does not say which ton. After 1890 the figures take in the Eastern Extension line, which was joined to the Intercolonial."
 SHIP-050-009,Canada,European and North American Railway,1862,July,all freight,"4,133",tons,,,,,All freight carried in July 1862. Year ended 31 October.
 SHIP-050-010,Canada,European and North American Railway,1862,September,all freight,"1,344",tons,,,,,All freight carried in September 1862. Year ended 31 October.
 SHIP-050-011,Canada,European and North American Railway,1862,,all freight sent west,"2,464",tons,Point du Chene,,,,Freight listed for Point du Chene station in the westbound column. Year ended 31 October.

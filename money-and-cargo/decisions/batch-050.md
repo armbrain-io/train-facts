@@ -44,3 +44,8 @@
 
 ## After the check
 - All 100 records kept; 41 changed, including seven metric conversions that were 100 times too big. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite those fixes.
+
+## Second check (recorded as batch 257)
+- All 100 records were compared again with the page scans. No amount, year or total was wrong and none was removed.
+- WAGE-050-012, 013 and 020 are town and farm pay, so they moved to COST-050-018, 019 and 020. The old IDs are not reused.
+- The two 1890 Intercolonial totals are explained: 1,353,417 tons plus the 15,402 tons listed apart for the Eastern Extension line make 1,368,819. After 1890 the Intercolonial figures include that line.
