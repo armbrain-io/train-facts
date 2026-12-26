@@ -1,0 +1,56 @@
+id,field,old value,new value,reason
+WAGE-319-033,railroad,Warsaw-Terespol line,Warsaw-Terrespol line,The page prints the name with a double r
+WAGE-319-034,(whole record),Workmen in warehouses: 100.00,removed,"First cents digit filled in on the scan (n623), cannot be read for certain at full size"
+WAGE-319-035,railroad,Warsaw-Terespol line,Warsaw-Terrespol line,The page prints the name with a double r
+WAGE-319-036,railroad,Warsaw-Terespol line,Warsaw-Terrespol line,The page prints the name with a double r
+WAGE-319-037,(whole record),"Conductors, second class: 125.00",removed,"Both cents digits filled in on the scan (n623), cannot be read for certain at full size"
+WAGE-319-038,railroad,Warsaw-Terespol line,Warsaw-Terrespol line,The page prints the name with a double r
+WAGE-319-039,railroad,Warsaw-Terespol line,Warsaw-Terrespol line,The page prints the name with a double r
+WAGE-319-040,railroad,Warsaw-Terespol line,Warsaw-Terrespol line,The page prints the name with a double r
+WAGE-319-041,railroad,Warsaw-Terespol line,Warsaw-Terrespol line,The page prints the name with a double r
+WAGE-319-042,railroad,Warsaw-Terespol line,Warsaw-Terrespol line,The page prints the name with a double r
+WAGE-319-043,railroad,Warsaw-Terespol line,Warsaw-Terrespol line,The page prints the name with a double r
+WAGE-319-044,(whole record),"Machinists, fourth class: 150.00",removed,"Last cents digit filled in on the scan (n623), cannot be read for certain at full size"
+WAGE-319-045,(whole record),Wheel-greasing laborers: 100.00,removed,"Last cents digit filled in on the scan (n623), cannot be read for certain at full size"
+WAGE-319-046,railroad,Warsaw-Terespol line,Warsaw-Terrespol line,The page prints the name with a double r
+WAGE-319-047,railroad,Warsaw-Terespol line,Warsaw-Terrespol line,The page prints the name with a double r
+WAGE-319-048,railroad,Warsaw-Terespol line,Warsaw-Terrespol line,The page prints the name with a double r
+WAGE-319-033,railroad exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-033,per_unit exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-033,who_it_covers exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-035,railroad exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-035,per_unit exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-035,who_it_covers exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-036,railroad exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-036,per_unit exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-036,who_it_covers exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-038,railroad exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-038,per_unit exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-038,who_it_covers exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-039,railroad exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-039,per_unit exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-039,who_it_covers exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-040,railroad exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-040,per_unit exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-040,who_it_covers exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-041,railroad exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-041,per_unit exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-041,who_it_covers exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-042,railroad exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-042,per_unit exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-042,who_it_covers exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-043,railroad exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-043,per_unit exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-043,who_it_covers exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-046,railroad exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-046,per_unit exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-046,who_it_covers exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-047,railroad exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-047,per_unit exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-047,who_it_covers exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-048,railroad exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-048,per_unit exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+WAGE-319-048,who_it_covers exact_quote,... on the Warsaw-Terespol line.,... on the Warsaw-Terrespol line.,Quote corrected to the printed spelling
+game-notes: Russian Empire 1880s,what_drove_prices,"On the Warsaw-Terespol line pay went by class: machinists of the first class averaged 375 US dollars a year, the third 175 and the fourth 150, while brakemen averaged 100.","On the Warsaw-Terrespol line pay went by class: machinists of the first class averaged 375 US dollars a year and the third 175, while brakemen averaged 100.",WAGE-319-044 removed; name spelled as printed
+game-notes: Russian Empire 1880s,what_in_a_game_this_could_become,"Engine crews that move up in class, with pay more than doubling from the fourth class to the first.","Engine crews that move up in class, with pay more than doubling from the third class to the first.",WAGE-319-044 removed; name spelled as printed
+game-notes: Russian Empire 1880s,ids_used,WAGE-319-042 WAGE-319-043 WAGE-319-044 WAGE-319-038,WAGE-319-042 WAGE-319-043 WAGE-319-038,WAGE-319-044 removed; name spelled as printed
