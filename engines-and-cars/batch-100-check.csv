@@ -131,3 +131,20 @@ RS-100-027,summary,"W. G. Bagnall built three 0-6-0 saddle tanks for the Steel C
 RS-100-027,replaced_by,diesel locomotives (Port Talbot),"diesel locomotives (Vulcan, Port Talbot)",the source sentence is about Vulcan
 RS-100-025,summary,Head Wrightson of Teesside built small geared 0-4-0 locomotives with vertical boilers. Coffee Pot No. 1 went to the Dorking Greystone Lime Company in 1871 for £462.9.6 and is now at Beamish Museum.,Head Wrightson of Teesside built geared 0-4-0 locomotives with vertical boilers. Coffee Pot No. 1 went to the Dorking Greystone Lime Company in 1871 for £462.9.6 and is now at Beamish Museum.,words no fact supports
 RS-100-030,summary,"Hudswell Clarke's Standard 14 inch 0-4-0 saddle tank was a new design of 1929 for industrial shunting, with 35 produced by 1965. It weighed 22 tons empty and 28½ tons full, with a tractive effort of 14,800 lb.","Hudswell Clarke's Standard 14 inch 0-4-0 saddle tank was a new design of 1929, with 35 produced by 1965. It weighed 22 tons empty and 28½ tons full, with a tractive effort of 14,800 lb.",words no fact supports
+RS-100-005,look:chimney_domes_or_roof_gear,"Plain chimney with a thick rim, red round sandbox, large polished brass dome","Plain chimney with a thick rim, round red casing behind it, large polished brass dome",use as a sandbox is not stated or readable in the picture
+RS-100-008-P02,year_taken,1896,,1896 is the engine's date; the file page gives only the 1898 book
+RS-100-008,look:years,1896 and 2023,"printed 1898, and 2023",photo date of the period picture is not known
+RS-100-011-P01,how_confirmed,Caption names Green Goddess; three large coupled wheels and leading truck; name plate not readable,Caption names Green Goddess; 1 on the front beam; three large coupled wheels and leading truck; name plate not readable,number is readable on the front beam
+RS-100-016-P01,view,three-quarter,interior,shows no complete engine
+RS-100-016-P01,description,"Boiler and smokebox alone, strapped to a flat wagon","Boiler and smokebox only, taken off No. 303 and strapped to a flat wagon; not a complete engine",shows no complete engine
+RS-100-016-P01,how_confirmed,"Caption gives Hunslet 1215, the works number of No. 303 in the record; no number visible","Caption gives Hunslet 1215, the works number of No. 303 in the record; no number visible; boiler only",shows no complete engine
+RS-100-016,look:look,Boiler during restoration,"Boiler only, removed from the engine","the smokebox door is there, ajar"
+RS-100-016,look:body_shape,"Boiler with a rounded firebox at the rear, round barrel and open-ended smokebox; tall two-part dome with a bolted flange","Boiler with a rounded firebox at the rear, round barrel and smokebox with its door ajar; tall two-part dome with a bolted flange","the smokebox door is there, ajar"
+RS-100-023,look:moving_parts,"Both units turn under the frame; outside cylinders at the outer ends, with rods","Outside cylinders at the outer ends of both units, with rods",turning of the units cannot be seen
+RS-100-025,look:body_shape,Upright round boiler in the middle of an open flat frame; square water tank at one end,Upright round boiler in the middle of an open flat frame; square box-like tank at one end,use as a water tank is not stated on the picture
+RS-100-027-P01,view,three-quarter,underside,shows no complete engine
+RS-100-027-P01,description,No. 401 in the workshop without boiler or tank,"Stripped frame of No. 401 in the workshop, without boiler or saddle tank; not a complete engine",shows no complete engine
+RS-100-027,look:look,"Under overhaul, No. 401","Stripped frame under overhaul, No. 401",cylinders themselves cannot be seen
+RS-100-027,look:moving_parts,Outside cylinders behind smooth black covers,Smooth black covers low on the side near the front,cylinders themselves cannot be seen
+RS-100-019-P01,picture,https://commons.wikimedia.org/wiki/File:Crane_Tank_Stanton_24_on_display_at_Swanwick.jpg,,sister engine Stanton 24; same design as Nos. 26 and 29 not proven
+RS-100-019,look,"As preserved, sister engine Stanton 24",,rested only on the removed picture

@@ -1,0 +1,150 @@
+id,field,old value,new value,reason
+RS-101-001,first_built fact source_link,https://en.wikipedia.org/wiki/JNR_Class_DD51,https://tetsudo-ch.com/11448356.html,re-sourced from Wikipedia to a railway news site
+RS-101-001,first_built fact source_type,Wikipedia,trade magazine,re-sourced from Wikipedia to a railway news site
+RS-101-001,first_built fact exact_quote,"649 locomotives were built between 1962 and 1978 by Kawasaki Sharyo, Hitachi, and Mitsubishi.",1962年から1978年にかけて649両がつくられたディーゼル機関車,re-sourced from Wikipedia to a railway news site
+RS-101-001,first_built fact english_translation,,A diesel locomotive of which 649 were built from 1962 to 1978,re-sourced from Wikipedia to a railway news site
+RS-101-001,last_built fact source_link,https://en.wikipedia.org/wiki/JNR_Class_DD51,https://tetsudo-ch.com/11448356.html,re-sourced from Wikipedia to a railway news site
+RS-101-001,last_built fact source_type,Wikipedia,trade magazine,re-sourced from Wikipedia to a railway news site
+RS-101-001,last_built fact exact_quote,"649 locomotives were built between 1962 and 1978 by Kawasaki Sharyo, Hitachi, and Mitsubishi.",1962年から1978年にかけて649両がつくられたディーゼル機関車,re-sourced from Wikipedia to a railway news site
+RS-101-001,last_built fact english_translation,,A diesel locomotive of which 649 were built from 1962 to 1978,re-sourced from Wikipedia to a railway news site
+RS-101-001,what_it_pulled,,"sleeping car trains Cassiopeia, Hokutosei and Hamanasu (JR Hokkaido locomotives)",new fact
+RS-101-001,what_it_pulled fact added,,"sleeping car trains Cassiopeia, Hokutosei and Hamanasu (JR Hokkaido locomotives)",added from a page opened in the check
+RS-101-001,replaced_by,,Class DF200 and others (some remaining duties),new fact
+RS-101-001,replaced_by fact added,,Class DF200 and others (some remaining duties),added from a page opened in the check
+RS-101-001,tags,mixed-traffic,,no fact supports it
+RS-101-001,summary,The DD51 is a centre-cab B-2-B mainline diesel-hydraulic of which 649 were built. No. 756 is kept at the Kyoto Railway Museum.,"The DD51 is a centre-cab B-2-B mainline diesel-hydraulic of which 649 were built from 1962 to 1978. Sources differ on power: Hitachi's 1963 paper gives 2,000 PS nominal for the first locomotive, while Wikipedia lists 2,200 hp for the class.",summary now states only sourced facts and the source conflict
+RS-101-002,last_built,,1971,new fact
+RS-101-002,last_built fact added,,1971,added from a page opened in the check
+RS-101-002,known_faults fact value,"complex, delicate machinery that was hard to maintain and repair","complex, delicate hydraulic transmission that was hard to maintain and repair","the source says this of the transmission, not all the machinery"
+RS-101-002,known_faults,"complex, delicate machinery that was hard to maintain and repair","complex, delicate hydraulic transmission that was hard to maintain and repair",the source says this of the transmission
+RS-101-002,tags,narrow-gauge,,no fact supports it
+RS-101-002,summary,"The DD54 was a B-1-B diesel-hydraulic built by Mitsubishi; 40 were made. Its machinery was hard to maintain, and one, No. 33, survives in Kyoto.","The DD54 was a B-1-B diesel-hydraulic built by Mitsubishi; 40 were made. Its transmission was hard to maintain, and one, No. 33, survives in Kyoto.",summary now states only sourced facts and the source conflict
+RS-101-003,length fact exact_quote,"16,330mm","16,330mn",literal text of the scan
+RS-101-003,top_speed fact exact_quote,100km/h,lOOkm/h,literal text of the scan
+RS-101-004,weight fact added,,"82 t (Hitachi, 1961)",added from a page opened in the check
+RS-101-004,power fact added,,"engine 1,200 PS or 1,400 PS (Hitachi, 1961)",added from a page opened in the check
+RS-101-004,weight,85.1 t,"85.1 t; 82 t (Hitachi, 1961)",conflicting source added
+RS-101-004,power,"1,060 hp (DF50-0) or 1,200 hp (DF50-500)","1,060 hp (DF50-0) or 1,200 hp (DF50-500); engine 1,200 PS or 1,400 PS (Hitachi, 1961)",conflicting source added
+RS-101-004,summary,"The DF50 was a Bo-Bo-Bo diesel-electric for passenger and freight trains, with 138 built from 1957 to 1963. Its last run was in Shikoku in 1983, and three remained in 2020.","The DF50 was a Bo-Bo-Bo diesel-electric for passenger and freight trains, with 138 built from 1957 to 1963. Sources differ: Wikipedia lists 85.1 t and 1,060 or 1,200 hp, while a 1961 Hitachi paper gives 82 t and engines of 1,200 or 1,400 PS.",summary now states only sourced facts and the source conflict
+RS-101-006,what_it_pulled,,"branch line passenger and goods trains, and shunting",new fact
+RS-101-006,what_it_pulled fact added,,"branch line passenger and goods trains, and shunting",added from a page opened in the check
+RS-101-007,railroad,JR Freight (user of the DE10 and DE11 it set out to replace in 2017),JNR (1968-1987); later JR Freight,infobox names JNR as operator
+RS-101-007,railroad fact added,,JNR (1968-1987),operator list on the page
+RS-101-007,decisions,railroad note,,no longer true
+RS-101-008,railroad fact added,,"later JR Hokkaido, JR East and JR West",added from a page opened in the check
+RS-101-008,railroad fact value,"Japanese National Railways (JNR), later JR companies",Japanese National Railways (JNR),split so each quote shows its own value
+RS-101-008,railroad,"Japanese National Railways (JNR), later JR companies","Japanese National Railways (JNR); later JR Hokkaido, JR East and JR West",named operators
+RS-101-009,survivors_today fact value,three preserved (page as of 21 December 2026),three preserved in Japan as of 2012,the page dates this count to 2012
+RS-101-009,survivors_today fact year,2026,2012,the page dates this count to 2012
+RS-101-009,survivors_today,three preserved (page as of 21 December 2026),three preserved in Japan as of 2012,the page dates this count to 2012
+RS-101-009,retired fact value,2015,2015 (lead text and data box),label
+RS-101-009,retired fact added,,last run 24 February 2014 (body text of the same page),added from a page opened in the check
+RS-101-009,retired,2015,2015; the same page also dates the last run to 24 February 2014,source disagrees with itself
+RS-101-009,summary,"The DD14 was a self-propelled rotary snowplough with two 500 hp diesel engines; 43 were built from 1961 to 1979. It ran until 2015, and three are preserved.","The DD14 was a self-propelled rotary snowplough with two 500 hp diesel engines; 43 were built from 1961 to 1979. The source dates its last run to both 2014 and 2015, and counted three preserved in Japan in 2012.",summary now states only sourced facts and the source conflict
+RS-101-010,survivors_today fact value,three preserved (page as of 21 December 2026),three preserved as of 2014,the page dates this count to 2014
+RS-101-010,survivors_today fact year,2026,2014,the page dates this count to 2014
+RS-101-010,survivors_today fact added,,six in service with JR West as of 1 April 2016,added from a page opened in the check
+RS-101-010,survivors_today,three preserved (page as of 21 December 2026),three preserved as of 2014; six in service with JR West as of 1 April 2016,dates given by the page
+RS-101-010,decisions,"6 in service, undated",,date confirmed on the page
+RS-101-010,summary,"The DD15 was a Bo-Bo snow-clearing diesel locomotive based on the DD13, with 50 built from 1961 to 1966. The later DE15 superseded it, and three are preserved.","The DD15 is a Bo-Bo snow-clearing diesel locomotive based on the DD13, with 50 built from 1961 to 1966. The later DE15 superseded it; three were preserved as of 2014 and six were in service in April 2016.",summary now states only sourced facts and the source conflict
+RS-101-011,survivors_today fact value,seven preserved (page as of 21 December 2026),seven preserved as of 2014,the page dates this count to 2014
+RS-101-011,survivors_today fact year,2026,2014,the page dates this count to 2014
+RS-101-011,survivors_today fact added,,"one, DD16 11, in service with JR East as of 1 April 2016",added from a page opened in the check
+RS-101-011,survivors_today,"seven preserved (page as of 21 December 2026); No. 304, with plough head, at Tsuyama (October 2015)","seven preserved as of 2014; one, DD16 11, in service with JR East as of 1 April 2016; No. 304, with plough head, at Tsuyama (October 2015)",dates given by the page
+RS-101-012,weight,,63.4 t,literal quote returned in the check
+RS-101-012,weight fact added,,63.4 t,added from a page opened in the check
+RS-101-012,what_it_pulled fact added,,later mainly goods trains,added from a page opened in the check
+RS-101-012,what_it_pulled,express trains such as Nihonkai and Hokuriku,express trains such as Nihonkai and Hokuriku; later mainly goods trains,new fact supports the goods tag
+RS-101-012,decisions,weight left empty,weight now filled,quote confirmed
+RS-101-012,first_built fact added,,"1952 (Hitachi, 1961, as the year it appeared)",added from a page opened in the check
+RS-101-012,first_built,1953,"1953; 1952 (Hitachi, 1961, as the year it appeared)",conflicting source added
+RS-101-012,summary,"The DD50 was a B-B diesel-electric of which Shin-Mitsubishi built six in 1953 and 1954. It was short of power when working alone, and all were withdrawn in 1977.","The DD50 was a B-B diesel-electric of which Shin-Mitsubishi built six, and it was short of power when working alone. Wikipedia dates building to 1953 and 1954, while a 1961 Hitachi paper puts its appearance in 1952.",summary now states only sourced facts and the source conflict
+RS-101-013,known_faults fact value,its high power worked against it,"its high power backfired, causing many problems on the lines in Honshu where it was used",the full sentence on the page says what happened
+RS-101-013,known_faults fact exact_quote,当初の目的であったハイパワーが逆に仇となって,当初の目的であったハイパワーが逆に仇となって本州の投入線区で数々の問題が起こった。,the full sentence on the page says what happened
+RS-101-013,known_faults fact english_translation,The high power that was the original aim instead worked against it,"The high power that had been the original aim backfired, and many problems arose on the lines in Honshu where it was put to work.",the full sentence on the page says what happened
+RS-101-013,known_faults,its high power worked against it,"its high power backfired, causing many problems on the lines in Honshu where it was used","clearer, from the full sentence"
+RS-101-013,summary,The DD53 was a rotary snow-clearing diesel meant also to haul mainline trains; Kisha Seizo built three in 1965 and 1967. No. 1 is preserved at the Usui Pass Railway Heritage Park.,The DD53 was a snow-clearing diesel meant also to haul mainline trains; Kisha Seizo built three in 1965 and 1967. No. 1 is preserved at the Usui Pass Railway Heritage Park.,"no fact in the record supports ""rotary"""
+RS-101-014,why_replaced fact value,JNR chose to add only the more reliable DD51 instead,JNR chose to add only the steady-performing DD51 for mainline work,closer to the source
+RS-101-014,why_replaced fact added,,rapid electrification meant it was not mass produced,added from a page opened in the check
+RS-101-014,why_replaced,JNR chose to add only the more reliable DD51 instead,JNR chose to add only the steady-performing DD51 for mainline work; rapid electrification meant it was not mass produced,"closer to the source, second source added"
+RS-101-015,first_built,,1929 or earlier (reached Japan in 1929),new fact
+RS-101-015,first_built fact added,,1929 or earlier (reached Japan in 1929),added from a page opened in the check
+RS-101-016,power fact added,,"3,600 hp (DF200-50 and -100)",added from a page opened in the check
+RS-101-016,power,"3,400 hp","3,400 hp; 3,600 hp (DF200-50 and -100)",sub-class figure on the same page
+RS-101-017,summary,The HD300 is a Toshiba-built four-axle shunter that runs on a diesel generator and lithium-ion batteries together. JR Freight uses it in place of the ageing DE10.,"The HD300 is a Toshiba-built four-axle shunter that runs on a diesel generator and lithium-ion batteries together, used in place of the ageing DE10. Sources differ on weight: 60 t on Wikipedia, 65 tonnes for the prototype in a 2010 report.",summary now states only sourced facts and the source conflict
+RS-101-018,tags,mixed-traffic,,no fact supports it
+RS-101-019,kind quote,"現存しないが,国産 の内燃機関車を語る上では忘れられない1両である",B Sem卜Diesel Locomouve,heading calls it a semi-diesel
+RS-101-019,wheel_arrangement,,B (0-4-0),printed in the heading
+RS-101-019,wheel_arrangement fact,,B (0-4-0),added from the opened source
+RS-101-019,fuel_or_current fact,oil; single-cylinder hot-bulb engine,"semi-diesel: single-cylinder hot-bulb engine, chain drive",the fuel itself is not stated
+RS-101-019,fuel_or_current,oil; single-cylinder hot-bulb engine,"semi-diesel: single-cylinder hot-bulb engine, chain drive",the fuel itself is not stated
+RS-101-019,fuel_or_current fact,,"semi-diesel: single-cylinder hot-bulb engine, chain drive",added from the opened source
+RS-101-019,survivors_today fact,"none, according to the JSME booklet (opened 2026-12-26; booklet undated in the copy read)","none, according to the JSME booklet dated 31 March 2003 (opened 2026-12-26)",booklet date found
+RS-101-019,survivors_today,"none, according to the JSME booklet (opened 2026-12-26; booklet undated in the copy read)","none, according to the JSME booklet dated 31 March 2003 (opened 2026-12-26)",booklet date found
+RS-101-019,summary,"A small oil-engined locomotive from Fukuoka Iron Works of Osaka, first used in 1905 on the Chikugo horse tramway and later on the 914 mm Yutoku line in Saga. A single-cylinder hot-bulb engine drove the wheels by chain, and none survives.","A small four-wheeled semi-diesel, not a true diesel, by Fukuoka Iron Works of Osaka: a single-cylinder hot-bulb engine drove the wheels by chain. The type was first used in 1905 on the Chikugo horse tramway and also ran on the 914 mm Yutoku line in Saga; the source says it does not survive.","say what the engine is; ""later"" not sourced"
+RS-101-020,record,Yamasa Shoyu Choshi factory No. 1 (Deutz type L),,"German-built, no source that it was first built for Japan; gauge thought converted"
+RS-101-021,kind quote,日立製作所における歳初のディーゼル機関車ほ,における歳初のディーゼル機関車ほ,quote cut or corrected to text confirmed on the page
+RS-101-021,maker quote,日立製作所における歳初のディーゼル機関車ほ,における歳初のディーゼル機関車ほ,quote cut or corrected to text confirmed on the page
+RS-101-022,wheel_arrangement,,B (0-4-0),printed in January 1953 table
+RS-101-022,wheel_arrangement fact,,B (0-4-0),added from the opened source
+RS-101-022,summary,"A chain-driven 6.5-ton mine locomotive designed so that its engine could not ignite pit gas; the prototype was finished in March 1952. Hitachi listed eleven supplied to three coal companies, on gauges of 560, 610 and 762 mm.","A chain-driven, explosion-proof 6.5-ton mine locomotive whose prototype was finished in March 1952. Hitachi's January 1953 review lists eleven supplied to three coal companies, on gauges of 560, 610 and 762 mm.",pit-gas wording not in the facts
+RS-101-023,other_names,,Hitachi standard type DMR-20C,printed type name
+RS-101-024,wheel_arrangement,,"C (0-6-0), rod drive",printed in the source
+RS-101-024,wheel_arrangement fact,,"C (0-6-0), rod drive",added from the opened source
+RS-101-024,length fact,"5,700 mm","5,700 mm (underframe)",the figure is the underframe length
+RS-101-024,length,"5,700 mm","5,700 mm (underframe)",the figure is the underframe length
+RS-101-024,weight fact,25 t,25 t (working order),row label says working order
+RS-101-024,weight,25 t,25 t (working order),row label says working order
+RS-101-027,wheel_arrangement,,"B (0-4-0), chain drive",printed in the source
+RS-101-027,wheel_arrangement fact,,"B (0-4-0), chain drive",added from the opened source
+RS-101-027,length fact,"3,600 mm","3,600 mm (underframe)",the figure is the underframe length
+RS-101-027,length,"3,600 mm","3,600 mm (underframe)",the figure is the underframe length
+RS-101-027,weight fact,10 t,10 t (working order),row label says working order
+RS-101-027,weight,10 t,10 t (working order),row label says working order
+RS-101-024,power,"175 HP at 1,000 rpm (standard)","175 HP at 1,000 rpm (standard); 210 HP at 1,300 rpm (maximum)",maximum added
+RS-101-024,power fact,,"210 HP at 1,300 rpm (maximum)",added from the opened source
+RS-101-027,name quote,Fig.14.HitachiStandardlOt Diesel Locomotive Type MC-10B,Diesel Locomotive Type MC-10B,quote cut or corrected to text confirmed on the page
+RS-101-027,kind quote,Fig.14.HitachiStandardlOt Diesel Locomotive Type MC-10B,Diesel Locomotive Type MC-10B,quote cut or corrected to text confirmed on the page
+RS-101-027,maker quote,Fig.14.HitachiStandardlOt Diesel Locomotive Type MC-10B,Diesel Locomotive Type MC-10B,quote cut or corrected to text confirmed on the page
+RS-101-027,summary,"Hitachi's standard 10-ton diesel in its January 1954 review, meant for private and works railways. It was 3,600 mm long with a 130 HP Fuso engine and an 80 litre fuel tank.","Hitachi's standard 10-ton diesel, a two-axle chain-driven engine shown in its January 1954 review. Its underframe was 3,600 mm long, with a 130 HP Fuso engine and an 80 litre fuel tank.","""private and works railways"" had no fact"
+RS-101-025,track_gauge quote,"1,067mm","1,n67mm",literal scan text
+RS-101-025,summary,"A B-B diesel-electric shunter with two 130 HP engines, built by Hitachi in 1953 for the Muroran works of Fuji Iron and Steel. It weighed 35,000 kg in working order; Hitachi's papers give its fuel tank as both 700 and 750 litres.","A B-B diesel-electric shunter with two 130 HP engines, built by Hitachi in 1953 for the Muroran works of Fuji Iron and Steel. It weighed 35,000 kg in working order; Hitachi's papers disagree on its fuel tank, 700 litres in one and 750 in the other.",state the conflict plainly
+RS-101-026,top_speed fact,type I: 32.4 km/h,,"the scan has no row label for 32.4, so it cannot be shown to be a top speed"
+RS-101-026,top_speed,type I: 32.4 km/h,,"the scan has no row label for 32.4, so it cannot be shown to be a top speed"
+RS-101-026,name quote,Type HG-35BBII,日立HG-35BBII型,quote cut or corrected to text confirmed on the page
+RS-101-026,kind quote,日立HG-35BBI型ディゼール機関串,日立HG-35BBI型,quote cut or corrected to text confirmed on the page
+RS-101-026,maker quote,日立HG-35BBI型ディゼール機関串,日立HG-35BBI型,quote cut or corrected to text confirmed on the page
+RS-101-026,kind quote,日立HG-35BBI型,DieselLocomotive Type HG-35BB,quote must show diesel
+RS-101-026,country quote,中部電力株式会社大井川専用鉄道に納入したもので,中部電力株式会社大井川専用鉄道に納入,quote cut or corrected to text confirmed on the page
+RS-101-026,railroad quote,中部電力株式会社大井川専用鉄道に納入したもので,中部電力株式会社大井川専用鉄道に納入,quote cut or corrected to text confirmed on the page
+RS-101-026,railroad quote,磐城セメント株式会社に納入したもので,磐城セメント株式会社に納入,quote cut or corrected to text confirmed on the page
+RS-101-026,fuel_or_current fact,,"diesel-hydraulic, two engines",added from the opened source
+RS-101-028,country quote,"機関車の使用路線は,北海道完","の使用路線は,北海道完",quote cut or corrected to text confirmed on the page
+RS-101-028,maker quote,定山渓鉄道納45t(370HP機関2台搭載),定山渓鉄道納45t(370HP機関2台,quote cut or corrected to text confirmed on the page
+RS-101-029,kind quote,"1,100PS,C-C形液体式ディーゼル機関車が完成した｡",C-C形液体式ディーゼル機関車が完成した,quote cut or corrected to text confirmed on the page
+RS-101-029,country quote,"わが国放大の全推進･r掴区劫1,100PS,C-C形液体式ディーゼル機関車が完成した｡",わが国,quote cut or corrected to text confirmed on the page
+RS-101-029,wheel_arrangement quote,"1,100PS,C-C形液体式ディーゼル機関車が完成した｡",C-C形液体式ディーゼル機関車が完成した,quote cut or corrected to text confirmed on the page
+RS-101-029,fuel_or_current quote,日立-M･A･N L12V 18/21m.A.1台,L12V 18/21m.A.1台,quote cut or corrected to text confirmed on the page
+RS-101-029,what_it_pulled quote,支線区旅客および1∃:物列車けん引,支線区の旅客および貨物けん引を目的として設計されている,cleaner sentence on the page
+RS-101-029,top_speed fact,76.7 km/h with new wheels; 73.3 km/h half-worn,service: 76.7 km/h with new wheels,label is maximum service speed
+RS-101-029,top_speed,76.7 km/h with new wheels; 73.3 km/h half-worn,service: 76.7 km/h with new wheels; 73.3 km/h half-worn,label is maximum service speed
+RS-101-029,top_speed fact,,service: 73.3 km/h with half-worn wheels,added from the opened source
+RS-101-030,wheel_arrangement quote,B5 ton ilーゼノレ機関車,B5 ton,quote cut or corrected to text confirmed on the page
+RS-101-030,weight quote,B5 ton ilーゼノレ機関車,B5 ton,quote cut or corrected to text confirmed on the page
+RS-101-030,power quote,いすず自動車K.K.製， DA-43， DA-45形， いずれも 42IP /1，500 rpm.,いずれも 42IP /1，500 rpm.,quote cut or corrected to text confirmed on the page
+RS-101-030,track_gauge quote,軌聞はすべて 762rnmmであり,軌聞はすべて 762rnm,quote cut or corrected to text confirmed on the page
+RS-101-032,track_gauge quote,軌聞はすべて 762rnmmであり,軌聞はすべて 762rnm,quote cut or corrected to text confirmed on the page
+RS-101-031,railroad,,"Nigorikawa forest railway, Hokkaido (1956-1960); Otaki forest railway, Nagano (1961-1975)",history printed on the page
+RS-101-031,railroad fact,,"Nigorikawa forest railway, Hokkaido (1956-1960)",added from the opened source
+RS-101-031,railroad fact,,"Otaki forest railway, Nagano (1961-1975)",added from the opened source
+RS-101-031,survivors_today fact,"one, at Maruseppu Forest Park, Engaru; restoration appeal by the town (page opened 2026-12-26, file name dated 2020-12-02)","one, moved to Maruseppu Forest Park, Engaru, in October 2018; the town sought donations to restore it (page opened 2026-12-26, file name dated 2020-12-02)",arrival date added
+RS-101-031,survivors_today,"one, at Maruseppu Forest Park, Engaru; restoration appeal by the town (page opened 2026-12-26, file name dated 2020-12-02)","one, moved to Maruseppu Forest Park, Engaru, in October 2018; the town sought donations to restore it (page opened 2026-12-26, file name dated 2020-12-02)",arrival date added
+RS-101-031,survivors_today fact,,moved to Maruseppu Forest Park in October 2018,added from the opened source
+RS-101-031,tags,narrow-gauge,,no gauge in the source
+RS-101-031,summary,"A ten-ton diesel built in 1956 by Kyosan Kogyo of Fukushima and kept at the Maruseppu forest park in Engaru, Hokkaido. The town raised donations to return it to running order.","A ten-ton diesel built in 1956 by Kyosan Kogyo of Fukushima, which worked on forest railways in Hokkaido and then Nagano until 1975. It moved to the Maruseppu forest park in Engaru, Hokkaido, in 2018, and the town appealed for donations to return it to running order.",history added
+RS-101-032,kind quote,ジーゼノレ機関車の増,北海道における森林鉄道用ジーゼル機関車について,quote cut or corrected to text confirmed on the page
+RS-101-032,fuel_or_current quote,逆転機から出た前後のプロペラ・シャフトは，主台枠の上を各ポギー台車中心ピンに至り,酒井工作所製のものは，逆転機から出た前後のプロペラ,names Sakai; confirmed text
+RS-101-032,summary,"A bogie forest railway diesel by Sakai Kosakusho, with shafts running to each bogie centre to drive the axles. A 1959 paper counted 13 of them on Hokkaido's 762 mm forest railways.","A bogie forest railway diesel by Sakai Kosakusho, with shafts from the reversing gear driving the bogies. A 1959 paper on Hokkaido's 762 mm forest railways counted 13 by Sakai and 5 by Kyosan Kogyo, but elsewhere gives 16 B-B engines in all.",state the conflict in the source
+RS-101-032,number_built,13 on Hokkaido forest railways (count in a 1959 paper),13 by Sakai on Hokkaido forest railways (1959 paper; its total of 16 B-B engines of all makers does not fit 13 + 5),conflict stated
+RS-101-032,number_built fact,13 on Hokkaido forest railways (count in a 1959 paper),13 by Sakai on Hokkaido forest railways (count in a 1959 paper),clearer
+RS-101-032,number_built fact,,16 B-B engines of all makers,added from the opened source

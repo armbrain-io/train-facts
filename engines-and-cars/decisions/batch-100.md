@@ -1,0 +1,195 @@
+
+## Checking (2026-12-26 07:59 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-100-check.csv. No record was removed.
+- 26 records have a usable picture.
+- 003 gauge, weight and pull rest on Wikipedia only; several gauges do too. 020 and 032 are thin.
+- Source disagreements are stated in the summaries (001, 005, 008, 009, 013, 016, 028, 029).
+- 019: a picture of Stanton 24 was removed, since it is not proven to be the same design.
+- 016 and 027 pictures show only a boiler and a stripped frame.
+
+## Calls and gaps by record
+
+- RS-100-001: Merddin Emrys weight, pressure, water and pulling force are the society page's 'Principal stated dimensions in 1923'; the length is from its present-day infobox.
+- RS-100-001: Festipedia shows two statuses for Merddin Emrys (its infobox reads Under Overhaul; the Double Fairlie page reads In service).
+- RS-100-001: Museum length (30 ft) and society length (32 ft 6 in) are for different engines; both kept.
+- RS-100-001: number_built left empty: no opened source counts the pair as one class. Later Boston Lodge Fairlies are not included.
+- RS-100-001: searched, none found: side, front, rear, cab, drawing
+- RS-100-001 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-002: Dimensions are the railway's present figures; a new boiler was fitted in 2011.
+- RS-100-002: The country quote only names the engines; the Talyllyn Railway is in Wales.
+- RS-100-002: Talyllyn (No. 1) is a different design already filed as RS-001-027.
+- RS-100-002: searched, none found: side, front, rear, cab, drawing
+- RS-100-002 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-003: Gauge, weight and tractive effort rest on Wikipedia; the railway's own page gives none.
+- RS-100-003: New boilers and cylinders were fitted in 1997-2001.
+- RS-100-003: searched, none found: side, rear, cab, drawing
+- RS-100-003 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-004: Not tagged narrow-gauge: 4 ft is narrower than standard but no opened source uses the term.
+- RS-100-004: No frame: Wikipedia says wheels and cylinders were fixed directly to the boiler.
+- RS-100-004: Wikipedia is inconsistent on where Fire Queen is now (Penrhyn Castle as owner, Vale of Rheidol as location).
+- RS-100-004: number_built left empty; two engines are named.
+- RS-100-004: searched, none found: side, rear, cab, drawing
+- RS-100-004 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-005: The £2,500 limit in the 1906 agreement also covered restoring the railway, so it is not a locomotive price.
+- RS-100-005: Gauge: the journal prints 1 ft 11 1/4 in; Festipedia gives the railway as 1 ft 11 1/2 in.
+- RS-100-005: Total wheelbase is 15 ft 6 in; no overall length found.
+- RS-100-005: searched, none found: side, front, rear, cab, drawing
+- RS-100-005 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-006: 15 in gauge evidence for the Duffield Bank line is Wikipedia; Heywood's own text confirms it for the wider scheme.
+- RS-100-006: Heywood wrote that a fair trade price would be about £400.
+- RS-100-006: Heywood's book is written in the first person; its title page names Sir Arthur Percival Heywood.
+- RS-100-006: searched, none found: side, front, rear, cab, drawing
+- RS-100-006 (pictures): Public-domain tag, photographer not identified on the file page: DO NOT USE.
+- RS-100-006 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-007: The railway's words 'oldest working 15-inch gauge locomotive in the world' are its own claim.
+- RS-100-007: 0-8-0T is read from 'eight-coupled' plus 'tank engine'; no opened page prints the code 0-8-0T.
+- RS-100-007: Wikipedia places the rebuild at Murthwaite in 1927.
+- RS-100-007: searched, none found: front, rear, cab, drawing
+- RS-100-007 (pictures): P01 has a gray background and a colored engine: the photographer edited it, so treat its colors with care.
+- RS-100-007 (pictures): P02: Public-domain tag, photographer not identified on the file page: DO NOT USE.
+- RS-100-007 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-008: Heywood gives the weight as 3 tons in the text and 3 tons 5 cwt in the table; loads also differ (40 tons in the text, 28 tons in the table).
+- RS-100-008: A list of costs prices '1 four-wheel locomotive' at £400; that looks like an estimate, so price_new is left empty.
+- RS-100-008: Not the same as the later engines also named Katie.
+- RS-100-008: searched, none found: side, front, rear, cab, drawing
+- RS-100-008 (pictures): P02: Public-domain tag, photographer not identified on the file page: DO NOT USE.
+- RS-100-008 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-009: Blanche page gives the Penrhyn gauge as 1 ft 10.5 in and the Linda page as 1 ft 10.75 in.
+- RS-100-009: The Linda page's record date is unknown (stored copy); check her status again.
+- RS-100-009: Lengths being with the tender is read from the wheel arrangement in the same table.
+- RS-100-009: searched, none found: side, front, rear, cab, drawing
+- RS-100-009 (pictures): A picture captioned Linda, taken through a carriage window (CC BY-SA 4.0), was opened and left out: engine small and partly hidden.
+- RS-100-009 (pictures): No picture of Charles was looked at.
+- RS-100-009 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-010: Figures are for the surviving engine as it is now. Sister engines Nos. 1 and 2 are not described on any opened page, so number_built is empty.
+- RS-100-010: searched, none found: side, front, rear, cab, drawing
+- RS-100-010 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-011: number_built left empty: the railway's pages describe engines one by one and give no class total.
+- RS-100-011: Hurricane's own page was found but not opened; it is named here only as an other name.
+- RS-100-011: searched, none found: front, rear, cab, drawing
+- RS-100-011 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-012: The railway gives 22 ft for every one of its steam engines, so the length may be rounded.
+- RS-100-012: Not tagged unsuccessful: only the early features failed, not the engine.
+- RS-100-012: searched, none found: side, front, rear, cab, drawing
+- RS-100-012 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-013: Not the Kerr Stuart Wren class (RS-002-034).
+- RS-100-013: The museum page gives two weights and lists the railway itself as maker in one field while the text says Beyer, Peacock; the text is followed.
+- RS-100-013: 2.92 m is taken as the length, being the longer figure.
+- RS-100-013: searched, none found: side, front, rear, cab, drawing
+- RS-100-013 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-014: All figures are for Edward Thomas, not for the maker's whole Tattoo range.
+- RS-100-014: No start year or total for the Tattoo class found on an allowed page.
+- RS-100-014: searched, none found: side, front, rear, cab, drawing
+- RS-100-014 (pictures): P02 wears the story name Peter Sam, not its own plate.
+- RS-100-014 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-015: Working condition today is not stated on either page.
+- RS-100-015: searched, none found: side, rear, cab, drawing
+- RS-100-015 (pictures): P02 carries only a Public Domain Mark from Flickr, which is not a license from the photographer: DO NOT USE.
+- RS-100-015 (pictures): A distant picture captioned Samson was opened and left out: engine too small to use.
+- RS-100-015 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-016: Totals disagree: 115 built (Queensland Museum) against 145 ordered (Moseley Railway Trust). A lecture title also speaks of 155 Hunslet 4-6-0Ts, which may include other customers.
+- RS-100-016: Filed under United Kingdom as a British War Department type, although it worked in France and Belgium.
+- RS-100-016: 'Several later worked on Queensland sugar lines' rests on both opened pages (Nos. 303, 327 and Hunslet 1226).
+- RS-100-016: searched, none found: side, front, rear, cab, drawing
+- RS-100-016 (pictures): P02: Public-domain tag, photographer not identified on the file page: DO NOT USE.
+- RS-100-016 (pictures): P01 shows only the boiler during restoration, not a complete engine.
+- RS-100-016 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-017: The maker's whole fireless range is one record because no source opened splits it into numbered classes.
+- RS-100-017: Museum weights do not say empty or charged; the museum lengths do not say how measured except Imperial.
+- RS-100-017: The museum pages for the two Welsh engines are stored copies with no retrieval date.
+- RS-100-017: Works list shows 15x18 cylinders and 3 ft 0 wheels for Nos. 1934, 1944 and 1952 (standard gauge).
+- RS-100-017: searched, none found: front, rear, cab, drawing
+- RS-100-017 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-018: Gauge is not stated in the article, so left empty.
+- RS-100-018: Extra for build notes: wheels 2 ft 9 in, wheelbase 5 ft 3 in, cylinders 12 in x 18 in.
+- RS-100-018: The article also says it proved quite reliable.
+- RS-100-018: searched, none found: all views
+- RS-100-018 (pictures): No picture titled or described as Peckett 2155 turned up.
+- RS-100-018 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-019: Extra for build notes: outside cylinders 11 in x 18 in, driving wheels 3 ft 0 in.
+- RS-100-019: Stored copy of the list with no retrieval date.
+- RS-100-019: The list covers works numbers 1900-1999 only and shows Nos. 1928 and 1990 as its 0-4-0CT entries; crane tanks outside that range were not searched, so number built is empty.
+- RS-100-019: searched, none found: side, front, rear, three-quarter, cab, drawing
+- RS-100-019 (pictures): P01 removed at the check: it showed Stanton 24, which is not one of the two engines in the record, and no opened source shows it is the same design. Lead: https://commons.wikimedia.org/wiki/File:Crane_Tank_Stanton_24_on_display_at_Swanwick.jpg
+- RS-100-019 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-020: The source does not split the 54 engines into classes, so first and last build dates are empty; No. 67 itself was built in 1919.
+- RS-100-020: Wheel arrangement, weight and cylinders are not on the page and are left empty; a page on an unofficial host gave a weight but was not cited.
+- RS-100-020: Build detail: flangeless centre wheels, Cartazzi leading axle boxes and hinged connecting rods, to traverse the tight curves of the docks.
+- RS-100-020: No. 67 itself was built in 1919.
+- RS-100-020: searched, none found: side, front, rear, cab, drawing
+- RS-100-020 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-021: Gauge not stated on the page, so left empty.
+- RS-100-021: The maker quote is a sentence about another Peckett engine in the same article.
+- RS-100-021: searched, none found: side, rear, cab, drawing
+- RS-100-021 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-022: Class build dates and number built left empty: the page dates Henbury to 1937 but not the whole type.
+- RS-100-022: FA is the type letter on the harbour railway's page.
+- RS-100-022: Extra for build notes: two cylinders 15 in x 21 in.
+- RS-100-022: searched, none found: side, front, cab, drawing
+- RS-100-022 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-023: Water, weight and pull are for William Francis; the article calls the other three virtually identical.
+- RS-100-023: Wikipedia is used only for the other owners, first date, gauge, wheel arrangement and present home.
+- RS-100-023: Extra for build notes: cylinders 13½in by 20in, driving wheels 3ft 4in, bogie wheelbase 5ft 6in, boiler length 9ft 6in, pressure 180 lb.
+- RS-100-023: Coal capacity left out: the web copy prints 12 tons, which looks like a scanning slip for this engine.
+- RS-100-023: searched, none found: front, rear, three-quarter, cab, drawing
+- RS-100-023 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-024: 1866 figures are for the Grays engines, from period articles reprinted in the Industrial Railway Record; later compound engines differ.
+- RS-100-024: First and last build dates left empty: no page opened states the whole range.
+- RS-100-024: A 3 ft gauge line and a 5 ft 6 in gauge line are also mentioned as customers.
+- RS-100-024: Extra for build notes: single cylinder 10in diameter, 12in stroke; carrying wheels 4ft diameter; axles coupled by pitch chain; crankshaft carries a flywheel; no springs.
+- RS-100-024: The Blue Circle (No. 9449) dates from 1926.
+- RS-100-024: searched, none found: side, front, rear, cab, drawing
+- RS-100-024 (pictures): P01: the file date is 2017; the description says March 2005, used here.
+- RS-100-024 (pictures): P02 is a different version; engine number not known.
+- RS-100-024 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-025: Total built is unknown; the museum page says the order book is missing. First build date left empty because an earlier engine (No. 21 of 1870) survives.
+- RS-100-025: The page also names two other preserved Head Wrightson engines from Seaham Harbour (Nos. 16 and 17).
+- RS-100-025: Extra for build notes: geared two to one; two cylinders on a plate fixed vertically to the boiler; original boiler 3 ft 6 in diameter with 36 tubes; cab added in the 1920s.
+- RS-100-025: The museum writer is unsure whether the 8 tons 18 cwt figure is for No. 1 as modified or for the standard Type 1.
+- RS-100-025: searched, none found: side, front, rear, cab, drawing
+- RS-100-025 (pictures): P02: a side view; which side is the front is not clear, so view is given as three-quarter.
+- RS-100-025 (pictures): P02 year comes from the file category October 2009.
+- RS-100-025 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-026: The museum page still calls A No. 5 a working example; the railway says it was withdrawn in 2018.
+- RS-100-026: A No. 5 itself dates from 1883; 1872 and 1941 are when the company began using and last bought the type.
+- RS-100-026: searched, none found: all views
+- RS-100-026 (pictures): Pictures found under Consett Iron Company show No. 10, a different engine by title; not opened.
+- RS-100-026 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-027: Gauge and weight not stated on the pages opened, so left empty.
+- RS-100-027: Extra for build notes: cylinders 18 in x 24 in, driving wheels 4 ft 3 in, rocking grate and hopper ash pans.
+- RS-100-027: The engines had Walschaerts valve gear, roller bearings, rocking grate and hopper ash pans.
+- RS-100-027: searched, none found: side, front, rear, cab, drawing
+- RS-100-027 (pictures): A picture captioned Vulcan at Barrow Hill (CC BY-SA 2.0) was opened and left out: it shows a four-wheel engine, not this type.
+- RS-100-027 (pictures): P01 shows the frame under overhaul, not a complete engine.
+- RS-100-027 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-028: Sources disagree on the last two engines: Epping Ongar says a second batch of two, with No. 63 delivered in 1954; Spa Valley says they were built in 1954 and 1958.
+- RS-100-028: Both pages are stored copies with no retrieval date; the Spa Valley page was written before February 2021, so No. 62's present home needs a fresh check.
+- RS-100-028: Gauge and weight not stated on the pages opened, so left empty.
+- RS-100-028: searched, none found: side, front, rear, cab, drawing
+- RS-100-028 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-029: Build date disagreement: the Industrial Railway Record article (No. 19) says 1863; Beamish gives works number 683 of 1877, which is used here.
+- RS-100-029: The journal says it could work under the staiths, a job beyond even the diesels.
+- RS-100-029: The poor-steaming remark is the museum writer's.
+- RS-100-029: Beamish says the well tanks were removed in the 1930s, probably 1936.
+- RS-100-029: A letter in Industrial Railway Record No. 28 argues for 1875 or later, which favours the 1877 date.
+- RS-100-029: searched, none found: all views
+- RS-100-029 (pictures): Pictures found under Lewin are other engines by title (Cornish Hush Mine, Great Laxey, an 1875 drawing); not opened.
+- RS-100-029 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-030: Extra for build notes: cylinders 14 in x 22 in, wheels 3 ft 3½ in, wheelbase 5 ft 6 in, grate 9.1 sq ft, pressure 160 lb per sq in, full length tank.
+- RS-100-030: The first and last dates are ex-works dates of Nos. 1632 and 1888.
+- RS-100-030: The article is dated September 1965.
+- RS-100-030: searched, none found: all views
+- RS-100-030 (pictures): Hudswell Clarke pictures found are 0-6-0ST and other types by their titles or captions; not opened.
+- RS-100-030 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-031: Number built left empty: the museum page counts Roker with nine others of similar design at the yard, but does not give a class total.
+- RS-100-031: Roker was built or assembled in 1940 and Southwick in 1942; earlier Hawthorn Leslie engines were not dated by any page opened, so first and last dates are empty.
+- RS-100-031: Weight and gauge not stated on the pages opened.
+- RS-100-031: searched, none found: side, front, rear, cab, drawing
+- RS-100-031 (pictures): A second Doxford picture (CC BY-SA 2.0) was opened and left out: engine distant and in shadow.
+- RS-100-031 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.
+- RS-100-032: Musketeer dates from 1946; no source opened gives the type's first and last dates or number built.
+- RS-100-032: The page heading says 0-4-0 and the text says 4w; both are kept in the facts.
+- RS-100-032: Musketeer was rebuilt with a boiler from works number 9533, so its present look may differ from new.
+- RS-100-032: searched, none found: side, front, rear, cab, drawing
+- RS-100-032 (pictures): Commons only, by combined name and works-number searches; at most two pictures per type, so not every listed view was looked for.

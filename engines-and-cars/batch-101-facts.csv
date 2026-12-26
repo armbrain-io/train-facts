@@ -5,8 +5,8 @@ RS-101-001,country,Japan,,,https://www.hitachihyoron.com/jp/pdf/1963/04/1963_04_
 RS-101-001,railroad,Japanese National Railways (JNR),,,https://www.hitachihyoron.com/jp/pdf/1963/04/1963_04_09.pdf,engineering journal,日 本 国 有 鉄 道 納,Delivered to Japanese National Railways
 RS-101-001,railroad,"JR Freight (No. 756, until 2014)",,,https://www.westjr.co.jp/railway-cultural-property/pages/00018.html,railway company,2014(平成26)年、JR貨物九州支社門司機関区で廃車となり,Withdrawn in 2014 at JR Freight's Moji depot
 RS-101-001,maker,"Kawasaki Sharyo, Hitachi and Mitsubishi",,,https://en.wikipedia.org/wiki/JNR_Class_DD51,Wikipedia,"649 locomotives were built between 1962 and 1978 by Kawasaki Sharyo, Hitachi, and Mitsubishi.",
-RS-101-001,first_built,1962,,,https://en.wikipedia.org/wiki/JNR_Class_DD51,Wikipedia,"649 locomotives were built between 1962 and 1978 by Kawasaki Sharyo, Hitachi, and Mitsubishi.",
-RS-101-001,last_built,1978,,,https://en.wikipedia.org/wiki/JNR_Class_DD51,Wikipedia,"649 locomotives were built between 1962 and 1978 by Kawasaki Sharyo, Hitachi, and Mitsubishi.",
+RS-101-001,first_built,1962,,,https://tetsudo-ch.com/11448356.html,magazine,1962年から1978年にかけて649両がつくられたディーゼル機関車,A diesel locomotive of which 649 were built from 1962 to 1978
+RS-101-001,last_built,1978,,,https://tetsudo-ch.com/11448356.html,magazine,1962年から1978年にかけて649両がつくられたディーゼル機関車,A diesel locomotive of which 649 were built from 1962 to 1978
 RS-101-001,number_built,649 (whole class),,,https://www.westjr.co.jp/railway-cultural-property/pages/00018.html,railway company,性能が高かったことから649両が製造されました。,"Because its performance was high, 649 were built."
 RS-101-001,wheel_arrangement,B-2-B,,,https://www.hitachihyoron.com/jp/pdf/1963/04/1963_04_09.pdf,engineering journal,軸配置をB-2-Bとしたため,Because the axle arrangement was made B-2-B
 RS-101-001,track_gauge,"1,067 mm",mm,,https://www.hitachihyoron.com/jp/pdf/1963/04/1963_04_09.pdf,engineering journal,"1,067mm",
@@ -18,6 +18,8 @@ RS-101-001,top_speed,design: 95 km/h (with driving wheels worn to 780 mm),km/h,1
 RS-101-001,fuel_or_current,diesel,,,https://www.westjr.co.jp/railway-cultural-property/pages/00018.html,railway company,国産のディーゼル機関と液体式変速機を1組ずつ運転室の前後に装備,One Japanese diesel engine and hydraulic transmission fitted on each side of the cab
 RS-101-001,survivors_today,15 in service as of 1 December 2024,,2024,https://en.wikipedia.org/wiki/JNR_Class_DD51,Wikipedia,15 (as of 1 December 2024),
 RS-101-001,survivors_today,No. 756 displayed at Kyoto Railway Museum (page checked 26 December 2026),,2026,https://www.westjr.co.jp/railway-cultural-property/pages/00018.html,railway company,現在は、京都鉄道博物館で保存・展示されています。,It is now preserved and displayed at the Kyoto Railway Museum.
+RS-101-001,what_it_pulled,"sleeping car trains Cassiopeia, Hokutosei and Hamanasu (JR Hokkaido locomotives)",,,https://tetsudo-ch.com/11448356.html,magazine,かつてカシオペアや北斗星、はまなすといった寝台列車をけん引したJR北海道の青いDD51,"JR Hokkaido's blue DD51s, which once hauled sleeping car trains such as Cassiopeia, Hokutosei and Hamanasu"
+RS-101-001,replaced_by,Class DF200 and others (some remaining duties),,2021,https://tetsudo-ch.com/11448356.html,magazine,その運用をDF200形ディーゼル機関車などにゆずり,giving up its duties to the Class DF200 diesel locomotive and others
 RS-101-002,name,JNR Class DD54,,,https://ja.wikipedia.org/wiki/国鉄DD54形ディーゼル機関車,Wikipedia,本形式はDD51形で代替・淘汰されることが決定される,It was decided that this class would be replaced by Class DD51
 RS-101-002,kind,diesel,,,https://www.westjr.co.jp/railway-cultural-property/pages/00019.html,railway company,山陰線や福知山線の無煙化に貢献したディーゼル機関車です,A diesel locomotive that helped end steam on the San'in and Fukuchiyama lines
 RS-101-002,country,Japan,,,https://www.westjr.co.jp/railway-cultural-property/pages/00019.html,railway company,山陰線や福知山線の無煙化に貢献したディーゼル機関車です,A diesel locomotive that helped end steam on the San'in and Fukuchiyama lines
@@ -31,20 +33,21 @@ RS-101-002,power,"2,200 PS (engine, short-time output)",PS,,https://ja.wikipedia
 RS-101-002,top_speed,95 km/h,km/h,,https://ja.wikipedia.org/wiki/国鉄DD54形ディーゼル機関車,Wikipedia,最高速度は95 km/h,Top speed is 95 km/h
 RS-101-002,fuel_or_current,diesel,,,https://www.westjr.co.jp/railway-cultural-property/pages/00019.html,railway company,山陰線や福知山線の無煙化に貢献したディーゼル機関車です,A diesel locomotive that helped end steam on the San'in and Fukuchiyama lines
 RS-101-002,what_it_pulled,imperial trains and the limited express Izumo,,,https://www.westjr.co.jp/railway-cultural-property/pages/00019.html,railway company,御召列車や特急「出雲」などの牽引も任され,It was also trusted with imperial trains and the limited express Izumo
-RS-101-002,known_faults,"complex, delicate machinery that was hard to maintain and repair",,,https://www.westjr.co.jp/railway-cultural-property/pages/00019.html,railway company,「芸術品」と称されたほど複雑かつ繊細な機械で、技術者たちの整備や修理の苦労は絶えなかったそうです,So complex and delicate it was called a work of art; engineers struggled constantly with upkeep and repair
+RS-101-002,known_faults,"complex, delicate hydraulic transmission that was hard to maintain and repair",,,https://www.westjr.co.jp/railway-cultural-property/pages/00019.html,railway company,「芸術品」と称されたほど複雑かつ繊細な機械で、技術者たちの整備や修理の苦労は絶えなかったそうです,So complex and delicate it was called a work of art; engineers struggled constantly with upkeep and repair
 RS-101-002,replaced_by,JNR Class DD51,,,https://ja.wikipedia.org/wiki/国鉄DD54形ディーゼル機関車,Wikipedia,本形式はDD51形で代替・淘汰されることが決定される,It was decided that this class would be replaced by Class DD51
 RS-101-002,survivors_today,"one, No. 33, at Kyoto Railway Museum (page as of 12 November 2026)",,2026,https://www.westjr.co.jp/railway-cultural-property/pages/00019.html,railway company,40両製作されたうち現存する唯一のものとなっています,It is the only one left of the 40 built
+RS-101-002,last_built,1971,,,https://ja.wikipedia.org/wiki/国鉄DD54形ディーゼル機関車,Wikipedia,1971年までに全40両が出揃,By 1971 all 40 had been delivered
 RS-101-003,name,JNR Class DF90,,,https://www.hitachihyoron.com/jp/pdf/1959/01/1959_01_23.pdf,engineering journal,"国鉄へ納入したDF90形1,900HPディーゼル","The Class DF90 1,900 HP diesel delivered to JNR"
 RS-101-003,kind,diesel,,,https://www.hitachihyoron.com/jp/pdf/1959/01/1959_01_23.pdf,engineering journal,"国鉄へ納入したDF90形1,900HPディーゼル","The Class DF90 1,900 HP diesel delivered to JNR"
 RS-101-003,country,Japan,,,https://www.hitachihyoron.com/jp/pdf/1959/01/1959_01_23.pdf,engineering journal,"国鉄へ納入したDF90形1,900HPディーゼル","The Class DF90 1,900 HP diesel delivered to JNR"
 RS-101-003,railroad,Japanese National Railways (JNR),,,https://www.hitachihyoron.com/jp/pdf/1959/01/1959_01_23.pdf,engineering journal,"国鉄へ納入したDF90形1,900HPディーゼル","The Class DF90 1,900 HP diesel delivered to JNR"
 RS-101-003,maker,Hitachi,,,https://www.hitachihyoron.com/jp/pdf/1957/ex20/1957_ex_20_03.pdf,engineering journal,"日立製作所においては,さきに","At Hitachi, Ltd., earlier"
 RS-101-003,wheel_arrangement,C-C,,,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_05.pdf,engineering journal,"C--C形,1,900PS/950rpm","C-C type, 1,900 PS at 950 rpm"
-RS-101-003,length,"16,330 mm (over coupler faces)",mm,1957,https://www.hitachihyoron.com/jp/pdf/1957/ex20/1957_ex_20_03.pdf,engineering journal,"16,330mm",
+RS-101-003,length,"16,330 mm (over coupler faces)",mm,1957,https://www.hitachihyoron.com/jp/pdf/1957/ex20/1957_ex_20_03.pdf,engineering journal,"16,330mn",
 RS-101-003,weight,94.5 t (working order),t,1957,https://www.hitachihyoron.com/jp/pdf/1957/06/1957_06_10.pdf,engineering journal,運転整備時重量は94.5tで,Weight in working order is 94.5 t
 RS-101-003,power,"design: 1,900 PS (engine, one-hour rating)",PS,1957,https://www.hitachihyoron.com/jp/pdf/1957/06/1957_06_10.pdf,engineering journal,"1時間定格1,900PSのディーゼル機関1台を塔載し","Fitted with one diesel engine of 1,900 PS one-hour rating"
 RS-101-003,pulling_force,"28,350 kg maximum",kg,1957,https://www.hitachihyoron.com/jp/pdf/1957/ex20/1957_ex_20_03.pdf,engineering journal,"最大牽引力28,350kg","Maximum tractive force 28,350 kg"
-RS-101-003,top_speed,design: 100 km/h,km/h,1957,https://www.hitachihyoron.com/jp/pdf/1957/ex20/1957_ex_20_03.pdf,engineering journal,100km/h,
+RS-101-003,top_speed,design: 100 km/h,km/h,1957,https://www.hitachihyoron.com/jp/pdf/1957/ex20/1957_ex_20_03.pdf,engineering journal,lOOkm/h,
 RS-101-003,fuel_or_current,diesel,,,https://www.hitachihyoron.com/jp/pdf/1957/06/1957_06_10.pdf,engineering journal,"1時間定格1,900PSのディーゼル機関1台を塔載し","Fitted with one diesel engine of 1,900 PS one-hour rating"
 RS-101-003,capacity,"2,800 litres (fuel tank)",litre,1957,https://www.hitachihyoron.com/jp/pdf/1957/06/1957_06_10.pdf,engineering journal,"燃料タンクほ 2,800Jの容量を有し","The fuel tank has a capacity of 2,800 l"
 RS-101-003,what_it_pulled,"trials with a 500 t passenger train and a 1,200 t goods train",t,1958,https://www.hitachihyoron.com/jp/pdf/1959/01/1959_01_23.pdf,engineering journal,"500t牽引,貨物列車1,200t牽引の運転","running trials hauling 500 t, and goods trains of 1,200 t"
@@ -69,6 +72,8 @@ RS-101-004,known_faults,low engine output,,,https://trafficnews.jp/post/93804,ma
 RS-101-004,known_faults,"weaker than the D51 steam locomotive, heavy and costly to build",,,https://www.westjr.co.jp/railway-cultural-property/pages/00018.html,railway company,D51形蒸気機関車と比べて出力が小さい上、発電機を搭載しているため重量は重く、また製造コストが高い車両でした。,"Less powerful than the D51 steam locomotive, heavy because of its generator, and expensive to build"
 RS-101-004,retired,1983,,,https://trafficnews.jp/post/93804,magazine,1983（昭和58）年に四国で運転された臨時急行列車を最後に、運転を終了しています,It ended service with a special express run in Shikoku in 1983
 RS-101-004,survivors_today,"three, as of February 2020",,2020,https://trafficnews.jp/post/93804,magazine,たった3両しか残っていません,Only three remain
+RS-101-004,weight,"82 t (Hitachi, 1961)",t,1961,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_05.pdf,engineering journal,"DF50形(82t,B-B-B形,1,200PS/850rpmまたは1,400PS","Class DF50 (82 t, B-B-B, 1,200 PS at 850 rpm or 1,400 PS)"
+RS-101-004,power,"engine 1,200 PS or 1,400 PS (Hitachi, 1961)",PS,1961,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_05.pdf,engineering journal,"DF50形(82t,B-B-B形,1,200PS/850rpmまたは1,400PS","Class DF50 (82 t, B-B-B, 1,200 PS at 850 rpm or 1,400 PS)"
 RS-101-005,name,JNR Class DD13,,,https://ja.wikipedia.org/wiki/国鉄DD13形ディーゼル機関車,Wikipedia,日本国有鉄道(国鉄)が製造した入換用液体式ディーゼル機関車である。,A diesel-hydraulic shunting locomotive built by Japanese National Railways (JNR).
 RS-101-005,kind,diesel,,,https://ja.wikipedia.org/wiki/国鉄DD13形ディーゼル機関車,Wikipedia,日本国有鉄道(国鉄)が製造した入換用液体式ディーゼル機関車である。,A diesel-hydraulic shunting locomotive built by Japanese National Railways (JNR).
 RS-101-005,country,Japan,,,https://ja.wikipedia.org/wiki/国鉄DD13形ディーゼル機関車,Wikipedia,日本国有鉄道(国鉄)が製造した入換用液体式ディーゼル機関車である。,A diesel-hydraulic shunting locomotive built by Japanese National Railways (JNR).
@@ -107,10 +112,12 @@ RS-101-006,replaced_by,JR Freight HD300 (shunting),,,https://www.mlit.go.jp/tetu
 RS-101-006,replaced_by,DD200,,,https://tetsudo-ch.com/15630.html,magazine,DE10形・DE11形液体式ディーゼル機関車について、老朽化のため置換用の機関車を新たに開発,A new locomotive was developed to replace the ageing DE10 and DE11 diesel-hydraulics
 RS-101-006,why_replaced,age,,2026,https://www.jrhokkaido.co.jp/CM/Info/press/pdf/20260727_KO_dd200.pdf,railway company,DE10 形式ディーゼル機関車については、老朽化が進んでいることから,As the Class DE10 diesel locomotives are ageing
 RS-101-006,survivors_today,"138 in operation and 1 preserved, as of 1 April 2016",,2016,https://en.wikipedia.org/wiki/JNR_Class_DE10,Wikipedia,"138 units in operation, 1 preserved, remainder scrapped",
+RS-101-006,what_it_pulled,"branch line passenger and goods trains, and shunting",,,https://trafficnews.jp/post/127968/2,magazine,当初は支線区間の旅客・貨物列車の牽引や、入れ換え用途に使われました,At first it was used to haul passenger and goods trains on branch lines and for shunting
 RS-101-007,name,JNR Class DE11,,,https://en.wikipedia.org/wiki/JNR_Class_DE11,Wikipedia,The Class DE11 (DE11形) is a five-axle C-B wheel arrangement diesel-hydraulic switcher locomotive type,
 RS-101-007,kind,diesel,,,https://en.wikipedia.org/wiki/JNR_Class_DE11,Wikipedia,The Class DE11 (DE11形) is a five-axle C-B wheel arrangement diesel-hydraulic switcher locomotive type,
 RS-101-007,country,Japan,,,https://en.wikipedia.org/wiki/JNR_Class_DE11,Wikipedia,operated in Japan since 1968.,
-RS-101-007,railroad,JR Freight (user of the DE10 and DE11 it set out to replace in 2017),,2017,https://tetsudo-ch.com/15630.html,magazine,DE10形・DE11形液体式ディーゼル機関車について、老朽化のため置換用の機関車を新たに開発,A new locomotive was developed to replace the ageing DE10 and DE11 diesel-hydraulics
+RS-101-007,railroad,JNR (1968-1987),,,https://en.wikipedia.org/wiki/JNR_Class_DE11,Wikipedia,JNR (1968-1987),
+RS-101-007,railroad,JR Freight (later user),,2017,https://tetsudo-ch.com/15630.html,magazine,DE10形・DE11形液体式ディーゼル機関車について、老朽化のため置換用の機関車を新たに開発,A new locomotive was developed to replace the ageing DE10 and DE11 diesel-hydraulics
 RS-101-007,maker,"Kawasaki Heavy Industries, Nippon Sharyo",,,https://en.wikipedia.org/wiki/JNR_Class_DE11,Wikipedia,"Kawasaki Heavy Industries, Nippon Sharyo",
 RS-101-007,first_built,1968,,,https://en.wikipedia.org/wiki/JNR_Class_DE11,Wikipedia,1968–1979,
 RS-101-007,last_built,1979,,,https://en.wikipedia.org/wiki/JNR_Class_DE11,Wikipedia,1968–1979,
@@ -131,7 +138,7 @@ RS-101-007,survivors_today,10 in service as of 1 April 2016,,2016,https://en.wik
 RS-101-008,name,JNR Class DE15,,,https://en.wikipedia.org/wiki/JNR_Class_DE15,Wikipedia,The Class DE15 (DE15形) is a five-axle C-B wheel arrangement diesel-hydraulic locomotive type operated in Japan,
 RS-101-008,kind,diesel,,,https://en.wikipedia.org/wiki/JNR_Class_DE15,Wikipedia,The Class DE15 (DE15形) is a five-axle C-B wheel arrangement diesel-hydraulic locomotive type operated in Japan,
 RS-101-008,country,Japan,,,https://en.wikipedia.org/wiki/JNR_Class_DE15,Wikipedia,The Class DE15 (DE15形) is a five-axle C-B wheel arrangement diesel-hydraulic locomotive type operated in Japan,
-RS-101-008,railroad,"Japanese National Railways (JNR), later JR companies",,,https://en.wikipedia.org/wiki/JNR_Class_DE15,Wikipedia,Japanese National Railways (JNR),
+RS-101-008,railroad,Japanese National Railways (JNR),,,https://en.wikipedia.org/wiki/JNR_Class_DE15,Wikipedia,Japanese National Railways (JNR),
 RS-101-008,maker,"Kawasaki Heavy Industries, Nippon Sharyo",,,https://en.wikipedia.org/wiki/JNR_Class_DE15,Wikipedia,"Kawasaki Heavy Industries, Nippon Sharyo",
 RS-101-008,first_built,1967,,,https://en.wikipedia.org/wiki/JNR_Class_DE15,Wikipedia,A total of 85 locomotives were built between 1967 and 1981,
 RS-101-008,last_built,1981,,,https://en.wikipedia.org/wiki/JNR_Class_DE15,Wikipedia,A total of 85 locomotives were built between 1967 and 1981,
@@ -146,6 +153,7 @@ RS-101-008,top_speed,85 km/h,km/h,,https://en.wikipedia.org/wiki/JNR_Class_DE15,
 RS-101-008,fuel_or_current,diesel,,,https://en.wikipedia.org/wiki/JNR_Class_DE15,Wikipedia,The Class DE15 (DE15形) is a five-axle C-B wheel arrangement diesel-hydraulic locomotive type operated in Japan,
 RS-101-008,what_it_pulled,"snow clearing, as a self-propelled plough",,,https://en.wikipedia.org/wiki/JNR_Class_DE15,Wikipedia,operated in Japan as a self-propelled snowplough unit since 1967,
 RS-101-008,survivors_today,25 in service as of 1 April 2016,,2016,https://en.wikipedia.org/wiki/JNR_Class_DE15,Wikipedia,"as of 1 April 2016, 25 locomotives remain in service.",
+RS-101-008,railroad,"later JR Hokkaido, JR East and JR West",,,https://en.wikipedia.org/wiki/JNR_Class_DE15,Wikipedia,"by Hokkaido Railway Company (JR Hokkaido), East Japan Railway Company (JR East), and West Japan Railway Company (JR West).",
 RS-101-009,name,JNR Class DD14,,,https://en.wikipedia.org/wiki/JNR_Class_DD14,Wikipedia,three Class DD14 locomotives are preserved in Japan,
 RS-101-009,kind,diesel,,,https://en.wikipedia.org/wiki/JNR_Class_DD14,Wikipedia,It was the first diesel-powered rotary snowplough built by JNR.,
 RS-101-009,country,Japan,,,https://en.wikipedia.org/wiki/JNR_Class_DD14,Wikipedia,operated in Japan as a self-propelled rotary snowplough unit from 1961 to 2015,
@@ -160,8 +168,9 @@ RS-101-009,power,two 500 hp engines,hp,,https://en.wikipedia.org/wiki/JNR_Class_
 RS-101-009,top_speed,70 km/h,km/h,,https://en.wikipedia.org/wiki/JNR_Class_DD14,Wikipedia,70 km/h (45 mph),
 RS-101-009,fuel_or_current,diesel,,,https://en.wikipedia.org/wiki/JNR_Class_DD14,Wikipedia,two 500 hp (370 kW) diesel engines,
 RS-101-009,what_it_pulled,"snow clearing, as a self-propelled rotary plough",,,https://en.wikipedia.org/wiki/JNR_Class_DD14,Wikipedia,operated in Japan as a self-propelled rotary snowplough unit from 1961 to 2015,
-RS-101-009,retired,2015,,,https://en.wikipedia.org/wiki/JNR_Class_DD14,Wikipedia,operated in Japan as a self-propelled rotary snowplough unit from 1961 to 2015,
-RS-101-009,survivors_today,three preserved (page as of 21 December 2026),,2026,https://en.wikipedia.org/wiki/JNR_Class_DD14,Wikipedia,three Class DD14 locomotives are preserved in Japan,
+RS-101-009,retired,2015 (lead text and data box),,,https://en.wikipedia.org/wiki/JNR_Class_DD14,Wikipedia,operated in Japan as a self-propelled rotary snowplough unit from 1961 to 2015,
+RS-101-009,survivors_today,three preserved in Japan as of 2012,,2012,https://en.wikipedia.org/wiki/JNR_Class_DD14,Wikipedia,three Class DD14 locomotives are preserved in Japan,
+RS-101-009,retired,last run 24 February 2014 (body text of the same page),,,https://en.wikipedia.org/wiki/JNR_Class_DD14,Wikipedia,made their final run on 24 February 2014.,
 RS-101-010,name,JNR Class DD15,,,https://en.wikipedia.org/wiki/JNR_Class_DD15,Wikipedia,The Class DD15 (DD15形) is a four-axle Bo-Bo wheel arrangement diesel-hydraulic locomotive type,
 RS-101-010,kind,diesel,,,https://en.wikipedia.org/wiki/JNR_Class_DD15,Wikipedia,The Class DD15 (DD15形) is a four-axle Bo-Bo wheel arrangement diesel-hydraulic locomotive type,
 RS-101-010,country,Japan,,,https://en.wikipedia.org/wiki/JNR_Class_DD15,Wikipedia,operated in Japan as a self-propelled snowplough unit since 1961 by the national railway company,
@@ -180,7 +189,8 @@ RS-101-010,top_speed,70 km/h,km/h,,https://en.wikipedia.org/wiki/JNR_Class_DD15,
 RS-101-010,fuel_or_current,diesel,,,https://kids.rurubu.jp/article/141955,magazine,DD13形をベースに造られた除雪用ディーゼル機関車。,A snow-clearing diesel locomotive based on the DD13.
 RS-101-010,what_it_pulled,"snow clearing, as a self-propelled plough",,,https://kids.rurubu.jp/article/141955,magazine,DD13形をベースに造られた除雪用ディーゼル機関車。,A snow-clearing diesel locomotive based on the DD13.
 RS-101-010,replaced_by,JNR Class DE15,,,https://en.wikipedia.org/wiki/JNR_Class_DD15,Wikipedia,the class was superseded by the later Class DE15 locomotives,
-RS-101-010,survivors_today,three preserved (page as of 21 December 2026),,2026,https://en.wikipedia.org/wiki/JNR_Class_DD15,Wikipedia,three Class DD15 locomotives are preserved,
+RS-101-010,survivors_today,three preserved as of 2014,,2014,https://en.wikipedia.org/wiki/JNR_Class_DD15,Wikipedia,three Class DD15 locomotives are preserved,
+RS-101-010,survivors_today,six in service with JR West as of 1 April 2016,,2016,https://en.wikipedia.org/wiki/JNR_Class_DD15,Wikipedia,"six locomotives remain in service, all operated by JR West.",
 RS-101-011,name,JNR Class DD16,,,https://en.wikipedia.org/wiki/JNR_Class_DD16,Wikipedia,The Class DD16 (DD16形) is a four-axle Bo-Bo wheel arrangement diesel-hydraulic locomotive type operated in Japan since 1972.,
 RS-101-011,kind,diesel,,,https://en.wikipedia.org/wiki/JNR_Class_DD16,Wikipedia,The Class DD16 (DD16形) is a four-axle Bo-Bo wheel arrangement diesel-hydraulic locomotive type operated in Japan since 1972.,
 RS-101-011,country,Japan,,,https://en.wikipedia.org/wiki/JNR_Class_DD16,Wikipedia,The Class DD16 (DD16形) is a four-axle Bo-Bo wheel arrangement diesel-hydraulic locomotive type operated in Japan since 1972.,
@@ -198,8 +208,9 @@ RS-101-011,power,800 hp,hp,,https://en.wikipedia.org/wiki/JNR_Class_DD16,Wikiped
 RS-101-011,top_speed,75 km/h,km/h,,https://en.wikipedia.org/wiki/JNR_Class_DD16,Wikipedia,75 km/h (45 mph),
 RS-101-011,fuel_or_current,diesel,,,https://en.wikipedia.org/wiki/JNR_Class_DD16,Wikipedia,The Class DD16 (DD16形) is a four-axle Bo-Bo wheel arrangement diesel-hydraulic locomotive type operated in Japan since 1972.,
 RS-101-011,what_it_pulled,work on non-electrified country lines needing a light axle load,,,https://en.wikipedia.org/wiki/JNR_Class_DD16,Wikipedia,non-electrified rural lines where locomotives with a low axle load were required,
-RS-101-011,survivors_today,seven preserved (page as of 21 December 2026),,2026,https://en.wikipedia.org/wiki/JNR_Class_DD16,Wikipedia,seven Class DD16 locomotives are preserved,
+RS-101-011,survivors_today,seven preserved as of 2014,,2014,https://en.wikipedia.org/wiki/JNR_Class_DD16,Wikipedia,seven Class DD16 locomotives are preserved,
 RS-101-011,survivors_today,"No. 304, with plough head, at Tsuyama (October 2015)",,2015,https://travel.watch.impress.co.jp/docs/news/20151029_728091.html,magazine,金沢支社で運用されていたラッセルヘッドを装備しているDL「DD16 304」,"DD16 304, a diesel with a plough head formerly used by the Kanazawa branch"
+RS-101-011,survivors_today,"one, DD16 11, in service with JR East as of 1 April 2016",,2016,https://en.wikipedia.org/wiki/JNR_Class_DD16,Wikipedia,"one locomotive, DD16 11, remains in service, operated by JR East.",
 RS-101-012,name,JNR Class DD50,,,https://ja.wikipedia.org/wiki/国鉄DD50形ディーゼル機関車,Wikipedia,かつて日本国有鉄道(国鉄)に在籍した電気式ディーゼル機関車である。,A diesel-electric locomotive once on the books of Japanese National Railways (JNR).
 RS-101-012,kind,diesel,,,https://ja.wikipedia.org/wiki/国鉄DD50形ディーゼル機関車,Wikipedia,かつて日本国有鉄道(国鉄)に在籍した電気式ディーゼル機関車である。,A diesel-electric locomotive once on the books of Japanese National Railways (JNR).
 RS-101-012,country,Japan,,,https://ja.wikipedia.org/wiki/国鉄DD50形ディーゼル機関車,Wikipedia,かつて日本国有鉄道(国鉄)に在籍した電気式ディーゼル機関車である。,A diesel-electric locomotive once on the books of Japanese National Railways (JNR).
@@ -217,6 +228,9 @@ RS-101-012,known_faults,short of power and pulling force when working alone,,,ht
 RS-101-012,known_faults,needed a separate heating car for passenger trains in winter,,,https://ja.wikipedia.org/wiki/国鉄DD50形ディーゼル機関車,Wikipedia,冬期の旅客列車の牽引には別に暖房車が必要となる,A separate heating car was needed to haul passenger trains in winter
 RS-101-012,retired,26 December 1977,,,https://ja.wikipedia.org/wiki/国鉄DD50形ディーゼル機関車,Wikipedia,1977年(昭和52年)12月26日付で全車廃車となった,All were withdrawn on 26 December 1977
 RS-101-012,survivors_today,none (as of 9 April 2025),,2025,https://ja.wikipedia.org/wiki/国鉄DD50形ディーゼル機関車,Wikipedia,現存車はない,None survives
+RS-101-012,weight,63.4 t,t,1961,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_05.pdf,engineering journal,"DD50形(63.4t,B--B形,1,000PS/850rpm)","Class DD50 (63.4 t, B-B, 1,000 PS at 850 rpm)"
+RS-101-012,what_it_pulled,later mainly goods trains,,,https://ja.wikipedia.org/wiki/国鉄DD50形ディーゼル機関車,Wikipedia,主に貨物列車に使用されるようになった,It came to be used mainly for goods trains
+RS-101-012,first_built,"1952 (Hitachi, 1961, as the year it appeared)",,1952,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_05.pdf,engineering journal,1952年DD50形,"1952, Class DD50"
 RS-101-013,name,JNR Class DD53,,,https://ja.wikipedia.org/wiki/国鉄DD53形ディーゼル機関車,Wikipedia,日本国有鉄道(国鉄)が製造したディーゼル機関車である。,A diesel locomotive built by Japanese National Railways (JNR).
 RS-101-013,kind,diesel,,,https://ja.wikipedia.org/wiki/国鉄DD53形ディーゼル機関車,Wikipedia,日本国有鉄道(国鉄)が製造したディーゼル機関車である。,A diesel locomotive built by Japanese National Railways (JNR).
 RS-101-013,country,Japan,,,https://ja.wikipedia.org/wiki/国鉄DD53形ディーゼル機関車,Wikipedia,日本国有鉄道(国鉄)が製造したディーゼル機関車である。,A diesel locomotive built by Japanese National Railways (JNR).
@@ -229,7 +243,7 @@ RS-101-013,length,"26,600 mm (No. 1, in snow-clearing form)",mm,,https://ja.wiki
 RS-101-013,top_speed,25 km/h while clearing snow,km/h,,https://ja.wikipedia.org/wiki/国鉄DD53形ディーゼル機関車,Wikipedia,最高速度25km/hという強力なもの,"A powerful performance, with a top speed of 25 km/h"
 RS-101-013,fuel_or_current,diesel,,,https://ja.wikipedia.org/wiki/国鉄DD53形ディーゼル機関車,Wikipedia,日本国有鉄道(国鉄)が製造したディーゼル機関車である。,A diesel locomotive built by Japanese National Railways (JNR).
 RS-101-013,what_it_pulled,"mainline trains, and snow clearing",,,https://ja.wikipedia.org/wiki/国鉄DD53形ディーゼル機関車,Wikipedia,幹線列車牽引と除雪で兼用することを目的として,Intended for both mainline train haulage and snow clearing
-RS-101-013,known_faults,its high power worked against it,,,https://ja.wikipedia.org/wiki/国鉄DD53形ディーゼル機関車,Wikipedia,当初の目的であったハイパワーが逆に仇となって,The high power that was the original aim instead worked against it
+RS-101-013,known_faults,"its high power backfired, causing many problems on the lines in Honshu where it was used",,,https://ja.wikipedia.org/wiki/国鉄DD53形ディーゼル機関車,Wikipedia,当初の目的であったハイパワーが逆に仇となって本州の投入線区で数々の問題が起こった。,"The high power that had been the original aim backfired, and many problems arose on the lines in Honshu where it was put to work."
 RS-101-013,retired,10 March 2010 (No. 2),,,https://ja.wikipedia.org/wiki/国鉄DD53形ディーゼル機関車,Wikipedia,2010年3月10日に秋田総合車両センターへ自力回送され、同日付けで廃車となった。,On 10 March 2010 it ran under its own power to Akita works and was withdrawn the same day.
 RS-101-013,survivors_today,No. 1 at Usui Pass Railway Heritage Park (as of 9 April 2025),,2025,https://ja.wikipedia.org/wiki/国鉄DD53形ディーゼル機関車,Wikipedia,同機は高崎運転所に移され同地で保管された後碓氷峠鉄道文化むらに静態保存されている。,"It was moved to Takasaki depot, stored there, and is now a static exhibit at Usui Pass Railway Heritage Park."
 RS-101-014,name,JNR Class DE50,,,https://ja.wikipedia.org/wiki/国鉄DE50形ディーゼル機関車,Wikipedia,1970年(昭和45年)に日本国有鉄道(国鉄)が製造した幹線用液体式ディーゼル機関車である。,A mainline diesel-hydraulic locomotive built by Japanese National Railways (JNR) in 1970.
@@ -247,9 +261,10 @@ RS-101-014,what_it_pulled,planned for goods trains and fixed sets of coaches,,,h
 RS-101-014,what_it_pulled,"mainline work on the Hakubi Line, shared with the DD51",,,https://ja.wikipedia.org/wiki/国鉄DE50形ディーゼル機関車,Wikipedia,伯備線でDD51形と共通の本線運用が続けられていたが,"It kept up mainline work on the Hakubi Line in common with the DD51, but"
 RS-101-014,known_faults,failed in service and could not move,,,https://ja.wikipedia.org/wiki/国鉄DE50形ディーゼル機関車,Wikipedia,運用中に故障が発生して走行不能となった,It broke down in service and could not run
 RS-101-014,retired,26 May 1986,,,https://ja.wikipedia.org/wiki/国鉄DE50形ディーゼル機関車,Wikipedia,1986年(昭和61年)5月26日付で廃車となった,Withdrawn on 26 May 1986
-RS-101-014,why_replaced,JNR chose to add only the more reliable DD51 instead,,,https://ja.wikipedia.org/wiki/国鉄DE50形ディーゼル機関車,Wikipedia,ディーゼル機関車の増備は性能の安定したDD51形に一本化される,Further diesel locomotives were to be only the dependable DD51
+RS-101-014,why_replaced,JNR chose to add only the steady-performing DD51 for mainline work,,,https://ja.wikipedia.org/wiki/国鉄DE50形ディーゼル機関車,Wikipedia,ディーゼル機関車の増備は性能の安定したDD51形に一本化される,Further diesel locomotives were to be only the dependable DD51
 RS-101-014,replaced_by,JNR Class DD51,,,https://ja.wikipedia.org/wiki/国鉄DE50形ディーゼル機関車,Wikipedia,ディーゼル機関車の増備は性能の安定したDD51形に一本化される,Further diesel locomotives were to be only the dependable DD51
 RS-101-014,survivors_today,"one, at Tsuyama (as of 9 April 2025)",,2025,https://ja.wikipedia.org/wiki/国鉄DE50形ディーゼル機関車,Wikipedia,津山まなびの鉄道館にて一般公開されている,Open to the public at the Tsuyama railway museum
+RS-101-014,why_replaced,rapid electrification meant it was not mass produced,,,https://kids.rurubu.jp/article/141955,magazine,急速な電化などにより1両のみの製造で量産化されなかった,Because of rapid electrification and other causes only one was built and it was not mass produced
 RS-101-015,name,JNR Class DC11,,,https://ja.wikipedia.org/wiki/国鉄DC11形ディーゼル機関車,Wikipedia,日本に来着した本形式は、国鉄初のディーゼル機関車となった,On reaching Japan this class became the national railways' first diesel locomotive
 RS-101-015,kind,diesel,,,https://ja.wikipedia.org/wiki/国鉄DC11形ディーゼル機関車,Wikipedia,日本に来着した本形式は、国鉄初のディーゼル機関車となった,On reaching Japan this class became the national railways' first diesel locomotive
 RS-101-015,country,Japan,,,https://ja.wikipedia.org/wiki/国鉄DC11形ディーゼル機関車,Wikipedia,日本に来着した本形式は、国鉄初のディーゼル機関車となった,On reaching Japan this class became the national railways' first diesel locomotive
@@ -263,6 +278,7 @@ RS-101-015,fuel_or_current,diesel,,,https://ja.wikipedia.org/wiki/国鉄DC11形�
 RS-101-015,what_it_pulled,shunting around Kobe harbour,,,https://ja.wikipedia.org/wiki/国鉄DC11形ディーゼル機関車,Wikipedia,神戸港周辺の入換用,For shunting around Kobe harbour
 RS-101-015,known_faults,frequent faults around the engine,,,https://ja.wikipedia.org/wiki/国鉄DC11形ディーゼル機関車,Wikipedia,エンジン周りに故障が多発した,Faults were frequent around the engine
 RS-101-015,retired,laid aside about 1935 and later scrapped,,,https://ja.wikipedia.org/wiki/国鉄DC11形ディーゼル機関車,Wikipedia,1935年(昭和10年)頃に休車となり、その後廃車となった,It was laid aside about 1935 and later withdrawn
+RS-101-015,first_built,1929 or earlier (reached Japan in 1929),,1929,https://ja.wikipedia.org/wiki/国鉄DC11形ディーゼル機関車,Wikipedia,1929年(昭和4年)に日本に来着した本形式は、国鉄初のディーゼル機関車となった,"This class, which reached Japan in 1929, became the national railway's first diesel locomotive"
 RS-101-016,name,JR Freight Class DF200,,,https://en.wikipedia.org/wiki/JR_Freight_Class_DF200,Wikipedia,diesel–electric locomotive type operated by the Japan Freight Railway Company (JR Freight),
 RS-101-016,kind,diesel,,,https://www.mlit.go.jp/tetudo/tetudo_tk2_000022.html,other site,北海道内で貨物列車をけん引しているディーゼル機関車です。,A diesel locomotive hauling goods trains in Hokkaido.
 RS-101-016,country,Japan,,,https://www.mlit.go.jp/tetudo/tetudo_tk2_000022.html,other site,北海道内で貨物列車をけん引しているディーゼル機関車です。,A diesel locomotive hauling goods trains in Hokkaido.
@@ -280,6 +296,7 @@ RS-101-016,pulling_force,"33,390 kgf",kgf,,https://en.wikipedia.org/wiki/JR_Frei
 RS-101-016,top_speed,110 km/h,km/h,,https://en.wikipedia.org/wiki/JR_Freight_Class_DF200,Wikipedia,110 km/h (70 mph),
 RS-101-016,fuel_or_current,diesel (engine drives a generator for the motors),,,https://www.mlit.go.jp/tetudo/tetudo_tk2_000022.html,other site,ディーゼルエンジンで発電を行い、発生した電力によってモーターを回しています。,"A diesel engine generates power, and that power turns the motors."
 RS-101-016,what_it_pulled,goods trains in Hokkaido,,,https://www.mlit.go.jp/tetudo/tetudo_tk2_000022.html,other site,北海道内で貨物列車をけん引しているディーゼル機関車です。,A diesel locomotive hauling goods trains in Hokkaido.
+RS-101-016,power,"3,600 hp (DF200-50 and -100)",hp,,https://en.wikipedia.org/wiki/JR_Freight_Class_DF200,Wikipedia,"3,600 hp (2,700 kW) @ 1,800 rpm (DF200-50/100)",
 RS-101-017,name,JR Freight Class HD300,,,https://railwaygazette.com/news/jr-freight-launches-battery-hybrid-locomotive/34977.article,magazine,The HD300 uses lithium ion batteries which are charged by the engine,
 RS-101-017,kind,diesel,,,https://railwaygazette.com/news/jr-freight-launches-battery-hybrid-locomotive/34977.article,magazine,Toshiba delivered a prototype diesel-battery hybrid shunting locomotive to JR Freight on March 25.,
 RS-101-017,country,Japan,,,https://www.mlit.go.jp/tetudo/tetudo_tk2_000022.html,other site,ディーゼルエンジン発電機と蓄電池の双方の動力源を協調運転するハイブリッド方式の入換機関車です。,A hybrid shunting locomotive that runs a diesel generator and batteries together as power sources.
@@ -312,30 +329,22 @@ RS-101-018,top_speed,design: 110 km/h,km/h,2017,https://tetsudo-ch.com/15630.htm
 RS-101-018,fuel_or_current,diesel,,,https://tetsudo-ch.com/15630.html,magazine,ディーゼルエンジンで発電し、電気モーターで駆動する DD200 形電気式ディーゼル機関車の試作車を製造します。,"It will build a prototype Class DD200 diesel-electric, generating power with a diesel engine and driving by electric motors."
 RS-101-018,what_it_pulled,goods trains on non-electrified lines and shunting in goods stations,,,https://tetsudo-ch.com/15630.html,magazine,非電化区間の貨物列車けん引と、貨物駅構内の入換作業の双方,Both hauling goods trains on non-electrified lines and shunting in goods stations
 RS-101-019,name,Fukuoka Iron Works oil-engine locomotive (sekiyu hatsudosha),,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-denkinainen.pdf,history society,"佐賀県にあつた軌間914mmの 内燃軌道で使われた,石油発動車とよばれる","called an 'oil-engine car', used on a 914 mm gauge internal combustion tramway in Saga Prefecture"
-RS-101-019,kind,diesel,,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-denkinainen.pdf,history society,"現存しないが,国産 の内燃機関車を語る上では忘れられない1両である","It does not survive, but it cannot be forgotten in any account of Japanese-built internal combustion locomotives"
+RS-101-019,kind,diesel,,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-denkinainen.pdf,history society,B Sem卜Diesel Locomouve,"B, semi-diesel locomotive (scan misreads letters)"
 RS-101-019,country,Japan,,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-denkinainen.pdf,history society,"This little internat Combustion Locomotive was used at the Yutoku Light Raitway,Saga",
 RS-101-019,railroad,Chikugo horse tramway (Fukuoka); Yutoku tramway (Saga),,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-denkinainen.pdf,history society,1905年に福岡県の筑後馬車鉄道で初めて使用 され,first used in 1905 on the Chikugo horse tramway in Fukuoka Prefecture
 RS-101-019,maker,"Fukuoka Iron Works, Osaka",,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-denkinainen.pdf,history society,この機関車の 製造所は大阪の福岡鉄工所で,this locomotive's maker was Fukuoka Iron Works of Osaka
 RS-101-019,first_built,1905 (first used),,1905,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-denkinainen.pdf,history society,1905年に福岡県の筑後馬車鉄道で初めて使用 され,first used in 1905 on the Chikugo horse tramway in Fukuoka Prefecture
 RS-101-019,number_built,many supplied to northern Kyushu lines; no count given,,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-denkinainen.pdf,history society,その後北九州地域の内燃軌道に多数が供給された,many were afterwards supplied to internal combustion tramways in the northern Kyushu area
 RS-101-019,track_gauge,914 mm,mm,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-denkinainen.pdf,history society,佐賀県にあつた軌間914mmの 内燃軌道で使われた,used on a 914 mm gauge internal combustion tramway in Saga Prefecture
-RS-101-019,fuel_or_current,oil; single-cylinder hot-bulb engine,,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-denkinainen.pdf,history society,機関は単気筒の焼玉機関で,the engine was a single-cylinder hot-bulb engine
-RS-101-019,survivors_today,"none, according to the JSME booklet (opened 2026-12-26; booklet undated in the copy read)",,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-denkinainen.pdf,history society,現存しないが,does not survive
-RS-101-020,name,Yamasa Shoyu Choshi factory No. 1 (Deutz type L),,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-denkinainen.pdf,history society,"This L-type internal CombusuOn Locomouve was bui‖ at Otto Deutsch A G,Germany in 1920",
-RS-101-020,kind,diesel,,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-denkinainen.pdf,history society,現存する日本最古の内燃機関車,oldest surviving internal combustion locomotive in Japan
-RS-101-020,country,Japan,,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-denkinainen.pdf,history society,現存する日本最古の内燃機関車,oldest surviving internal combustion locomotive in Japan
-RS-101-020,railroad,"Yamasa Shoyu (soy sauce maker), Choshi factory sidings",,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-denkinainen.pdf,history society,1号内燃機関車は同社銚子工場に保存されているが,internal combustion locomotive No. 1 is preserved at the company's Choshi factory
-RS-101-020,maker,"Deutz (Otto Deutz engine works), Germany",,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-denkinainen.pdf,history society,"This L-type internal CombusuOn Locomouve was bui‖ at Otto Deutsch A G,Germany in 1920",
-RS-101-020,first_built,1920,,1920,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-denkinainen.pdf,history society,"This L-type internal CombusuOn Locomouve was bui‖ at Otto Deutsch A G,Germany in 1920",
-RS-101-020,wheel_arrangement,"B (0-4-0), driven by rods",,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-denkinainen.pdf,history society,軸配置はBで動輪は細いロッドで駆動される,axle arrangement is B and the driving wheels are driven by thin rods
-RS-101-020,track_gauge,1067 mm (thought to be converted from 610 or 762 mm),mm,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-denkinainen.pdf,history society,非常に小形ながら軌間は1067mmで,"although very small, its gauge is 1067 mm"
-RS-101-020,what_it_pulled,"goods wagons, shunted inside the factory",,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-denkinainen.pdf,history society,子工場構内での貨車入換などに活躍した,worked at shunting wagons within the Choshi factory and similar jobs
-RS-101-020,survivors_today,"one, kept at the Yamasa Choshi factory according to the JSME booklet (opened 2026-12-26; booklet undated in the copy read)",,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-denkinainen.pdf,history society,"1号内燃機関車は同社銚子工場に保存されているが,見学には事前に許可を得ることが必要である","No. 1 is preserved at the company's Choshi factory, but visits need permission beforehand"
+RS-101-019,fuel_or_current,"semi-diesel: single-cylinder hot-bulb engine, chain drive",,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-denkinainen.pdf,history society,機関は単気筒の焼玉機関で,the engine was a single-cylinder hot-bulb engine
+RS-101-019,survivors_today,"none, according to the JSME booklet dated 31 March 2003 (opened 2026-12-26)",,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-denkinainen.pdf,history society,現存しないが,does not survive
+RS-101-019,wheel_arrangement,B (0-4-0),,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-denkinainen.pdf,history society,B Sem卜Diesel Locomouve,"B (two driven axles), semi-diesel locomotive"
+RS-101-019,fuel_or_current,"semi-diesel: single-cylinder hot-bulb engine, chain drive",,,https://jsme.or.jp/kikaiisan/kikaikinenbutsu-tetsudou-denkinainen.pdf,history society,動輪への動力伝達にはチェーンが用いられた,a chain carried the drive to the driving wheels
 RS-101-021,name,"Narita Railway 20-ton diesel locomotive (Hitachi, 1931)",,,https://www.hitachihyoron.com/jp/pdf/1958/11/1958_11_06.pdf,engineering journal,"1931年成田鉄道へ納入LたB,20t,150HP機械式ディーゼル機関車(24)で","the B, 20 t, 150 HP mechanical diesel locomotive delivered to the Narita Railway in 1931"
-RS-101-021,kind,diesel,,,https://www.hitachihyoron.com/jp/pdf/1958/11/1958_11_06.pdf,engineering journal,日立製作所における歳初のディーゼル機関車ほ,Hitachi's first diesel locomotive was
+RS-101-021,kind,diesel,,,https://www.hitachihyoron.com/jp/pdf/1958/11/1958_11_06.pdf,engineering journal,における歳初のディーゼル機関車ほ,Hitachi's first diesel locomotive was
 RS-101-021,country,Japan,,,https://www.hitachihyoron.com/jp/pdf/1958/11/1958_11_06.pdf,engineering journal,1931年成田鉄道へ納入,delivered to the Narita Railway in 1931
 RS-101-021,railroad,Narita Railway,,,https://www.hitachihyoron.com/jp/pdf/1958/11/1958_11_06.pdf,engineering journal,1931年成田鉄道へ納入,delivered to the Narita Railway in 1931
-RS-101-021,maker,Hitachi,,,https://www.hitachihyoron.com/jp/pdf/1958/11/1958_11_06.pdf,engineering journal,日立製作所における歳初のディーゼル機関車ほ,Hitachi's first diesel locomotive was
+RS-101-021,maker,Hitachi,,,https://www.hitachihyoron.com/jp/pdf/1958/11/1958_11_06.pdf,engineering journal,における歳初のディーゼル機関車ほ,Hitachi's first diesel locomotive was
 RS-101-021,first_built,1931 (delivered),,1931,https://www.hitachihyoron.com/jp/pdf/1958/11/1958_11_06.pdf,engineering journal,1931年成田鉄道へ納入,delivered to the Narita Railway in 1931
 RS-101-021,wheel_arrangement,B (0-4-0),,,https://www.hitachihyoron.com/jp/pdf/1958/11/1958_11_06.pdf,engineering journal,"B,20t,150HP機械式ディーゼル機関車(24)","B, 20 t, 150 HP mechanical diesel locomotive"
 RS-101-021,weight,20 t,t,,https://www.hitachihyoron.com/jp/pdf/1958/11/1958_11_06.pdf,engineering journal,"B,20t,150HP機械式ディーゼル機関車(24)","B, 20 t, 150 HP mechanical diesel locomotive"
@@ -355,6 +364,7 @@ RS-101-022,power,30 HP at 850 rpm (continuous),hp,,https://www.hitachihyoron.com
 RS-101-022,pulling_force,"2,145 kg in the lowest gear (continuous)",kg,,https://www.hitachihyoron.com/jp/pdf/1952/12/1952_12_10.pdf,engineering journal,"牽引力(連続定格〕..‥..2,145-1,390-780-530kg","tractive force (continuous rating) 2,145-1,390-780-530 kg"
 RS-101-022,top_speed,"13 km/h (highest gear, both directions)",km/h,,https://www.hitachihyoron.com/jp/pdf/1952/12/1952_12_10.pdf,engineering journal,速度(前後進共〕……‥ 2･3-5tO-8･8-13km/hr,speed (forward and reverse) 2.3-5.0-8.8-13 km/h
 RS-101-022,fuel_or_current,"diesel, chain drive to all wheels",,,https://www.hitachihyoron.com/jp/pdf/1952/12/1952_12_10.pdf,engineering journal,チエーy式全輪駆動,chain-type all-wheel drive
+RS-101-022,wheel_arrangement,B (0-4-0),,,https://www.hitachihyoron.com/jp/pdf/1953/01/1953_01_18.pdf,engineering journal,B(0-4-0)塾,B (0-4-0) type
 RS-101-023,name,Ministry of Construction 20-ton class diesel locomotive (Hitachi),,,https://www.hitachihyoron.com/jp/pdf/1953/01/1953_01_18.pdf,engineering journal,20t級ヂrゼル機関革(試作機)1禰を日立製作所に発注され,ordered one 20 t class diesel locomotive (prototype) from Hitachi
 RS-101-023,kind,diesel,,,https://www.hitachihyoron.com/jp/pdf/1953/01/1953_01_18.pdf,engineering journal,20t級ヂrゼル機関革(試作機)1禰,one 20 t class diesel locomotive (prototype)
 RS-101-023,country,Japan,,,https://www.hitachihyoron.com/jp/pdf/1953/01/1953_01_18.pdf,engineering journal,建設省に於ても,at the Ministry of Construction too
@@ -375,13 +385,15 @@ RS-101-024,country,Japan,,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_
 RS-101-024,railroad,Hokkaido Colliery and Steamship (Hokkaido Tanko Kisen),,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,北海道炭砿汽船納,supplied to Hokkaido Colliery and Steamship
 RS-101-024,maker,Hitachi,,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,Fig.18.HitachiStandard 25t Diesel Locomotive Type MR-25C,
 RS-101-024,track_gauge,"1,067 mm",mm,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,"1,067mm",
-RS-101-024,length,"5,700 mm",mm,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,"5,700mm",
-RS-101-024,weight,25 t,t,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,25t,
+RS-101-024,length,"5,700 mm (underframe)",mm,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,"5,700mm",
+RS-101-024,weight,25 t (working order),t,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,25t,
 RS-101-024,power,"175 HP at 1,000 rpm (standard)",hp,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,175HP/tOOOr.p皿.(標準),"175 HP/1,000 rpm (standard)"
 RS-101-024,pulling_force,"7,850 kg in the lowest gear",kg,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,"7,850-4,300-2,570-1,620kg",
 RS-101-024,top_speed,30.0 km/h (maximum),km/h,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,30.Okm/br,30.0 km/h
 RS-101-024,fuel_or_current,diesel; Fuso DE engine,,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,日本重工製ふそうDE型,Fuso DE type made by (Mitsubishi) Nippon Heavy Industries
 RS-101-024,capacity,fuel 350 L,L,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,350J,350 L
+RS-101-024,wheel_arrangement,"C (0-6-0), rod drive",,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,エンドキャブ型3軸ロッド駆動,"end-cab type, three axles, rod drive"
+RS-101-024,power,"210 HP at 1,300 rpm (maximum)",hp,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,"210HP/1,300r.p.m.(最大)","210 HP/1,300 rpm (maximum)"
 RS-101-025,name,Fuji Iron and Steel Muroran 35-ton diesel-electric (Hitachi),,,https://www.hitachihyoron.com/jp/pdf/1953/01/1953_01_18.pdf,engineering journal,本機関車は富士製鉄室蘭製鋼所入換作業用として設計せられ,this locomotive was designed for shunting at the Muroran steelworks of Fuji Iron and Steel
 RS-101-025,kind,diesel,,,https://www.hitachihyoron.com/jp/pdf/1958/11/1958_11_06.pdf,engineering journal,"1953年,富士製鉄納入換川BB35t,260HPディーゼル電気機関車(29)に適用し","applied in 1953 to the B-B 35 t, 260 HP diesel-electric shunter for Fuji Iron and Steel"
 RS-101-025,country,Japan,,,https://www.hitachihyoron.com/jp/pdf/1953/01/1953_01_18.pdf,engineering journal,本機関車は富士製鉄室蘭製鋼所入換作業用として設計せられ,this locomotive was designed for shunting at the Muroran steelworks of Fuji Iron and Steel
@@ -389,7 +401,7 @@ RS-101-025,railroad,"Fuji Iron and Steel, Muroran works",,,https://www.hitachihy
 RS-101-025,maker,Hitachi,,,https://www.hitachihyoron.com/jp/pdf/1953/01/1953_01_18.pdf,engineering journal,動力伝達方式ほ日立独特の磁束差動特殊励磁方式を採用し,its power transmission uses Hitachi's own differential-flux special excitation system
 RS-101-025,first_built,1953,,1953,https://www.hitachihyoron.com/jp/pdf/1958/11/1958_11_06.pdf,engineering journal,"まず1953年,富士製鉄納入換川BB35t,260HPディーゼル電気機関車(29)に適用し","first applied in 1953 to the B-B 35 t, 260 HP diesel-electric shunter for Fuji Iron and Steel"
 RS-101-025,wheel_arrangement,B-B,,,https://www.hitachihyoron.com/jp/pdf/1958/11/1958_11_06.pdf,engineering journal,富士製鉄納入換川BB35t,B-B 35 t shunter for Fuji Iron and Steel
-RS-101-025,track_gauge,"1,067 mm",mm,,https://www.hitachihyoron.com/jp/pdf/1953/01/1953_01_18.pdf,engineering journal,"1,067mm",
+RS-101-025,track_gauge,"1,067 mm",mm,,https://www.hitachihyoron.com/jp/pdf/1953/01/1953_01_18.pdf,engineering journal,"1,n67mm","1,067 mm (one digit misread in the scan)"
 RS-101-025,length,"10,350 mm (over coupler faces)",mm,,https://www.hitachihyoron.com/jp/pdf/1953/05/1953_05_06.pdf,engineering journal,"長(連結面聞)‥ ‥10,350mln","length (between coupler faces) 10,350 mm"
 RS-101-025,weight,"35,000 kg (working order)",kg,,https://www.hitachihyoron.com/jp/pdf/1953/01/1953_01_18.pdf,engineering journal,"35,000kg",
 RS-101-025,power,"two engines of 130 HP at 1,400 rpm",hp,,https://www.hitachihyoron.com/jp/pdf/1953/01/1953_01_18.pdf,engineering journal,"130HPx2台 (1,400r.p.m.)","130 HP x 2 (1,400 rpm)"
@@ -398,38 +410,39 @@ RS-101-025,pulling_force,"8,750 kg (maximum, at 25% adhesion)",kg,,https://www.h
 RS-101-025,fuel_or_current,diesel-electric; two DMH-17A engines,,,https://www.hitachihyoron.com/jp/pdf/1953/05/1953_05_06.pdf,engineering journal,DMH17A塾､2台,"DMH17A type, two"
 RS-101-025,capacity,fuel 700 L (January 1953 table),L,1953,https://www.hitachihyoron.com/jp/pdf/1953/01/1953_01_18.pdf,engineering journal,700J,700 L
 RS-101-025,capacity,fuel 750 L (May 1953 paper),L,1953,https://www.hitachihyoron.com/jp/pdf/1953/05/1953_05_06.pdf,engineering journal,燃料タンクほ750仁を有し,has a 750 L fuel tank
-RS-101-026,name,Hitachi HG-35BB (types I and II),,,https://www.hitachihyoron.com/jp/pdf/1954/10/1954_10_09.pdf,engineering journal,Type HG-35BBII,
-RS-101-026,kind,diesel,,,https://www.hitachihyoron.com/jp/pdf/1954/10/1954_10_09.pdf,engineering journal,日立HG-35BBI型ディゼール機関串,Hitachi type HG-35BBI diesel locomotive
-RS-101-026,country,Japan,,,https://www.hitachihyoron.com/jp/pdf/1954/10/1954_10_09.pdf,engineering journal,中部電力株式会社大井川専用鉄道に納入したもので,supplied to the Oigawa private railway of Chubu Electric Power
-RS-101-026,railroad,"Chubu Electric Power, Oigawa private railway (type I); Iwaki Cement (type II)",,,https://www.hitachihyoron.com/jp/pdf/1954/10/1954_10_09.pdf,engineering journal,中部電力株式会社大井川専用鉄道に納入したもので,supplied to the Oigawa private railway of Chubu Electric Power
-RS-101-026,railroad,"Chubu Electric Power, Oigawa private railway (type I); Iwaki Cement (type II)",,,https://www.hitachihyoron.com/jp/pdf/1954/10/1954_10_09.pdf,engineering journal,磐城セメント株式会社に納入したもので,supplied to Iwaki Cement
-RS-101-026,maker,Hitachi,,,https://www.hitachihyoron.com/jp/pdf/1954/10/1954_10_09.pdf,engineering journal,日立HG-35BBI型ディゼール機関串,Hitachi type HG-35BBI diesel locomotive
+RS-101-026,name,Hitachi HG-35BB (types I and II),,,https://www.hitachihyoron.com/jp/pdf/1954/10/1954_10_09.pdf,engineering journal,日立HG-35BBII型,Hitachi type HG-35BBII
+RS-101-026,kind,diesel,,,https://www.hitachihyoron.com/jp/pdf/1954/10/1954_10_09.pdf,engineering journal,DieselLocomotive Type HG-35BB,
+RS-101-026,country,Japan,,,https://www.hitachihyoron.com/jp/pdf/1954/10/1954_10_09.pdf,engineering journal,中部電力株式会社大井川専用鉄道に納入,supplied to the Oigawa private railway of Chubu Electric Power
+RS-101-026,railroad,"Chubu Electric Power, Oigawa private railway (type I); Iwaki Cement (type II)",,,https://www.hitachihyoron.com/jp/pdf/1954/10/1954_10_09.pdf,engineering journal,中部電力株式会社大井川専用鉄道に納入,supplied to the Oigawa private railway of Chubu Electric Power
+RS-101-026,railroad,"Chubu Electric Power, Oigawa private railway (type I); Iwaki Cement (type II)",,,https://www.hitachihyoron.com/jp/pdf/1954/10/1954_10_09.pdf,engineering journal,磐城セメント株式会社に納入,supplied to Iwaki Cement
+RS-101-026,maker,Hitachi,,,https://www.hitachihyoron.com/jp/pdf/1954/10/1954_10_09.pdf,engineering journal,日立HG-35BBI型,Hitachi type HG-35BBI
 RS-101-026,track_gauge,"1,067 mm",mm,,https://www.hitachihyoron.com/jp/pdf/1954/10/1954_10_09.pdf,engineering journal,"1,067",
 RS-101-026,length,"type I: 10,000 mm (over couplers)",mm,,https://www.hitachihyoron.com/jp/pdf/1954/10/1954_10_09.pdf,engineering journal,"10,000(連結雨間)×1,830×2,700","10,000 (between couplers) x 1,830 x 2,700"
 RS-101-026,length,"type II: 10,250 mm (over couplers)",mm,,https://www.hitachihyoron.com/jp/pdf/1954/10/1954_10_09.pdf,engineering journal,"10,250(連結南開)×2,525×3,231","10,250 (between couplers) x 2,525 x 3,231"
 RS-101-026,weight,35 t,t,,https://www.hitachihyoron.com/jp/pdf/1954/10/1954_10_09.pdf,engineering journal,35t,
-RS-101-026,top_speed,type I: 32.4 km/h,km/h,,https://www.hitachihyoron.com/jp/pdf/1954/10/1954_10_09.pdf,engineering journal,32.4,
 RS-101-026,fuel_or_current,"diesel-hydraulic, two engines",,,https://www.hitachihyoron.com/jp/pdf/1954/10/1954_10_09.pdf,engineering journal,2台の機関を搭載して,carrying two engines
 RS-101-026,capacity,"fuel, type I 2 x 400 L; type II 2 x 300 L",L,,https://www.hitachihyoron.com/jp/pdf/1954/10/1954_10_09.pdf,engineering journal,"容量はⅠ塾は400Jx2,ⅠⅠ塑は300Jx2",capacity is 400 L x 2 for type I and 300 L x 2 for type II
 RS-101-026,what_it_pulled,type I: dam construction materials,,,https://www.hitachihyoron.com/jp/pdf/1954/10/1954_10_09.pdf,engineering journal,ダム建設用資材の運搬用,for carrying dam construction materials
 RS-101-026,what_it_pulled,type II: shunting and other work,,,https://www.hitachihyoron.com/jp/pdf/1954/10/1954_10_09.pdf,engineering journal,入換用その他,shunting and other uses
-RS-101-027,name,Hitachi MC-10B,,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,Fig.14.HitachiStandardlOt Diesel Locomotive Type MC-10B,
-RS-101-027,kind,diesel,,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,Fig.14.HitachiStandardlOt Diesel Locomotive Type MC-10B,
+RS-101-026,fuel_or_current,"diesel-hydraulic, two engines",,,https://www.hitachihyoron.com/jp/pdf/1954/10/1954_10_09.pdf,engineering journal,hydraulic torque converters,
+RS-101-027,name,Hitachi MC-10B,,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,Diesel Locomotive Type MC-10B,
+RS-101-027,kind,diesel,,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,Diesel Locomotive Type MC-10B,
 RS-101-027,country,Japan,,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,三菱日本重工製ふそうDB-5L塾,Fuso DB-5L type made by Mitsubishi Nippon Heavy Industries
-RS-101-027,maker,Hitachi,,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,Fig.14.HitachiStandardlOt Diesel Locomotive Type MC-10B,
+RS-101-027,maker,Hitachi,,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,Diesel Locomotive Type MC-10B,
 RS-101-027,track_gauge,"1,067 mm",mm,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,"1,067mm",
-RS-101-027,length,"3,600 mm",mm,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,"3,600Inm","3,600 mm"
-RS-101-027,weight,10 t,t,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,10t,
+RS-101-027,length,"3,600 mm (underframe)",mm,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,"3,600Inm","3,600 mm"
+RS-101-027,weight,10 t (working order),t,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,10t,
 RS-101-027,power,"130 HP at 2,000 rpm (maximum)",hp,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,"130HP/2,000r.p.m.(最大)","130 HP/2,000 rpm (maximum)"
 RS-101-027,pulling_force,"3,150 kg in the lowest gear",kg,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,"3,150-2,075→1,220-775kg",
 RS-101-027,top_speed,30.0 km/h (maximum),km/h,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,30.Okm/br,30.0 km/h
 RS-101-027,fuel_or_current,diesel; Fuso DB-5L engine,,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,三菱日本重工製ふそうDB-5L塾,Fuso DB-5L type made by Mitsubishi Nippon Heavy Industries
 RS-101-027,capacity,fuel 80 L,L,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,80J,80 L
+RS-101-027,wheel_arrangement,"B (0-4-0), chain drive",,,https://www.hitachihyoron.com/jp/pdf/1954/01/1954_01_20.pdf,engineering journal,エンドキャブ型 2軸鎖駆動,"end-cab type, two axles, chain drive"
 RS-101-028,name,Jozankei Railway 740 HP diesel-hydraulic locomotive (Hitachi),,,https://www.hitachihyoron.com/jp/pdf/1957/ex20/1957_ex_20_05.pdf,engineering journal,本年三月完成した740HP液圧式ディーゼル機関車,the 740 HP hydraulic diesel locomotive completed in March this year
 RS-101-028,kind,diesel,,,https://www.hitachihyoron.com/jp/pdf/1957/ex20/1957_ex_20_05.pdf,engineering journal,本年三月完成した740HP液圧式ディーゼル機関車,the 740 HP hydraulic diesel locomotive completed in March this year
-RS-101-028,country,Japan,,,https://www.hitachihyoron.com/jp/pdf/1957/ex20/1957_ex_20_05.pdf,engineering journal,"機関車の使用路線は,北海道完",the line on which the locomotive is used is in Hokkaido
+RS-101-028,country,Japan,,,https://www.hitachihyoron.com/jp/pdf/1957/ex20/1957_ex_20_05.pdf,engineering journal,"の使用路線は,北海道完",the line on which the locomotive is used is in Hokkaido
 RS-101-028,railroad,"Jozankei Railway, Hokkaido",,,https://www.hitachihyoron.com/jp/pdf/1957/ex20/1957_ex_20_05.pdf,engineering journal,定 山 渓 鉄 道 株 式 社 納,supplied to Jozankei Railway Co.
-RS-101-028,maker,Hitachi,,,https://www.hitachihyoron.com/jp/pdf/1957/01/1957_01_22.pdf,engineering journal,定山渓鉄道納45t(370HP機関2台搭載),"for the Jozankei Railway, 45 t (two 370 HP engines)"
+RS-101-028,maker,Hitachi,,,https://www.hitachihyoron.com/jp/pdf/1957/01/1957_01_22.pdf,engineering journal,定山渓鉄道納45t(370HP機関2台,"for the Jozankei Railway, 45 t (two 370 HP engines)"
 RS-101-028,first_built,1957 (completed in March),,1957,https://www.hitachihyoron.com/jp/pdf/1957/ex20/1957_ex_20_05.pdf,engineering journal,本年三月完成した740HP液圧式ディーゼル機関車,the 740 HP hydraulic diesel locomotive completed in March this year
 RS-101-028,wheel_arrangement,B-B,,,https://www.hitachihyoron.com/jp/pdf/1957/ex20/1957_ex_20_05.pdf,engineering journal,2台の機関を用いたBB型式の,of B-B type using two engines
 RS-101-028,track_gauge,"1,067 mm",mm,,https://www.hitachihyoron.com/jp/pdf/1957/ex20/1957_ex_20_05.pdf,engineering journal,"1,067mm",
@@ -442,29 +455,30 @@ RS-101-028,fuel_or_current,diesel-hydraulic; DMF31S engines,,,https://www.hitach
 RS-101-028,what_it_pulled,ore trains,,,https://www.hitachihyoron.com/jp/pdf/1957/ex20/1957_ex_20_05.pdf,engineering journal,鉱石の運搬に従,engaged in carrying ore
 RS-101-028,what_it_pulled,176 t in a haulage test,t,1957,https://www.hitachihyoron.com/jp/pdf/1957/ex20/1957_ex_20_05.pdf,engineering journal,"176t牽引試験の結果,最大","as a result of the 176 t haulage test, the maximum"
 RS-101-029,name,Hitachi HG-70CC,,,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_05.pdf,engineering journal,口立HG-70CC,Hitachi HG-70CC
-RS-101-029,kind,diesel,,,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_05.pdf,engineering journal,"1,100PS,C-C形液体式ディーゼル機関車が完成した｡","a 1,100 PS C-C type hydraulic diesel locomotive has been completed"
-RS-101-029,country,Japan,,,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_05.pdf,engineering journal,"わが国放大の全推進･r掴区劫1,100PS,C-C形液体式ディーゼル機関車が完成した｡","a 1,100 PS C-C diesel-hydraulic, called the largest of its kind in our country (words between are garbled), has been completed"
+RS-101-029,kind,diesel,,,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_05.pdf,engineering journal,C-C形液体式ディーゼル機関車が完成した,a C-C type hydraulic diesel locomotive has been completed
+RS-101-029,country,Japan,,,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_05.pdf,engineering journal,わが国,our country (Japan)
 RS-101-029,maker,Hitachi,,,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_05.pdf,engineering journal,口立HG-70CC,Hitachi HG-70CC
-RS-101-029,wheel_arrangement,C-C,,,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_05.pdf,engineering journal,"1,100PS,C-C形液体式ディーゼル機関車が完成した｡","a 1,100 PS C-C type hydraulic diesel locomotive has been completed"
+RS-101-029,wheel_arrangement,C-C,,,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_05.pdf,engineering journal,C-C形液体式ディーゼル機関車が完成した,a C-C type hydraulic diesel locomotive has been completed
 RS-101-029,track_gauge,"1,067 mm",mm,,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_05.pdf,engineering journal,"1,067mIn","1,067 mm"
 RS-101-029,length,"15,500 mm",mm,,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_05.pdf,engineering journal,"15,500×2,795×3,816mm",
 RS-101-029,weight,about 70 t (working order),t,,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_05.pdf,engineering journal,約70t,about 70 t
 RS-101-029,weight,about 68 t (empty),t,,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_05.pdf,engineering journal,約68t,about 68 t
 RS-101-029,power,"1,100 PS at 1,500 rpm",PS,,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_05.pdf,engineering journal,"1,100PS/1,500rpm",
 RS-101-029,pulling_force,17.5 t (maximum),t,,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_05.pdf,engineering journal,17.5t,
-RS-101-029,top_speed,76.7 km/h with new wheels; 73.3 km/h half-worn,km/h,,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_05.pdf,engineering journal,76.7km/h,
-RS-101-029,fuel_or_current,diesel-hydraulic; one Hitachi-MAN L12V 18/21 engine,,,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_05.pdf,engineering journal,日立-M･A･N L12V 18/21m.A.1台,one Hitachi-MAN L12V 18/21 m.A.
-RS-101-029,what_it_pulled,meant for branch-line passenger and goods trains,,,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_05.pdf,engineering journal,支線区旅客および1∃:物列車けん引,hauling branch-line passenger and goods trains
+RS-101-029,top_speed,service: 76.7 km/h with new wheels,km/h,,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_05.pdf,engineering journal,76.7km/h,
+RS-101-029,fuel_or_current,diesel-hydraulic; one Hitachi-MAN L12V 18/21 engine,,,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_05.pdf,engineering journal,L12V 18/21m.A.1台,one L12V 18/21 m.A.
+RS-101-029,what_it_pulled,meant for branch-line passenger and goods trains,,,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_05.pdf,engineering journal,支線区の旅客および貨物けん引を目的として設計されている,designed to haul passenger and goods trains on branch lines
+RS-101-029,top_speed,service: 73.3 km/h with half-worn wheels,km/h,,https://www.hitachihyoron.com/jp/pdf/1961/ex40/1961_ex_40_05.pdf,engineering journal,73.3km/h,
 RS-101-030,name,Kyosan Kogyo 5-ton type B forest railway diesel (No. 201 type),,,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,第 4図 協三工業 K.K 製 B5 ton,Fig. 4: B 5 ton built by Kyosan Kogyo K.K.
 RS-101-030,kind,diesel,,,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,協三工業K.K.(福島県，福島市)製， B5 ton ilーゼノレ機関車(機関，いすず DA-43形)であり,B 5 ton diesel locomotive (Isuzu DA-43 engine) built by Kyosan Kogyo K.K. (Fukushima)
 RS-101-030,country,Japan,,,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,旭川営林局，下川営林署所管の森林鉄道で使用されていた No.201,"No. 201, used on the forest railway of the Shimokawa office, Asahikawa forestry bureau"
 RS-101-030,railroad,"Shimokawa forest railway, Hokkaido (Asahikawa forestry bureau)",,,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,最初のものは，旭川営林局，下川営林署所管の森林鉄道で使用されていた No.201,"the first was No. 201, used on the forest railway of the Shimokawa office, Asahikawa forestry bureau"
 RS-101-030,maker,"Kyosan Kogyo, Fukushima",,,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,協三工業K.K.(福島県，福島市)製,"built by Kyosan Kogyo K.K. (Fukushima city, Fukushima)"
 RS-101-030,first_built,1950,,1950,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,昭和 25(1950)年，協三工業K.K.(福島県，福島市)製,built in 1950 by Kyosan Kogyo K.K.
-RS-101-030,wheel_arrangement,B (0-4-0),,,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,B5 ton ilーゼノレ機関車,B 5 ton diesel locomotive
-RS-101-030,track_gauge,762 mm,mm,,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,軌聞はすべて 762rnmmであり,the gauge is 762 mm throughout
-RS-101-030,weight,5 ton class,ton,,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,B5 ton ilーゼノレ機関車,B 5 ton diesel locomotive
-RS-101-030,power,"42 PS at 1,500 rpm (Isuzu DA-43 engine)",PS,,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,いすず自動車K.K.製， DA-43， DA-45形， いずれも 42IP /1，500 rpm.,"made by Isuzu Motors, types DA-43 and DA-45, both 42 PS/1,500 rpm"
+RS-101-030,wheel_arrangement,B (0-4-0),,,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,B5 ton,"B type, 5 tons"
+RS-101-030,track_gauge,762 mm,mm,,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,軌聞はすべて 762rnm,the gauge is 762 mm throughout
+RS-101-030,weight,5 ton class,ton,,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,B5 ton,"B type, 5 tons"
+RS-101-030,power,"42 PS at 1,500 rpm (Isuzu DA-43 engine)",PS,,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,いずれも 42IP /1，500 rpm.,"both (Isuzu DA-43 and DA-45) 42 PS/1,500 rpm"
 RS-101-030,fuel_or_current,diesel; Isuzu DA-43 engine,,,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,(機関，いすず DA-43形),(engine: Isuzu type DA-43)
 RS-101-031,name,Maruseppu 10-ton diesel locomotive (Kyosan Kogyo),,,https://www.engaru.jp/common/img/info/info_20201202_120045.pdf,other site,10トンディーゼル機関車データ,10-ton diesel locomotive data
 RS-101-031,kind,diesel,,,https://www.engaru.jp/common/img/info/info_20201202_120045.pdf,other site,10トンディーゼル機関車データ,10-ton diesel locomotive data
@@ -473,13 +487,17 @@ RS-101-031,maker,"Kyosan Kogyo, Fukushima",,,https://www.engaru.jp/common/img/in
 RS-101-031,first_built,1956,,1956,https://www.engaru.jp/common/img/info/info_20201202_120045.pdf,other site,昭和31年に製造された10トンディーゼル機関車が,the 10-ton diesel locomotive built in 1956
 RS-101-031,weight,10 ton class,ton,,https://www.engaru.jp/common/img/info/info_20201202_120045.pdf,other site,昭和31年に製造された10トンディーゼル機関車が,the 10-ton diesel locomotive built in 1956
 RS-101-031,fuel_or_current,diesel,,,https://www.engaru.jp/common/img/info/info_20201202_120045.pdf,other site,10トンディーゼル機関車データ,10-ton diesel locomotive data
-RS-101-031,survivors_today,"one, at Maruseppu Forest Park, Engaru; restoration appeal by the town (page opened 2026-12-26, file name dated 2020-12-02)",,2020,https://www.engaru.jp/common/img/info/info_20201202_120045.pdf,other site,10トンディーゼル機関車の動態復元に係る寄附を募集しています。,we are seeking donations for restoring the 10-ton diesel locomotive to working order
+RS-101-031,survivors_today,"one, moved to Maruseppu Forest Park, Engaru, in October 2018; the town sought donations to restore it (page opened 2026-12-26, file name dated 2020-12-02)",,2020,https://www.engaru.jp/common/img/info/info_20201202_120045.pdf,other site,10トンディーゼル機関車の動態復元に係る寄附を募集しています。,we are seeking donations for restoring the 10-ton diesel locomotive to working order
+RS-101-031,railroad,"Nigorikawa forest railway, Hokkaido (1956-1960)",,1956-1960,https://www.engaru.jp/common/img/info/info_20201202_120045.pdf,other site,昭和31年～昭和35年 北海道濁川森林鉄道（滝上町）,"1956-1960, Nigorikawa forest railway, Hokkaido (Takinoue)"
+RS-101-031,railroad,"Otaki forest railway, Nagano (1961-1975)",,1961-1975,https://www.engaru.jp/common/img/info/info_20201202_120045.pdf,other site,昭和36年～昭和50年 長野県王滝森林鉄道,"1961-1975, Otaki forest railway, Nagano"
+RS-101-031,survivors_today,moved to Maruseppu Forest Park in October 2018,,2018,https://www.engaru.jp/common/img/info/info_20201202_120045.pdf,other site,平成30年10月 遠軽町丸瀬布森林公園いこいの森入線,"October 2018, arrived at Maruseppu Forest Park Ikoi-no-Mori, Engaru"
 RS-101-032,name,Sakai Kosakusho B-B bogie forest railway diesel,,,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,B--B形のものは， K.K.酒井工作所 13両， 協三工業K.K.5両,"of the B-B type, 13 by Sakai Kosakusho and 5 by Kyosan Kogyo"
-RS-101-032,kind,diesel,,,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,ジーゼノレ機関車の増,increase in diesel locomotives
+RS-101-032,kind,diesel,,,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,北海道における森林鉄道用ジーゼル機関車について,On diesel locomotives for forest railways in Hokkaido
 RS-101-032,country,Japan,,,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,北海道における森林鉄道用ジーゼル機関車について,On diesel locomotives for forest railways in Hokkaido
 RS-101-032,railroad,forest railways in Hokkaido,,,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,北海道における森林鉄道用ジーゼル機関車について,On diesel locomotives for forest railways in Hokkaido
 RS-101-032,maker,Sakai Kosakusho,,,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,B--B形のものは， K.K.酒井工作所 13両， 協三工業K.K.5両,"of the B-B type, 13 by Sakai Kosakusho and 5 by Kyosan Kogyo"
-RS-101-032,number_built,13 on Hokkaido forest railways (count in a 1959 paper),,1959,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,B--B形のものは， K.K.酒井工作所 13両， 協三工業K.K.5両,"of the B-B type, 13 by Sakai Kosakusho and 5 by Kyosan Kogyo"
+RS-101-032,number_built,13 by Sakai on Hokkaido forest railways (count in a 1959 paper),,1959,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,B--B形のものは， K.K.酒井工作所 13両， 協三工業K.K.5両,"of the B-B type, 13 by Sakai Kosakusho and 5 by Kyosan Kogyo"
 RS-101-032,wheel_arrangement,B-B,,,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,B--B形のものは， K.K.酒井工作所 13両,"of the B-B type, 13 by Sakai Kosakusho"
-RS-101-032,track_gauge,762 mm,mm,,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,軌聞はすべて 762rnmmであり,the gauge is 762 mm throughout
-RS-101-032,fuel_or_current,"diesel, shaft drive to the bogies",,,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,逆転機から出た前後のプロペラ・シャフトは，主台枠の上を各ポギー台車中心ピンに至り,the front and rear propeller shafts from the reversing gear run above the main frame to each bogie centre pin
+RS-101-032,track_gauge,762 mm,mm,,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,軌聞はすべて 762rnm,the gauge is 762 mm throughout
+RS-101-032,fuel_or_current,"diesel, shaft drive to the bogies",,,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,酒井工作所製のものは，逆転機から出た前後のプロペラ,"on those made by Sakai Kosakusho, the front and rear propeller [shafts] from the reversing gear"
+RS-101-032,number_built,16 B-B engines of all makers,,1959,https://eprints.lib.hokudai.ac.jp/repo/huscap/all/20782/20(1)_P361-392.pdf,engineering journal,B-B形 16両 (9.9%),"B-B type, 16 locomotives (9.9%)"
