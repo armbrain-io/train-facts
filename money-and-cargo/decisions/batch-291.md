@@ -42,3 +42,6 @@ All pages used were read as page images (or, for one web table, on the web page 
 - ssb.no 1911 yearbook (aarbok/1911.pdf): the page fetcher got a client error, so that file was not opened in any other way.
 - weburn.kb.se: the 1907 parliament letter only downloads as a file in the browser and could not be read on screen, so it was not used.
 - archive.org text search for the 1903 guide broke off twice before giving results (not a refusal); pages were found by image number instead. The text search for the 1875 labour report was rate limited by the fetch service and not used.
+
+## After the check
+- 97 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
