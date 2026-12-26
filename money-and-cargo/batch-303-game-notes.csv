@@ -1,0 +1,4 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Egypt,1880s,Speed cost extra: the first express fare from Alexandria to Cairo is 117 piastres and the first ordinary fare is 97.,,,"Let the player sell a fast ticket and a slow ticket on the same line, with a return ticket priced below two singles.",FARE-303-001 FARE-303-003 FARE-303-005,medium
+Egypt,1910s,The express from Alexandria to Behig costs 29½ piastres against 22 by the early train from Wardian.,,,"Second class at about half the first class fare on the Mansura line, so the player picks how many seats of each kind to run.",FARE-303-041 FARE-303-043 FARE-303-045 FARE-303-046,medium
+Sudan,1910s,Comfort is sold as an extra: a sleeping car adds 1 Egyptian pound on the Port Sudan to Khartoum express.,,,"A route that joins a river steamer to a train, with food and beds sold as extras.",FARE-303-050 FARE-303-054 COST-303-010 COST-303-011,medium
