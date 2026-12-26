@@ -29,3 +29,6 @@
 
 ## Tool change
 - None to the shared tool. Four money marks ("р.", "r. k.", "cop", "rb") were added in a wrapper outside the repo.
+
+## After the check
+- 94 records kept, none removed. The 1 August 1933 start clause does not name operating districts, so those four wage rows do not claim that start date. `tools/build.py` must not be rerun for this batch from the old data file.
