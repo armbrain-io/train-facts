@@ -10,6 +10,7 @@
 - Israel 1975/76 has no route length, because the table gives it for 31 March 1975, which is the end of the year before.
 - Iran 1986, 1988 and 1989: a footnote says the ton-kilometer figures are plain, not net, ton-kilometers.
 - Iraq 1965 covers the year to March 1965. Batch 065 has 1964/65 from another source with money and tons. It counts 1,603 km of main routes; this report prints 1,901 km of route. Both are kept.
+- Iraq 1968 covers the year to March 1968. Batch 065 has 1967/68 from another source: 1,123 million ton-kilometers and 2,166 km of main routes, against 1,131 million and 2,471 km here. Both are kept.
 - Iraq 1968: route length jumps from 1,912 to 2,471 km with no reason given on the page.
 - Israeli wages for 1979 to 1984 are all printed in shekels (IS). Prices are in shekels to 1984 and new shekels (NIS) from 1985.
 - Iraqi railway workshop pay is a yearly average for employees; the heading is on the page before the row.
@@ -26,3 +27,6 @@
 ## Gaps
 - No new rows for Jordan or for Palestine before 1948. No fares and no cargo by kind.
 - Totals checked: main plus branch lines (Israel) and standard plus broad gauge (Iran) add up to the route lengths used. The traffic and price tables have nothing to add up.
+
+## After the check
+- 88 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
