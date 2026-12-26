@@ -14,3 +14,7 @@
 - Railway coolies: they worked for the sugar industry; no railway company is named, so the railroad field is empty. The average daily pay of all male seasonal workers was worked out again from the rows and agrees with the printed 45 cents for 1924 and 1926. For 1925 the rows give 45, and the printed figure looks like 48.
 - Skipped: the 1941 statistical pocketbook on the same site, because an earlier batch got a client error for it. No other site was refused.
 - Gaps: nothing before 1887 or after 1926, and no fares, freight rates or cargo by kind. The colonial reports on archive.org were not opened for lack of time.
+- Check: Djokja-Magelang 1905 costs are printed as 332 thousand, but receipts minus the printed net leave 232 and the cost column adds up to 3,808 against a printed 3710. The field was emptied.
+
+## After the check
+- 78 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
