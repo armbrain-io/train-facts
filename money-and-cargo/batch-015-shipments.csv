@@ -1,3 +1,1 @@
 id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
-SHIP-015-001,Confederate States,Richmond & Petersburg Railroad,1864,,coal,"26,002",tons,,Richmond,,,"26,002 tons of coal carried to Richmond in the financial year reported at 1 April 1864."
-SHIP-015-002,Confederate States,Richmond & Petersburg Railroad,1864,,coal,"10,383",tons,,Petersburg,,,"10,383 tons of coal carried to Petersburg in the financial year reported at 1 April 1864."
