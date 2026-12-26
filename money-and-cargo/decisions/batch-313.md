@@ -14,7 +14,7 @@
 - Combined rail and stage fares were left out. So were Granite (joint track, railway unclear), Centreville (no railway named), Pitkin (rail not finished) and Silver Plume (rail end not named).
 - Stage fares, a miner's pay and nothing else went in costs as everyday prices.
 - Portland and Rumford Falls: the average fare on commutation tickets is printed ".0081c", which looks like a slip, so it was left out. Only the local ticket line prints "per mile".
-- Accounts, 1900: passenger and freight revenue plus other earnings add up to the gross earnings for both roads, and earnings less expenses match the printed net income.
+- Accounts, 1900: passenger and freight revenue plus other earnings add up to the gross earnings for both roads, and earnings less expenses match the printed net income. The printed parts of the Portland and Rumford Falls passenger revenue add up to 80,627.73, 30 cents under the printed total of 80,628.03; the printed total is kept.
 
 ## Sites skipped or not reached
 - No site refused. The page fetcher hit its own limit once on archive.org, and its word search of the North Carolina report (annualreportboa23commgoog) came back cut off, so that report was not read.
@@ -22,3 +22,6 @@
 ## Gaps
 - 60 records, under the aim of 80: reading stopped at the usage limit.
 - No interurban, logging or mining line, and nothing from the 1890s or 1910s.
+
+## After the check
+- 60 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
