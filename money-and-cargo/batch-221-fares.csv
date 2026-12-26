@@ -1,0 +1,3 @@
+id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
+FARE-221-001,East Germany,East German railway (Personenzug),1965,"2nd class, stopping train (2. Klasse, Personenzug)",,,50,4.00,East German Mark,other: one trip,"A 50 km trip by stopping train in 2nd class cost 4.00 Mark, average for 1965. The table shows the same price in 1955, 1960, 1965, 1970, 1974 and 1975."
+FARE-221-002,East Germany,East German railway (Personenzug),1965,"2nd class weekly ticket for workers (Arbeiterwochenkarte, 2. Klasse)",,,15,2.50,East German Mark,week,"A worker's weekly ticket for 15 km cost 2.50 Mark, average for 1965. The table shows the same price in 1955, 1960, 1965, 1970, 1974 and 1975."
