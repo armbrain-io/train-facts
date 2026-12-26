@@ -18,7 +18,7 @@ All pages were read as page images on December 26, 2026.
 
 ## Checks
 
-- Income and cost lines on printed page 8 add up exactly for 1957-58; income also for 1956-57. The 23 wagonload goods add up exactly in all three years.
+- Income and cost lines on printed page 8 add up exactly for 1957-58 and 1956-57. The 23 wagonload goods add up exactly in all three years.
 - Traffic per kilometer of line and average haul were checked against the printed columns for every year.
 - 1937-38: the table prints a loss of 4.9 million kr., but income less cost is 9.4 million and the printed 0.94 percent of capital also points to 9.4. The net result is left empty.
 - 1933-34 and 1936-37: income less cost is 0.1 million away from the printed loss. Kept as printed, noted in the summary.
@@ -31,3 +31,6 @@ All pages were read as page images on December 26, 2026.
 ## Gaps
 
 - No Danish rows, so Danish passenger fares are still missing. No new railway pay or shop prices, and nothing after 1958.
+
+## After the check
+- 93 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
