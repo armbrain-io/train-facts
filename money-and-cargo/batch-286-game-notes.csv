@@ -1,0 +1,3 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Austria,1960s,"From January 1, 1964 the pay table set the monthly salary by pay group and step: a track worker started at 1,713 Schilling and an engine driver at 2,331.",,,"Pay ladders: each job has a pay group and staff cost more as they climb steps. An engine driver goes from 2,331 to 3,636 Schilling a month, a shunter from 1,830 to 2,418.",WAGE-286-009 WAGE-286-016 WAGE-286-017 WAGE-286-057 WAGE-286-058,high
+Austria,1930s,,,,"A yearly staff cost per head: 4,246 Schilling for an average federal railway employee in 1930.",WAGE-286-081,medium

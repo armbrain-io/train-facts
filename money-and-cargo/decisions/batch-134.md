@@ -36,3 +36,6 @@
 
 ## After the check
 - 81 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
+
+## Later: non-commercial source
+- The Hungarian rows from real.mtak.hu/249727 and their game note were removed: the item is under a non-commercial, no-derivatives licence. Do not use it again.
