@@ -73,7 +73,7 @@ batch,country_or_region,from_year,to_year,scope,run_order
 072,Canada,1900,1969,thin decades,72
 073,United States,1900,1939,missing wages and fares,73
 074,Unusual cargo worldwide,1830,2026,,74
-075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",260
+075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",276
 076,United States,2000,2026,thin decades,75
 077,Britain,1990,2026,thin decades,76
 078,France,1950,2001,thin decades,77
@@ -259,3 +259,19 @@ batch,country_or_region,from_year,to_year,scope,run_order
 258,Older batches,1830,2026,second recheck of early France records,257
 259,Germany and France,2000,2025,recent decades,258
 260,Texas,1920,1980,railroad pay by job and fares,259
+261,Finland and Denmark,1855,1975,railway pay by job and passenger fares,260
+262,"Czechoslovakia, Yugoslavia, Bulgaria and the Baltic states",1918,1990,passenger fares and railway pay,261
+263,Russia and the Soviet Union,1850,1991,passenger fares and railway pay,262
+264,"Turkey, the Ottoman lands, Iran, Iraq and the Levant",1860,1980,passenger fares and railway pay,263
+265,"French Indochina, Siam, Malaya, Burma and Ceylon",1865,1975,passenger fares and railway pay,264
+266,"Africa: British, French and Portuguese territories",1870,1975,passenger fares and railway pay,265
+267,Spanish-speaking America and Haiti: thin countries,1855,1975,passenger fares and railway pay,266
+268,"Caribbean, Guiana, Newfoundland and Pacific islands",1845,1975,"passenger fares, railway pay and unusual cargo",267
+269,Worldwide,1850,1970,"unusual cargo rates: circus, silk, ice, milk, bees, coffins",268
+270,Older batches,1830,2026,second recheck of early Britain records,269
+271,Britain and Northern Ireland,1920,2026,railway pay and fares,270
+272,"China, Manchuria, Korea and Taiwan",1880,1975,railway pay by job,271
+273,United States,1830,1869,"railroad pay by job, small lines",272
+274,"South Asia: Bangladesh, Pakistan, Nepal and Afghanistan",1855,2026,"passenger fares, railway pay and accounts",273
+275,Central Asia and the Caucasus,1880,2026,"passenger fares, pay and freight",274
+276,Older batches,1830,2026,second recheck of early Germany records,275

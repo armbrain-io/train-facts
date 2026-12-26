@@ -252,6 +252,25 @@ EXTRA += [
     ("Texas", "1920", "1980", "railroad pay by job and fares"),
 ]
 
+EXTRA += [
+    ("Finland and Denmark", "1855", "1975", "railway pay by job and passenger fares"),
+    ("Czechoslovakia, Yugoslavia, Bulgaria and the Baltic states", "1918", "1990", "passenger fares and railway pay"),
+    ("Russia and the Soviet Union", "1850", "1991", "passenger fares and railway pay"),
+    ("Turkey, the Ottoman lands, Iran, Iraq and the Levant", "1860", "1980", "passenger fares and railway pay"),
+    ("French Indochina, Siam, Malaya, Burma and Ceylon", "1865", "1975", "passenger fares and railway pay"),
+    ("Africa: British, French and Portuguese territories", "1870", "1975", "passenger fares and railway pay"),
+    ("Spanish-speaking America and Haiti: thin countries", "1855", "1975", "passenger fares and railway pay"),
+    ("Caribbean, Guiana, Newfoundland and Pacific islands", "1845", "1975", "passenger fares, railway pay and unusual cargo"),
+    ("Worldwide", "1850", "1970", "unusual cargo rates: circus, silk, ice, milk, bees, coffins"),
+    ("Older batches", "1830", "2026", "second recheck of early Britain records"),
+    ("Britain and Northern Ireland", "1920", "2026", "railway pay and fares"),
+    ("China, Manchuria, Korea and Taiwan", "1880", "1975", "railway pay by job"),
+    ("United States", "1830", "1869", "railroad pay by job, small lines"),
+    ("South Asia: Bangladesh, Pakistan, Nepal and Afghanistan", "1855", "2026", "passenger fares, railway pay and accounts"),
+    ("Central Asia and the Caucasus", "1880", "2026", "passenger fares, pay and freight"),
+    ("Older batches", "1830", "2026", "second recheck of early Germany records"),
+]
+
 for r, a, b, sc in EXTRA:
     add(r, a, b, sc)
     order.append(len(P))
