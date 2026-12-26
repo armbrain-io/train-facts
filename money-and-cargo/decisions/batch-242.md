@@ -33,3 +33,6 @@
 
 ## Gaps
 - Cuba has only 1850 and 1851. Nothing for any country after 1935. No goods rates per ton, and no Trinidad fares.
+
+## After the check
+- 100 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
