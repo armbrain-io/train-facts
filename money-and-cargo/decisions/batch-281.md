@@ -11,7 +11,7 @@
 - The Atlantic table's passenger income for 1895 to 1897 is headed "thousands" but looks like full units, so it is left out. Freight income for 1962 (5,092) is far below 1961 (14,217) and is left out too.
 - Atlantic rows for 1946 and 1947 are left out: tonnage falls while freight income rises more than tenfold.
 - Pacific tonnage and passenger figures for the 1950s are left out: the 1956 to 1958 values repeat those of 1952 to 1954.
-- The pay table gives total pay and staff numbers, not pay by job. Rows are labeled as a whole pay bill, and the average per person is only in the summary. Docks, travel allowances, subsidies and the thirteenth month are left out by the source's note.
+- The pay table gives total pay and staff numbers, not pay by job. The checker moved these seven rows from wages (WAGE-281-001 to 007) to costs (COST-281-009 to 015, kind "other: operating cost"), and the average per person is only in the summary. Docks, travel allowances, subsidies and the thirteenth month are left out by the source's note.
 - Panama "rate per ton" is revenue divided by tons, checked by division for every row used. rate_kind is left empty because the page does not say published, paid or average. Row labels on printed page 45 are cut at the inner edge ("To" is lost), so quotes begin at the first readable word.
 - The guide's rates carry no date, so the year is empty. Its excess baggage rate for El Salvador (90 cents per 100 pounds) names no railway and is left out.
 
@@ -31,3 +31,10 @@
 ## Gaps
 - No passenger fares found, and no pay by job.
 - No rows for El Salvador, Honduras or Haiti.
+
+## Licence of the Costa Rica tables (independent check, Dec 26, 2026)
+- The tables' landing page and its footer print only "© 2025 Universidad de Costa Rica, Instituto de Investigaciones en Ciencias Económicas". No licence, no Creative Commons mark and no ban on reuse was found there or on the three tables. The page says the institutes decided to publish the database for researchers and students, for download as PDF and Excel.
+- The university's main site has a legal notice (www.ucr.ac.cr/aviso-legal.html) that bars commercial use of "the website". It names only www.ucr.ac.cr, and the institute's pages do not link to it. The rows were kept on that basis. If the notice is read as covering the institute's site too, every row citing iice.ucr.ac.cr should come out.
+
+## After the check
+- 91 records kept, none removed. The university tables are kept: the institute site prints only a copyright line, and the university legal notice names only its main site. `tools/build.py` must not be rerun for this batch from the old data file.
