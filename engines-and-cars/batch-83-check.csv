@@ -1,0 +1,241 @@
+id,field,old value,new value,reason
+RS-083-001,power fact,"design: 1,330 hp per engine, two engines | two twelve cylinder ""V"" type 1330 H.P. four stroke cycle diesels","1,330 hp per engine, two engines | two twelve cylinder ""V"" type 1330 H.P. four stroke cycle diesels","""design"" not in source"
+RS-083-001,power,"design: 1,330 hp per engine, two engines","1,330 hp per engine, two engines","""design"" not in source"
+RS-083-001,fuel_or_current fact,"diesel engines driving electric equipment | two twelve cylinder ""V"" type 1330 H.P. four stroke cycle diesels",diesel-electric | a two-unit diesel electric locomotive,quote did not show electric drive
+RS-083-001,fuel_or_current,diesel engines driving electric equipment,diesel-electric,match source
+RS-083-001,retired fact,No. 9001 in 1939; both stored the same year by another account | until 1939 when number 9001 was retired.,No. 9001 in 1939 | until 1939 when number 9001 was retired,value mixed two sources
+RS-083-001,retired fact,both units stored in 1939 | both units were retired and put in storage.,another account: both units retired and stored in 1939 | both units were retired and put in storage,unit named
+RS-083-001,retired fact,,No. 9000 later rebuilt and used in passenger service before retirement (year not given) | operated for 15 months in regular passenger service between Quebec City and Edmundston,completes the retirement account and supports the passenger tag
+RS-083-001,retired,No. 9001 in 1939; both stored the same year by another account; both units stored in 1939,No. 9001 in 1939; another account: both units retired and stored in 1939; No. 9000 later rebuilt and used in passenger service before retirement (year not given),duplicated wording; sources differ
+RS-083-001,number_built fact,,"units later split, the second section becoming No. 9001 | the second section being renumbered 9001",split had no quote
+RS-083-001,summary,"Canadian National Railways' two-unit No. 9000 of 1928 had bodies by Canadian Locomotive Company, Westinghouse electrical gear and two 1,330 hp Beardmore engines. It weighed 325 tons, reached 65 mph on its trial run, and was later split into two units, retired and dismantled.","Canadian National Railways' two-unit No. 9000 of 1928 had bodies by Canadian Locomotive Company, Westinghouse electrical gear and two 1,330 hp Beardmore engines, weighed 325 tons and reached 65 mph on a trial run. The units were later split; one source retires only No. 9001 in 1939 while another has both stored that year, and none survives.",mention disagreement
+RS-083-003,summary,"Canadian Pacific's No. 7000 of 1937 was a four-motor switcher built by National Steel Car with a Harland and Wolff engine. It worked at Outremont Yard until 1943, later served a paper mill, and was reported at the Canadian Railway Museum in 2000.","Canadian Pacific's No. 7000 of 1937 was a four-motor switcher built by National Steel Car with a Harland and Wolff engine, given as 600 hp or 550 hp in different parts of one page. It worked at Outremont Yard until 1943, later served a paper mill, and was reported at the Canadian Railway Museum in 2000.",mention disagreement
+RS-083-003,retired fact,,"later sold to a paper mill at Marathon, Ontario | was later sold to a paper mill at Marathon, Ontario.",journal support for the mill
+RS-083-004,first_built fact,1955 | from December 1955 to,1955 | Production ran from December 1955 to,fuller quote
+RS-083-004,last_built fact,1959 | October 1959,1959 | October 1959.,better source than Wikipedia
+RS-083-004,weight fact,52 short tons (first two); 74 short tons (last two) | 52 short tons,52 short tons (first two) | 52 short tons,split value
+RS-083-004,weight fact,,74 short tons (last two) | Last two: 74 short tons,second value had no quote
+RS-083-004,power fact,600 hp (first two); 800 hp (last two) | 600 hp (450 kW),600 hp (first two) | Detroit Diesel 110 diesel engines producing a combined 600 hp.,better source; split value
+RS-083-004,power fact,,800 hp (last two) | Detroit Diesel 71 engines churning out 800 hp.,second value had no quote
+RS-083-004,survivors_today fact,at least 1: No. 1001 in the Ingenium (Canada Science and Technology Museum) collection (checked 2026-12-26) | only four of these locomotives were built.,"No. 1001, Canada Science and Technology Museum (Ingenium) collection (checked 2026-12-26) | passed into the collection of the Canada Science and Technology Museum in November 1986",quote did not show survival
+RS-083-004,survivors_today fact,,"the third engine, at work with SemCAMS as of 2010 | It was then sold to SemCAMS, where it operates as of 2010",second survivor on the same page
+RS-083-004,survivors_today,at least 1: No. 1001 in the Ingenium (Canada Science and Technology Museum) collection (checked 2026-12-26),"No. 1001, Canada Science and Technology Museum (Ingenium) collection (checked 2026-12-26); the third engine, at work with SemCAMS as of 2010",match facts
+RS-083-006,maker fact,"General Motors Diesel, London, Ontario | the Canadian subsidiary of General Motors Electro-Motive Division",General Motors Diesel | GMD built 101 copies in two variants between 1958 and 1960.,quote does not show London
+RS-083-006,maker,"General Motors Diesel, London, Ontario",General Motors Diesel,quote does not show London
+RS-083-006,first_built fact,1958 | between August 1958 and April 1960.,1958 | GMD built 101 copies in two variants between 1958 and 1960.,better source than Wikipedia
+RS-083-006,last_built fact,1960 | between August 1958 and April 1960.,1960 | GMD built 101 copies in two variants between 1958 and 1960.,better source than Wikipedia
+RS-083-006,wheel_arrangement fact,A1A-A1A (83 engines); B-B (18 engines) | A1A-A1A (83),A1A-A1A (83 engines) | A1A-A1A (83),split value
+RS-083-006,wheel_arrangement fact,,B-B (18 engines) | B-B (18),second value had no quote
+RS-083-006,what_it_pulled fact,,branch line passenger service (18 engines with steam boilers) | on four-wheel trucks equipped with steam boilers for branch line passenger service.,supports the passenger tag
+RS-083-006,what_it_pulled,"branch line trains on lines with a limit of 160,000 lb on driving wheels","branch line trains on lines with a limit of 160,000 lb on driving wheels; branch line passenger service (18 engines with steam boilers)",added sourced use
+RS-083-006,survivors_today fact,"3 preserved, others still working (Wikipedia copy of 2026-12-21) | 3 preserved, most still in service","3 preserved and most still in service, as Wikipedia puts it (copy of 2026-12-21) | 3 preserved, most still in service",source wording
+RS-083-006,survivors_today,"3 preserved, others still working (Wikipedia copy of 2026-12-21)","3 preserved and most still in service, as Wikipedia puts it (copy of 2026-12-21)",source wording
+RS-083-006,tags,goods,,no opened source speaks of freight work
+RS-083-007,kind fact,diesel | EMD 567C 12-cylinder engine,diesel | using the 567C diesel engine,better source than Wikipedia
+RS-083-007,fuel_or_current fact,diesel | EMD 567C 12-cylinder engine,diesel | using the 567C diesel engine,better source than Wikipedia
+RS-083-007,wheel_arrangement fact,B-B | EMD Flexicoil B-B trucks.,B-B | making them B-B locomotives.,better source than Wikipedia
+RS-083-007,power fact,"1,200 hp | 1,200 horsepower (890 kW)","1,200 hp | two 1200 hp models",better source than Wikipedia
+RS-083-007,railroad fact,"Canadian National; Canadian Pacific | the last SW1200RS CPR 8171, was delivered in September 1960.","Canadian Pacific | the last SW1200RS CPR 8171, was delivered in September 1960.",quote names Canadian Pacific only
+RS-083-007,railroad fact,Canadian National ordered 192 | 192 similar locomotives,Canadian National (192 ordered) | 192 similar locomotives,clean value
+RS-083-007,railroad,Canadian National; Canadian Pacific; Canadian National ordered 192,Canadian National (192 ordered); Canadian Pacific,clean value
+RS-083-007,top_speed fact,"design: 65 mph with 62:15 gearing | With a 62:15 gear ratio, the SW1200RS were capable of 65 mph (110 km/h).","capable of 65 mph with 62:15 gearing | With a 62:15 gear ratio, the SW1200RS were capable of 65 mph (110 km/h).","""design"" not in source"
+RS-083-007,top_speed,design: 65 mph with 62:15 gearing,capable of 65 mph with 62:15 gearing,"""design"" not in source"
+RS-083-007,what_it_pulled fact,"road-switcher work, with larger fuel tanks than the plain switcher | larger fuel tanks for road switcher service.",freight and passenger service on secondary and branch lines (Canadian National) | used them at first in freight and passenger service on secondary and branch lines.,better source; tank size is not work done
+RS-083-007,what_it_pulled,"road-switcher work, with larger fuel tanks than the plain switcher",freight and passenger service on secondary and branch lines (Canadian National),better source
+RS-083-007,summary,"The SW1200RS was a 1,200 hp switcher with road trucks and larger fuel tanks, built by General Motors Diesel from 1955 to 1960 for Canadian National, Canadian Pacific and others. Canadian Rail gives it a 40,000 lb tractive effort and 65 mph capability.","The SW1200RS was a 1,200 hp diesel built by General Motors Diesel from 1955 to 1960 for Canadian National and Canadian Pacific. Canadian National first used it on secondary and branch lines, and Canadian Rail gives a 40,000 lb tractive effort and a 65 mph capability.","""and others"" unsupported; restate facts"
+RS-083-007,tags,shunting,,remaining sources describe road and branch work
+RS-083-008,country fact,"Canada | A total of 279 units were built, for two companies (CN Rail and GO Transit), between 1973 and 1975.","Canada | for two companies (CN Rail and GO Transit), between 1973 and 1975.","scan reads ""buill""; trimmed to literal text"
+RS-083-008,railroad fact,"Canadian National; GO Transit | A total of 279 units were built, for two companies (CN Rail and GO Transit), between 1973 and 1975.","Canadian National; GO Transit | for two companies (CN Rail and GO Transit), between 1973 and 1975.","scan reads ""buill""; trimmed to literal text"
+RS-083-008,first_built fact,"1973 | A total of 279 units were built, for two companies (CN Rail and GO Transit), between 1973 and 1975.","1973 | for two companies (CN Rail and GO Transit), between 1973 and 1975.","scan reads ""buill""; trimmed to literal text"
+RS-083-008,last_built fact,"1975 (Wikipedia says 1976) | A total of 279 units were built, for two companies (CN Rail and GO Transit), between 1973 and 1975.","1975 (Wikipedia says 1976) | for two companies (CN Rail and GO Transit), between 1973 and 1975.","scan reads ""buill""; trimmed to literal text"
+RS-083-008,number_built fact,"279 for Canadian National and GO Transit | A total of 279 units were built, for two companies (CN Rail and GO Transit), between 1973 and 1975.",279 for Canadian National and GO Transit | A total of 279 units were,"scan reads ""buill""; trimmed to literal text"
+RS-083-008,last_built fact,"1975 (Wikipedia says 1976) | for two companies (CN Rail and GO Transit), between 1973 and 1975.","1975 | for two companies (CN Rail and GO Transit), between 1973 and 1975.",one source per fact
+RS-083-008,last_built fact,1976 | between 1974 and 1976.,1976 | 279 GP40-2s were built by General Motors Diesel (GMD) between 1974 and 1976.,fuller quote
+RS-083-008,maker fact,General Motors Diesel | The largest single DD order was C-376 for 102 GP40-2s by CN in 1975.,General Motors Diesel | 279 GP40-2s were built by General Motors Diesel (GMD) between 1974 and 1976.,quote did not name the maker
+RS-083-008,last_built,1975 (Wikipedia says 1976); 1976,1975; 1976 by another source,clean value
+RS-083-008,first_built fact,,1974 by another source | 279 GP40-2s were built by General Motors Diesel (GMD) between 1974 and 1976.,sources disagree
+RS-083-008,first_built,1973,1973; 1974 by another source,sources disagree
+RS-083-008,what_it_pulled fact,"Canadian National freight trains, often four engines together | powered by four of CN's distinctive wide-nose GP-40-2's","Canadian National train 461, 'the stone train', shown with four of the type in a 1989 journal | On most days, at least 55 loaded stone cars are lifted in addition to the Midland cars","one train only, not ""often""; quote now shows the load"
+RS-083-008,what_it_pulled,"Canadian National freight trains, often four engines together","Canadian National train 461, 'the stone train', shown with four of the type in a 1989 journal",one train only
+RS-083-008,summary,"General Motors Diesel built 279 wide-nose GP40-2 locomotives of 3,000 hp for Canadian National and GO Transit in the mid-1970s. A 1989 journal shows four of them together on a Canadian National train.","General Motors Diesel built 279 wide-nose GP40-2 locomotives of 3,000 hp for Canadian National and GO Transit, from 1973 to 1975 by one source and 1974 to 1976 by another. A 1989 journal shows four of them on a Canadian National train that carried stone.",mention disagreement
+RS-083-009,railroad fact,Canadian National | SD40-2(W),Canadian National | built for the Canadian National Railway (CN),CNRHA is a volunteer interest group page with no sources; re-sourced
+RS-083-009,first_built fact,1975 | 1975,1975 | 123 were constructed between May 1975 and December 1980.,CNRHA is a volunteer interest group page with no sources; re-sourced
+RS-083-009,last_built fact,1980 | 1978-1980,1980 | 123 were constructed between May 1975 and December 1980.,CNRHA is a volunteer interest group page with no sources; re-sourced
+RS-083-009,top_speed fact,listed: 65 mph | 65 MPH,,volunteer interest group page with no sources; no other source for this version
+RS-083-009,top_speed,listed: 65 mph,,no allowed source
+RS-083-009,tags,goods,,no opened source speaks of freight work
+RS-083-009,summary,"The SD40-2W was the wide-nose version of the 3,000 hp SD40-2 that General Motors Diesel built for Canadian National. A total of 123 were built between 1975 and 1980.","The SD40-2W was the Canadian-market version of the 3,000 hp SD40-2 that General Motors Diesel built for Canadian National. A total of 123 were built between 1975 and 1980.",wide nose rested on the removed page
+RS-083-010,top_speed fact,listed: 65 mph | 65 MPH,,volunteer interest group page with no sources; no other source for this version
+RS-083-010,top_speed,listed: 65 mph,,no allowed source
+RS-083-011,top_speed fact,listed: 65 mph | 65 MPH,,volunteer interest group page with no sources; no other source for this version
+RS-083-011,top_speed,listed: 65 mph,,no allowed source
+RS-083-010,known_faults fact,"early engine problems led to a temporary cut in power | Early engine problems resulted in a temporary down-rating to 3,300 horsepower (2,500 kW).","early engine problems led to a temporary cut in power | Early engine problems resulted in a temporary down-rating to 3,300 horsepower (2,500 kW).",clean
+RS-083-010,known_faults fact,,"low reliability, with engine, power assembly and crankshaft failures | frequently suffering engine, power assembly, and crankshaft failures",fault named on the same page
+RS-083-010,known_faults,early engine problems led to a temporary cut in power,"early engine problems led to a temporary cut in power; low reliability, with engine, power assembly and crankshaft failures",added sourced fault
+RS-083-012,railroad fact,Canadian Pacific (CP Rail) | All units retired by CP.,Canadian Pacific (CP Rail) | A total of 25 units were built solely for the Canadian Pacific Railway.,clearer quote
+RS-083-012,first_built fact,"1988 | It also ordered the final 25 units in the SD40 line in 1988, the custom-designed SD40-2F cowl units.",1988 | They were delivered in 1988 and 1989,"quote gives the order year, not building"
+RS-083-012,last_built fact,,1989 | They were delivered in 1988 and 1989,year on the page
+RS-083-012,last_built,,1989,year on the page
+RS-083-012,tags,goods,,no opened source speaks of freight work
+RS-083-012,summary,"General Motors Diesel built 25 SD40-2F full-bodied locomotives, ordered by Canadian Pacific in 1988. Ten were sold to Central Maine & Quebec in 2015, and Canadian Pacific retired the rest in late 2016.","General Motors Diesel built 25 SD40-2F full-bodied locomotives for Canadian Pacific, delivered in 1988 and 1989. Ten were sold to Central Maine & Quebec in 2015, and Canadian Pacific retired the rest in late 2016.",order year fact replaced
+RS-083-013,name fact,"GMD/EMD F59PH | a turbocharged EMD 12-710G3A, a 12-cylinder, two-stroke diesel engine","GMD/EMD F59PH | The EMD F59PH is a four-axle 3,000 hp (2 MW)",quote did not show the name
+RS-083-013,maker fact,,"most at the General Motors Diesel plant, London, Ontario | Most were built at the General Motors Diesel facility in London, Ontario.",London had no quote
+RS-083-013,maker fact,"General Motors Electro-Motive Division; most at London, Ontario | built by General Motors Electro-Motive Division from 1988 to 1994.",General Motors Electro-Motive Division | built by General Motors Electro-Motive Division from 1988 to 1994.,split value
+RS-083-014,name fact,EMD/GMD SD70I | SD70I,EMD/GMD SD70I | SD70I,CNRHA is a volunteer interest group page with no sources; re-sourced
+RS-083-014,maker fact,General Motors Diesel (Electro-Motive's Canadian arm) | GMD,General Motors Diesel (Electro-Motive's Canadian arm) | GMD,CNRHA is a volunteer interest group page with no sources; re-sourced
+RS-083-014,first_built fact,1995 | 1995,1995 | 1995,CNRHA is a volunteer interest group page with no sources; re-sourced
+RS-083-014,kind fact,diesel | 16-710G3B,diesel | The EMD SD70 is a series of diesel-electric locomotives manufactured by Electro-Motive Diesel.,CNRHA is a volunteer interest group page with no sources; re-sourced
+RS-083-014,fuel_or_current fact,diesel | 16-710G3B,diesel-electric | The EMD SD70 is a series of diesel-electric locomotives manufactured by Electro-Motive Diesel.,CNRHA is a volunteer interest group page with no sources; re-sourced
+RS-083-014,fuel_or_current,diesel,diesel-electric,match source
+RS-083-014,power fact,"4,000 hp | 4000",,volunteer interest group page with no sources; other pages give the figure only for the SD70
+RS-083-014,power,"4,000 hp",,no allowed source for this version
+RS-083-014,top_speed fact,listed: 70 mph | 70 MPH,,volunteer interest group page with no sources; other pages give the figure only for the SD70
+RS-083-014,top_speed,listed: 70 mph,,no allowed source for this version
+RS-083-014,tags,goods,,no opened source speaks of freight work
+RS-083-014,summary,"The SD70I was a 4,000 hp freight locomotive of 1995 built for Canadian National, which took all 26. It is listed at 70 mph.",The SD70I was a diesel-electric locomotive of 1995 built by General Motors Diesel as a version of the SD70. All 26 went to Canadian National.,"power, speed and freight use no longer sourced"
+RS-083-009,other_names,GF-30 classes (Canadian National),,rested only on the removed CNRHA page
+RS-083-010,other_names,GF-636 classes (Canadian National),,rested only on the removed CNRHA page
+RS-083-011,other_names,GF-638 classes (Canadian National),,rested only on the removed CNRHA page
+RS-083-014,other_names,GF-640a (Canadian National),,rested only on the removed CNRHA page
+RS-083-014,summary,The SD70I was a diesel-electric locomotive of 1995 built by General Motors Diesel as a version of the SD70. All 26 went to Canadian National.,"The SD70I was a diesel-electric locomotive of 1995 built by General Motors Diesel. A total of 26 were made, all for Canadian National.",restate facts only
+RS-083-008,what_it_pulled fact,,photo caption: train 461 with four wide-nose GP40-2s | distinctive wide-nose GP-40-2 's,"supports the wide nose and the photo; scan garbles ""four of CN's"""
+RS-083-017,maker.exact_quote,In late 1954 MLW introduced the RS-10.,In late 1954 MLW introduced the RS-10,quote trimmed to literal page text
+RS-083-017,first_built.exact_quote,In late 1954 MLW introduced the RS-10.,In late 1954 MLW introduced the RS-10,quote trimmed to literal page text
+RS-083-018,railroad.source_link,https://en.wikipedia.org/wiki/MLW_RS-18,https://trains.com/?p=38627,better source than Wikipedia
+RS-083-018,railroad.source_type,Wikipedia,trade magazine,better source than Wikipedia
+RS-083-018,railroad.exact_quote,68 of the 72 were rebuilt in to RS18u's numbered 1800 to 1868,Canadian Pacific Ry. and Pacific Great Eastern/BC Rail rostered the second and third largest fleets of RS-18s.,better source than Wikipedia
+RS-083-018,maker.source_link,https://en.wikipedia.org/wiki/MLW_RS-18,https://trains.com/?p=38627,better source than Wikipedia
+RS-083-018,maker.source_type,Wikipedia,trade magazine,better source than Wikipedia
+RS-083-018,maker.exact_quote,diesel-electric locomotive built by Montreal Locomotive Works between December 1956 and August 1968.,"Built by Alco subsidiary MLW, the RS-18 was a Canadian version of the Alco RS-11.",better source than Wikipedia
+RS-083-018,other_names,RS-11M; DL-718; CN MR-18; CP RS-18u (rebuilt); CRS20 (rebuilt),RS-11M; CN MR-18; CP RS-18u (rebuilt); CRS20 (rebuilt),DL-718 was an inferred match
+RS-083-019,name.source_link,https://en.wikipedia.org/wiki/MLW_RS-23,https://collection.ingenium.ca/en/id/STR13779,better source than Wikipedia
+RS-083-019,name.source_type,Wikipedia,museum,better source than Wikipedia
+RS-083-019,name.exact_quote,"The MLW RS-23 was a 1,000 hp (746 kW)","Canadian Pacific, Diesel Locomotive, 8037, B-B, Rs-23",better source than Wikipedia
+RS-083-019,kind.source_link,https://en.wikipedia.org/wiki/MLW_RS-23,https://collection.ingenium.ca/en/id/STR13779,better source than Wikipedia
+RS-083-019,kind.source_type,Wikipedia,museum,better source than Wikipedia
+RS-083-019,kind.exact_quote,diesel-electric locomotive built by Montreal Locomotive Works between August 1959 and September 1960.,"Canadian Pacific, Diesel Locomotive, 8037, B-B, Rs-23",better source than Wikipedia
+RS-083-019,wheel_arrangement.source_link,https://en.wikipedia.org/wiki/MLW_RS-23,https://collection.ingenium.ca/en/id/STR13779,better source than Wikipedia
+RS-083-019,wheel_arrangement.source_type,Wikipedia,museum,better source than Wikipedia
+RS-083-019,wheel_arrangement.exact_quote,B-B,"Canadian Pacific, Diesel Locomotive, 8037, B-B, Rs-23",better source than Wikipedia
+RS-083-019,power.source_link,https://en.wikipedia.org/wiki/MLW_RS-23,https://collection.ingenium.ca/en/id/STR13779,better source than Wikipedia
+RS-083-019,power.source_type,Wikipedia,museum,better source than Wikipedia
+RS-083-019,power.exact_quote,"The MLW RS-23 was a 1,000 hp (746 kW)",Horse Power - 1000,better source than Wikipedia
+RS-083-019,maker.source_link,https://en.wikipedia.org/wiki/MLW_RS-23,https://collection.ingenium.ca/en/id/STR13779,better source than Wikipedia
+RS-083-019,maker.source_type,Wikipedia,museum,better source than Wikipedia
+RS-083-019,maker.exact_quote,diesel-electric locomotive built by Montreal Locomotive Works between August 1959 and September 1960.,Builder - MLW,better source than Wikipedia
+RS-083-019,railroad.exact_quote,"Canadian Pacific Railway, which classed them DRS-10c in that company's locomotive classification system.",The largest fleet of these locomotives was operated by Canadian Pacific Railway,quote now supports the value
+RS-083-020,number_built.exact_quote,A total of thirty-four A units and twelve B units were built.,A total of thirty-four A units and twelve B units were built,quote trimmed to literal page text
+RS-083-020,kind.exact_quote,one of several diesel locomotives used to pull the museum's trains,one of several diesel locomotives used to pull,quote trimmed to literal page text
+RS-083-020,survivors_today.exact_quote,one of several diesel locomotives used to pull the museum's trains,one of several diesel locomotives used to pull,quote trimmed to literal page text
+RS-083-020,known_faults,,cab faults mostly corrected in time,supports the second half of the row value
+RS-083-020,known_faults.value,"poor cab conditions, mostly corrected in time",poor cab conditions,value matched to quote
+RS-083-021,row.summary,"This 2,400 hp diesel was built in 1957, and its museum says it was the only RSD-17 ever built. It was known for breaking down, was retired in 1995 because of truck problems, and went to the Elgin County Railway Museum in 1997.","This 2,400 hp diesel was built in 1957, and its museum says it was the only RSD-17 ever built. It was known for breaking down, was retired in 1995 because of truck problems, and is now at the Elgin County Railway Museum.",summary held points no fact supports
+RS-083-022,number_built.source_link,https://en.wikipedia.org/wiki/FM_H-12-46,https://exporail.org/canrail/canadian_rail_1990_plus/canadian-rail-464-1998.pdf,better source than Wikipedia
+RS-083-022,number_built.source_type,Wikipedia,history society magazine,better source than Wikipedia
+RS-083-022,number_built.exact_quote,30,H-12-46 30,better source than Wikipedia
+RS-083-023,country.exact_quote,the road colours of the White Pass in 1982,starting in Alaska at the port of Skagway the line crosses into Canada,quote now supports the value
+RS-083-023,railroad.exact_quote,In 1969 Alco started construction of seven DL-535 road switchers for the White Pass,The backbone of the fleet today are the 90 class General Electric 'Shovelnoses',old quote was about the DL-535
+RS-083-023,row.summary,"General Electric built these 11 diesels of 930 to 980 hp in batches between 1954 and 1966 for the 3 ft gauge White Pass line. They use six-cylinder Alco 251 engines, and similar batches were built for Andean routes in Argentina.",General Electric built these 11 diesels of 930 to 980 hp in batches between 1954 and 1966 for the 3 ft gauge White Pass & Yukon line. They use six-cylinder Alco 251 engines.,summary held points no fact supports
+RS-083-024,kind.source_link,https://exporail.org/canrail/canadian_rail_1962_1989/canadian-rail-232-1971.pdf,https://exporail.org/canrail/canadian_rail_1990_plus/canadian-rail-511-2006.pdf,old quote differs from the scan
+RS-083-024,kind.exact_quote,"The 3,000 and 3,600 hp. units for both Canadian railways are powered by MLW-built 16V251E and 16V251F diesel engines.",a big diesel-electric locomotive built in November 1969 in Montreal,old quote differs from the scan
+RS-083-024,country.exact_quote,"The 3,000 and 3,600 hp. units for both Canadian railways are powered by MLW-built 16V251E and 16V251F diesel engines.","The 3,000 and 3,600 hp. units for both Canadian railways are powered by",old quote differs from the scan
+RS-083-024,name.exact_quote,"The six-axle variety of these new units includes the M-630, the M-636 and now the M-640",The six-axle variety of these new units includes the M-630,end of old quote not confirmed literal
+RS-083-024,retired.value,December 1993 (last CP Rail units),December 1993 (last three CP Rail units; No. 4573 was back in service in March 1994),same article records a return to service
+RS-083-024,row.retired,December 1993 (last CP Rail units),December 1993 (last three CP Rail units; No. 4573 was back in service in March 1994),same article records a return to service
+RS-083-024,retired,,No. 4573 back in service in March 1994,same article
+RS-083-024,top_speed.conv,"{""kind"": ""mph"", ""v"": 84}",,range: one converted figure would mislead
+RS-083-024,row.summary,"The M-630 was a six-axle 3,000 hp diesel from Montreal Locomotive Works, and 29 had been delivered to CP Rail by December 1970. CP Rail's units weighed 392,000 pounds, had failing turbochargers in later years, and the last three were retired in December 1993.","The M-630 was a six-axle 3,000 hp diesel from Montreal Locomotive Works, and 29 had been delivered to CP Rail by December 1970. CP Rail's units weighed 392,000 pounds, had failing turbochargers in later years, and the last three were retired in December 1993, though one was back in service in March 1994.",same article records a return to service
+RS-083-025,railroad.exact_quote,(#4700-4743 for the M636s and #4744 for the M640),29 M630s and 44 M636s had been delivered,quote now supports the value
+RS-083-025,railroad.exact_quote,Canadian National Railway,2300–2339,quote now supports the value
+RS-083-025,railroad.exact_quote,"it saw many sales to Canadian, Mexican and Australian customers.",Quebec Cartier Mining,quote now supports the value
+RS-083-025,first_built.exact_quote,"On December 10, 1969, Mr. Henry Valle, President of MLW-Worthington, turned over the ""keys"" of the first 3,600 hp. unit","turned over the ""keys"" of the first 3,600 hp. unit",old quote differs from the scan
+RS-083-025,first_built.value,1969,1969 (first unit handed over December 10),old quote differs from the scan
+RS-083-025,first_built,,"December 10, 1969 (hand-over date of first unit)",date part of the split quote
+RS-083-025,first_built,,September 1969,disagreeing/earlier date kept as a fact
+RS-083-025,top_speed.conv,"{""kind"": ""mph"", ""v"": 84}",,range: one converted figure would mislead
+RS-083-025,row.summary,"The M-636 was a six-axle 3,600 hp diesel developed from the Alco C636; the first was handed over on December 10, 1969. Wikipedia counts 185 built up to 1980 including licence-built Australian ones, with 44 for Canadian Pacific and 40 for Canadian National.","The M-636 was a six-axle 3,600 hp diesel developed from the Alco C636; Wikipedia starts production in September 1969, while a 1971 magazine says the first was handed over on December 10, 1969. Wikipedia counts 185 built up to 1980 including licence-built Australian ones, with 44 for Canadian Pacific and 40 for Canadian National.",state the date difference
+RS-083-025,name,,developed from the Alco C636,supports the summary
+RS-083-026,country.exact_quote,"The single 4,000 hp. unit for CP RAIL has an 18V251 engine","The single 4,000 hp. unit for CP RAIL has an",old quote differs from the scan
+RS-083-026,railroad.exact_quote,"The single 4,000 hp. unit for CP RAIL has an 18V251 engine","The single 4,000 hp. unit for CP RAIL has an",old quote differs from the scan
+RS-083-026,number_built.exact_quote,"The single 4,000 hp. unit for CP RAIL has an 18V251 engine","The single 4,000 hp. unit for CP RAIL has an",old quote differs from the scan
+RS-083-026,first_built.exact_quote,"Completed for delivery February 22,1971 in Montreal,","Completed for delivery February 22,1971 in Montreal",quote trimmed to literal page text
+RS-083-026,retired.exact_quote,and the M640 #4744,M640 #4744,quote trimmed to literal page text
+RS-083-026,survivors_today.value,at the Canadian Railway Museum since 1998 (Wikipedia copy of 21 Dec 2026),acquired by the Canadian Railway Museum in 1998 (Wikipedia copy of 21 Dec 2026),state the acquisition only
+RS-083-026,row.survivors_today,at the Canadian Railway Museum since 1998 (Wikipedia copy of 21 Dec 2026),acquired by the Canadian Railway Museum in 1998 (Wikipedia copy of 21 Dec 2026),state the acquisition only
+RS-083-026,top_speed.conv,"{""kind"": ""mph"", ""v"": 84}",,range: one converted figure would mislead
+RS-083-026,row.summary,"Only one M-640 was built, a 4,000 hp diesel with an 18-cylinder engine completed for CP Rail in February 1971. In 1984 it was changed to an A1A-A1A test locomotive with alternating-current motors, and it is now at the Canadian Railway Museum.","Only one M-640 was built, a 4,000 hp diesel with an 18-cylinder engine completed for CP Rail in February 1971. It was changed to an A1A-A1A wheel arrangement in 1984 and went to the Canadian Railway Museum in 1998; sources disagree on its top speed, 65 to 84 mph by gearing or 75 mph.",summary held points no fact supports
+RS-083-027,number_built.value,112 cab units and 8 cabless units (all buyers),"112 cab units and 8 cabless units (all buyers, counting 17 M-420TR)",owner table adds up to 120 only with the M-420TR
+RS-083-027,row.number_built,112 cab units and 8 cabless units (all buyers),"112 cab units and 8 cabless units (all buyers, counting 17 M-420TR)",owner table adds up to 120 only with the M-420TR
+RS-083-027,number_built,,80 for Canadian National (Nos. 2500-2579),CN count from the CN historical association
+RS-083-027,railroad,,"Canadian National (80, Nos. 2500-2579)",CN count from the CN historical association
+RS-083-027,row.railroad,Canadian National,"Canadian National (80, Nos. 2500-2579)",CN count from the CN historical association
+RS-083-027,row.summary,"MLW's M-420 was a 2,000 hp diesel with a new crew-comfort cab, first delivered to Canadian National in 1973. Wikipedia gives a weight of 272,000 pounds and fuel for 2,500 US gallons.","MLW's M-420 was a 2,000 hp diesel with a new crew-comfort cab, first delivered to Canadian National in 1973; that railway had 80. Wikipedia counts 112 cab units and 8 cabless units for all buyers, a total that includes 17 of the M-420TR version.",explain the total
+RS-083-028,other_names,M420TR; RS-26; M-420TR road transfer unit,M420TR; M-420TR road transfer unit,RS-26 not found on any opened page
+RS-083-028,railroad,,Roberval & Saguenay (2),buyer table; the 1972 journal names only Canadian National
+RS-083-028,railroad,,Ferrocarril del Pacífico (15),buyer table
+RS-083-028,number_built,,17 in two variations (2 and 15),sum of the buyer table
+RS-083-028,row.railroad,Canadian National,Canadian National (named in a 1972 journal); Roberval & Saguenay (2) and Ferrocarril del Pacífico (15) per Wikipedia,sources disagree on buyer
+RS-083-028,row.number_built,,17 in two variations (2 and 15),sum of the buyer table
+RS-083-028,row.summary,"The M-420TR was a 2,000 hp road transfer diesel designed for Canadian National and described in a 1972 trade journal. It was 50 ft long, had a lowered hood beside the cab and a 2,400 US gallon fuel tank.","The M-420TR was a 2,000 hp road transfer diesel, 50 ft long with a 2,400 US gallon fuel tank, described in a 1972 trade journal. The journal calls it a Canadian National engine, but Wikipedia lists 17 built, two for the Roberval & Saguenay and 15 for the Ferrocarril del Pacífico.",sources disagree on buyer; lowered hood had no fact
+RS-083-029,railroad,,"Canadian National (10, Nos. 2580-2589)","second, non-Wikipedia source"
+RS-083-029,row.summary,"The HR-412 was a four-axle 2,000 hp freight diesel meant to succeed the M-420, with HR standing for High Reliability. Eleven were built in 1981 and 1982, ten for Canadian National and one demonstrator later sold to it.","The HR-412 was a four-axle 2,000 hp freight diesel built by Bombardier in 1981 and 1982. Eleven were built, ten for Canadian National and one as a demonstrator, and they were retired between 1995 and 1998.",summary held points no fact supports
+RS-083-030,railroad.source_link,https://en.wikipedia.org/wiki/Bombardier_HR-616,https://cnrha.ca/cn-diesel-locomotive-roster-road-nos-2000-3987/,better source than Wikipedia
+RS-083-030,railroad.source_type,Wikipedia,history society,better source than Wikipedia
+RS-083-030,railroad.exact_quote,"Twenty were built for Canadian National Railway in 1982, numbered 2100–2119",2100 – 2119,better source than Wikipedia
+RS-083-030,number_built.source_link,https://en.wikipedia.org/wiki/Bombardier_HR-616,https://cnrha.ca/cn-diesel-locomotive-roster-road-nos-2000-3987/,better source than Wikipedia
+RS-083-030,number_built.source_type,Wikipedia,history society,better source than Wikipedia
+RS-083-030,number_built.exact_quote,"Twenty were built for Canadian National Railway in 1982, numbered 2100–2119",2100 – 2119,better source than Wikipedia
+RS-083-030,number_built.value,20,20 (Nos. 2100-2119),better source than Wikipedia
+RS-083-030,name.source_link,https://en.wikipedia.org/wiki/Bombardier_HR-616,https://cnrha.ca/cn-diesel-locomotive-roster-road-nos-2000-3987/,better source than Wikipedia
+RS-083-030,name.source_type,Wikipedia,history society,better source than Wikipedia
+RS-083-030,name.exact_quote,One notable feature was the HR616 debuted the CN designed,HR-616,better source than Wikipedia
+RS-083-030,known_faults.value,poor reliability; engine failures on some units,poor reliability,value matched to quote
+RS-083-030,retired,,"October 26, 1995 (No. 2105)",exact dates from the CN historical association
+RS-083-030,retired,,"April 30, 1998 (Nos. 2100, 2113, 2115)",exact dates from the CN historical association
+RS-083-030,row.retired,mid to late 1990s,October 1995 to April 1998,exact dates from the CN historical association
+RS-083-030,retired.year,1998,,year not in quote
+RS-083-030,row.summary,"Canadian National had 20 of these six-axle 3,000 hp diesels, all built in 1982 with a fully cowled body and the Draper taper. They were retired in the mid to late 1990s because of poor reliability, and all were scrapped.","Canadian National had 20 of these six-axle 3,000 hp diesels, all built by Bombardier in 1982. They were retired between October 1995 and April 1998 because of poor reliability, and all were scrapped.",summary held points no fact supports; exact dates
+RS-083-031,first_built.exact_quote,"MLW first offered the futuristic, low-slung LRC",train and locomotive in 1973.,quote now supports the value
+RS-083-031,first_built.exact_quote,"The total was reduced by one locomotive, and 10 LRCs were built in 1981 and 11","10 LRCs were built in 1981 and 11 in 1982, these being numbered VIA Rail 6900-6920.",quote trimmed to literal page text
+RS-083-031,railroad.exact_quote,"in 1982, these being numbered VIA Rail 6900-6920.",these being numbered VIA Rail 6900-6920.,quote trimmed to literal page text
+RS-083-031,what_it_pulled.value,VIA Rail passenger trains with LRC coaches,VIA Rail LRC passenger trains,value matched to quote
+RS-083-031,what_it_pulled.exact_quote,"the last LRC-powered train operated on Dec. 12, 2001.","the last LRC-powered train operated on Dec. 12, 2001",value matched to quote
+RS-083-031,row.what_it_pulled,VIA Rail passenger trains with LRC coaches,VIA Rail LRC passenger trains,matched to quote
+RS-083-031,known_faults.value,fires and a main generator explosion,No. 6906 destroyed by a fire in 1983,value matched to quote
+RS-083-031,known_faults.exact_quote,"Troubles were reported as soon as 1983 with locomotive 6906 being destroyed at Glencoe, Ontario, by a fire.","destroyed at Glencoe, Ontario, by a fire.",value matched to quote
+RS-083-031,row.known_faults,fires and a main generator explosion; main generator explosion on 6909,No. 6906 destroyed by a fire in 1983; main generator explosion on No. 6909,matched to quotes
+RS-083-031,top_speed.exact_quote,All the VIA LRCs were later restricted to 95 mph (153 kmlh) resulting from a series of,All the VIA LRCs were later restricted to 95 mph (153 kmlh),quote trimmed to literal page text
+RS-083-031,length.exact_quote,"Weighing 236,000 Ibs (about 107 metric tonnes), the JV-I had a length of 67' 11"" (20.7 m) and","the JV-I had a length of 67' 11"" (20.7 m)",quote trimmed to literal page text
+RS-083-031,weight.exact_quote,"Weighing 236,000 Ibs (about 107 metric tonnes), the JV-I had a length of 67' 11"" (20.7 m) and","Weighing 236,000 Ibs (about 107 metric tonnes)",quote trimmed to literal page text
+RS-083-031,top_speed,,service: 80 mph restriction in 1983,disagreeing restriction in an opened source
+RS-083-031,row.top_speed,design: 125 mph; service: 95 mph after restriction; test runs: 130 mph,"design: 125 mph; service: 80 mph restriction in 1983, 95 mph restriction per a 1998 magazine; test runs: 130 mph",second restriction figure
+RS-083-031,survivors_today,,No. 6917 also preserved (Wikipedia copy of 21 Dec 2026),second survivor on the same page
+RS-083-031,row.survivors_today,No. 6921 at the Canadian Railway Museum near Montreal (Wikipedia copy of 21 Dec 2026),No. 6921 at the Canadian Railway Museum near Montreal; No. 6917 also preserved (Wikipedia copy of 21 Dec 2026),second survivor on the same page
+RS-083-031,last_built,,10 more ordered for delivery June 1983 to mid-1984,disagreeing date kept
+RS-083-031,tags,express,,no fact says express
+RS-083-031,row.summary,"The LRC was a low passenger diesel first offered by MLW in 1973 and later built by Bombardier for VIA Rail, whose 31 units were numbered 6900 to 6930. It was built to run at up to 125 mph but was cut to 95 mph after mechanical problems, and the last one ran in December 2001.","The LRC was a low passenger diesel first offered by MLW in 1973 and later built by Bombardier for VIA Rail, whose 31 units were numbered 6900 to 6930; sources differ on its length and on when the last deliveries were made (1983 or into 1984). It was designed for up to 125 mph but was later restricted to 95 mph after failures, and the last one ran in December 2001.",mention disagreements
+RS-083-032,last_built,,1982 (DL-535EW),later units are counted in the total
+RS-083-032,row.last_built,1971 (Nos. 108-110),1971 (Nos. 108-110); 1982 (DL-535EW),later units are counted in the total
+RS-083-032,maker,,Bombardier (four DL-535EW),later units had another maker name
+RS-083-032,row.maker,"Alco, completed by Montreal Locomotive Works","Alco, completed by Montreal Locomotive Works; Bombardier (four DL-535EW)",later units had another maker name
+RS-083-032,retired,,Nos. 102 and 105 written off after a roundhouse fire in October 1969,supports the summary
+RS-083-032,row.retired,,Nos. 102 and 105 written off after a roundhouse fire in October 1969,supports the summary
+RS-083-017,country,,,volunteer modelling group source removed
+RS-083-017,name,,,volunteer modelling group source removed
+RS-083-017,railroad,,,volunteer modelling group source removed
+RS-083-017,kind,,,volunteer modelling group source removed
+RS-083-017,weight,"228,000 lb (CN 3800-series lightweight units; loading not stated)",,rested only on a volunteer modelling group page that cites no sources
+RS-083-017,retired,by 1970 (Canadian National units),,rested only on a volunteer modelling group page that cites no sources
+RS-083-017,power,"1,600 hp",,rested only on a volunteer modelling group page that cites no sources
+RS-083-017,maker,Montreal Locomotive Works (MLW),,rested only on a volunteer modelling group page that cites no sources
+RS-083-017,wheel_arrangement,B-B,,rested only on a volunteer modelling group page that cites no sources
+RS-083-017,first_built,1954,,rested only on a volunteer modelling group page that cites no sources
+RS-083-027,railroad,,,volunteer modelling group source removed
+RS-083-027,number_built,,,volunteer modelling group source removed
+RS-083-029,railroad,,,volunteer modelling group source removed
+RS-083-030,number_built,20,,rested only on a volunteer modelling group page that cites no sources
+RS-083-030,name,,,volunteer modelling group source removed
+RS-083-030,railroad,,,volunteer modelling group source removed
+RS-083-030,known_faults,,,volunteer modelling group source removed
+RS-083-030,retired,,,volunteer modelling group source removed
+RS-083-017,(record),kept,dropped,every fact rested on a volunteer modelling group page that cites no sources

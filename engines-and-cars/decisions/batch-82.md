@@ -1,0 +1,175 @@
+
+## Checking (2026-12-25 20:54 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-82-check.csv. No record was removed.
+- 26 records have a usable picture (Commons only was searched).
+- Several Bangladeshi and Sri Lankan specifications rest largely on Wikipedia; ZDM3 build figures rest on one Wikipedia table row.
+- 6500 and M11 are kept as distinct national classes of Indian designs, parent named in the summary.
+- Conflicting totals and prices are both kept. Nothing was searched for Nepal.
+
+## Calls and gaps by record
+
+- RS-082-001: The museum prints "111.2 tons"; Wikipedia prints 111.2 t (metric). The museum wording is kept and not converted.
+- RS-082-001: Wikipedia gives the withdrawal year as 2000; the museum says around the late 1990s.
+- RS-082-001: Wikipedia used only for facts for which no better page could be opened.
+- RS-082-001: searched, none found: cab interior, drawing
+- RS-082-001 (pictures): Public-domain tag on a picture taken from the museum website; nothing shows the museum gave up its rights, so DO NOT USE.
+- RS-082-002: Dimensions come from the South Eastern Railway parameter table; its row labels supply the units (mm, t, km/h) where the cell has only a number.
+- RS-082-002: Wikipedia used only for facts for which no better page could be opened.
+- RS-082-002: Wikipedia contradicts itself on the total built; both figures are kept.
+- RS-082-002: Tank shown as 5000 litres is the later detachable tank in the table.
+- RS-082-002: searched, none found: cab interior, drawing
+- RS-082-003: Wikipedia used only for facts for which no better page could be opened.
+- RS-082-003: Not in the row, from the Wikipedia WDM-4 article, on why Alco was chosen for Indian production: "Since General Motors did not agree to the transfer of technology agreement, the ALCO prototype was selected for production."
+- RS-082-003: The RDSO data sheet WDM4.PDF (works/uploads) did not answer.
+- RS-082-003: searched, none found: cab interior, drawing
+- RS-082-004: Dimensions come from the South Eastern Railway parameter table; its row labels supply the units (mm, t, km/h) where the cell has only a number.
+- RS-082-004: Wikipedia used only for facts for which no better page could be opened.
+- RS-082-004: Same article also gives 143+ new and 1,246 rebuilt, which does not add up to 1,402 exactly.
+- RS-082-004: How many remained in traffic on the date checked was not sourced.
+- RS-082-004: Kept as its own record, separate from WDM2, because Indian Railways classes it separately.
+- RS-082-004: searched, none found: cab interior, drawing
+- RS-082-004 (pictures): "Right side" takes the short-hood end as the front.
+- RS-082-005: Dimensions come from the South Eastern Railway parameter table; its row labels supply the units (mm, t, km/h) where the cell has only a number.
+- RS-082-005: Wikipedia used only for facts for which no better page could be opened.
+- RS-082-005: Wikipedia contradicts itself on the total built and gives 6,000 litres for the fuel tank; the railway table prints 5000.
+- RS-082-005: searched, none found: cab interior, drawing
+- RS-082-005 (pictures): P01 has its photographer's name printed over the hood; P02 has a name in the corner.
+- RS-082-006: Dimensions come from the South Eastern Railway parameter table; its row labels supply the units (mm, t, km/h) where the cell has only a number.
+- RS-082-006: Wikipedia used only for facts for which no better page could be opened.
+- RS-082-006: Wikipedia contradicts itself on the total built; both figures are kept.
+- RS-082-006: Its list of one preserved engine names none, so survivors_today is empty.
+- RS-082-006: Checker: Wikipedia prints 127 t and 105 km/h; the railway table (123 t, 100 km/h) is used.
+- RS-082-006: searched, none found: cab interior, drawing
+- RS-082-007: Dimensions come from the South Eastern Railway parameter table; its row labels supply the units (mm, t, km/h) where the cell has only a number.
+- RS-082-007: Wikipedia used only for facts for which no better page could be opened.
+- RS-082-007: A Lok Sabha answer counts 20 imported in March 1999 (12 complete, 8 in kits) plus one more in 1999-2000; Wikipedia counts 13 complete and 8 in kits. The totals agree at 21.
+- RS-082-007: Power, weight and length are for the 4,000 hp single-cab engine; the 2013 twin-cab WDG4D has 4,500 hp and is 21.7 m long.
+- RS-082-007: The LS2 paper does not print the class name; it was matched by power, date and number.
+- RS-082-007: Checker: Wikipedia prints 105 km/h, 540 kN and a 6,100 litre tank; the railway table is used.
+- RS-082-007: searched, none found: cab interior, drawing
+- RS-082-007 (pictures): Neither picture shows a readable running number; the class rests on the captions.
+- RS-082-007 (pictures): P02 shows only the middle part of the locomotive; which side it is was not confirmed.
+- RS-082-008: Dimensions come from the South Eastern Railway parameter table; its row labels supply the units (mm, t, km/h) where the cell has only a number.
+- RS-082-008: Wikipedia used only for facts for which no better page could be opened.
+- RS-082-008: The railway table prints CO-CO for WDP4 but also four traction motors; the Bo1-1Bo form from Wikipedia fits four motors and is used.
+- RS-082-008: Checker: The railway table prints 55 T for WDP4, the same as the six-motor WDG4; removed as not credible for four powered axles. Wikipedia's 27,550 kgf is used. Wikipedia prints 115.8 t for the weight; the table's 117 t is kept.
+- RS-082-008: searched, none found: cab interior, drawing
+- RS-082-008 (pictures): P01: the page gives only an upload date in 2007, so year_taken is empty.
+- RS-082-008 (pictures): P02 is the later WDP-4B version.
+- RS-082-009: Wikipedia used only for facts for which no better page could be opened.
+- RS-082-009: "Only" in the summary reports the small printed total, not a ranking.
+- RS-082-009: Press claims of "world's first" and "most powerful" were left out.
+- RS-082-009: searched, none found: cab interior, drawing
+- RS-082-009 (pictures): Both pictures have the photographer's name printed in the sky.
+- RS-082-010: Wikipedia used only for facts for which no better page could be opened.
+- RS-082-010: Class name matched to the "4500-horsepower, dual-cab" engines in the Wabtec release by the Wabtec project page specifications.
+- RS-082-010: Wikipedia gives a 6,300 litre tank; the maker prints 6000 litres.
+- RS-082-010: A Wabtec release of 2023 calls it a $2.5 billion agreement; GE printed $2.6 billion in 2015.
+- RS-082-010: searched, none found: cab interior, drawing
+- RS-082-010 (pictures): P02 has the photographer's name printed on it.
+- RS-082-011: First built year not found on an opened page, so left empty.
+- RS-082-011: searched, none found: front, cab interior, drawing
+- RS-082-012: Wikipedia used only for facts for which no better page could be opened.
+- RS-082-012: Wikipedia ends production in 1990, but the official inventory lists WDS4D engines built in 1992 and 1993, so 1993 is used as the latest year seen.
+- RS-082-012: The Chittaranjan milestone does not print the class name; it was matched by maker, date and hydraulic drive.
+- RS-082-012: Survivors counted from inventory items 25, 88, 96, 110, 112-117, 125 and 138 (12 entries).
+- RS-082-012: searched, none found: cab interior, drawing
+- RS-082-012 (pictures): The P02 caption says 19669, but the engine is painted 19651, as the file name says.
+- RS-082-012 (pictures): Which end is the front is not sourced; "left side" takes the radiator end as the front.
+- RS-082-013: Dimensions come from the South Eastern Railway parameter table; its row labels supply the units (mm, t, km/h) where the cell has only a number.
+- RS-082-013: Wikipedia used only for facts for which no better page could be opened.
+- RS-082-013: Wikipedia uses 1975 both for the design and for the start of building; the first delivery date was not found.
+- RS-082-013: Checker: Wikipedia prints 113,000 kg, 71 km/h, 16.088 m and a 3,000 litre tank; the railway table is used.
+- RS-082-013: searched, none found: cab interior, drawing
+- RS-082-013 (pictures): Both pictures show the later WDS-6AD version.
+- RS-082-014: Wikipedia used only for facts for which no better page could be opened.
+- RS-082-014: The museum calls No. 6002 diesel-electric; Wikipedia says Voith hydraulic with cardan shafts. The drive is left out of the row because of this conflict.
+- RS-082-014: Museum and Wikipedia differ on weight and top speed; both are kept.
+- RS-082-014: searched, none found: cab interior, drawing
+- RS-082-015: Wikipedia used only for facts for which no better page could be opened.
+- RS-082-015: Wikipedia also gives 100 km/h in its text and an 85 km/h restriction; the data-box figure of 96 km/h is used.
+- RS-082-015: Similar Alco export engines went to other countries; this record covers the Indian class only.
+- RS-082-015: "Mixed-traffic" tag follows the M in the class code, as explained for WDM1 by the National Rail Museum.
+- RS-082-015: searched, none found: cab interior, drawing
+- RS-082-015 (pictures): "Right side" takes the short-hood end as the front.
+- RS-082-015 (pictures): The two pictures show the same engine in different museum paint.
+- RS-082-016: Wikipedia used only for facts for which no better page could be opened.
+- RS-082-016: YB in the inventory is read as year built; the years fit the 1970-82 range.
+- RS-082-016: No weight, length or speed was found on an allowed page that could be opened.
+- RS-082-016: searched, none found: cab interior, drawing
+- RS-082-016 (pictures): Both pictures have the photographer's name printed near the edge.
+- RS-082-016 (pictures): No. 700 in the background of P02 has a different, full-width body; the notes describe Nos. 182 and 186 only.
+- RS-082-017: US$400m is reported as the value of the order or 10-year agreement, but GE's own release gives US$400m as the cost of developing the series, so it was left out of price_new.
+- RS-082-017: GE says greater than 4,500 hp, the audit report says 4000 to 4500 HP and Railway Gazette 4 563 hp; the most exact figure is used.
+- RS-082-017: First built year left blank: only shipment and arrival dates (December 2016, January 2017) were found.
+- RS-082-017: searched, none found: cab interior, drawing
+- RS-082-018: An earlier, unrelated GEU-20 class (GE U20C, nos. 4501 to 4542) shares the class name.
+- RS-082-018: The audit report says all 75 GEU-40 and GEU-20 locomotives were in service by June 2019; no building year was found.
+- RS-082-018: searched, none found: side, cab interior, drawing
+- RS-082-019: The under-frame quote does not name the class; the same report ties the frame strengthening to the ZCU-20 locomotives.
+- RS-082-019: The audit report also mentions 25 of each class (the original order of 50, later 58).
+- RS-082-019: Wikipedia gives 2,628 bhp and 120 km/h; the trade press and audit figures are used.
+- RS-082-019: Audit says the 58 were put into operation from May 16, 2014 to February 23, 2015; no building year was found.
+- RS-082-019: searched, none found: cab interior, drawing
+- RS-082-020: SDD23 is matched to ZCU-30 by Wikipedia's fleet table and by the maker's page, which says the type was exported to Pakistan with a CAT C175 engine; the page does not print ZCU-30.
+- RS-082-020: Quantities differ: 29 in the trade press, 34 in Wikipedia (which adds nos. 6351 to 6355).
+- RS-082-020: Maker's page gives the engine as 2600kW in its table and 2800 kW in its text; the table figure is used.
+- RS-082-020: searched, none found: cab interior, drawing
+- RS-082-020 (pictures): The color of the picture looks strongly processed.
+- RS-082-021: Purchase year is 1986 in the audit report and 1985 in Wikipedia; no building year was found, so first_built is blank.
+- RS-082-021: Rebuilding costs (Rs 243 million each) are not new prices, so they were left out of price_new.
+- RS-082-021: The kind quote is the EMD model number in a table of diesel locomotives.
+- RS-082-021: searched, none found: all views
+- RS-082-021 (pictures): Wikimedia Commons searched only; no picture that could be tied to this type found
+- RS-082-022: The report gives 2000 horsepower in one place and 2200 in another; 2200 is given with the model number.
+- RS-082-022: Service dates in the report: five from late 1993 to August 1994, 18 more between 1995 and 1997. No building years were found.
+- RS-082-022: It is not clear from the report whether the later 18 were made at Risalpur.
+- RS-082-022: searched, none found: cab interior, drawing
+- RS-082-023: Prices conflict: US$135m against US$235m. Tk 11.23 billion is nearer the lower figure, so US$235m may be a misprint; both are kept.
+- RS-082-023: Two countries' GT42AC types (RS-076-011, RS-076-028) are separate classes.
+- RS-082-023: searched, none found: whole cab end, cab interior, drawing
+- RS-082-023 (pictures): P02 is a U.S. Embassy Dhaka photograph with the embassy named as author and source, so its public-domain tag is accepted.
+- RS-082-023 (pictures): P02 is mostly the cab side and shows a real person.
+- RS-082-023 (pictures): The cab side also carries Bengali lettering that reads BEP-32.
+- RS-082-024: The later 30 BED-33 include Indian WDM-3D engines given as grant assistance, so they were not all new for Bangladesh.
+- RS-082-024: Power differs: 3100 hp in the 2012 trade report, 3,000 hp in Wikipedia.
+- RS-082-024: Check against any Indian WDM-3D record made by the other helper: this is the Bangladeshi class.
+- RS-082-024: searched, none found: all views
+- RS-082-024 (pictures): Wikimedia Commons searched only; no picture that could be tied to this type found
+- RS-082-025: A US$239m order for 70 more was agreed in October 2018; the sources opened do not show them as built, so they are not counted.
+- RS-082-025: Top speed: 100 km/h in the trade press; Wikipedia gives 110 and 120 km/h.
+- RS-082-025: Wikipedia says 3011 to 3030 can be converted to 1,676 mm gauge.
+- RS-082-025: searched, none found: cab interior, drawing
+- RS-082-025 (pictures): The P01 title and caption say 3010, but the engine is painted 3002. Both numbers belong to the class.
+- RS-082-026: Years are those of the builds as reported by Railway Gazette.
+- RS-082-026: The kind of ton is not stated for the weight.
+- RS-082-026: searched, none found: side, cab interior, drawing
+- RS-082-027: Deliveries: six in June 2017, six in October 2017, last on March 19, 2018. No building year was found.
+- RS-082-027: No official class name was found, so the name describes the type.
+- RS-082-027: searched, none found: side, cab interior, drawing
+- RS-082-027 (pictures): The Indian government open licence is not one of the licences on the OK list, so DO NOT USE.
+- RS-082-027 (pictures): The caption does not name the model; the match is by maker country, buyer and occasion.
+- RS-082-028: CRRC Dalian had supplied more than 50 locomotives in five batches, but the report does not say all were CKD7B, so number_built is blank.
+- RS-082-028: Power was not stated in any page opened.
+- RS-082-028: searched, none found: all views
+- RS-082-028 (pictures): Wikimedia Commons searched only; no picture that could be tied to this type found
+- RS-082-028 (pictures): Two Commons pictures of Myanma Railways DF.1240 and DF.1243 are captioned as an Alsthom type, so they were not used.
+- RS-082-029: The maker is taken from the CRRC website that carries the page; the page does not name the works or give dates or numbers built.
+- RS-082-029: The smaller CKD6 (880 kW, 210.5kN) shares the page and most dimensions; it is left as a lead because only its power and pull differ.
+- RS-082-029: CKD7B by CRRC Dalian (RS-082-028) is a separate, faster design.
+- RS-082-029: searched, none found: all views
+- RS-082-029 (pictures): Wikimedia Commons searched only; no picture that could be tied to this type found
+- RS-082-030: The newspaper gives withdrawal as 1980 to 1984 in one place and 1983 in another.
+- RS-082-030: Several Wikipedia references are enthusiast sites and were not used.
+- RS-082-030: searched, none found: cab interior, drawing
+- RS-082-030 (pictures): P01: the page gives 2020, but the file name carries the date 2015-06-21, which is used.
+- RS-082-031: The type is also New Zealand's DA class (RS-054-027); this record is Ceylon's own class.
+- RS-082-031: Rampala's comment is a railway report quoted by a newspaper, not a driver's words.
+- RS-082-031: Batch dates differ slightly between the Sunday Observer and Wikipedia.
+- RS-082-031: searched, none found: cab interior, drawing
+- RS-082-032: Prices conflict widely: Rs. 765m each, Rs.1,100 million for ten, and Rs 1000mn for engines and train sets together (News First). The currency is not spelled out.
+- RS-082-032: Daily Mirror says two derailed; News First says one. The railway's general manager said engines of similar weight had run before.
+- RS-082-032: Financial Express (India) blocked the fetch; skipped.
+- RS-082-032: Check against any Indian record of the parent WDG-4D type.
+- RS-082-032: searched, none found: cab interior, drawing

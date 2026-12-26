@@ -2564,3 +2564,35 @@ RS-081-026,GE U36CG,U36CG; NdeM 8938-8957,81,diesel,Mexico,Ferrocarriles Naciona
 RS-081-028,DF7G-C,DF7G-C; Dongfeng 7G-C,81,diesel,Cuba,,,Co-Co,"1,435 mm",mixed-traffic; standard-gauge,1,no,yes,batch-81.csv
 RS-081-029,TGM8KM,TGM8KM; TGM8 KM; ТГМ8КМ,81,diesel,Cuba,Cuban Union of Railways,2010s,2-2 (as printed; two trucks of two axles),"1,435 mm",shunting; standard-gauge,1,no,yes,batch-81.csv
 RS-081-030,CKD4C (DF8B-VEN),CKD4C; DF8B-VEN,81,diesel,Venezuela,Venezuela main line,,C0-C0,"1,435 mm",standard-gauge,1,no,no,batch-81.csv
+RS-082-001,Indian Railways class WDM1,WDM-1; Alco DL500C,82,diesel,India,Indian Railways,1950s,Co-Co,"1,676 mm (5 ft 6 in)",mixed-traffic; broad-gauge; preserved; numerous,0,no,no,batch-82.csv
+RS-082-002,Indian Railways class WDM2,WDM-2; Alco DL560C; Jumbo (variant); WDM-2A; WDM-2B; Kundan (No. 18233),82,diesel,India,Indian Railways,1960s,Co-Co,broad gauge,mixed-traffic; broad-gauge; preserved; numerous,2,no,no,batch-82.csv
+RS-082-003,Indian Railways class WDM4,WDM-4; EMD GT16,82,diesel,India,Indian Railways,1960s,Co-Co,broad gauge,broad-gauge; preserved,2,no,no,batch-82.csv
+RS-082-004,Indian Railways class WDM3A,WDM-3A; WDM-2C (earlier name),82,diesel,India,Indian Railways,,Co-Co,"1,676 mm (5 ft 6 in)",mixed-traffic; broad-gauge; preserved; numerous,2,yes,no,batch-82.csv
+RS-082-005,Indian Railways class WDM3D,WDM-3D,82,diesel,India,Indian Railways,,Co-Co,"1,676 mm (5 ft 6 in)",mixed-traffic; broad-gauge; numerous,2,no,no,batch-82.csv
+RS-082-006,Indian Railways class WDG3A,WDG-3A; WDG-2 (earlier name),82,diesel,India,Indian Railways,1990s,Co-Co,"1,676 mm (5 ft 6 in)",goods; broad-gauge; numerous,2,no,no,batch-82.csv
+RS-082-007,Indian Railways class WDG4,WDG-4; EMD GT46MAC; WDG4D (twin-cab version),82,diesel,India,Indian Railways,1990s,Co-Co,"5 ft 6 in (1,676 mm)",goods; broad-gauge; numerous,2,yes,yes,batch-82.csv
+RS-082-008,Indian Railways class WDP4,WDP-4; EMD GT46PAC; WDP-4B (later version); WDP-4D (twin-cab version),82,diesel,India,Indian Railways,2000s,Bo1-1Bo (first version),"5 ft 6 in (1,676 mm)",passenger; express; broad-gauge; numerous,2,no,yes,batch-82.csv
+RS-082-009,Indian Railways class WDG5,WDG-5; Bheem,82,diesel,India,Indian Railways,2010s,Co-Co,"1,676 mm (5 ft 6 in)",goods; broad-gauge,2,no,no,batch-82.csv
+RS-082-010,Indian Railways class WDG4G,"WDG-4G; GE ES43ACmi; Evolution Series 4,500 hp twin-cab (India)",82,diesel,India,Indian Railways,2010s,Co-Co,1676 mm,goods; broad-gauge; numerous,2,no,yes,batch-82.csv
+RS-082-011,Indian Railways class WDG6G,"WDG-6G; Evolution Series 6,000 hp (India)",82,diesel,India,Indian Railways,,,1676 mm,goods; broad-gauge,1,no,yes,batch-82.csv
+RS-082-012,Indian Railways class WDS4,WDS-4; WDS4A; WDS4B; WDS4D; Indraprastha (first Chittaranjan diesel shunter),82,diesel,India,Indian Railways,1960s,0-6-0,broad gauge,shunting; broad-gauge; preserved; numerous,2,yes,no,batch-82.csv
+RS-082-013,Indian Railways class WDS6,WDS-6; WDS6R; WDS-6AD; WDS6ADT,82,diesel,India,Indian Railways,1970s,Co-Co,"1,676 mm (5 ft 6 in)",shunting; broad-gauge; preserved; numerous,2,no,no,batch-82.csv
+RS-082-014,Indian Railways class YDM1,YDM-1; YDM1R (re-engined); No. 6002,82,diesel,India,Indian Railways,1950s,B-B,"metre gauge (1,000 mm)",express; narrow-gauge; preserved,2,no,yes,batch-82.csv
+RS-082-015,Indian Railways class YDM4,YDM-4; YDM-4A (Canadian-built); Alco DL535; DL535A; RSD-30,82,diesel,India,Indian Railways,1960s,Co-Co,metre gauge,mixed-traffic; narrow-gauge; preserved; numerous,2,yes,no,batch-82.csv
+RS-082-016,Indian Railways class ZDM3,ZDM-3; ZDM3A; ZDM3B,82,diesel,India,Indian Railways,1970s,B-B,narrow gauge,mixed-traffic; narrow-gauge; preserved,2,no,no,batch-82.csv
+RS-082-017,Pakistan Railways GEU-40 class (GE ES43ACi),GE ES43ACi; Evolution Series ES43ACi; Class 9000,82,diesel,Pakistan,Pakistan Railways,,,1 676 mm,goods; broad-gauge,1,no,yes,batch-82.csv
+RS-082-018,Pakistan Railways GEU-20 class (GE C20EMP); GE C20EMP,GE C20EMP; FDL C20EMP,82,diesel,Pakistan,Pakistan Railways,,,,mixed-traffic,1,no,no,batch-82.csv
+RS-082-019,Pakistan Railways ZCU-20 class,ZCU20; CSR Ziyang SDD22,82,diesel,Pakistan,Pakistan Railways,,,,,2,no,yes,batch-82.csv
+RS-082-020,Pakistan Railways ZCU-30 class (CRRC Ziyang SDD23); SDD23,ZCU30; CRRC Ziyang SDD23,82,diesel,Pakistan,Pakistan Railways,,C0-C0,1676 mm,mixed-traffic; broad-gauge,1,no,yes,batch-82.csv
+RS-082-021,Pakistan Railways HGMU-30 class,HGMU30; GT 26 CW-2; GT26CW-2,82,diesel,Pakistan,Pakistan Railways,,,,goods,0,no,no,batch-82.csv
+RS-082-022,Pakistan Railways PHA-20 class,PHA20; DE2200,82,diesel,Pakistan,Pakistan Railways,,,,mixed-traffic,2,no,no,batch-82.csv
+RS-082-023,Bangladesh Railway class 6600 (EMD GT42ACL); EMD GT42ACL,EMD GT42ACL; GT42AC,82,diesel,Bangladesh,Bangladesh Railway,,Co-Co,1 676 mm,mixed-traffic; broad-gauge,2,yes,yes,batch-82.csv
+RS-082-024,Bangladesh Railway class 6500,ALCO DL560C; BED-30; BED-33; WDM-3D (Bangladesh),82,diesel,Bangladesh,Bangladesh Railway,2010s,Co-Co,"1,676 mm (5 ft 6 in)",broad-gauge,0,no,yes,batch-82.csv
+RS-082-025,Bangladesh Railway class 3000 (EMD GT38ACL),EMD GT38ACL; MEI-20,82,diesel,Bangladesh,Bangladesh Railway,2020s,Bo1-1Bo,metre gauge,mixed-traffic; narrow-gauge,2,no,yes,batch-82.csv
+RS-082-026,Bangladesh Railway class 2900 (EMD GT18LC-2),EMD GT18LC-2; GT18,82,diesel,Bangladesh,Bangladesh Railway,1990s,A1A-A1A,metre gauge,mixed-traffic; narrow-gauge,2,no,no,batch-82.csv
+RS-082-027,"DLW 1,350 hp AC-DC metre gauge locomotive for Myanma Railways",DLW 1350 HP AC/DC Myanmar locomotive,82,diesel,Myanmar,Myanma Railways,,six-axle,metre gauge,narrow-gauge,0,no,no,batch-82.csv
+RS-082-028,CRRC Dalian CKD7B,CKD7B,82,diesel,Myanmar,Myanma Railways,,Bo-Bo-Bo,metre gauge,goods; narrow-gauge; mountain,0,no,no,batch-82.csv
+RS-082-029,CKD7 (Myanmar),CKD7,82,diesel,Myanmar,Myanma Railways (printed as Myanmar State Railways),,B0-B0-B0,1000mm,mixed-traffic; narrow-gauge,0,no,no,batch-82.csv
+RS-082-030,Ceylon Government Railway class M1,Brush Bagnall; CGR class M1,82,diesel,Sri Lanka,Ceylon Government Railway,1950s,A1A-A1A,5 ft 6 in,passenger; broad-gauge; preserved,2,no,no,batch-82.csv
+RS-082-031,Ceylon Government Railway class M2 (EMD G12),EMD G12; Canadians; M2A; M2B; M2C; M2D,82,diesel,Sri Lanka,Ceylon Government Railway,1950s,(A1A)(A1A); Bo′Bo′ (M2C),5 ft 6 in,goods; broad-gauge,1,no,no,batch-82.csv
+RS-082-032,Sri Lanka Railways class M11,M11,82,diesel,Sri Lanka,Sri Lanka Railways,2010s,Co'Co',5 ft 6 in,broad-gauge,1,no,yes,batch-82.csv
