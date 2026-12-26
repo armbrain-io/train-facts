@@ -1,0 +1,155 @@
+
+## Checking (2026-12-26 14:25 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-111-check.csv. No record was removed. RS-111-032 was never used.
+- 13 records have a usable picture.
+- RS-111-001 to 016 rest almost all on Japanese Wikipedia, a stored copy from April 2025.
+- Figures for passengers are not seat counts where the source says passengers.
+- Dates after December 26, 2026 are worded as plans.
+- RS-111-019 and 031 are thin.
+
+## Calls and gaps by record
+
+- RS-111-001: Wikipedia used because no better page giving these details was found; the copy read was dated 2025-04-09, so present-day facts carry that date.
+- RS-111-001: Build note: the page says it was painted dark red when built and black as the 1926 hearse car (製造時の外板塗色は暗紅色であったが、大正天皇の霊柩車としての使用時に黒色となった。), with a double roof.
+- RS-111-001: searched, none found: any photograph
+- RS-111-001 (pictures): The drawing is credited to a book of coach type diagrams (客車形式図) and to the uploader; nothing shows that the uploader held the rights, so DO NOT USE.
+- RS-111-001 (pictures): The page details read give the number 3 in the file name only; the first and second No. 3 have separate files, and the two-axle bogies fit the first.
+- RS-111-002: Wikipedia used because no better page giving these details was found; the copy read was dated 2025-04-09, so present-day facts carry that date.
+- RS-111-002: Build note: brake gear at the front end only, per the page (ブレーキ装置は前位側のみに設けられており、後位側には設けられていない。). Not entered as a fault because the source does not call it one.
+- RS-111-002: searched, none found: any photograph
+- RS-111-002 (pictures): The drawing is credited to a book of coach type diagrams (客車形式図) and to the uploader; nothing shows that the uploader held the rights, so DO NOT USE.
+- RS-111-003: Wikipedia used because no better page giving these details was found; the copy read was dated 2025-04-09, so present-day facts carry that date.
+- RS-111-003: Railroad: later owners follow from the page saying JR East still holds the registration; the 1932 owner is in the quote.
+- RS-111-003: A different, 1936-built No. 3 (second) of 44.53 t, for Empress Teimei, was struck off in 1960; not given its own record because little is stated about it.
+- RS-111-003: searched, none found: any photograph
+- RS-111-003 (pictures): The drawing is credited to a book of coach type diagrams (客車形式図) and to the uploader; nothing shows that the uploader held the rights, so DO NOT USE.
+- RS-111-004: Wikipedia used because no better page giving these details was found; the copy read was dated 2025-04-09, so present-day facts carry that date.
+- RS-111-004: Body: the page says it is steel with a round roof, like No. 1 (second) (車体は、1号(2代)と同様の鋼製で丸屋根となっている。).
+- RS-111-004: The page dates the first No. 2 to 1901 here; the JR East 2004 list says 1891. That car is RS-047-003, not this one.
+- RS-111-004: searched, none found: any photograph
+- RS-111-004 (pictures): The drawing is credited to a book of coach type diagrams (客車形式図) and to the uploader; nothing shows that the uploader held the rights, so DO NOT USE.
+- RS-111-005: Wikipedia used because no better page giving these details was found; the copy read was dated 2025-04-09, so present-day facts carry that date.
+- RS-111-005: The 'by 1962' withdrawal date comes from the class entry, which also describes rebuilds to Classes Maha 47 and Suhashi 48; it may refer to the last rebuilt cars.
+- RS-111-005: Class Sushi 37800 (20 built, also renamed Sushi 37) is a separate as-built class and is not counted here.
+- RS-111-005: RS-047-013 (Sushi 28 No. 301) is from a different class, Suroshi 38000.
+- RS-111-005: searched, none found: any view
+- RS-111-005 (pictures): One grouped Commons search on the class names returned other Japanese coaches only, by their titles; none was opened.
+- RS-111-006: Wikipedia used because no better page giving these details was found; the copy read was dated 2025-04-09, so present-day facts carry that date.
+- RS-111-006: Rooms in order from the front, per the page: waiting room, toilet, rest room, throne room, ladies-in-waiting room, pantry (候所、厠、休憩室、御座所、女官室、大膳室).
+- RS-111-006: searched, none found: front
+- RS-111-006 (pictures): The tag covers Japan only (1930 Ministry of Railways book), so DO NOT USE.
+- RS-111-006 (pictures): Which side of the car is shown is not stated; left side is used for a plain side view.
+- RS-111-007: Wikipedia used because no better page giving these details was found; the copy read was dated 2025-04-09, so present-day facts carry that date.
+- RS-111-007: Rooms in order from the front, per the page: rest room, dining room, menu room, kitchen, cooks' rest room, washroom, toilet (休憩室、食堂、献立室、料理室、料理人休憩室、化粧室、厠).
+- RS-111-007: The JR East list of December 2004 also dates the car to 1914.
+- RS-111-007: searched, none found: any photograph
+- RS-111-007 (pictures): The drawing is credited to a book of coach type diagrams (客車形式図) and to the uploader; nothing shows that the uploader held the rights, so DO NOT USE.
+- RS-111-008: Wikipedia used because no better page giving these details was found; the copy read was dated 2025-04-09, so present-day facts carry that date.
+- RS-111-008: Rooms in order from the front, per the page: staff room, attendants' room, dining room, menu room, kitchen, imperial kitchen staff room (職員室、供奉員室、食堂、献立室、料理室、大膳員室).
+- RS-111-008: The page says Allied forces requisitioned it with No. 10 on 29 October 1945.
+- RS-111-008: searched, none found: any view
+- RS-111-008 (pictures): The imperial carriage searches returned diagrams and photos of other numbers but no file titled No. 11.
+- RS-111-009: Wikipedia used because no better page giving these details was found; the copy read was dated 2025-04-09, so present-day facts carry that date.
+- RS-111-009: JR East's 2004 list calls it 木製としては最後の御料車 (the last imperial carriage in wood).
+- RS-111-009: Railroad left empty: the page names only Oi works for this car.
+- RS-111-009: searched, none found: front
+- RS-111-009 (pictures): The tag covers Japan only (1930 Ministry of Railways book), so DO NOT USE.
+- RS-111-009 (pictures): Which side of the car is shown is not stated; left side is used for a plain side view.
+- RS-111-010: Wikipedia used because no better page giving these details was found; the copy read was dated 2025-04-09, so present-day facts carry that date.
+- RS-111-010: The page describes the observation room as an Art Deco, Western style interior (展望室は当時流行のアール・デコ様式のモダンな洋風デザインを取り入れ).
+- RS-111-010: One car was rebuilt as Class Suite 37030 in 1931; another became Maite 39 21 in 1949.
+- RS-111-010: searched, none found: any view
+- RS-111-010 (pictures): One grouped Commons search on the class names returned other Japanese coaches only, by their titles; none was opened.
+- RS-111-011: Wikipedia used because no better page giving these details was found; the copy read was dated 2025-04-09, so present-day facts carry that date.
+- RS-111-011: The page says the first car was wrecked in wartime bombing and gave interior parts to the second, which was rebuilt as Maite 39 11 in its original style (部材の提供を受けた2は新造以来の桃山式で復旧してマイテ39 11に改造された。).
+- RS-111-011: JR East's December 2004 list of planned exhibits dates Class Maite 39 to 1930.
+- RS-111-011: searched, none found: side
+- RS-111-011 (pictures): The museum light is dark and warm, so colors are uncertain.
+- RS-111-012: Wikipedia used because no better page giving these details was found; the copy read was dated 2025-04-09, so present-day facts carry that date.
+- RS-111-012: The page describes three-tier berths facing each other in nine bays with a side corridor (三段式寝台が側通路方式で向かい合わせに9区画), with a curtain covering only the head end.
+- RS-111-012: Class Suhane 30000 (10 built in 1931, called the first of its kind on the page) is a separate class.
+- RS-111-012: Express tag: the page says the cars ran in the limited express Fuji and other main trains (落成後は特急「富士」など主要な優等列車に連結されて運用された).
+- RS-111-012: searched, none found: any view
+- RS-111-012 (pictures): One grouped Commons search on the class names returned other Japanese coaches only, by their titles; none was opened.
+- RS-111-013: Wikipedia used because no better page giving these details was found; the copy read was dated 2025-04-09, so present-day facts carry that date.
+- RS-111-013: The page says use stopped in April 1944 (1944年(昭和19年)4月に戦局の悪化に伴い使用停止となった。) and that the cars came back from the Allied forces to JNR in 1952.
+- RS-111-013: Named train from the page: 特急「富士」用として1930年に鉄道省大宮工場で5両(マイネ37130 - 37134)が製造された一等寝台車で.
+- RS-111-013: searched, none found: any view
+- RS-111-013 (pictures): One grouped Commons search on the class names returned other Japanese coaches only, by their titles; none was opened.
+- RS-111-014: Wikipedia used because no better page giving these details was found; the copy read was dated 2025-04-09, so present-day facts carry that date.
+- RS-111-014: The page is reported to say the Oha 53 cars were withdrawn by 1969; that line covers the whole Class Oha 53, so it is not entered as a withdrawal date.
+- RS-111-014: searched, none found: any view
+- RS-111-014 (pictures): One grouped Commons search on the class names returned other Japanese coaches only, by their titles; none was opened.
+- RS-111-015: Wikipedia used because no better page giving these details was found; the copy read was dated 2025-04-09, so present-day facts carry that date.
+- RS-111-015: first_built left empty: the page dates the train to June 1912 but does not print a build date for the cars.
+- RS-111-015: 'Wooden' in the summary rests on the page's definition of the family: 鉄道国有化後最初の制式木造ボギー式客車形式群である。
+- RS-111-015: The page says the design drew on the observation car of the Kyushu Railway Brill set (RS-047-006).
+- RS-111-015: searched, none found: any view
+- RS-111-015 (pictures): One grouped Commons search on the class names returned other Japanese coaches only, by their titles; none was opened.
+- RS-111-016: Wikipedia used because no better page giving these details was found; the copy read was dated 2025-04-09, so present-day facts carry that date.
+- RS-111-016: number_built left empty: only the cars that reached the Kaya Railway are described, not the size of the government class.
+- RS-111-016: Ha 21, with the 1935 body, was reported separately preserved; its present location is not stated.
+- RS-111-016: No dimensions were found. The town page names the Railway Operation Bureau as builder in 1893; that is its wording.
+- RS-111-016: searched, none found: interior
+- RS-111-016 (pictures): Which side of the car is shown is not stated; left side is used for a plain side view.
+- RS-111-016 (pictures): The two cars look different: the record gives Ha 21 a 1935 body and Ha 4995 the 1893 body.
+- RS-111-017: Wikipedia used for builder and technical data because no better open source was found; Otaru City Museum texts on the MLIT site do not cover this car.
+- RS-111-017: Kind follows the task's scope (luggage car with staff accommodation); it carried cash and guards, not the public.
+- RS-111-017: Sources disagree on the building year (1948 or 1949); both kept.
+- RS-111-017: searched, none found: any view
+- RS-111-017 (pictures): The Mani 30 search returned files of second-type cars (Nos. 2009, 2011, 2012); none was titled with the first type, Nos. 2001 to 2006.
+- RS-111-018: Wikipedia used for builder and technical data because no better open source was found; Otaru City Museum texts on the MLIT site do not cover this car.
+- RS-111-018: Kind follows the task's scope (luggage car with staff accommodation); it carried cash and guards, not the public.
+- RS-111-018: Wikipedia page read as a stored copy of 2025-04-09.
+- RS-111-018: searched, none found: interior
+- RS-111-018 (pictures): Which side of the car is shown is not stated; left side is used for a plain side view.
+- RS-111-019: Separate from RS-047-022 (10 series passenger family): this is the mail-car type and no record covers it.
+- RS-111-019: The Cultural Heritage Online entry 178564 could not be fetched (rate limit, then a server error).
+- RS-111-019: searched, none found: interior
+- RS-111-019 (pictures): Which side of the car is shown is not stated; left side is used for a plain side view.
+- RS-111-020: Article 633795 gives withdrawal as 2009 (平成21) and article 134378 gives retirement as 2008; both are shown.
+- RS-111-020: The J-TREC name is the English name of 総合車両製作所.
+- RS-111-020: searched, none found: interior
+- RS-111-020 (pictures): No picture of the sleeping car Orone 25 901 was opened.
+- RS-111-021: Distinct rebuild of the 14 series seating coaches in RS-047-027.
+- RS-111-021: Sources disagree on the rebuild year (1983 in two articles, 1981 in one); all kept. End-car lounges are in the sources but have no matching field.
+- RS-111-021: searched, none found: side
+- RS-111-022: The opened sources give no number of cars or size.
+- RS-111-022: searched, none found: interior
+- RS-111-022 (pictures): Dates of both pictures are not stated on the pages.
+- RS-111-023: Rebuild of the 12 series in RS-047-025; the year of the rebuild is not stated and is left out.
+- RS-111-023: searched, none found: side of Suhafu 12 801
+- RS-111-024: Rebuild of the 50 series in RS-047-029.
+- RS-111-024: A December 2024 article gave fiscal 2025 as the end; the later August 2025 article gives fiscal 2026 and is used.
+- RS-111-024: In March 2025 corrosion was found in the KiHa 143 cars, so the Norokko trains were extended for fiscal 2026 (article 580055).
+- RS-111-024: searched, none found: Furano train livery
+- RS-111-025: Rebuild of the 50 series in RS-047-029. The Aso Boy use is in the first_built quote. Double roof, end observation rooms and black paint after the 2009 renewal are in the source but have no matching field.
+- RS-111-025: searched, none found: interior, end
+- RS-111-025 (pictures): A second picture (Kumamoto, 2015) was opened and not used: smoke and roofs hide the coaches.
+- RS-111-025 (pictures): No picture of the Aso Boy look was found by the searches.
+- RS-111-026: Rebuild of the 12 series in RS-047-025; base cars were Oro 12 5 and Oro 12 10 from JR Shikoku.
+- RS-111-026: The article gives day and month; the year comes from its date (October 2021). Its body text misprints 2020.
+- RS-111-026: searched, none found: any view
+- RS-111-026 (pictures): The grouped Commons searches with Ohate 12 returned no title naming this car.
+- RS-111-027: The article does not say how many were made, so number_built is empty.
+- RS-111-027: Article dated 2021-12-13; no later status found.
+- RS-111-027: searched, none found: interior
+- RS-111-028: Ikawa Line vehicles in general are given as about 1.8 m wide and 2.7 m high above the rail; that is a line-wide figure, not one for this class.
+- RS-111-028: Only Suhafu 4 is described; the number built is not stated.
+- RS-111-028: searched, none found: any view of Suhafu 4
+- RS-111-028 (pictures): Commons has a photo of Suhafu 6 of the same line (1993). It was opened but not used: the record names only Suhafu 4 as this class, and nothing read shows that No. 6 is the same.
+- RS-111-029: Written on 2026-12-26, before the last run; the retirement is a plan.
+- RS-111-029: Wikipedia (copy of 2025-04-09) is used only for the wagon origin and the SK300 year.
+- RS-111-029: The operator quote gives the years and days; the year 2026 comes from the notice's date.
+- RS-111-029: searched, none found: interior
+- RS-111-029 (pictures): Which side of the car is shown is not stated; left side is used for a plain side view.
+- RS-111-029 (pictures): No picture of SK300 was opened.
+- RS-111-030: As of 2026-12-26 the coaches had been shown (article of 2026-10-23) but were not yet in service.
+- RS-111-030: The builder and year built are not stated and are left empty.
+- RS-111-030: The article's figure of about 14 m is the length of the present cars (RS-111-029), not of these, so there is no conflict.
+- RS-111-030: searched, none found: any view
+- RS-111-030 (pictures): The grouped Commons search with SK1000 returned no picture of this train; the record has it as the new train for 2027.
+- RS-111-031: The railway had 135 coaches of all types on 2016-12-17 (same article); no figure for this class alone, so number_built is empty.
+- RS-111-031: The article gives no year, builder or size.
+- RS-111-031: searched, none found: side, rear

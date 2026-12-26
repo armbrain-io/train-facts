@@ -1,0 +1,636 @@
+id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
+RS-113-001,name,CIÉ 113 class (B113 and B114),,,https://en.wikipedia.org/wiki/CI%C3%89_113_Class,Wikipedia,CIÉ 113 Class,
+RS-113-001,kind,diesel,,,https://en.wikipedia.org/wiki/CI%C3%89_113_Class,Wikipedia,Diesel–electric,
+RS-113-001,country,Ireland,,,https://irrs.ie/wp-content/uploads/2025/02/IRRS_Factsheets_CIE.pdf,history society,The first of the two main line diesel locomotives built at Inchicore Works entered service in April 1950,
+RS-113-001,railroad,Córas Iompair Éireann (CIÉ),,,https://irrs.ie/wp-content/uploads/2025/02/IRRS_Factsheets_CIE.pdf,history society,The first of the two main line diesel locomotives built at Inchicore Works entered service in April 1950,
+RS-113-001,maker,"CIÉ, Inchicore Works, Dublin",,,https://en.wikipedia.org/wiki/CI%C3%89_113_Class,Wikipedia,"Córas Iompair Éireann, Inchicore works",
+RS-113-001,first_built,1950,,,https://irrs.ie/wp-content/uploads/2025/02/IRRS_Factsheets_CIE.pdf,history society,The first of the two main line diesel locomotives built at Inchicore Works entered service in April 1950,
+RS-113-001,last_built,1951,,,https://en.wikipedia.org/wiki/CI%C3%89_113_Class,Wikipedia,1950–1951,
+RS-113-001,number_built,2 (whole class),,,https://irrs.ie/wp-content/uploads/2025/02/IRRS_Factsheets_CIE.pdf,history society,The first of the two main line diesel locomotives built at Inchicore Works entered service in April 1950,
+RS-113-001,wheel_arrangement,Bo-Bo,,,https://en.wikipedia.org/wiki/CI%C3%89_113_Class,Wikipedia,Bo′Bo′,
+RS-113-001,track_gauge,"5 ft 3 in (1,600 mm)",mm,,https://en.wikipedia.org/wiki/CI%C3%89_113_Class,Wikipedia,"1,600 mm (5 ft 3 in)",
+RS-113-001,track_gauge,1600,mm,,https://en.wikipedia.org/wiki/CI%C3%89_113_Class,converted,"1,600 mm (5 ft 3 in)",
+RS-113-001,length,14.53 m (47 ft 8 in),m,,https://en.wikipedia.org/wiki/CI%C3%89_113_Class,Wikipedia,14.53 m (47 ft 8 in),
+RS-113-001,weight,81 t (loading state not stated),t,,https://en.wikipedia.org/wiki/CI%C3%89_113_Class,Wikipedia,81 t (80 long tons; 89 short tons),
+RS-113-001,power,"915 hp at 750 rpm, one-hour rating (Sulzer 6LDA28)",hp,,https://en.wikipedia.org/wiki/CI%C3%89_113_Class,Wikipedia,915 hp (682 kW) at 750rpm (one hour),
+RS-113-001,pulling_force,"46,000 lbf starting (printed with 205 kN)",lbf,,https://en.wikipedia.org/wiki/CI%C3%89_113_Class,Wikipedia,"205 kN (46,000 lbf) (starting)",
+RS-113-001,pulling_force,204.6,kN,,https://en.wikipedia.org/wiki/CI%C3%89_113_Class,converted,"205 kN (46,000 lbf) (starting)",
+RS-113-001,top_speed,"88 km/h (55 mph), not stated whether design or service",km/h,,https://en.wikipedia.org/wiki/CI%C3%89_113_Class,Wikipedia,88 km/h (55 mph),
+RS-113-001,fuel_or_current,"diesel, with electric transmission",,,https://en.wikipedia.org/wiki/CI%C3%89_113_Class,Wikipedia,Diesel–electric,
+RS-113-001,capacity,"fuel: 1,910 litres (420 imp gal)",litres,,https://en.wikipedia.org/wiki/CI%C3%89_113_Class,Wikipedia,"1,910 litres (420 imp gal; 500 US gal)",
+RS-113-001,what_it_pulled,freight and passenger trains,,,https://en.wikipedia.org/wiki/CI%C3%89_113_Class,Wikipedia,"They were intended for mixed traffic duties, hauling both freight and passenger trains.",
+RS-113-001,known_faults,recurring brake fault,,,https://en.wikipedia.org/wiki/CI%C3%89_113_Class,Wikipedia,They suffered from a recurring brake fault,
+RS-113-001,survivors_today,"B113 preserved, Ulster Folk and Transport Museum (page as of 2026-12-21); the other scrapped",,,https://en.wikipedia.org/wiki/CI%C3%89_113_Class,Wikipedia,"One preserved, Ulster Folk and Transport Museum, other scrapped",
+RS-113-002,name,CIÉ A class (later 001 class),,,https://www.irishtractiongroup.com/loco/a3r,history society,A3 is an A Class loco,
+RS-113-002,kind,diesel,,,https://en.wikipedia.org/wiki/CI%C3%89_001_Class,Wikipedia,Diesel–electric,
+RS-113-002,country,Ireland,,,https://www.irishtractiongroup.com/loco/a3r,history society,Metropolitan Vickers built locomotive A3 for Coras Iompair Éireann (CIE),
+RS-113-002,railroad,Córas Iompair Éireann (CIÉ),,,https://www.irishtractiongroup.com/loco/a3r,history society,Metropolitan Vickers built locomotive A3 for Coras Iompair Éireann (CIE),
+RS-113-002,maker,"Metropolitan-Vickers, Dukinfield, Manchester",,,https://www.irishtractiongroup.com/loco/a3r,history society,"in their premises at Dukinfield, Manchester, in 1956",
+RS-113-002,first_built,1954 (first delivered July 1954),,,https://irrs.ie/wp-content/uploads/2025/02/IRRS_Factsheets_CIE.pdf,history society,"The first A Class was delivered to Inchicore Works in July 1954, with the first C Class arriving in February 1957.",
+RS-113-002,last_built,1956,,,https://en.wikipedia.org/wiki/CI%C3%89_001_Class,Wikipedia,1954–1956,
+RS-113-002,number_built,60 (whole class),,,https://www.irishtractiongroup.com/loco/a39r,history society,It is one of 60 such locomotives built for CIE by Metropolitan Vickers in 1955-56.,
+RS-113-002,wheel_arrangement,Co-Co,,,https://www.irishtractiongroup.com/loco/a3r,history society,a class of 60 Co-Co locomotives,
+RS-113-002,track_gauge,"5 ft 3 in (1,600 mm)",mm,,https://en.wikipedia.org/wiki/CI%C3%89_001_Class,Wikipedia,"1,600 mm (5 ft 3 in)",
+RS-113-002,track_gauge,1600,mm,,https://en.wikipedia.org/wiki/CI%C3%89_001_Class,converted,"1,600 mm (5 ft 3 in)",
+RS-113-002,length,15.55 m (51 ft 0 in),m,,https://en.wikipedia.org/wiki/CI%C3%89_001_Class,Wikipedia,15.55 m (51 ft 0 in),
+RS-113-002,weight,82 tonnes (loading state not stated),tonnes,,https://www.irishtractiongroup.com/loco/a3r,history society,82 tonnes,
+RS-113-002,power,"as built: 1,200 hp (Crossley HSTV8)",hp,,https://www.irishtractiongroup.com/loco/a3r,history society,a Crossley HSTV8 engine of 1200hp,
+RS-113-002,power,"re-engined: 1,325 hp (General Motors 12-645E)",hp,,https://www.irishtractiongroup.com/loco/a3r,history society,General Motors 12-645E engines of 1325hp,
+RS-113-002,pulling_force,"62,000 lbf starting (printed with 275 kN)",lbf,,https://en.wikipedia.org/wiki/CI%C3%89_001_Class,Wikipedia,"275 kN (62,000 lbf) starting, 77 kN (17,000 lbf) continuous at 35 km/h (22 mph)",
+RS-113-002,pulling_force,275.8,kN,,https://en.wikipedia.org/wiki/CI%C3%89_001_Class,converted,"275 kN (62,000 lbf) starting, 77 kN (17,000 lbf) continuous at 35 km/h (22 mph)",
+RS-113-002,top_speed,"75 mph, not stated whether design or service",mph,,https://www.irishtractiongroup.com/loco/a3r,history society,75mph,
+RS-113-002,top_speed,120.7,km/h,,https://www.irishtractiongroup.com/loco/a3r,converted,75mph,
+RS-113-002,fuel_or_current,"diesel, with electric transmission",,,https://en.wikipedia.org/wiki/CI%C3%89_001_Class,Wikipedia,Diesel–electric,
+RS-113-002,what_it_pulled,main line passenger and freight trains,,,https://en.wikipedia.org/wiki/CI%C3%89_001_Class,Wikipedia,the backbone of mainline passenger and freight train services on the Irish railway network,
+RS-113-002,known_faults,original Crossley engines troublesome and unreliable,,,https://www.irishtractiongroup.com/loco/a3r,history society,the Crossley engines proved to be extremely troublesome and unreliable,
+RS-113-002,retired,last withdrawn 1995,,,https://irrs.ie/wp-content/uploads/2018/06/IRRS_Factsheets_IE.pdf,history society,"saw the final demise of the A Class, the last of which was withdrawn in 1995.",
+RS-113-002,replaced_by,General Motors 201 class of 1994,,,https://en.wikipedia.org/wiki/CI%C3%89_001_Class,Wikipedia,were replaced by the new 201 Class,
+RS-113-002,survivors_today,4 preserved (page as of 2026-12-21),,,https://en.wikipedia.org/wiki/CI%C3%89_001_Class,Wikipedia,Four A class locomotives survived into preservation,
+RS-113-002,survivors_today,A3R stored at Downpatrick (checked 2026-12-26),,,https://www.irishtractiongroup.com/loco/a3r,history society,Stored,
+RS-113-003,name,CIÉ C class (later 201 class of 1957),,,https://www.irishtractiongroup.com/loco/226,history society,226 - Irish Traction Group - C Class locomotive,
+RS-113-003,kind,diesel,,,https://en.wikipedia.org/wiki/CI%C3%89_201_Class,Wikipedia,Diesel–electric,
+RS-113-003,country,Ireland,,,https://www.irishtractiongroup.com/loco/226,history society,built for Coras Iompair Éireann (CIE),
+RS-113-003,railroad,Córas Iompair Éireann (CIÉ),,,https://www.irishtractiongroup.com/loco/226,history society,built for Coras Iompair Éireann (CIE),
+RS-113-003,maker,"Metropolitan-Vickers, Dukinfield, Manchester",,,https://www.irishtractiongroup.com/loco/226,history society,"by Metropolitan Vickers at their premises at Dukinfield, Manchester, in 1956",
+RS-113-003,first_built,1956 (first arrived February 1957),,,https://en.wikipedia.org/wiki/CI%C3%89_201_Class,Wikipedia,1956–1957,
+RS-113-003,first_built,1956 (first arrived February 1957),,,https://irrs.ie/wp-content/uploads/2025/02/IRRS_Factsheets_CIE.pdf,history society,"The first A Class was delivered to Inchicore Works in July 1954, with the first C Class arriving in February 1957.",
+RS-113-003,last_built,1957,,,https://en.wikipedia.org/wiki/CI%C3%89_201_Class,Wikipedia,1956–1957,
+RS-113-003,number_built,34 (whole class),,,https://www.irishtractiongroup.com/loco/226,history society,a class of 34 Bo-Bo locomotives,
+RS-113-003,wheel_arrangement,Bo-Bo,,,https://www.irishtractiongroup.com/loco/226,history society,a class of 34 Bo-Bo locomotives,
+RS-113-003,track_gauge,"5 ft 3 in (1,600 mm)",mm,,https://en.wikipedia.org/wiki/CI%C3%89_201_Class,Wikipedia,"1,600 mm (5 ft 3 in)",
+RS-113-003,track_gauge,1600,mm,,https://en.wikipedia.org/wiki/CI%C3%89_201_Class,converted,"1,600 mm (5 ft 3 in)",
+RS-113-003,length,over buffers: 12.8 m (42 ft 0 in),m,,https://en.wikipedia.org/wiki/CI%C3%89_201_Class,Wikipedia,12.8 m (42 ft 0 in),
+RS-113-003,weight,62 tonnes (loading state not stated),tonnes,,https://www.irishtractiongroup.com/loco/226,history society,62 tonnes,
+RS-113-003,power,as built: 550 hp (Crossley),hp,,https://www.irishtractiongroup.com/loco/226,history society,originally fitted with a Crossley ESTVee8 engine of 550 hp,
+RS-113-003,power,"re-engined: 1,100 hp (General Motors)",hp,,https://www.irishtractiongroup.com/loco/226,history society,General Motors 8-B645E engines of 1100 hp,
+RS-113-003,power,two trial conversions 1964/65: 980 hp (Maybach),hp,,https://irrs.ie/wp-content/uploads/2025/02/IRRS_Factsheets_CIE.pdf,history society,two of the C Class were fitted with Maybach 980 h.p. engines in 1964/65.,
+RS-113-003,pulling_force,"34,000 lbf maximum (printed with 153 kN)",lbf,,https://en.wikipedia.org/wiki/CI%C3%89_201_Class,Wikipedia,"153 kN (34,000 lbf) (max)",
+RS-113-003,pulling_force,151.2,kN,,https://en.wikipedia.org/wiki/CI%C3%89_201_Class,converted,"153 kN (34,000 lbf) (max)",
+RS-113-003,top_speed,"80 mph, not stated whether design or service",mph,,https://www.irishtractiongroup.com/loco/226,history society,80mph,
+RS-113-003,top_speed,128.7,km/h,,https://www.irishtractiongroup.com/loco/226,converted,80mph,
+RS-113-003,fuel_or_current,"diesel, with electric transmission",,,https://en.wikipedia.org/wiki/CI%C3%89_201_Class,Wikipedia,Diesel–electric,
+RS-113-003,capacity,fuel: 300 imp gal,gal,,https://en.wikipedia.org/wiki/CI%C3%89_201_Class,Wikipedia,"300 imp gal (1,400 L; 360 US gal)",
+RS-113-003,capacity,1364,L,,https://en.wikipedia.org/wiki/CI%C3%89_201_Class,converted,"300 imp gal (1,400 L; 360 US gal)",
+RS-113-003,what_it_pulled,branch line passenger and freight trains (as intended),,,https://en.wikipedia.org/wiki/CI%C3%89_201_Class,Wikipedia,originally intended for branch line passenger and freight (mixed traffic) duties,
+RS-113-003,known_faults,original Crossley engines troublesome and unreliable,,,https://www.irishtractiongroup.com/loco/226,history society,the Crossley engines proved to be extremely troublesome and unreliable,
+RS-113-003,known_faults,too little power for their duties,,,https://en.wikipedia.org/wiki/CI%C3%89_201_Class,Wikipedia,The locomotives were of insufficient power for their duties,
+RS-113-003,retired,No. 226: 25 September 1986,,,https://www.irishtractiongroup.com/loco/226,history society,officially withdrawn on 25th September 1986,
+RS-113-003,survivors_today,"2 preserved, Nos. 226 and 231 (page as of 2026-12-21)",,,https://en.wikipedia.org/wiki/CI%C3%89_201_Class,Wikipedia,"Two 201 Class locomotives, numbers 226 and 231, have been preserved",
+RS-113-003,survivors_today,No. 226 under restoration at Carrick-on-Suir (checked 2026-12-26),,,https://www.irishtractiongroup.com/loco/226,history society,Under restoration,
+RS-113-004,name,CIÉ B101 class,,,https://www.irishtractiongroup.com/loco/b103,history society,Locomotive B103 is the sole surviving member of a class of twelve Sulzer engined 101 (B) class locomotives,
+RS-113-004,kind,diesel,,,https://en.wikipedia.org/wiki/CI%C3%89_101_Class,Wikipedia,Diesel–electric,
+RS-113-004,country,Ireland,,,https://www.irishtractiongroup.com/loco/b103,history society,These locomotives worked all types of traffic across the CIE system.,
+RS-113-004,railroad,Córas Iompair Éireann (CIÉ),,,https://www.irishtractiongroup.com/loco/b103,history society,These locomotives worked all types of traffic across the CIE system.,
+RS-113-004,maker,"Birmingham Railway Carriage & Wagon Company, Smethwick",,,https://www.irishtractiongroup.com/loco/b103,history society,"built by the Birmingham Railway Carriage & Wagon Company (BRCW) at Smethwick, Birmingham, in 1956",
+RS-113-004,first_built,1956,,,https://www.irishtractiongroup.com/loco/b103,history society,"built by the Birmingham Railway Carriage & Wagon Company (BRCW) at Smethwick, Birmingham, in 1956",
+RS-113-004,last_built,1957,,,https://en.wikipedia.org/wiki/CI%C3%89_101_Class,Wikipedia,1956–1957,
+RS-113-004,number_built,12 (whole class),,,https://www.irishtractiongroup.com/loco/b103,history society,Locomotive B103 is the sole surviving member of a class of twelve Sulzer engined 101 (B) class locomotives,
+RS-113-004,wheel_arrangement,A1A-A1A,,,https://en.wikipedia.org/wiki/CI%C3%89_101_Class,Wikipedia,A1A-A1A,
+RS-113-004,track_gauge,"5 ft 3 in (1,600 mm)",mm,,https://en.wikipedia.org/wiki/CI%C3%89_101_Class,Wikipedia,"1,600 mm (5 ft 3 in)",
+RS-113-004,track_gauge,1600,mm,,https://en.wikipedia.org/wiki/CI%C3%89_101_Class,converted,"1,600 mm (5 ft 3 in)",
+RS-113-004,length,14.50 m (47 ft 7 in),m,,https://en.wikipedia.org/wiki/CI%C3%89_101_Class,Wikipedia,14.50 m (47 ft 7 in),
+RS-113-004,weight,75 tons (loading state not stated),tons,,https://www.irishtractiongroup.com/loco/b103,history society,75 tons,
+RS-113-004,weight,76.2,t,,https://www.irishtractiongroup.com/loco/b103,converted,75 tons,
+RS-113-004,power,960 hp (Sulzer 6LDA28),hp,,https://www.irishtractiongroup.com/loco/b103,history society,Sulzer 6LDA28 (960hp),
+RS-113-004,pulling_force,"42,000 lbf starting (printed with 186 kN)",lbf,,https://en.wikipedia.org/wiki/CI%C3%89_101_Class,Wikipedia,"186 kN (42,000 lbf) (starting)",
+RS-113-004,pulling_force,186.8,kN,,https://en.wikipedia.org/wiki/CI%C3%89_101_Class,converted,"186 kN (42,000 lbf) (starting)",
+RS-113-004,top_speed,"75 mph, not stated whether design or service",mph,,https://www.irishtractiongroup.com/loco/b103,history society,75mph,
+RS-113-004,top_speed,120.7,km/h,,https://www.irishtractiongroup.com/loco/b103,converted,75mph,
+RS-113-004,fuel_or_current,"diesel, with electric transmission",,,https://en.wikipedia.org/wiki/CI%C3%89_101_Class,Wikipedia,Diesel–electric,
+RS-113-004,capacity,"fuel: 3,406 litres (749 imp gal)",litres,,https://en.wikipedia.org/wiki/CI%C3%89_101_Class,Wikipedia,"3,406 litres (749 imp gal; 900 US gal)",
+RS-113-004,what_it_pulled,all types of traffic; in final years mainly engineers' trains,,,https://www.irishtractiongroup.com/loco/b103,history society,These locomotives worked all types of traffic across the CIE system.,
+RS-113-004,what_it_pulled,all types of traffic; in final years mainly engineers' trains,,,https://www.irishtractiongroup.com/loco/b103,history society,mainly being confined to engineer’s trains,
+RS-113-004,retired,first (B111) 1969,,,https://en.wikipedia.org/wiki/CI%C3%89_101_Class,Wikipedia,The first withdrawal took place in 1969 (B111),
+RS-113-004,retired,B103: stopped 17 November 1977,,,https://www.irishtractiongroup.com/loco/b103,history society,remained in operation with CIE until it was eventually stopped on 17th November 1977,
+RS-113-004,survivors_today,"1, B103, stored at Carrick-on-Suir (checked 2026-12-26)",,,https://www.irishtractiongroup.com/loco/b103,history society,"It is currently stored at Carrick-on-Suir, Co Tipperary.",
+RS-113-005,name,CIÉ G601 class,,,https://www.irishtractiongroup.com/loco/g601,history society,Locomotive G601 entered traffic with CIE on 1st June 1956,
+RS-113-005,kind,diesel,,,https://www.irishtractiongroup.com/loco/g601,history society,the sole surviving representative of a class of three Deutz locomotives,
+RS-113-005,country,Ireland,,,https://www.irishtractiongroup.com/loco/g601,history society,It was built by Deutz in 1956 for CIE,
+RS-113-005,railroad,Córas Iompair Éireann (CIÉ),,,https://www.irishtractiongroup.com/loco/g601,history society,It was built by Deutz in 1956 for CIE,
+RS-113-005,maker,"Deutz, Cologne, Germany",,,https://www.irishtractiongroup.com/loco/g601,history society,It was built by Deutz in 1956 for CIE,
+RS-113-005,first_built,1956,,,https://www.irishtractiongroup.com/loco/g601,history society,It was built by Deutz in 1956 for CIE,
+RS-113-005,number_built,3 (whole class),,,https://www.irishtractiongroup.com/loco/g601,history society,the sole surviving representative of a class of three Deutz locomotives,
+RS-113-005,weight,18 tons (loading state not stated),tons,,https://www.irishtractiongroup.com/loco/g601,history society,18 tons,
+RS-113-005,weight,18.3,t,,https://www.irishtractiongroup.com/loco/g601,converted,18 tons,
+RS-113-005,power,130 hp (Deutz A8L 614),hp,,https://www.irishtractiongroup.com/loco/g601,history society,Deutz A8L 614 (130hp),
+RS-113-005,top_speed,"20 mph, not stated whether design or service",mph,,https://www.irishtractiongroup.com/loco/g601,history society,20mph,
+RS-113-005,top_speed,32.2,km/h,,https://www.irishtractiongroup.com/loco/g601,converted,20mph,
+RS-113-005,what_it_pulled,shunting and branch line duties (as intended),,,https://www.irishtractiongroup.com/loco/g601,history society,was intended for shunting and branchline duties.,
+RS-113-005,retired,"G601: last used 22 July 1972, officially withdrawn 27 April 1978",,,https://www.irishtractiongroup.com/loco/g601,history society,lasted in service until 22nd July 1972,
+RS-113-005,retired,"G601: last used 22 July 1972, officially withdrawn 27 April 1978",,,https://www.irishtractiongroup.com/loco/g601,history society,officially withdrawn by CIE on 27th April 1978,
+RS-113-005,survivors_today,"1, G601, stored outdoors at Carrick-on-Suir awaiting restoration (checked 2026-12-26)",,,https://www.irishtractiongroup.com/loco/g601,history society,G601 has remained outside the shed at Carrick-On-Suir ever since,
+RS-113-006,name,CIÉ F501 class (West Clare),,,https://en.wikipedia.org/wiki/CI%C3%89_501_Class,Wikipedia,CIÉ 501 Class,
+RS-113-006,kind,diesel,,,https://en.wikipedia.org/wiki/CI%C3%89_501_Class,Wikipedia,Diesel mechanical,
+RS-113-006,country,Ireland,,,https://en.wikipedia.org/wiki/CI%C3%89_501_Class,Wikipedia,for use on the narrow gauge (3 ft or 914 mm) lines on the West Clare section,
+RS-113-006,railroad,"Córas Iompair Éireann (CIÉ), West Clare section",,,https://en.wikipedia.org/wiki/CI%C3%89_501_Class,Wikipedia,for use on the narrow gauge (3 ft or 914 mm) lines on the West Clare section,
+RS-113-006,maker,"Walker Brothers, Wigan",,,https://en.wikipedia.org/wiki/CI%C3%89_501_Class,Wikipedia,"Walker Brothers, Wigan",
+RS-113-006,first_built,1955 (page text; its table says 1954),,,https://en.wikipedia.org/wiki/CI%C3%89_501_Class,Wikipedia,were built in 1955 by,
+RS-113-006,number_built,3 (whole class),,,https://en.wikipedia.org/wiki/CI%C3%89_501_Class,Wikipedia,3,
+RS-113-006,wheel_arrangement,0-4-0+0-4-0,,,https://en.wikipedia.org/wiki/CI%C3%89_501_Class,Wikipedia,0-4-0+0-4-0,
+RS-113-006,track_gauge,3 ft (914 mm),ft in,,https://en.wikipedia.org/wiki/CI%C3%89_501_Class,Wikipedia,3 ft (914 mm),
+RS-113-006,track_gauge,0.914,m,,https://en.wikipedia.org/wiki/CI%C3%89_501_Class,converted,3 ft (914 mm),
+RS-113-006,weight,23.3 tonnes (loading state not stated),tonnes,,https://en.wikipedia.org/wiki/CI%C3%89_501_Class,Wikipedia,23.3 tonnes (22.9 long tons; 25.7 short tons),
+RS-113-006,power,"two Gardner engines, printed as 2 x 224 hp",hp,,https://en.wikipedia.org/wiki/CI%C3%89_501_Class,Wikipedia,two Gardner engines of 224 hp (167 kW),
+RS-113-006,pulling_force,"10,341 lbf starting (printed with 46 kN)",lbf,,https://en.wikipedia.org/wiki/CI%C3%89_501_Class,Wikipedia,"46 kN (10,341 lbf)",
+RS-113-006,pulling_force,46.0,kN,,https://en.wikipedia.org/wiki/CI%C3%89_501_Class,converted,"46 kN (10,341 lbf)",
+RS-113-006,top_speed,"service, freight: 40 km/h (25 mph); service, passenger: 51 km/h (32 mph)",km/h,,https://en.wikipedia.org/wiki/CI%C3%89_501_Class,Wikipedia,When used on freight services their maximum speed was 40 kilometres per hour (25 mph),
+RS-113-006,top_speed,"service, freight: 40 km/h (25 mph); service, passenger: 51 km/h (32 mph)",km/h,,https://en.wikipedia.org/wiki/CI%C3%89_501_Class,Wikipedia,raised to 51 kilometres per hour (32 mph) for passenger trains,
+RS-113-006,fuel_or_current,"diesel, with mechanical transmission",,,https://en.wikipedia.org/wiki/CI%C3%89_501_Class,Wikipedia,Diesel mechanical,
+RS-113-006,what_it_pulled,freight and passenger trains on the West Clare section,,,https://en.wikipedia.org/wiki/CI%C3%89_501_Class,Wikipedia,raised to 51 kilometres per hour (32 mph) for passenger trains,
+RS-113-006,what_it_pulled,freight and passenger trains on the West Clare section,,,https://en.wikipedia.org/wiki/CI%C3%89_501_Class,Wikipedia,When used on freight services their maximum speed was 40 kilometres per hour (25 mph),
+RS-113-006,retired,1961,,,https://en.wikipedia.org/wiki/CI%C3%89_501_Class,Wikipedia,They were withdrawn in 1961 when the West Clare lines were closed,
+RS-113-006,why_replaced,not replaced: the West Clare lines closed,,,https://en.wikipedia.org/wiki/CI%C3%89_501_Class,Wikipedia,They were withdrawn in 1961 when the West Clare lines were closed,
+RS-113-006,survivors_today,"none, all sold for scrap in 1968",,,https://en.wikipedia.org/wiki/CI%C3%89_501_Class,Wikipedia,"All scrapped, 1968",
+RS-113-007,name,CIÉ 121 class,,,https://www.irishtractiongroup.com/loco/124,history society,124 - Irish Traction Group - 121 class locomotive,
+RS-113-007,kind,diesel,,,https://irrs.ie/wp-content/uploads/2025/02/IRRS_Factsheets_CIE.pdf,history society,"the B121 Class, which was delivered in 1961, were basically modified 950 h.p. switching (shunting) locomotives",
+RS-113-007,country,Ireland,,,https://steamtrainsireland.com/rpsi-collection/14/b134,history society,"In 1960, Córas Iompair Éireann (Irish Transport Company) ordered its Class 121 Bo-Bo locomotives",
+RS-113-007,railroad,Córas Iompair Éireann (CIÉ),,,https://steamtrainsireland.com/rpsi-collection/14/b134,history society,"In 1960, Córas Iompair Éireann (Irish Transport Company) ordered its Class 121 Bo-Bo locomotives",
+RS-113-007,maker,"General Motors Electro-Motive Division, La Grange, Illinois, USA",,,https://www.irishtractiongroup.com/loco/124,history society,"It was constructed by General Motors at their premises at La Grange, Illinois, USA.",
+RS-113-007,first_built,1961 (entered traffic 20 February 1961; No. 124 dated 1960 by its owner),,,https://steamtrainsireland.com/rpsi-collection/14/b134,history society,Entering traffic on 20th February 1961,
+RS-113-007,number_built,15 (whole class),,,https://www.irishtractiongroup.com/loco/124,history society,it was part of a class of 15 single cab Bo-Bo locomotives,
+RS-113-007,wheel_arrangement,Bo-Bo,,,https://www.irishtractiongroup.com/loco/124,history society,it was part of a class of 15 single cab Bo-Bo locomotives,
+RS-113-007,length,12.14 m,m,,https://steamtrainsireland.com/rpsi-collection/14/b134,history society,12.14m,
+RS-113-007,weight,64 tonnes (loading state not stated),tonnes,,https://steamtrainsireland.com/rpsi-collection/14/b134,history society,64 tonnes,
+RS-113-007,power,950 hp (GM 8-567CR),hp,,https://www.irishtractiongroup.com/loco/124,history society,a GM 8-567CR engine of 950 hp,
+RS-113-007,top_speed,"77 mph (124 km/h), not stated whether design or service",mph,,https://steamtrainsireland.com/rpsi-collection/14/b134,history society,124 kph / 77 mph,
+RS-113-007,top_speed,123.9,km/h,,https://steamtrainsireland.com/rpsi-collection/14/b134,converted,124 kph / 77 mph,
+RS-113-007,what_it_pulled,passenger and freight trains,,,https://www.irishtractiongroup.com/loco/124,history society,They hauled both passenger and freight services.,
+RS-113-007,known_faults,"single cab, so engines had to be turned at terminal stations",,,https://steamtrainsireland.com/rpsi-collection/14/b134,history society,"The main disadvantage with the 121s was the single end cab, meaning turning at terminal stations",
+RS-113-007,known_faults,poor driver visibility when running bonnet first,,,https://www.irishtractiongroup.com/loco/124,history society,due to problems encountered with driver visibility when running bonnet first,
+RS-113-007,retired,last two (124 and 134) 2008,,,https://www.irishtractiongroup.com/loco/124,history society,124 and 134 were finally withdrawn on 31st March 2008,
+RS-113-007,replaced_by,General Motors 201 class of 1994,,,https://www.irishtractiongroup.com/loco/124,history society,They were replaced by the new 201 class locomotives.,
+RS-113-007,survivors_today,No. 124 operational at Downpatrick (checked 2026-12-26),,,https://www.irishtractiongroup.com/loco/124,history society,Operational,
+RS-113-007,survivors_today,No. 134 under overhaul at Inchicore (checked 2026-12-26),,,https://steamtrainsireland.com/rpsi-collection/14/b134,history society,Undergoing overhaul,
+RS-113-008,name,CIÉ G611 class,,,https://www.irishtractiongroup.com/loco/g611,history society,G611 is a Deutz G Class locomotive,
+RS-113-008,kind,diesel,,,https://en.wikipedia.org/wiki/CI%C3%89_611_Class,Wikipedia,Diesel Hydraulic,
+RS-113-008,country,Ireland,,,https://www.irishtractiongroup.com/loco/g611,history society,CIE ordered this fleet for shunting and light branch line work.,
+RS-113-008,railroad,Córas Iompair Éireann (CIÉ),,,https://www.irishtractiongroup.com/loco/g611,history society,CIE ordered this fleet for shunting and light branch line work.,
+RS-113-008,maker,"Motorenfabrik Deutz, Cologne, Germany",,,https://www.irishtractiongroup.com/loco/g611,history society,"constructed between 1961/62 by Motorenfabrik Deutz at Köln, Germany.",
+RS-113-008,first_built,1961,,,https://www.irishtractiongroup.com/loco/g611,history society,"constructed between 1961/62 by Motorenfabrik Deutz at Köln, Germany.",
+RS-113-008,last_built,1962,,,https://www.irishtractiongroup.com/loco/g611,history society,"constructed between 1961/62 by Motorenfabrik Deutz at Köln, Germany.",
+RS-113-008,number_built,7 (whole class),,,https://www.irishtractiongroup.com/loco/g611,history society,one of seven G Class shunting locomotives,
+RS-113-008,wheel_arrangement,B (four-wheel),,,https://en.wikipedia.org/wiki/CI%C3%89_611_Class,Wikipedia,B,
+RS-113-008,track_gauge,"5 ft 3 in (1,600 mm)",mm,,https://en.wikipedia.org/wiki/CI%C3%89_611_Class,Wikipedia,"1,600 mm (5 ft 3 in)",
+RS-113-008,track_gauge,1600,mm,,https://en.wikipedia.org/wiki/CI%C3%89_611_Class,converted,"1,600 mm (5 ft 3 in)",
+RS-113-008,length,6.43 m (21 ft 1 in),m,,https://en.wikipedia.org/wiki/CI%C3%89_611_Class,Wikipedia,6.43 m (21 ft 1 in),
+RS-113-008,weight,22 tonnes (loading state not stated),tonnes,,https://www.irishtractiongroup.com/loco/g611,history society,22 tonnes,
+RS-113-008,power,160 hp (Deutz A8L 714),hp,,https://www.irishtractiongroup.com/loco/g611,history society,Deutz A8L 714 (160hp),
+RS-113-008,pulling_force,"12,000 lbf",lbf,,https://en.wikipedia.org/wiki/CI%C3%89_611_Class,Wikipedia,"12,000 lbf (53.38 kN)",
+RS-113-008,pulling_force,53.4,kN,,https://en.wikipedia.org/wiki/CI%C3%89_611_Class,converted,"12,000 lbf (53.38 kN)",
+RS-113-008,top_speed,"26 mph, not stated whether design or service",mph,,https://www.irishtractiongroup.com/loco/g611,history society,26mph,
+RS-113-008,top_speed,41.8,km/h,,https://www.irishtractiongroup.com/loco/g611,converted,26mph,
+RS-113-008,fuel_or_current,"diesel, with hydraulic transmission",,,https://en.wikipedia.org/wiki/CI%C3%89_611_Class,Wikipedia,Diesel Hydraulic,
+RS-113-008,what_it_pulled,"shunting and light branch line trains, such as the Loughrea branch",,,https://en.wikipedia.org/wiki/CI%C3%89_611_Class,Wikipedia,branch line duties such as the Loughrea branch line,
+RS-113-008,retired,1967 to 1977,,,https://en.wikipedia.org/wiki/CI%C3%89_611_Class,Wikipedia,withdrawn from service between 1967 and 1977,
+RS-113-008,survivors_today,4 preserved (page as of 2026-12-21),,,https://en.wikipedia.org/wiki/CI%C3%89_611_Class,Wikipedia,"Four preserved, remainder scrapped",
+RS-113-008,survivors_today,G611 at Downpatrick on restricted shunting use (checked 2026-12-26),,,https://www.irishtractiongroup.com/loco/g611,history society,It remains on restricted use for occasional low speed shunting moves until a major overhaul can be completed.,
+RS-113-009,name,CIÉ E421 class,,,https://www.downrail.co.uk/rollingstock/e421/,preserved railway,The class leader of the 14-strong ‘E Class’,
+RS-113-009,kind,diesel,,,https://en.wikipedia.org/wiki/CI%C3%89_421_Class,Wikipedia,Diesel-hydraulic,
+RS-113-009,country,Ireland,,,https://www.downrail.co.uk/rollingstock/e421/,preserved railway,CIÉ built E421 in their Inchicore Works in 1962.,
+RS-113-009,railroad,Córas Iompair Éireann (CIÉ),,,https://www.downrail.co.uk/rollingstock/e421/,preserved railway,CIÉ built E421 in their Inchicore Works in 1962.,
+RS-113-009,maker,"CIÉ, Inchicore Works, Dublin (Maybach engine)",,,https://www.downrail.co.uk/rollingstock/e421/,preserved railway,CIÉ built E421 in their Inchicore Works in 1962.,
+RS-113-009,maker,"CIÉ, Inchicore Works, Dublin (Maybach engine)",,,https://www.downrail.co.uk/rollingstock/e421/,preserved railway,Maybach of Germany supplied its prime mover.,
+RS-113-009,first_built,1962,,,https://www.downrail.co.uk/rollingstock/e421/,preserved railway,CIÉ built E421 in their Inchicore Works in 1962.,
+RS-113-009,last_built,1963,,,https://www.downrail.co.uk/rollingstock/e432/,preserved railway,CIÉ constructed E432 in 1963 at their Inchicore Works.,
+RS-113-009,number_built,14 (whole class),,,https://www.downrail.co.uk/rollingstock/e421/,preserved railway,The class leader of the 14-strong ‘E Class’,
+RS-113-009,wheel_arrangement,"C (three powered axles, unevenly spaced)",,,https://www.downrail.co.uk/rollingstock/e421/,preserved railway,wheel arrangement of three asymmetrically-arranged powered axles,
+RS-113-009,track_gauge,"5 ft 3 in (1,600 mm)",mm,,https://en.wikipedia.org/wiki/CI%C3%89_421_Class,Wikipedia,"1,600 mm (5 ft 3 in)",
+RS-113-009,track_gauge,1600,mm,,https://en.wikipedia.org/wiki/CI%C3%89_421_Class,converted,"1,600 mm (5 ft 3 in)",
+RS-113-009,length,9.56 m (31 ft 4 in),m,,https://en.wikipedia.org/wiki/CI%C3%89_421_Class,Wikipedia,9.56 m (31 ft 4 in),
+RS-113-009,weight,43.5 tonnes (loading state not stated),tonnes,,https://en.wikipedia.org/wiki/CI%C3%89_421_Class,Wikipedia,43.5 tonnes (42.8 long tons; 48.0 short tons),
+RS-113-009,power,420 hp (Maybach MD220),hp,,https://en.wikipedia.org/wiki/CI%C3%89_421_Class,Wikipedia,420 hp (310 kW),
+RS-113-009,pulling_force,"26,700 lbf starting",lbf,,https://en.wikipedia.org/wiki/CI%C3%89_421_Class,Wikipedia,"26,700 lbf (119 kN)",
+RS-113-009,pulling_force,118.8,kN,,https://en.wikipedia.org/wiki/CI%C3%89_421_Class,converted,"26,700 lbf (119 kN)",
+RS-113-009,top_speed,"design: 60 mph; service, as restricted: 25 mph",mph,,https://www.downrail.co.uk/rollingstock/e421/,preserved railway,CIÉ restricted the E class from its design speed of 60mph to just 25mph.,
+RS-113-009,top_speed,96.6,km/h,,https://www.downrail.co.uk/rollingstock/e421/,converted,CIÉ restricted the E class from its design speed of 60mph to just 25mph.,
+RS-113-009,fuel_or_current,"diesel, with hydraulic transmission",,,https://en.wikipedia.org/wiki/CI%C3%89_421_Class,Wikipedia,Diesel-hydraulic,
+RS-113-009,what_it_pulled,"shunting, mainly in the Dublin area; planned for branch line trains",,,https://www.downrail.co.uk/rollingstock/e432/,preserved railway,"The E Class worked as shunters, mainly in the Dublin area but also in Cork and Limerick.",
+RS-113-009,what_it_pulled,"shunting, mainly in the Dublin area; planned for branch line trains",,,https://www.downrail.co.uk/rollingstock/e432/,preserved railway,intended to run the E Class at 60mph on mixed traffic branch line trains.,
+RS-113-009,known_faults,E421 derailed at 60 mph near Newbridge; poor riding above 25 mph,,,https://www.downrail.co.uk/rollingstock/e421/,preserved railway,hurled itself off the tracks at 60mph near Newbridge in County Kildare.,
+RS-113-009,known_faults,E421 derailed at 60 mph near Newbridge; poor riding above 25 mph,,,https://en.wikipedia.org/wiki/CI%C3%89_421_Class,Wikipedia,they did not ride well when travelling at speeds over 40 km/h (25 mph),
+RS-113-009,retired,1979 to 1983,,,https://en.wikipedia.org/wiki/CI%C3%89_421_Class,Wikipedia,were withdrawn from service between 1979 and 1983,
+RS-113-009,survivors_today,3 preserved (page as of 2026-12-21),,,https://en.wikipedia.org/wiki/CI%C3%89_421_Class,Wikipedia,"3 preserved, remainder scrapped",
+RS-113-009,survivors_today,E421 on museum display at Downpatrick (checked 2026-12-26),,,https://www.downrail.co.uk/rollingstock/e421/,preserved railway,We have cosmetically restored E421 and placed it in the Gallery for all to enjoy.,
+RS-113-009,survivors_today,E432 stored at Downpatrick (checked 2026-12-26),,,https://www.downrail.co.uk/rollingstock/e432/,preserved railway,stored out of use in our yard,
+RS-113-010,name,CIÉ 141 class,,,https://www.irishtractiongroup.com/loco/146,history society,146 - Irish Traction Group - 141 class locomotive,
+RS-113-010,kind,diesel,,,https://en.wikipedia.org/wiki/CI%C3%89_141_Class,Wikipedia,Diesel–electric,
+RS-113-010,country,Ireland,,,https://www.irishtractiongroup.com/loco/146,history society,"built for the Irish State owned transport company, Coras Iompair Éireann (CIE)",
+RS-113-010,railroad,Córas Iompair Éireann (CIÉ),,,https://www.irishtractiongroup.com/loco/146,history society,"built for the Irish State owned transport company, Coras Iompair Éireann (CIE)",
+RS-113-010,maker,"General Motors, La Grange, Illinois, USA",,,https://www.irishtractiongroup.com/loco/146,history society,"by General Motors at their premises at La Grange, Illinois, USA in 1962",
+RS-113-010,maker,"General Motors, La Grange, Illinois, USA",,,https://www.oireachtas.ie/ga/debates/debate/dail/1962-06-06/16/,other site,"the contract for the supply of 37 locomotives was awarded to General Motors Corporation, U.S.",
+RS-113-010,first_built,1962,,,https://www.irishtractiongroup.com/loco/146,history society,"by General Motors at their premises at La Grange, Illinois, USA in 1962",
+RS-113-010,number_built,37 (whole class),,,https://www.irishtractiongroup.com/loco/146,history society,was one of 37 141 class locos built,
+RS-113-010,wheel_arrangement,Bo-Bo,,,https://en.wikipedia.org/wiki/CI%C3%89_141_Class,Wikipedia,Bo′Bo′,
+RS-113-010,track_gauge,"5 ft 3 in (1,600 mm)",ft in,,https://en.wikipedia.org/wiki/CI%C3%89_141_Class,Wikipedia,"5 ft 3 in (1,600 mm)",
+RS-113-010,track_gauge,1600,mm,,https://en.wikipedia.org/wiki/CI%C3%89_141_Class,converted,"5 ft 3 in (1,600 mm)",
+RS-113-010,length,13.42 m (44 ft 0 in),m,,https://en.wikipedia.org/wiki/CI%C3%89_141_Class,Wikipedia,13.42 m (44 ft 0 in),
+RS-113-010,weight,62 tonnes (owner of No. 146; loading state not stated); 67 tonnes (Wikipedia),tonnes,,https://www.irishtractiongroup.com/loco/146,history society,62 tonnes,
+RS-113-010,weight,62 tonnes (owner of No. 146; loading state not stated); 67 tonnes (Wikipedia),tonnes,,https://en.wikipedia.org/wiki/CI%C3%89_141_Class,Wikipedia,67 tonnes (66 long tons; 74 short tons),
+RS-113-010,power,950 hp (GM 8-567CR),hp,,https://www.irishtractiongroup.com/loco/146,history society,fitted with a 950 hp GM 8-567CR engine,
+RS-113-010,pulling_force,"44,000 lbf starting (printed with 197 kN)",lbf,,https://en.wikipedia.org/wiki/CI%C3%89_141_Class,Wikipedia,"197 kN (44,000 lbf) starting",
+RS-113-010,pulling_force,195.7,kN,,https://en.wikipedia.org/wiki/CI%C3%89_141_Class,converted,"197 kN (44,000 lbf) starting",
+RS-113-010,top_speed,"75 mph, not stated whether design or service",mph,,https://www.irishtractiongroup.com/loco/146,history society,75mph,
+RS-113-010,top_speed,120.7,km/h,,https://www.irishtractiongroup.com/loco/146,converted,75mph,
+RS-113-010,fuel_or_current,"diesel, with electric transmission",,,https://en.wikipedia.org/wiki/CI%C3%89_141_Class,Wikipedia,Diesel–electric,
+RS-113-010,what_it_pulled,"local and express passenger, freight and engineering trains",,,https://www.irishtractiongroup.com/loco/146,history society,"operating both local and express passenger, and also freight and engineering services",
+RS-113-010,retired,1993 to 2011,,,https://en.wikipedia.org/wiki/CI%C3%89_141_Class,Wikipedia,1993–2011,
+RS-113-010,survivors_today,8 preserved (page as of 2026-12-21),,,https://en.wikipedia.org/wiki/CI%C3%89_141_Class,Wikipedia,"8 preserved, 29 scrapped",
+RS-113-010,survivors_today,No. 146 operational at Downpatrick (checked 2026-12-26),,,https://www.irishtractiongroup.com/loco/146,history society,She is based at Downpatrick.,
+RS-113-011,name,Bord na Móna Wagonmaster (Hunslet),,,https://shop.irsociety.co.uk/Archives/22/Wagonmaster.htm,engineering journal,WAGONMASTER,
+RS-113-011,kind,diesel,,,https://shop.irsociety.co.uk/Archives/22/Wagonmaster.htm,engineering journal,these 0−4−0 diesel hydraulic locomotives,
+RS-113-011,country,Ireland,,,https://shop.irsociety.co.uk/Archives/22/Wagonmaster.htm,engineering journal,The Irish Peat Commission (Bord na Mona),
+RS-113-011,railroad,Bord na Móna (Irish peat board) bog railways,,,https://shop.irsociety.co.uk/Archives/22/Wagonmaster.htm,engineering journal,The Irish Peat Commission (Bord na Mona),
+RS-113-011,maker,"Hunslet, Leeds",,,https://shop.irsociety.co.uk/Archives/22/Wagonmaster.htm,engineering journal,The first locomotive was despatched from Leeds fully erected on 8th November 1962,
+RS-113-011,first_built,1962,,,https://shop.irsociety.co.uk/Archives/22/Wagonmaster.htm,engineering journal,The first locomotive was despatched from Leeds fully erected on 8th November 1962,
+RS-113-011,number_built,"25 in the first batch, 28 more ordered on 30 December 1963",,,https://shop.irsociety.co.uk/Archives/22/Wagonmaster.htm,engineering journal,the initial batch of twenty-five was completed just over twelve months later,
+RS-113-011,number_built,"25 in the first batch, 28 more ordered on 30 December 1963",,,https://shop.irsociety.co.uk/Archives/22/Wagonmaster.htm,engineering journal,A second batch of twenty-eight was ordered on 30th December 1963,
+RS-113-011,wheel_arrangement,0-4-0,,,https://shop.irsociety.co.uk/Archives/22/Wagonmaster.htm,engineering journal,these 0−4−0 diesel hydraulic locomotives,
+RS-113-011,power,"80 hp at 2,250 rpm (Ford 590E six-cylinder engine)",hp,,https://shop.irsociety.co.uk/Archives/22/Wagonmaster.htm,engineering journal,"driven by a 6-cylinder Ford 590E diesel engine developing 80hp at 2,250rpm",
+RS-113-011,pulling_force,"6,300 lb maximum tractive effort",lbf,,https://shop.irsociety.co.uk/Archives/22/Wagonmaster.htm,engineering journal,"a maximum tractive effort of 6,300lbs",
+RS-113-011,pulling_force,28.0,kN,,https://shop.irsociety.co.uk/Archives/22/Wagonmaster.htm,converted,"a maximum tractive effort of 6,300lbs",
+RS-113-011,top_speed,15.3 mph in highest gear,mph,,https://shop.irsociety.co.uk/Archives/22/Wagonmaster.htm,engineering journal,"Forward and reverse speeds of 2.4, 4.95, 9.1 and 15..3 mph are available",
+RS-113-011,top_speed,24.6,km/h,,https://shop.irsociety.co.uk/Archives/22/Wagonmaster.htm,converted,"Forward and reverse speeds of 2.4, 4.95, 9.1 and 15..3 mph are available",
+RS-113-011,fuel_or_current,"diesel, with hydraulic transmission",,,https://shop.irsociety.co.uk/Archives/22/Wagonmaster.htm,engineering journal,these 0−4−0 diesel hydraulic locomotives,
+RS-113-011,what_it_pulled,loads: able to start 90 tons on a 1 in 50 grade or 340 tons on the level,tons,,https://shop.irsociety.co.uk/Archives/22/Wagonmaster.htm,engineering journal,capable of starting a 90-ton train on a 1 in 50 grade or 340 tons on level track,
+RS-113-012,name,CIÉ 181 class,,,https://www.irishtractiongroup.com/loco/190,history society,190 - Irish Traction Group - 181 class locomotive,
+RS-113-012,kind,diesel,,,https://en.wikipedia.org/wiki/CI%C3%89_181_Class,Wikipedia,Diesel–electric,
+RS-113-012,country,Ireland,,,https://www.irishtractiongroup.com/loco/190,history society,B190 entered traffic with CIE on 3rd December 1966,
+RS-113-012,railroad,Córas Iompair Éireann (CIÉ),,,https://www.irishtractiongroup.com/loco/190,history society,B190 entered traffic with CIE on 3rd December 1966,
+RS-113-012,maker,"General Motors Electro-Motive Division, La Grange, Illinois, USA",,,https://www.irishtractiongroup.com/loco/190,history society,"at their premises at La Grange, Illinois, USA in 1966",
+RS-113-012,first_built,1966,,,https://irrs.ie/wp-content/uploads/2025/02/IRRS_Factsheets_CIE.pdf,history society,A third batch of GM locomotives (B181 Class) were delivered in 1966.,
+RS-113-012,number_built,12 (whole class),,,https://www.irishtractiongroup.com/loco/190,history society,a class of 12 Bo-Bo locomotives,
+RS-113-012,wheel_arrangement,Bo-Bo,,,https://www.irishtractiongroup.com/loco/190,history society,a class of 12 Bo-Bo locomotives,
+RS-113-012,track_gauge,"5 ft 3 in (1,600 mm)",ft in,,https://en.wikipedia.org/wiki/CI%C3%89_181_Class,Wikipedia,"5 ft 3 in (1,600 mm)",
+RS-113-012,track_gauge,1600,mm,,https://en.wikipedia.org/wiki/CI%C3%89_181_Class,converted,"5 ft 3 in (1,600 mm)",
+RS-113-012,length,13.42 m (44 ft 0 in),m,,https://en.wikipedia.org/wiki/CI%C3%89_181_Class,Wikipedia,13.42 m (44 ft 0 in),
+RS-113-012,weight,67 tonnes (loading state not stated),tonnes,,https://www.irishtractiongroup.com/loco/190,history society,67 tonnes,
+RS-113-012,power,"1,100 hp (EMD 8-645E)",hp,,https://en.wikipedia.org/wiki/CI%C3%89_181_Class,Wikipedia,They were fitted with an EMD 8-645E engine of 1100 hp,
+RS-113-012,pulling_force,"38,000 lbf starting (printed with 170 kN)",lbf,,https://en.wikipedia.org/wiki/CI%C3%89_181_Class,Wikipedia,"170 kN (38,000 lbf) starting",
+RS-113-012,pulling_force,169.0,kN,,https://en.wikipedia.org/wiki/CI%C3%89_181_Class,converted,"170 kN (38,000 lbf) starting",
+RS-113-012,top_speed,"75 mph (owner of No. 190); 89 mph (143 km/h, Wikipedia); neither says design or service",mph,,https://www.irishtractiongroup.com/loco/190,history society,75mph,
+RS-113-012,top_speed,120.7,km/h,,https://www.irishtractiongroup.com/loco/190,converted,75mph,
+RS-113-012,top_speed,"75 mph (owner of No. 190); 89 mph (143 km/h, Wikipedia); neither says design or service",mph,,https://en.wikipedia.org/wiki/CI%C3%89_181_Class,Wikipedia,143 km/h (89 mph),
+RS-113-012,top_speed,143.2,km/h,,https://en.wikipedia.org/wiki/CI%C3%89_181_Class,converted,143 km/h (89 mph),
+RS-113-012,fuel_or_current,"diesel, with electric transmission",,,https://en.wikipedia.org/wiki/CI%C3%89_181_Class,Wikipedia,Diesel–electric,
+RS-113-012,capacity,fuel: 500 gallons (printed with 1890 litres),litres,,https://en.wikipedia.org/wiki/CI%C3%89_181_Class,Wikipedia,500 Gallons (1890 litres),
+RS-113-012,what_it_pulled,"local and express passenger, freight and engineering trains",,,https://www.irishtractiongroup.com/loco/190,history society,"They operated both local and express passenger, and also freight and engineering services.",
+RS-113-012,retired,No. 190: November 2009,,,https://www.irishtractiongroup.com/loco/190,history society,It finally came out of service in November 2009.,
+RS-113-012,survivors_today,"1, No. 190 (page as of 2026-12-21)",,,https://en.wikipedia.org/wiki/CI%C3%89_181_Class,Wikipedia,"One preserved (190), remainder scrapped",
+RS-113-012,survivors_today,No. 190 kept at Downpatrick (checked 2026-12-26),,,https://www.irishtractiongroup.com/loco/190,history society,Downpatrick & County Down Railway,
+RS-113-013,name,NIR 1 class (DH class),,,https://www.irishtractiongroup.com/?p=77,history society,The ‘DH’ class comprised three locomotives,
+RS-113-013,kind,diesel,,,https://irrs.ie/wp-content/uploads/2018/06/IRRS_Factsheets_NIR.pdf,history society,In August 1969 the first of three 0-6-0 diesel hydraulic locomotives arrived in Belfast.,
+RS-113-013,country,Ireland,,,https://www.irishtractiongroup.com/?p=77,history society,constructed in 1968/69 for Northern Ireland Railways (NIR),
+RS-113-013,railroad,Northern Ireland Railways (NIR),,,https://www.irishtractiongroup.com/?p=77,history society,constructed in 1968/69 for Northern Ireland Railways (NIR),
+RS-113-013,maker,"English Electric, Vulcan Foundry, Newton-le-Willows",,,https://www.irishtractiongroup.com/?p=77,history society,"by the English Electric (EE) Co. Limited, at their Vulcan Foundry, Newton-Le-Willows, Lancashire.",
+RS-113-013,first_built,1968/69 (No. 1 in service 31 July 1969),,,https://www.irishtractiongroup.com/?p=77,history society,constructed in 1968/69 for Northern Ireland Railways (NIR),
+RS-113-013,first_built,1968/69 (No. 1 in service 31 July 1969),,,https://www.irishtractiongroup.com/?p=77,history society,locomotive 1 entering service on 31st July 1969,
+RS-113-013,last_built,1969,,,https://www.irishtractiongroup.com/?p=77,history society,constructed in 1968/69 for Northern Ireland Railways (NIR),
+RS-113-013,number_built,3 (whole class),,,https://www.irishtractiongroup.com/?p=77,history society,The ‘DH’ class comprised three locomotives,
+RS-113-013,wheel_arrangement,0-6-0,,,https://irrs.ie/wp-content/uploads/2018/06/IRRS_Factsheets_NIR.pdf,history society,In August 1969 the first of three 0-6-0 diesel hydraulic locomotives arrived in Belfast.,
+RS-113-013,track_gauge,"5 ft 3 in (1,600 mm)",ft in,,https://en.wikipedia.org/wiki/NIR_1_Class,Wikipedia,"5 ft 3 in (1,600 mm) Northern Ireland",
+RS-113-013,track_gauge,1600,mm,,https://en.wikipedia.org/wiki/NIR_1_Class,converted,"5 ft 3 in (1,600 mm) Northern Ireland",
+RS-113-013,weight,42.5 tonnes (loading state not stated),tonnes,,https://en.wikipedia.org/wiki/NIR_1_Class,Wikipedia,They weighed 42.5 tonnes (41.83 long tons; 46.85 short tons),
+RS-113-013,power,620 hp (Dorman 12QTV),hp,,https://www.irishtractiongroup.com/?p=77,history society,fitted with a Dorman 12QTV engine of 620 hp,
+RS-113-013,pulling_force,"25,000 lbf",lbf,,https://en.wikipedia.org/wiki/NIR_1_Class,Wikipedia,"25,000 lbf (111.21 kN)",
+RS-113-013,pulling_force,111.2,kN,,https://en.wikipedia.org/wiki/NIR_1_Class,converted,"25,000 lbf (111.21 kN)",
+RS-113-013,top_speed,"29 mph, not stated whether design or service",mph,,https://en.wikipedia.org/wiki/NIR_1_Class,Wikipedia,had a maximum speed of 29 mph (47 km/h),
+RS-113-013,top_speed,46.7,km/h,,https://en.wikipedia.org/wiki/NIR_1_Class,converted,had a maximum speed of 29 mph (47 km/h),
+RS-113-013,fuel_or_current,"diesel, with hydraulic transmission",,,https://irrs.ie/wp-content/uploads/2018/06/IRRS_Factsheets_NIR.pdf,history society,were fitted with Dorman 620 h.p. engines and hydraulic transmission.,
+RS-113-013,what_it_pulled,"engineering trains and shunting at York Road, Belfast; trip freights",,,https://irrs.ie/wp-content/uploads/2018/06/IRRS_Factsheets_NIR.pdf,history society,"They were principally intended to work engineering trains and shunting duties at York Road,",
+RS-113-013,what_it_pulled,"engineering trains and shunting at York Road, Belfast; trip freights",,,https://en.wikipedia.org/wiki/NIR_1_Class,Wikipedia,"obtained primarily for shunting work, trip freights and engineer's trains",
+RS-113-013,known_faults,engines overheated regularly,,,https://en.wikipedia.org/wiki/NIR_1_Class,Wikipedia,problems with the engines overheating regularly while in service,
+RS-113-013,retired,No. 1 laid up in 1986; all in store by the late 1980s,,,https://www.irishtractiongroup.com/?p=77,history society,locomotive 1 was eventually laid up in 1986,
+RS-113-013,retired,No. 1 laid up in 1986; all in store by the late 1980s,,,https://en.wikipedia.org/wiki/NIR_1_Class,Wikipedia,All three were put into store during the late 1980s,
+RS-113-013,survivors_today,"No. 1 stored at Merthyr Tydfil, South Wales; Nos. 2 and 3 exported to Sri Lanka in 2006 (undated page, checked 2026-12-26)",,,https://www.irishtractiongroup.com/?p=77,history society,"is currently stored at their premises in Merthyr Tydfil, South Wales",
+RS-113-013,survivors_today,"No. 1 stored at Merthyr Tydfil, South Wales; Nos. 2 and 3 exported to Sri Lanka in 2006 (undated page, checked 2026-12-26)",,,https://www.irishtractiongroup.com/?p=77,history society,In May 2006 locomotives 2 and 3 were exported to Sri Lanka for use at a cement factory in the Puttalam area,
+RS-113-014,name,NIR 101 class (Hunslet),,,https://www.steamtrainsireland.com/storage/publications/fft58.pdf,history society,NIR Hunslet Bo-Bo diesel electric loco.,
+RS-113-014,kind,diesel,,,https://www.steamtrainsireland.com/storage/publications/fft58.pdf,history society,NIR Hunslet Bo-Bo diesel electric loco.,
+RS-113-014,country,Ireland,,,https://irrs.ie/wp-content/uploads/2018/06/IRRS_Factsheets_NIR.pdf,history society,the three locomotives were shipped to Belfast in June 1970,
+RS-113-014,railroad,Northern Ireland Railways (NIR),,,https://www.steamtrainsireland.com/storage/publications/fft58.pdf,history society,NIR Hunslet Bo-Bo diesel electric loco.,
+RS-113-014,maker,Hunslet Engine Company,,,https://en.wikipedia.org/wiki/NIR_101_Class,Wikipedia,Hunslet Engine Company,
+RS-113-014,first_built,1970,,,https://en.wikipedia.org/wiki/NIR_101_Class,Wikipedia,March–June 1970,
+RS-113-014,number_built,3 (whole class),,,https://irrs.ie/wp-content/uploads/2018/06/IRRS_Factsheets_NIR.pdf,history society,"three 1,350 h.p. main line diesel electric locomotives to work a revamped 'Enterprise' service.",
+RS-113-014,wheel_arrangement,Bo-Bo,,,https://irrs.ie/wp-content/uploads/2018/06/IRRS_Factsheets_NIR.pdf,history society,"Mechanically similar to BR’s Class 20 locomotives, they had a Bo-Bo wheel arrangement,",
+RS-113-014,track_gauge,"5 ft 3 in (1,600 mm)",mm,,https://en.wikipedia.org/wiki/NIR_101_Class,Wikipedia,"1,600 mm (5 ft 3 in)",
+RS-113-014,track_gauge,1600,mm,,https://en.wikipedia.org/wiki/NIR_101_Class,converted,"1,600 mm (5 ft 3 in)",
+RS-113-014,length,over buffers: 45 ft 2 in,ft in,,https://en.wikipedia.org/wiki/NIR_101_Class,Wikipedia,"45 ft 2 in (13,770 mm)",
+RS-113-014,length,13.767,m,,https://en.wikipedia.org/wiki/NIR_101_Class,converted,"45 ft 2 in (13,770 mm)",
+RS-113-014,weight,68 long tons in service,long tons,,https://en.wikipedia.org/wiki/NIR_101_Class,Wikipedia,68 long tons (69 t),
+RS-113-014,weight,69.1,t,,https://en.wikipedia.org/wiki/NIR_101_Class,converted,68 long tons (69 t),
+RS-113-014,power,"1,350 hp (English Electric 8CSVT Mk II)",hp,,https://irrs.ie/wp-content/uploads/2018/06/IRRS_Factsheets_NIR.pdf,history society,"three 1,350 h.p. main line diesel electric locomotives to work a revamped 'Enterprise' service.",
+RS-113-014,pulling_force,"42,000 lbf starting",lbf,,https://en.wikipedia.org/wiki/NIR_101_Class,Wikipedia,"42,000 lbf (190 kN)",
+RS-113-014,pulling_force,186.8,kN,,https://en.wikipedia.org/wiki/NIR_101_Class,converted,"42,000 lbf (190 kN)",
+RS-113-014,pulling_force,"25,200 lbf continuous",lbf,,https://en.wikipedia.org/wiki/NIR_101_Class,Wikipedia,"25,200 lbf (112 kN)",
+RS-113-014,pulling_force,112.1,kN,,https://en.wikipedia.org/wiki/NIR_101_Class,converted,"25,200 lbf (112 kN)",
+RS-113-014,top_speed,design: 80 mph,mph,,https://irrs.ie/wp-content/uploads/2018/06/IRRS_Factsheets_NIR.pdf,history society,were double cabbed and could run at up to 80 m.p.h.,
+RS-113-014,top_speed,128.7,km/h,,https://irrs.ie/wp-content/uploads/2018/06/IRRS_Factsheets_NIR.pdf,converted,were double cabbed and could run at up to 80 m.p.h.,
+RS-113-014,fuel_or_current,"diesel, with electric transmission",,,https://en.wikipedia.org/wiki/NIR_101_Class,Wikipedia,Diesel-electric,
+RS-113-014,what_it_pulled,Enterprise passenger trains between Belfast and Dublin,,,https://en.wikipedia.org/wiki/NIR_101_Class,Wikipedia,designed for the Enterprise passenger services between Belfast and Dublin,
+RS-113-014,known_faults,regular failures in service,,,https://en.wikipedia.org/wiki/NIR_101_Class,Wikipedia,suffering from regular failures in service,
+RS-113-014,retired,"103 in 1989, 102 in 1998",,,https://en.wikipedia.org/wiki/NIR_101_Class,Wikipedia,the first in 1989 (103) and the last in 1998 (102),
+RS-113-014,survivors_today,"No. 102 Falcon on static display at the Ulster Folk & Transport Museum, Cultra (page as of 2026-12-21)",,,https://en.wikipedia.org/wiki/NIR_101_Class,Wikipedia,On static display at the Ulster Folk & Transport Museum,
+RS-113-014,survivors_today,other two scrapped,,,https://en.wikipedia.org/wiki/NIR_101_Class,Wikipedia,"1 preserved, 2 scrapped",
+RS-113-015,name,CIÉ 071 class (and NIR 111 class),,,https://en.wikipedia.org/wiki/CI%C3%89_071_Class,Wikipedia,locomotives are identical to CIÉ's 071 Class.,
+RS-113-015,kind,diesel,,,https://en.wikipedia.org/wiki/CI%C3%89_071_Class,Wikipedia,Diesel–electric,
+RS-113-015,country,Ireland,,,https://www.railwaymagazine.co.uk/3745/from-our-archive-master-of-mixed-traffic-forty-years-of-irelands-big-gms/,magazine,In mid-1974 CIÉ put out a request for tenders,
+RS-113-015,railroad,Córas Iompair Éireann (CIÉ); also Northern Ireland Railways,,,https://irrs.ie/wp-content/uploads/2018/06/IRRS_Factsheets_NIR.pdf,history society,"The new locomotives were identical to CIÉ’s 071 Class and were delivered to North Wall on 16th December, 1980,",
+RS-113-015,maker,"General Motors Electro-Motive Division, La Grange, Illinois, USA",,,https://en.wikipedia.org/wiki/CI%C3%89_071_Class,Wikipedia,"General Motors Electro Motive Division, La Grange, Illinois, USA",
+RS-113-015,first_built,1976 (CIÉ); 1980 (NIR),,,https://en.wikipedia.org/wiki/CI%C3%89_071_Class,Wikipedia,1976 (CIÉ 071-088); 1978 (JŽ/ŽS); 1980 (NIR 111/112); 1984 (NIR 113);,
+RS-113-015,last_built,1984 (NIR 113),,,https://en.wikipedia.org/wiki/CI%C3%89_071_Class,Wikipedia,1976 (CIÉ 071-088); 1978 (JŽ/ŽS); 1980 (NIR 111/112); 1984 (NIR 113);,
+RS-113-015,number_built,18 for CIÉ; 3 for NIR,,,https://irrs.ie/wp-content/uploads/2025/02/IRRS_Factsheets_CIE.pdf,history society,"Eighteen new locomotives, again from General Motors, were introduced in 1977.",
+RS-113-015,number_built,18 for CIÉ; 3 for NIR,,,https://en.wikipedia.org/wiki/CI%C3%89_071_Class,Wikipedia,18 (CIÉ/IÉ); 3 (NIR); 4 (JŽ/ŽS/SV);,
+RS-113-015,wheel_arrangement,Co-Co,,,https://irrs.ie/wp-content/uploads/2025/02/IRRS_Factsheets_CIE.pdf,history society,"Visually resembling a stretched 141/181 Class, the new locomotives had a Co-Co wheel arrangement",
+RS-113-015,track_gauge,"5 ft 3 in (1,600 mm)",mm,,https://en.wikipedia.org/wiki/CI%C3%89_071_Class,Wikipedia,"1,600 mm (5 ft 3 in)",
+RS-113-015,track_gauge,1600,mm,,https://en.wikipedia.org/wiki/CI%C3%89_071_Class,converted,"1,600 mm (5 ft 3 in)",
+RS-113-015,length,17.37 m (57 ft 0 in),m,,https://en.wikipedia.org/wiki/CI%C3%89_071_Class,Wikipedia,17.37 m (57 ft 0 in),
+RS-113-015,weight,99 t (loading state not stated),t,,https://en.wikipedia.org/wiki/CI%C3%89_071_Class,Wikipedia,99 t (97 long tons; 109 short tons),
+RS-113-015,power,"2,475 hp gross, 2,250 hp for traction",hp,,https://www.railwaymagazine.co.uk/3745/from-our-archive-master-of-mixed-traffic-forty-years-of-irelands-big-gms/,magazine,"Of the 2,475hp gross developed by the engine, 2,250hp was available for traction",
+RS-113-015,pulling_force,"55,000 lbf starting (printed with 245 kN)",lbf,,https://en.wikipedia.org/wiki/CI%C3%89_071_Class,Wikipedia,"245 kN (55,000 lbf)",
+RS-113-015,pulling_force,244.7,kN,,https://en.wikipedia.org/wiki/CI%C3%89_071_Class,converted,"245 kN (55,000 lbf)",
+RS-113-015,top_speed,90 mph (145 km/h) maximum,mph,,https://en.wikipedia.org/wiki/CI%C3%89_071_Class,Wikipedia,145 km/h (90 mph),
+RS-113-015,top_speed,144.8,km/h,,https://en.wikipedia.org/wiki/CI%C3%89_071_Class,converted,145 km/h (90 mph),
+RS-113-015,top_speed,"service, 2026: 120 km/h running light, 80 km/h on certain freight trains",km/h,2026,https://www.irishrail.ie/en-ie/about-us/iarnrod-eireann-fleet/locomotives-fleet,railway company,120 km/h (while travelling light) and 80 km/h when operating certain freight services,
+RS-113-015,fuel_or_current,"diesel, with electric transmission",,,https://en.wikipedia.org/wiki/CI%C3%89_071_Class,Wikipedia,Diesel–electric,
+RS-113-015,capacity,"fuel: 3,600 L (790 imp gal)",L,,https://en.wikipedia.org/wiki/CI%C3%89_071_Class,Wikipedia,"3,600 L (790 imp gal; 950 US gal)",
+RS-113-015,what_it_pulled,fast express trains from Dublin when new,,,https://www.railwaymagazine.co.uk/3745/from-our-archive-master-of-mixed-traffic-forty-years-of-irelands-big-gms/,magazine,taking over almost all of the fastest express services on routes radiating from Dublin,
+RS-113-015,what_it_pulled,later freight and permanent way trains,,,https://en.wikipedia.org/wiki/CI%C3%89_071_Class,Wikipedia,The locomotives remained in service for freight and permanent way trains.,
+RS-113-015,survivors_today,18 in service with Irish Rail (checked 2026-12-26),,,https://www.irishrail.ie/en-ie/about-us/iarnrod-eireann-fleet/locomotives-fleet,railway company,18,
+RS-113-016,name,"Iarnród Éireann 201 class (General Motors, 1994)",,,https://irrs.ie/wp-content/uploads/2018/06/IRRS_Factsheets_IE.pdf,history society,"201 Class No. 201, arrived in Dublin on 9th June 1994.",
+RS-113-016,kind,diesel,,,https://irrs.ie/wp-content/uploads/2018/06/IRRS_Factsheets_IE.pdf,history society,"The first of ten 3,200 h.p. diesel locomotives ordered from General Motors in 1992",
+RS-113-016,country,Ireland,,,https://www.raiu.ie/assets/files/pdf/200707_locomotive_224.pdf,other site,"201 Locomotives were manufactured by GM, in Canada, and entered service in Ireland in 1994.",
+RS-113-016,railroad,Iarnród Éireann (Irish Rail); also Northern Ireland Railways,,,https://en.wikipedia.org/wiki/I%C3%89_201_Class,Wikipedia,32 Irish Rail and 2 Northern Ireland Railways,
+RS-113-016,maker,"General Motors Diesel, London, Ontario, Canada",,,https://en.wikipedia.org/wiki/I%C3%89_201_Class,Wikipedia,"General Motors Diesel, London, Ontario, Canada",
+RS-113-016,first_built,1994,,,https://irrs.ie/wp-content/uploads/2018/06/IRRS_Factsheets_IE.pdf,history society,"201 Class No. 201, arrived in Dublin on 9th June 1994.",
+RS-113-016,first_built,1994,,,https://irrs.ie/wp-content/uploads/2018/06/IRRS_Factsheets_IE.pdf,history society,"this consignment was not landed at the North Wall, but instead at Dublin Airport",
+RS-113-016,last_built,1995,,,https://www.irishrail.ie/en-ie/about-us/iarnrod-eireann-fleet/locomotives-fleet,railway company,1994 - 1995,
+RS-113-016,number_built,"34 (32 for Irish Rail, 2 for Northern Ireland Railways)",,,https://en.wikipedia.org/wiki/I%C3%89_201_Class,Wikipedia,32 Irish Rail and 2 Northern Ireland Railways,
+RS-113-016,wheel_arrangement,Co-Co (printed as C-C),,,https://en.wikipedia.org/wiki/I%C3%89_201_Class,Wikipedia,C-C,
+RS-113-016,track_gauge,"5 ft 3 in (1,600 mm)",mm,,https://en.wikipedia.org/wiki/I%C3%89_201_Class,Wikipedia,"1,600 mm (5 ft 3 in)",
+RS-113-016,track_gauge,1600,mm,,https://en.wikipedia.org/wiki/I%C3%89_201_Class,converted,"1,600 mm (5 ft 3 in)",
+RS-113-016,length,68 ft 9 in,ft in,,https://www.raiu.ie/assets/files/pdf/200707_locomotive_224.pdf,other site,is 68 feet 9 inches (20.95 metres (m)) long and 8 feet 8 inches (2.64 m) wide.,
+RS-113-016,length,20.955,m,,https://www.raiu.ie/assets/files/pdf/200707_locomotive_224.pdf,converted,is 68 feet 9 inches (20.95 metres (m)) long and 8 feet 8 inches (2.64 m) wide.,
+RS-113-016,weight,"107 tons (108,717 kg)",tons,,https://www.raiu.ie/assets/files/pdf/200707_locomotive_224.pdf,other site,"A 201 Locomotive weighs 107 Tons (108,717kg)",
+RS-113-016,weight,108.7,t,,https://www.raiu.ie/assets/files/pdf/200707_locomotive_224.pdf,converted,"A 201 Locomotive weighs 107 Tons (108,717kg)",
+RS-113-016,power,"3,200 hp gross (EMD 12-710G3B)",hp,,https://en.wikipedia.org/wiki/I%C3%89_201_Class,Wikipedia,"3,200 hp (2,400 kW) gross",
+RS-113-016,top_speed,service: 160 km/h with Mark 4 coaches,km/h,,https://www.irishrail.ie/en-ie/about-us/iarnrod-eireann-fleet/locomotives-fleet,railway company,160 km/h (while hauling MKIV rolling stock),
+RS-113-016,top_speed,register maximum for the two Northern Ireland engines: 90 mph,mph,2022,https://www.infrastructure-ni.gov.uk/sites/default/files/publications/infrastructure/dfi-national-vehicle-register-oct22.pdf,other site,90mph (144kph),
+RS-113-016,top_speed,144.8,km/h,2022,https://www.infrastructure-ni.gov.uk/sites/default/files/publications/infrastructure/dfi-national-vehicle-register-oct22.pdf,converted,90mph (144kph),
+RS-113-016,fuel_or_current,"diesel, with electric transmission",,,https://en.wikipedia.org/wiki/I%C3%89_201_Class,Wikipedia,Diesel–electric,
+RS-113-016,capacity,"fuel: 4,500 litres (990 imp gal)",litres,,https://en.wikipedia.org/wiki/I%C3%89_201_Class,Wikipedia,"4,500 litres (990 imp gal; 1,200 US gal)",
+RS-113-016,what_it_pulled,"Mark 4 and De Dietrich intercity trains, and freight",,,https://www.irishrail.ie/en-ie/about-us/iarnrod-eireann-fleet/locomotives-fleet,railway company,are used to power the MKIV and De Dietrich InterCity services,
+RS-113-016,known_faults,engine fires and bogie cracks,,,https://en.wikipedia.org/wiki/I%C3%89_201_Class,Wikipedia,IÉ had had problems with engine fires and bogie cracks,
+RS-113-016,known_faults,"chassis plate fracture on No. 224, traced to a weld",,,https://www.raiu.ie/assets/files/pdf/200707_locomotive_224.pdf,other site,the welder unnecessarily continued the weld from the Bed Plate into the Chassis Plate,
+RS-113-016,survivors_today,23 in service with Irish Rail (checked 2026-12-26),,,https://www.irishrail.ie/en-ie/about-us/iarnrod-eireann-fleet/locomotives-fleet,railway company,23,
+RS-113-017,name,ÖBB Class 2016,,,https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/Datenblatt_Tfz_2016.pdf%7C{{,railway company,Baureihe 2016,Class 2016
+RS-113-017,kind,diesel,,,https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/Datenblatt_Tfz_2016.pdf%7C{{,railway company,Triebfahrzeugart Dieselelektrische Universallokomotive,Type of traction unit: diesel-electric universal locomotive
+RS-113-017,country,Austria,,,https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/Datenblatt_Tfz_2016.pdf%7C{{,railway company,"ÖBB-Produktion Gesellschaft mbH, Firmensitz: A-1100 Wien Am Hauptbahnhof 2.","ÖBB-Produktion company, registered office: A-1100 Vienna, Am Hauptbahnhof 2."
+RS-113-017,railroad,Austrian Federal Railways (ÖBB),,,https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/Datenblatt_Tfz_2016.pdf%7C{{,railway company,"ÖBB-Produktion Gesellschaft mbH, Firmensitz: A-1100 Wien Am Hauptbahnhof 2.","ÖBB-Produktion company, registered office: A-1100 Vienna, Am Hauptbahnhof 2."
+RS-113-017,maker,Siemens,,,https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/Datenblatt_Tfz_2016.pdf%7C{{,railway company,Hersteller Siemens,Maker Siemens
+RS-113-017,first_built,2002,,2002,https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/Datenblatt_Tfz_2016.pdf%7C{{,railway company,Baujahre 2002-2004,Built 2002-2004
+RS-113-017,last_built,2004,,2004,https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/Datenblatt_Tfz_2016.pdf%7C{{,railway company,Baujahre 2002-2004,Built 2002-2004
+RS-113-017,number_built,"100 (ÖBB class, 2016 001-100)",,,https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/Datenblatt_Tfz_2016.pdf%7C{{,railway company,100 Stk. (2016 001-100),
+RS-113-017,wheel_arrangement,Bo'Bo',,,https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/Datenblatt_Tfz_2016.pdf%7C{{,railway company,Radsatzanordnung Bo'Bo',Axle arrangement Bo'Bo'
+RS-113-017,length,19.275 mm over buffers,mm,,https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/Datenblatt_Tfz_2016.pdf%7C{{,railway company,Länge über Puffer (LüP) [mm] 19.275,Length over buffers [mm] 19.275
+RS-113-017,weight,80 t in service,t,,https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/Datenblatt_Tfz_2016.pdf%7C{{,railway company,Dienstgewicht [t] 80,"Service weight, as printed in tonnes"
+RS-113-017,power,2.000 kW maximum engine output,kW,,https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/Datenblatt_Tfz_2016.pdf%7C{{,railway company,Höchstleistung des Dieselmotors [kW] 2.000,Maximum output of the diesel engine [kW] 2.000
+RS-113-017,pulling_force,250 kN starting,kN,,https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/Datenblatt_Tfz_2016.pdf%7C{{,railway company,Anfahrzugkraft [kN] 250,Starting tractive effort [kN] 250
+RS-113-017,top_speed,service (permitted maximum): 140 km/h,km/h,,https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/Datenblatt_Tfz_2016.pdf%7C{{,railway company,Zugelassene Höchstgeschwindigkeit [km/h] 140,"Permitted maximum speed [km/h], as printed"
+RS-113-017,fuel_or_current,diesel,,,https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/Datenblatt_Tfz_2016.pdf%7C{{,railway company,Triebfahrzeugart Dieselelektrische Universallokomotive,Type of traction unit: diesel-electric universal locomotive
+RS-113-017,capacity,2.800 l fuel tank,l,,https://produktion.oebb.at/dam/jcr:501c047f-a5ac-4450-bf6b-811a69fbff40/Datenblatt_Tfz_2016.pdf%7C{{,railway company,Tankinhalt [l] 2.800,Tank capacity [l] 2.800
+RS-113-017,what_it_pulled,main-line passenger and freight trains,,,https://railwaygazette.com/news/hector-and-hercules-take-over/31535.article,magazine,a twin-cab loco for main line passenger and freight work,
+RS-113-017,survivors_today,"100 in the ÖBB fleet (2025 fleet brochure, checked 26 Dec 2026)",,2025,https://presse.oebb.at/dam/jcr:f341a57e-8ccb-4122-bed2-0e34f35546f3/OEBB_Flotte_2025.pdf,railway company,100 im Bestand,100 in stock
+RS-113-018,name,ÖBB Class 2070,,,https://data.oebb.at/dam/jcr:8bc3adcd-8d11-4b7f-99dd-4153a739a795/tfz2070.pdf,railway company,Baureihe 2070,Class 2070
+RS-113-018,kind,diesel,,,https://data.oebb.at/dam/jcr:8bc3adcd-8d11-4b7f-99dd-4153a739a795/tfz2070.pdf,railway company,Triebfahrzeugart Dieselhydraulische Universallokomotive,Type of traction unit: diesel-hydraulic universal locomotive
+RS-113-018,country,Austria,,,https://data.oebb.at/dam/jcr:8bc3adcd-8d11-4b7f-99dd-4153a739a795/tfz2070.pdf,railway company,"ÖBB-Produktion Gesellschaft mbH, Firmensitz: A-1100 Wien Am Hauptbahnhof 2.","ÖBB-Produktion company, registered office: A-1100 Vienna, Am Hauptbahnhof 2."
+RS-113-018,railroad,Austrian Federal Railways (ÖBB),,,https://data.oebb.at/dam/jcr:8bc3adcd-8d11-4b7f-99dd-4153a739a795/tfz2070.pdf,railway company,"ÖBB-Produktion Gesellschaft mbH, Firmensitz: A-1100 Wien Am Hauptbahnhof 2.","ÖBB-Produktion company, registered office: A-1100 Vienna, Am Hauptbahnhof 2."
+RS-113-018,maker,"Siemens, Vossloh Schienenfahrzeugtechnik GmbH",,,https://data.oebb.at/dam/jcr:8bc3adcd-8d11-4b7f-99dd-4153a739a795/tfz2070.pdf,railway company,"Hersteller Siemens, Vossloh Schienenfahrzeugtechnik GmbH","Maker Siemens, Vossloh Schienenfahrzeugtechnik GmbH"
+RS-113-018,first_built,2001,,2001,https://data.oebb.at/dam/jcr:8bc3adcd-8d11-4b7f-99dd-4153a739a795/tfz2070.pdf,railway company,Baujahre 2001-2003,Built 2001-2003
+RS-113-018,last_built,2003,,2003,https://data.oebb.at/dam/jcr:8bc3adcd-8d11-4b7f-99dd-4153a739a795/tfz2070.pdf,railway company,Baujahre 2001-2003,Built 2001-2003
+RS-113-018,number_built,"90 (ÖBB class, 2070 001-090)",,,https://data.oebb.at/dam/jcr:8bc3adcd-8d11-4b7f-99dd-4153a739a795/tfz2070.pdf,railway company,90 Stk. (2070 001-090),
+RS-113-018,wheel_arrangement,B'B',,,https://data.oebb.at/dam/jcr:8bc3adcd-8d11-4b7f-99dd-4153a739a795/tfz2070.pdf,railway company,Radsatzanordnung B'B',Axle arrangement B'B'
+RS-113-018,length,14.130 mm over buffers,mm,,https://data.oebb.at/dam/jcr:8bc3adcd-8d11-4b7f-99dd-4153a739a795/tfz2070.pdf,railway company,Länge über Puffer (LüP) [mm] 14.130,Length over buffers [mm] 14.130
+RS-113-018,weight,72 t in service,t,,https://data.oebb.at/dam/jcr:8bc3adcd-8d11-4b7f-99dd-4153a739a795/tfz2070.pdf,railway company,Dienstgewicht [t] 72,"Service weight, as printed in tonnes"
+RS-113-018,power,745 kW maximum engine output,kW,,https://data.oebb.at/dam/jcr:8bc3adcd-8d11-4b7f-99dd-4153a739a795/tfz2070.pdf,railway company,Höchstleistung des Dieselmotors [kW] 745,Maximum output of the diesel engine [kW] 745
+RS-113-018,pulling_force,233 kN starting,kN,,https://data.oebb.at/dam/jcr:8bc3adcd-8d11-4b7f-99dd-4153a739a795/tfz2070.pdf,railway company,Anfahrzugkraft [kN] 233,Starting tractive effort [kN] 233
+RS-113-018,top_speed,service (permitted maximum): 100 km/h (45 km/h in shunting gear),km/h,,https://data.oebb.at/dam/jcr:8bc3adcd-8d11-4b7f-99dd-4153a739a795/tfz2070.pdf,railway company,Zugelassene Höchstgeschwindigkeit [km/h] 100 (Verschubgang: 45),"Permitted maximum speed [km/h], as printed"
+RS-113-018,fuel_or_current,diesel,,,https://data.oebb.at/dam/jcr:8bc3adcd-8d11-4b7f-99dd-4153a739a795/tfz2070.pdf,railway company,Triebfahrzeugart Dieselhydraulische Universallokomotive,Type of traction unit: diesel-hydraulic universal locomotive
+RS-113-018,capacity,3.000 l fuel tank,l,,https://data.oebb.at/dam/jcr:8bc3adcd-8d11-4b7f-99dd-4153a739a795/tfz2070.pdf,railway company,Tankinhalt [l] 3.000,Tank capacity [l] 3.000
+RS-113-018,power,738 kW engine rating (Railway Gazette),kW,,https://railwaygazette.com/news/hector-and-hercules-take-over/31535.article,magazine,"The B-B units have a diesel engine rated at 738 kW, a starting tractive effort of 233 kN and a maximum speed of 100 km/h.",
+RS-113-018,what_it_pulled,shunting and short workings,,,https://railwaygazette.com/news/hector-and-hercules-take-over/31535.article,magazine,a centre-cab unit for shunting and short workings,
+RS-113-018,survivors_today,"90 in the ÖBB fleet (2025 fleet brochure, checked 26 Dec 2026)",,2025,https://presse.oebb.at/dam/jcr:f341a57e-8ccb-4122-bed2-0e34f35546f3/OEBB_Flotte_2025.pdf,railway company,90 im Bestand,90 in stock
+RS-113-019,name,ÖBB Class 2068,,,https://data.oebb.at/dam/jcr:464c214d-0950-4a95-a8fd-c129d3a3ba32/tfz2068.pdf,railway company,Baureihe 2068,Class 2068
+RS-113-019,kind,diesel,,,https://data.oebb.at/dam/jcr:464c214d-0950-4a95-a8fd-c129d3a3ba32/tfz2068.pdf,railway company,Triebfahrzeugart Dieselhydraulische Universallokomotive,Type of traction unit: diesel-hydraulic universal locomotive
+RS-113-019,country,Austria,,,https://data.oebb.at/dam/jcr:464c214d-0950-4a95-a8fd-c129d3a3ba32/tfz2068.pdf,railway company,"ÖBB-Produktion Gesellschaft mbH, Firmensitz: A-1100 Wien Am Hauptbahnhof 2.","ÖBB-Produktion company, registered office: A-1100 Vienna, Am Hauptbahnhof 2."
+RS-113-019,railroad,Austrian Federal Railways (ÖBB),,,https://data.oebb.at/dam/jcr:464c214d-0950-4a95-a8fd-c129d3a3ba32/tfz2068.pdf,railway company,"ÖBB-Produktion Gesellschaft mbH, Firmensitz: A-1100 Wien Am Hauptbahnhof 2.","ÖBB-Produktion company, registered office: A-1100 Vienna, Am Hauptbahnhof 2."
+RS-113-019,maker,Jenbacher Werke,,,https://data.oebb.at/dam/jcr:464c214d-0950-4a95-a8fd-c129d3a3ba32/tfz2068.pdf,railway company,Hersteller Jenbacher Werke,Maker Jenbacher Werke
+RS-113-019,first_built,1989,,1989,https://data.oebb.at/dam/jcr:464c214d-0950-4a95-a8fd-c129d3a3ba32/tfz2068.pdf,railway company,Baujahre 1989-1994,Built 1989-1994
+RS-113-019,last_built,1994,,1994,https://data.oebb.at/dam/jcr:464c214d-0950-4a95-a8fd-c129d3a3ba32/tfz2068.pdf,railway company,Baujahre 1989-1994,Built 1989-1994
+RS-113-019,number_built,58 (as listed on the ÖBB sheet; numbers 010 and 013 absent),,,https://data.oebb.at/dam/jcr:464c214d-0950-4a95-a8fd-c129d3a3ba32/tfz2068.pdf,railway company,"58 Stk. (2068 001-009, 011, 012, 014-060)",
+RS-113-019,wheel_arrangement,B'B',,,https://data.oebb.at/dam/jcr:464c214d-0950-4a95-a8fd-c129d3a3ba32/tfz2068.pdf,railway company,Radsatzanordnung B'B',Axle arrangement B'B'
+RS-113-019,length,13.770 mm over buffers,mm,,https://data.oebb.at/dam/jcr:464c214d-0950-4a95-a8fd-c129d3a3ba32/tfz2068.pdf,railway company,Länge über Puffer (LüP) [mm] 13.770,Length over buffers [mm] 13.770
+RS-113-019,weight,67 t in service (2068 001-005: 72 t),t,,https://data.oebb.at/dam/jcr:464c214d-0950-4a95-a8fd-c129d3a3ba32/tfz2068.pdf,railway company,Dienstgewicht [t] 67 (2068 001-005: 72),"Service weight, as printed in tonnes"
+RS-113-019,power,820 kW maximum engine output,kW,,https://data.oebb.at/dam/jcr:464c214d-0950-4a95-a8fd-c129d3a3ba32/tfz2068.pdf,railway company,Höchstleistung des Dieselmotors [kW] 820,Maximum output of the diesel engine [kW] 820
+RS-113-019,pulling_force,176 kN starting,kN,,https://data.oebb.at/dam/jcr:464c214d-0950-4a95-a8fd-c129d3a3ba32/tfz2068.pdf,railway company,Anfahrzugkraft [kN] 176,Starting tractive effort [kN] 176
+RS-113-019,top_speed,service (permitted maximum): 100 km/h (hauled dead: 120; shunting gear: 50),km/h,,https://data.oebb.at/dam/jcr:464c214d-0950-4a95-a8fd-c129d3a3ba32/tfz2068.pdf,railway company,"Zugelassene Höchstgeschwindigkeit [km/h] 100 (geschleppt: 120, Verschubgang: 50)","Permitted maximum speed [km/h], as printed"
+RS-113-019,fuel_or_current,diesel,,,https://data.oebb.at/dam/jcr:464c214d-0950-4a95-a8fd-c129d3a3ba32/tfz2068.pdf,railway company,Triebfahrzeugart Dieselhydraulische Universallokomotive,Type of traction unit: diesel-hydraulic universal locomotive
+RS-113-019,capacity,1.500 l fuel tank,l,,https://data.oebb.at/dam/jcr:464c214d-0950-4a95-a8fd-c129d3a3ba32/tfz2068.pdf,railway company,Tankinhalt [l] 1.500,Tank capacity [l] 1.500
+RS-113-019,survivors_today,"54 in the ÖBB fleet (2025 fleet brochure, checked 26 Dec 2026)",,2025,https://presse.oebb.at/dam/jcr:f341a57e-8ccb-4122-bed2-0e34f35546f3/OEBB_Flotte_2025.pdf,railway company,54 im Bestand,54 in stock
+RS-113-020,name,ÖBB Class 2067,,,https://data.oebb.at/dam/jcr:7f286d36-41a4-4b56-b321-5b751b2d8686/tfz2067.pdf,railway company,Baureihe 2067,Class 2067
+RS-113-020,kind,diesel,,,https://data.oebb.at/dam/jcr:7f286d36-41a4-4b56-b321-5b751b2d8686/tfz2067.pdf,railway company,Triebfahrzeugart Dieselhydraulische Verschublokomotive,Type of traction unit: diesel-hydraulic shunting locomotive
+RS-113-020,country,Austria,,,https://data.oebb.at/dam/jcr:7f286d36-41a4-4b56-b321-5b751b2d8686/tfz2067.pdf,railway company,"ÖBB-Produktion Gesellschaft mbH, Firmensitz: A-1100 Wien Am Hauptbahnhof 2.","ÖBB-Produktion company, registered office: A-1100 Vienna, Am Hauptbahnhof 2."
+RS-113-020,railroad,Austrian Federal Railways (ÖBB),,,https://data.oebb.at/dam/jcr:7f286d36-41a4-4b56-b321-5b751b2d8686/tfz2067.pdf,railway company,"ÖBB-Produktion Gesellschaft mbH, Firmensitz: A-1100 Wien Am Hauptbahnhof 2.","ÖBB-Produktion company, registered office: A-1100 Vienna, Am Hauptbahnhof 2."
+RS-113-020,maker,"Wiener Lokomotivfabrik, SGP Wien-Floridsdorf",,,https://data.oebb.at/dam/jcr:7f286d36-41a4-4b56-b321-5b751b2d8686/tfz2067.pdf,railway company,"Hersteller Wiener Lokomotivfabrik, SGP Wien-Floridsdorf","Maker Wiener Lokomotivfabrik, SGP Wien-Floridsdorf"
+RS-113-020,first_built,1959,,1959,https://data.oebb.at/dam/jcr:7f286d36-41a4-4b56-b321-5b751b2d8686/tfz2067.pdf,railway company,Baujahre 1959-1977,Built 1959-1977
+RS-113-020,last_built,1977,,1977,https://data.oebb.at/dam/jcr:7f286d36-41a4-4b56-b321-5b751b2d8686/tfz2067.pdf,railway company,Baujahre 1959-1977,Built 1959-1977
+RS-113-020,number_built,"111 (ÖBB class, delivered as 2067 001-111)",,,https://data.oebb.at/dam/jcr:7f286d36-41a4-4b56-b321-5b751b2d8686/tfz2067.pdf,railway company,Geliefert als 2067 001-111 (111 Stk.),
+RS-113-020,wheel_arrangement,C,,,https://data.oebb.at/dam/jcr:7f286d36-41a4-4b56-b321-5b751b2d8686/tfz2067.pdf,railway company,Radsatzanordnung C,Axle arrangement C
+RS-113-020,length,10.484 mm over buffers,mm,,https://data.oebb.at/dam/jcr:7f286d36-41a4-4b56-b321-5b751b2d8686/tfz2067.pdf,railway company,Länge über Puffer (LüP) [mm] 10.484,Length over buffers [mm] 10.484
+RS-113-020,weight,49 t in service,t,,https://data.oebb.at/dam/jcr:7f286d36-41a4-4b56-b321-5b751b2d8686/tfz2067.pdf,railway company,Dienstgewicht [t] 49,"Service weight, as printed in tonnes"
+RS-113-020,power,440 kW maximum engine output,kW,,https://data.oebb.at/dam/jcr:7f286d36-41a4-4b56-b321-5b751b2d8686/tfz2067.pdf,railway company,Höchstleistung des Dieselmotors [kW] 440,Maximum output of the diesel engine [kW] 440
+RS-113-020,pulling_force,148 kN starting,kN,,https://data.oebb.at/dam/jcr:7f286d36-41a4-4b56-b321-5b751b2d8686/tfz2067.pdf,railway company,Anfahrzugkraft [kN] 148,Starting tractive effort [kN] 148
+RS-113-020,top_speed,service (permitted maximum): 65 km/h,km/h,,https://data.oebb.at/dam/jcr:7f286d36-41a4-4b56-b321-5b751b2d8686/tfz2067.pdf,railway company,Zugelassene Höchstgeschwindigkeit [km/h] 65,"Permitted maximum speed [km/h], as printed"
+RS-113-020,fuel_or_current,diesel,,,https://data.oebb.at/dam/jcr:7f286d36-41a4-4b56-b321-5b751b2d8686/tfz2067.pdf,railway company,Triebfahrzeugart Dieselhydraulische Verschublokomotive,Type of traction unit: diesel-hydraulic shunting locomotive
+RS-113-020,capacity,1.600 l fuel tank,l,,https://data.oebb.at/dam/jcr:7f286d36-41a4-4b56-b321-5b751b2d8686/tfz2067.pdf,railway company,Tankinhalt [l] 1.600,Tank capacity [l] 1.600
+RS-113-020,survivors_today,10 in ÖBB stock on 1 Dec 2020 (sheet checked 26 Dec 2026),,2020,https://data.oebb.at/dam/jcr:7f286d36-41a4-4b56-b321-5b751b2d8686/tfz2067.pdf,railway company,Bestand am 01.12.2020: 10 Stk.,Stock on 1 Dec 2020: 10 units.
+RS-113-021,name,ÖBB Class 2050,,,https://oegeg.at/normalspur/lokpark-ampflwang/dieselloks,history society,ÖBB 2050.05,
+RS-113-021,kind,diesel,,,https://oegeg.at/normalspur/lokpark-ampflwang/dieselloks,history society,"Dieselelektrische Universallokomotive der Österreichischen Bundesbahnen, Baujahr 1958","Diesel-electric universal locomotive of the Austrian Federal Railways, built 1958"
+RS-113-021,country,Austria,,,https://oegeg.at/normalspur/lokpark-ampflwang/dieselloks,history society,"Dieselelektrische Universallokomotive der Österreichischen Bundesbahnen, Baujahr 1958","Diesel-electric universal locomotive of the Austrian Federal Railways, built 1958"
+RS-113-021,railroad,Austrian Federal Railways (ÖBB),,,https://oegeg.at/normalspur/lokpark-ampflwang/dieselloks,history society,"Dieselelektrische Universallokomotive der Österreichischen Bundesbahnen, Baujahr 1958","Diesel-electric universal locomotive of the Austrian Federal Railways, built 1958"
+RS-113-021,maker,Henschel (General Motors licence) and SGP,,,https://oegeg.at/normalspur/lokpark-ampflwang/dieselloks,history society,Henschel (Lizenz General Motors) und SGP,Henschel (General Motors licence) and SGP
+RS-113-021,wheel_arrangement,Bo' Bo',,,https://oegeg.at/normalspur/lokpark-ampflwang/dieselloks,history society,Bo' Bo',
+RS-113-021,weight,"75,5 t in service",t,,https://oegeg.at/normalspur/lokpark-ampflwang/dieselloks,history society,"Dienstmasse 75,5 t",Service mass 75.5 t
+RS-113-021,power,1450 PS,PS,,https://oegeg.at/normalspur/lokpark-ampflwang/dieselloks,history society,1450 PS,1450 metric hp
+RS-113-021,top_speed,service: 100 km/h,km/h,,https://oegeg.at/normalspur/lokpark-ampflwang/dieselloks,history society,Höchstgeschwindigkeit 100 km/h,Top speed 100 km/h
+RS-113-021,fuel_or_current,diesel,,,https://oegeg.at/normalspur/lokpark-ampflwang/dieselloks,history society,"Dieselelektrische Universallokomotive der Österreichischen Bundesbahnen, Baujahr 1958","Diesel-electric universal locomotive of the Austrian Federal Railways, built 1958"
+RS-113-021,survivors_today,"2050.05, operational with ÖGEG at Ampflwang (checked 26 Dec 2026)",,2026,https://oegeg.at/normalspur/lokpark-ampflwang/dieselloks,history society,BETRIEBSFÄHIG,operational
+RS-113-022,name,ÖBB Class 2143,,,https://en.wikipedia.org/wiki/%C3%96BB_Class_2143,Wikipedia,numbered 2143.001 to 2143.077,
+RS-113-022,kind,diesel,,,https://en.wikipedia.org/wiki/%C3%96BB_Class_2143,Wikipedia,a class of diesel-hydraulic locomotives operated by Austrian Federal Railways (ÖBB) in Austria,
+RS-113-022,country,Austria,,,https://en.wikipedia.org/wiki/%C3%96BB_Class_2143,Wikipedia,a class of diesel-hydraulic locomotives operated by Austrian Federal Railways (ÖBB) in Austria,
+RS-113-022,railroad,Austrian Federal Railways (ÖBB),,,https://en.wikipedia.org/wiki/%C3%96BB_Class_2143,Wikipedia,a class of diesel-hydraulic locomotives operated by Austrian Federal Railways (ÖBB) in Austria,
+RS-113-022,maker,Simmering-Graz-Pauker,,,https://en.wikipedia.org/wiki/%C3%96BB_Class_2143,Wikipedia,have been built by Simmering-Graz-Pauker,
+RS-113-022,first_built,1964 (introduced 1965),,1964,https://en.wikipedia.org/wiki/%C3%96BB_Class_2143,Wikipedia,1964–1977,
+RS-113-022,last_built,1977,,1977,https://en.wikipedia.org/wiki/%C3%96BB_Class_2143,Wikipedia,1964–1977,
+RS-113-022,number_built,77 (ÖBB class),,,https://en.wikipedia.org/wiki/%C3%96BB_Class_2143,Wikipedia,2143.001–2143.077,
+RS-113-022,wheel_arrangement,B-B,,,https://en.wikipedia.org/wiki/%C3%96BB_Class_2143,Wikipedia,The locomotives have a B-B wheel arrangement,
+RS-113-022,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/%C3%96BB_Class_2143,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-113-022,length,15.76 m,m,,https://en.wikipedia.org/wiki/%C3%96BB_Class_2143,Wikipedia,15.76 m (51 ft 8 in),
+RS-113-022,weight,68 t,t,,https://en.wikipedia.org/wiki/%C3%96BB_Class_2143,Wikipedia,68 t,
+RS-113-022,power,"1,100 kW",kW,,https://en.wikipedia.org/wiki/%C3%96BB_Class_2143,Wikipedia,"1,100 kW (1,475 hp)",
+RS-113-022,pulling_force,197 kN,kN,,https://en.wikipedia.org/wiki/%C3%96BB_Class_2143,Wikipedia,197 kN,
+RS-113-022,top_speed,service: 100 km/h,km/h,,https://en.wikipedia.org/wiki/%C3%96BB_Class_2143,Wikipedia,100 km/h (62 mph),
+RS-113-022,fuel_or_current,diesel,,,https://en.wikipedia.org/wiki/%C3%96BB_Class_2143,Wikipedia,a class of diesel-hydraulic locomotives operated by Austrian Federal Railways (ÖBB) in Austria,
+RS-113-023,name,ÖBB Class 2095,,,https://de.wikipedia.org/wiki/%C3%96BB_2095,Wikipedia,Die Reihe 2095 der Österreichischen Bundesbahnen (ÖBB) ist eine Reihe vierachsiger Schmalspur-Diesellokomotiven,Class 2095 of the Austrian Federal Railways (ÖBB) is a class of four-axle narrow-gauge diesel locomotives
+RS-113-023,kind,diesel,,,https://de.wikipedia.org/wiki/%C3%96BB_2095,Wikipedia,Die Reihe 2095 der Österreichischen Bundesbahnen (ÖBB) ist eine Reihe vierachsiger Schmalspur-Diesellokomotiven,Class 2095 of the Austrian Federal Railways (ÖBB) is a class of four-axle narrow-gauge diesel locomotives
+RS-113-023,country,Austria,,,https://de.wikipedia.org/wiki/%C3%96BB_2095,Wikipedia,Die Reihe 2095 der Österreichischen Bundesbahnen (ÖBB) ist eine Reihe vierachsiger Schmalspur-Diesellokomotiven,Class 2095 of the Austrian Federal Railways (ÖBB) is a class of four-axle narrow-gauge diesel locomotives
+RS-113-023,railroad,Austrian Federal Railways (ÖBB),,,https://de.wikipedia.org/wiki/%C3%96BB_2095,Wikipedia,Die Reihe 2095 der Österreichischen Bundesbahnen (ÖBB) ist eine Reihe vierachsiger Schmalspur-Diesellokomotiven,Class 2095 of the Austrian Federal Railways (ÖBB) is a class of four-axle narrow-gauge diesel locomotives
+RS-113-023,maker,"Simmering-Graz-Pauker (SGP), Floridsdorf",,,https://de.wikipedia.org/wiki/%C3%96BB_2095,Wikipedia,"wurden ab 1958 von der Firma Simmering-Graz-Pauker (SGP, heute Siemens)","were built from 1958 by the firm Simmering-Graz-Pauker (SGP, today Siemens)"
+RS-113-023,first_built,1958,,1958,https://de.wikipedia.org/wiki/%C3%96BB_2095,Wikipedia,"wurden ab 1958 von der Firma Simmering-Graz-Pauker (SGP, heute Siemens)","were built from 1958 by the firm Simmering-Graz-Pauker (SGP, today Siemens)"
+RS-113-023,number_built,15 (whole class),,,https://de.wikipedia.org/wiki/%C3%96BB_2095,Wikipedia,Die 15 Lokomotiven für die Spurweite 760 mm,The 15 locomotives for 760 mm gauge
+RS-113-023,track_gauge,760 mm,mm,,https://de.wikipedia.org/wiki/%C3%96BB_2095,Wikipedia,Die 15 Lokomotiven für die Spurweite 760 mm,The 15 locomotives for 760 mm gauge
+RS-113-023,power,447 kW (600 PS),kW,,https://de.wikipedia.org/wiki/%C3%96BB_2095,Wikipedia,eine Leistung von 447 kW (600 PS),an output of 447 kW (600 metric hp)
+RS-113-023,fuel_or_current,diesel,,,https://de.wikipedia.org/wiki/%C3%96BB_2095,Wikipedia,Die Reihe 2095 der Österreichischen Bundesbahnen (ÖBB) ist eine Reihe vierachsiger Schmalspur-Diesellokomotiven,Class 2095 of the Austrian Federal Railways (ÖBB) is a class of four-axle narrow-gauge diesel locomotives
+RS-113-024,name,GKB DH 1500,,,https://www.gkb.at/images/plakate_pdf/diesellok-1500hoch.pdf,railway company,Dieselhydraulische Lokomotive DH 1500 der Graz Köflacher Bahn,Diesel-hydraulic locomotive DH 1500 of the Graz Köflach Railway
+RS-113-024,kind,diesel,,,https://www.gkb.at/images/plakate_pdf/diesellok-1500hoch.pdf,railway company,Dieselhydraulische Lokomotive DH 1500 der Graz Köflacher Bahn,Diesel-hydraulic locomotive DH 1500 of the Graz Köflach Railway
+RS-113-024,country,Austria,,,https://www.gkb.at/images/plakate_pdf/diesellok-1500hoch.pdf,railway company,Dieselhydraulische Lokomotive DH 1500 der Graz Köflacher Bahn,Diesel-hydraulic locomotive DH 1500 of the Graz Köflach Railway
+RS-113-024,railroad,Graz-Köflacher Bahn (GKB),,,https://www.gkb.at/images/plakate_pdf/diesellok-1500hoch.pdf,railway company,Dieselhydraulische Lokomotive DH 1500 der Graz Köflacher Bahn,Diesel-hydraulic locomotive DH 1500 of the Graz Köflach Railway
+RS-113-024,maker,Jenbacher Werke,,,https://www.gkb.at/images/plakate_pdf/diesellok-1500hoch.pdf,railway company,DH 1500.1 B´B´-dh JW 1975 3.750.001 In Betrieb,DH 1500.1 B'B' diesel-hydraulic JW 1975 3.750.001 in service
+RS-113-024,first_built,1975,,1975,https://www.gkb.at/images/plakate_pdf/diesellok-1500hoch.pdf,railway company,DH 1500.1 B´B´-dh JW 1975 3.750.001 In Betrieb,DH 1500.1 ... 1975 ... in service
+RS-113-024,last_built,1978,,1978,https://www.gkb.at/images/plakate_pdf/diesellok-1500hoch.pdf,railway company,DH 1500.6 B´B´-dh JW 1978 3.750.006 In Betrieb,DH 1500.6 ... 1978 ... in service
+RS-113-024,number_built,"6 (GKB, DH 1500.1-1500.6)",,,https://www.gkb.at/images/plakate_pdf/diesellok-1500hoch.pdf,railway company,die sechs großen GKB-Streckenloks,the six large GKB main-line locomotives
+RS-113-024,wheel_arrangement,B'B',,,https://www.gkb.at/images/plakate_pdf/diesellok-1500hoch.pdf,railway company,B´B´ - dh,B'B' diesel-hydraulic
+RS-113-024,track_gauge,1435 mm,mm,,https://www.gkb.at/images/plakate_pdf/diesellok-1500hoch.pdf,railway company,Spurweite 1435 mm,Track gauge 1435 mm
+RS-113-024,length,"12,000 m over buffers",m,,https://www.gkb.at/images/plakate_pdf/diesellok-1500hoch.pdf,railway company,"Länge über Puffer 12,000 m",Length over buffers 12.000 m
+RS-113-024,weight,"68,0 t in service",t,,https://www.gkb.at/images/plakate_pdf/diesellok-1500hoch.pdf,railway company,"Dienstgewicht 68,0 t",Service weight 68.0 t
+RS-113-024,power,1498 PS / 1102 kW,PS,,https://www.gkb.at/images/plakate_pdf/diesellok-1500hoch.pdf,railway company,1498 PS / 1102 kW,1498 metric hp / 1102 kW
+RS-113-024,top_speed,service: 100 km/h,km/h,,https://www.gkb.at/images/plakate_pdf/diesellok-1500hoch.pdf,railway company,Höchstgeschwindigkeit 100 km/h,Top speed 100 km/h
+RS-113-024,fuel_or_current,diesel,,,https://www.gkb.at/images/plakate_pdf/diesellok-1500hoch.pdf,railway company,Dieselhydraulische Lokomotive DH 1500 der Graz Köflacher Bahn,Diesel-hydraulic locomotive DH 1500 of the Graz Köflach Railway
+RS-113-024,what_it_pulled,double-deck coaches and freight trains,,,https://www.gkb.at/images/plakate_pdf/diesellok-1500hoch.pdf,railway company,Die V 1500 kommt heute bei den Doppelstockwagen bzw. bei Güterzügen zum Einsatz.,The V 1500 is used today with the double-deck coaches and on freight trains.
+RS-113-025,name,GKB DH 600,,,https://www.gkb.at/images/plakate_pdf/diesellok-600hoch.pdf,railway company,Alle DH 600 bei der GKB,All DH 600 at the GKB
+RS-113-025,kind,diesel,,,https://www.gkb.at/images/plakate_pdf/diesellok-600hoch.pdf,railway company,Traktion Dieselhydraulisch,Traction diesel-hydraulic
+RS-113-025,country,Austria,,,https://www.gkb.at/images/plakate_pdf/diesellok-600hoch.pdf,railway company,Zum Einsatz kamen diese im schweren Verschubdienst in Graz,These were used in heavy shunting service in Graz
+RS-113-025,railroad,Graz-Köflacher Bahn (GKB),,,https://www.gkb.at/images/plakate_pdf/diesellok-600hoch.pdf,railway company,Alle DH 600 bei der GKB,All DH 600 at the GKB
+RS-113-025,maker,Jenbacher Werke,,,https://www.gkb.at/images/plakate_pdf/diesellok-600hoch.pdf,railway company,DH 600.3 C-dh JW 1973 3.474.072 In Betrieb,DH 600.3 C diesel-hydraulic JW 1973 3.474.072 in service
+RS-113-025,first_built,1973,,1973,https://www.gkb.at/images/plakate_pdf/diesellok-600hoch.pdf,railway company,Die Maschinen V 600.1 – 3 wurden 1973 ausgeliefert,Machines V 600.1-3 were delivered in 1973
+RS-113-025,last_built,1973,,1973,https://www.gkb.at/images/plakate_pdf/diesellok-600hoch.pdf,railway company,Die Maschinen V 600.1 – 3 wurden 1973 ausgeliefert,Machines V 600.1-3 were delivered in 1973
+RS-113-025,number_built,3 (GKB),,,https://www.gkb.at/images/plakate_pdf/diesellok-600hoch.pdf,railway company,Die Maschinen V 600.1 – 3 wurden 1973 ausgeliefert,Machines V 600.1-3 were delivered in 1973
+RS-113-025,wheel_arrangement,C,,,https://www.gkb.at/images/plakate_pdf/diesellok-600hoch.pdf,railway company,Baurart C-dh,Type C diesel-hydraulic
+RS-113-025,track_gauge,1435 mm,mm,,https://www.gkb.at/images/plakate_pdf/diesellok-600hoch.pdf,railway company,Spurweite 1435 mm,Track gauge 1435 mm
+RS-113-025,length,"10,660 m over buffers",m,,https://www.gkb.at/images/plakate_pdf/diesellok-600hoch.pdf,railway company,"Länge über Puffer 10,660 m",Length over buffers 10.660 m
+RS-113-025,weight,"48,0 t in service",t,,https://www.gkb.at/images/plakate_pdf/diesellok-600hoch.pdf,railway company,"Dienstgewicht 48,0 t",Service weight 48.0 t
+RS-113-025,power,600 PS / 441 kW,PS,,https://www.gkb.at/images/plakate_pdf/diesellok-600hoch.pdf,railway company,Leistung 600 PS / 441 kW,Output 600 metric hp / 441 kW
+RS-113-025,top_speed,service: 60 km/h,km/h,,https://www.gkb.at/images/plakate_pdf/diesellok-600hoch.pdf,railway company,Höchstgeschwindigkeit 60 km/h,Top speed 60 km/h
+RS-113-025,fuel_or_current,diesel,,,https://www.gkb.at/images/plakate_pdf/diesellok-600hoch.pdf,railway company,Traktion Dieselhydraulisch,Traction diesel-hydraulic
+RS-113-025,what_it_pulled,heavy shunting at Graz,,,https://www.gkb.at/images/plakate_pdf/diesellok-600hoch.pdf,railway company,Zum Einsatz kamen diese im schweren Verschubdienst in Graz,These were used in heavy shunting service in Graz
+RS-113-026,name,Rhaetian Railway Gmf 4/4 (23401-23404),,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich1026.pdf,other site,BoBo RhB Gmf 4/4,
+RS-113-026,kind,diesel,,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich1026.pdf,other site,Locomotive diesel puissante en voie métrique.,Powerful metre-gauge diesel locomotive.
+RS-113-026,country,Switzerland,,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich1026.pdf,other site,n'est pas autorisée sur le réseau du RhB,is not permitted on the RhB (Rhaetian Railway) network
+RS-113-026,railroad,Rhaetian Railway (RhB),,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich1026.pdf,other site,BoBo RhB Gmf 4/4,
+RS-113-026,maker,"Schalke (Schalker Eisenhütte), Prose; MTU engine; Siemens electrical",,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich1026.pdf,other site,"mécanicien : Schalke, Prose diesel : MTU","mechanical: Schalke, Prose; diesel: MTU"
+RS-113-026,maker,"Schalker Eisenhütte Maschinenfabrik GmbH, Gelsenkirchen",,,https://www.rhb.ch/fileadmin/user_upload/redaktion/Ueber_die_RhB/Medien/Dokumente/Medienmitteilungen/Medienmitteilungen_2009/2009.12.17_Diesellokomotiven_und_Schneeschleudern.pdf,railway company,Schalker Eisenhütte Maschinenfabrik GmbH in Gelsenkirchen,
+RS-113-026,first_built,2015 (entry into service),,2015,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich1026.pdf,other site,mise en service : 2015,entry into service: 2015
+RS-113-026,number_built,4 (RhB),,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich1026.pdf,other site,Nombre : 4,Number: 4
+RS-113-026,price_new,about 25 million Swiss francs for the four locomotives (2009 order),CHF,2009,https://www.rhb.ch/fileadmin/user_upload/redaktion/Ueber_die_RhB/Medien/Dokumente/Medienmitteilungen/Medienmitteilungen_2009/2009.12.17_Diesellokomotiven_und_Schneeschleudern.pdf,railway company,Die neuen Diesellokomotiven im Wert von rund 25 Millionen Franken,The new diesel locomotives worth around 25 million francs
+RS-113-026,wheel_arrangement,Bo'Bo' (printed BoBo),,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich1026.pdf,other site,BoBo RhB Gmf 4/4,
+RS-113-026,track_gauge,1000 mm,mm,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich1026.pdf,other site,Ecartement : 1000 mm,Gauge: 1000 mm
+RS-113-026,weight,64 t,t,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich1026.pdf,other site,Masse: 64 t,Mass: 64 t
+RS-113-026,power,1800 kW diesel engine,kW,,https://www.rhb.ch/fileadmin/user_upload/redaktion/Ueber_die_RhB/Medien/Dokumente/Medienmitteilungen/Medienmitteilungen_2009/2009.12.17_Diesellokomotiven_und_Schneeschleudern.pdf,railway company,Leistung Dieselmotor 1800 kW,Diesel engine output 1800 kW
+RS-113-026,pulling_force,230 kN starting,kN,,https://www.rhb.ch/fileadmin/user_upload/redaktion/Ueber_die_RhB/Medien/Dokumente/Medienmitteilungen/Medienmitteilungen_2009/2009.12.17_Diesellokomotiven_und_Schneeschleudern.pdf,railway company,Anfahrzugkraft 230 kN,Starting tractive effort 230 kN
+RS-113-026,top_speed,service: 100 km/h,km/h,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich1026.pdf,other site,Vitesse maximale : 100 km/h,Maximum speed: 100 km/h
+RS-113-026,fuel_or_current,diesel,,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich1026.pdf,other site,Locomotive diesel puissante en voie métrique.,Powerful metre-gauge diesel locomotive.
+RS-113-026,what_it_pulled,track-service (works) trains,,,https://documents.epfl.ch/groups/t/tr/traction/www/documents/Fich1026.pdf,other site,Locomotive pour service de la voie mise en service : 2015,"Locomotive for track service, entry into service: 2015"
+RS-113-027,name,SBB Am 843,,,https://bahninfrastruktur.sbb.ch/content/dam/internet/bahninfrastruktur/downloads/de/produkte-dienstleistungen/entsorgung1/I-43290_Am843.pdf.sbbdownload.pdf,railway company,Bedienerhandbuch Am 843,Operator's manual Am 843
+RS-113-027,kind,diesel,,,https://www.railwaygazette.com/traction-and-rolling-stock/swedish-company-buys-sbb-cargo-diesel-locomotives/64588.article,magazine,The Am843 single-cab four-axle Vossloh G1700-2 diesel locos dating from 2003-09,
+RS-113-027,country,Switzerland,,,https://www.railwaygazette.com/traction-and-rolling-stock/swedish-company-buys-sbb-cargo-diesel-locomotives/64588.article,magazine,"EUROPE: Nordic Re-Finance has bought 44 Am843 diesel locomotives from Switzerland's SBB Cargo,",
+RS-113-027,railroad,Swiss Federal Railways (SBB),,,https://www.railwaygazette.com/traction-and-rolling-stock/swedish-company-buys-sbb-cargo-diesel-locomotives/64588.article,magazine,"EUROPE: Nordic Re-Finance has bought 44 Am843 diesel locomotives from Switzerland's SBB Cargo,",
+RS-113-027,maker,Vossloh,,,https://www.railwaygazette.com/traction-and-rolling-stock/swedish-company-buys-sbb-cargo-diesel-locomotives/64588.article,magazine,The Am843 single-cab four-axle Vossloh G1700-2 diesel locos dating from 2003-09,
+RS-113-027,first_built,2003 (SBB Cargo's locomotives),,2003,https://www.railwaygazette.com/traction-and-rolling-stock/swedish-company-buys-sbb-cargo-diesel-locomotives/64588.article,magazine,The Am843 single-cab four-axle Vossloh G1700-2 diesel locos dating from 2003-09,
+RS-113-027,last_built,2009 (SBB Cargo's locomotives),,2009,https://www.railwaygazette.com/traction-and-rolling-stock/swedish-company-buys-sbb-cargo-diesel-locomotives/64588.article,magazine,The Am843 single-cab four-axle Vossloh G1700-2 diesel locos dating from 2003-09,
+RS-113-027,number_built,59 in the initial SBB order (not the final total),,,https://en.wikipedia.org/wiki/Vossloh_G1700_BB,Wikipedia,"Initially the order of 59 locomotives was for 40 for SBB Cargo, 14 for infrastructure and 4 for passenger services.",
+RS-113-027,wheel_arrangement,B'B',,,https://bahninfrastruktur.sbb.ch/content/dam/internet/bahninfrastruktur/downloads/de/produkte-dienstleistungen/entsorgung1/I-43290_Am843.pdf.sbbdownload.pdf,railway company,Radsatzanordnung B’B’,Axle arrangement B'B'
+RS-113-027,track_gauge,1435 mm,mm,,https://bahninfrastruktur.sbb.ch/content/dam/internet/bahninfrastruktur/downloads/de/produkte-dienstleistungen/entsorgung1/I-43290_Am843.pdf.sbbdownload.pdf,railway company,Spurweite 1435 mm,Track gauge 1435 mm
+RS-113-027,length,15200 mm over buffers,mm,,https://bahninfrastruktur.sbb.ch/content/dam/internet/bahninfrastruktur/downloads/de/produkte-dienstleistungen/entsorgung1/I-43290_Am843.pdf.sbbdownload.pdf,railway company,Länge über Puffer 15200 mm,Length over buffers 15200 mm
+RS-113-027,weight,80 t,t,,https://bahninfrastruktur.sbb.ch/content/dam/internet/bahninfrastruktur/downloads/de/produkte-dienstleistungen/entsorgung1/I-43290_Am843.pdf.sbbdownload.pdf,railway company,Masse 80 t,Mass 80 t
+RS-113-027,power,1500 kW continuous engine output,kW,,https://bahninfrastruktur.sbb.ch/content/dam/internet/bahninfrastruktur/downloads/de/produkte-dienstleistungen/entsorgung1/I-43290_Am843.pdf.sbbdownload.pdf,railway company,Dauerleistung 1500 kW,Continuous output 1500 kW
+RS-113-027,pulling_force,about 250 kN starting,kN,,https://bahninfrastruktur.sbb.ch/content/dam/internet/bahninfrastruktur/downloads/de/produkte-dienstleistungen/entsorgung1/I-43290_Am843.pdf.sbbdownload.pdf,railway company,Grösste Anfahrzugkraft ca. 250 kN,Greatest starting tractive effort about 250 kN
+RS-113-027,top_speed,service: 100 km/h in main-line gear,km/h,,https://bahninfrastruktur.sbb.ch/content/dam/internet/bahninfrastruktur/downloads/de/produkte-dienstleistungen/entsorgung1/I-43290_Am843.pdf.sbbdownload.pdf,railway company,vmax im Streckengang 100 km/h,Maximum speed in main-line gear 100 km/h
+RS-113-027,fuel_or_current,diesel,,,https://www.railwaygazette.com/traction-and-rolling-stock/swedish-company-buys-sbb-cargo-diesel-locomotives/64588.article,magazine,The Am843 single-cab four-axle Vossloh G1700-2 diesel locos dating from 2003-09,
+RS-113-027,capacity,3600 l fuel,l,,https://bahninfrastruktur.sbb.ch/content/dam/internet/bahninfrastruktur/downloads/de/produkte-dienstleistungen/entsorgung1/I-43290_Am843.pdf.sbbdownload.pdf,railway company,Dieselkraftstoff: maximale Menge 3600 l,Diesel fuel: maximum quantity 3600 l
+RS-113-027,what_it_pulled,shunting and light freight,,,https://www.railwaygazette.com/traction-and-rolling-stock/swedish-company-buys-sbb-cargo-diesel-locomotives/64588.article,magazine,are used for shunting and light freight operations.,
+RS-113-027,replaced_by,electro-diesel and battery-diesel hybrid locomotives (SBB Cargo),,2023,https://www.railwaygazette.com/traction-and-rolling-stock/swedish-company-buys-sbb-cargo-diesel-locomotives/64588.article,magazine,SBB Cargo is switching to the use of electro-diesel and battery-diesel hybrid locomotives for last-mile operations,
+RS-113-028,name,Matterhorn Gotthard Bahn HGm 2/2 76,,,https://stadlerrail.com/api/docs/x/7a721ba56c/tailor-made-locomotive_mgb_en.pdf,maker,HGm 2/2 76 for the Matterhorn Gotthard railway,
+RS-113-028,kind,diesel,,,https://stadlerrail.com/api/docs/x/7a721ba56c/tailor-made-locomotive_mgb_en.pdf,maker,Rack-and-Pinion and Adhesion Diesel Locomotive,
+RS-113-028,country,Switzerland,,,https://stadlerrail.com/api/docs/x/7a721ba56c/tailor-made-locomotive_mgb_en.pdf,maker,HGm 2/2 76 for the Matterhorn Gotthard railway,
+RS-113-028,railroad,Matterhorn Gotthard Bahn (MGB),,,https://stadlerrail.com/api/docs/x/7a721ba56c/tailor-made-locomotive_mgb_en.pdf,maker,Customer MGB Matterhorn Gotthard Bahn,
+RS-113-028,maker,Stadler,,,https://stadlerrail.com/api/docs/x/7a721ba56c/tailor-made-locomotive_mgb_en.pdf,maker,A Company of Stadler Rail Group,
+RS-113-028,first_built,2010 (delivered),,2010,https://stadlerrail.com/api/docs/x/7a721ba56c/tailor-made-locomotive_mgb_en.pdf,maker,Year delivered 2010,
+RS-113-028,number_built,1 (ordered by MGB),,,https://stadlerrail.com/api/docs/x/7a721ba56c/tailor-made-locomotive_mgb_en.pdf,maker,Matterhorn Gotthard Bahn MGB ordered a rack-and-pinion adhesion locomotive,
+RS-113-028,track_gauge,"1,000 mm",mm,,https://stadlerrail.com/api/docs/x/7a721ba56c/tailor-made-locomotive_mgb_en.pdf,maker,"Gage 1,000 mm",
+RS-113-028,length,"8,090 mm over buffers",mm,,https://stadlerrail.com/api/docs/x/7a721ba56c/tailor-made-locomotive_mgb_en.pdf,maker,"Length over buffers 8,090 mm",
+RS-113-028,weight,"24 t empty, operating mass",t,,https://stadlerrail.com/api/docs/x/7a721ba56c/tailor-made-locomotive_mgb_en.pdf,maker,"Operating mass, unladen weight 24 t",
+RS-113-028,power,about 550 kW engine maximum at 2100 rpm,kW,,https://stadlerrail.com/api/docs/x/7a721ba56c/tailor-made-locomotive_mgb_en.pdf,maker,Max. performance at 2100 rpm approx.550 kW,
+RS-113-028,pulling_force,"110 kN maximum starting, at wheel",kN,,https://stadlerrail.com/api/docs/x/7a721ba56c/tailor-made-locomotive_mgb_en.pdf,maker,Max. starting tractive effort at wheel 110 kN,
+RS-113-028,top_speed,service: 60 km/h limit; 21.5 km/h downhill on 120‰ rack,km/h,,https://stadlerrail.com/api/docs/x/7a721ba56c/tailor-made-locomotive_mgb_en.pdf,maker,Speed limit 60 km/h,
+RS-113-028,top_speed,service: 60 km/h limit; 21.5 km/h downhill on 120‰ rack,km/h,,https://stadlerrail.com/api/docs/x/7a721ba56c/tailor-made-locomotive_mgb_en.pdf,maker,on rack-and-pinion 120‰ 21.5 km/h (downhill),
+RS-113-028,fuel_or_current,diesel,,,https://stadlerrail.com/api/docs/x/7a721ba56c/tailor-made-locomotive_mgb_en.pdf,maker,Rack-and-Pinion and Adhesion Diesel Locomotive,
+RS-113-028,what_it_pulled,construction and snow-ploughing duty; up to 50 t on a 120‰ incline,,,https://stadlerrail.com/api/docs/x/7a721ba56c/tailor-made-locomotive_mgb_en.pdf,maker,radio remote control capabilities for vehicle use at construction sites and for snow plowing,
+RS-113-028,what_it_pulled,construction and snow-ploughing duty; up to 50 t on a 120‰ incline,,,https://stadlerrail.com/api/docs/x/7a721ba56c/tailor-made-locomotive_mgb_en.pdf,maker,able to transport a maximum of 50 t load on a 120‰ incline,
+RS-113-029,name,SBB Bm 4/4,,,https://en.wikipedia.org/wiki/SBB_Bm_4/4,Wikipedia,The Bm 4/4 is a class of heavy diesel shunting locomotives built by SLM for the Swiss Federal Railways.,
+RS-113-029,kind,diesel,,,https://en.wikipedia.org/wiki/SBB_Bm_4/4,Wikipedia,The Bm 4/4 is a class of heavy diesel shunting locomotives built by SLM for the Swiss Federal Railways.,
+RS-113-029,country,Switzerland,,,https://en.wikipedia.org/wiki/SBB_Bm_4/4,Wikipedia,The Bm 4/4 is a class of heavy diesel shunting locomotives built by SLM for the Swiss Federal Railways.,
+RS-113-029,railroad,Swiss Federal Railways (SBB),,,https://en.wikipedia.org/wiki/SBB_Bm_4/4,Wikipedia,The Bm 4/4 is a class of heavy diesel shunting locomotives built by SLM for the Swiss Federal Railways.,
+RS-113-029,maker,"SLM, SAAS",,,https://en.wikipedia.org/wiki/SBB_Bm_4/4,Wikipedia,"SLM, SAAS",
+RS-113-029,first_built,1960,,1960,https://en.wikipedia.org/wiki/SBB_Bm_4/4,Wikipedia,1960–1970,
+RS-113-029,last_built,1970,,1970,https://en.wikipedia.org/wiki/SBB_Bm_4/4,Wikipedia,1960–1970,
+RS-113-029,number_built,46 (SBB class),,,https://en.wikipedia.org/wiki/SBB_Bm_4/4,Wikipedia,"46 examples were built between 1960 and 1970, numbered 18401 to 18446.",
+RS-113-029,wheel_arrangement,Bo′Bo′,,,https://en.wikipedia.org/wiki/SBB_Bm_4/4,Wikipedia,Bo′Bo′,
+RS-113-029,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SBB_Bm_4/4,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-113-029,length,"12,650–13,710 mm",mm,,https://en.wikipedia.org/wiki/SBB_Bm_4/4,Wikipedia,"12,650–13,710 mm (41 ft 6 in – 45 ft 0 in)",
+RS-113-029,weight,72 tonnes,t,,https://en.wikipedia.org/wiki/SBB_Bm_4/4,Wikipedia,72 tonnes (70.9 long tons; 79.4 short tons),
+RS-113-029,power,620 kW,kW,,https://en.wikipedia.org/wiki/SBB_Bm_4/4,Wikipedia,620kw (840hp),
+RS-113-029,top_speed,service: 75 km/h,km/h,,https://en.wikipedia.org/wiki/SBB_Bm_4/4,Wikipedia,75 km/h (47 mph),
+RS-113-029,fuel_or_current,diesel,,,https://en.wikipedia.org/wiki/SBB_Bm_4/4,Wikipedia,The Bm 4/4 is a class of heavy diesel shunting locomotives built by SLM for the Swiss Federal Railways.,
+RS-113-029,what_it_pulled,heavy shunting,,,https://en.wikipedia.org/wiki/SBB_Bm_4/4,Wikipedia,The Bm 4/4 is a class of heavy diesel shunting locomotives built by SLM for the Swiss Federal Railways.,
+RS-113-029,retired,2024 (last SBB example),,2024,https://en.wikipedia.org/wiki/SBB_Bm_4/4,Wikipedia,The last SBB example was withdrawn in 2024 but a few are in use with private operators.,
+RS-113-029,replaced_by,Vossloh-built locomotives,,,https://en.wikipedia.org/wiki/SBB_Bm_4/4,Wikipedia,"Starting in 2006, the class was slowly being replaced by new Vossloh-built locomotives.",
+RS-113-030,name,SBB Bm 6/6,,,https://de.wikipedia.org/wiki/SBB_Bm_6/6,Wikipedia,"Die SBB Bm 6/6 ist eine sechsachsige, schwere Diesellokomotive der Schweizerischen Bundesbahnen (SBB)",The SBB Bm 6/6 is a six-axle heavy diesel locomotive of the Swiss Federal Railways (SBB)
+RS-113-030,kind,diesel,,,https://de.wikipedia.org/wiki/SBB_Bm_6/6,Wikipedia,"Die SBB Bm 6/6 ist eine sechsachsige, schwere Diesellokomotive der Schweizerischen Bundesbahnen (SBB)",The SBB Bm 6/6 is a six-axle heavy diesel locomotive of the Swiss Federal Railways (SBB)
+RS-113-030,country,Switzerland,,,https://de.wikipedia.org/wiki/SBB_Bm_6/6,Wikipedia,"Die SBB Bm 6/6 ist eine sechsachsige, schwere Diesellokomotive der Schweizerischen Bundesbahnen (SBB)",The SBB Bm 6/6 is a six-axle heavy diesel locomotive of the Swiss Federal Railways (SBB)
+RS-113-030,railroad,Swiss Federal Railways (SBB),,,https://de.wikipedia.org/wiki/SBB_Bm_6/6,Wikipedia,"Die SBB Bm 6/6 ist eine sechsachsige, schwere Diesellokomotive der Schweizerischen Bundesbahnen (SBB)",The SBB Bm 6/6 is a six-axle heavy diesel locomotive of the Swiss Federal Railways (SBB)
+RS-113-030,first_built,1954 (four prototypes in service),,1954,https://de.wikipedia.org/wiki/SBB_Bm_6/6,Wikipedia,1954 wurden zunächst vier Prototypen in Dienst gestellt,In 1954 four prototypes were first put into service
+RS-113-030,last_built,1961 (series delivered 1960/61),,1961,https://de.wikipedia.org/wiki/SBB_Bm_6/6,Wikipedia,1960/61 wurden die zehn Serienloks 18505 bis 18514 ausgeliefert.,In 1960/61 the ten series locomotives 18505 to 18514 were delivered.
+RS-113-030,number_built,14 (SBB class: 4 prototypes and 10 series locomotives),,,https://de.wikipedia.org/wiki/SBB_Bm_6/6,Wikipedia,Bm 6/6 18501-18514,
+RS-113-030,fuel_or_current,diesel,,,https://de.wikipedia.org/wiki/SBB_Bm_6/6,Wikipedia,"Die SBB Bm 6/6 ist eine sechsachsige, schwere Diesellokomotive der Schweizerischen Bundesbahnen (SBB)",The SBB Bm 6/6 is a six-axle heavy diesel locomotive of the Swiss Federal Railways (SBB)
+RS-113-030,capacity,3000 l fuel tank,l,,https://de.wikipedia.org/wiki/SBB_Bm_6/6,Wikipedia,Der Kraftstofftank unter dem Führerhaus fasste 3000 Liter.,The fuel tank under the cab held 3000 litres.
+RS-113-030,what_it_pulled,"shunting, relief and works trains",,,https://de.wikipedia.org/wiki/SBB_Bm_6/6,Wikipedia,"Rangierdienst, Hilfs- und Arbeitszüge","shunting, breakdown and works trains"
+RS-113-030,retired,from 1999,,1999,https://de.wikipedia.org/wiki/SBB_Bm_6/6,Wikipedia,Ab 1999 wurden die Loks nach und nach ausrangiert.,From 1999 the locomotives were gradually withdrawn.
+RS-113-030,replaced_by,SBB Am 843,,,https://de.wikipedia.org/wiki/SBB_Bm_6/6,Wikipedia,Zusammen mit der SBB Bm 4/4 wurden diese durch die modernere SBB Am 843 ersetzt.,Together with the SBB Bm 4/4 these were replaced by the more modern SBB Am 843.
+RS-113-031,name,SBB Em 3/3,,,https://en.wikipedia.org/wiki/SBB_Em_3/3,Wikipedia,The SBB Em 3/3 is a diesel shunting locomotive of the Swiss Federal Railways (SBB).,
+RS-113-031,kind,diesel,,,https://en.wikipedia.org/wiki/SBB_Em_3/3,Wikipedia,The SBB Em 3/3 is a diesel shunting locomotive of the Swiss Federal Railways (SBB).,
+RS-113-031,number_built,42 (whole class; numbers 18801-18841 and SZU 11),,,https://en.wikipedia.org/wiki/SBB_Em_3/3,Wikipedia,with a total of 42 units being manufactured by the Swiss Locomotive and Machine Works,
+RS-113-031,maker,"SLM, BBC/SAAS",,,https://en.wikipedia.org/wiki/SBB_Em_3/3,Wikipedia,"SLM, BBC/SAAS",
+RS-113-031,first_built,1959,,1959,https://en.wikipedia.org/wiki/SBB_Em_3/3,Wikipedia,1959–1963,
+RS-113-031,last_built,1963,,1963,https://en.wikipedia.org/wiki/SBB_Em_3/3,Wikipedia,1959–1963,
+RS-113-031,wheel_arrangement,C (0-6-0),,,https://en.wikipedia.org/wiki/SBB_Em_3/3,Wikipedia,0-6-0DE,
+RS-113-031,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SBB_Em_3/3,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-113-031,length,"10,020 mm",mm,,https://en.wikipedia.org/wiki/SBB_Em_3/3,Wikipedia,"10,020 mm (32 ft 10 in)",
+RS-113-031,weight,49 tonnes,t,,https://en.wikipedia.org/wiki/SBB_Em_3/3,Wikipedia,49 tonnes (48.2 long tons; 54.0 short tons),
+RS-113-031,power,440 kW,kW,,https://en.wikipedia.org/wiki/SBB_Em_3/3,Wikipedia,440 kW (590 hp),
+RS-113-031,top_speed,service: 65 km/h,km/h,,https://en.wikipedia.org/wiki/SBB_Em_3/3,Wikipedia,65 km/h (40 mph),
+RS-113-031,fuel_or_current,diesel,,,https://en.wikipedia.org/wiki/SBB_Em_3/3,Wikipedia,0-6-0DE,
+RS-113-031,what_it_pulled,shunting,,,https://en.wikipedia.org/wiki/SBB_Em_3/3,Wikipedia,designed to perform shunting duties,
+RS-113-031,country,Switzerland,,,https://en.wikipedia.org/wiki/SBB_Em_3/3,Wikipedia,The SBB Em 3/3 is a diesel shunting locomotive of the Swiss Federal Railways (SBB).,
+RS-113-031,railroad,Swiss Federal Railways (SBB),,,https://en.wikipedia.org/wiki/SBB_Em_3/3,Wikipedia,The SBB Em 3/3 is a diesel shunting locomotive of the Swiss Federal Railways (SBB).,
+RS-113-032,name,SBB Am 841,,,https://en.wikipedia.org/wiki/SBB_Am_841,Wikipedia,"The SBB Am 841 was built at the Meinfesa locomotive plant in Albuixech, Spain in 1994.",
+RS-113-032,kind,diesel,,,https://en.wikipedia.org/wiki/SBB_Am_841,Wikipedia,Diesel-electric,
+RS-113-032,country,Switzerland,,,https://en.wikipedia.org/wiki/SBB_Am_841,Wikipedia,Swiss Federal Railways,
+RS-113-032,railroad,Swiss Federal Railways (SBB),,,https://en.wikipedia.org/wiki/SBB_Am_841,Wikipedia,Swiss Federal Railways,
+RS-113-032,maker,"Meinfesa, Albuixech, Spain",,,https://en.wikipedia.org/wiki/SBB_Am_841,Wikipedia,"The SBB Am 841 was built at the Meinfesa locomotive plant in Albuixech, Spain in 1994.",
+RS-113-032,first_built,1994,,1994,https://en.wikipedia.org/wiki/SBB_Am_841,Wikipedia,"The SBB Am 841 was built at the Meinfesa locomotive plant in Albuixech, Spain in 1994.",
+RS-113-032,number_built,40 (SBB class),,,https://en.wikipedia.org/wiki/SBB_Am_841,Wikipedia,40,
+RS-113-032,wheel_arrangement,Bo′Bo′,,,https://en.wikipedia.org/wiki/SBB_Am_841,Wikipedia,Bo′Bo′,
+RS-113-032,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/SBB_Am_841,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
+RS-113-032,length,15.33 m,m,,https://en.wikipedia.org/wiki/SBB_Am_841,Wikipedia,15.33 m (50 ft 4 in),
+RS-113-032,weight,72 tonnes,t,,https://en.wikipedia.org/wiki/SBB_Am_841,Wikipedia,72 tonnes (71 long tons; 79 short tons),
+RS-113-032,power,920 kW,kW,,https://en.wikipedia.org/wiki/SBB_Am_841,Wikipedia,"920 kW (1,234 hp)",
+RS-113-032,top_speed,service: 80 km/h,km/h,,https://en.wikipedia.org/wiki/SBB_Am_841,Wikipedia,80 km/h (50 mph),
+RS-113-032,fuel_or_current,diesel,,,https://en.wikipedia.org/wiki/SBB_Am_841,Wikipedia,Diesel-electric,
