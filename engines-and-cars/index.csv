@@ -2720,3 +2720,35 @@ RS-086-029,Norfolk & Western class P3 coach (No. 537),N&W 537; No. 1009; class P
 RS-086-030,NJ Transit Comet V coach,Comet 5; Alstom Comet V,86,passenger car,United States,NJ Transit,,,,passenger; suburban,2,no,yes,batch-86.csv
 RS-086-031,"Chicago, Burlington & Quincy 700-series gallery coach (Budd)",Burlington 700-series; CB&Q bilevel gallery coach,86,passenger car,United States,"Chicago, Burlington & Quincy",1950s,,,passenger; suburban; preserved,0,no,yes,batch-86.csv
 RS-086-032,Amtrak Viewliner prototype cars,Viewliner prototype; Amtrak No. 2300,86,passenger car,United States,Amtrak,,,,passenger,0,no,no,batch-86.csv
+RS-087-001,"SS1 (Shaoshan 1), first built as 6Y1",6Y1; 韶山1型; 韶山号; SS1,87,electric,China,China Railways (national railway; Baoji-Chengdu line first),,Co-Co,,mixed-traffic; standard-gauge; numerous; preserved,2,no,no,batch-87.csv
+RS-087-002,6Y2,6Y2型; Alsthom 6Y2,87,electric,China,China Railways (Baoji depot),1960s,Co-Co,,standard-gauge,0,no,no,batch-87.csv
+RS-087-003,"6G (Alsthom, 1972)",6G型; 6G50; 6G nos. 51-90,87,electric,China,China Railways (Baoji depot),1970s,Co-Co,,standard-gauge,1,no,no,batch-87.csv
+RS-087-004,SS2 (Shaoshan 2),韶山2型; SS2,87,electric,China,China Railways (Baoji depot),1960s,Co-Co,,one-off; standard-gauge,0,no,no,batch-87.csv
+RS-087-005,SS3 (Shaoshan 3),韶山3型; SS3; SS3 4000 series,87,electric,China,China Railways (national railway),,Co-Co,"1,435 mm",mixed-traffic; standard-gauge; numerous; preserved,2,no,no,batch-87.csv
+RS-087-006,SS4 (Shaoshan 4),韶山4型; SS4; SS4G (韶山4改),87,electric,China,China Railways (national railway),1980s,(Bo-Bo)+(Bo-Bo),"1,435 mm",goods; standard-gauge; numerous; preserved,2,no,no,batch-87.csv
+RS-087-007,8K,8K型; Alsthom 8K,87,electric,China,China Railways (national railway),,2 x (Bo-Bo),,goods; standard-gauge; numerous; preserved,1,no,yes,batch-87.csv
+RS-087-008,6K,6K型; Mitsubishi / Kawasaki 6K,87,electric,China,"China Railways (Luoyang depot, Zhengzhou Railway Bureau)",,Bo-Bo-Bo,,standard-gauge; preserved,2,no,yes,batch-87.csv
+RS-087-009,8G,8G型; VL80 export type,87,electric,China,China Railways (Taiyuan Railway Bureau),1980s,2 x (Bo-Bo),,standard-gauge; numerous; preserved,1,no,no,batch-87.csv
+RS-087-010,SS5 (Shaoshan 5),韶山5型; SS5,87,electric,China,China Railways (Xi'an-Baoji trains; Zhengzhou depot),,Bo-Bo,,express; passenger; standard-gauge; preserved,1,no,no,batch-87.csv
+RS-087-011,SS6 (Shaoshan 6),韶山6型; SS6,87,electric,China,China Railways (Ministry of Railways),,Co-Co,,mixed-traffic; standard-gauge; preserved,1,no,no,batch-87.csv
+RS-087-012,SS7 (Shaoshan 7),韶山7型; SS7,87,electric,China,China Railways (Nanning bureau among users),1990s,Bo-Bo-Bo,,mixed-traffic; mountain; standard-gauge; numerous,2,no,no,batch-87.csv
+RS-087-013,SS8 (Shaoshan 8),韶山8型; SS8,87,electric,China,China Railways (national railway),,Bo-Bo,"1,435 mm",express; passenger; standard-gauge; preserved,2,no,no,batch-87.csv
+RS-087-014,SS9 (Shaoshan 9),韶山9型; SS9; SS9G (韶山9改),87,electric,China,China Railways (national railway),,Co-Co,,express; passenger; standard-gauge,2,no,no,batch-87.csv
+RS-087-015,Shaofeng 150 t mine locomotive,韶峰型; ZG150-1500,87,electric,China,mine and industrial railways,1960s,,standard gauge,industrial; standard-gauge,0,no,no,batch-87.csv
+RS-087-016,SS6B (Shaoshan 6B),韶山6B型; SS6B,87,electric,China,,,Co-Co,1435 mm,standard-gauge; goods,2,yes,no,batch-87.csv
+RS-087-017,DJ1,DJ1 AC drive electric locomotive; Siemens double locomotive DJ1,87,electric,China,China Railway,2000s,2(Bo'Bo') (two sections),"1,435 mm",goods; standard-gauge,2,no,no,batch-87.csv
+RS-087-018,HXD1,DJ4 (Siemens/Zhuzhou); Hexie 1; 和谐1型,87,electric,China,China Railway,2000s,(Bo-Bo)+(Bo-Bo),1435 mm,goods; standard-gauge; numerous,1,no,yes,batch-87.csv
+RS-087-019,HXD1C,Hexie 1C; 和谐1C型,87,electric,China,China Railway,2000s,Co-Co,1435 mm,goods; standard-gauge; numerous,1,no,no,batch-87.csv
+RS-087-020,HXD1D,Hexie 1D; 和谐1D型,87,electric,China,China Railway,2010s,Co-Co,"1,435 mm",passenger; standard-gauge; numerous,2,yes,no,batch-87.csv
+RS-087-021,Shen 24,Shen-24; 神24; Shenhua 24,87,electric,China,China Shenhua Energy Co (Shenmu-Shuozhou line),2020s,,,goods,0,no,no,batch-87.csv
+RS-087-022,HXD2,DJ4 (Alstom/Datong); Hexie 2; 和谐2型; DJ4-6000,87,electric,China,China Railway (Datong-Qinhuangdao line),2000s,2(Bo-Bo) (Bo-Bo per section),,goods,2,no,yes,batch-87.csv
+RS-087-023,HXD2B,Hexie 2B; 和谐2B型,87,electric,China,China Railway (Datong-Qinhuangdao Railway),,Co-Co,,goods,2,yes,yes,batch-87.csv
+RS-087-024,HXD2C,Hexie 2C; 和谐2C型,87,electric,China,China Railway,2010s,Co-Co,,goods,1,yes,yes,batch-87.csv
+RS-087-025,HXD2D,Hexie 2D; 和谐2D型,87,electric,China,,,Co-Co,1435 mm,passenger; standard-gauge,1,no,no,batch-87.csv
+RS-087-026,HXD3,SSJ3 (prototype); Hexie 3; 和谐3型,87,electric,China,China Railway,2000s,Co-Co,"1,435 mm",goods; standard-gauge; numerous,2,yes,no,batch-87.csv
+RS-087-027,HXD3B,Hexie 3B; 和谐3B型,87,electric,China,China Railway (ordered by the Ministry of Railways),2000s,Co-Co,"1,435 mm",goods; standard-gauge; numerous,2,no,yes,batch-87.csv
+RS-087-028,HXD3C,Hexie 3C; 和谐3C型; HXD3CA (variant),87,electric,China,China Railway,2010s,Co-Co,"1,435 mm",mixed-traffic; standard-gauge; numerous,2,yes,no,batch-87.csv
+RS-087-029,HXD3D,Hexie 3D; 和谐3D型,87,electric,China,China Railway,2010s,Co-Co,"1,435 mm",passenger; express; standard-gauge; numerous,1,no,no,batch-87.csv
+RS-087-030,FXD2BA,Fuxing 2BA,87,electric,China,,,2(Bo-Bo),,goods,0,no,no,batch-87.csv
+RS-087-031,Permanent Magnet Direct-drive Electric Locomotive for Passenger Operations,,87,electric,China,,,Co-Co,,passenger,0,no,no,batch-87.csv
+RS-087-032,Permanent Magnet Direct-drive Freight Electric Locomotive,,87,electric,China,,,Bo-Bo (as printed),,goods,0,no,no,batch-87.csv

@@ -1,0 +1,139 @@
+
+## Checking (2026-12-25 23:59 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-87-check.csv. No record was removed.
+- 25 records have a usable picture.
+- 6Y2, 6K and the mine locomotive rest on Wikipedia alone, as do DJ1, HXD1D, HXD3 and HXD3C.
+- 6K: the sources give 85 built but do not account for five of them. SS6B has no railroad.
+- The two CRRC Datong permanent-magnet locomotives have no printed class code.
+
+## Calls and gaps by record
+
+- RS-087-001: 6Y1 and SS1 kept as one record because they share one number series (008 was renamed SS1).
+- RS-087-001: 6Y1 speed differs: 110 km/h (The Paper), 100 km/h (Wikipedia). Wikipedia infobox gives 819 SS1; the college gives 826 for all.
+- RS-087-001: Withdrawal date on Wikipedia is September 2014; the short quote does not hold the date.
+- RS-087-001: Chinese Wikipedia copies used were stored copies of 8-9 April 2025; used only where no maker, newspaper or college page gave the fact.
+- RS-087-001: searched, none found: cab, drawing
+- RS-087-002: Only Wikipedia could be opened; the China railway newspaper page could not be read.
+- RS-087-002: Chinese Wikipedia copies used were stored copies of 8-9 April 2025; used only where no maker, newspaper or college page gave the fact.
+- RS-087-002: searched, none found: cab, drawing
+- RS-087-002 (pictures): Public domain tag with an unknown author and an untraced web source, so DO NOT USE.
+- RS-087-003: This covers only the 40 French 6G; the Romanian type (6G1) is a different engine and no acceptable source with figures was opened for it.
+- RS-087-003: Chinese Wikipedia copies used were stored copies of 8-9 April 2025; used only where no maker, newspaper or college page gave the fact.
+- RS-087-003: searched, none found: cab, drawing
+- RS-087-003 (pictures): 6G-52: Public domain tag with an unknown author and an untraced web source, so DO NOT USE.
+- RS-087-004: Chinese Wikipedia copies used were stored copies of 8-9 April 2025; used only where no maker, newspaper or college page gave the fact.
+- RS-087-004: searched, none found: cab, drawing
+- RS-087-004 (pictures): Public domain tag with an unknown author and an source given only as an official Chinese photograph, so DO NOT USE.
+- RS-087-005: Sources differ on first building (1978 maker and college; 1979 The Paper) and on start of batch production (1986 The Paper; 1989 maker). The disputed batch date is not in the row.
+- RS-087-005: SS3B (paired 12-axle freight type, 2002) is a separate type and is a lead only.
+- RS-087-005: searched, none found: cab, drawing
+- RS-087-006: CRRC Ziyang prints starting effort as 2 x 628 kN and continuous as 2 x 436.5 kN; Wikipedia gives 628 and 436.5 kN for the whole engine. 2 x 628 kN on 184 t is not physically likely, so the whole-engine reading is in the row.
+- RS-087-006: CRRC Ziyang body size 15200 x 3100 x 4040 mm is for one unit.
+- RS-087-006: searched, none found: cab, drawing
+- RS-087-007: The page does not say exactly what the deal total covered beyond the locomotives (it was a tender with technology transfer).
+- RS-087-007: Chinese Wikipedia copies used were stored copies of 8-9 April 2025; used only where no maker, newspaper or college page gave the fact.
+- RS-087-007: searched, none found: cab, drawing
+- RS-087-008: The remaining 5 of the 85 are not explained by the quotes captured.
+- RS-087-008: No acceptable source for weight or length was opened.
+- RS-087-008: Chinese Wikipedia copies used were stored copies of 8-9 April 2025; used only where no maker, newspaper or college page gave the fact.
+- RS-087-008: searched, none found: cab, drawing
+- RS-087-009: No acceptable source for weight or length was opened.
+- RS-087-009: Chinese Wikipedia copies used were stored copies of 8-9 April 2025; used only where no maker, newspaper or college page gave the fact.
+- RS-087-009: searched, none found: cab, drawing
+- RS-087-010: CRRC says development was completed in November 1990 (acceptance ceremony 13 November); the engine itself appeared 21 September 1990.
+- RS-087-010: Chinese Wikipedia copies used were stored copies of 8-9 April 2025; used only where no maker, newspaper or college page gave the fact.
+- RS-087-010: searched, none found: cab, drawing
+- RS-087-011: First completion is April 1991 on Wikipedia and June 1991 at the maker; both kept.
+- RS-087-011: Chinese Wikipedia copies used were stored copies of 8-9 April 2025; used only where no maker, newspaper or college page gave the fact.
+- RS-087-011: searched, none found: cab, drawing
+- RS-087-012: Total power left blank: the captured quote (800 kW) appears to be per traction motor.
+- RS-087-012: Later SS7B, SS7C, SS7D and SS7E are separate types and not covered.
+- RS-087-012: Chinese Wikipedia copies used were stored copies of 8-9 April 2025; used only where no maker, newspaper or college page gave the fact.
+- RS-087-012: searched, none found: cab, drawing
+- RS-087-013: Record (24 June 1998): CRRC and The Paper say 240 km/h; Wikipedia says 239 or 239.6 km/h. The date is from the CRRC article and Wikipedia.
+- RS-087-013: Whether the 1994 date is design or first building is unclear; no. 0001 completed February 1995 is the firmest date.
+- RS-087-013: searched, none found: drawing
+- RS-087-014: Maker page prints the axle load as garbled text (21±31 % t), so weight is blank; Wikipedia gives a 21 t axle load.
+- RS-087-014: The improved SS9G has a further, larger number series not counted here.
+- RS-087-014: Chinese Wikipedia copies used were stored copies of 8-9 April 2025; used only where no maker, newspaper or college page gave the fact.
+- RS-087-014: searched, none found: cab, drawing
+- RS-087-014 (pictures): Both pictures are of numbers above 0043; the record gives 0001 to 0043 as the original form, so none was found here of the original.
+- RS-087-015: The cited page itself prints the designation ZG150-1500 (韶峰型 ZG150-1500型电力机车).
+- RS-087-015: Only Wikipedia could be opened: the maker's site (xemc.com.cn) could not be read. Thin record.
+- RS-087-015: Early Fushun mine electrics (1914 on) were searched in Chinese, Japanese and English; only hobby pages and unreadable sites had class facts, so no record was made.
+- RS-087-015: Checker: maker and news sources searched again in Chinese; none readable found.
+- RS-087-015: searched, none found: cab, drawing
+- RS-087-015 (pictures): Tagged CC BY by an uploader, but the picture comes from another person's page on a photo site and no proof of the license was seen, so DO NOT USE.
+- RS-087-016: Railroad left blank: neither page opened names the user.
+- RS-087-016: The specification page is on the CRRC Datong site; the CRRC article names only the Zhuzhou works and institute as developers.
+- RS-087-016: searched, none found: cab, drawing
+- RS-087-017: Wikipedia only: maker's own DJ1 brochure and works page are dead links.
+- RS-087-017: Weight left empty: the article prints 2x92 t and 2x100 t side by side. Power left empty: the article gives 2 x 3,200 kW continuous beside a separate 8,200 kW ten-minute figure.
+- RS-087-017: No metric conversion needed: printed units are metric. Quotes come from the web fetch tool's literal extracts; infobox and table quotes are single cells.
+- RS-087-017: searched, none found: cab, drawing
+- RS-087-018: The maker's product page is CRRC Ziyang's; Wikipedia says one locomotive was built at Ziyang.
+- RS-087-018: Weight and length differ between maker page and Wikipedia; both kept (2x100 t matches 25 t axle load, 184 t matches 23 t).
+- RS-087-018: No metric conversion needed: printed units are metric. Quotes come from the web fetch tool's literal extracts; infobox and table quotes are single cells.
+- RS-087-018: searched, none found: cab, drawing
+- RS-087-018 (pictures): A high-numbered engine: the record does not say which numbers belong to which version.
+- RS-087-019: No metric conversion needed: printed units are metric. Quotes come from the web fetch tool's literal extracts; infobox and table quotes are single cells.
+- RS-087-019: searched, none found: cab, drawing
+- RS-087-020: Wikipedia only; no live maker page for this type was found.
+- RS-087-020: No metric conversion needed: printed units are metric. Quotes come from the web fetch tool's literal extracts; infobox and table quotes are single cells.
+- RS-087-020: searched, none found: cab, drawing
+- RS-087-021: first_built 2020: China Daily page dated 2020-07-30 says it rolled off the line on Wednesday; the printed quote carries no year.
+- RS-087-021: number_built left empty: eight were ordered (2020), but no source opened says how many were delivered.
+- RS-087-021: No metric conversion needed: printed units are metric. Quotes come from the web fetch tool's literal extracts; infobox and table quotes are single cells.
+- RS-087-021: searched, none found: side, front, three-quarter, cab, drawing
+- RS-087-021 (pictures): Commons searches by the Chinese and English names returned no picture of this engine.
+- RS-087-022: number_built left empty: 180 were ordered (2004), later batches not sourced; Railway Gazette plans 12 from Belfort, 24 kits and 132 more, which adds up to 168, not 180.
+- RS-087-022: Price: Alstom's 2004 release calls about 380 million euros its own share, so the 374.5 million figure may not cover Datong's share.
+- RS-087-022: Power differs (9.6 MW Alstom 2006; 10,000 kW CRRC Datong and Railway Gazette); both kept.
+- RS-087-022: A later CRRC Datong version with home-made converters is rated 9,600 kW (https://www.crrcgc.cc/zcdten/2025-09/28/article_2026020416340373303.html); not given its own record.
+- RS-087-022: No metric conversion needed: printed units are metric. Quotes come from the web fetch tool's literal extracts; infobox and table quotes are single cells.
+- RS-087-022: Alstom's DJ4 contract is tied to the HXD2 by Wikipedia's HXD2 article (originally described as DJ4-6000) and its HXD1 article.
+- RS-087-022: searched, none found: cab, drawing
+- RS-087-022 (pictures): The record does not say which numbers belong to which version.
+- RS-087-023: Wikipedia gives the order as 1.2 billion euros and says 2006; Alstom's own figure used.
+- RS-087-023: number_built left empty: 500 is an order, not a delivery count.
+- RS-087-023: No metric conversion needed: printed units are metric. Quotes come from the web fetch tool's literal extracts; infobox and table quotes are single cells.
+- RS-087-023: Alstom's 2007 release does not print HXD2B; Wikipedia's HXD2B article ties the 500-locomotive Alstom and Datong order to the class.
+- RS-087-023: searched, none found: cab, drawing
+- RS-087-024: number_built left empty: 220 is the 2010 order, not a delivery count.
+- RS-087-024: No metric conversion needed: printed units are metric. Quotes come from the web fetch tool's literal extracts; infobox and table quotes are single cells.
+- RS-087-024: searched, none found: cab, drawing
+- RS-087-025: Weight left empty: the page's cell is garbled (126 followed by a stray picture); axle load is 21t.
+- RS-087-025: The maker is taken from the page's own copyright line. No build year or number found.
+- RS-087-025: No metric conversion needed: printed units are metric. Quotes come from the web fetch tool's literal extracts; infobox and table quotes are single cells.
+- RS-087-025: searched, none found: cab, drawing
+- RS-087-026: Wikipedia only: no Toshiba or Dalian page for the type could be found.
+- RS-087-026: The two weights and pulling forces are for the 23 t and 25 t axle loads (as on the sister HXD1C); the article does not label them.
+- RS-087-026: No metric conversion needed: printed units are metric. Quotes come from the web fetch tool's literal extracts; infobox and table quotes are single cells.
+- RS-087-026: searched, none found: cab, drawing
+- RS-087-027: The first engine's year: Railway Gazette prints December 29 only; Wikipedia gives 29 December 2008.
+- RS-087-027: No metric conversion needed: printed units are metric. Quotes come from the web fetch tool's literal extracts; infobox and table quotes are single cells.
+- RS-087-027: searched, none found: cab, drawing
+- RS-087-028: Wikipedia only: no maker page for this type was found.
+- RS-087-028: No metric conversion needed: printed units are metric. Quotes come from the web fetch tool's literal extracts; infobox and table quotes are single cells.
+- RS-087-028: searched, none found: cab, drawing
+- RS-087-028 (pictures): No. 0447 has a cab at each end and no train, so its right side is counted from the right-hand end of the picture.
+- RS-087-029: The CRRC page is on CRRC Datong's site and does not name the builder; Dalian is from Wikipedia.
+- RS-087-029: No metric conversion needed: printed units are metric. Quotes come from the web fetch tool's literal extracts; infobox and table quotes are single cells.
+- RS-087-029: searched, none found: cab, drawing
+- RS-087-030: Page dated 2025-09-28 gives no build year, number or customer; left empty.
+- RS-087-030: country rests on the builder's name and town (Datong, China).
+- RS-087-030: No metric conversion needed: printed units are metric. Quotes come from the web fetch tool's literal extracts; infobox and table quotes are single cells.
+- RS-087-030: searched, none found: cab, drawing
+- RS-087-030 (pictures): No. 0005: tagged CC BY by an uploader, but it comes from another person's page on a photo site with no permission recorded, so DO NOT USE.
+- RS-087-031: Page gives no class code, build year, number built or customer; those fields stay empty.
+- RS-087-031: Name is the maker's product name, as no class code is printed.
+- RS-087-031: No metric conversion needed: printed units are metric. Quotes come from the web fetch tool's literal extracts; infobox and table quotes are single cells.
+- RS-087-031: searched, none found: side, front, three-quarter, cab, drawing
+- RS-087-031 (pictures): The record gives no class number; a Commons search by the descriptive name returned nothing, so no picture could be tied to it.
+- RS-087-032: Page gives no class code, build year, number built or customer; those fields stay empty.
+- RS-087-032: Name is the maker's product name, as no class code is printed.
+- RS-087-032: No metric conversion needed: printed units are metric. Quotes come from the web fetch tool's literal extracts; infobox and table quotes are single cells.
+- RS-087-032: The page prints Bo-Bo and a length of 18675mm x 2, which suggests two sections, but it does not say so.
+- RS-087-032: searched, none found: side, front, three-quarter, cab, drawing
+- RS-087-032 (pictures): The record gives no class number; a Commons search by the descriptive name returned nothing, so no picture could be tied to it.

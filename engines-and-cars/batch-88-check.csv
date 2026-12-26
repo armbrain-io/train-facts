@@ -1,0 +1,191 @@
+id,field,old value,new value,reason
+RS-088-001,maker,,Nydqvist & Holm AB (NOHAB),added from opened page
+RS-088-002,railroad,,Danish State Railways (DSB),sentence on opened page names DSB
+RS-088-002,railroad,,Danish State Railways (DSB),added from opened page
+RS-088-002,maker,,Frichs,added from opened page
+RS-088-002,number_built,,2,added from opened page
+RS-088-002,known_faults,spent most of their time in the workshop; unstable and error-prone,spent most of their time in the workshop; unstable and error-prone; called no success in a trade magazine headline,supports the unsuccessful tag
+RS-088-002,known_faults,,called no success in a trade magazine headline,added from opened page
+RS-088-002,summary,"Frichs built two MY diesels in Denmark, delivered in 1957 and 1960. They spent most of their time in the workshop and were scrapped in 1971.","Frichs built two MY diesels in Denmark, delivered in 1957 and 1960, which spent most of their time in the workshop. They were scrapped in 1971; one article gives their withdrawal as 1967 and 1968 in its table but 1969 in its text.",disagreement mentioned
+RS-088-003,kind.exact_quote,for some of the smaller stretches on which the MYs were too heavy to run,"is a lightweight, diesel-electric locomotive built by the Swedish company",old quote did not show diesel
+RS-088-005,why_replaced.exact_quote,de store dieselmotorer ikke længere et bæredygtigt valg,de store dieselmotorer ikke længere er et bæredygtigt valg,"quote not literal: ""er"" was missing"
+RS-088-005,replaced_by.exact_quote,ME-lokomotiverne erstattes herhjemme af de nye elektriske Vectron-lokomotiver.,ME-lokomotiverne erstattes herhjemme af de nye elektriske Vectron-lokomotiver,"page has a comma, not a full stop"
+RS-088-006,what_it_pulled (fact),main-line passenger and freight trains,,replaced by museum source
+RS-088-006,what_it_pulled,main-line passenger and freight trains,"freight and passenger trains, in place of steam engines on lines without electric wires",re-sourced from museum
+RS-088-006,what_it_pulled,,"freight and passenger trains, in place of steam engines on lines without electric wires",added from opened page
+RS-088-006,summary,"SJ ordered 50 T43 diesel-electrics, built by NOHAB under General Motors licence in 1961-1963. They worked passenger and freight trains on lines without overhead wires, and No. 235 is a working museum engine.","SJ ordered 50 T43 diesel-electrics, built by NOHAB under General Motors licence in 1961-1963, to replace steam on lines without overhead wires. They worked passenger and freight trains; the railway museum gives their top speed as 95 km/h, Wikipedia as 90 km/h.",disagreement mentioned
+RS-088-007,first_built,1956 (No. 204; the museum page's data table says 1955); 1956 (No. 204; the museum page's data table says 1955),1956 (No. 204; the museum page's data table says 1955),value was printed twice
+RS-088-007,railroad,,Swedish State Railways (SJ),museum page names SJ
+RS-088-007,railroad,,Swedish State Railways (SJ),added from opened page
+RS-088-007,retired,1988 (last),1988 (end of use of the class),source gives a period of use only
+RS-088-007,retired.value,1988 (last),1988 (end of use of the class),source gives a period of use only
+RS-088-007,summary,"The T41 was a series of five NOHAB diesel-electrics made under General Motors licence, with No. 204 built in 1956. They ran passenger trains between Halmstad and Nässjö and between Borås and Alvesta until 1962, and two are kept by the Swedish Railway Museum.","The T41 was a series of five NOHAB diesel-electrics made under General Motors licence; the railway museum gives both 1955 and 1956 for No. 204, and both 1,425 and 1,445 hp. They ran passenger trains between Halmstad and Nässjö and between Borås and Alvesta until 1962, and the museum owns two of them.",disagreement mentioned
+RS-088-008,railroad,,Swedish State Railways (SJ),museum photo page names SJ
+RS-088-008,railroad,,Swedish State Railways (SJ),added from opened page
+RS-088-008,name,,SJ class T44,added from opened page
+RS-088-008,country.exact_quote,built by Nydqvist & Holm (NOHAB) and Kalmar Verkstad (KVAB) in 123 units between 1968 and 1987.,"Statens Järnvägar, SJ T44 314.",old quote did not show Sweden
+RS-088-008,country.source_link,https://en.wikipedia.org/wiki/SJ_T44,https://digitaltmuseum.se/021018126619/statens-jarnvagar-sj-t44-314,old quote did not show Sweden
+RS-088-008,country.source_type,Wikipedia,museum,old quote did not show Sweden
+RS-088-008,country.english_translation,,"Swedish State Railways, SJ T44 314.",old quote did not show Sweden
+RS-088-008,kind.exact_quote,During the late 1980s the successor T44 took over more and more of the T43's duties.,Diesel-electric,old quote did not show diesel; table cell does
+RS-088-008,kind.source_link,https://en.wikipedia.org/wiki/SJ_T43,https://en.wikipedia.org/wiki/SJ_T44,old quote did not show diesel; table cell does
+RS-088-010,last_built,,1969,museum page
+RS-088-010,last_built,,1969,added from opened page
+RS-088-010,wheel_arrangement,,Co'Co' (a-series),added from opened page
+RS-088-010,replaced_by,Di 6 and Di 8 (ordered from 1992); Class 93; Di 6 and Di 8 (ordered from 1992); Class 93,Di 6 and Di 8 (ordered from 1992); Class 93,value was printed twice
+RS-088-010,summary,"The Di 3 was NSB's NOHAB-built main-line diesel, starting from No. 602 of 1954. It worked the railway's long lines without electric wires, in a six-motor a-series and a faster b-series.","The Di 3 was NSB's NOHAB-built diesel of 1954-1969, starting from demonstrator No. 602, and worked the railway's long-distance lines without electric wires. It came in a six-motor a-series and a faster b-series, whose top speed one article gives as both 143 and 146 km/h.",disagreement mentioned
+RS-088-011,maker,"Thune mek. verksted (series production); Maschinenbau Kiel (MaK, early engines)",Thune mek. verksted (series production); Maschinenbau Kiel (MaK) and Thune (first eight),museum: first eight came from both makers
+RS-088-011,maker.value,"Maschinenbau Kiel (MaK, early engines)",Maschinenbau Kiel (MaK) and Thune (first eight),museum: first eight came from both makers
+RS-088-011,maker.exact_quote,Maschinenbau Kiel,"Etter at det fra 1954 til 1958 var anskaffet åtte skiftelokomotiver fra Mak og Thune, ble typen videreutviklet.",museum: first eight came from both makers
+RS-088-011,maker.source_link,https://en.wikipedia.org/wiki/NSB_Di_2,https://digitaltmuseum.no/011023090201/diesellokomotiv,museum: first eight came from both makers
+RS-088-011,maker.source_type,Wikipedia,museum,museum: first eight came from both makers
+RS-088-011,maker.english_translation,,"After eight shunting engines had been acquired from MaK and Thune from 1954 to 1958, the type was developed further.",museum: first eight came from both makers
+RS-088-011,first_built.exact_quote,1954–1973,"Etter at det fra 1954 til 1958 var anskaffet åtte skiftelokomotiver fra Mak og Thune, ble typen videreutviklet.",re-sourced from museum
+RS-088-011,first_built.source_link,https://en.wikipedia.org/wiki/NSB_Di_2,https://digitaltmuseum.no/011023090201/diesellokomotiv,re-sourced from museum
+RS-088-011,first_built.source_type,Wikipedia,museum,re-sourced from museum
+RS-088-011,first_built.english_translation,,"After eight shunting engines had been acquired from MaK and Thune from 1954 to 1958, the type was developed further.",re-sourced from museum
+RS-088-011,wheel_arrangement.exact_quote,had a C wheel arrangement,Akselanordning: C,re-sourced from museum
+RS-088-011,wheel_arrangement.source_link,https://en.wikipedia.org/wiki/NSB_Di_2,https://digitaltmuseum.no/011023090201/diesellokomotiv,re-sourced from museum
+RS-088-011,wheel_arrangement.source_type,Wikipedia,museum,re-sourced from museum
+RS-088-011,wheel_arrangement.english_translation,,Axle arrangement: C,re-sourced from museum
+RS-088-012,kind.exact_quote,"Dv12 erityisen suurilukuisena sarjana 1960-luvun alkupuolelta aina 1980-luvulle,",Dv12-dieselveturi vuonna 1964.,old quote did not show diesel
+RS-088-012,kind.english_translation,"Dv12 as an especially numerous series from the early 1960s to the 1980s,",Dv12 diesel locomotive in 1964.,old quote did not show diesel
+RS-088-012,summary,"The Dv12 was a general-purpose diesel for Finland's VR, 192 of which were built by Valmet and Lokomo between 1963 and 1984. VR described 1,000 kW and two speed ranges, 85 and 125 km/h, when it offered some for sale.","The Dv12 was a general-purpose diesel for Finland's VR, 192 of which were built by Valmet and Lokomo between 1963 and 1984. VR gives 1,000 kW, two speeds of 85 and 125 km/h, and a weight of 66 t, where Wikipedia has 62.2 t.",disagreement mentioned
+RS-088-013,retired,June 2000 (last); 2000,June 2000 (last),value was printed twice
+RS-088-013,retired.value,2000,June 2000 (last),align with row
+RS-088-014,first_built,1985 (Wikipedia); VR's sale page says 1986; 1985 (Wikipedia); VR's sale page says 1986,1985 (Wikipedia); VR's sale page says 1986,value was printed twice
+RS-088-014,kind.exact_quote,Dr16,Diesel-electric,old quote did not show diesel; table cell does
+RS-088-014,kind.source_link,https://www.vrgroup.fi/en/vrgroup/in-society/vr-to-sell/locomotives,https://en.wikipedia.org/wiki/VR_Class_Dr16,old quote did not show diesel; table cell does
+RS-088-014,kind.source_type,railway operator,Wikipedia,old quote did not show diesel; table cell does
+RS-088-014,summary,"The Dr16 was a four-axle diesel for VR, 23 of which were built by Valmet and Transtech between 1985 and 1992. It was mainly used on heavy freight in northern Finland, and VR planned to retire the class by the end of 2025.","The Dr16 was a four-axle diesel for VR, 23 of which were built by Valmet and Transtech up to 1992; Wikipedia starts the class in 1985 and VR in 1986, and they also differ on its power. It was mainly used on heavy freight in northern Finland, and VR planned to retire it by the end of 2025.",disagreement mentioned
+RS-088-015,price_new,about 200 million euros for 60 locomotives,about 200 million euros for 60 locomotives (2019),article dated 11 March 2019
+RS-088-015,price_new.value,about 200 million euros for 60 locomotives,about 200 million euros for 60 locomotives (2019),article dated 11 March 2019
+RS-088-015,price_new.year,,2019,article dated 11 March 2019
+RS-088-015,survivors_today,,in service from 3 May 2023 (VR news item); 60 due by the end of 2026,second half of value had no quote
+RS-088-015,summary,"The Dr19 is a Stadler diesel ordered by VR of Finland, 60 in number, for shunting and heavy freight. It entered commercial traffic on 3 May 2023, replacing diesels then about to be 40 to 60 years old.","The Dr19 is a Stadler diesel ordered by VR of Finland, 60 in number, for shunting and heavy freight. It entered commercial traffic on 3 May 2023, with the full fleet due by the end of 2026.",age of replaced engines had no fact
+RS-088-016,price_new.year,,2008,article dated 28 October 2008
+RS-088-022,first_built (quote),Build date: 1968 - 1977,1968 - 1977,row label removed; table cell text only
+RS-088-022,wheel_arrangement (quote),UIC: Bo′Bo′,Bo′Bo′,row label removed; table cell text only
+RS-088-022,length (quote),"Length: 16,500 mm","16,500 mm",row label removed; table cell text only
+RS-088-022,weight (quote),Loco weight: 73 t,73 t,row label removed; table cell text only
+RS-088-022,capacity (quote),"Fuel capacity: 2,500 L","2,500 L",row label removed; table cell text only
+RS-088-024,length (quote),"Length: 14,240 mm","14,240 mm",row label removed; table cell text only
+RS-088-024,pulling_force (quote),Tractive effort: 228 kN,228 kN,row label removed; table cell text only
+RS-088-024,capacity (quote),"Fuel capacity: 2,840 L","2,840 L",row label removed; table cell text only
+RS-088-025,track_gauge (quote),"Gauge: 1,435 mm (4 ft 8+1⁄2 in)","1,435 mm (4 ft 8+1⁄2 in)",row label removed; table cell text only
+RS-088-025,length (quote),"Length: 6,940 mm","6,940 mm",row label removed; table cell text only
+RS-088-025,weight (quote),Loco weight: 24 tonnes,24 tonnes,row label removed; table cell text only
+RS-088-025,capacity (quote),Fuel capacity: 250 litres,250 litres,row label removed; table cell text only
+RS-088-026,wheel_arrangement (quote),UIC: Co′Co′,Co′Co′,row label removed; table cell text only
+RS-088-026,track_gauge (quote),"Gauge: 1,435 mm (4 ft 8+1⁄2 in) standard gauge","1,435 mm (4 ft 8+1⁄2 in) standard gauge",row label removed; table cell text only
+RS-088-026,length (quote),"Length: 18,990 mm","18,990 mm",row label removed; table cell text only
+RS-088-026,weight (quote),Loco weight: 102 t,102 t,row label removed; table cell text only
+RS-088-026,power (quote),"Power output: 1,750 hp","1,750 hp",row label removed; table cell text only
+RS-088-026,top_speed (quote),Maximum speed: 120 km/h,120 km/h,row label removed; table cell text only
+RS-088-027,wheel_arrangement (quote),Axle formula (UIC): Co’Co’,Co’Co’,row label removed; table cell text only
+RS-088-027,length (quote),Length over buffers: 17.000 mm,17.000 mm,row label removed; table cell text only
+RS-088-027,weight (quote),Total mass: 117 t,117 t,row label removed; table cell text only
+RS-088-027,top_speed (quote),Top speed: 100 km/h,100 km/h,row label removed; table cell text only
+RS-088-027,fuel_or_current (quote),"Diesel engine: 12LDA28, licensed by Sulzer Winterthur","12LDA28, licensed by Sulzer Winterthur",row label removed; table cell text only
+RS-088-029,number_built (quote),Total produced: 926,926,row label removed; table cell text only
+RS-088-029,track_gauge (quote),"Gauge: 1,435 mm (4 ft 8+1⁄2 in)","1,435 mm (4 ft 8+1⁄2 in)",row label removed; table cell text only
+RS-088-029,capacity (quote),Fuel capacity: 1 t,1 t,row label removed; table cell text only
+RS-088-032,wheel_arrangement (quote),UIC: C,C,row label removed; table cell text only
+RS-088-032,track_gauge (quote),"Gauge: 1,435 mm (4 ft 8+1⁄2 in)","1,435 mm (4 ft 8+1⁄2 in)",row label removed; table cell text only
+RS-088-032,length (quote),Length: 9.500 m,9.500 m,row label removed; table cell text only
+RS-088-032,power (quote),Power output: 340 hp,340 hp,row label removed; table cell text only
+RS-088-032,top_speed (quote),Maximum speed: 30/60 km/h,30/60 km/h,row label removed; table cell text only
+RS-088-017,power (fact),,middle of three power versions,"added: second source or missing support, opened page"
+RS-088-018,survivors_today (fact),,two of the others are stripped wrecks,"added: second source or missing support, opened page"
+RS-088-018,survivors_today (fact),,one of the others is an accident wreck,"added: second source or missing support, opened page"
+RS-088-019,first_built (fact),1962 (series production; two prototypes came before),1962 (series production),split; prototype year has its own quote
+RS-088-019,first_built,1962 (series production; two prototypes came before),1958 (two ČKD prototypes); 1962 (series production),source dates the prototypes to 1958
+RS-088-019,first_built (fact),,1958 (two ČKD prototypes),"added: second source or missing support, opened page"
+RS-088-019,summary,"The T 444.0 was a ČKD-designed diesel with hydrodynamic drive for light main-line work and shunting, built in series at Martin from 1962 to 1967. Nearly 500 were made and about half went to the Czechoslovak State Railways; its engine and cooling were weak points.",The T 444.0 was a ČKD-designed diesel with hydrodynamic drive for light line work and shunting; ČKD put two prototypes into service in 1958 and series building ran at Martin from 1962 to 1967. Nearly 500 were made and about half went to the Czechoslovak State Railways; the engine and its cooling were weak points.,prototypes dated
+RS-088-020,name,ČSD class T 435.0,ČKD class T 435.0,no opened page names ČSD for the class
+RS-088-020,name (fact),ČSD class T 435.0,ČKD class T 435.0,as row
+RS-088-020,railroad,"Czechoslovak railways, later České dráhy (ČD)","České dráhy (ČD), last service",quote names only ČD
+RS-088-020,railroad (fact),"Czechoslovak railways, later České dráhy (ČD)","České dráhy (ČD), last service",quote names only ČD
+RS-088-021,fuel_or_current (quote),přeplňovaný komůrkový diesel vyráběný v licenci francouzské firmy Pielstick.,dvanáctiválcový přeplňovaný komůrkový diesel vyráběný v licenci francouzské firmy Pielstick.,quote now covers twelve cylinders
+RS-088-021,retired (fact),,withdrawn early,"added: second source or missing support, opened page"
+RS-088-021,retired,2002 (last ones),Withdrawn early; last ones 2002,supports summary
+RS-088-023,railroad (quote),Lokomotivy určené pro posun a nákladní vlaky na vedlejších tratích,ČSD Class T 458.1 is a Czechoslovak diesel locomotive.,old quote named no railway
+RS-088-023,railroad (fact),Czechoslovak railways,ČSD (Czechoslovak State Railways),as quote
+RS-088-023,railroad,"Czechoslovak railways; exported to the Soviet Union, Germany, Poland, Albania, India and Iraq","ČSD (Czechoslovak State Railways); exported to the Soviet Union, Germany, Poland, Albania, India and Iraq",as quote
+RS-088-023,country (quote),"Následně se vyráběly tzv. velké Hektory, tedy lokomotivy řady T 458.1",ČSD Class T 458.1 is a Czechoslovak diesel locomotive.,old quote did not show the country
+RS-088-023,kind (quote),Lokomotywa miała standardowy silnik 6S310DR,ČSD Class T 458.1 is a Czechoslovak diesel locomotive.,old quote did not say diesel
+RS-088-023,first_built (fact),,1961 (Wikipedia),"added: second source or missing support, opened page"
+RS-088-023,last_built (fact),,1968 (Wikipedia),"added: second source or missing support, opened page"
+RS-088-023,first_built,1962,1962; 1961 (Wikipedia),sources differ
+RS-088-023,last_built,1970,1970; 1968 (Wikipedia),sources differ
+RS-088-023,track_gauge (fact),,"1,435 mm","added: second source or missing support, opened page"
+RS-088-023,track_gauge,"1,676 mm for India; 1,524 mm for two engines bought by Poland in 1971","1,435 mm; 1,676 mm for India; 1,524 mm for two engines bought by Poland in 1971",standard gauge sourced
+RS-088-023,designer (fact),,ČKD development of the T 435.0,"added: second source or missing support, opened page"
+RS-088-023,designer,,ČKD development of the T 435.0,supports summary
+RS-088-023,summary,"The T 458.1, the Big Hector, was ČKD's 552 kW development of the T 435.0 for shunting and secondary-line goods trains. The works built 931 between 1962 and 1970, with exports to the Soviet Union, East Germany, Poland, Albania, India and Iraq.","The T 458.1, the Big Hector, was ČKD's 552 kW development of the T 435.0 for shunting and secondary-line goods trains, exported as far as India and Iraq. A Polish trade journal counts 931 built from 1962 to 1970, while Wikipedia dates building to 1961 to 1968.",mentions disagreement
+RS-088-024,name (quote),"6D, 1LN and 1LNa bogies.",The first described modernization procedure concerns the SM42 series diesel locomotive (6D).,clearer literal sentence
+RS-088-024,kind (quote),the a8C22 diesel engine with compression ignition with a power of 800 HP,The first described modernization procedure concerns the SM42 series diesel locomotive (6D).,clearer literal sentence
+RS-088-024,first_built (fact),,1964 (trade journal),"added: second source or missing support, opened page"
+RS-088-024,last_built (fact),,1993 (trade journal),"added: second source or missing support, opened page"
+RS-088-024,first_built,1963,1963 (Wikipedia); 1964 (trade journal),sources differ
+RS-088-024,last_built,1992,1992 (Wikipedia); 1993 (trade journal),sources differ
+RS-088-024,summary,"The SM42 (type 6D) is the Polish shunting and light goods diesel designed in Poznań and built by Fablok in Chrzanów for about thirty years. Sources disagree on the total, from 1,822 to more than 2,050 counting industry and export.","The SM42 (type 6D) is a Polish diesel for shunting and freight work, designed in Poznań and built by Fablok in Chrzanów from 1963 or 1964 to 1992 or 1993, depending on the source. Sources also disagree on the total, from 1,822 to more than 2,050 counting industry and export.",mentions date disagreement
+RS-088-025,number_built (fact),,"273 (Wikipedia, total)","added: second source or missing support, opened page"
+RS-088-025,number_built,"671 by Fablok, 229 of them for PKP; 40 more after the move to Zastal","671 by Fablok, 229 of them for PKP; 40 more after the move to Zastal; 273 in all (Wikipedia)",disagreement kept
+RS-088-025,summary,"The SM03 (Ls150) was a two-axle 150 hp shunter built by Fablok from 1959 for small sidings, mostly industrial ones. A trade magazine counts 671 Fablok engines, 229 of them for PKP, with 40 more made after production moved to Zastal.","The SM03 (Ls150) was a two-axle 150 hp shunter built by Fablok from 1959 for small sidings, mostly industrial ones. A trade magazine counts 671 Fablok engines, 229 of them for PKP, and 40 more made after production moved to Zastal, while Wikipedia gives a total of 273.",mentions disagreement
+RS-088-025,wheel_arrangement (quote),The locomotive has a chassis with two axles.,The locomotive has a chassis with two axles and welded frame.,full literal sentence
+RS-088-026,number_built (fact),,268 (Wikipedia data box),"added: second source or missing support, opened page"
+RS-088-026,first_built (fact),,1968 (prototype),"added: second source or missing support, opened page"
+RS-088-026,first_built,1970,1970; prototype 1968,prototype year stated
+RS-088-026,number_built,266; 265 (Wikipedia text),266; 265 (Wikipedia text); 268 (Wikipedia data box),disagreement kept
+RS-088-026,summary,"The SP45 was the Co'Co' passenger diesel that H. Cegielski of Poznań built for PKP from 1970 to 1976, with a Fiat-licence engine. About 266 were made, and 191 were rebuilt as class SU45 between 1988 and 1997.","The SP45 was a Co'Co' passenger diesel with a Fiat-licence engine, built for PKP by H. Cegielski of Poznań from 1970 to 1976 after a 1968 prototype. Sources give totals of 265, 266 and 268, and 191 were rebuilt as class SU45 between 1988 and 1997.",mentions disagreement
+RS-088-027,number_built (fact),,"1,407 for CFR (classes 60 and 62), 1959 to 1981","added: second source or missing support, opened page"
+RS-088-027,number_built (fact),"422 for Poland (PKP class ST43), 1965 to 1978; total not given","422 for Poland (PKP class ST43), 1965 to 1978",CFR total found
+RS-088-027,number_built,"422 for Poland (PKP class ST43), 1965 to 1978; total not given","1,407 for CFR, 1959 to 1981; 422 for Poland (PKP class ST43), 1965 to 1978",CFR total found in trade journal
+RS-088-027,first_built (fact),,1959 (trade journal),"added: second source or missing support, opened page"
+RS-088-027,last_built (fact),,1981 (for CFR),"added: second source or missing support, opened page"
+RS-088-027,first_built (fact),1960 (a Swiss locomotive was tested in 1959),1960 (operator),quote covers 1960 only
+RS-088-027,first_built,1960 (a Swiss locomotive was tested in 1959),1960 (operator); 1959 (trade journal),sources differ
+RS-088-027,last_built,,1981 (for CFR),found
+RS-088-027,designer (quote),"They were based on a design created by SLM Winterthur, BBC Baden and Sulzer Winterthur","konstrukcja szwajcarskich firm Brown Boveri (część elektryczna), Sulzer (silnik spalinowy) i SLM (część mechaniczna)",trade journal in place of Wikipedia
+RS-088-027,railroad (fact),,"exported to Poland, China and Bulgaria","added: second source or missing support, opened page"
+RS-088-027,railroad,CFR (Romanian Railways),"CFR (Romanian Railways); exported to Poland, China and Bulgaria",export sourced
+RS-088-027,summary,"The 060-DA is the 2,100 hp Co'Co' diesel-electric that Electroputere of Craiova built from 1960 to a Swiss design with a Sulzer-licence engine. It was also exported to Poland, China and Bulgaria, and PKP received 422 between 1965 and 1978.","The 060-DA is a 2,100 hp Co'Co' diesel that Electroputere of Craiova built to a Swiss design, starting in 1959 or 1960 depending on the source. A trade journal counts 1,407 for CFR up to 1981 and 422 for PKP, and the type also went to China and Bulgaria.","CFR total, disagreement"
+RS-088-028,summary,"The L45H is a 32-tonne Romanian narrow-gauge bogie diesel by FAUR with a 450 hp Maybach engine and hydraulic drive. A French preserved railway, which owns one from about 1980, says 387 were supplied between 1979 and 1984 for gauges from 750 to 1,000 mm.","The L45H is a 32-tonne Romanian narrow-gauge bogie diesel by FAUR with a 450 hp Maybach engine and hydraulic transmission. A French preserved railway that owns one from around 1980 says 387 were supplied between 1979 and 1984 for gauges from 750 to 1,000 mm.",wording
+RS-088-029,kind (quote),dízel-villamos tolatómozdony,Dízel-villamos tolatómozdony – Diesel-electric shunting locomotive,literal text as printed
+RS-088-029,what_it_pulled (quote),dízel-villamos tolatómozdony,Dízel-villamos tolatómozdony – Diesel-electric shunting locomotive,literal text as printed
+RS-088-030,kind (quote),dízel-villamos gyorsvonati mozdony,Dízel-villamos gyorsvonati mozdony – Diesel-electric fast train locomotive,literal text as printed
+RS-088-030,what_it_pulled (quote),dízel-villamos gyorsvonati mozdony,Dízel-villamos gyorsvonati mozdony – Diesel-electric fast train locomotive,literal text as printed
+RS-088-031,kind (quote),dízel-hidraulikus tolatómozdony,Dízel-hidraulikus tolatómozdony – Diesel-hydraulic shunting locomotive,literal text as printed
+RS-088-031,what_it_pulled (quote),dízel-hidraulikus tolatómozdony,Dízel-hidraulikus tolatómozdony – Diesel-hydraulic shunting locomotive,literal text as printed
+RS-088-029,last_built (fact),1971 (Wikipedia text; its data box says 1976),1971 (Wikipedia text),split
+RS-088-029,last_built (fact),,1976 (Wikipedia data box),"added: second source or missing support, opened page"
+RS-088-029,number_built (fact),,c. 600 (Wikipedia list of Hungarian locomotives),"added: second source or missing support, opened page"
+RS-088-029,number_built,926 (all customers),926 (all customers); c. 600 (Wikipedia list of Hungarian locomotives),disagreement kept
+RS-088-029,summary,"The M44 is the Ganz-MÁVAG diesel-electric Bo'Bo' heavy shunter that MÁV ordered to take over from old steam engines, first built in 1954. Wikipedia gives 926 as the total for all customers.","The M44 is the Ganz-MÁVAG diesel-electric Bo'Bo' heavy shunter that MÁV wanted in place of old steam engines, first built in 1954. Wikipedia pages disagree on the total (926 or about 600) and on the last year (1971 or 1976).",mentions disagreement
+RS-088-030,power (fact),"2,700 hp",,journal abstract does not name M63; match was inferred
+RS-088-030,top_speed (fact),design: variants for 130 and 160 km/h,,journal abstract does not name M63; match was inferred
+RS-088-030,fuel_or_current (fact),diesel-electric; Pielstick engine,,journal abstract does not name M63; match was inferred
+RS-088-030,railroad (fact),MÁV (Hungarian State Railways),,journal abstract does not name M63; match was inferred; no other opened page names the railway
+RS-088-030,country (quote),"SERIES PRODUCTION FOR HUNGARIAN RAILWAYS OF 2,700 HP DIESEL-ELECTRICS","Ganz–MÁVAG, Budapest",abstract does not name M63
+RS-088-030,power,"2,700 hp; 2,000 kW (museum)","2,000 kW",journal abstract does not name M63; match was inferred
+RS-088-030,top_speed,"maximum: 130 km/h (M63,003); design: variants for 130 and 160 km/h","maximum: 130 km/h (M63,003)",journal abstract does not name M63; match was inferred
+RS-088-030,railroad,MÁV (Hungarian State Railways),,no opened page names the railway
+RS-088-030,fuel_or_current (fact),,diesel-electric,"added: second source or missing support, opened page"
+RS-088-030,fuel_or_current,diesel-electric; Pielstick engine,diesel-electric,journal abstract does not name M63; match was inferred
+RS-088-030,retired (fact),,1987 to 1990 (scrapping years),"added: second source or missing support, opened page"
+RS-088-030,retired,,1987 to 1990 (scrapping years),found on opened page
+RS-088-030,summary,"The M63 was a six-axle Ganz-MÁVAG express diesel-electric with a Pielstick engine, designed for 3,000 hp but brought out at 2,700 hp. Wikipedia lists ten, built 1970 to 1975, and M63,003 is at the Hungarian Railway History Park.","The M63 was a Co'Co' diesel-electric for express trains by Ganz-MÁVAG of Budapest, rated at 2,000 kW and 130 km/h. Wikipedia lists ten, built 1970 to 1975 and scrapped 1987 to 1990, and M63,003 is at the Hungarian Railway History Park.",journal abstract does not name M63; match was inferred
+RS-088-031,railroad (fact),MÁV (Hungarian State Railways),,quote is only a running number; no opened page names the railway
+RS-088-031,railroad,MÁV (Hungarian State Railways),,no opened page names the railway
+RS-088-030,name,MÁV class M63,Ganz-MÁVAG class M63,railway not named in sources
+RS-088-030,name (fact),MÁV class M63,Ganz-MÁVAG class M63,as row
+RS-088-031,name,MÁV class M31,Ganz-MÁVAG class M31,railway not named in sources
+RS-088-031,name (fact),MÁV class M31,Ganz-MÁVAG class M31,as row
+RS-088-032,railroad (fact),"Yugoslav Railways (JŽ), later Slovenian (SŽ 731) and Croatian (HŽ 2131) railways","Yugoslav Railways (JŽ 731), later Croatian Railways (HŽ 2131)",as quote
+RS-088-032,railroad (quote),is a diesel locomotive series on Croatian Railways,Series 2131 (ex JŽ 731) is a diesel locomotive series on Croatian Railways,page states JŽ 731
+RS-088-032,railroad (fact),,Slovenian Railways (SŽ 731),"added: second source or missing support, opened page"
+RS-088-032,name (quote),"Prva med njimi je bila dizel-hidravlična lokomotiva SŽ 731 (Jembah),",Dizel-hidravlične lokomotive DHL 400 serije JŽ 731 (Jembah),heading names JŽ 731
+RS-088-032,country (quote),"podpisane so bile pogodbe o prenosu licence za gradnjo premikalnih lokomotiv z avstrijskim Jenbacher Werke (SŽ 731),",Series 2131 (ex JŽ 731) is a diesel locomotive series on Croatian Railways,JŽ = Yugoslav Railways
+RS-088-032,weight (fact),,42.5 t (Wikipedia),"added: second source or missing support, opened page"
+RS-088-032,weight,42 t (weight state not given),42 t; 42.5 t (Wikipedia); weight state not given,sources differ

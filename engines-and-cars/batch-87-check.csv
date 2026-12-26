@@ -136,3 +136,6 @@ RS-087-032,length,"2 x 18,675 mm over coupler centres","18,675 mm x 2 over coupl
 RS-087-032,length fact: value,"2 x 18,675 mm over coupler centres","18,675 mm x 2 over coupler centres (as printed)",page does not say it has two sections
 RS-087-032,summary,"This is a two-section freight electric from CRRC Datong with permanent magnet direct drive. It is rated at 9,600 kW with a design speed of 120 km/h.","This is a freight electric from CRRC Datong with permanent magnet direct drive. It is rated at 9,600 kW with a design speed of 120 km/h.",page does not say it has two sections
 RS-087-032,maker fact: exact_quote,has developed permanent magnet direct-drive freight electric locomotives with higher power,"CRRC Datong Co., Ltd. (hereinafter referred to as",quote now names the builder
+RS-087-030-P01,picture,https://commons.wikimedia.org/wiki/File:FXD2BAinXiaosongStation.jpg,,"Engine mostly hidden by bushes and wood ties; only roof and top of cab show, no number readable; class cannot be confirmed from the picture"
+RS-087-030,looks: years,2025 and 2026,2026,P01 (2025) removed
+RS-087-030,looks: picture_ids_seen,RS-087-030-P01;RS-087-030-P02,RS-087-030-P02,P01 removed
