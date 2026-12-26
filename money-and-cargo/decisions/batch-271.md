@@ -9,7 +9,7 @@
 - Doncaster to London fares: only the "Cash" columns were used. The "1994 prices" columns are adjusted for inflation and were left out.
 - The off-peak table does not say which month its fares belong to; only the ordinary fares are stated to be for January.
 - The 1984 off-peak line was not used: it prints three fares starting under the 17-day column, which was withdrawn in May 1983, so the figures look one column out of place.
-- Dublin to Lisburn 2026: the page's own text says this pair has fare letter J. Other pairs need a grid printed as a picture, which was not read. The page prints no date except "2026" in the footer; it was read on December 26, 2026. The fares apply only to trips starting in the Republic, so the country is given as Ireland.
+- Dublin to Lisburn 2026: seven fares were recorded, then removed by the checker. The Irish Rail website's terms of use prohibit reproducing or republishing its content without prior written authorisation. The lead to that page was removed too.
 - No railway is named in the three Hansard answers beside the figures, so that field is empty.
 
 ## Sums checked
@@ -26,5 +26,8 @@
 - Northern Ireland Assembly answers of December 14, 2001 and February 29, 2008 (the second only in part).
 
 ## Gaps
-- No pay for 1920 to 1947 and none after 1965. No fares inside Northern Ireland. No first class fare before 1975.
+- No pay for 1920 to 1947 and none after 1965. No fares in Northern Ireland and none after 1994. No first class fare before 1975.
 - Pay covers two jobs only.
+
+## After the check
+- 81 records kept, 7 removed. `tools/build.py` must not be rerun for this batch from the old data file.

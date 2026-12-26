@@ -30,3 +30,6 @@
 
 ## After the check
 - All 96 records kept; 45 changed, one tonnage digit corrected. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite those fixes.
+
+## Later: Irish Rail site
+- The six rows taken from irishrail.ie and the Ireland 2020s game note were removed: the site's terms of use forbid republication without written permission. Do not use irishrail.ie again.
