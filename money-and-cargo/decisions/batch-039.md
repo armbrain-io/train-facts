@@ -32,3 +32,13 @@
 
 ## Later recheck (Dec 23 2026 17:49 CST)
 - 11 records from the 1915 railway guide (COST-039-012 to 015, FARE-039-010 to 012 and 014 to 017) were removed: the scan is a Google-scanned university copy from HathiTrust, which refuses this project's browser.
+
+## Second recheck (batch 310, Dec 26 2026)
+- All 79 records were compared with their pages again. No amounts changed; quotes, summaries and game notes were corrected. See decisions/batch-310.md.
+- The lines above about the 1915 railway guide are history: its records are no longer in this batch.
+
+## Wage rows moved (26 December 2026)
+- The general-trade and farm day pay rows were not railway pay. They are now everyday prices in the costs file (new COST numbers; the WAGE numbers are retired).
+
+## Wage rows moved (26 December 2026)
+- The general-trade and farm day pay rows were not railway pay. They are now everyday prices in the costs file (new COST numbers; the WAGE numbers are retired).

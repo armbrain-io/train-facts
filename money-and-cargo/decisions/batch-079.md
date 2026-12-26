@@ -31,3 +31,9 @@
 
 ## After the check
 - 107 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
+
+## Wage rows moved (26 December 2026)
+- The general-trade and farm day pay rows were not railway pay. They are now everyday prices in the costs file (new COST numbers; the WAGE numbers are retired).
+
+## Wage rows moved (26 December 2026)
+- The general-trade and farm day pay rows were not railway pay. They are now everyday prices in the costs file (new COST numbers; the WAGE numbers are retired).
