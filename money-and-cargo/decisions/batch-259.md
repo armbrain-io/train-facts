@@ -1,0 +1,35 @@
+# Batch 259: Germany and France, 2000 to 2026
+
+## Choices
+
+- German cargo by kind comes from the 2018 edition of the yearly rail statistics, which covers earlier years too. Its cover allows reuse, also of parts, if the source is named. Years taken: 2000, 2008, 2009 and 2018.
+- Cargo groups changed after 2010, so 2018 rows cannot be compared with older rows by name. The table also marks the change from 2017 to 2018 as not meaningful.
+- Totals in brackets for 2000 to 2003 are the office's corrected totals. They are used in the accounts rows, and the summaries say so.
+- Accounts are by calendar column as printed. The Deutsche Bahn booklet does not state a year-end on the pages read, so that field is empty.
+- Deutsche Bahn rows are only for years not in batch 118 (2006, 2007, 2011, 2013, 2015).
+- SNCF pay by job: the page says the values were worked out in 2016, while the file name says 2012-2015. The year is set to 2016 and each summary gives both. The spelling "Millieu" is the source's.
+- SNCF pay data is under the Open Database License (ODbL), which asks for attribution and for shared databases built from it to keep the same licence.
+- SNCF on-board fares: the three already in batch 029 were left out.
+- Income per kilometre is an average income, not a price. The kind of rate stays empty because the page does not use the word average, except for loads.
+
+## Sources skipped
+
+- German rail statistics for 2000 (first lead): the inside cover says that sharing even parts of it through electronic systems needs prior consent. Only its opening pages were seen and nothing was taken from it. The figures for 2000 come from the 2018 edition.
+- No site refused the browser and no human check came up.
+
+## Totals checked
+
+- Cargo 2008: parts 371,300, printed 371,298. 2009: 312,089 against 312,087. 2018: 354,431 against 354,430. The source says rounding causes such gaps.
+- Cargo 2000: parts 294,162, printed total 299,100 (309,380 corrected). The office says it could not correct the cargo kinds.
+- German income 2000 to 2003: passengers plus freight equal the total each year.
+- Passengers 2001 and 2009: long-distance plus regional differ from the total by 1 million.
+- Deutsche Bahn 2015: the lines add up to the printed operating result.
+
+## Gaps
+
+- No everyday prices, track charges or shipments between named places. No French accounts or cargo in this batch.
+- The country quote for Deutsche Bahn rows is the group's name, because no page read in the booklet names Germany on its own.
+- Chart figures from the regulator's 2019 report were read from the printed labels.
+
+## After research: SNCF pay removed
+- The 15 SNCF pay rows (WAGE-259-001 to 015) and the note resting on them were removed before publishing. The data is under the Open Database License, which would put share-alike conditions on this public dataset. Do not add them back. IDs are not reused.
