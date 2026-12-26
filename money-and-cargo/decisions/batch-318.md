@@ -28,3 +28,14 @@
 ## Gaps
 - No pay for drivers, firemen or conductors by job was found, and nothing for 1873 to 1896, 1906 to 1920 and 1932 to 1975. The English yearly reports of the government railways and the South Manchuria Railway reports did not turn up on an open site.
 - Fewer than the 80 records aimed for, because no further railway pay table was found on a readable page.
+
+## Second check
+- All 63 records were compared with the page images (the 1872 rows with the typed reading on the page). No figure, unit, year or quote was wrong, and no record was removed. Changes are in batch-318-check.csv.
+- The five job counts printed for new Nippon Railway station staff add up to 462, while the paper gives 465 for stations. It does not explain the difference.
+- Terms, Hokkaido University: the article and its cover sheet print none, and its record says open access. The collection's own page allows private copying and citation and sends other uses to the copyright holder. It bans automated mass searching and downloading. The library's separate general website page allows copying from "this Website" (www.lib.hokudai.ac.jp) only for investigation, research, education and learning. That page was not read as covering the collection, which has its own rules. If it is read more strictly, WAGE-318-001 to 027, all 23 cost rows and the 1920s and 1930s game notes would go.
+- Terms, University of Tokyo: this is an Institute of Social Science paper (F-123), only hosted on the CIRJE site. Its title page, the cited pages and its last page print no limit on quoting, copying or storing. The institute's page for the paper says only "All rights reserved". The other pages were not opened.
+- Terms, National Archives of Japan: its site policy allows quoting, reprinting and copying with the source named, if the meaning is not changed; its learning pages allow free use of material the archives hold. Both were read through the page fetcher.
+- Robots, Hokkaido University: the page fetcher answered "robots disallowed" for the repository's own robots.txt and for one older rules file in its siryo folder. That file was left alone, and the current rules were read from the library's site. Another file in the same folder tree as the article (repo/huscap/all) opened normally in the fetcher, and the article opened in the browser. The robots rules themselves could not be read.
+
+## After the check
+- 63 records kept, none removed. The Hokkaido University repository allows citation and private copying; only single figures and short quotes are used, so the rows are kept. `tools/build.py` must not be rerun for this batch from the old data file.
