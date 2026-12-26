@@ -1,0 +1,4 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+New Zealand,1910s,"In March 1914 minimum weekly pay averaged 75s. for a railway engine-driver, 63s. for a railway guard and 42s. for a farm hand.",,,,WAGE-308-001 WAGE-308-012 COST-308-013,medium
+New Zealand,1920s,"Minimum pay on the railways was the same in March 1928 and March 1929: 112s. 4d. a week for engine-drivers, 110s. for guards and 94s. 5d. for firemen.",,,,WAGE-308-002 WAGE-308-003 WAGE-308-013 WAGE-308-014 WAGE-308-007 WAGE-308-008,medium
+New Zealand,1930s,,,Between March 1931 and March 1932 minimum weekly pay fell from 112s. 4d. to 101s. 1d. for railway engine-drivers and from 110s. to 99s. for guards. Farm hands fell from 69s. in 1930 to 45s. 5d. in 1932.,"A slump event: rail pay drops by a set cut, and farm pay drops much further.",WAGE-308-005 WAGE-308-006 WAGE-308-016 WAGE-308-017 COST-308-015 COST-308-016,medium
