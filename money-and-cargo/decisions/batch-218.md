@@ -33,3 +33,14 @@
 ## Gaps
 - No new Uruguay railway accounts or rates. Uruguay appears only as a rail partner of Paraguay.
 - Cuba has no railway rows here. Only one pay row for all five countries.
+
+## Independent check
+- All 79 records were compared with their scan pages. None was removed. No amount changed.
+- Dates found on the page before: the laborer's pay is from 1875, and the cow freight is from October 5, 1898.
+- Paraguay: the study says the table counts goods going to or through each country, and that 1985 is the first half of the year.
+- The Ecuador income row now says "first month only" in its year field.
+- The Jamaica handbook gives two pictures of the old line's results (pages 65 and 491). Both are now noted.
+- Every change is in batch-218-check.csv.
+
+## After the check
+- 79 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
