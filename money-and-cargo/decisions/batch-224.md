@@ -35,3 +35,12 @@
 
 ## Tool note
 - The shared build script does not know "Sh." as money. The batch was built through a small wrapper outside the repo that adds that mark; the shared script was not changed.
+
+## Checker's notes
+- Hansard 1900: the minister's £39,000 for 4,900 tons does not fit his 2¼d. a ton per mile. It is a worked-out cost, so it was taken out of the revenue field of SHIP-224-010.
+- 1969 working cost: the parts add up to 19,695. The field stays empty because the page prints 19.695.
+- Goods revenue in the 1976 abstract differs between two tables: 27,509 and 29,776 for 1974, 34,165 and 28,674 for 1975. The revenue table is used and the summaries give both.
+- Line lengths for 1960 to 1974 include private lines.
+
+## After the check
+- 81 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
