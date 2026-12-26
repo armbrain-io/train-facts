@@ -3297,3 +3297,35 @@ RS-105-029,JNR Waki 10000 high-speed covered wagon (ワキ10000形),ワキ10000�
 RS-105-030,Chichibu Railway Wara 100 aluminium covered wagon (ワラ100形),ワラ100形; 秩父鉄道ワラ100形,105,freight car,Japan,Chichibu Railway,1960s,,,goods,0,no,no,batch-105.csv
 RS-105-031,Taki 9900 frameless petrol tank wagon (タキ9900形),タキ9900形,105,freight car,Japan,JNR network (JNR-numbered class),1960s,"two two-axle bogies, no underframe",,goods; numerous,2,yes,no,batch-105.csv
 RS-105-032,Taki 43000 petrol tank wagon (タキ43000形),タキ43000形; タキ243000 number series,105,freight car,Japan,JNR and later JR Freight network (JNR-numbered class),1960s,,,goods; numerous,2,yes,no,batch-105.csv
+RS-106-001,Korean National Railroad 2000 class (EMD SW8),SW8형 2000대형; KNR 2000 class,106,diesel,South Korea,"US Army for the United Nations Command, then South Korea's railway administration",,,,shunting; preserved,0,no,no,batch-106.csv
+RS-106-002,Korean National Railroad 2100 class (EMD SW1001),KNR 2100 class; EMD SW1001 (Korea),106,diesel,South Korea,Korean National Railroad (KNR); Korea Cement Industrial Association,,,,shunting; preserved,1,no,no,batch-106.csv
+RS-106-003,Korean National Railroad 3100 and 3200 classes (Alco DL-532),Alco DL-532; KNR 3100 class; KNR 3200 class; 3201-3243,106,diesel,South Korea,Korean National Railroad (KNR),,,,mixed-traffic; preserved,1,no,no,batch-106.csv
+RS-106-004,Korail 7100-7200 series (EMD GT26CW),Korail 7100 and 7200 series; GT26CW; 7100호대,106,diesel,South Korea,"Korean National Railroad (KNR), later Korail",1970s,,,mixed-traffic; preserved,1,no,no,batch-106.csv
+RS-106-005,Korail 7000 series (FT36HCW-2),Korail 7000 series; 7000호대; EMD FT36HCW-2,106,diesel,South Korea,Korail,1980s,,,passenger,1,no,no,batch-106.csv
+RS-106-006,Korail Class 7600 (GE PowerHaul),7600호대; GE PH37ACmi; PowerHaul (Korea),106,diesel,South Korea,Korail,,,,mixed-traffic,2,no,no,batch-106.csv
+RS-106-007,Taiwan Railway R200 class,R200型柴電機車; TRA R200,106,diesel,Taiwan,Taiwan Railways Administration (TRA),,,"1,067 mm",mixed-traffic; narrow-gauge,2,yes,yes,batch-106.csv
+RS-106-008,Alishan Forest Railway DL45-51,DL45 to DL51; 阿里山林業鐵路 DL45-51,106,diesel,Taiwan,Alishan Forest Railway,2000s,,,,2,no,no,batch-106.csv
+RS-106-009,Indonesian Railways class CC200,CC200; GE-ALCO UM 106T; GE ALCO 12 244-E,106,diesel,Indonesia,Indonesian state railway,1950s,C-2-C,,,2,no,no,batch-106.csv
+RS-106-010,Indonesian Railways class CC201 (GE U18C),CC201; GE U18C,106,diesel,Indonesia,Indonesian state railway (now PT Kereta Api Indonesia),1970s,C-C,,,2,no,no,batch-106.csv
+RS-106-011,Indonesian Railways class CC205 (EMD GT38AC),CC205; EMD GT38AC; EMD GT38ACe,106,diesel,Indonesia,PT Kereta Api Indonesia,2010s,six axles,"1,067 mm",goods; narrow-gauge,1,no,no,batch-106.csv
+RS-106-012,Indonesian Railways class CC206 (GE CM20EMP),CC206; GE CM20EMP,106,diesel,Indonesia,PT Kereta Api Indonesia (KAI),2010s,C-C,"1,067 mm",narrow-gauge; numerous,2,no,no,batch-106.csv
+RS-106-013,INKA CC300,CC300; INKA CC300; PNR 9000 class (Philippine version),106,diesel,Indonesia,Indonesian Ministry of Transportation,2010s,,,shunting,1,no,yes,batch-106.csv
+RS-106-014,Indonesian Railways class BB302 (Henschel DHG1000BB),BB302; Henschel DHG1000BB,106,diesel,Indonesia,Perusahaan Negara Kereta Api (PNKA),1970s,B-B,,shunting,1,no,no,batch-106.csv
+RS-106-015,"EMD SD70ACe/LW (Tavan Tolgoi railway, Mongolia)",EMD SD70ACeLW; SD70ACe/LW-4101,106,diesel,Mongolia,Tavan Tolgoi - Gashuun Sukhait railway (ordered by Bodi International),,,"1,520 mm",goods; broad-gauge,0,no,no,batch-106.csv
+RS-106-016,2TE116UM (Ulaanbaatar Railway),2ТЭ116УМ; 2TE116UM,106,diesel,Mongolia,Ulaanbaatar Railway (UBTZ),2010s,two sections,,goods,2,no,yes,batch-106.csv
+RS-106-017,Hitachi 950 PS diesel-electric locomotive for Thailand,タイ国鉄納950馬力ディーゼル電気機関車; Hitachi 950 hp Co-Co for Thailand,106,diesel,Thailand,State Railway of Thailand,,"three-axle bogies, all axles driven",1 m,mixed-traffic; narrow-gauge,0,no,no,batch-106.csv
+RS-106-018,SRT Davenport 500 hp Bo-Bo,"SRT Davenport; SRT Nos. 525, 530, 540",106,diesel,Thailand,State Railway of Thailand (SRT),,Bo-Bo,,,2,no,no,batch-106.csv
+RS-106-019,GE UM12C,MRR 2000 class; PNR 2000 class; GEK (Thailand); SRT 4001-4050,106,diesel,Philippines,"Manila Railroad Company, later Philippine National Railways; State Railway of Thailand",1950s,Co'Co',"1,067 mm (Philippines); 1,000 mm (Thailand)",passenger; narrow-gauge,2,no,no,batch-106.csv
+RS-106-020,GE CM22-7i (GEA),GEA; CM22-7i; SRT GEA,106,diesel,Thailand,Thailand's railways (State Railway of Thailand),,,,,2,no,no,batch-106.csv
+RS-106-021,SRT HID class (4501-4522),HID; Hitachi HID; SRT 4501-4522,106,diesel,Thailand,State Railway of Thailand,,,,express; passenger; goods,1,no,yes,batch-106.csv
+RS-106-022,CSR Qishuyan SDA3 (SRT U-20),SDA3; U-20; CSR Qishuyan SDA3; SRT 5101-5120,106,diesel,Thailand,State Railway of Thailand (Nos. 5101-5120),,six-axle,metre gauge,goods; narrow-gauge,2,yes,no,batch-106.csv
+RS-106-023,SRT 5201-5250 class (CRRC Qishuyan),QSY2500; SRT 5201-5250,106,diesel,Thailand,State Railway of Thailand,,,,mixed-traffic,2,no,yes,batch-106.csv
+RS-106-024,CRRC SDA4,SDA4,106,diesel,Thailand,buyer not named (exported to Thailand),,C0-C0,1000 mm,mixed-traffic; narrow-gauge,1,no,no,batch-106.csv
+RS-106-025,KTM Class 22,22 Class; KTM 22101-22140,106,diesel,Malaysia,Keretapi Tanah Melayu (KTM),1970s,Co-Co,"1,000 mm (3 ft 3 3/8 in)",narrow-gauge; preserved,2,yes,no,batch-106.csv
+RS-106-026,KTM Class 29 (CKD8E),CKD8E; KTM 29101-29120,106,diesel,Malaysia,Keretapi Tanah Melayu (KTM),2000s,Co-Co,"1,000 mm",goods; narrow-gauge,2,yes,no,batch-106.csv
+RS-106-027,KTM Class 19,19 Class; KTM 19101-19110,106,diesel,Malaysia,Keretapi Tanah Melayu (KTM),1980s,Bo'Bo',"1,000 mm",shunting; narrow-gauge,0,no,no,batch-106.csv
+RS-106-028,Vietnam Railways D19E (CKD7F),Đổi mới; CKD7F; D19E; Doi Moi locomotive,106,diesel,Vietnam,Vietnam Railways,2000s,Co-Co,"1,000 mm",mixed-traffic; narrow-gauge; numerous,2,no,no,batch-106.csv
+RS-106-029,Vietnam Railways D18E,D18E; Cockerill Vietnam 1800 hp,106,diesel,Vietnam,Vietnamese railway network (Vietnam Railways),1980s,Co'Co',"1,000 mm",narrow-gauge,2,yes,no,batch-106.csv
+RS-106-030,Siemens Asiarunner AR15 (Vietnam Railways D20E),D20E; Asiarunner AR15; Siemens AR15 VR,106,diesel,Vietnam,Vietnam Railways,,Co'Co',metre gauge,mixed-traffic; narrow-gauge,2,no,yes,batch-106.csv
+RS-106-031,CRRC Dalian CKD0B,CKD0B,106,diesel,Vietnam,"Formosa Plastics Corporation steel mill, Ha Tinh",,,,shunting; industrial,0,no,no,batch-106.csv
+RS-106-032,CKD6D (Cambodia),CKD6D; BB 1060 series,106,diesel,Cambodia,Cambodia Royal Railway,,Bo-Bo,1000 mm,mixed-traffic; narrow-gauge,0,no,no,batch-106.csv

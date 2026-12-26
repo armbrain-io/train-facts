@@ -3,3 +3,107 @@
 ## Sources that differ
 
 - RS-106-008: a picture caption names Taiwan Rolling Stock as maker; the sources cited in the facts name Nippon Sharyo. Both are noted here; the row follows the cited sources.
+
+## Checking (2026-12-26 11:42 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-106-check.csv. No record was removed.
+- 26 records have a usable picture.
+- RS-106-001 to 004 rest mostly on one Trains magazine article.
+- Some counts are engines ordered, not confirmed built (007, 015, 016).
+- RS-106-013 is the same type as the Philippine PNR 9000, so that class is not added separately.
+- No usable source turned up for North Korea.
+- Two pictures are marked DO NOT USE for unclear authorship.
+
+## Calls and gaps by record
+
+- RS-106-001: The SW8 is a general EMD export and home model; this record is only the Korean class, not the whole type.
+- RS-106-001: The transport ministry children's page also says four SW8 engines were given to the Korean railway, after the 1953 armistice; Trains dates the gift to 1955.
+- RS-106-001: searched, none found: any usable picture
+- RS-106-001 (pictures): Commons search found only SW8 pictures titled as US Army No. 2022, not shown to be a Korean engine; not opened.
+- RS-106-002: first_built is a purchase year; the source gives no build year for the first 20.
+- RS-106-002: last_built is the build year of No. 2122, the one the source dates.
+- RS-106-003: The railroad quote names the KNR in the same article's passage on other classes; the DL-532 passage does not repeat the railway's name.
+- RS-106-003: The six unmodified engines were 3101-3106; the 43 modified became 3201-3243.
+- RS-106-004: Korail's used-stock sales table gives one column for the 7100-7200 series; its quotes are the bare cells for length, working weight and traction horsepower. The page was read as a copy stored 26 December 2026.
+- RS-106-004: The total of 90 is for the GT26CW model in South Korea; Korail also lists its 7500 series as a GT26CW, so the 90 may include engines numbered outside 7100-7200.
+- RS-106-004 (pictures): P01: set to DO NOT USE; the page names the author only as "myself", so no name is available for the credit the license needs.
+- RS-106-005: Class history rests on Wikipedia; Korail's own sales table supports model, length, weight and power.
+- RS-106-005: Wikipedia also prints 170 km/h in brackets beside 150 km/h without saying what it is; left out.
+- RS-106-005: Wikipedia prints the maker as Hyundai Rotem, a later company name.
+- RS-106-006: The British PowerHaul is already in the dataset as RS-003-032 (Class 70); this is the separate Korean class.
+- RS-106-006: The kind quote is about the European PowerHaul; the same article covers the 25 Korean engines.
+- RS-106-007: Cummins calls the engine QSK60 Stage IIIB; Wikipedia says a five-stage diesel. Not filled.
+- RS-106-007: TVBS also gives 2,700 hp and 120 km/h.
+- RS-106-008: The page is the Alishan Forest Railway heritage office's own; the Chiayi Branch is the railway's managing office there.
+- RS-106-008: Its table lists other small batches: DL25-30 (six, 1969), DL31-34 (four, Mitsubishi, 1972), DL35-37 (three, Orenstein & Koppel, retired) and DL39-43 (five, Nippon Sharyo, 1982).
+- RS-106-008: No page date; the serving status may be older than the date read.
+- RS-106-008 (pictures): DL48 caption names Taiwan Rolling Stock as maker; the record says Nippon Sharyo. Left for the fact checkers.
+- RS-106-009: The word first is GE's own claim.
+- RS-106-009: The Indonesian Railway Preservation Society wrote in 2003 that CC200 15 had been refurbished at Cirebon; too old to support survivors_today.
+- RS-106-010: Class list on Wikipedia numbers engines 01 to 144R; no plain total is printed, so number_built is empty.
+- RS-106-010: GE's page also says the present limit is 90 km/h; not filled because the page is undated.
+- RS-106-010: The country quote names a Sumatran train; the class list supports Indonesia as well.
+- RS-106-011: The figures in Railway Journal and Railway Gazette describe the 2021 order.
+- RS-106-011: Wikipedia's class list calls the model GT38ACe and gives 2,250 hp.
+- RS-106-012: The Jakarta Post says the US Export-Import Bank lent US$94.3 million for the 50 of 2014; that is a loan, not a stated price, so price_new is empty.
+- RS-106-012: The Jakarta Post does not name the model; matched to CC206 by maker, number, buyer and delivery in 2015.
+- RS-106-012: Wikipedia prints a 160 km/h record without a clear source; left out.
+- RS-106-013: The PNR 9000 class of the Philippines is the export version of this type (three of the eight, by Wikipedia); left to the helper covering the Philippines.
+- RS-106-013: INKA told Kontan it can run through water one metre deep.
+- RS-106-014: The class list on Wikipedia labels the class diesel-hydraulic.
+- RS-106-015: The North American SD70ACe is already in the dataset as RS-013-007; this is the broad-gauge Mongolian version.
+- RS-106-015: Delivery of the last 12 was not confirmed in the pages opened.
+- RS-106-015: searched, none found: any usable picture
+- RS-106-015 (pictures): Commons search for SD70ACe Mongolia returned nothing.
+- RS-106-016: The Soviet 2TE116 is already in the dataset as RS-039-024; this is the version adapted for Mongolia.
+- RS-106-016: Rolling Stock World says the Ulaanbaatar Railway fleet now holds four locomotives of the 2TE116 series, so most of the 35 may never have been delivered; not proved.
+- RS-106-016: The price is an estimate by the Centre for Political and Economic Analysis; the parties did not disclose the contract price.
+- RS-106-017: Quotes are copied from the scan's text layer, which misreads some characters (for example ほ for は, 蓑 for 量); compare with the page image.
+- RS-106-017: The text layer garbles the first order quantity (looks like 5 units, with 25 more promised) and the fuel tank size (looks like 3,300 litres), so number_built and capacity are blank.
+- RS-106-017: The article appeared in the June 1958 issue; no build date was quoted.
+- RS-106-017: Maker added in checking from the order sentence, which dates the order to November 1956.
+- RS-106-017: searched, none found: any usable picture
+- RS-106-017 (pictures): Commons has a Hitachi engine No. 669 of the Thai railway, but nothing ties it to the 950 PS type in this record; not used.
+- RS-106-018: No. 540 carries a 1952 build date in the caption; no source gives the class's first year, so first_built is blank.
+- RS-106-018: A 2023 Trains magazine piece says at least three built 71 years earlier were still in operation, but it does not say which.
+- RS-106-019: Wikipedia used because no better page was found for these figures; its text was read from a copy stored Dec 21, 2026.
+- RS-106-019: One record covers both buyers because the type is the same; country is the Philippines because those units came first.
+- RS-106-019: Wikipedia lists a Cummins engine for the Thai units and a Cooper-Bessemer for the Philippine ones, which may reflect a later engine change; not stated.
+- RS-106-019: GE says the dual diesel engines supplied to Thailand "each delivered 1,320 horsepower", which could mean per engine; the single figure in Wikipedia is used.
+- RS-106-019: searched, none found: Philippine engines
+- RS-106-020: The page gives delivery only as about 20 years before 2017, so first_built is blank.
+- RS-106-020: kind rests on the GE page as a whole, which is about diesel locomotives; the quote shows the twin engines only.
+- RS-106-021: The report says one Japanese manufacturer built them all but does not name it; HID is widely read as Hitachi, so maker is left blank.
+- RS-106-021: Length, axle load and speed quotes are bare table cells from Table 5, whose row labels are Total length (mm), Max. axle load (ton) and Highest speed (km/h).
+- RS-106-021: The loan was signed in September 1991; the contract year is not stated.
+- RS-106-022: The year 2015 comes from the article date, January 10, 2015.
+- RS-106-023: The type name QSY2500 was seen only in search listings and is kept as another name, not a fact.
+- RS-106-023: Not the same as the Ziyang SDA4 (RS-106-024), which has a Caterpillar engine and 2,060 kW.
+- RS-106-024: The maker's page gives two top speeds, 120 km/h in the text and 100 km/h in the table; both are kept.
+- RS-106-024: The page does not name the buyer, number or year built. It sits in the CRRC Ziyang part of the maker's site, but no quote naming the works was taken, so maker is blank.
+- RS-106-024: Table quotes are bare cells.
+- RS-106-025: Wikipedia used because no better page was found for these figures; its text was read from a copy stored Dec 21, 2026.
+- RS-106-025: The Malayan Railway 20 class (English Electric, 1,500 hp Co-Co) has no record here: only a one-line museum model entry could be cited.
+- RS-106-026: Wikipedia used because no better page was found for these figures; its text was read from a copy stored Dec 21, 2026.
+- RS-106-026: KTM Class 26 (Blue Tiger) is not recorded again: the type is already RS-025-025.
+- RS-106-027: Wikipedia used because no better page was found for these figures; its text was read from a copy stored Dec 21, 2026.
+- RS-106-027: The page's claim that all were in active service in July 2025 is marked there as needing a citation, so it is not used. The station pilot sentence carries the same mark.
+- RS-106-027: searched, none found: any usable picture
+- RS-106-027 (pictures): Commons search for KTM class 19 returned nothing.
+- RS-106-028: The maker's product page and the maker's 2016 page agree on power, length, gauge and speed; Wikipedia is used only for build dates, count, tank and pulling force.
+- RS-106-028: Wikipedia's 2,380 kW for Nos. 981-1000 conflicts with the maker's 1,455 kW service power and is kept as a separate fact. A new batch was handed over in August 2026 (Dan Tri, Aug 29, 2026).
+- RS-106-029: Wikipedia used because no better page was found for these figures; its text was read from a copy stored Dec 21, 2026.
+- RS-106-029: The page says 16 were built but also that they were numbered 601-618; the count of 16 is kept and the conflict is noted.
+- RS-106-029: The reason for the high fuel use is the next words of the same sentence: "D19E and D20E, due to their lack of electronic speed governors."
+- RS-106-029: Weight left blank: the page gives 108 tonnes and also a 14 tonne axle load on six axles, which do not agree.
+- RS-106-030: Wikipedia used because no better page was found for these figures; its text was read from a copy stored Dec 21, 2026.
+- RS-106-030: The 2004 news report and Wikipedia disagree on weight; both are kept.
+- RS-106-030: The number quote "16 (for Vietnam Railways)" is an infobox cell that starts with the words AR15 VR.
+- RS-106-031: The page does not say when the first of the eight was built, or whether other buyers took the type.
+- RS-106-031: searched, none found: any usable picture
+- RS-106-031 (pictures): Commons title search for CKD0B returned nothing.
+- RS-106-032: Table quotes are bare cells.
+- RS-106-032: Number and years built are not given.
+- RS-106-032: Maker added in checking from the body text of the 2016 page.
+- RS-106-032: searched, none found: any usable picture
+- RS-106-032 (pictures): Commons title search for CKD6D returned nothing; a picture titled BB 1056 Cambodia exists but its type is not shown to be CKD6D, so it was not used or opened.
