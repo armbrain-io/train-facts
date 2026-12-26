@@ -1,0 +1,171 @@
+
+## Checking (2026-12-26 17:22 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-116-check.csv. No record was removed.
+- 31 records have a usable picture. The Pyongyang set (016) has none.
+- Disputed lengths, weights and speeds are kept and stated.
+- RS-116-011 rests mainly on Wikipedia.
+- Pictures for 021 and 025 are confirmed only by the line name.
+
+## Calls and gaps by record
+
+- RS-116-001: Korail's two English pages disagree on seats (935 / 955), weight (692 t / 701.1 ton) and power (18,200 / 18,177 hp); all kept.
+- RS-116-001: The page gives a line opening date (April 1, 2004) but no build year on an allowed page, so first_built is empty.
+- RS-116-001: Wikipedia text says the trains are based on the TGV Réseau with several differences.
+- RS-116-001: searched, none found: left side, cab, drawing
+- RS-116-001 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-002: Korail prints 61 trains, Wikipedia 71 sets; both kept, the reason for the gap is not stated on the pages read.
+- RS-116-002: Seat totals differ between three Korail pages (363, 375, 377), as does power (11,796 / 11,769 hp).
+- RS-116-002: searched, none found: cab, interior, drawing
+- RS-116-002 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-002 (pictures): More than one Sancheon version exists; no version is claimed for this picture.
+- RS-116-003: Korail prints the length of train as 105.5 m, yet also 26,250 mm for the lead vehicle; with Wikipedia's six-car formation the train would seem longer, so treat 105.5 m with caution.
+- RS-116-003: Korail labels 226 KN as output; it is a force unit, so it is filed under pulling_force.
+- RS-116-003: Korail's 14 trains predate or omit the second batch; the page is undated.
+- RS-116-003: searched, none found: cab, interior, drawing
+- RS-116-003 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-004: Hyundai's page says the train currently runs at 300 km/h, to rise to 320 km/h once the Pyeongtaek-Osong second double track is finished (it says 2028).
+- RS-116-004: number_built left empty: Wikipedia's total mixes built and ordered sets with construction still going on.
+- RS-116-004: searched, none found: cab, interior, drawing
+- RS-116-004 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-004 (pictures): A second picture (KTX-Cheongryong Waiting at Seoul Station, CC BY-SA 4.0) was found but not opened, so it is not listed.
+- RS-116-005: Wikipedia gives first service as May 12, 2014, and says the trains were meant to replace the Saemaeul-ho; no build year was found.
+- RS-116-005: Korail does not say if 150 km/h is a service or design speed.
+- RS-116-005: searched, none found: cab, drawing
+- RS-116-005 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-006: Kawasaki's 2012 release also states an option for four further trains; only the firm order is counted.
+- RS-116-006: Kawasaki says the design is based on the Series 700 Shinkansen, body in aluminum alloy.
+- RS-116-006: The figures come from the 2012 repeat order, which Kawasaki says is the same model.
+- RS-116-006: searched, none found: front, cab, interior, drawing
+- RS-116-006 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-006 (pictures): Side of car 111-06 is a middle car, so left or right is not claimed.
+- RS-116-007: Deliveries began in December 2006 (JORSA) and Hitachi says it has been in commercial service since May 2007; no build year is stated, so first_built is empty.
+- RS-116-007: Hitachi's spec table lists an 8-car formation (4M4T) and misprints the name once as TEMU100.
+- RS-116-007: Railway Gazette dates TRA's first tilting trains to April 2007, a month before Hitachi's date.
+- RS-116-007: searched, none found: cab, interior, drawing
+- RS-116-007 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-008: Sumitomo's 2014 release says trains where it means cars: it calls the 136 cars of 2011 '136 trains'. The 16 is therefore read as cars.
+- RS-116-008: Sumitomo says the trains were delivered from 2012 to 2014 and entered commercial service in February 2013; no build year stated.
+- RS-116-008: searched, none found: cab, drawing
+- RS-116-008 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-008 (pictures): A distant 2020 side picture on a bridge (JeanHavoc) was opened and left out as too small to use.
+- RS-116-009: Hitachi prints a maximum operating speed of 140 km/h, Wikipedia a service speed of 130 km/h; both kept.
+- RS-116-009: Wikipedia dates passenger service from 29 December 2021.
+- RS-116-009: searched, none found: cab, interior, drawing
+- RS-116-009 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-010: First service: the PTS report says April 1, Wikipedia 6 April 2021; not entered as a build date.
+- RS-116-010: searched, none found: cab, drawing
+- RS-116-010 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-010 (pictures): A TRA press picture tagged only 'Attribution' was passed over because its licence was not clear.
+- RS-116-011: The survivor count is Wikipedia's from April 2017; no newer count was found.
+- RS-116-011: The Liberty Times says the cars ran as the Kuang Hua express from 1966 and that one is displayed at the Taichung station railway park (report undated in the text read).
+- RS-116-011: Checker: the magazine article counts 47 years of service, which fits its 2013 date; Wikipedia says 2014.
+- RS-116-011: searched, none found: cab, interior, drawing
+- RS-116-011 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-011 (pictures): The 2023 car is a museum display behind glass and event signs; its paint may not match service condition.
+- RS-116-012: The government said on 30 November 2022 that some had run since 1979 and that all replacements were expected in service in 2028 to 2029.
+- RS-116-012: Wikipedia's page also covers three Disneyland Resort line sets, included in the 768.
+- RS-116-012: Power left empty: only a per-motor figure (85 kW) is given.
+- RS-116-012: searched, none found: cab, drawing
+- RS-116-012 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-012 (pictures): The front shown is the look in 2022 and may not be the original one.
+- RS-116-013: Wikipedia's box says 92 sets (736 cars), its text 93 trainsets (744 cars); the order figure is used.
+- RS-116-013: The first one ran on the Kwun Tong Line on November 27, 2022 (Hong Kong government release).
+- RS-116-013: searched, none found: cab, interior, drawing
+- RS-116-013 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-014: The Legislative Council paper says the nine-car trains gradually replace the older 12-car trains over 18 months.
+- RS-116-014: Wikipedia dates first service to 6 February 2021.
+- RS-116-014: searched, none found: cab, drawing
+- RS-116-014 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-014 (pictures): The clearer daytime R-Train picture (D067-D069, from a Fandom wiki) was passed over because the uploader is not shown to be the photographer. The exterior used is a dark night picture.
+- RS-116-015: Wikipedia places it in the CRH380A family; kept separate because these nine were built for Hong Kong.
+- RS-116-015: A related China record (CRH380A) should be linked, not merged.
+- RS-116-015: Checker: the Legislative Council paper prints the contract 840 sum as 1,744 (HK$ million), which agrees with the price.
+- RS-116-015: searched, none found: cab, interior, drawing
+- RS-116-015 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-015 (pictures): Interior picture (car 2 of set 0259, CC BY-SA 4.0) was found but not opened, so it is not listed.
+- RS-116-016: No official type name, dimensions or speed was found on an allowed page.
+- RS-116-016: The October 2015 report describes three passenger doors per car side and lengthwise seating, and says the older fleet was acquired from Berlin.
+- RS-116-016: A ceremonial run took place on January 1, 2016.
+- RS-116-016: No Mongolian record: the two Ulaanbaatar railbuses are RA-2 units by Metrowagonmash, a Russian type not first built for Mongolia.
+- RS-116-016: searched, none found: left side, front, three-quarter, cab, interior, drawing
+- RS-116-016 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-016 (pictures): No picture of this locally built train found. The 2016 Pyongyang Metro interior by Jan Bockaert was opened: wood-look panels and older fittings, nothing ties it to the new four-car train, so it is not used. Other titles found (2012 and September 2015) predate the October 2015 factory visit in the record.
+- RS-116-017: The class number C151 rests on Wikipedia only; the transport agency and newspaper pages do not print it.
+- RS-116-017: Papers Past page with a 1984 contract report showed a bot check, so no price is given.
+- RS-116-017: searched, none found: cab, drawing
+- RS-116-017 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-017 (pictures): Pictures from 2021 and 2024 show the later look, not the condition as delivered.
+- RS-116-018: The contract number T251 rests on Wikipedia only; the transport agency page does not print it.
+- RS-116-018: CSR Qingdao Sifang is the maker's name as printed in 2018 page; it later became CRRC Qingdao Sifang.
+- RS-116-018: searched, none found: front, cab, drawing
+- RS-116-018 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-018 (pictures): Exterior is seen only through glass platform doors.
+- RS-116-019: Build years come from the sheet's sentence that Siemens TS manufactured and supplied the trains from 2002 to 2004.
+- RS-116-019: The later 35-train Blue Line extension order (2017) is a separate order and is not counted here.
+- RS-116-019: searched, none found: cab, interior, drawing
+- RS-116-019 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-020: The sheet gives planned delivery from mid 2018 only, so first_built is empty.
+- RS-116-020: searched, none found: cab, drawing
+- RS-116-020 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-020 (pictures): Side color seen is an advertising wrap, not standard paint.
+- RS-116-021: The sheet prints 'Maximum speed' without saying design or service; recorded as service maximum.
+- RS-116-021: Delivery was planned to end by December 2007 (Railway Gazette); no confirmed build years found.
+- RS-116-021: searched, none found: cab, interior, drawing
+- RS-116-021 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-021 (pictures): Side color seen is a wrap, not standard paint. Two crests on the windshield may be temporary.
+- RS-116-022: The exporters' page says order 2015 and delivery 2019; newspapers report first cars arriving in 2018, so first_built is left empty.
+- RS-116-022: The later MRT Jakarta order (2025) is not counted.
+- RS-116-022: searched, none found: cab, drawing
+- RS-116-022 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-023: Car sizes come from an Indonesian government information page that cites KCIC in 2019, before the trains were delivered; the finished trains may differ.
+- RS-116-023: The China domestic CR400AF is a separate type and is not covered here.
+- RS-116-023: searched, none found: cab, drawing
+- RS-116-023 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-024: The class number 8000 comes from search results, not from the cited pages, so it is only in other_names.
+- RS-116-024: The Inquirer sentence reads "With a total of 750 passengers carrying capacity, the two train sets are expected...", so 750 is taken as the total for both trains.
+- RS-116-024: A later four-car INKA type (8100 class) is separate.
+- RS-116-024: The entry into service date is from the Inquirer report dated 16 December 2019.
+- RS-116-024: searched, none found: cab, drawing
+- RS-116-024 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-025: The contract price covers more than the trains.
+- RS-116-025: 'maxium' is the source's own spelling.
+- RS-116-025: searched, none found: front, cab, interior, drawing
+- RS-116-025 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-025 (pictures): Only the side is seen, partly behind platform doors.
+- RS-116-026: The sheet calls 1,840 kW 'tractive effort' but the unit is power, so it is filed under power.
+- RS-116-026: The sheet prints 'Maximum speed' without saying design or service.
+- RS-116-026: searched, none found: cab, drawing
+- RS-116-026 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-026 (pictures): The 2016 picture was taken in a depot.
+- RS-116-027: The Detik report says three trains were ordered and that two were meant for Solo's airport; it was written before delivery.
+- RS-116-027: Detik gives 393 passengers normal and 589 maximum per train; not used as a fact because the wording was not fully captured.
+- RS-116-027: searched, none found: cab, interior, drawing
+- RS-116-027 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-027 (pictures): A second picture of the same train (2022 0, CC BY-SA 4.0) was found but not opened, so it is not listed.
+- RS-116-028: The two sources disagree on maximum capacity; both are kept.
+- RS-116-028: The release of the 31st train is reported in a Kontan article dated 15 October 2021, which confirms the year 2021.
+- RS-116-028: searched, none found: cab, interior, drawing
+- RS-116-028 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-028 (pictures): A second picture (Cawang station, CC BY-SA 4.0) was found but not opened, so it is not listed.
+- RS-116-029: The gauge is printed on the page under the label 'Wheel Width'.
+- RS-116-029: The page does not say whether 242 is per car; not guessed.
+- RS-116-029: A Kontan article of 2010 reports a EUR 32 million order to Bombardier for equipment for 10 sets, financed by KfW; it is not the price of the trains and the link to this type is inferred, so it is only a lead.
+- RS-116-029: searched, none found: cab, interior, drawing
+- RS-116-029 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-029 (pictures): A second picture (2026, CC BY-SA 4.0) was found but not opened, so it is not listed.
+- RS-116-030: The number is the number ordered; delivery of all 30 trains was not checked.
+- RS-116-030: The class number 13000 is from search results, not the cited pages.
+- RS-116-030: CAF's own press page redirected to another site and was not opened.
+- RS-116-030: searched, none found: cab, drawing
+- RS-116-030 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-030 (pictures): A cab picture under the WTFPL licence was found; it is outside the allowed licences and was not opened.
+- RS-116-031: Speed, length and capacity are from a Vietnamese newspaper of October 2019, before delivery.
+- RS-116-031: searched, none found: left side, front, three-quarter, cab, drawing
+- RS-116-031 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-031 (pictures): The only confirmed train picture found is a doorway detail; no picture of the whole train. A 2016 picture titled Line 3 in Minh Khai Station was not opened.
+- RS-116-032: The maker quote is the title of a news list that includes the KRDI, which is also on PT INKA's own product pages.
+- RS-116-032: The page says 178 passengers for 'this train' but also lists 64 and 72 seats per car in a four-car set, so 178 may be per car; kept as printed.
+- RS-116-032: searched, none found: left side, cab, interior, drawing
+- RS-116-032 (pictures): Commons only; one grouped title search. Licence, author and date read through the Commons API, not the full file page.
+- RS-116-032 (pictures): KRDI Aceh 2019 is tagged public domain by an uploader for a provincial government web picture; the rights are not shown, so it is not used.
