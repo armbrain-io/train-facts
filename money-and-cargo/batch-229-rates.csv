@@ -1,0 +1,3 @@
+id,country,railroad,year,cargo,from_place,to_place,distance,amount,currency,per_unit,rate_kind,summary
+RATE-229-001,New Zealand,Government railways,1931-32,goods and live-stock,,,,14,shillings (as printed: s.),ton,average,"The average ton paid 14s. All goods and live-stock on the state railways, year to March 1932."
+RATE-229-002,New Zealand,Government railways,1931-32,goods and live-stock,,,,2.41,pence (as printed: d.),other: ton-mile,average,"Each ton moved one mile paid 2.41d. on average; this agrees with revenue divided by ton-miles. All goods and live-stock on the state railways, year to March 1932."
