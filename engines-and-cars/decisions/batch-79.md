@@ -1,0 +1,158 @@
+
+## Checking (2026-12-25 18:39 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-79-check.csv. No record was removed.
+- 11 records have a usable picture (grouped Commons searches; some records got only a light search).
+- 022, 023, 029, 030 and 031 rest on one page each.
+- One picture that did not match the record was removed (027).
+
+## Calls and gaps by record
+
+- RS-079-001: Number built: 13 is the museum's count for the 0-6-2T type; 18 is the Puffing Billy collection's total for all Perry locomotives for the sugar industry. Both kept.
+- RS-079-001: searched, none found: front, cab, drawing
+- RS-079-001 (pictures): P01 is a photo of a printed picture (page edges show), tagged as own work, so the rights are not shown: DO NOT USE; year taken left empty
+- RS-079-001 (pictures): P02 comes from a private collection on Facebook: DO NOT USE
+- RS-079-001 (pictures): A Perry under restoration at Woodford in 2022 (ex Dreamworld) was seen but its wheel arrangement could not be confirmed; not used
+- RS-079-002: Dates are the earliest and latest on a list of preserved engines, not the whole output. Later engines may differ in size from those of the 1920s; weight is for R D Rex only.
+- RS-079-002: Quotes from the list are table rows; spacing and line breaks may differ.
+- RS-079-002: searched, none found: front, cab, drawing
+- RS-079-002 (pictures): The engine shown is not R D Rex and is not named in the record; class rests on the caption and Wikipedia's Bennett Brook Railway locomotive table (Perry, 0-4-2T, Inkerman Sugar Mill)
+- RS-079-002 (pictures): A white face is fixed to the smokebox door for a children's event; it is not part of the engine
+- RS-079-003: Total built not stated on any page opened, so left empty; the preserved list shows builder's numbers up to 8 for steam engines.
+- RS-079-003: The one 0-4-2T (No. 3, 1952) is included here, not given a record of its own.
+- RS-079-003: searched, none found: all views
+- RS-079-003 (pictures): Grouped Wikimedia Commons searches showed no picture that could be confirmed as this type
+- RS-079-004: Wikipedia lists four of a 1923 pattern and one improved engine of 1937; Te Ara dates the Matahina engine 1936. First year and total left empty because only a Wikipedia table gives them.
+- RS-079-004: Wikipedia used for wheels and the survivor because nothing better was readable; natlib.govt.nz and Papers Past returned a bot-check page and were skipped.
+- RS-079-004: searched, none found: all views
+- RS-079-004 (pictures): Commons has many Bush Tramway Club pictures titled only by number; none could be tied to E 111 from its caption, so none was used
+- RS-079-005: Fowler's later 0-6-0T of 1923 (8½ x 12 in cylinders, 24 in wheels; Eudlo and Coolum) is a different design and is not covered here.
+- RS-079-005: searched, none found: all views
+- RS-079-005 (pictures): A 1970 Commons picture shows Coolum and Eudlo, the 1923 Fowler design that the record leaves out, so it was not used
+- RS-079-006: Fowler 0-4-2Ts for Queensland go back at least to 1883 (No. 4668, Mourilyan, on the preserved list), but those are other sizes. A smaller one, Ivy of 1922, was 'reputedly a rough rider' (Light Railways 148); not entered because it is not this size.
+- RS-079-006: The South Johnstone sheet gives 29 in wheels against 28 in for Miallo.
+- RS-079-006: A 3 ft gauge version of a standard Fowler cane design, No. 13576 of 1913, went to the Warburton Timber and Tramway Co. in Victoria (Light Railways 210).
+- RS-079-006: searched, none found: all views
+- RS-079-006 (pictures): Grouped Wikimedia Commons searches showed no picture that could be confirmed as this type
+- RS-079-007: Engines of several sizes are grouped here; 1907 and 1935 are the earliest and latest examples found. Alison's year is 1923 on the society sheet and 1924 on the LRRSA list.
+- RS-079-007: The Airdmillan drawing sheet (https://angrms.org.au/cpages/angrms_ardmillan.pdf) has no readable text; it may be a scanned prototype data sheet.
+- RS-079-007: Invicta's return to service is given as both November 2007 and November 2008 on the society page.
+- RS-079-007: searched, none found: all views
+- RS-079-007 (pictures): Grouped Wikimedia Commons searches showed no picture that could be confirmed as this type
+- RS-079-008: Sizes varied through the series: the Queensland Museum says Homebush (1914) was the smallest and the last the largest.
+- RS-079-008: Last year: 1952 in the Festiniog Railway Heritage Group and Puffing Billy pages, 1953 in the Queensland Museum and ANGRMS pages. Both kept.
+- RS-079-008: Melbourne is a 1956 rebuild from parts of several engines, so its 30 tonnes may not hold for all.
+- RS-079-008: searched, none found: front, cab, drawing
+- RS-079-008 (pictures): A 1947 picture of a tender engine near Rarawai Mill, Fiji, was seen; maker not stated and photographer unknown, so not used
+- RS-079-008 (pictures): The engine shown has a bare boiler as displayed
+- RS-079-009: The fate of the sister engine is not stated on the page opened.
+- RS-079-009: searched, none found: front, cab, drawing
+- RS-079-009 (pictures): Photographer unknown, public-domain claim is for Australia only, and the holder asks for permission: DO NOT USE
+- RS-079-010: Year: 1944 in the Industrial Railway Record, 1943 on Wikipedia; both kept.
+- RS-079-010: Wheels and survivor rest on Wikipedia because Papers Past and natlib.govt.nz returned a bot-check page.
+- RS-079-010: searched, none found: all views
+- RS-079-010 (pictures): Grouped Wikimedia Commons searches showed no picture that could be confirmed as this type
+- RS-079-011: Light Railways calls it Western Australia's first steam locomotive and corrects the claim that it was the first built in Australia.
+- RS-079-011: Its exact display building today was not confirmed; the council page's main text was not returned by the fetch.
+- RS-079-011: Weight: 8 tons in the 1871 report, 10 tons in working order in the article's table.
+- RS-079-011: searched, none found: front, cab, drawing
+- RS-079-012: Weights, pull, water and fuel come from the maker's offer of 1912, not from tests. 'unsuccessful' tag rests on 'it was found to be totally unsuitable for its purpose'.
+- RS-079-012: The article also quotes the offer price as £2200 in one place.
+- RS-079-012: searched, none found: all views
+- RS-079-012 (pictures): Grouped Wikimedia Commons searches showed no picture that could be confirmed as this type
+- RS-079-013: The faults and the driver's view concern a worn engine about 20 years old (it went to the Syndicate in 1909), not the design.
+- RS-079-013: Resale: £194 (Light Railways 210).
+- RS-079-013: searched, none found: all views
+- RS-079-013 (pictures): Grouped Wikimedia Commons searches showed no picture that could be confirmed as this type
+- RS-079-014: The build year is not given in the article; 1936 is the date of the photograph.
+- RS-079-014: searched, none found: all views
+- RS-079-014 (pictures): Grouped Wikimedia Commons searches showed no picture that could be confirmed as this type
+- RS-079-015: The journal's weight prints as '31% tons in working order', plainly a misread fraction, so weight is left empty.
+- RS-079-015: Year: 1912 on the owner's page, 1913 as the year supplied in the journal.
+- RS-079-015: searched, none found: front, cab, drawing
+- RS-079-015 (pictures): Named photographer (died 1949) and library source given on the page; the page dates it only between 1899 and 1946, so year taken is empty
+- RS-079-016: Drive: 'The drive was reduction geared from the main shaft through large gear wheels' and 'From here it was by chain to the inner axle of each bogie' (Industrial Railway Record 26). Rails: 'Davidsons were designed to work on both wooden and steel rails.' (Te Ara). No row field fits these, so they are kept here.
+- RS-079-016: One 1911 engine was marked 'Built for grade - 1 in 12'.
+- RS-079-016: searched, none found: front, cab, drawing
+- RS-079-016 (pictures): The page gives no photographer, though a partly readable name is on the print: DO NOT USE
+- RS-079-017: Last build year differs: 1926 in the society fleet list, 1925 on Wikipedia. Both kept.
+- RS-079-017: Wikipedia is used only for fields that no better opened page gave.
+- RS-079-017: searched, none found: cab, drawing
+- RS-079-017 (pictures): Year taken is from the file title; the date field on the pages is the upload date
+- RS-079-018: Wikipedia's table gives 1886 for No. 1; the railway's own page says 1896, which is used (the section opened in 1897).
+- RS-079-018: Wheel arrangement, weight and boiler pressure left blank: only an enthusiast page gave them.
+- RS-079-018: Engineers Australia page redirected to a challenge page; skipped.
+- RS-079-018: The railway's page says both that No. 1 remains in use and that it needs a rebuild to return to traffic; it last ran in late 2023.
+- RS-079-018: searched, none found: front, cab, drawing
+- RS-079-019: Number built differs: the museum says 19 by Beyer Peacock; Wikipedia says 21 in the company list, with two second-hand engines by James Martin and three never operated. Both kept.
+- RS-079-019: Survivors: the museum page names three (Y1, Y11, Y12); Wikipedia lists four, adding Y6. Four used, the newer dated copy.
+- RS-079-019: Similar to the South Australian Railways Y class when built, but a separate company's engines.
+- RS-079-019: Wikipedia is used only for fields that no better opened page gave.
+- RS-079-019: The kind quote does not contain the word steam; the museum page never uses it.
+- RS-079-019: searched, none found: cab, drawing
+- RS-079-019 (pictures): P02 is a scan from a 1997 society journal; the free status is not certain: DO NOT USE
+- RS-079-020: Tractive effort differs between the museum and Wikipedia; all figures kept.
+- RS-079-020: The museum page prints the weight as 59.10 tons; the tons and hundredweight figure on Wikipedia is used because the printed decimal is unclear.
+- RS-079-020: Wikipedia is used only for fields that no better opened page gave.
+- RS-079-020: The later Silverton W class was left out: the Western Australian W class it copies is held as RS-053-033, sourced from the same Pichi Richi page.
+- RS-079-020: searched, none found: front, cab, drawing
+- RS-079-021: The gauge quote is about the later 2-8-2s on the same line.
+- RS-079-021: The preserved engine's tender is a museum rebuild on the original underframe, so picture notes should say so.
+- RS-079-021: Page says it was placed at the present museum on 11 November 1988.
+- RS-079-021: searched, none found: front, cab, drawing
+- RS-079-021 (pictures): The record says No. 4 was donated without its tender, so the vehicle marked 4 behind the cab may not be the original tender
+- RS-079-022: The whole record rests on one museum page. It gives the year placed in service, not the year built.
+- RS-079-022: Later orders and survivors were not found, so number_built covers the first order only.
+- RS-079-022: The source says 'the most powerful in use in Australia' at that date.
+- RS-079-022: searched, none found: all views
+- RS-079-022 (pictures): Grouped Wikimedia Commons searches showed no picture that could be confirmed as this type
+- RS-079-023: The page says three in class but names four engines on works numbers 1543 to 1546; both stated.
+- RS-079-023: The page prints the total weight as 18 with no unit, so weight is blank.
+- RS-079-023: The maker appears to have had the series in hand already, so the engines may not have been designed for this buyer.
+- RS-079-023: searched, none found: front, cab, drawing
+- RS-079-024: Rows come from a society fleet list whose text is split across lines; quotes are the row text as extracted.
+- RS-079-024: Weight and tractive effort appeared only on enthusiast pages and were left blank.
+- RS-079-024: searched, none found: all views
+- RS-079-024 (pictures): Searches by engine or museum name on Commons gave no picture of this type
+- RS-079-025: Second engine dated 1938 in one Light Railways article and 1939 in another; both kept.
+- RS-079-025: LR222 says both were similar in design to the WAGR Ms class; they are still a separate industrial order.
+- RS-079-025: The Australian Standard Garratt bought as No. 3 is a government wartime class and is not part of this record.
+- RS-079-025: The 1966 date is the last steam day on the railway, not the Garratts' own last day.
+- RS-079-025: searched, none found: front, cab, drawing
+- RS-079-025 (pictures): Unknown author, taken from Facebook: DO NOT USE
+- RS-079-026: The mining company's total order is not known; the count covers the four that went to Fyansford.
+- RS-079-026: Museums Victoria calls the type 0-4-2T; the journal calls it 0-4-2ST. The journal is followed.
+- RS-079-026: Gauge is that of the Fyansford line.
+- RS-079-026: searched, none found: all views
+- RS-079-026 (pictures): Grouped Wikimedia Commons searches showed no picture that could be confirmed as this type
+- RS-079-027: In the journal's table the columns are works number, date, driven/total axles, gauge in mm, horsepower, class letter and agent, so '2/2 610 55 XVIII' is a four-coupled, 610 mm, 55 hp engine.
+- RS-079-027: Six-coupled class XVIII engines for sugar mills (from 1897) are left out here.
+- RS-079-027: ARCHIE is dated 1908 in the journal, while the museum operator dates all four Burrinjuck engines 1907.
+- RS-079-027: The museum operator says JACK went from Farleigh mill to the museum; the journal gives that history to ARCHIE and sends JACK to Fairymead. The present JACK claim follows the museum operator.
+- RS-079-027: Weight is not given for this size in the article.
+- RS-079-027: searched, none found: front, cab, drawing
+- RS-079-027 (pictures): P01: photographer unknown: DO NOT USE
+- RS-079-027 (pictures): P02 removed: named Robin in the caption, but it has no side tanks and does not match Jack, so its size is not proved
+- RS-079-028: Total built differs: 121 at the owning museum, 123 on Wikipedia. Both kept.
+- RS-079-028: Kept here as a street tramway type first built for Australia.
+- RS-079-028: Wikipedia is used only for fields that no better opened page gave.
+- RS-079-028: searched, none found: front, cab, drawing
+- RS-079-029: Source is a visit report in the Industrial Railway Record, issue 26. 'Still hard at work' describes the time of writing, not today.
+- RS-079-029: Survival today was not found.
+- RS-079-029: The two 4-8-2s are the New Zealand Railways X class already held as RS-053-050.
+- RS-079-029: searched, none found: all views
+- RS-079-029 (pictures): Grouped Wikimedia Commons searches showed no picture that could be confirmed as this type
+- RS-079-030: The museum operator says the order went to Robert Hudson of Leeds in 1936 and Hunslet built the engine.
+- RS-079-030: Whether Hunslet built others to the same design was not found.
+- RS-079-030: National Library of Australia pages refused the fetch tool; skipped.
+- RS-079-030: searched, none found: all views
+- RS-079-030 (pictures): Searches by engine or museum name on Commons gave no picture of this type
+- RS-079-031: The steelworks fleet reached seven with engines built at the works in the Second World War; whether those copied the Clyde design is not stated, so the count covers the two named engines.
+- RS-079-031: The page lists it among tank engines; T is added to the wheel arrangement on that ground.
+- RS-079-031: searched, none found: all views
+- RS-079-031 (pictures): Searches by engine or museum name on Commons gave no picture of this type
+- RS-079-032: The dates 1941 and 1946 in the fleet list are when the engines changed owners.
+- RS-079-032: Numbers 7 and 8 suggest the Commission had more engines; the total was not found.
+- RS-079-032: Gauge is that of the Fyansford line.
+- RS-079-032: searched, none found: all views
+- RS-079-032 (pictures): Grouped Wikimedia Commons searches showed no picture that could be confirmed as this type
