@@ -10,7 +10,7 @@
 - Money is "$ (as printed)" or "£ (as printed)".
 - fiscal_year_end is filled only where the page prints it for that year.
 - Havana Electric figures for 1915 to 1919 cover the whole company, light and gas included. The railway department of 1919 has its own row.
-- The Puerto Rico pay rows are legal minimum pay by skill, not pay by named job. The opinion was reconsidered in July 1948 "as to other particulars".
+- The Puerto Rico pay rows are legal minimum pay by skill, not pay by named job. A reporter's note says the opinion and judgment were "set aside as to other particulars" on July 19, 1948.
 - 1908 merchandise figures of the United Railways and Havana Central are left out: one line is dated 1912 by mistake and the parts add to 3,358,356, not the printed 5,358,356. The 1912 figures have no unit, so they are only in the summary.
 - Weekly receipts were not made into rows.
 
@@ -30,3 +30,6 @@
 ## Gaps
 - No freight rates, no fares and no pay by named job were found. No Dominican rows.
 - Nothing after 1920 for Cuba.
+
+## After the check
+- 46 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

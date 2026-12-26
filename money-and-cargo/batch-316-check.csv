@@ -1,0 +1,26 @@
+id,field,old value,new value,reason
+ACCT-316-025,summary,horse stages,stage lines,the report says Stage Lines and never says horse
+ACCT-316-019,summary,"in the year to June 30, 1914,",in its year to June 30 (reported in the December 1914 issue),"the page prints ""the year to June 30"" with no year; 1914 comes from the issue date"
+COST-316-005,summary,The Havana streetcar division,The railway division of the Havana company,name used on the page is Railway Division
+WAGE-316-001,summary,a note says that opinion was reconsidered as to other points in July 1948,"a reporter's note says the opinion and judgment were set aside as to other particulars on July 19, 1948","the note says reconsidered and set aside, not only reconsidered"
+WAGE-316-002,summary,a note says that opinion was reconsidered as to other points in July 1948,"a reporter's note says the opinion and judgment were set aside as to other particulars on July 19, 1948","the note says reconsidered and set aside, not only reconsidered"
+WAGE-316-003,summary,a note says that opinion was reconsidered as to other points in July 1948,"a reporter's note says the opinion and judgment were set aside as to other particulars on July 19, 1948","the note says reconsidered and set aside, not only reconsidered"
+NOTE Cuba 1910s,what_in_a_game_this_could_become,Let costs climb faster than takings in a boom.,Let costs climb faster than takings when takings rise fast.,no cited page speaks of a boom
+NOTE Cuba 1920s,what_in_a_game_this_could_become,Show a boom year with,Show a year with,no cited page speaks of a boom
+ACCT-316-014,year quote,Month of June: 1919-20 1918-19 ... Month of July: 1920-21 1919-20,Month of June: 1919-20 1918-19,quote must come from the same table as the money figures
+ACCT-316-015,year quote,Month of June: 1919-20 1918-19 ... Month of July: 1920-21 1919-20,Month of June: 1919-20 1918-19,quote must come from the same table as the money figures
+ACCT-316-017,year link,https://archive.org/download/cubarevie13muns/page/n10_w1000.jpg,https://archive.org/download/cubarevie13muns/page/n24_w1000.jpg,quote must come from the same table as the money figures
+ACCT-316-017,year quote,"Vol. XIII DECEMBER, 1914 No. 1",1913-14 1912-13,quote must come from the same table as the money figures
+SHIP-316-002,year quote,1915 1914 1913,"FOR THE FISCAL YEAR ENDED JUNE 30, 1915 ... The season's movement of sugar was 363,098 bags, compared with 396,018 bags the season before.","the old quote came from the earnings table, not the sugar sentence"
+ACCT-316-028,railroad link,https://archive.org/download/cubarevie13muns/page/n334_w1000.jpg,https://archive.org/download/cubarevie13muns/page/n378_w1000.jpg,the old quote did not show the name as recorded
+ACCT-316-028,railroad source_type,"Monthly trade magazine The Cuba Review, July 1915 issue, scanned page","Monthly trade magazine The Cuba Review, August 1915 issue, scanned page",the old quote did not show the name as recorded
+ACCT-316-028,railroad quote,HAVANA UNITED RAILWAYS AND HAVANA CENTRAL,EARNINGS OF THE UNITED RAILWAYS OF HAVANA,the old quote did not show the name as recorded
+ACCT-316-029,railroad link,https://archive.org/download/cubarevie13muns/page/n334_w1000.jpg,https://archive.org/download/cubarevie13muns/page/n378_w1000.jpg,the old quote did not show the name as recorded
+ACCT-316-029,railroad source_type,"Monthly trade magazine The Cuba Review, July 1915 issue, scanned page","Monthly trade magazine The Cuba Review, August 1915 issue, scanned page",the old quote did not show the name as recorded
+ACCT-316-029,railroad quote,HAVANA UNITED RAILWAYS AND HAVANA CENTRAL,EARNINGS OF THE UNITED RAILWAYS OF HAVANA,the old quote did not show the name as recorded
+ACCT-316-030,railroad link,https://archive.org/download/cubarevie13muns/page/n334_w1000.jpg,https://archive.org/download/cubareview18muns/page/n481_w1000.jpg,the old quote did not show the name as recorded
+ACCT-316-030,railroad source_type,"Monthly trade magazine The Cuba Review, July 1915 issue, scanned page","Monthly trade magazine The Cuba Review, October 1920 issue, scanned page",the old quote did not show the name as recorded
+ACCT-316-030,railroad quote,HAVANA UNITED RAILWAYS AND HAVANA CENTRAL,EARNINGS OF THE HAVANA CENTRAL RAILROAD COMPANY.,the old quote did not show the name as recorded
+ACCT-316-031,railroad link,https://archive.org/download/cubarevie13muns/page/n334_w1000.jpg,https://archive.org/download/cubareview18muns/page/n481_w1000.jpg,the old quote did not show the name as recorded
+ACCT-316-031,railroad source_type,"Monthly trade magazine The Cuba Review, July 1915 issue, scanned page","Monthly trade magazine The Cuba Review, October 1920 issue, scanned page",the old quote did not show the name as recorded
+ACCT-316-031,railroad quote,HAVANA UNITED RAILWAYS AND HAVANA CENTRAL,EARNINGS OF THE HAVANA CENTRAL RAILROAD COMPANY.,the old quote did not show the name as recorded
