@@ -262,3 +262,30 @@ COST-059-013,per_unit source_type,"railway's own official time table, 1959 (scan
 game note Senegal 2000s,shocks,"Freight inside Senegal fell to 26,240 tonnes in 2007 and rose to 65,962 in 2008.","Freight inside Senegal rose from 26,240 tonnes in 2007 to 65,962 in 2008.",the listed rows hold no earlier year to fall from
 game note Tanzania 2020s,what_in_a_game_this_could_become,A new electric line priced to compete with buses.,A new electric line with fares close to the bus price.,source compares fares but gives no motive
 game note Rhodesia (now Zimbabwe) and Mozambique 1930s,what_in_a_game_this_could_become,"Long lines inland from the port, with a railway hotel, dining car meals and hired bedding.","Lines inland from the port, with a railway hotel, dining car meals and hired bedding.",listed rows give no distances
+COST-059-005,currency,GBP (s d),s d (as printed),the time table prints only the signs and never says which pound
+COST-059-006,currency,GBP (s d),s d (as printed),the time table prints only the signs and never says which pound
+COST-059-007,currency,GBP (s d),s d (as printed),the time table prints only the signs and never says which pound
+COST-059-008,currency,GBP (s d),s d (as printed),the time table prints only the signs and never says which pound
+COST-059-009,currency,GBP (s d),s d (as printed),the time table prints only the signs and never says which pound
+COST-059-010,currency,GBP (s d),s d (as printed),the time table prints only the signs and never says which pound
+COST-059-011,currency,GBP (s d),s d (as printed),the time table prints only the signs and never says which pound
+COST-059-012,currency,GBP (s d),s d (as printed),the time table prints only the signs and never says which pound
+COST-059-013,currency,GBP (s d),s d (as printed),the time table prints only the signs and never says which pound
+FARE-059-010,currency,GBP (£ s d),£ s d (as printed),the time table prints only the signs and never says which pound
+FARE-059-011,currency,GBP (£ s d),£ s d (as printed),the time table prints only the signs and never says which pound
+FARE-059-012,currency,GBP (£ s d),£ s d (as printed),the time table prints only the signs and never says which pound
+FARE-059-013,currency,GBP (£ s d),£ s d (as printed),the time table prints only the signs and never says which pound
+FARE-059-014,currency,GBP (£ s d),£ s d (as printed),the time table prints only the signs and never says which pound
+FARE-059-015,currency,GBP (£ s d),£ s d (as printed),the time table prints only the signs and never says which pound
+FARE-059-016,currency,GBP (£ s d),£ s d (as printed),the time table prints only the signs and never says which pound
+FARE-059-017,currency,GBP (£ s d),£ s d (as printed),the time table prints only the signs and never says which pound
+FARE-059-018,currency,GBP (£ s d),£ s d (as printed),the time table prints only the signs and never says which pound
+FARE-059-019,currency,GBP (£ s d),£ s d (as printed),the time table prints only the signs and never says which pound
+FARE-059-020,currency,GBP (£ s d),£ s d (as printed),the time table prints only the signs and never says which pound
+FARE-059-021,currency,GBP (£ s d),£ s d (as printed),the time table prints only the signs and never says which pound
+FARE-059-022,currency,GBP (£ s d),£ s d (as printed),the time table prints only the signs and never says which pound
+FARE-059-023,currency,GBP (£ s d),£ s d (as printed),the time table prints only the signs and never says which pound
+FARE-059-024,currency,GBP (£ s d),£ s d (as printed),the time table prints only the signs and never says which pound
+FARE-059-025,currency,GBP (£ s d),£ s d (as printed),the time table prints only the signs and never says which pound
+FARE-059-026,currency,GBP (£ s d),£ s d (as printed),the time table prints only the signs and never says which pound
+FARE-059-027,currency,GBP (£ s d),£ s d (as printed),the time table prints only the signs and never says which pound
