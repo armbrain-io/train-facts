@@ -10,3 +10,8 @@
 - The electric car fare of 1952 carries no operator name, so the railroad field is empty. The bus fare is filed as an everyday price.
 - Prices that were hard to read (margarine, umbrella) were left out. There are no totals to check in these tables.
 - Building: a small wrapper outside the repo accepts Japanese quotes for names and Japanese-era years (Showa 41 = 1966, Showa 27 = 1952). Amounts and distances were still checked by the normal script.
+- Second check: all 71 records were compared with the pages again. No amount was wrong. The port 大畠 is now spelled Obatake, as in batch 101. Summaries now say that the ferry fares are not train fares and that the freight rates are legal rates.
+- Terms: the House of Representatives site allows quoting and reprinting with the source named. The Tokyo statistics site has no open licence: it allows quoting and other uses that copyright law permits, and bars other copying without permission. Only single figures and short quotes are kept here.
+
+## After the check
+- 71 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
