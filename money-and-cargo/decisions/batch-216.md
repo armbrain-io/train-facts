@@ -29,3 +29,6 @@
 
 ## Gaps
 - No fares, freight rates, railway pay or railway accounts for any of the five countries.
+
+## After the check
+- 37 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
