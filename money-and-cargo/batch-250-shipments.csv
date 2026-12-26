@@ -1,0 +1,32 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-250-001,Sudan,Sudan Railways Corporation (SRC),1980/81,,Petroleum Products,390,thousand tons,,,,,Tons of petroleum products that went by rail in 1980/81; the same table counts road separately.
+SHIP-250-002,Sudan,Sudan Railways Corporation (SRC),1981/82,,Petroleum Products,446,thousand tons,,,,,Tons of petroleum products that went by rail in 1981/82; the same table counts road separately.
+SHIP-250-003,Sudan,Sudan Railways Corporation (SRC),1982/83,,Petroleum Products,338,thousand tons,,,,,Tons of petroleum products that went by rail in 1982/83; the same table counts road separately.
+SHIP-250-004,Sudan,Sudan Railways Corporation (SRC),1983/84,,Petroleum Products,400,thousand tons,,,,,Tons of petroleum products that went by rail in 1983/84; the same table counts road separately.
+SHIP-250-005,Sudan,Sudan Railways Corporation (SRC),1984/85,,Petroleum Products,166,thousand tons,,,,,Tons of petroleum products that went by rail in 1984/85; the same table counts road separately.
+SHIP-250-006,Sudan,Sudan Railways Corporation (SRC),1980/81,,Wheat and Wheat Flour,202,thousand tons,,,,,Tons of imported wheat and flour that went by rail in 1980/81; the same table counts road separately.
+SHIP-250-007,Sudan,Sudan Railways Corporation (SRC),1981/82,,Wheat and Wheat Flour,194,thousand tons,,,,,Tons of imported wheat and flour that went by rail in 1981/82; the same table counts road separately.
+SHIP-250-008,Sudan,Sudan Railways Corporation (SRC),1982/83,,Wheat and Wheat Flour,117,thousand tons,,,,,Tons of imported wheat and flour that went by rail in 1982/83; the same table counts road separately.
+SHIP-250-009,Sudan,Sudan Railways Corporation (SRC),1983/84,,Wheat and Wheat Flour,105,thousand tons,,,,,Tons of imported wheat and flour that went by rail in 1983/84; the same table counts road separately.
+SHIP-250-010,Sudan,Sudan Railways Corporation (SRC),1984/85,,Wheat and Wheat Flour,194,thousand tons,,,,,Tons of imported wheat and flour that went by rail in 1984/85; the same table counts road separately.
+SHIP-250-011,Sudan,Sudan Railways Corporation (SRC),1980/81,,Fertilizers,78,thousand tons,,,,,Tons of imported fertilizer that went by rail in 1980/81; the same table counts road separately.
+SHIP-250-012,Sudan,Sudan Railways Corporation (SRC),1981/82,,Fertilizers,75,thousand tons,,,,,Tons of imported fertilizer that went by rail in 1981/82; the same table counts road separately.
+SHIP-250-013,Sudan,Sudan Railways Corporation (SRC),1982/83,,Fertilizers,15,thousand tons,,,,,Tons of imported fertilizer that went by rail in 1982/83; the same table counts road separately.
+SHIP-250-014,Sudan,Sudan Railways Corporation (SRC),1980/81,,Construction Materials,38,thousand tons,,,,,Tons of imported construction materials that went by rail in 1980/81; the same table counts road separately.
+SHIP-250-015,Sudan,Sudan Railways Corporation (SRC),1981/82,,Construction Materials,62,thousand tons,,,,,Tons of imported construction materials that went by rail in 1981/82; the same table counts road separately.
+SHIP-250-016,Sudan,Sudan Railways Corporation (SRC),1980/81,,Cotton,66,thousand tons,,,,,Tons of cotton for export that went by rail in 1980/81; the same table counts road separately.
+SHIP-250-017,Sudan,Sudan Railways Corporation (SRC),1981/82,,Cotton,50,thousand tons,,,,,Tons of cotton for export that went by rail in 1981/82; the same table counts road separately.
+SHIP-250-018,Sudan,Sudan Railways Corporation (SRC),1982/83,,Cotton,39,thousand tons,,,,,Tons of cotton for export that went by rail in 1982/83; the same table counts road separately.
+SHIP-250-019,Sudan,Sudan Railways Corporation (SRC),1983/84,,Cotton,52,thousand tons,,,,,Tons of cotton for export that went by rail in 1983/84; the same table counts road separately.
+SHIP-250-020,Sudan,Sudan Railways Corporation (SRC),1984/85,,Cotton,9,thousand tons,,,,,Tons of cotton for export that went by rail in 1984/85; the same table counts road separately.
+SHIP-250-021,Sudan,Sudan Railways Corporation (SRC),1980/81,,Ground Nuts,111,thousand tons,,,,,Tons of groundnuts for export that went by rail in 1980/81; the same table counts road separately.
+SHIP-250-022,Sudan,Sudan Railways Corporation (SRC),1981/82,,Ground Nuts,112,thousand tons,,,,,Tons of groundnuts for export that went by rail in 1981/82; the same table counts road separately.
+SHIP-250-023,Sudan,Sudan Railways Corporation (SRC),1982/83,,Ground Nuts,34,thousand tons,,,,,Tons of groundnuts for export that went by rail in 1982/83; the same table counts road separately.
+SHIP-250-024,Sudan,Sudan Railways Corporation (SRC),1983/84,,Ground Nuts,14,thousand tons,,,,,Tons of groundnuts for export that went by rail in 1983/84; the same table counts road separately.
+SHIP-250-025,Sudan,Sudan Railways Corporation (SRC),1984/85,,Ground Nuts,7,thousand tons,,,,,Tons of groundnuts for export that went by rail in 1984/85; the same table counts road separately.
+SHIP-250-026,Sudan,Sudan Railways Corporation (SRC),1980/81,,Gum Arabic,26,thousand tons,,,,,Tons of gum arabic for export that went by rail in 1980/81; the same table counts road separately.
+SHIP-250-027,Sudan,Sudan Railways Corporation (SRC),1981/82,,Gum Arabic,28,thousand tons,,,,,Tons of gum arabic for export that went by rail in 1981/82; the same table counts road separately.
+SHIP-250-028,Sudan,Sudan Railways Corporation (SRC),1982/83,,Gum Arabic,22,thousand tons,,,,,Tons of gum arabic for export that went by rail in 1982/83; the same table counts road separately.
+SHIP-250-029,Sudan,Sudan Railways Corporation (SRC),1983/84,,Gum Arabic,11,thousand tons,,,,,Tons of gum arabic for export that went by rail in 1983/84; the same table counts road separately.
+SHIP-250-030,Sudan,Sudan Railways Corporation (SRC),1984/85,,Gum Arabic,21,thousand tons,,,,,Tons of gum arabic for export that went by rail in 1984/85; the same table counts road separately.
+SHIP-250-031,Sudan,Sudan Railways Corporation (SRC),1985/86,,Gum Arabic,10,thousand tons,,,,,Tons of gum arabic for export that went by rail in 1985/86; the same table counts road separately.
