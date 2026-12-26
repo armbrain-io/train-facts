@@ -8,7 +8,8 @@
 - "K" is kept as printed. The two pages read do not explain it.
 - Where two prices are printed without a class (sleeping places from Belgrade, Convention train from Berlin), the class is left empty and the row says which of the two it is.
 - Two rows are ship fares on the Romanian State Railways' own steamer, and two are combined rail and ship fares. The summaries say so.
-- The railroad field holds the train name for the Orient Express, since the page names no railway company for the whole trip.
+- The railroad field is empty for the Orient Express rows: it is a train name, and the page names no railway company for the whole trip. The train is named in the summary and, for the fares, in per_unit.
+- The independent check compared all 16 rows with the scans; its changes are in batch-320-check.csv. The money sign of the Berlin fares is recorded as marks, since the page does not say German.
 - Built with a small wrapper outside the repo that adds the old mark sign to the list of money words. tools/build.py was not changed.
 
 ## Read, nothing usable
@@ -31,3 +32,6 @@
 - Railway pay by job: nothing usable found in English, German or Turkish searches. The thesis on Anatolian Railway employees (1888 to 1914) has only a record page without a file.
 - Fares after 1914, and any fare with a printed year: nothing found.
 - French search (Guides-Joanne) gave no open scan that was checked.
+
+## After the check
+- 16 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
