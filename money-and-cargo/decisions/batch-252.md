@@ -18,7 +18,7 @@ All pages were read on December 26, 2026.
 - "Miscellaneous" goods were left out as too vague.
 - Benzine, gasoline and kerosene: the average rate is printed "491" with no decimal point, so no rate is recorded.
 - Metlink fares are 2026, one year past the brief, because the fare page shows only today's prices. They cover trains and buses; the 30-day passes are rail passes. Only "$" is printed.
-- The Metlink fare page carries no date beside its prices. The year rests on the page's 2026 copyright line and the day it was read.
+- The Metlink fare page carries no date beside its prices. The same page says fares rose 3.1% on May 15, 2026, including period passes and some cash fares. The year rests on that and on the day it was read.
 - The Masterton notice does not say how the $18.50 is paid.
 
 ## Totals checked
@@ -41,3 +41,14 @@ All pages were read on December 26, 2026.
 
 - No pay and no everyday prices. A search of the 1945 book for "loaf" found nothing.
 - Accounts for 1945 to 1963, and for most years after 2009, are still missing.
+
+
+## Independent check
+
+- All 82 records were compared with the live pages on December 26, 2026. No number was wrong and none was removed. Quotes and summaries were tightened; see batch-252-check.csv.
+- 1943-44 spending includes £410,500 set aside for upkeep that had to be put off. The three 1944 upkeep rows and the account row now say so.
+- The goods table leaves out steamer traffic on Lake Wakatipu.
+- The country quote for the Metlink rows is still thin: no clearer sentence was found on the parts of the page read.
+
+## After the check
+- 82 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
