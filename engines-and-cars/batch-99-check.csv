@@ -78,3 +78,17 @@ RS-099-031,maker,,"Midland Railway company of England, at Birmingham (as the rai
 RS-099-031,railroad quote,one joined quote,two literal quotes,split to the pieces confirmed on the page
 RS-099-031,summary,"A covered goods wagon dated 1900 that served the Indian Midland Railway and later the Great Indian Peninsula Railway. It took provisions and materials to project sites, and one is listed at the wagon repair workshop in Jhansi.","A covered goods wagon, listed as of 1900, that served the Indian Midland Railway and later the Great Indian Peninsula Railway. It took provisions and materials to railway project sites, and one is listed at the wagon repair workshop in Jhansi.",date is the list's year
 RS-099-032,summary,"A low-floor wagon for very heavy loads, rated at 130 t, of which Hitachi supplied seven to Indian Railways. It ran on all-welded three-axle bogies.","A low-floor wagon for very heavy loads, rated at 130 t, of which Indian Railways ordered seven from Hitachi. It ran on all-welded three-axle bogies.",tightened to the quotes
+RS-099-002,P02,https://upload.wikimedia.org/wikipedia/commons/a/aa/WAG-6A_loco_with_a_BCNA_freight_train.jpg,,"rests on the caption only: no lettering readable, and the same uploader captioned BCNHL wagons as BCNA"
+RS-099-002,looks.years,2011 and 2022,2022,P02 removed
+RS-099-002,looks.moving_parts,Hinged doors and flaps; handbrake wheel low on the side,Hinged doors,handbrake wheel was seen only in P02
+RS-099-002,looks.windows_and_doors,"Two door openings on each side; each has two upper leaves and a drop flap below, with a long upright bolt","Two door openings on each side, hinged doors in two leaves",drop flap and long bolt were clear only in P02
+RS-099-002,looks.materials,Riveted and welded steel plate,Steel plate,riveting not clear in P01
+RS-099-002,looks.picture_ids_seen,RS-099-002-P01;RS-099-002-P02,RS-099-002-P01,P02 removed
+RS-099-006,P02,https://upload.wikimedia.org/wikipedia/commons/1/16/A_BOBYN_freight_train_at_HITEC_City_Station.jpg,,rests on the caption only: type letters not readable
+RS-099-006,P01.how_confirmed,Caption names BOBYN; the Hindi type letters above the number are faint and could not be read with certainty; hopper body as in the record; NR painted,"Caption names BOBYN; the faint Hindi type letters above number 700303 00753, enlarged, fit BOBYN; hopper body as in the record; NR painted",letters enlarged and compared with the caption
+RS-099-006,looks.years,2013 and 2014,2014,P02 removed
+RS-099-006,looks.picture_ids_seen,RS-099-006-P01;RS-099-006-P02,RS-099-006-P01,P02 removed
+RS-099-006,looks.lights_and_couplers,Center coupler,,coupler was seen only in P02
+RS-099-006,looks.moving_parts,Large handwheels at the end platforms; discharge chutes low between the bogies,Handwheels at the end platforms; discharge chutes low between the bogies,size judged from P02
+RS-099-003,P01,https://upload.wikimedia.org/wikipedia/commons/1/1a/LGD_WAG_-_9_(44694947161).jpg,,"rests on the caption only: enlarged, SWR reads but the type letters do not"
+RS-099-003,looks,one look built on P01 only,,"picture removed, nothing left to support it"

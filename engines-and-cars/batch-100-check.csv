@@ -1,0 +1,133 @@
+id,field,old value,new value,reason
+RS-100-001,weight fact value,24 tons (Merddin Emrys; loading state not stated),"24 tons (Merddin Emrys, stated 1923; loading state not stated)","page heads these ""Principal stated dimensions in 1923"""
+RS-100-001,weight fact year,,1923,"page heads these ""Principal stated dimensions in 1923"""
+RS-100-001,weight,24 tons (Merddin Emrys; loading state not stated),"24 tons (Merddin Emrys, stated 1923; loading state not stated)","page heads these ""Principal stated dimensions in 1923"""
+RS-100-001,power fact value,boiler pressure 160 psi (Merddin Emrys),"boiler pressure 160 psi (Merddin Emrys, stated 1923)","page heads these ""Principal stated dimensions in 1923"""
+RS-100-001,power fact year,,1923,"page heads these ""Principal stated dimensions in 1923"""
+RS-100-001,power,boiler pressure 160 psi (Merddin Emrys),"boiler pressure 160 psi (Merddin Emrys, stated 1923)","page heads these ""Principal stated dimensions in 1923"""
+RS-100-001,pulling_force fact value,"9,070 lb at 80% boiler pressure (Merddin Emrys)","9,070 lb at 80% boiler pressure (Merddin Emrys, stated 1923)","page heads these ""Principal stated dimensions in 1923"""
+RS-100-001,pulling_force fact year,,1923,"page heads these ""Principal stated dimensions in 1923"""
+RS-100-001,pulling_force,"9,070 lb at 80% boiler pressure (Merddin Emrys)","9,070 lb at 80% boiler pressure (Merddin Emrys, stated 1923)","page heads these ""Principal stated dimensions in 1923"""
+RS-100-001,capacity fact value,667 gallons water (Merddin Emrys),"667 gallons water (Merddin Emrys, stated 1923)","page heads these ""Principal stated dimensions in 1923"""
+RS-100-001,capacity fact year,,1923,"page heads these ""Principal stated dimensions in 1923"""
+RS-100-001,capacity,667 gallons water (Merddin Emrys),"667 gallons water (Merddin Emrys, stated 1923)","page heads these ""Principal stated dimensions in 1923"""
+RS-100-001,survivors_today,Both survive (checked 26 Dec 2026): Merddin Emrys at the Ffestiniog Railway; Livingston Thompson at the National Railway Museum,"Both survive (checked 26 Dec 2026): Merddin Emrys at the Ffestiniog Railway, listed as in service on one society page and under overhaul on another; Livingston Thompson at the National Railway Museum",state the conflict
+RS-100-001,survivors_today fact,,Merddin Emrys listed as under overhaul on its own page,added from opened source
+RS-100-001,summary,"Two double-ended Fairlie engines built by the Festiniog Railway in its own Boston Lodge works, Merddin Emrys in 1879 and Livingston Thompson in 1886. Both survive, one on the railway and one in the National Railway Museum.","Two double-ended Fairlie engines built by the Festiniog Railway in its own Boston Lodge works, Merddin Emrys in 1879 and Livingston Thompson in 1886. Both survive, one on the railway (the society's pages disagree on whether it is in service or under overhaul) and one in the National Railway Museum.",mention disagreement
+RS-100-002,tags,passenger,,no opened source fact supports the tag
+RS-100-004,what_it_pulled fact,slate trains,,"quote is about horses hauling the slate trains, not these engines"
+RS-100-004,what_it_pulled,slate trains,,no source for what the engines hauled
+RS-100-004,retired fact value,1886 (Fire Queen),1886 (both engines),quote covers both engines
+RS-100-004,retired,1886 (Fire Queen),1886 (both engines),quote covers both engines
+RS-100-004,summary,"Two four-wheeled engines built by A. Horlock & Company in 1848 for the 4 ft gauge line that carried slate from the Dinorwic quarries. Hunslet six-coupled engines replaced them, and Fire Queen survives.","Two four-wheeled engines built by A. Horlock & Company in 1848 for the 4 ft gauge line from the Dinorwic slate quarries to Port Dinorwic. They worked until 1886, Hunslet six-coupled engines replaced them, and Fire Queen survives.",slate haulage claim removed
+RS-100-005,survivors_today,"1, listed as in service (checked 26 Dec 2026); restoration finished in 1987","1, listed as in service (checked 26 Dec 2026), though the same page says it was sent away for rectification in 2024; restoration finished in 1987",page text qualifies status
+RS-100-005,survivors_today fact,,sent back to the Vale of Rheidol works for rectification in 2024,added from opened source
+RS-100-006,designer fact source_link,https://en.wikipedia.org/wiki/Duffield_Bank_Railway,https://gutenberg.org/cache/epub/44341/pg44341-images.html,old quote did not name the builder; the book is Heywood's own
+RS-100-006,designer fact source_type,Wikipedia,designer's own book,old quote did not name the builder; the book is Heywood's own
+RS-100-006,designer fact exact_quote,"His next engine was an 0-6-0 T ""Ella"", a six-coupled tank engine","As the result, I constructed the engine of which the dimensions are given under No. 2",old quote did not name the builder; the book is Heywood's own
+RS-100-006,maker,,Sir Arthur Heywood's own workshops; boiler and steel castings bought in,source found
+RS-100-006,maker fact,,Sir Arthur Heywood's own workshops; boiler and steel castings bought in,added from opened source
+RS-100-008,what_it_pulled,"40 tons on the level, 20 tons up 1 in 70",40 tons on the level and 20 tons up 1 in 70 (text); 28 tons on the level (table),book's text and table disagree
+RS-100-008,what_it_pulled fact,,28 tons on the level (table),added from opened source
+RS-100-008,known_faults fact value,not a full success; hard on the track,not a full success,second fault needs its own quote
+RS-100-008,known_faults fact,,hard on the track,added from opened source
+RS-100-008,summary,"A four-wheeled 15 in gauge engine built by Sir Arthur Heywood in 1896 for the Eaton Railway in Cheshire. Heywood himself wrote that it was not altogether a success, and it was restored to working order in 2017.","A four-wheeled 15 in gauge engine built by Sir Arthur Heywood in 1896 for the Eaton Railway in Cheshire, whose book gives its weight as 3 tons in one place and 3 tons 5 cwt in another. Heywood himself wrote that it was not altogether a success, and it was restored to working order in 2017.",mention disagreement
+RS-100-009,track_gauge,1 ft 10.75 in at Penrhyn (Linda page),1 ft 10.75 in at Penrhyn (Linda page); 1 ft 10.5 in at Penrhyn (Blanche page),"sources disagree, keep both"
+RS-100-009,track_gauge fact,,1 ft 10.5 in at Penrhyn (Blanche page),added from opened source
+RS-100-009,railroad fact,,Blanche to the Festiniog Railway in 1963,added from opened source
+RS-100-009,survivors_today fact exact_quote,a static exhibit at the Penrhyn Castle Industrial Railway Museum.,he is now a static exhibit at the Penrhyn Castle Industrial Railway Museum.,full literal wording
+RS-100-009,summary,"Three Hunslet saddle tank engines built for the Penrhyn slate quarry's main line, Charles in 1882 and Blanche and Linda in 1893. All three survive; the later two went to the Festiniog Railway and were rebuilt with tenders.","Three Hunslet saddle tank engines built for the Penrhyn slate quarry's main line, Charles in 1882 and Blanche and Linda in 1893; the society's pages give the Penrhyn gauge as either 1 ft 10.5 in or 1 ft 10.75 in. All three survive, and the later two went to the Festiniog Railway and were rebuilt with tenders.",mention disagreement
+RS-100-010,railroad fact source_link,https://en.wikipedia.org/wiki/List_of_Talyllyn_Railway_rolling_stock,https://www.talyllyn.co.uk/?p=493,quote did not show the Corris link
+RS-100-010,railroad fact source_type,Wikipedia,preserved railway,quote did not show the Corris link
+RS-100-010,railroad fact exact_quote,purchased in 1951,worked on the nearby Corris Railway until the closure of that line in 1948.,quote did not show the Corris link
+RS-100-010,railroad fact,,Talyllyn Railway from 1951,added from opened source
+RS-100-010,tags,passenger,,no opened source fact supports the tag
+RS-100-011,track_gauge,,15 in,source found
+RS-100-011,track_gauge fact,,15 in,added from opened source
+RS-100-011,tags,passenger,,no opened source fact supports the tag
+RS-100-015,track_gauge,,15 in,source found
+RS-100-015,track_gauge fact,,15 in,added from opened source
+RS-100-012,known_faults,steam-powered tender failed; Lentz poppet valve gear failed and was replaced,steam-powered tender unsuccessful and soon removed; Lentz poppet valve gear unsuccessful and replaced,closer to source wording
+RS-100-012,known_faults fact value,steam-powered tender failed,steam-powered tender unsuccessful,closer wording
+RS-100-012,known_faults fact value,Lentz poppet valve gear failed and was replaced,Lentz poppet valve gear unsuccessful,quote covers lack of success only
+RS-100-012,known_faults fact,,Lentz valve gear replaced with Walschaerts,added from opened source
+RS-100-012,known_faults fact,,steam tender soon removed,added from opened source
+RS-100-012,summary,"A 15 in gauge 2-8-2 designed by Henry Greenly and delivered by Davey, Paxman in 1923 for the Ravenglass and Eskdale Railway. Its first valve gear and its steam-powered tender both failed and were replaced or removed.","A 15 in gauge 2-8-2 designed by Henry Greenly and delivered by Davey, Paxman in 1923 for the Ravenglass and Eskdale Railway. Its first valve gear and a steam-powered tender both proved unsuccessful; the gear was replaced and the tender removed.",closer to source
+RS-100-012,tags,passenger,,no opened source fact supports the tag
+RS-100-013,wheel_arrangement,,0-4-0T (Wren),page does print it
+RS-100-013,wheel_arrangement fact,,0-4-0T (Wren),added from opened source
+RS-100-013,maker,"Beyer, Peacock & Co","Beyer, Peacock & Co (page text, for Wren's batch); Horwich Works (page's opening line)",museum page disagrees with itself
+RS-100-013,maker fact,,Horwich Works (page's opening line),added from opened source
+RS-100-013,retired,"1957, standby to 1963 (Wren)","1957, then standby to 1963 (Wren); withdrawn 1962 in the opening line of the same page",museum page disagrees with itself
+RS-100-013,retired fact,,withdrawn 1962 (opening line),added from opened source
+RS-100-013,what_it_pulled fact value,heavy loads between parts of the works; wages,heavy loads between parts of the works,quote covers loads only
+RS-100-013,what_it_pulled fact,,wages round the workshops,added from opened source
+RS-100-013,summary,"Tiny engines for the 18 inch gauge tramway inside the Lancashire and Yorkshire Railway's Horwich Works, with Wren's batch built by Beyer Peacock in 1887. Eight were used, and Wren, which worked until 1957, is the last survivor.","Small engines for the 18 inch gauge tramway inside the Lancashire and Yorkshire Railway's Horwich Works; eight were used and Wren, of 1887, was the last survivor. The museum page disagrees with itself on Wren's builder (Beyer Peacock or Horwich Works), weight (about 3.6 tonnes or 3 ton) and end of service (worked to 1957 with standby to 1963, or withdrawn 1962).","mention disagreements; ""tiny"" unsourced"
+RS-100-014,name fact exact_quote,based on the Kerr Stuart 'Tattoo' class design,"based on the Kerr Stuart ""Tattoo"" class design of Corris No. 4.",exact page wording; it links this engine directly to the Tattoo class
+RS-100-014,summary,"A small 0-4-2 saddle tank engine built by Kerr, Stuart in 1921 for the Corris Railway and bought by the Talyllyn Railway in 1951. It ran with a Giesl ejector in place of its chimney from 1958 to 1969 and is still operational.","A small 0-4-2 saddle tank engine built by Kerr, Stuart in 1921 for the Corris Railway and bought by the Talyllyn Railway in 1951. It was listed as operational there in December 2026.",Giesl ejector had no fact
+RS-100-014,tags,passenger,,no opened source fact supports the tag
+RS-100-016,survivors_today fact exact_quote,It's immaculate condition is a credit to the restoration team,immaculate condition is a credit to the restoration team,literal wording
+RS-100-016,what_it_pulled,food and ammunition from railheads towards the Front,food and ammunition from railheads towards the Front; Nos. 303 and 327 later in the Queensland sugar industry,summary claim given its own facts
+RS-100-016,what_it_pulled fact,,later sugar cane railways in Queensland (No. 303),added from opened source
+RS-100-016,what_it_pulled fact,,"later Queensland sugar industry (No. 327, Hunslet 1239)",added from opened source
+RS-100-016,summary,Light 4-6-0 tank engines built by Hunslet from 1916 to carry food and ammunition to the Front in the First World War. Several later worked on Queensland sugar lines; No. 303 has been restored in Britain.,"Light 4-6-0 tank engines built by Hunslet from 1916 to carry food and ammunition towards the Front in the First World War; one source says 115 were built and another that 145 were ordered. Nos. 303 and 327 later worked for the Queensland sugar industry, and No. 303 has been restored in Britain.","mention disagreement; ""several"" not proven"
+RS-100-017,railroad (fact),,"Imperial Paper Mills, Gravesend",owner in row had no fact
+RS-100-017,railroad (fact),,"Distillers Co. Ltd., Barry",owner in row had no fact
+RS-100-017,summary,"Andrew Barclay of Kilmarnock built 114 fireless locomotives between 1913 and 1961 for British works and docks. They ran on steam charged from the factory mains instead of a fire, and museum examples weigh from 16 to 20 tons.","Andrew Barclay of Kilmarnock built 114 fireless locomotives between 1913 and 1961. They ran on steam charged from the works supply at intervals, and two museum examples weigh 16 and 20 tons.","""British works and docks"" not supported by a fact"
+RS-100-018,fuel_or_current (fact),,working pressure 60 lb per sq in,working pressure in row had no fact
+RS-100-019,maker,,"Andrew Barclay, Kilmarnock",given in the works list title
+RS-100-019,maker (fact),,"Andrew Barclay, Kilmarnock",given in the works list title
+RS-100-021,number_built (quote),"the largest engines for the home market were three 55 ton ""OQ"" class 0‑6‑0 saddle tanks","The largest engines for the home market were three 55 ton ""OQ"" class 0‑6‑0 saddle tanks",capital T on page
+RS-100-021,name (quote),"the largest engines for the home market were three 55 ton ""OQ"" class 0‑6‑0 saddle tanks","The largest engines for the home market were three 55 ton ""OQ"" class 0‑6‑0 saddle tanks",capital T on page
+RS-100-023,capacity,water 950 gallons front; water 550 gallons rear; coal 12 tons as printed,water 950 gallons front; water 550 gallons rear,"coal ""12 tons"" on the web copy is probably a scanning slip; not certain, removed"
+RS-100-024,survivors_today (quote),Nene Valley Railway,moved to the Nene Valley Railway in 2023,fuller quote
+RS-100-025,track_gauge,,standard gauge,stated in the museum article
+RS-100-025,track_gauge (fact),,standard gauge,stated in the museum article
+RS-100-025,tags,,standard-gauge,now supported by a fact
+RS-100-026,first_built,,1872 (type first used by the company),stated on the museum page already cited
+RS-100-026,first_built (fact),,1872 (type first used by the company),stated on the museum page already cited
+RS-100-026,last_built,,1941 (last one bought),stated on the museum page already cited
+RS-100-026,last_built (fact),,1941 (last one bought),stated on the museum page already cited
+RS-100-026,summary,"The Consett Iron Company's A class was a long-boiler 0-6-0 tank type of 19 engines. The surviving engine, A No. 5, was built by Kitson of Leeds in 1883 and is on static display on North Tyneside.","The Consett Iron Company used long-boiler 0-6-0 tank engines from 1872, bought the last in 1941, and called them its A class, a class of 19 according to the railway that holds A No. 5. That engine, the only survivor, was built by Kitson of Leeds and has been on static display since it was withdrawn in 2018.",dates added; 1883 is not a row fact
+RS-100-026,name (quote),Consett Iron Company Locomotive A No. 5,As the largest engines in the company's fleet they were known as the 'A' class.,better support for the class name
+RS-100-027,maker,"W. G. Bagnall, Stafford","W. G. Bagnall & Co Ltd, Stafford",name as on page
+RS-100-027,maker (fact),,"W. G. Bagnall & Co Ltd, Stafford",Stafford had no quote
+RS-100-027,railroad (quote),All were dispatched to the Steel Company of Wales in 1951.,She was used at the Port Talbot steelworks for just 6 years before being replaced by diesel locomotives.,quote did not name Port Talbot
+RS-100-027,replaced_by (quote),was used at the Port Talbot steelworks for just 6 years before being replaced by diesel locomotives.,She was used at the Port Talbot steelworks for just 6 years before being replaced by diesel locomotives.,whole sentence
+RS-100-027,survivors_today (fact),,2: Vulcan (No. 401) at North Tyneside and Victor at Lakeside & Haverthwaite (checked 2026-12-26),Vulcan had no supporting quote
+RS-100-027,other_names,Bagnall New Standard 18; Victor; Vulcan; No. 401 Thomas Burt; Steel Company of Wales 401-403,Victor; Vulcan; No. 401 Thomas Burt; Steel Company of Wales No. 401,alias not on any opened page
+RS-100-027,summary,"W. G. Bagnall built three 0-6-0 saddle tanks for the Steel Company of Wales in 1951. Diesel locomotives replaced them at Port Talbot, and two of the three survive.","W. G. Bagnall built three 0-6-0 saddle tanks for the Steel Company of Wales, all dispatched in 1951. Diesel locomotives replaced them at Port Talbot, and two of the three survive.",dispatch wording
+RS-100-028,last_built,1958,1958 (Spa Valley Railway account),sources differ
+RS-100-028,last_built (fact),,"second batch of two, No. 63 delivered 1954 (Epping Ongar Railway account)",other side of the date disagreement
+RS-100-028,what_it_pulled,trains between the ironstone quarry and the steelworks,trains between the quarry and the steelworks,"""ironstone"" is not in the quote"
+RS-100-028,survivors_today,At least 3: Nos. 56 and 63 at Epping Ongar Railway and No. 62 at Spa Valley Railway (checked 2026-12-26),"At least 3: Nos. 56 and 63 at Epping Ongar Railway, awaiting overhaul, and No. 62 at Spa Valley Railway (undated railway pages, checked 2026-12-26)",status added; pages undated
+RS-100-028,other_names,Uglies; RSH 56 class; Stewarts & Lloyds Nos. 56 to 64,"Uglies; RSH 56 class; Stewarts & Lloyds Nos. 56, 62 and 63",alias not on any opened page
+RS-100-028,summary,"The nine Uglies were 0-6-0 saddle tanks built by Robert Stephenson & Hawthorns for the Stewarts and Lloyds ironstone lines at Corby. Their nickname came from their short saddle tanks, and diesels replaced Nos. 56 and 63 in 1969.","The nine Uglies were 0-6-0 saddle tanks built by Robert Stephenson & Hawthorns for the Stewarts & Lloyds steelworks at Corby, and diesels replaced Nos. 56 and 63 in 1969. Sources differ on the last two: Spa Valley dates them to 1954 and 1958, while Epping Ongar calls them one second batch, with No. 63 delivered in 1954.","nickname clause cut, disagreement stated"
+RS-100-029,railroad,,"Londonderry, Seaham & Sunderland Railway; Seaham Harbour Dock Company",quotes now obtained
+RS-100-029,railroad (fact),,"Londonderry, Seaham & Sunderland Railway",quote now obtained
+RS-100-029,railroad (fact),,Seaham Harbour Dock Company,quote now obtained
+RS-100-029,wheel_arrangement,,"0-4-0ST, rebuilt from 0-4-0 well tank",museum page and journal letter opened
+RS-100-029,wheel_arrangement (fact),,0-4-0ST,new source
+RS-100-029,wheel_arrangement (fact),,rebuilt from 0-4-0 well tank to saddle tank,new source
+RS-100-029,survivors_today,,"No. 18 itself, in the care of Beamish Museum (2020 page, checked 2026-12-26)",museum page opened
+RS-100-029,survivors_today (fact),,"No. 18 itself, in the care of Beamish Museum (2020 page, checked 2026-12-26)",new source
+RS-100-029,first_built,1877,1877 (Beamish Museum); 1863 (Industrial Railway Record),sources disagree
+RS-100-029,first_built (fact),,1863 (Industrial Railway Record),other side of the date disagreement
+RS-100-029,summary,No. 18 was a small Seaham Harbour engine built by Stephen Lewin of Poole in 1877. It was known for poor steaming and was withdrawn with boiler troubles in 1969.,"No. 18 was a small Seaham Harbour engine built by Stephen Lewin of Poole, rebuilt from a well tank to an 0-4-0 saddle tank and withdrawn with boiler troubles in 1969. Beamish Museum, which now has it, dates it to 1877, while the Industrial Railway Record says 1863.",disagreement stated
+RS-100-029,summary,"No. 18 was a small Seaham Harbour engine built by Stephen Lewin of Poole, rebuilt from a well tank to an 0-4-0 saddle tank and withdrawn with boiler troubles in 1969. Beamish Museum, which now has it, dates it to 1877, while the Industrial Railway Record says 1863.","No. 18 was a Seaham Harbour engine built by Stephen Lewin of Poole, rebuilt from a well tank to an 0-4-0 saddle tank and withdrawn with boiler troubles in 1969. Beamish Museum, which now has it, dates it to 1877, while the Industrial Railway Record says 1863.",size not sourced
+RS-100-030,maker (quote),The new engine's main features included cylinders with the stroke increased to 22,"Hudswell, Clarke & Co. Ltd. of the Railway Foundry, Leeds",quote did not name the maker
+RS-100-030,name (quote),"In 1929, a new design was developed from the earlier 14"" by 20"" outside cylinder 0−4−0 saddle tank","THE STANDARD 14"" DESIGN",title of the article
+RS-100-031,designer (quote),a Hawthorn Leslie one,The basic design was a Hawthorn Leslie one,fuller quote
+RS-100-031,railroad (fact),,"Pallion shipyard, Sunderland",Pallion had no quote
+RS-100-031,survivors_today,"At least 2 checked 2026-12-26: Southwick (7069, under overhaul at Ingrow) and Millfield (7070, Bressingham, per a 2016 page)","At least 4: Southwick (under overhaul with its owning society); Roker (Beamish), Hendon (Tanfield Railway) and Millfield (Bressingham), all three per a 2016 page; checked 2026-12-26",the cited museum page names four
+RS-100-031,survivors_today (fact),,"At least 4: Southwick (under overhaul with its owning society); Roker (Beamish), Hendon (Tanfield Railway) and Millfield (Bressingham), all three per a 2016 page; checked 2026-12-26",fourth survivor
+RS-100-031,survivors_today (fact),,"At least 4: Southwick (under overhaul with its owning society); Roker (Beamish), Hendon (Tanfield Railway) and Millfield (Bressingham), all three per a 2016 page; checked 2026-12-26",Roker
+RS-100-031,retired,1971,1971 (Southwick and Roker),which engines stated
+RS-100-031,retired (fact),,1971 (Roker),second engine
+RS-100-031,summary,"The Doxford crane tanks were 0-4-0 locomotives with a built-in crane, used at the Pallion shipyard in Sunderland. They could lift up to four tons, and Southwick was taken out of use in 1971.","The Doxford crane tanks were 0-4-0 locomotives with a built-in crane, used at the Pallion shipyard in Sunderland. They could lift up to four tons depending on the distance along the jib, and Southwick and Roker were taken out of use in 1971.",matches facts
+RS-100-032,name (quote),'4w VBT Type',‘4w VBT Type’,curly quotes on page
+RS-100-022,name (quote),"Bristol Corporation has, therefore, owned the engine since it was built in 1937.",Type: FA,quote did not show the type letter
+RS-100-027,summary,"W. G. Bagnall built three 0-6-0 saddle tanks for the Steel Company of Wales, all dispatched in 1951. Diesel locomotives replaced them at Port Talbot, and two of the three survive.","W. G. Bagnall built three 0-6-0 saddle tanks for the Steel Company of Wales, all dispatched in 1951. Diesel locomotives replaced Vulcan at Port Talbot, and two of the three survive.",the source sentence is about Vulcan
+RS-100-027,replaced_by,diesel locomotives (Port Talbot),"diesel locomotives (Vulcan, Port Talbot)",the source sentence is about Vulcan
+RS-100-025,summary,Head Wrightson of Teesside built small geared 0-4-0 locomotives with vertical boilers. Coffee Pot No. 1 went to the Dorking Greystone Lime Company in 1871 for £462.9.6 and is now at Beamish Museum.,Head Wrightson of Teesside built geared 0-4-0 locomotives with vertical boilers. Coffee Pot No. 1 went to the Dorking Greystone Lime Company in 1871 for £462.9.6 and is now at Beamish Museum.,words no fact supports
+RS-100-030,summary,"Hudswell Clarke's Standard 14 inch 0-4-0 saddle tank was a new design of 1929 for industrial shunting, with 35 produced by 1965. It weighed 22 tons empty and 28½ tons full, with a tractive effort of 14,800 lb.","Hudswell Clarke's Standard 14 inch 0-4-0 saddle tank was a new design of 1929, with 35 produced by 1965. It weighed 22 tons empty and 28½ tons full, with a tractive effort of 14,800 lb.",words no fact supports

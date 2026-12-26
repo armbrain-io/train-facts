@@ -3078,3 +3078,33 @@ RS-098-020,GE 289A boxcab,SQM 601-607; GE 289A Boxcab; Tocopilla boxcabs,98,elec
 RS-098-021,Schalke 130 t trolley locomotive (El Teniente),Schalke 130-mt trolley locomotive; Schalke El Teniente main haulage locomotive,98,electric,Chile,"Codelco, El Teniente mine (Esmeralda)",2000s,,"1,435 mm",industrial; standard-gauge,0,no,no,batch-98.csv
 RS-098-022,Schalke 72 t battery/trolley hybrid locomotive (El Teniente),Schalke 72-mt hybrid locomotive; Schalke Esmeralda battery/trolley locomotive,98,electric,Chile,"Codelco, El Teniente mine (Esmeralda)",1990s,,,industrial,0,no,no,batch-98.csv
 RS-098-023,SQM 651 class (Chesta),SQM 651-656; SQM E 651,98,electric,Chile,Tocopilla nitrate railway (Sociedad Química y Minera de Chile),2000s,Bo-Bo,"3 ft 6 in (1,067 mm)",narrow-gauge; goods,2,no,no,batch-98.csv
+RS-099-001,Indian Railways BRN bogie rail and steel flat wagon,BRN flat wagon; Bogie rail wagon BRN,99,freight car,India,Indian Railways,,,,goods,0,no,no,batch-99.csv
+RS-099-002,Indian Railways BCNA covered wagon,BCNA covered wagon; BCNAHS (high-speed bogie version),99,freight car,India,Indian Railways,,,1676 mm,goods; broad-gauge,1,no,no,batch-99.csv
+RS-099-003,Indian Railways BOST open wagon for steel and coal,BOST open wagon; BOSTHS; BOSTHSM2; BOSTHSM3,99,freight car,India,Indian Railways,,,1676 mm,goods; broad-gauge,0,no,no,batch-99.csv
+RS-099-004,Indian Railways BOXNHL open wagon,BOXNHL open wagon,99,freight car,India,Indian Railways,,,1676 mm,goods; broad-gauge; numerous,2,no,no,batch-99.csv
+RS-099-005,Indian Railways BFNS steel coil flat wagon,BFNS flat wagon; BFNSM1,99,freight car,India,Indian Railways,,,,goods,0,no,no,batch-99.csv
+RS-099-006,Indian Railways BOBYN ballast hopper wagon,BOBYN hopper wagon; BOBYNHS; BOBYNHSM1,99,freight car,India,Indian Railways,,,1676 mm,goods; broad-gauge; numerous,1,no,yes,batch-99.csv
+RS-099-007,Indian Railways BTPGLN liquefied petroleum gas tank wagon,BTPGLN LPG tank wagon,99,freight car,India,Indian Railways,,,1676 mm,tank; goods; broad-gauge,0,no,no,batch-99.csv
+RS-099-008,Indian Railways BOY open ore wagon,BOY open wagon,99,freight car,India,Indian Railways,,,Broad gauge,goods; broad-gauge,0,no,no,batch-99.csv
+RS-099-009,Indian Railways BTALN ammonia tank wagon,BTALN ammonia tank wagon,99,freight car,India,Indian Railways,,,,tank; goods,0,no,no,batch-99.csv
+RS-099-010,Indian Railways BWTB military tank well wagon,BWTB well wagon; BWTB military tank wagon,99,freight car,India,Indian Railways,,,,goods,0,no,no,batch-99.csv
+RS-099-011,Indian Railways BCACBM double-deck automobile wagon,BCACBM auto carrier; BCACBM-A; BCACBM-B,99,freight car,India,Indian Railways,,,1676 mm,goods; broad-gauge,2,yes,no,batch-99.csv
+RS-099-013,Pakistan Railways high-capacity container flat wagon (2021 contract),Pakistan Railways high-capacity flat wagon,99,freight car,Pakistan,Pakistan Railways,,,,goods; numerous,0,no,no,batch-99.csv
+RS-099-015,"Sri Lanka Railways 45,000 litre oil tank wagon, Texmaco order",Fuel tank wagon; Oil tanker wagon,99,freight car,Sri Lanka,Sri Lanka Railways,,,1676 mm (standard gauge of the railway),tank; goods; broad-gauge,0,no,yes,batch-99.csv
+RS-099-016,"Sri Lanka Railways 40-foot container carrier wagon, Texmaco order",Container carrier wagon,99,freight car,Sri Lanka,Sri Lanka Railways,,,1676 mm (standard gauge of the railway),goods; broad-gauge,0,no,yes,batch-99.csv
+RS-099-017,Southern Mahratta Railway metre gauge covered goods wagon (1887),,99,freight car,India,Southern Mahratta Railway,1880s,,1 metre,goods,0,no,no,batch-99.csv
+RS-099-018,Assam Bengal Railway metre gauge cattle wagon (1894),,99,freight car,India,Assam Bengal Railway,1890s,,1 metre,goods,0,no,no,batch-99.csv
+RS-099-019,Bengal Nagpur Railway 40 ton bogie well wagon,,99,freight car,India,Bengal Nagpur Railway,1920s,,5 ft 6 in,goods; broad-gauge,0,no,no,batch-99.csv
+RS-099-020,Bengal Nagpur Railway bogie rail wagon,,99,freight car,India,Bengal Nagpur Railway,1920s,,5 ft 6 in,goods; broad-gauge,0,no,no,batch-99.csv
+RS-099-021,Great Indian Peninsula Railway high-sided wagon (1893),,99,freight car,India,Great Indian Peninsula Railway,1890s,,5 ft 6 in,goods; broad-gauge,0,no,no,batch-99.csv
+RS-099-022,East Indian Railway 22 ton open steel wagon,East India Railway 22 ton open steel wagon,99,freight car,India,East Indian Railway,,,,goods,0,no,no,batch-99.csv
+RS-099-023,Oudh & Rohilkhand Railway covered goods wagon (1885),Oudh & Rohilkund Railway covered goods wagon,99,freight car,India,Oudh & Rohilkhand Railway,1880s,,5 ft 6 in,goods; broad-gauge,0,no,no,batch-99.csv
+RS-099-024,Assam Railways & Trading Co metre gauge high-sided wagon,Assam Railway & Trading Co highsided wagon,99,freight car,India,Assam Railways & Trading Co,1920s,,1 metre,goods,0,no,no,batch-99.csv
+RS-099-025,Assam Railways & Trading Co 25 ton bogie timber wagon,Assam Railway & Trading Co timber wagon,99,freight car,India,Assam Railways & Trading Co,1920s,,1 metre,goods,0,no,no,batch-99.csv
+RS-099-026,Nizam's Guaranteed State Railway low-sided goods wagon,,99,freight car,India,Nizam's Guaranteed State Railway,1880s,,5 ft 6 in,goods; broad-gauge,0,no,no,batch-99.csv
+RS-099-027,Barsi Light Railway standard covered goods wagon,Standard Covered Foods Wagon (as printed),99,freight car,India,Barsi Light Railway,1890s,,2 ft 6 in,goods; narrow-gauge,0,no,no,batch-99.csv
+RS-099-028,Barsi Light Railway low-sided truck,Low-Sided Truck,99,freight car,India,Barsi Light Railway,1890s,,2 ft 6 in,goods; narrow-gauge,0,no,no,batch-99.csv
+RS-099-029,Indian covered wagon for cattle and perishables (No. CR BC19693),CR BC19693,99,freight car,India,,1940s,,,goods; preserved,0,no,no,batch-99.csv
+RS-099-030,Indian explosive van (No. 47734),47734 Explosive Van,99,freight car,India,,1940s,,,goods; preserved,0,no,no,batch-99.csv
+RS-099-031,Indian Midland Railway covered goods wagon (1900),,99,freight car,India,Indian Midland Railway; later Great Indian Peninsula Railway,1900s,,,goods; preserved,0,no,no,batch-99.csv
+RS-099-032,Hitachi 130 t low-floor heavy-load wagon for Indian Railways,シキ130(印度); 130 t well wagon,99,freight car,India,Indian Railways,,three-axle bogies,,goods,0,no,no,batch-99.csv

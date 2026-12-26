@@ -1,0 +1,208 @@
+
+## Checking (2026-12-26 07:27 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-99-check.csv.
+- RS-099-012 was removed (its source covers three wagon types at once) and RS-099-014 (one contract with no figures for the wagon). The IDs are not reused.
+- Only 4 records have a usable picture.
+- 017 to 032 have no dimensions. Most of their dates are photograph dates, not build dates.
+- Pictures that could be identified only by caption were removed.
+
+## Calls and gaps by record
+
+- RS-099-001: A training document says 'This bogie rail wagon was designed in 1994.' That is a design year, not a build year, so first_built is empty.
+- RS-099-001: Track gauge left empty: no opened page states it for this type.
+- RS-099-001: Build dates and number built were not found in the opened sources.
+- RS-099-001: Lengths and weights are printed in metric units, so no conversion block was added.
+- RS-099-001: searched, none found: all views
+- RS-099-001 (pictures): A picture of concrete sleepers on flat wagons at Simhachalam (CC BY-SA 3.0) was opened: no type letters visible, so not used.
+- RS-099-001 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-002: Separate from the BCN and BCNHL already in batch 50: a shorter, taller design between them.
+- RS-099-002: Titagarh's table prints gauge without a unit; mm is implied by the number.
+- RS-099-002: Jupiter lists the BCNAHS version at 100 kmph.
+- RS-099-002: Build dates and number built were not found in the opened sources.
+- RS-099-002: Lengths and weights are printed in metric units, so no conversion block was added.
+- RS-099-002: searched, none found: side, front, interior, drawing
+- RS-099-002 (pictures): Three pictures captioned BCNA at Malkajgiri were passed over: the one opened (01) shows wagons painted BCNHL, a different type.
+- RS-099-002 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-003: Titagarh's table prints gauge without a unit; mm is implied by the number.
+- RS-099-003: Build dates and number built were not found in the opened sources.
+- RS-099-003: Lengths and weights are printed in metric units, so no conversion block was added.
+- RS-099-003: searched, none found: all views (one picture removed, type not confirmed)
+- RS-099-003 (pictures): A wagon has no fixed front, so left or right side is only the side seen.
+- RS-099-003 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-004: Separate from the BOXN in batch 50: longer body in stainless steel and cold rolled sections.
+- RS-099-004: A training document says 'This bogie open wagon was designed in year 2005'. That is a design year, so first_built is empty.
+- RS-099-004: Two maker documents (Jindal, Jupiter) list 100 kmph without separating loaded and empty.
+- RS-099-004: Titagarh also lists the type; its gauge figure has no printed unit.
+- RS-099-004: Lengths and weights are printed in metric units, so no conversion block was added.
+- RS-099-004: searched, none found: side, front, interior, drawing
+- RS-099-004 (pictures): The Hindi type letters were read from enlarged pictures.
+- RS-099-004 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-005: Sources disagree on tare and payload: 26.71 t / 54.57 t (one training file, Jindal, Jupiter) against 23.6 t / 57.7 t (another training file). Both kept.
+- RS-099-005: Track gauge left empty: no opened page states it for this type.
+- RS-099-005: Build dates and number built were not found in the opened sources.
+- RS-099-005: Lengths and weights are printed in metric units, so no conversion block was added.
+- RS-099-005: searched, none found: all views
+- RS-099-005 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-006: The contract scan is poor. The rate column is headed 'All Inclusive Rate per wagon'; another clause says the price is exclusive of 18% GST. 500 times the rate equals the printed GST-inclusive total, so the rate appears to include GST.
+- RS-099-006: Gauge and load wording come from Titagarh's BOBYNHS entries, a version of the type.
+- RS-099-006: 'Designed in 1996' is a design year, so first_built is empty.
+- RS-099-006: In the Jindal length row BOBYN is the first column.
+- RS-099-006: Lengths and weights are printed in metric units, so no conversion block was added.
+- RS-099-006: searched, none found: side, front, interior, drawing
+- RS-099-006 (pictures): The painted figures on 700303 00753 look like 55.4 t load and 25.9 t empty (faint); the record has 54.24 and 27.04. Not used as fact.
+- RS-099-006 (pictures): A close view of four handwheels (A BOBYN freight train at Anakapalle 01, CC BY-SA 3.0) was opened and left out: two pictures per type.
+- RS-099-006 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-007: The Jindal maker table gives tare as an upper limit of 43.5 t and a loaded speed of 80 kmph; the railway training files and Titagarh agree on 41.6 t.
+- RS-099-007: In the Jindal length row BTPGLN is the fourth column (BTPN, BTAP, BTALN, BTPGLN, BTCS).
+- RS-099-007: Build dates and number built were not found in the opened sources.
+- RS-099-007: Lengths and weights are printed in metric units, so no conversion block was added.
+- RS-099-007: searched, none found: all views
+- RS-099-007 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-008: In the Jindal length row BOY is the fourth column (BOXNHL, BOXNHS, BOXNS, BOY).
+- RS-099-008: A 25 t axle-load version, BOYEL, is listed with 20.7 t tare and 79.3 t payload; not merged into the figures.
+- RS-099-008: Build dates and number built were not found in the opened sources.
+- RS-099-008: Lengths and weights are printed in metric units, so no conversion block was added.
+- RS-099-008: searched, none found: all views
+- RS-099-008 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-009: In the Jindal rows BTALN is the third column (BTPN, BTAP, BTALN, BTPGLN, BTCS). Tare plus payload is 81.26 t, which fits the printed 20.32 t axle load on four axles.
+- RS-099-009: Bogie differs by source: UIC bogie (railway file) or CASNUB 22NLB (Jindal).
+- RS-099-009: Track gauge left empty: no opened page states it for this type.
+- RS-099-009: Build dates and number built were not found in the opened sources.
+- RS-099-009: Lengths and weights are printed in metric units, so no conversion block was added.
+- RS-099-009: searched, none found: all views
+- RS-099-009 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-010: In the Jindal rows BWTB is the third column (BCACBM, BOMN, BWTB). Tare plus payload is 91.6 t, which fits the printed 22.9 t axle load on four axles.
+- RS-099-010: Well height is printed as 1055 mm.
+- RS-099-010: Track gauge left empty: no opened page states it for this type.
+- RS-099-010: Build dates and number built were not found in the opened sources.
+- RS-099-010: Lengths and weights are printed in metric units, so no conversion block was added.
+- RS-099-010: searched, none found: all views
+- RS-099-010 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-011: Speeds disagree: 100/95 kmph in the railway file, 65 kmph in the Jindal maker table. Both kept.
+- RS-099-011: The 43 rakes are owned by private train operators and run on Indian Railways.
+- RS-099-011: Autocar Professional says 45 wagons per BCACBM rake.
+- RS-099-011: theprint.in showed a browser check and was skipped.
+- RS-099-011: Lengths and weights are printed in metric units, so no conversion block was added.
+- RS-099-011: The 100/95 kmph table does not say which figure is loaded.
+- RS-099-011: Titagarh prints 35.86 t tare for BCACBM-B; Jindal and Jupiter print 35.86/35.72 for A-car/B-car.
+- RS-099-011: searched, none found: front, interior, drawing
+- RS-099-011 (pictures): P02 has the photographer's name written on the picture.
+- RS-099-011 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-012: dropped. True
+- RS-099-013: Dawn pairs the lower speed with the lighter load, which looks reversed; kept as printed.
+- RS-099-013: Dawn (Dec 2022/Jan 2023) also reports 70 flat wagons built complete in China.
+- RS-099-013: China Daily (1 July 2024) says 40 flatcars had begun operating in Pakistan.
+- RS-099-013: Dawn (15 Nov 2025) says 200 wagons of all types were made in China and 325 in Pakistan so far.
+- RS-099-013: Track gauge left empty: not stated in the reports.
+- RS-099-013: searched, none found: all views
+- RS-099-013 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-014: dropped. True
+- RS-099-015: The maker quote names the container wagons; the same article says the 30 fuel tank wagons were ordered from the same company, at a total FOB value of $2.75 million.
+- RS-099-015: Daily Mirror gives the 45,000 litres as 10,000 gallons.
+- RS-099-015: Delivery of the remaining 25 was not confirmed.
+- RS-099-015: Gauge comes from the railway's 2019 report on its track, not from a wagon specification.
+- RS-099-015: searched, none found: all views
+- RS-099-015 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-016: Financial Times (Sri Lanka), October 2016, gives $1.69 million for the 20 wagons plus five units of brake components.
+- RS-099-016: Daily Mirror rounds the unit price to USD 84,000.
+- RS-099-016: A separate order for 15 container wagons from China is listed in the railway's 2019 report and is not counted here.
+- RS-099-016: Delivery of the remaining 10 was not confirmed.
+- RS-099-016: Gauge comes from the railway's 2019 report on its track, not from a wagon specification.
+- RS-099-016: searched, none found: all views
+- RS-099-016 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-017: Birmingham archives reference MS 99/2/107, page 6.
+- RS-099-017: Date is the date of the photograph in the catalogue, not a proven first building date.
+- RS-099-017: The photograph itself is not online on the catalogue page; no dimensions given there.
+- RS-099-017: searched, none found: all views
+- RS-099-017 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-018: Birmingham archives reference MS 99/2/107, page 33.
+- RS-099-018: Date is the date of the photograph in the catalogue, not a proven first building date.
+- RS-099-018: The photograph itself is not online on the catalogue page; no dimensions given there.
+- RS-099-018: searched, none found: all views
+- RS-099-018 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-019: Birmingham archives reference MS 99/2/78, page 98.
+- RS-099-019: The title does not say outright that 40 ton is the load; taken as the rating by which the wagon is described.
+- RS-099-019: Date is the date of the photograph in the catalogue, not a proven first building date.
+- RS-099-019: The photograph itself is not online on the catalogue page; no dimensions given there.
+- RS-099-019: searched, none found: all views
+- RS-099-019 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-020: Birmingham archives reference MS 99/2/78, page 95.
+- RS-099-020: 'Rail wagon' probably means a wagon for carrying rails, but the page does not say so; load left empty.
+- RS-099-020: Date is the date of the photograph in the catalogue, not a proven first building date.
+- RS-099-020: The photograph itself is not online on the catalogue page; no dimensions given there.
+- RS-099-020: searched, none found: all views
+- RS-099-020 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-021: Birmingham archives reference MS 99/2/107, page 46.
+- RS-099-021: The catalogue names the wagon body only; who made the underframe is not stated.
+- RS-099-021: Date is the date of the photograph in the catalogue, not a proven first building date.
+- RS-099-021: The photograph itself is not online on the catalogue page; no dimensions given there.
+- RS-099-021: searched, none found: all views
+- RS-099-021 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-022: Museum object 1924-680; the page gives no date, so first_built is empty. The number suggests a 1924 acquisition but the page does not say so.
+- RS-099-022: Different from the 22 ton standard closed steel wagon in batch 50.
+- RS-099-022: The museum page prints East India Railway in the text and East Indian Railway in the credit.
+- RS-099-022: searched, none found: all views
+- RS-099-022 (pictures): The museum object is a scale model; a picture of a model is not a picture of the wagon.
+- RS-099-022 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-023: Birmingham archives reference MS 99/2/107, page 4.
+- RS-099-023: An older O&RR covered wagon, No. 148 of 1879, is listed at the National Rail Museum; not merged because no source says it is the same type.
+- RS-099-023: Date is the date of the photograph in the catalogue, not a proven first building date.
+- RS-099-023: The photograph itself is not online on the catalogue page; no dimensions given there.
+- RS-099-023: searched, none found: all views
+- RS-099-023 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-024: Birmingham archives reference MS 99/2/78, page 71.
+- RS-099-024: The catalogue prints Assam Railway & Trading Co; the usual company name is Assam Railways & Trading Co.
+- RS-099-024: Date is the date of the photograph in the catalogue, not a proven first building date.
+- RS-099-024: The photograph itself is not online on the catalogue page; no dimensions given there.
+- RS-099-024: searched, none found: all views
+- RS-099-024 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-025: Birmingham archives reference MS 99/2/78, page 96.
+- RS-099-025: The catalogue prints Assam Railway & Trading Co; the usual company name is Assam Railways & Trading Co.
+- RS-099-025: Date is the date of the photograph in the catalogue, not a proven first building date.
+- RS-099-025: The photograph itself is not online on the catalogue page; no dimensions given there.
+- RS-099-025: searched, none found: all views
+- RS-099-025 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-026: Birmingham archives reference MS 99/2/107, page 38.
+- RS-099-026: Date is the date of the photograph in the catalogue, not a proven first building date.
+- RS-099-026: The photograph itself is not online on the catalogue page; no dimensions given there.
+- RS-099-026: searched, none found: all views
+- RS-099-026 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-027: The page reproduces pictures credited to 1897; who built the bodies is not stated.
+- RS-099-027: The page prints 'Covered Foods Wagon', taken as a slip for 'Goods'.
+- RS-099-027: The page describes the Leeds Forge bogies and underframes in connection with the experimental line at Newlay, near Leeds, built to show the working of the Barsi Light Railway.
+- RS-099-027: searched, none found: side, front, interior, drawing
+- RS-099-027 (pictures): Author given only as unknown photographer: DO NOT USE.
+- RS-099-027 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-028: The page reproduces pictures credited to 1897; who built the bodies is not stated.
+- RS-099-028: The page describes the Leeds Forge bogies and underframes in connection with the experimental line at Newlay, near Leeds, built to show the working of the Barsi Light Railway.
+- RS-099-028: searched, none found: side, front, interior, drawing
+- RS-099-028 (pictures): Author given only as unknown photographer: DO NOT USE.
+- RS-099-028 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-029: Railroad left empty: CR may stand for Central Railway, but no source opened spells it out.
+- RS-099-029: The maker wording probably means the Midland Railway Carriage and Wagon Company; kept as printed.
+- RS-099-029: The Hindi text of the PDF is in a legacy font, so the quotes appear as Latin-style characters exactly as the page text gives them; decoded and translated by the researcher.
+- RS-099-029: A preserved example only; no source gives the size of the class.
+- RS-099-029: searched, none found: all views
+- RS-099-029 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-030: Owning railway, maker and gauge are not stated.
+- RS-099-030: The Hindi text of the PDF is in a legacy font, so the quotes appear as Latin-style characters exactly as the page text gives them; decoded and translated by the researcher.
+- RS-099-030: A preserved example only; no source gives the size of the class.
+- RS-099-030: searched, none found: all views
+- RS-099-030 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-031: The maker wording probably means the Midland Railway Carriage and Wagon Company; kept as printed.
+- RS-099-031: The Hindi text of the PDF is in a legacy font, so the quotes appear as Latin-style characters exactly as the page text gives them; decoded and translated by the researcher.
+- RS-099-031: A preserved example only; no source gives the size of the class.
+- RS-099-031: The same entry says the preserved wagon has spoked wheels, vacuum brake and plain bearings and came from a depot in the Jhansi division.
+- RS-099-031: searched, none found: all views
+- RS-099-031 (pictures): Commons has an 1897 magazine picture titled Indian Midland Railway wagon with an elephant; by its caption it is not the covered goods wagon of the record. Not opened.
+- RS-099-031 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
+- RS-099-032: The article says (1951年製の同型車をモデルとして発注され) that the order took a 1951 wagon of the same type as its model.
+- RS-099-032: Building year is not given; the article is in a 1957 issue by its web address, so first_built is empty.
+- RS-099-032: The specification table (dimensions, tare) could not be read in the page text.
+- RS-099-032: The character 串 in one quote is the scan's misreading of 車, kept as the page text gives it.
+- RS-099-032: The article names Schlieren of Switzerland in connection with the 1951 model wagon; the literal wording was not captured.
+- RS-099-032: The article does not say how many bogies each wagon has. It says the body could be raised 6 in or lowered 7 in from its normal position.
+- RS-099-032: searched, none found: all views
+- RS-099-032 (pictures): Commons has a picture of a 130 ton well wagon for India; opened: its caption and the picture name Schlieren (Zurich), 1951, not Hitachi. Not this wagon.
+- RS-099-032 (pictures): Combined Commons searches by type letters and railway names, plus the first 200 of 331 titles in the freight trains in India category.
