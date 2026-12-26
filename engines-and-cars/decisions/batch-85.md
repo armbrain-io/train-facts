@@ -1,0 +1,152 @@
+
+## Checking (2026-12-25 22:53 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-85-check.csv. No record was removed.
+- 25 records have a usable picture (Commons only; searches covered several types at a time).
+- 010 to 016 (SNCF and PLM types) rest on Wikipedia only, as do D.145, D.442 and 214; D.461 and Zarlatti almost entirely.
+- No price was found.
+
+## Calls and gaps by record
+
+- RS-085-001: Power differs: 156 kW (CFD), 129 kW and 150 kW (both on Wikipedia).
+- RS-085-001: CFD designed the Asynchro gearbox and hosts the page; it prints 8940 for length with no unit.
+- RS-085-001: Chain drive to both axles, wheel diameter 1050 and axle spacing 3685 (units not printed) are on the CFD page, useful for modelling.
+- RS-085-001: CFD as gearbox designer: the Asynchro gearbox is called a CFD speed box on the page.
+- RS-085-001: searched, none found: side, front, cab, interior, drawing
+- RS-085-002: CFD's own article says they need virtually no maintenance, while Wikipedia says lack of reliability led to resales.
+- RS-085-002: Length differs between two CFD pages (11.900 m and 11850).
+- RS-085-002: Power differs: 640 hp / 470 kW (CFD) and 615 kW (Wikipedia).
+- RS-085-002: CFD English pages are the company's translations.
+- RS-085-002: The register writes the surviving engine as BB 710008; Wikipedia writes BB 71008, with a later Cummins engine.
+- RS-085-002: Wikipedia's infobox length of 20.190 m clashes with both CFD pages and is not used. Wikipedia also lists other surviving engines (71001, 71010, 71015, 71018, 71027, 71030).
+- RS-085-002: searched, none found: side, front, cab, interior, drawing
+- RS-085-003: Build year and number built are not stated on the pages, so left blank; the only date is the September 1950 journal extract.
+- RS-085-003: The transmission page lists 54.5 for sixth gear with no unit, so it was not used as a top speed.
+- RS-085-003: Also on the description page: overall width 3 m, wheelbase 4 m 92, rolling diameter 1.05 m.
+- RS-085-003: searched, none found: side, front, three-quarter, cab, interior, drawing
+- RS-085-003 (pictures): Commons searches found no picture that could be confirmed as this type.
+- RS-085-004: Total number built is not clearly stated, so left blank. The page follows three engines; the third was shipped to Le Cheylard on 15 October 1963, then went to Provence in June 1969 and later Corsica.
+- RS-085-004: patrimoine-ferroviaire.fr and passion-metrique.net are enthusiast sites, used as leads only.
+- RS-085-004: The BB 400 page never says diesel; the word comes from CFD's rolling-stock page, about its locotractors in general.
+- RS-085-004: The delivery table gives Montmirail as the place of construction of No. 003, year 1963.
+- RS-085-004: searched, none found: side, front, three-quarter, cab, interior, drawing
+- RS-085-004 (pictures): Commons searches found no picture that could be confirmed as this type.
+- RS-085-004 (pictures): Pictures of BB 400-numbered engines in Provence, Corsica and the Ardeche were not used: of four captions read, two name Brissonneau et Lotz as maker and two name no maker.
+- RS-085-005: The page's current place for No. 12 was not clear in the text returned, so it is not given.
+- RS-085-005: Quote on frames: 'use of 030 locomotive frames as far as possible'.
+- RS-085-005: The page's own text never says diesel (only a link to another article does); the word is taken from CFD's page on tractor No. 4 of the same network, about its plan for all its networks.
+- RS-085-005: Five built is supported by CFD's delivery table on its BB 400 page, which lists Nos. 11 to 15 with build years 1940 to 1950 and No. 16 as not constructed.
+- RS-085-005: No. 14: this page gives its sale as 1956, the delivery table 1959.
+- RS-085-005: searched, none found: side, front, three-quarter, cab, interior, drawing
+- RS-085-005 (pictures): Commons searches found no picture that could be confirmed as this type.
+- RS-085-005 (pictures): Pictures of CFD tractors Nos. 62, 101/103 and 020-C-113 were not used: those numbers are not in the record.
+- RS-085-006: 38 km/h is a test-run speed with 105 t, so top_speed is blank.
+- RS-085-006: Page wording: central axle driven, 'connected by connecting rods to the two others'; parked 1941 to 1946 for lack of fuel.
+- RS-085-006: The page calls the steam engine it came from 'an old steam locomotive' without a type.
+- RS-085-006: searched, none found: side, front, three-quarter, cab, interior, drawing
+- RS-085-006 (pictures): Commons searches found no picture that could be confirmed as this type.
+- RS-085-007: 'Oar' in the quote is the site's mistranslation of French 'rame' (a train of wagons).
+- RS-085-007: The page also says 'The transmission was by means of chains.'
+- RS-085-007: The later Panhard engine's fuel is not stated.
+- RS-085-007: searched, none found: side, front, three-quarter, cab, interior, drawing
+- RS-085-007 (pictures): Commons searches found no picture that could be confirmed as this type.
+- RS-085-008: Dimensions are printed without units (probably centimetres), so no unit is added.
+- RS-085-008: Number built is not stated, so the 'one-off' tag is not used.
+- RS-085-008: The register says the engine was mounted upright, described as exceptional: 'Ce moteur a été monté de façon exceptionnelle en position verticale.' It also says: 'Le locotracteur est équipé de deux cabines de conduite.'
+- RS-085-008: searched, none found: side, front, cab, interior, drawing
+- RS-085-009: The register does not say that every one of the 89 had a diesel engine; the engine facts are for No. 643. It says CLM made this engine 'entre 1928 et 1933'.
+- RS-085-009: Dimensions are No. 643's.
+- RS-085-009: The two axles are driven by chains through a two-ratio gearbox, according to the page.
+- RS-085-009: searched, none found: side, front, cab, interior, drawing
+- RS-085-010: Only Wikipedia could be opened for this class; maker and museum pages with data were not found. Infobox quotes are the cell text without its label.
+- RS-085-010: The page also lists CC 72084 as preserved at Longueau, 7 exported to Morocco and 3 in service.
+- RS-085-010: therailwayhub.co.uk article on the class refuses automated reading, so it was not opened.
+- RS-085-010: The page says each bogie had one motor and two-speed gearing: 'There were two traction motors, each mounted on a 3-axle monomotor bogie with two-speed gearing.'
+- RS-085-010: searched, none found: front, cab, interior, drawing
+- RS-085-010 (pictures): P01: which side is seen is judged from the end marked 1 being at the right.
+- RS-085-011: Only Wikipedia could be opened for this class; maker and museum pages with data were not found. Infobox quotes are the cell text without its label.
+- RS-085-011: Maker and power are not on the page, so left blank.
+- RS-085-011: 13 were rebuilt as class 68500, according to the page.
+- RS-085-011: 141r840.com, the owning society's page for 68540, could not be read (site rules file did not answer).
+- RS-085-011: searched, none found: front, cab, interior, drawing
+- RS-085-011 (pictures): P02: a double-ended engine; the end nearest the large grille is taken as the front for the side name.
+- RS-085-012: Only Wikipedia could be opened for this class; maker and museum pages with data were not found. Infobox quotes are the cell text without its label.
+- RS-085-012: Survivors left blank: the page's latest count (228) is for 2005, which is not a present-day fact.
+- RS-085-012: searched, none found: side, front, cab, interior, drawing
+- RS-085-012 (pictures): P02 has "Tous droits réservés" (all rights reserved) printed on it, which conflicts with the CC BY-SA page, so DO NOT USE.
+- RS-085-013: Only Wikipedia could be opened for this class; maker and museum pages with data were not found. Infobox quotes are the cell text without its label.
+- RS-085-013: The page gives '80 or 130 km/h' without explaining it in the text returned.
+- RS-085-013: searched, none found: side, front, cab, interior, drawing
+- RS-085-014: Only Wikipedia could be opened for this class; maker and museum pages with data were not found. Infobox quotes are the cell text without its label.
+- RS-085-014: 349 is the infobox total; the page's operator counts (SNCF 250, Renfe 10, CP 25, CFL 21, JZ 43) add up to it.
+- RS-085-014: searched, none found: side, cab, interior, drawing
+- RS-085-015: Only Wikipedia could be opened for this class; maker and museum pages with data were not found. Infobox quotes are the cell text without its label.
+- RS-085-015: searched, none found: side, front, cab, interior, drawing
+- RS-085-016: Only Wikipedia could be opened for this class; maker and museum pages with data were not found. Infobox quotes are the cell text without its label.
+- RS-085-016: The page title says BB 60031 while its text says BB 60030; both names are kept.
+- RS-085-016: searched, none found: side, cab, interior, drawing
+- RS-085-017: ferrovie.it is an online railway news magazine; used as a trade magazine. English Wikipedia lists the class as 110 km/h overall; the 2017 article gives 100 km/h for the first units, so both are kept by series.
+- RS-085-017: The one-off Ansaldo prototype D.341.4001 (14,480 mm long, Italian Wikipedia) is part of the class and has no separate record.
+- RS-085-017: Wikipedia pages were read as stored copies (Italian page dated April 2025 where used); each Wikipedia-only fact has no better opened source.
+- RS-085-017: searched, none found: side, front, cab, interior, drawing
+- RS-085-018: ferrovie.it is an online railway news magazine; used as a trade magazine. 
+- RS-085-018: Start dates disagree: Italian Wikipedia says the two OM machines were built in 1957 but delivered in 1961-62; the magazine dates them to the early 1960s. The row uses 1958 from the museum-vehicle article.
+- RS-085-018: Wikipedia pages were read as stored copies (Italian page dated April 2025 where used); each Wikipedia-only fact has no better opened source.
+- RS-085-018: searched, none found: side, front, cab, interior, drawing
+- RS-085-018 (pictures): The two pictures show different subgroups (Ansaldo 4000 series and 2000 series), so their bodies differ.
+- RS-085-018 (pictures): P02: tagged public domain in Italy and the United States only, by an uploader with another name than the author, so DO NOT USE.
+- RS-085-019: The Fondazione FS catalogue gives one data table headed 'D 343/345'; its years 1967-1970 fit the D.343, so its dimensions are used here. Its engine entry (Fiat A218 SSF) is not used because the class had two engine types.
+- RS-085-019: The catalogue calls these the first FS diesel-electrics, which conflicts with the 1957 D.341; the claim is not repeated in the row.
+- RS-085-019: Wikipedia pages were read as stored copies (Italian page dated April 2025 where used); each Wikipedia-only fact has no better opened source.
+- RS-085-019: searched, none found: side, front, cab, interior, drawing
+- RS-085-020: Dimensions, speed and wheel arrangement come from the Fondazione FS table headed 'D 343/345', which covers both classes (its years are the D.343's). English Wikipedia lists Bo'Bo' and 750 kW; the catalogue's B'B' and 785 kW are used.
+- RS-085-020: A 2024 ferrovie.it article on the end of the D.345 (portale/articoli/16006) failed to load.
+- RS-085-020: Wikipedia pages were read as stored copies (Italian page dated April 2025 where used); each Wikipedia-only fact has no better opened source.
+- RS-085-020: searched, none found: front, cab, interior, drawing
+- RS-085-020 (pictures): P01: a double-ended engine; the end marked A is at the right, so the side name is only a convention.
+- RS-085-021: Wheel arrangement disputed: English Wikipedia lists Bo'Bo', Italian Wikipedia describes single-motor bogies; both kept.
+- RS-085-021: Power figure 1,350 hp in English Wikipedia's infobox conflicts with its own text (1,900 hp engines); not used.
+- RS-085-021: Wikipedia pages were read as stored copies (Italian page dated April 2025 where used); each Wikipedia-only fact has no better opened source.
+- RS-085-021: searched, none found: side, front, cab, interior, drawing
+- RS-085-021 (pictures): P02: the page date of 2025 does not fit an old print of the engine in original form, so the year is left blank.
+- RS-085-021 (pictures): A Ragusa picture captioned D.443.1021 was not used: the engine shown carries 1027.
+- RS-085-022: The catalogue prints the engine as 'Fiat A2212 SSF' while Italian Wikipedia gives A 210.12 SSF (second and third series); the engine model is left out of the row.
+- RS-085-022: ferrovie.it is an online railway news magazine; used as a trade magazine. 
+- RS-085-022: Wikipedia pages were read as stored copies (Italian page dated April 2025 where used); each Wikipedia-only fact has no better opened source.
+- RS-085-022: searched, none found: side, front, cab, interior, drawing
+- RS-085-023: ferrovie.it is an online railway news magazine; used as a trade magazine. 
+- RS-085-023: Original engine power, length and weight were not found.
+- RS-085-023: Wikipedia pages were read as stored copies (Italian page dated April 2025 where used); each Wikipedia-only fact has no better opened source.
+- RS-085-023: searched, none found: side, front, cab, interior, drawing
+- RS-085-024: Rests on one Wikipedia page only (stored copy, April 2025); no operator, maker or trade page with data was found. Total built is not stated there, so it is left empty.
+- RS-085-024: The page ties the 2001-2020 subseries to Tecnomasio Italiano-Brown-Boveri.
+- RS-085-024: searched, none found: side, front, cab, interior, drawing
+- RS-085-024 (pictures): The pictures show the two series, whose hoods and cabs differ.
+- RS-085-025: The museum booklet (opened) only confirms the number and that the museum was due to receive it; all data come from Italian Wikipedia (stored copy, April 2025).
+- RS-085-025: The 15 t axle load on that page is a design target and is not entered as weight.
+- RS-085-025: searched, none found: side, front, cab, interior, drawing
+- RS-085-025 (pictures): P02: public-domain tag with no named author, taken from a blog; the image also looks digitally altered, so DO NOT USE.
+- RS-085-026: Rests on one Wikipedia page only (stored copy, April 2025). That page says FS acquired the machine in May 1960. A 2000 ferrovie.it article on the Pietrarsa museum mentions the D.442 prototype but gives no data.
+- RS-085-026: searched, none found: side, front, cab, interior, drawing
+- RS-085-026 (pictures): Both are magazine scans tagged public domain in Italy and the United States only, by someone who did not hold the rights, so DO NOT USE.
+- RS-085-027: Rests on one Wikipedia page only (stored copy, 21 December 2026). Its number range 214.4001-4318 does not match its count of 314.
+- RS-085-027: survivors_today left empty: the page says the class is in use but gives no date or count.
+- RS-085-027: searched, none found: front, cab, interior, drawing
+- RS-085-027 (pictures): P01: the hood end is taken as the front for the side name.
+- RS-085-028: Ferrovie Nord Milano museum page (English version) is the main source. The Lombardy heritage register dates the purchase to 1975; the museum page only says hire then purchase.
+- RS-085-028: first_built is the year FNM hired them; the exact building date was not found. The register's dimensions are in cm and tons without printed units beside each number.
+- RS-085-028: searched, none found: side, front, cab, interior, drawing
+- RS-085-029: Ferrovie Nord Milano museum page (English version) is the main source. 
+- RS-085-029: The page does not say whether 191-198 kW is per engine or total, so it is entered as printed.
+- RS-085-029: The museum's section page says one DE 500 'is scheduled to be preserved'; undated, so not entered as a survivor.
+- RS-085-029: searched, none found: side, front, cab, interior, drawing
+- RS-085-030: Ferrovie Nord Milano museum page (English version) is the main source. 
+- RS-085-030: Three similar locomotives, 517-519, came later from Reggiane and are not counted here. The page says 'only the Cne519 survives' and also that a unit it numbers Cne517 is preserved at Iseo; both are Reggiane machines, so survivors_today for the Breda type is left empty.
+- RS-085-030: searched, none found: side, front, cab, interior, drawing
+- RS-085-031: ferrovie.it is an online railway news magazine; used as a trade magazine. All facts come from one article dated 21 January 2004.
+- RS-085-031: Current survivors not found; the 2004 count of 5 is history, not a present-day figure.
+- RS-085-031: searched, none found: side, front, cab, interior, drawing
+- RS-085-032: The 1929 test paper (trenidicarta.it) was opened and agrees on the conversion from FS 910.042 at the La Spezia Royal Arsenal, the engine and the April 1929 dates, but its text layer is poor and no literal quotation could be confirmed, so Wikipedia is quoted.
+- RS-085-032: number_built left empty: the page says 'a prototype' only.
+- RS-085-032: searched, none found: side, front, three-quarter, cab, interior, drawing
+- RS-085-032 (pictures): Commons searches found no picture that could be confirmed as this type.

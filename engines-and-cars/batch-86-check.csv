@@ -1,0 +1,250 @@
+id,field,old value,new value,reason
+RS-086-001,fact.name.exact_quote,Lot Number 3867 consisted of ten cars built to Pullman Plan Number 2522.,Lot Number 3867 consisted of ten cars built to Pullman Plan Number 2522,"printed text runs on after a comma, not a full stop"
+RS-086-001,fact.first_built.exact_quote,"Pullman built only seventy 7-compartment, 2-drawing room cars like Glengyle, all between 1911 and 1923.","Pullman built only seventy 7-compartment, 2-drawing room cars like Glengyle, all between 1911 and 1923",sentence continues after 1923; full stop was not in the source
+RS-086-001,fact.last_built.exact_quote,"Pullman built only seventy 7-compartment, 2-drawing room cars like Glengyle, all between 1911 and 1923.","Pullman built only seventy 7-compartment, 2-drawing room cars like Glengyle, all between 1911 and 1923",sentence continues after 1923; full stop was not in the source
+RS-086-001,fact.number_built.exact_quote,"Pullman built only seventy 7-compartment, 2-drawing room cars like Glengyle, all between 1911 and 1923.","Pullman built only seventy 7-compartment, 2-drawing room cars like Glengyle, all between 1911 and 1923",sentence continues after 1923; full stop was not in the source
+RS-086-001,fact.number_built,,10 in Lot 3867,row value lacked its fact
+RS-086-001,row.first_built,1911 (first group left the works December 1910 and January 1911),"1911 (engineering society brochure; first group left the works December 1910 and January 1911); 1910 (Glengyle, by its museum)",owning museum dates Glengyle 1910
+RS-086-001,fact.first_built.value,1911 (first group left the works December 1910 and January 1911),1911 (engineering society brochure),source named
+RS-086-001,fact.first_built,,first group left the works December 1910 and January 1911,row value lacked its fact
+RS-086-001,fact.first_built,,"1910 (Glengyle, by its museum)",museum page opened; disagreement kept
+RS-086-001,row.wheel_arrangement,two six-wheel trucks (Pullman type 1910-A after air conditioning),"two six-wheel trucks (Pullman type 1910-A, altered from type 1910)",source ties the change to springs and equalizers; air conditioning date not confirmed
+RS-086-001,fact.wheel_arrangement.value,two six-wheel trucks (Pullman type 1910-A after air conditioning),"two six-wheel trucks (Pullman type 1910-A, altered from type 1910)",as row
+RS-086-001,row.length,82 ft including vestibules (given for the prototype Carnegie; the Glengyle lot had the same overall dimensions),82 ft including vestibules (given for the earlier car Carnegie; the Glengyle lot had the same overall dimensions),"source calls Carnegie the first production all-steel sleeper, not a prototype"
+RS-086-001,fact.length.value,82 ft including vestibules (given for the prototype Carnegie; the Glengyle lot had the same overall dimensions),82 ft including vestibules (given for the earlier car Carnegie; the Glengyle lot had the same overall dimensions),as row
+RS-086-001,fact.length,,same overall dimensions as Carnegie,link between the cars lacked its fact
+RS-086-001,row.weight,"about 3,000 lb heavier than the prototype Carnegie, which weighed 137,000 lb","about 3,000 lb heavier than the earlier car Carnegie, which weighed 137,000 lb",Carnegie is not called a prototype
+RS-086-001,fact.weight.value,"about 3,000 lb heavier than the prototype Carnegie, which weighed 137,000 lb","about 3,000 lb heavier than the earlier car Carnegie, which weighed 137,000 lb",as row
+RS-086-001,fact.weight,,"Carnegie: 137,000 lb",row value lacked its fact
+RS-086-001,fact.capacity.value,7 compartments for two people each and 2 drawing rooms with berths for three each,drawing rooms: berths for three each,quote covers the drawing rooms only
+RS-086-001,fact.capacity,,7 compartments and 2 drawing rooms,row value lacked its fact
+RS-086-001,row.survivors_today,"Glengyle, given to the Age of Steam Railroad Museum in Dallas in 1964 (brochure read 26 December 2026)","Glengyle, at the Museum of the American Railroad, Frisco, Texas (donated 1964; museum page read 26 December 2026)",the museum has moved from Dallas; its own page now lists the car
+RS-086-001,fact.survivors_today.value,"Glengyle, given to the Age of Steam Railroad Museum in Dallas in 1964 (brochure read 26 December 2026)","Glengyle, donated to the Age of Steam Railroad Museum in 1964",dated fact
+RS-086-001,fact.survivors_today.year,,1964,dated fact
+RS-086-001,fact.survivors_today,,"Glengyle, in the collection of the Museum of the American Railroad, Frisco (read 26 December 2026)",present holder confirmed on its own page
+RS-086-001,row.summary,"A steel Pullman sleeping car made up wholly of private rooms, with seven compartments and two drawing rooms. Seventy were built between 1911 and 1923, and Glengyle went to a Dallas museum in 1964.","A steel Pullman sleeping car made up wholly of private rooms, with seven compartments and two drawing rooms, seventy of which were built between 1911 and 1923. Glengyle, dated 1911 by an engineering society and 1910 by its museum, was donated to that museum in 1964.",disagreement on date added
+RS-086-001,decisions,Carnegie and Jamestown (prototypes) are separate cars; Jamestown is RS-016-034.,,Carnegie is not a prototype in the source
+RS-086-001,decisions,Weight is not totalled: the source gives the prototype's weight and the difference only.,,reworded
+RS-086-002,fact.first_built.exact_quote,1911,It was built in 1911 and heavily rebuilt in 1931.,quote replaced by one that supports the field directly
+RS-086-002,row.capacity,23 seats,23 seats; 10 sections and 3 double bedrooms,room layout added from the page
+RS-086-002,fact.capacity,,10 sections and 3 double bedrooms,room layout added from the page
+RS-086-002,fact.name,,built as Lenover,name in the row lacked its fact
+RS-086-002,tags,one-off,,no source says only one was built this way
+RS-086-003,fact.name.exact_quote,"It has a mix of six compartments, small rooms intended for two occupants, and three drawing rooms",Pullman car “Glen Springs” is an all-steel heavyweight sleeping car.,quote replaced by one that supports the field directly
+RS-086-003,fact.kind.exact_quote,It is designed for long-distance accommodation,Pullman car “Glen Springs” is an all-steel heavyweight sleeping car.,quote replaced by one that supports the field directly
+RS-086-003,fact.capacity.value,24 seats; 6 compartments and 3 drawing rooms,6 compartments and 3 drawing rooms,quote covers the rooms only
+RS-086-003,row.survivors_today,Glen Springs at the Illinois Railway Museum (page copy of 18 December 2026),"Glen Springs at the Illinois Railway Museum since 2006, complete but unrestored (checked 26 December 2026)",condition and arrival from the page
+RS-086-003,fact.survivors_today.value,Glen Springs at the Illinois Railway Museum (page copy of 18 December 2026),"Glen Springs at the Illinois Railway Museum since 2006, complete but unrestored (checked 26 December 2026)",quote replaced by one that supports the field directly
+RS-086-003,fact.survivors_today.exact_quote,It is designed for long-distance accommodation,Complete / unrestored / not operational,quote replaced by one that supports the field directly
+RS-086-003,row.summary,A 1925 Pullman sleeper with six compartments and three drawing rooms and no open berths listed. Glen Springs worked across the Pullman network until 1964.,A 1925 Pullman sleeper with six compartments and three drawing rooms. Glen Springs worked across the Pullman network until 1964.,"""no open berths listed"" had no source"
+RS-086-004,fact.first_built.exact_quote,1924,Pullman built the car in 1924.,quote replaced by one that supports the field directly
+RS-086-004,fact.first_built.value,1924,"1924 (as baggage-buffet-lounge-barbershop car ""Stryker"")",quote replaced by one that supports the field directly
+RS-086-004,row.first_built,1924,"1924 as baggage-buffet-lounge-barbershop car ""Stryker""; rebuilt by Pullman in 1934 as ""Dover Strait""",page says the bedroom form dates from 1934
+RS-086-004,fact.first_built,,"1924 as Stryker, a combination baggage-buffet-lounge-barbershop car",original form
+RS-086-004,fact.first_built,,rebuilt 1934 and renamed Dover Strait,rebuild date
+RS-086-004,fact.capacity.value,26 seats; 6 double bedrooms,6 double bedrooms,quote covers the rooms only
+RS-086-004,fact.railroad.value,Pullman; New York Central (owner from 1948); Elgin Joliet & Eastern (from 1960),Pullman; Elgin Joliet & Eastern (from 1960),quote covers the 1960 sale only
+RS-086-004,fact.railroad,,New York Central (owner from 1948),row value lacked its fact
+RS-086-004,row.survivors_today,"1, listed by the Illinois Railway Museum (page copy of 23 December 2026)","1, at the Illinois Railway Museum, restored and operational (checked 26 December 2026)",condition from the page
+RS-086-004,fact.survivors_today.value,"1, listed by the Illinois Railway Museum (page copy of 23 December 2026)","1, at the Illinois Railway Museum, restored and operational (checked 26 December 2026)",quote replaced by one that supports the field directly
+RS-086-004,fact.survivors_today.exact_quote,an all-steel heavyweight sleeping/buffet/lounge car,Complete / restored / operational,quote replaced by one that supports the field directly
+RS-086-004,row.summary,"A 1924 steel Pullman car joining six double bedrooms with a buffet and lounge, used mainly between Chicago and New York. It later became a work car and was retired in 1984.","Built by Pullman in 1924 as the baggage, lounge and barbershop car Stryker, it was rebuilt in 1934 as Dover Strait with six double bedrooms, a buffet and a lounge. It usually ran between Chicago and New York, later became a work car and was retired in 1984.",old text wrongly gave the 1924 car the bedroom layout
+RS-086-004,decisions,"The museum lists the weight as unknown. The page does not say whether the bedroom layout is as built in 1924, so that is not claimed.",,the page does say: rebuilt 1934
+RS-086-005,fact.country.exact_quote,was retired by Pullman in 1956.,"a train between Chicago and Jacksonville, Florida",quote replaced by one that supports the field directly
+RS-086-005,fact.capacity.value,23 seats; 3 compartments and 1 drawing room,3 compartments and 1 drawing room,quote covers the rooms only
+RS-086-005,row.survivors_today,"1, at the Illinois Railway Museum since 2023 (page copy of 3 October 2026)","1, at the Illinois Railway Museum since 2023, incomplete and unrestored (checked 26 December 2026)",condition from the page
+RS-086-005,fact.survivors_today.value,"1, at the Illinois Railway Museum since 2023 (page copy of 3 October 2026)","1, at the Illinois Railway Museum since 2023, incomplete and unrestored (checked 26 December 2026)",quote replaced by one that supports the field directly
+RS-086-005,fact.survivors_today.exact_quote,operated in the carnival's train and served as the traveling home of the Strates family.,"2023-present – Illinois Railway Museum, Union, IL",quote replaced by one that supports the field directly
+RS-086-005,fact.survivors_today,,later ran in a carnival train,supports the summary
+RS-086-005,fact.survivors_today,,incomplete and unrestored,condition
+RS-086-006,tags,one-off,,one of six cars built
+RS-086-006,fact.first_built,,rebuilt and armored 1942,row value lacked its fact
+RS-086-006,row.replaced_by,Presidential aircraft,air travel,the source does not name presidential aircraft as such
+RS-086-006,fact.replaced_by.exact_quote,air travel had more appeal and Air Force,"By his administration, however, air travel had more appeal",old quote ran across a scan break
+RS-086-006,fact.why_replaced.exact_quote,air travel had more appeal and Air Force,"By his administration, however, air travel had more appeal",old quote ran across a scan break
+RS-086-006,fact.replaced_by.value,Presidential aircraft,air travel,as row
+RS-086-006,row.retired,"1958 (April, moved to the U.S. Army at Fort Holabird)",last official use 1954; transferred to the U.S. Army at Fort Holabird April 1958,page gives both dates
+RS-086-006,fact.retired.value,"1958 (April, moved to the U.S. Army at Fort Holabird)",transferred to the U.S. Army at Fort Holabird April 1958,as row
+RS-086-006,fact.retired,,last official use 1954,page gives both dates
+RS-086-006,row.wheel_arrangement,,six-wheel trucks (after the 1942 rebuilding),added from the nomination
+RS-086-006,fact.wheel_arrangement,,six-wheel trucks (after the 1942 rebuilding),added from the nomination
+RS-086-006,row.summary,"A 1928 Pullman private car rebuilt with armor in the 1940s for the President, which raised it to 285,000 pounds. It left presidential use as air travel took over and is kept in a Florida museum.","A 1928 Pullman private car rebuilt with armor in 1942 for the President, which raised it to 285,000 pounds. It lost its presidential role as air travel gained appeal and is kept in a Florida museum.",matched to facts
+RS-086-007,row.wheel_arrangement,two six-wheel cast steel trucks,two six-wheel cast steel trucks (No. 1211),figure belongs to one car
+RS-086-007,fact.wheel_arrangement.value,two six-wheel cast steel trucks,two six-wheel cast steel trucks (No. 1211),as row
+RS-086-007,row.track_gauge,standard gauge,standard gauge (No. 1211),figure belongs to one car
+RS-086-007,fact.track_gauge.value,standard gauge,standard gauge (No. 1211),as row
+RS-086-007,row.weight,"136,000 lb as built (No. 1200); 77 tons at the museum (No. 1200)","136,000 lb as built, 153,900 lb in 1952 (No. 1200); 77 tons at the museum (No. 1200)",later weight added from the same page
+RS-086-007,fact.weight,,"153,900 lb in 1952, with air conditioning (No. 1200)",later weight added
+RS-086-007,fact.survivors_today.value,"No. 1200 in the National Museum of African American History and Culture, Washington; No. 1212 at the Southeastern Railway Museum; No. 1211 at the North Carolina Transportation Museum (pages read 26 December 2026)","No. 1212 at the Southeastern Railway Museum, Duluth, Georgia",quote covers No. 1212 only
+RS-086-007,fact.name,,"partitioned (No. 1200, 1940)",supports the name and summary
+RS-086-007,decisions,"Nos. 1200, 1211 and 1212 are treated as one type because the North Carolina nomination discusses them together; each figure is labelled with its car.",,reworded in the checker note
+RS-086-008,fact.wheel_arrangement,,"six-wheel trucks, wood and steel (Messenger of Peace)",added from the nomination
+RS-086-008,row.wheel_arrangement,,"six-wheel trucks, wood and steel (Messenger of Peace)",added from the nomination
+RS-086-008,fact.name,,living quarters: berths and a kitchen,supports living quarters in the summary
+RS-086-009,row.wheel_arrangement,,six-wheel trucks,added from the museum page
+RS-086-009,fact.wheel_arrangement,,six-wheel trucks,added from the museum page
+RS-086-009,fact.survivors_today.value,"examples at the Pacific Southwest Railway Museum (No. 89429, rebuilt as San Diego & Arizona 350) and the Gold Coast Railroad Museum (No. 89436) (pages read 26 December 2026)",No. 89436 at the Gold Coast Railroad Museum,quote replaced by one that supports the field directly
+RS-086-009,fact.survivors_today.exact_quote,where she now exists as a key feature of our exhibits.,"we are fortunate to have American Car & Foundry Co, hospital car #89436.",quote replaced by one that supports the field directly
+RS-086-009,fact.survivors_today,,"No. 89429, now No. 350, at the Pacific Southwest Railway Museum",row value lacked its fact
+RS-086-009,row.summary,"Purpose-built Army hospital cars that carried wounded soldiers from ships to medical centers at the end of World War II. American Car & Foundry made 200, each with three-tier berths for 36 patients.","Purpose-built Army hospital cars that carried wounded soldiers from ships to medical centers at the end of World War II. Two hundred were ordered, and each had three-tier berths for 36 patients.",no page says one maker built all 200
+RS-086-010,fact.railroad.exact_quote,Of the six identical Rock Island commuter cars preserved at IRM,Chicago Rock Island & Pacific 2612,quote replaced by one that supports the field directly
+RS-086-011,fact.railroad.exact_quote,"Lackawanna 556 is an all-steel, open-platform commuter coach.",Delaware Lackawanna & Western 556,quote replaced by one that supports the field directly
+RS-086-011,row.survivors_today,"No. 556 at the Illinois Railway Museum, whose roster also lists Nos. 561 and 567 (checked 26 December 2026)","No. 556 at the Illinois Railway Museum, restored and operational (checked 26 December 2026)",the cited page does not mention Nos. 561 and 567
+RS-086-011,fact.survivors_today.value,"No. 556 at the Illinois Railway Museum, whose roster also lists Nos. 561 and 567 (checked 26 December 2026)","No. 556 at the Illinois Railway Museum, restored and operational (checked 26 December 2026)",quote replaced by one that supports the field directly
+RS-086-011,fact.survivors_today.exact_quote,"Lackawanna 556 is an all-steel, open-platform commuter coach.",Complete / restored / operational,quote replaced by one that supports the field directly
+RS-086-012,fact.railroad.exact_quote,Burlington 1923 is an all-steel heavyweight baggage/RPO (Railway Post Office) car.,Chicago Burlington & Quincy 1923,quote replaced by one that supports the field directly
+RS-086-012,row.survivors_today,"1, at the Illinois Railway Museum since 1969 (checked 26 December 2026)","1, at the Illinois Railway Museum since 1969, restored and operational (checked 26 December 2026)",condition from the page
+RS-086-012,fact.survivors_today.value,"1, at the Illinois Railway Museum since 1969 (checked 26 December 2026)","1, at the Illinois Railway Museum since 1969, restored and operational (checked 26 December 2026)",quote replaced by one that supports the field directly
+RS-086-012,fact.survivors_today.exact_quote,Burlington 1923 is an all-steel heavyweight baggage/RPO (Railway Post Office) car.,Complete / restored / operational,quote replaced by one that supports the field directly
+RS-086-012,fact.survivors_today,,arrived 1969,row value lacked its fact
+RS-086-013,fact.kind,passenger car,,rested on a magazine review of a model
+RS-086-013,fact.maker,American Car & Foundry; J.G. Brill; Pressed Steel Car; St. Louis Car,,rested on a magazine review of a model
+RS-086-013,fact.first_built,1925,,rested on a magazine review of a model
+RS-086-013,fact.last_built,1930,,rested on a magazine review of a model
+RS-086-013,fact.number_built,more than 500,,rested on a magazine review of a model
+RS-086-013,fact.length,60 ft (body),,rested on a magazine review of a model
+RS-086-013,fact.retired,passenger-train service lasted into the 1960s,,rested on a magazine review of a model
+RS-086-013,fact.survivors_today,"1 acquired by the Altoona museum for restoration, believed to be No. 9004 (article read 26 December 2026)",,replaced with a clearer quote
+RS-086-013,fact.name,,B60b class,re-sourced from the state railroad museum
+RS-086-013,fact.kind,,"passenger car (baggage car for passenger trains, listed by the museum among its passenger cars)",re-sourced from the state railroad museum
+RS-086-013,fact.maker,,St. Louis Car Company (No. 9356),re-sourced from the state railroad museum
+RS-086-013,fact.first_built,,1928 (No. 9356),re-sourced from the state railroad museum
+RS-086-013,fact.retired,,1985 (No. 9356),re-sourced from the state railroad museum
+RS-086-013,fact.survivors_today,,No. 9356 at the Railroad Museum of Pennsylvania,re-sourced from the state railroad museum
+RS-086-013,fact.survivors_today,,"1 acquired by the Railroaders Memorial Museum, Altoona, believed to be No. 9004",quote replaced by one that supports the field directly
+RS-086-013,row.maker,American Car & Foundry; J.G. Brill; Pressed Steel Car; St. Louis Car,St. Louis Car Company (No. 9356),re-sourced from the state railroad museum
+RS-086-013,row.first_built,1925,1928 (No. 9356),re-sourced from the state railroad museum
+RS-086-013,row.retired,passenger-train service lasted into the 1960s,1985 (No. 9356),re-sourced from the state railroad museum
+RS-086-013,row.last_built,1930,,rested on a magazine review of a model; no other source found
+RS-086-013,row.number_built,more than 500,,rested on a magazine review of a model; no other source found
+RS-086-013,row.length,60 ft (body),,rested on a magazine review of a model; no other source found
+RS-086-013,row.survivors_today,"1 acquired by the Altoona museum for restoration, believed to be No. 9004 (article read 26 December 2026)","No. 9356 at the Railroad Museum of Pennsylvania; 1 at the Railroaders Memorial Museum, Altoona, believed to be No. 9004 (pages read 26 December 2026)",re-sourced from the state railroad museum
+RS-086-013,row.summary,"A steel baggage and express car that the Pennsylvania Railroad bought from four builders between 1925 and 1930, more than 500 in all. Passenger-train use lasted into the 1960s, and an Altoona museum has taken one for restoration.","A Pennsylvania Railroad baggage car class of the 1920s, in some of which an agent worked en route at a desk with sorting racks. No. 9356, built by St. Louis Car Company in 1928, is at the state railroad museum, and an Altoona museum has acquired another.",re-sourced from the state railroad museum
+RS-086-013,tags,numerous,,the number built had no acceptable source
+RS-086-013,fact.name,,fitted with a work desk and sorting racks (No. 9356),supports the summary
+RS-086-013,decisions,"The class history comes from the prototype notes in a railroad magazine's review of a model; the magazine is a trade publication, but a railroad drawing would be a better source.",,those facts were removed
+RS-086-014,fact.railroad.exact_quote,The B&M downgraded this car to use as a bunk car for track gangs.,Boston & Maine 1094,quote replaced by one that supports the field directly
+RS-086-014,row.survivors_today,"1, at the Illinois Railway Museum since 1997 (page copy of 23 December 2026)","1, at the Illinois Railway Museum since 1997, incomplete (checked 26 December 2026)",condition from the page
+RS-086-014,fact.survivors_today.value,"1, at the Illinois Railway Museum since 1997 (page copy of 23 December 2026)","1, at the Illinois Railway Museum since 1997, incomplete (checked 26 December 2026)",quote replaced by one that supports the field directly
+RS-086-014,fact.survivors_today.exact_quote,Wood Dining-Cafe Car,"1997-present – Illinois Railway Museum, Union, Illinois",quote replaced by one that supports the field directly
+RS-086-014,fact.survivors_today,,"incomplete, restored, not operational",condition
+RS-086-014,fact.survivors_today,,used as a bunk car before preservation,supports the summary
+RS-086-015,fact.railroad.value,"Green Bay & Western (Kewaunee, Green Bay & Western)",Green Bay & Western,quote covers GB&W only
+RS-086-015,fact.railroad,,"Kewaunee Green Bay & Western (No. 64, 1915 to about 1940)",row value lacked its fact
+RS-086-015,row.survivors_today,"1, at the Illinois Railway Museum since 1985 (page copy of 5 November 2026)","1, at the Illinois Railway Museum since 1985, incomplete and cosmetically restored (checked 26 December 2026)",condition from the page
+RS-086-015,fact.survivors_today.value,"1, at the Illinois Railway Museum since 1985 (page copy of 5 November 2026)","1, at the Illinois Railway Museum since 1985, incomplete and cosmetically restored (checked 26 December 2026)",quote replaced by one that supports the field directly
+RS-086-015,fact.survivors_today.exact_quote,Green Bay & Western 109 is a wood-bodied coach.,"1985-present – Illinois Railway Museum, Union, IL",quote replaced by one that supports the field directly
+RS-086-015,fact.survivors_today,,incomplete and cosmetically restored,condition
+RS-086-015,fact.name,,later converted to a coach-caboose,supports the summary
+RS-086-016,row.retired,1952 (No. 280),"1951 (No. 280, state register); 1952 (No. 280, City of Boulder report)",the two cited pages disagree
+RS-086-016,fact.retired.value,1952 (No. 280),"1952 (No. 280, City of Boulder report)",source named
+RS-086-016,fact.retired,,"1951 (No. 280, state register)",the two cited pages disagree
+RS-086-016,fact.survivors_today.value,"No. 280 (at the Colorado Railroad Museum, Golden, since 2001) and No. 284 (register pages read 26 December 2026)",one of two surviving Jackson & Sharp coaches in Colorado (No. 280),quote covers the count only
+RS-086-016,fact.survivors_today,,No. 280 at the Colorado Railroad Museum since 2001,row value lacked its fact
+RS-086-016,row.survivors_today,"No. 280 (at the Colorado Railroad Museum, Golden, since 2001) and No. 284 (register pages read 26 December 2026)","Nos. 280 (since 2001) and 284, both at the Colorado Railroad Museum, Golden (register pages read 26 December 2026)",register gives the same address for No. 284
+RS-086-016,fact.survivors_today,,"No. 284 at the Colorado Railroad Museum, Golden",register address
+RS-086-016,fact.first_built,,"1881 (No. 284, state register)",No. 284 date lacked its fact
+RS-086-016,row.first_built,"1881 (into service, state register); 1880 (into service, City of Boulder report)","1880 (No. 280 into service, City of Boulder report); 1881 (Nos. 280 and 284, state register)",No. 284 added
+RS-086-016,row.summary,Small wooden coaches built by Jackson & Sharp for Colorado's narrow-gauge Denver & Rio Grande about 1880 and 1881. No. 280 ran until 1952 and is now at the Colorado Railroad Museum.,"Small wooden coaches built by Jackson & Sharp for Colorado's narrow-gauge Denver & Rio Grande; one source puts No. 280 in service in 1880, another in 1881. Sources end its service in 1951 or 1952, and it is now at the Colorado Railroad Museum.",disagreements added
+RS-086-016,row.summary,"Small wooden coaches built by Jackson & Sharp for Colorado's narrow-gauge Denver & Rio Grande; one source puts No. 280 in service in 1880, another in 1881. Sources end its service in 1951 or 1952, and it is now at the Colorado Railroad Museum.","Wooden coaches built by Jackson & Sharp for the narrow-gauge Denver & Rio Grande; one source puts No. 280 in service in 1880, another in 1881. Sources end its service in 1951 or 1952, and it is now at the Colorado Railroad Museum.","""small"" and ""Colorado's"" had no fact"
+RS-086-012,row.summary,A steel car of 1914 that shared its length between baggage and a rolling post office where clerks sorted mail on the move. It is kept at the Illinois Railway Museum.,A steel car of 1914 that joined a baggage section and a rolling post office where clerks sorted mail on the move. It is kept at the Illinois Railway Museum.,plainer
+RS-086-008,fact.name.field,name,survivors_today,describes the surviving car
+RS-086-015,fact.name.field,name,survivors_today,describes the surviving car
+RS-086-013,fact.name.field,name,survivors_today,describes the surviving car
+RS-086-013,row.name,Pennsylvania Railroad B60b steel baggage car,Pennsylvania Railroad B60b baggage car,no remaining source says steel
+RS-086-013,fact.name.value,Pennsylvania Railroad B60b steel baggage car,Pennsylvania Railroad B60b baggage car,as row
+RS-086-006,fact.kind.exact_quote,brethren coaches of six conventional private cars named for famed explorers,six conventional private cars named for famed explorers,shortened to the text confirmed on reopening
+RS-086-006,fact.number_built.exact_quote,brethren coaches of six conventional private cars named for famed explorers,six conventional private cars named for famed explorers,shortened to the text confirmed on reopening
+RS-086-016,fact.railroad.exact_quote,"Built by Jackson and Sharp, Coach No. 280 was placed in use by the Denver & Rio Grande Railroad in 1881.",placed in use by the Denver & Rio Grande Railroad in 1881,shortened to the text confirmed on reopening
+RS-086-016,fact.first_built.exact_quote,"Built by Jackson and Sharp, Coach No. 280 was placed in use by the Denver & Rio Grande Railroad in 1881.",placed in use by the Denver & Rio Grande Railroad in 1881,shortened to the text confirmed on reopening
+RS-086-017,name quote,10 full-length 'Super Domes' from Pullman-Standard,full-length “Super Domes” from Pullman-Standard,"Page prints curly double quotes, not single"
+RS-086-017,number_built quote,10 full-length 'Super Domes' from Pullman-Standard,full-length “Super Domes” from Pullman-Standard,"Page prints curly double quotes, not single"
+RS-086-017,country quote,"The cars weigh 200,400 pounds each -and were built by the Pullman-Standard Car Mfg. Co. at a cost of $320,000 apiece.",built by the Pullman-Standard Car Mfg. Co.,"Quote was joined, garbled or shortened; now the literal words on the page"
+RS-086-017,maker quote,"The cars weigh 200,400 pounds each -and were built by the Pullman-Standard Car Mfg. Co. at a cost of $320,000 apiece.",built by the Pullman-Standard Car Mfg. Co.,"Quote was joined, garbled or shortened; now the literal words on the page"
+RS-086-017,price_new quote,"The cars weigh 200,400 pounds each -and were built by the Pullman-Standard Car Mfg. Co. at a cost of $320,000 apiece.","at a cost of $320,000 apiece.","Quote was joined, garbled or shortened; now the literal words on the page"
+RS-086-017,weight quote,"The cars weigh 200,400 pounds each -and were built by the Pullman-Standard Car Mfg. Co. at a cost of $320,000 apiece.","The cars weigh 200,400 pounds each","Quote was joined, garbled or shortened; now the literal words on the page"
+RS-086-017,number_built quote,full-length “Super Domes” from Pullman-Standard,Ten of the new cars are making their bow on the Hiawatha trains,Moved to the page whose quote carries the number
+RS-086-017,capacity quote,provide seats for 68 passengers and a dining and lounge section on a lower level,seats for 68 passengers,"Quote was joined, garbled or shortened; now the literal words on the page"
+RS-086-017,capacity fact value,"68 seats in the dome, plus a dining and lounge section on the lower level",68 seats in the dome,"Quote was joined, garbled or shortened; now the literal words on the page"
+RS-086-017,capacity fact,,28 persons in the lower-level dining and lounge section,Lower-level number was missing
+RS-086-017,capacity,"68 seats in the dome, plus a dining and lounge section on the lower level",68 seats in the dome; dining and lounge section for 28 on the lower level,Lower-level number added from the same page
+RS-086-017,summary,"Pullman-Standard built these full-length dome cars for the Milwaukee Road's Hiawatha trains, ten of them at $320,000 each. Each car was 85 feet long, weighed 200,400 pounds and seated 68 passengers in the dome above a dining and lounge section.","Pullman-Standard built ten of these full-length dome cars for the Milwaukee Road's Hiawatha trains at $320,000 each. Each was 85 feet long, weighed 200,400 pounds, and seated 68 in the dome above a dining and lounge section for 28.",Matches corrected capacity
+RS-086-017,tags,express,,No quote calls the trains express
+RS-086-018,kind quote,"Cars like this were hauled in passenger trains and were used for carrying passengers' luggage, express freight, and other less-than-car-load (LCL) shipments.",Cars like this were hauled in passenger trains,Shortened to avoid an uncertain apostrophe
+RS-086-018,summary,"Chicago & North Western No. 8202 is a streamlined car combining a railway post office with express and baggage space, built by Pullman-Standard in 1950 for the Flambeau 400. It is 82 feet 6 inches long and survives at the Illinois Railway Museum, where it was once the gift shop.","Chicago & North Western No. 8202 is a streamlined car combining a railway post office with express and baggage space, built by Pullman-Standard in 1950 for the Flambeau 400. It is 82 feet 6 inches long and is unrestored at the Illinois Railway Museum.",Gift shop had no fact
+RS-086-018,tags,express,,"""Express"" on the page means freight, not an express train"
+RS-086-019,capacity quote,"Bike capacity:40, bathroom",97,Quote did not show the seat number
+RS-086-019,capacity fact,,Cab cars 4000-4020: space for 40 bicycles,Bicycle figure separated from seats
+RS-086-019,capacity fact,,148 seats (trailers 3836-3851),Other trailers of the same class seat differently
+RS-086-019,capacity fact,,"108 seats, 40 bicycles (trailers 3826-3835)",Other trailers of the same class seat differently
+RS-086-019,first_built quote,1985,1985,Checked
+RS-086-019,first_built fact value,1985,1985 (trailers 3800-3841 and cab cars 4000-4020),Checked
+RS-086-019,last_built quote,2000,2000,Checked
+RS-086-019,last_built fact value,2000,2000 (trailers 3852-3865 and cab cars 4021-4026),Checked
+RS-086-019,retired fact,,32 cars moved away in 2024,Row value needs this quote
+RS-086-019,capacity,142 seats (trailers 3800-3825),142 seats (trailers 3800-3825); other groups differ,"Trailer groups seat 108, 120, 142 or 148"
+RS-086-019,summary,"Nippon Sharyo supplied these double-deck gallery trailers and cab cars for the San Francisco Peninsula commuter line in 1985, with more dated 2000. The first trailers seat 142 and the first cab cars seat 97 with room for 40 bicycles, and many were retired in 2024.","Nippon Sharyo built these gallery trailers and cab cars for the Caltrain commuter line, dated 1985 to 2000 in the fleet table. Trailers 3800-3825 seat 142 and cab cars 4000-4020 seat 97 with space for 40 bicycles, and 32 cars were moved away in 2024.",Double-deck claim had no fact; seating made exact
+RS-086-020,source_type,government report,journal,Article in a Transportation Research Board newsletter
+RS-086-021,railroad fact,,Washington State Department of Transportation,Owner needed its own quote
+RS-086-021,first_built fact,,entered service in 1999,Second date from the other source
+RS-086-021,summary,"Talgo built five tilting Series 6 trainsets for Amtrak Cascades trains, using aluminum cars about 46 feet long. They were retired in 2020, and Bistro Car No. 7304 is described as the only survivor of its kind.","Talgo built five tilting Series 6 trainsets for Amtrak Cascades, with cars about 46 feet long; one source calls the Washington State sets 1998-built and another says the trains entered service in 1999. They were retired in 2020, and No. 7304 is described as the only surviving Bistro Car of the type.",Aluminum had no fact; survivor claim is for the Bistro Car only; dates stated
+RS-086-022,tags,unsuccessful,,No source page calls it unsuccessful or a failure
+RS-086-022,decisions,two museums differ on service length,,The Green Bay page says nothing about length of service
+RS-086-022,survivors_today fact,,Trains kept at St. Louis and Green Bay,Places needed a quote
+RS-086-022,summary,"General Motors made the Aerotrain's 40-seat coaches from widened bus bodies, each 40 feet long, riding on two axles and weighing 16 tons. Two demonstrator trains were made, passengers found them loud and rough, and the Rock Island bought both sets in 1958.","General Motors made the Aerotrain's 40-seat coaches from widened bus bodies, each 40 feet long, riding on two axles and weighing 16 tons. Two demonstrator trains were made, a museum says the coaches rode poorly and were noisy at high speed, and the Rock Island bought both sets in 1958.",Follows the wording of the source
+RS-086-023,capacity quote,"seating for ten in a private dining area, and seating for twenty-four in the dome section",seating for ten in a private dining area,"Quote was joined, garbled or shortened; now the literal words on the page"
+RS-086-023,capacity fact value,"No. 8003: 18 in the main dining area, 10 in the private dining area, 24 in the dome",No. 8003: 10 in the private dining area,"Quote was joined, garbled or shortened; now the literal words on the page"
+RS-086-023,capacity fact,,No. 8003: 18 in the main dining area; two kitchens,Joined quote split
+RS-086-023,capacity fact,,No. 8003: 24 in the dome,Joined quote split
+RS-086-023,capacity fact,,No. 8008: 18 in the dome,Row value needs this quote
+RS-086-023,capacity fact,,No. 8008: 8 on the lower level,Row value needs this quote
+RS-086-023,capacity fact,,No. 8008: 18 in the dining room,Row value needs this quote
+RS-086-023,capacity quote,"In total, the car has seating for 44.","In total, the car has seating for 44.",Checked
+RS-086-023,capacity fact value,"44 seats as rebuilt (No. 8008): 18 dome, 8 lower level, 18 dining room",No. 8008 as rebuilt: 44 seats,Checked
+RS-086-023,length quote,"At 85 feet long and nearly 12 feet high, the car demands a massive effort.",At 85 feet long and nearly 12 feet high,Shortened to the confirmed words
+RS-086-023,survivors_today,"No. 8003 at the National Railroad Museum, under restoration; No. 8008 City of Portland with Union Pacific (pages checked 26 December 2026)",No. 8003 at the National Railroad Museum (page checked 26 December 2026); No. 8008 rebuilt by Union Pacific for excursion service,The Union Pacific sheet is undated and its present fleet page does not mention No. 8008
+RS-086-023,survivors_today quote,donated to the National Railroad Museum by the Union Pacific Railroad in 1971.,donated to the National Railroad Museum by the Union Pacific Railroad in 1971.,As row
+RS-086-023,survivors_today fact value,"No. 8003 at the National Railroad Museum, under restoration; No. 8008 City of Portland with Union Pacific (pages checked 26 December 2026)",No. 8003 at the National Railroad Museum (page checked 26 December 2026),As row
+RS-086-023,summary,"American Car & Foundry built ten dome dining cars for Union Pacific, ordered in 1952 and delivered in 1955. No. 8003 is 85 feet long with two kitchens and three eating areas, and No. 8008 now seats 44 after being rebuilt for excursions.","American Car & Foundry built ten dome dining cars for Union Pacific, delivered in 1955. Seat counts differ between cars: the museum's figures for No. 8003 add up to 52, while Union Pacific gives 44 for No. 8008 as rebuilt for excursions.",Disagreement in seat counts now stated
+RS-086-024,name quote,The Walter Dean was built in 1955 by American Car & Foundry as dome lounge No. 9005.,The Walter Dean was built in 1955 by American Car & Foundry,Shortened to the confirmed words
+RS-086-024,maker quote,The Walter Dean was built in 1955 by American Car & Foundry as dome lounge No. 9005.,The Walter Dean was built in 1955 by American Car & Foundry,Shortened to the confirmed words
+RS-086-024,first_built quote,The Walter Dean was built in 1955 by American Car & Foundry as dome lounge No. 9005.,The Walter Dean was built in 1955 by American Car & Foundry,Shortened to the confirmed words
+RS-086-024,kind quote,"Walter Dean is a Dome Lounge with a small room containing a card table and four chairs on the short end of the car,",Walter Dean is a Dome Lounge with a small room containing a card table and four chairs,Shortened to the confirmed words
+RS-086-024,capacity fact,,4 chairs in the card room,Row value needs this quote
+RS-086-024,capacity fact,,8 seats in the bar,Row value needs this quote
+RS-086-024,tags,preserved,,Source sheet is undated; present status not confirmed
+RS-086-024,summary,"American Car & Foundry built Union Pacific dome lounge No. 9005 in 1955. It was sold to Auto Train, returned to Union Pacific and was named Walter Dean in 1990, and it seats 42.","American Car & Foundry built this Union Pacific dome lounge car in 1955. It was sold to Auto Train, then reacquired by Union Pacific and named Walter Dean in 1990, and it seats 42.",Order of events as in the source
+RS-086-025,retired fact,,served Amtrak 1971 to 1981 (No. 504),Amtrak needed a quote
+RS-086-025,tags,express,,No quote calls the train express
+RS-086-025,summary,"Pullman-Standard built six short-dome lounge cars for the Santa Fe's Super Chief, with a dome, a lounge and bar, and the private Turquoise Room. A museum gives a length of 84 feet 3 inches over the end sills, and another says all six survive.","Pullman-Standard built six Pleasure Dome lounge cars for the Santa Fe's Super Chief, with a dome, a lounge and bar, and the Turquoise Room; one museum gives 1950 and a railroad that runs one gives 1951. The cars measure 84 feet 3 inches over the end sills, and another museum says all six have been preserved.","Building-year disagreement now stated; ""short"" and ""private"" had no fact"
+RS-086-026,survivors_today fact,,"No. 7102 Gull, bought by the museum in 2005 (page checked 26 December 2026)",Supports the preserved tag
+RS-086-026,survivors_today,,"No. 7102 Gull, bought by the museum in 2005 (page checked 26 December 2026)",On the same page
+RS-086-026,railroad fact,,Baltimore & Ohio No. 7102,Car number needed a quote
+RS-086-026,summary,"The Edward G. Budd Company built Gull in 1954 as one of a series of sleeping cars for the Baltimore & Ohio, each with 16 roomettes and 4 double bedrooms. The example recorded here is B&O No. 7102, Gull.","The Edward G. Budd Company built Gull in 1954 as one of a series of Baltimore & Ohio sleeping cars, each with 16 roomettes and 4 double bedrooms. The car, No. 7102, was bought by a museum in 2005.",Follows the facts
+RS-086-027,survivors_today fact,,"Pine Ring, donated to the museum in 2005 (page checked 26 December 2026)",Supports the preserved tag
+RS-086-027,survivors_today,,"Pine Ring, donated to the museum in 2005 (page checked 26 December 2026)",On the same page
+RS-086-028,capacity quote,88,88,"Page says 88 seats, not that it is a coach"
+RS-086-028,capacity fact value,As a coach: 88 seats,Today: 88 seats,"Page says 88 seats, not that it is a coach"
+RS-086-028,summary,Budd built Norfolk & Western No. 1488 in 1949 as a lightweight S1 class sleeper with ten roomettes and six double bedrooms. It later became a commuter car and now runs as an 88-seat coach at the Tennessee Valley Railroad Museum.,Budd built Norfolk & Western No. 1488 in 1949 as a class S1 sleeping car with ten roomettes and six double bedrooms. It now has 88 seats and runs at the Tennessee Valley Railroad Museum.,Commuter-car step had no fact
+RS-086-029,summary,"Pullman built Norfolk & Western class P3 coach No. 537 in 1949, and its owner lists it as a 70-seat coach. It was donated to the Roanoke Chapter of the National Railway Historical Society in 1981, and is on lease to the North Carolina Transportation Museum.","Pullman built Norfolk & Western class P3 coach No. 537 in November 1949, and it is listed as a 70-seat coach. It left Norfolk & Western passenger service in 1981 and is on lease to the North Carolina Transportation Museum.",Recipient of the donation had no fact
+RS-086-030,name quote,Number of units ordered: 200,Two Comet V single-level rail cars were unveiled today.,Old quote did not name the class
+RS-086-030,railroad quote,will be delivered through February 2003.,NJ TRANSIT's overall fleet modernization and expansion plan,Old quote did not name the railroad
+RS-086-030,capacity quote,equipped with 117 seats,"A Comet V ""trailer"" car was also unveiled today, equipped with 117 seats.",Fuller literal quote
+RS-086-030,tags,numerous,,"200 is the number ordered, not a confirmed number built"
+RS-086-030,capacity,117 seats (trailer),117 seats (trailer); 111 (trailer with rest room); 109 (cab car),Row now shows all three versions
+RS-086-031,survivors_today quote,Cars 702 and 709 were built by the Budd Company of Philadelphia in 1950,"arrived at the Museum on November 11, 2026.","Old quote was about the builder, not survival"
+RS-086-031,survivors_today fact value,"Nos. 702, 709 and cab car 791, acquired by the Illinois Railway Museum (page copy of 12 November 2026)","Nos. 702, 709 and cab car 791, arrived at the Illinois Railway Museum on November 11, 2026","Old quote was about the builder, not survival"
+RS-086-031,survivors_today,"Nos. 702, 709 and cab car 791, acquired by the Illinois Railway Museum (page copy of 12 November 2026)","Nos. 702, 709 and cab car 791, arrived at the Illinois Railway Museum on November 11, 2026",Exact date on the page
+RS-086-031,name quote,"The Burlington's 700-series gallery cars were air conditioned, with sealed windows and comfortable seats.",The Burlington’s 700-series gallery cars were air conditioned,Page prints a curly apostrophe
+RS-086-031,railroad quote,"The Burlington's 700-series gallery cars were air conditioned, with sealed windows and comfortable seats.",The Burlington’s 700-series gallery cars were air conditioned,Page prints a curly apostrophe
+RS-086-031,first_built fact,,cars 702 and 709 were among the very first gallery cars,Summary claim needed a quote
+RS-086-031,summary,"The Budd Company of Philadelphia built Burlington gallery cars 702 and 709 in 1950, and the Illinois Railway Museum says they were among the very first gallery cars. The open gallery let the conductor collect fares from both levels at once.","The Budd Company of Philadelphia built Burlington gallery cars 702 and 709 in 1950, and the Illinois Railway Museum says they were among the very first gallery cars constructed. Metra retired them and cab car 791 in the early 2000s, and all three reached the museum in November 2026.",Fare collection had no row fact
+RS-086-032,railroad quote,"In 1982, Amtrak management laid the foundation for the Viewliner development program with the purpose of creating a new","In 1982, Amtrak management laid the foundation for the Viewliner development program",Shortened to the confirmed words
+RS-086-032,maker quote,"won the contract to manufacture the car shells,","The Budd Company, which had produced the popular Amfleet cars in the mid-1970s, won the contract to manufacture",Old quote did not name Budd
+RS-086-032,maker fact value,Budd Company (shells); Fiber Source of Salt Lake City (interior modules); Amtrak Beech Grove (fitting out),Budd Company (car shells),Old quote did not name Budd
+RS-086-032,maker fact,,"Fitting out by Amtrak at Beech Grove, Indiana",Row value needs this quote
+RS-086-032,name fact,,New single-level long-distance car to replace the Heritage fleet,Summary claim needed a quote
+RS-086-031,capacity,,148 passengers,"Filled from TIME, 18 September 1950, page opened by the checker"
+RS-086-031,number_built,,30 being built in September 1950,"Filled from TIME, 18 September 1950, page opened by the checker"
+RS-086-031,price_new,,"$152,000 each","Filled from TIME, 18 September 1950, page opened by the checker"
+RS-086-031,summary,"The Budd Company of Philadelphia built Burlington gallery cars 702 and 709 in 1950, and the Illinois Railway Museum says they were among the very first gallery cars constructed. Metra retired them and cab car 791 in the early 2000s, and all three reached the museum in November 2026.","Budd of Philadelphia built these 148-passenger two-level cars for the Burlington, with 30 under construction in 1950 at $152,000 each, and the Illinois Railway Museum says Nos. 702 and 709 were among the very first gallery cars constructed. Metra retired those two and cab car 791 in the early 2000s, and all three reached the museum in November 2026.",New sourced figures

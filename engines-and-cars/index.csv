@@ -2656,3 +2656,35 @@ RS-084-029,Drax biomass wagon,,84,freight car,Britain,Drax (private owner),2010s
 RS-084-030,VTG Ecofret2 triple container wagon,Ecofret2,84,freight car,Britain,GB Railfreight; part of VTG Rail UK's fleet,2020s,,,,0,no,no,batch-84.csv
 RS-084-031,HRA aggregate hopper wagon,HRA; shortened HTA,84,freight car,Britain,DB Cargo UK,,,,,2,yes,no,batch-84.csv
 RS-084-032,JNA-X box wagon,JNA X; JNA-X,84,freight car,Britain,GB Railfreight (on lease from Porterbrook),2020s,bogie (four axles),,,0,no,no,batch-84.csv
+RS-085-001,SNCF Y 7400,Y 7401 series,85,diesel,France,SNCF,1950s,0-4-0 (B),"1,435 mm (4 ft 8+1⁄2 in)",shunting; standard-gauge; numerous; preserved,2,no,no,batch-85.csv
+RS-085-002,SNCF BB 71000,BB 71001-71030; BB 710008 (register's number for a surviving engine),85,diesel,France,SNCF,1960s,B′B′,"1,435 mm (4 ft 8+1⁄2 in)",goods; shunting; standard-gauge; preserved,2,no,no,batch-85.csv
+RS-085-003,"CFD 400 hp, 34-ton twin-engine tractor",Tracteur Diesel CFD 400 ch 34 t,85,diesel,France,Chemins de fer Départementaux (CFD); designed for a branch line in the South East Region of the SNCF,,,"standard (""normal track"")",standard-gauge,0,no,no,batch-85.csv
+RS-085-004,CFD BB 400,CFD BB 400; 040-003 (Vivarais),85,diesel,France,Société Générale des Chemins de fer Economiques; CFD Vivarais network,,two bogies of two rod-coupled axles,chassis designed for narrow or standard gauge,goods; narrow-gauge,0,no,no,batch-85.csv
+RS-085-005,"CFD standard tractor, Indre-et-Loire type (Nos. 11 to 16)",CFD tractors Nos. 11-15; Tracteurs standards type Indre-et-Loire,85,diesel,France,"CFD (Chemins de fer Départementaux), Indre-et-Loire networks",,,,goods,0,no,no,batch-85.csv
+RS-085-006,"CFD prototype tractor No. 204, Saône-et-Loire",CFD Saône-et-Loire tractor 204,85,diesel,France,"CFD (Chemins de fer Départementaux), Saône-et-Loire network",1930s,,,goods; one-off,0,no,no,batch-85.csv
+RS-085-007,"CFD prototype tractor No. 4, Indre-et-Loire",CFD Indre-et-Loire tractor 4,85,diesel,France,"CFD (Chemins de fer Départementaux), Indre-et-Loire network",1940s,,,goods; one-off,0,no,no,batch-85.csv
+RS-085-008,"Brissonneau et Lotz diesel-electric tractor, Tramways des Deux-Sèvres",Locotracteur des Tramways des Deux-Sèvres,85,diesel,France,Tramways des Deux-Sèvres,1930s,,,preserved,2,no,no,batch-85.csv
+RS-085-009,Decauville 10 CV industrial tractor (type of No. 643),Decauville n° 643,85,diesel,France,industrial users (No. 643 came from a brickworks),1920s,two axles,60 cm,industrial; narrow-gauge; preserved,2,no,no,batch-85.csv
+RS-085-010,SNCF CC 72000,CC 72001-72092; CC 72100 (re-engined),85,diesel,France,SNCF,1960s,C′C′,"1,435 mm (4 ft 8+1⁄2 in)",express; goods; mixed-traffic; standard-gauge; preserved,2,yes,no,batch-85.csv
+RS-085-011,SNCF A1AA1A 68000,A1A-A1A 68000; A1AA1A 68500 (re-engined),85,diesel,France,SNCF,1960s,A1A-A1A,"1,435 mm (4 ft 8+1⁄2 in)",mixed-traffic; passenger; goods; standard-gauge; preserved,2,yes,no,batch-85.csv
+RS-085-012,SNCF BB 67400,BB 67401-67632,85,diesel,France,SNCF,1960s,B′B′,"1,435 mm (4 ft 8+1⁄2 in)",mixed-traffic; passenger; goods; standard-gauge; numerous,1,no,no,batch-85.csv
+RS-085-013,SNCF CC 65000,060 DB; 060.DB.1-20; CC 65001-65020; Sous-marin (Submarine); Juke-box,85,diesel,France,SNCF,1950s,Co′Co′,"1,435 mm (4 ft 8+1⁄2 in)",standard-gauge; preserved,2,no,no,batch-85.csv
+RS-085-014,SNCF BB 63000,BB 63001-63250,85,diesel,France,SNCF,1950s,Bo′Bo′,"1,435 mm (4 ft 8+1⁄2 in)",shunting; goods; standard-gauge; numerous; preserved,2,no,no,batch-85.csv
+RS-085-015,SNCF BB 66000,"040 DG; BB 66001-66318; BB 66600, BB 69200 (rebuilds)",85,diesel,France,SNCF,1960s,Bo-Bo,"1,435 mm (4 ft 8+1⁄2 in)",shunting; goods; passenger; mixed-traffic; standard-gauge; numerous; preserved,2,no,no,batch-85.csv
+RS-085-016,PLM 4.DMD (SNCF BB 60031),BB 60030; PLM 4.DMD.1 to 4.DMD.3,85,diesel,France,"Chemin de fer Paris-Lyon-Méditerranée (PLM), later SNCF",1930s,Bo′Bo′,"1,435 mm (4 ft 8+1⁄2 in)",standard-gauge; preserved,2,no,no,batch-85.csv
+RS-085-017,FS D.341,D.341; FS Class D.341,85,diesel,Italy,Ferrovie dello Stato (FS),1950s,Bo'Bo',"1,435 mm",mixed-traffic; standard-gauge; preserved; numerous,2,no,no,batch-85.csv
+RS-085-018,FS D.342,"D.342; FS Class D.342; D.342 series 2000, 3000 and 4000",85,diesel,Italy,Ferrovie dello Stato (FS),1950s,B'B' (Ansaldo series),,mixed-traffic; preserved,1,no,no,batch-85.csv
+RS-085-019,FS D.343,D.343; FS Class D.343,85,diesel,Italy,Ferrovie dello Stato (FS),1960s,B'B',,mixed-traffic; preserved,2,no,no,batch-85.csv
+RS-085-020,FS D.345,D.345; FS Class D.345,85,diesel,Italy,Ferrovie dello Stato (FS),1970s,B'B' (Fondazione FS catalogue); English Wikipedia lists Bo'Bo',"1,435 mm",mixed-traffic; standard-gauge; preserved; numerous,2,yes,no,batch-85.csv
+RS-085-021,FS D.443,D.443; FS Class D.443,85,diesel,Italy,Ferrovie dello Stato (FS),1960s,"Bo'Bo' per English Wikipedia; Italian Wikipedia describes single-motor bogies, which does not fit that","1,435 mm",mixed-traffic; standard-gauge; preserved,2,no,no,batch-85.csv
+RS-085-022,FS D.445,D.445; FS Class D.445,85,diesel,Italy,Ferrovie dello Stato (FS),1970s,B'B',"1,435 mm",mixed-traffic; standard-gauge; preserved; numerous,2,no,no,batch-85.csv
+RS-085-023,FS D.141,D.141; FS Class D.141,85,diesel,Italy,Ferrovie dello Stato (FS),1960s,,,shunting; preserved,2,no,no,batch-85.csv
+RS-085-024,FS D.145,D.145; FS Class D.145; D.145.1000; D.145.2000,85,diesel,Italy,Ferrovie dello Stato (FS),1980s,Bo'Bo',,shunting,2,no,no,batch-85.csv
+RS-085-025,FS D.461,D.461; D.461.1001; FS Class D.461,85,diesel,Italy,Ferrovie dello Stato (FS),1960s,Co'Co',,express; one-off; preserved,1,no,no,batch-85.csv
+RS-085-026,FS D.442,D.442; D.442.4001; FS Class D.442,85,diesel,Italy,Ferrovie dello Stato (FS),1950s,,,one-off; express,0,no,no,batch-85.csv
+RS-085-027,FS Class 214,214; FS Class 214; 214.1000; 214.4000; 214.7000,85,diesel,Italy,Ferrovie dello Stato (FS),1960s,B (0-4-0),"1,435 mm",shunting; standard-gauge; numerous,2,yes,no,batch-85.csv
+RS-085-028,FNM DE 510,DE 510; 510.02; FNM 510,85,diesel,Italy,Ferrovie Nord Milano (FNM),,two axles,,shunting; preserved,1,no,no,batch-85.csv
+RS-085-029,FNM DE 500,DE 500; FNM 500,85,diesel,Italy,Ferrovie Nord Milano (FNM),1970s,Bo-Bo,,goods; shunting,1,no,no,batch-85.csv
+RS-085-030,"SNFT CnE 510 class (Breda type, Nos. 510-516)",CnE 510; CnE 511-516; Cne 510; SNFT 510,85,diesel,Italy,S.N.F.T. (Brescia-Iseo-Edolo line),1960s,0-3-0 as printed (three driven axles),,mixed-traffic,2,no,no,batch-85.csv
+RS-085-031,FSE BB 150 (Nos. BB 151-163),BB 150; BB 151-163; FSE BB.150; Reggiane delle FSE,85,diesel,Italy,Ferrovie del Sud Est (FSE),1950s,,,mixed-traffic,2,no,no,batch-85.csv
+RS-085-032,Diesel-Zarlatti locomotive,Diesel-Zarlatti; Zarlatti locomotive; 910.042 as rebuilt,85,diesel,Italy,tested on the Rome-Lido railway,1920s,,,one-off,0,no,no,batch-85.csv
