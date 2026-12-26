@@ -1,0 +1,155 @@
+
+## Checking (2026-12-26 14:04 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-110-check.csv. No record was removed.
+- 15 records have a usable picture.
+- Both named makers of Kalka-Shimla car 12 are kept, because the sources disagree.
+- Planned speeds and dates are marked as plans.
+- RS-110-003 to 005 are thin. RS-110-028 rests on one Wikipedia page that contradicts itself.
+- Four pictures removed because the type could not be confirmed. RS-110-018 has a picture of low confidence.
+
+## Calls and gaps by record
+
+- RS-110-001: The UNESCO evaluation says car no. 12 'of this type' is preserved in Delhi, but the National Rail Museum page gives no. 12 a different maker and engine (Wickham, 58 HP). So no survivor is entered here; see RS-110-002.
+- RS-110-001: searched, none found: any view
+- RS-110-001 (pictures): Commons has a photo of Kalka-Shimla rail motor car 4 (2005, CC BY 2.5). It was opened, but no record says whether car 4 is the 1911 or the 1932 type, so it is not used here or for RS-110-003.
+- RS-110-002: The UNESCO evaluation (whc.unesco.org/document/154654) describes no. 12 as one of the 1911 Drewry cars with 17 HP engines; the museum says Wickham and 58 HP. Both are kept. The Railway Board heritage list dates it 1931 (NG 2 ft 6 in).
+- RS-110-002: 'Medos' is the museum's spelling of the engine name; it is not corrected here.
+- RS-110-002: searched, none found: any view
+- RS-110-002 (pictures): No Commons picture of RMC 12 was returned by the searches.
+- RS-110-003: The UNESCO evaluation is undated within the record, so its statement that rail-motor cars still run is not entered as present-day fact.
+- RS-110-003: Tagged passenger because the source gives a total journey time for passengers with this type of car.
+- RS-110-003: searched, none found: any view
+- RS-110-003 (pictures): Photo of rail motor car 4 was opened but its type is not stated; no picture of car 8 was found.
+- RS-110-004: Maker, dimensions and power were not found on an allowed page, so they are blank.
+- RS-110-004: The formation of four coaches describes the inaugural train only.
+- RS-110-004: searched, none found: any view
+- RS-110-004 (pictures): Nothing for the 1925 trains in the searches.
+- RS-110-005: 1987 is the listed build year of one motor coach; the source does not say it was the first of the type.
+- RS-110-005: The maker is left blank because the opened pages do not name it for this original type.
+- RS-110-005: searched, none found: front, cab
+- RS-110-005 (pictures): Pictures show MEMU trains by caption; whether they belong to the earliest batch is not known.
+- RS-110-005 (pictures): Picture check: removed; record covers the original MEMU type; the caption says only MEMU and gives no build batch, so the type is not confirmed.
+- RS-110-006: Passenger totals differ: the BEML page gives 2114 for an 8 car set and the IRIMEE notes 2084 in total. The BEML page's figure is used.
+- RS-110-006: BEML lists a DEMU with these data on its product page; no quote names every maker of the type, so maker is blank.
+- RS-110-006: 'Switch over' is read as a change of type for new trains, not withdrawal of the old ones.
+- RS-110-006: searched, none found: any view
+- RS-110-006 (pictures): Several Indian DEMU photos exist; those opened (Secunderabad 15046 and an NF Railway power car) do not state the horsepower, so they were not used.
+- RS-110-007: The training notes describe a 10 car rake; the RDSO specification describes a unit of 1 DPC + 4 TC.
+- RS-110-007: SCR is read as South Central Railway.
+- RS-110-007: The maker is not named on the opened pages and is left blank.
+- RS-110-007: searched, none found: any view
+- RS-110-007 (pictures): A photo of an ICF DEMU at Jalpaiguri was opened; neither caption nor paint gives 1600 hp, so it was not used.
+- RS-110-008: The 1995-96 railway budget speech says the first Indian rail bus was introduced on the Merta Road-Merta City section; it does not say whether that was the same BEML design, so it is not entered.
+- RS-110-008: Whether the railbus still runs in 2026 was not established.
+- RS-110-008: searched, none found: front, side, interior
+- RS-110-009: The article gives the total as an order in progress, not a final count, and the contract value covers the contracts as a whole.
+- RS-110-009: searched, none found: side, interior
+- RS-110-009 (pictures): DO NOT USE: the licence rests on an email quoted by the uploader, with no verified permission shown. Two later Mumbai train photos (Borivali, Dadar) were opened; no caption names the type.
+- RS-110-010: The totals and end date are plans stated in 2013; completion was not confirmed.
+- RS-110-010: The unveiling date of 1 October comes from the same article; the stored quote covers series production.
+- RS-110-010: searched, none found: any view
+- RS-110-010 (pictures): Mumbai suburban photos on Commons do not say which are the Bombardier sets.
+- RS-110-011: Speeds differ: the government release says 100 km/h maximum, Railway Gazette says it was designed for 110 km/h. Both kept.
+- RS-110-011: Railway Gazette also names Strukton Rolling Stock as an electrical supplier.
+- RS-110-011: searched, none found: side, interior, cab
+- RS-110-011 (pictures): Picture check: removed; caption and front show only an ICF air-conditioned EMU; that it is the BHEL-equipped train of the record is not confirmed.
+- RS-110-012: Trials took place on the Sealdah division of Eastern Railway; the design was meant for wider use.
+- RS-110-012: The brochure on the maker's older site could not be opened.
+- RS-110-012: searched, none found: any view
+- RS-110-012 (pictures): Search returned BEML-built MEMU coaches only, a different type.
+- RS-110-013: 'Wednesday' in the article is 19 December 2018, its publication date.
+- RS-110-013: The railroad is not named in the literal quotes and is left blank.
+- RS-110-013: searched, none found: any view
+- RS-110-013 (pictures): A photo of an Eastern Railway 3-phase MEMU (MEMU/DMC 177) was opened. It does not show underslung equipment, and has a tall grille and blank panel behind the cab, so it was not used.
+- RS-110-014: Power differs: Railway Gazette (2018) gives 8 MW, Wikipedia's infobox gives 6,720 kW for 16 cars but covers both generations.
+- RS-110-014: The 180 km/h figure was the planned test speed when the article appeared.
+- RS-110-014: Later versions (Vande Bharat 2.0 from September 2022) are not covered by this record.
+- RS-110-014: searched, none found: side, cab, interior
+- RS-110-015: The prototype was shown in September 2024, by the date of the government release; no literal quote states a build date, so first_built is blank.
+- RS-110-015: The January 2026 release says service was planned for that month; actual entry to service was not checked.
+- RS-110-015: searched, none found: any view
+- RS-110-015 (pictures): Search returned only a concept image of the sleeper trainset, not a picture of the train.
+- RS-110-016: Power differs between two government releases: 1200 kW for the propulsion system, or 2 x 1200 kW = 2400 kW. Both kept.
+- RS-110-016: The price is a trade magazine's estimate for the pilot.
+- RS-110-016: searched, none found: side, interior
+- RS-110-016 (pictures): DO NOT USE: GODL-India is not among the accepted licences, and the page is marked as unreviewed.
+- RS-110-017: BEML's catalogue sheet covers four Delhi broad gauge orders together, so the car count is not the RS1 order alone.
+- RS-110-017: The CAG report (cag.gov.in) redirected to its own cloudfront file address, which is the one cited. Its 25 kV quote is about converting the planned trains from 1500 V DC; BEML's file name also says 25 KV AC.
+- RS-110-017: Body width 3200 mm including doors (BEML) has no row field.
+- RS-110-017: Later Bombardier broad gauge trains (RS2) are a different type and are not covered.
+- RS-110-017: searched, none found: any view
+- RS-110-017 (pictures): The Hyundai Rotem photos found show the Pink and Magenta lines; the captions do not place them in the broad gauge orders of this record.
+- RS-110-018: Width: BEML prints 2800mm including doors, the 2009 newspaper report 2.88 m. No row field, noted here only.
+- RS-110-018: The BEML sheet also names Kolkata Metro Rail Corporation. The 150-car count matches the Bangalore contract, so it is read as Bangalore only.
+- RS-110-018: The Rs 9.8 crore a car in the newspaper is lower than the contract total divided by 150 because the total includes spares and training; both kept.
+- RS-110-018: The 1,000 passengers is as announced in 2009, before delivery.
+- RS-110-018: searched, none found: front, interior
+- RS-110-018 (pictures): Train is small in the picture; view is of its long side.
+- RS-110-019: The brochure marks its capacity and seat figures (about 400 seats) as approximate.
+- RS-110-019: Alstom gives the 2020 contract as 436 million euros including 15 years of maintenance; Railway Gazette gives Rs25.8bn. The rupee figure is in the row because its wording was confirmed.
+- RS-110-019: First train delivery was announced by Alstom in May 2022 (date of the press release); first_built left blank because no opened sentence gives a build date.
+- RS-110-019: The Railway Gazette handover quote is about the Meerut Metro train, used only to show the operator.
+- RS-110-019: searched, none found: cab, side
+- RS-110-020: Capacity figures differ: the operator's 2024 statement (more than 700, 173 seats) and the earlier maker's brochure (900-925, about 190 seats). Both kept.
+- RS-110-020: The handover year comes from the date of the Railway Gazette article, 19 February 2024.
+- RS-110-020: Price is part of the Rs25.8bn contract recorded under RS-110-019, not split out.
+- RS-110-020: searched, none found: front, interior
+- RS-110-020 (pictures): Platform screen doors hide the lower body; the front is not shown.
+- RS-110-021: Rake N-16/18, which made the 2024 heritage run, joined the fleet on 13 May 1992, so a rake entered service after the 1988-90 batch dates given by Wikipedia. Both noted, not settled.
+- RS-110-021: Wikipedia says the second batch was scrapped in 2021 while The Statesman reports a non-AC rake still able to make a heritage run for the 40th anniversary.
+- RS-110-021: No opened source gave dimensions, power or speed; left blank. The operator's rolling stock PDF at mtp.indianrailways.gov.in could not be fetched (site rules unreadable), not retried.
+- RS-110-021: searched, none found: front, side, three-quarter, cab
+- RS-110-021 (pictures): Picture check: removed; caption says only Kolkata Metro; no car number or batch, so the ICF/NGEF rake type is not confirmed.
+- RS-110-022: Figures are the 2012-2013 specification, before delivery.
+- RS-110-022: Railway Gazette calls 80 km/h the top speed; the operator's note separates design 90 and operating 80, which is used here.
+- RS-110-022: country and railroad quotes are short because the fetch returned no single sentence naming both; both pages are about the Hyderabad line.
+- RS-110-022: searched, none found: side, interior, cab
+- RS-110-022 (pictures): A 2018 trial-run photo was opened; the vehicle is short and does not clearly show a three-car train, so it was not used.
+- RS-110-023: The article ties the 390 passengers to a body widened by 200 mm over the Chinese Type A design, adding 72 places. That reads as a per-car figure, but it is not spelled out.
+- RS-110-023: railroad quote does not itself name the operator; the article is about Mumbai Metro One's trains.
+- RS-110-023: searched, none found: interior, cab
+- RS-110-023 (pictures): Both pictures were filtered by the photographer, so colors are only a rough guide.
+- RS-110-024: Speeds and capacity are the 2010 order specification.
+- RS-110-024: The later driverless Phase II trains are a different type and are not covered.
+- RS-110-024: The year 2013 is the date of the Alstom release (2 May 2013).
+- RS-110-024: searched, none found: front, cab
+- RS-110-024 (pictures): A 2016 photo of a car side covered in advertising was opened and not used.
+- RS-110-025: Wikipedia's box counts 23 numbered power cars (917-939); AidData counts 13 sets. The set count is used.
+- RS-110-025: Power is per engine or power car as Wikipedia's box gives it; it lists two engines per unit in the Main Line set.
+- RS-110-025: AidData records a Chinese loan (RMB 700 million signed 5 March 2010, cut to RMB 644,443,837), not a purchase price, so price_new is blank.
+- RS-110-025: searched, none found: interior, side
+- RS-110-026: Formation differs: the maker's contract notice says two motor cars and eight trailers per set, Railway Gazette two power cars and seven intermediate coaches.
+- RS-110-026: Railway Gazette gives a US$79.8m Chinese loan as the financing, not a price.
+- RS-110-026: The Daily Mirror gives eight sets in one place and nine in another; nine is used, as in the other sources.
+- RS-110-026: The four extra S14A power cars for a waste train (Wikipedia) are not counted.
+- RS-110-026: searched, none found: interior, side
+- RS-110-027: Handover date: the Indian High Commission page says 10 March 2011, the newspaper and Wikipedia 11 March.
+- RS-110-027: Whether all 20 came after the 2011 suspension rests only on Wikipedia's count of 20 built 2011-2012.
+- RS-110-027: Wikipedia names BHEL as designer in its box; left out as unconfirmed.
+- RS-110-027: searched, none found: interior, cab
+- RS-110-028: All facts rest on one Wikipedia page; its own sources are hobby sites and a Sinhala digest, which were not cited.
+- RS-110-028: The page contradicts itself: its box says in service 1936, its text says the sets arrived in 1938 and first ran on 25 February 1938. The text also says around 19 years of service to 1955. first_built is left blank.
+- RS-110-028: searched, none found: side, interior
+- RS-110-028 (pictures): DO NOT USE: unknown author with a tag for a dead author, taken from a hobby site. The page gives 1 October 1938 as the date, which is not proven, so year_taken is blank.
+- RS-110-029: Purchase cost differs by paper: Tk 6 billion (Prothom Alo), Tk600 crore (Dhaka Tribune, the same amount) and Tk645 crore (TBS).
+- RS-110-029: Prothom Alo of 21 October 2022 said six sets still worked while the Dhaka Tribune of the same day said all were out of order.
+- RS-110-029: Tag 'unsuccessful' rests on reports of losses and early failure.
+- RS-110-029: 72 km/h was reached on a loaded trial of a rebuilt set in 2022; it is not the design speed and is not in the row.
+- RS-110-029: No opened source gave a status later than May 2023.
+- RS-110-029: searched, none found: interior, cab
+- RS-110-030: The year 2021 for the first shipment comes from the bdnews24 report of 5 March 2021.
+- RS-110-030: Body: stainless steel, two large air-conditioning units per car (bdnews24 and the consortium's release).
+- RS-110-030: Weight, speed and capacity not found on opened pages; left blank.
+- RS-110-030: searched, none found: interior, side
+- RS-110-030 (pictures): P02 is DO NOT USE: the public domain claim rests on a government tag whose basis was not shown in the details read.
+- RS-110-031: The year 2017 is that of the report (16 May 2017); Railway Gazette dates the roll-out to 15 May.
+- RS-110-031: 135 cars is 27 times 5, worked out here.
+- RS-110-031: Line length is given as 27.1 km and 25.58 km by different sources; not a train fact.
+- RS-110-031: searched, none found: interior, cab
+- RS-110-031 (pictures): P01 is a panorama, so the train looks bent; do not take proportions from it.
+- RS-110-031 (pictures): P02 is DO NOT USE: video still with a mismatch between its licence tags and no licence review shown.
+- RS-110-032: Air-conditioned coaches: the Press Information Bureau says two in each rake, the Free Press Journal one.
+- RS-110-032: The type is close to Indian Railways' own 1600 hp DEMU (another helper's scope); this record covers only the two sets built for Nepal.
+- RS-110-032: No price, seat count or speed on the opened pages.
+- RS-110-032: searched, none found: interior, cab
