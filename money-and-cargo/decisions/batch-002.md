@@ -32,3 +32,9 @@
 - Von Gerstner's reports and the Massachusetts returns were not found on archive.org in the searches made.
 
 `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
+
+
+## Second recheck (batch 288)
+- All 98 records were compared again with the page images. 23 were removed (COST-002-001 to 015 and WAGE-002-015 to 022) because e-rara.ch bars automated reading in its robots rules. The lines above about the engineer's article no longer apply.
+- FARE-002-001 now has the year 1844 and WAGE-002-013 the year 1843, so the lines above that call them undated no longer apply.
+- 75 records remain. Details are in `decisions/batch-288.md` and `batch-288-check.csv`.
