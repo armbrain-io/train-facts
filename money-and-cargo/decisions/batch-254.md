@@ -30,3 +30,6 @@
 ## Gaps
 - No new prices for circus trains, milk, bullion, corpses, race horses, excursions, ostriches, elephants, bananas, newspapers, pigeons or live fish.
 - The records cover only 1860 to 1877, one United States railroad and one British port.
+
+## After the check
+- 89 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
