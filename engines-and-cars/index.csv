@@ -3392,3 +3392,34 @@ RS-108-029,Israel Railways Gredelj GT26CW-2 (NGT26CW-3),GT26CW-2 Israel; NGT26CW
 RS-108-030,Israel Railways EMD G12,G12 Israel; IR 104-126,108,diesel,Israel,Israel Railways,1950s,Bo-Bo,,preserved,2,no,no,batch-108.csv
 RS-108-031,Israel Railways SAFB 101-103,SAFB (GM-EMD) B-B; IR 101-103,108,diesel,Israel,Israel Railways,1950s,Bo-Bo,,preserved,1,no,no,batch-108.csv
 RS-108-032,Israel Railways Esslingen 211-228,Esslingen V 60 type; IR 211-228,108,diesel,Israel,Israel Railways,1950s,,,preserved,1,no,no,batch-108.csv
+RS-109-001,China Railway C64K open wagon,C64K型敞车; Type C64K Open Top Wagon,109,freight car,China,,,,1435 mm,goods; standard-gauge,2,no,no,batch-109.csv
+RS-109-002,China Railway C70 general-purpose open wagon,C70型通用敞车; C70(H); C70H; Type C70 General-Purpose Open Top Wagon,109,freight car,China,,,,1435 mm,goods; standard-gauge,2,no,no,batch-109.csv
+RS-109-003,China Railway C70E general-purpose open wagon,C70E型通用敞车; C70E(H); C70EH,109,freight car,China,,,,1435 mm,goods; standard-gauge,2,no,no,batch-109.csv
+RS-109-004,China Railway C80 aluminium coal open wagon,C80型铝合金运煤专用敞车; Type C80 Aluminum Coal Open Top Wagon,109,freight car,China,Daqin Railway,,,1435 mm,goods; standard-gauge,0,no,no,batch-109.csv
+RS-109-005,China Railway C80B stainless steel coal open wagon,C80B型不锈钢运煤专用敞车; C80B(H); C80BH,109,freight car,China,Daqin line,,,,goods,1,no,no,batch-109.csv
+RS-109-006,China Railway P70 general-purpose box wagon,P70型通用棚车; P70(H); P70H,109,freight car,China,,,,standard gauge,goods; standard-gauge,2,no,no,batch-109.csv
+RS-109-007,CRRC Qiqihar 160 km/h full side-opening box wagon,160km/h全侧开棚车; 160kmh全侧开棚车,109,freight car,China,,,,,goods,0,no,no,batch-109.csv
+RS-109-008,China Railway NX70A dual-use flat wagon,NX70A型共用平车,109,freight car,China,,,,1435 mm,goods; standard-gauge,1,no,no,batch-109.csv
+RS-109-009,China Railway N17G flat wagon,N17G型平车; Type N17G Flat Wagon,109,freight car,China,,,,1435 mm,goods; standard-gauge,1,no,no,batch-109.csv
+RS-109-010,China Railway X6K container flat wagon,X6K型集装箱专用平车; X6K Container Special-purpose Flat Car,109,freight car,China,,,,standard gauge,goods; standard-gauge,0,no,no,batch-109.csv
+RS-109-011,China Railway X70 container flat wagon,X70型集装箱专用平车,109,freight car,China,,,,1435 mm,goods; standard-gauge,2,yes,no,batch-109.csv
+RS-109-012,China Railway X2K double-stack container flat wagon,X2K型双层集装箱平车,109,freight car,China,,,,standard gauge,goods; standard-gauge,0,no,no,batch-109.csv
+RS-109-013,China Railway KM70 coal hopper wagon,KM70型煤炭漏斗车; KM70(H); KM70H,109,freight car,China,,,,1435 mm,goods; standard-gauge,1,yes,no,batch-109.csv
+RS-109-014,China Railway KM82 aluminium coal hopper wagon,KM82型铝合金煤炭漏斗车; KM82 Coal Hopper Wagon,109,freight car,China,,,,1435 mm,goods; standard-gauge,0,no,no,batch-109.csv
+RS-109-015,China Railway KZ70 ballast hopper wagon,KZ70型石砟漏斗车; KZ70型石碴漏斗车; KZ70H (KZ70) Ballast Hopper Car; KZ70(H),109,freight car,China,,,,1435 mm,goods; standard-gauge,2,yes,no,batch-109.csv
+RS-109-016,China Railway K16A ore hopper wagon,K16A型矿石漏斗车; K16A Ore Hopper Car,109,freight car,China,,,,standard gauge,goods; standard-gauge,0,no,no,batch-109.csv
+RS-109-017,Imperial Railways of North China 30-ton low-sided open wagon (drawing of 1914),I.R.N.C. 30-ton open car; offener 30 Tonnen-Güterwagen,109,freight car,China,Imperial Railways of North China,,,,goods,0,no,no,batch-109.csv
+RS-109-018,Imperial Railways of North China 30-ton flat car (drawing of 1914),I.R.N.C. 30 Tons Flat Car; 30 Tonnen-Flachwagen,109,freight car,China,Imperial Railways of North China,,four axles,,goods,0,no,no,batch-109.csv
+RS-109-019,"Chinese Government Railways 20-ton covered goods wagon (ministry drawing 5 A, about 1922)",C.G.R. 20-ton covered goods wagon; gedeckten 20 Tonnen-Güterwagen,109,freight car,China,Chinese Government Railways,,,,goods,0,no,no,batch-109.csv
+RS-109-020,"Chinese Government Railways 30-ton covered goods wagon (ministry drawing 4 A, about 1922)",C.G.R. 30-ton covered goods wagon; gedeckten 30 Tonnen-Güterwagen,109,freight car,China,Chinese Government Railways,,four axles,,goods,0,no,no,batch-109.csv
+RS-109-021,"Chinese Government Railways 30-ton high-sided open wagon (ministry wheel-and-axle drawing 10 A, about 1922)",C.G.R. 30-ton high-sided open wagon; Räder und Achse von 30 Tonnen-Hochbord-Güterwagen,109,freight car,China,Chinese Government Railways,,,,goods,0,no,no,batch-109.csv
+RS-109-022,GQ70 light oil tank car,GQ70(H); GQ70H; GQ70型轻油罐车,109,freight car,China,,,,1435 mm,standard-gauge; tank,2,yes,no,batch-109.csv
+RS-109-023,GN70 viscous oil tank car,GN70(H); GN70H; GN70型粘油罐车,109,freight car,China,,,,standard gauge,standard-gauge; tank,0,no,no,batch-109.csv
+RS-109-024,GHA70 alcohol tank car,GHA70型醇类罐车,109,freight car,China,,,,1435 mm,standard-gauge; tank,0,no,no,batch-109.csv
+RS-109-025,GF70 alumina powder tank car,GF70H; GF70（GF70H）型氧化铝粉罐车,109,freight car,China,,,,standard gauge,standard-gauge; tank,0,no,no,batch-109.csv
+RS-109-026,U70 bulk cement tank car,U70型散装水泥罐车,109,freight car,China,,,,standard gauge,standard-gauge; tank,0,no,no,batch-109.csv
+RS-109-027,"CRRC Yangtze mechanical refrigerator car, 23 t axle load",23t轴重机械冷藏车,109,freight car,China,,,,standard gauge,standard-gauge,0,no,no,batch-109.csv
+RS-109-029,D35 schnabel car,D35型钳夹车,109,freight car,China,,,24 axles,standard gauge,standard-gauge; goods,0,no,no,batch-109.csv
+RS-109-030,DK36 360 t well-hole car,DK36型360t落下孔车; 360t Well Car,109,freight car,China,,,24 axles,standard gauge,standard-gauge; goods,1,no,no,batch-109.csv
+RS-109-031,D32A 320 t depressed-centre flat car,D32A 320t Depressed Center Flat Car,109,freight car,China,,,24 axles,standard gauge,standard-gauge; goods,0,no,no,batch-109.csv
+RS-109-032,D28 280 t depressed-centre flat car,D28 280t Depressed Center Flat Car,109,freight car,China,,,16 axles,standard gauge,standard-gauge; goods,0,no,no,batch-109.csv

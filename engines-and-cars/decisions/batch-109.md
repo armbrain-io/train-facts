@@ -1,0 +1,201 @@
+
+## Checking (2026-12-26 13:27 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-109-check.csv.
+- RS-109-028 was merged into RS-109-015 (same KZ70 type). Its number is not reused.
+- 12 records have a usable picture.
+- RS-109-017 to 021 are known from drawings made for Chinese railways; that any were built is not shown.
+- The country for RS-109-007 and 009 rests only on the maker being Chinese.
+- Maker-site pictures are listed as page links and marked DO NOT USE.
+
+## Calls and gaps by record
+
+- RS-109-001: No build date, number built or price is given on the pages opened, so those fields are empty. Page publication dates were not used as build dates.
+- RS-109-001: The Qiqihar technical centre page speaks for the company that published it; designer is given as CRRC Qiqihar (then Qiqihar Railway Rolling Stock) on that basis.
+- RS-109-001: C64K is the 120 km/h version of the C64 family; no usable page was found for the earlier C64, C62 and C61.
+- RS-109-001: searched, none found: front, interior, drawing
+- RS-109-002: No build date, number built or price is given on the pages opened, so those fields are empty. Page publication dates were not used as build dates.
+- RS-109-002: The Qiqihar technical centre page speaks for the company that published it; designer is given as CRRC Qiqihar (then Qiqihar Railway Rolling Stock) on that basis.
+- RS-109-002: The group page gives 754 m only as a train length; it was not used.
+- RS-109-002: C70H is listed together with C70 as C70(H).
+- RS-109-002: searched, none found: interior, drawing
+- RS-109-002 (pictures): P02: the file name gives 0195604 but the wagon shows 0195654.
+- RS-109-003: No build date, number built or price is given on the pages opened, so those fields are empty. Page publication dates were not used as build dates.
+- RS-109-003: Kept apart from C70 because the maker sells it as its own type. The country rests on the Chinese maker page and Chinese steel grade; the page text returned names no country.
+- RS-109-003: Width and height are entered in the length field because the table has no field for them.
+- RS-109-003: searched, none found: front, interior, drawing
+- RS-109-004: No build date, number built or price is given on the pages opened, so those fields are empty. Page publication dates were not used as build dates.
+- RS-109-004: The Qiqihar technical centre page speaks for the company that published it; designer is given as CRRC Qiqihar (then Qiqihar Railway Rolling Stock) on that basis.
+- RS-109-004: 79,909 covers the whole C80 series (C80B and others too), not this version alone, and is a fleet count, not a number built.
+- RS-109-004: searched, none found: left side, three-quarter, front, interior, drawing
+- RS-109-004 (pictures): No usable Commons picture found in the grouped name search or the listing of Chinese freight stock.
+- RS-109-004 (pictures): The maker page for C80 did not load in the browser, so its picture was not seen.
+- RS-109-004 (pictures): C80B pictures show another type and were not used here.
+- RS-109-005: No build date, number built or price is given on the pages opened, so those fields are empty. Page publication dates were not used as build dates.
+- RS-109-005: The Qiqihar technical centre page speaks for the company that published it; designer is given as CRRC Qiqihar (then Qiqihar Railway Rolling Stock) on that basis.
+- RS-109-005: The two maker pages disagree on service speed (100 and 120 km/h); both are kept.
+- RS-109-005: The Shandong page prints tare as ≤20t＋4%; the Yangtze figure is used.
+- RS-109-005: searched, none found: front, interior, drawing
+- RS-109-005 (pictures): Only one Commons picture of this type found in the listing.
+- RS-109-006: No build date, number built or price is given on the pages opened, so those fields are empty. Page publication dates were not used as build dates.
+- RS-109-006: The Qiqihar technical centre page speaks for the company that published it; designer is given as CRRC Qiqihar (then Qiqihar Railway Rolling Stock) on that basis.
+- RS-109-006: The maker pages disagree on tare; both are kept.
+- RS-109-006: searched, none found: interior, drawing
+- RS-109-006 (pictures): A third picture, No. 3816977 (2014), was opened but is blurred and distant; not used.
+- RS-109-007: No build date, number built or price is given on the pages opened, so those fields are empty. Page publication dates were not used as build dates.
+- RS-109-007: The page gives no class code and does not say whether the wagon is in service. The country rests on the Chinese maker page.
+- RS-109-007: The door opening is entered in the length field because the table has no field for it.
+- RS-109-007: searched, none found: left side, three-quarter, front, interior, drawing
+- RS-109-007 (pictures): No usable Commons picture found in the grouped name search or the listing of Chinese freight stock.
+- RS-109-007 (pictures): The maker page has no picture of the wagon.
+- RS-109-008: No build date, number built or price is given on the pages opened, so those fields are empty. Page publication dates were not used as build dates.
+- RS-109-008: The floor and end doors come from the same page: 底架上铺设70mm厚木制地板，并设两扇钢质活动端门.
+- RS-109-008: Width and height are entered in the length field because the table has no field for them.
+- RS-109-008: searched, none found: front, interior, drawing
+- RS-109-008 (pictures): NX70 and NX70AF wagons also have pictures on Commons; left out because they are other types.
+- RS-109-009: No build date, number built or price is given on the pages opened, so those fields are empty. Page publication dates were not used as build dates.
+- RS-109-009: searched, none found: front, interior, drawing
+- RS-109-009 (pictures): The painted code is N17 with the Chinese character gai (modified); the uploader writes this as N17G. No source opened says the two codes are the same, so confidence is medium.
+- RS-109-009 (pictures): A second picture of the same wagon exists on Commons (20150105104300); not opened.
+- RS-109-010: No build date, number built or price is given on the pages opened, so those fields are empty. Page publication dates were not used as build dates.
+- RS-109-010: The container list is printed as: 1个1AAA或1AA或1A或1AX或45ft; 2个1CC或1C或1CX.
+- RS-109-010: searched, none found: front, interior, drawing
+- RS-109-010 (pictures): No usable Commons picture found in the grouped name search or the listing of Chinese freight stock.
+- RS-109-010 (pictures): Maker publicity photo: background looks edited. Picture address was not shown by the tool, so image_link is empty.
+- RS-109-010 (pictures): X6CK on Commons is another type; not used.
+- RS-109-011: No build date, number built or price is given on the pages opened, so those fields are empty. Page publication dates were not used as build dates.
+- RS-109-011: Width and height are entered in the length field because the table has no field for them.
+- RS-109-011: searched, none found: front, interior, drawing
+- RS-109-011 (pictures): Side in P01 is taken as the left side because end 2 is at the left; the sources do not define left and right.
+- RS-109-012: No build date, number built or price is given on the pages opened, so those fields are empty. Page publication dates were not used as build dates.
+- RS-109-012: The Qiqihar technical centre page speaks for the company that published it; designer is given as CRRC Qiqihar (then Qiqihar Railway Rolling Stock) on that basis.
+- RS-109-012: The page also gives the container floor height as 290 mm above rail when empty, bogie centres 15,700 mm and underframe length 18,666 mm.
+- RS-109-012: Width is entered in the length field because the table has no field for it.
+- RS-109-012: searched, none found: left side, three-quarter, front, interior, drawing
+- RS-109-012 (pictures): No usable Commons picture found in the grouped name search or the listing of Chinese freight stock.
+- RS-109-012 (pictures): The picture on the maker page did not load (broken link).
+- RS-109-013: No build date, number built or price is given on the pages opened, so those fields are empty. Page publication dates were not used as build dates.
+- RS-109-013: Four unloading openings: the Yangtze page table (卸货口数量（个） 4). The page also gives bogie centres 10,500 mm.
+- RS-109-013: Width and height are entered in the length field because the table has no field for them.
+- RS-109-013: searched, none found: three-quarter, front, interior, drawing
+- RS-109-013 (pictures): The picture carries a line of text at the bottom naming the photographer.
+- RS-109-013 (pictures): Privately owned wagon in the paint of a chemical company, not railway paint.
+- RS-109-013 (pictures): Left or right side is not known for certain; the view shows one full side.
+- RS-109-014: No build date, number built or price is given on the pages opened, so those fields are empty. Page publication dates were not used as build dates.
+- RS-109-014: Aluminium parts: the English page says "Side wall, end wall assembly and door assembly adopt aluminum alloy."
+- RS-109-014: Units come from the row labels on the page; the cells hold the number only or number with unit.
+- RS-109-014: Width and height are entered in the length field because the table has no field for them.
+- RS-109-014: searched, none found: left side, front, interior, drawing
+- RS-109-014 (pictures): No usable Commons picture found in the grouped name search or the listing of Chinese freight stock.
+- RS-109-014 (pictures): Maker publicity photo: background looks edited. Picture address was not shown by the tool, so image_link is empty.
+- RS-109-014 (pictures): The maker group's Chinese KM82 page shows what looks like a computer drawing of the same type; not listed.
+- RS-109-015: No build date, number built or price is given on the pages opened, so those fields are empty. Page publication dates were not used as build dates.
+- RS-109-015: Openings: the Yangtze page says "Unloading outlets installed on the both sides and center of the car bottom". The CRRC page also gives bogie centres 8,000 mm.
+- RS-109-015: The country rests on the Chinese maker page.
+- RS-109-015: Width and height are entered in the length field because the table has no field for them.
+- RS-109-015: searched, none found: front, interior, drawing
+- RS-109-015 (pictures): Side in P01 is taken as the left side; the sources do not define left and right.
+- RS-109-016: No build date, number built or price is given on the pages opened, so those fields are empty. Page publication dates were not used as build dates.
+- RS-109-016: Doors: the page says the car "has four bottom doors which are designed to be simultaneously opened or closed from both sides."
+- RS-109-016: searched, none found: left side, front, interior, drawing
+- RS-109-016 (pictures): No usable Commons picture found in the grouped name search or the listing of Chinese freight stock.
+- RS-109-016 (pictures): Maker publicity photo: background looks edited. Picture address was not shown by the tool, so image_link is empty.
+- RS-109-017: The museum record (Verkehrsmuseum Dresden, from the Görlitz works archive) is a photograph of a dimensioned drawing. It does not say that Görlitz built the wagons, nor how many were built, so maker, first_built and number_built are empty. The drawing's own measurements are not transcribed on the page.
+- RS-109-017: Low sides are from the record's words 'mit niedrigen Borden'.
+- RS-109-017: Object 55842 is a separate drawing of a four-axle open 30-ton wagon for the same railway; not merged, because the record does not say it is the same type.
+- RS-109-017: The record shows a drawing only; it does not say that any wagon was built to it.
+- RS-109-017: searched, none found: left side, three-quarter, front, interior, drawing
+- RS-109-017 (pictures): The museum site gave an error (502 or 503) on the two drawing pages tried (56056, 56048). The drawing was not seen.
+- RS-109-017 (pictures): No Commons search was made for this drawing-only record.
+- RS-109-018: The museum record (Verkehrsmuseum Dresden, from the Görlitz works archive) is a photograph of a dimensioned drawing. It does not say that Görlitz built the wagons, nor how many were built, so maker, first_built and number_built are empty. The drawing's own measurements are not transcribed on the page.
+- RS-109-018: Drawing number 71 on the record; entered in the works archive on 1 July 1914.
+- RS-109-018: The record shows a drawing only; it does not say that any wagon was built to it.
+- RS-109-018: searched, none found: left side, three-quarter, front, interior, drawing
+- RS-109-018 (pictures): The museum site gave an error (502 or 503) on the two drawing pages tried (56056, 56048). The drawing was not seen.
+- RS-109-018 (pictures): No Commons search was made for this drawing-only record.
+- RS-109-019: The museum record (Verkehrsmuseum Dresden, from the Görlitz works archive) is a photograph of a dimensioned drawing. It does not say that Görlitz built the wagons, nor how many were built, so maker, first_built and number_built are empty. The drawing's own measurements are not transcribed on the page.
+- RS-109-019: Chinese transport ministry drawing number 5 A. The museum dates the photograph 1917-1927, 'vermutlich um 1922' (probably about 1922).
+- RS-109-019: Object 56057 is a 1914 drawing of parts for covered 20-ton wagons of the same railways; the page does not say whether it is the same design, so it is only a lead.
+- RS-109-019: The record shows a drawing only; it does not say that any wagon was built to it.
+- RS-109-019: searched, none found: left side, three-quarter, front, interior, drawing
+- RS-109-019 (pictures): The museum site gave errors on two sister pages, so this drawing page was not tried. The drawing was not seen.
+- RS-109-019 (pictures): No Commons search was made for this drawing-only record.
+- RS-109-020: The museum record (Verkehrsmuseum Dresden, from the Görlitz works archive) is a photograph of a dimensioned drawing. It does not say that Görlitz built the wagons, nor how many were built, so maker, first_built and number_built are empty. The drawing's own measurements are not transcribed on the page.
+- RS-109-020: Chinese transport ministry drawing number 4 A. The museum dates the photograph 1917-1927, 'vermutlich um 1922' (probably about 1922).
+- RS-109-020: The record shows a drawing only; it does not say that any wagon was built to it.
+- RS-109-020: searched, none found: left side, three-quarter, front, interior, drawing
+- RS-109-020 (pictures): The museum site gave errors on two sister pages, so this drawing page was not tried. The drawing was not seen.
+- RS-109-020 (pictures): No Commons search was made for this drawing-only record.
+- RS-109-021: The museum record (Verkehrsmuseum Dresden, from the Görlitz works archive) is a photograph of a dimensioned drawing. It does not say that Görlitz built the wagons, nor how many were built, so maker, first_built and number_built are empty. The drawing's own measurements are not transcribed on the page.
+- RS-109-021: Chinese transport ministry drawing number 10 A. The museum dates the photograph 1917-1927, 'vermutlich um 1922' (probably about 1922).
+- RS-109-021: Only the wheel-and-axle drawing was opened; a drawing of the whole wagon was not found.
+- RS-109-021: The record shows a drawing only; it does not say that any wagon was built to it.
+- RS-109-021: searched, none found: left side, three-quarter, front, interior, drawing
+- RS-109-021 (pictures): The museum site gave errors on two sister pages, so this drawing page was not tried. The drawing was not seen.
+- RS-109-021 (pictures): No Commons search was made for this drawing-only record.
+- RS-109-022: The tank is an all-steel welded structure without a centre sill, with a sloped bottom; maximum width 3320 mm, empty height 4494 mm (same Chinese page).
+- RS-109-022: Specification-table cells are quoted as label then value, as they stand side by side on the maker's page; spacing may differ.
+- RS-109-022: The page sits on the maker group's site but does not say which works built the class, when, or how many, so maker, first_built and number_built are empty.
+- RS-109-022: searched, none found: three-quarter, front, interior, drawing
+- RS-109-022 (pictures): Which side is left is not defined by the sources; both pictures show the same side.
+- RS-109-023: The maker's English page adds a built-in heating system; the Chinese page describes a tank without underframe, with sloped bottom.
+- RS-109-023: Specification-table cells are quoted as label then value, as they stand side by side on the maker's page; spacing may differ.
+- RS-109-023: The page sits on the maker group's site but does not say which works built the class, when, or how many, so maker, first_built and number_built are empty.
+- RS-109-023: searched, none found: left side, front, interior, drawing
+- RS-109-023 (pictures): No usable Commons picture found in the grouped name search or the listing of Chinese freight stock.
+- RS-109-023 (pictures): Maker publicity photo: background looks edited. Picture address was not shown by the tool, so image_link is empty.
+- RS-109-024: Maximum width 3320 mm, empty height 4493 mm (same page). All-steel welded body without a centre sill.
+- RS-109-024: Specification-table cells are quoted as label then value, as they stand side by side on the maker's page; spacing may differ.
+- RS-109-024: The page sits on the maker group's site but does not say which works built the class, when, or how many, so maker, first_built and number_built are empty.
+- RS-109-024: searched, none found: front, interior, drawing
+- RS-109-024 (pictures): No usable Commons picture found in the grouped name search or the listing of Chinese freight stock.
+- RS-109-024 (pictures): Picture address was not shown by the tool, so image_link is empty.
+- RS-109-025: A maker news item of 10 January 2009 (https://www.crrcgc.cc/cj/2009-01/10/article_1DD8FDC299224E4987BEB402433C4B66.html) says the GF70 (GF70H) won a third prize, 'GF70（GF70H）型氧化铝粉罐车获三等奖'; it gives no building date.
+- RS-109-025: Specification-table cells are quoted as label then value, as they stand side by side on the maker's page; spacing may differ.
+- RS-109-025: The page sits on the maker group's site but does not say which works built the class, when, or how many, so maker, first_built and number_built are empty.
+- RS-109-025: searched, none found: left side, front, interior, drawing
+- RS-109-025 (pictures): No usable Commons picture found in the grouped name search or the listing of Chinese freight stock.
+- RS-109-025 (pictures): Maker publicity photo: background looks edited. Picture address was not shown by the tool, so image_link is empty.
+- RS-109-025 (pictures): The small letters after GF70 are not explained on the page.
+- RS-109-026: All-steel welded body without a centre sill, on K6 bogies; unloads at 1.5 to 2 t a minute (same page).
+- RS-109-026: Specification-table cells are quoted as label then value, as they stand side by side on the maker's page; spacing may differ.
+- RS-109-026: The page sits on the maker group's site but does not say which works built the class, when, or how many, so maker, first_built and number_built are empty.
+- RS-109-026: searched, none found: left side, three-quarter, front, interior, drawing
+- RS-109-026 (pictures): No usable Commons picture found in the grouped name search or the listing of Chinese freight stock.
+- RS-109-026 (pictures): The maker page picture shows a tank car painted GFXY 0509010, not U70, so it was not used. U60WK and U61WK on Commons are other types.
+- RS-109-027: The page gives no class code (B-number), so the name is descriptive. The page is on the CRRC Yangtze group site, dated 3 November 2020.
+- RS-109-027: Loading door opening 3000 x 2423 mm (same page).
+- RS-109-027: Specification-table cells are quoted as label then value, as they stand side by side on the maker's page; spacing may differ.
+- RS-109-027: The page sits on the maker group's site but does not say which works built the class, when, or how many, so maker, first_built and number_built are empty.
+- RS-109-027: searched, none found: left side, front, interior, drawing
+- RS-109-027 (pictures): No usable Commons picture found in the grouped name search or the listing of Chinese freight stock.
+- RS-109-027 (pictures): Picture address was not shown by the tool, so image_link is empty.
+- RS-109-028: dropped. True
+- RS-109-029: The Chinese page for the D35 could not be read (robots file unreachable); the English page was used.
+- RS-109-029: Named D35 but the page prints a 300 t loading capacity; kept as printed.
+- RS-109-029: Specification-table cells are quoted as label then value, as they stand side by side on the maker's page; spacing may differ.
+- RS-109-029: The page sits on the maker group's site but does not say which works built the class, when, or how many, so maker, first_built and number_built are empty.
+- RS-109-029: searched, none found: front, interior, drawing
+- RS-109-029 (pictures): No usable Commons picture found in the grouped name search or the listing of Chinese freight stock.
+- RS-109-029 (pictures): Maker publicity photo: background looks edited. Picture address was not shown by the tool, so image_link is empty.
+- RS-109-030: Load-bearing surface 3720 mm above rail when empty (same page).
+- RS-109-030: Specification-table cells are quoted as label then value, as they stand side by side on the maker's page; spacing may differ.
+- RS-109-030: The page sits on the maker group's site but does not say which works built the class, when, or how many, so maker, first_built and number_built are empty.
+- RS-109-030: searched, none found: left side, front, interior, drawing
+- RS-109-030 (pictures): The picture carries a line of text at the bottom naming the photographer.
+- RS-109-030 (pictures): DK36A is another type on Commons; left out.
+- RS-109-031: Eight three-axle bogies (same page).
+- RS-109-031: Depressed-centre heavy-load cars are treated as D (heavy-load) cars, not flat cars, so they fall in this helper's part.
+- RS-109-031: Specification-table cells are quoted as label then value, as they stand side by side on the maker's page; spacing may differ.
+- RS-109-031: The page sits on the maker group's site but does not say which works built the class, when, or how many, so maker, first_built and number_built are empty.
+- RS-109-031: searched, none found: left side, front, interior, drawing
+- RS-109-031 (pictures): No usable Commons picture found in the grouped name search or the listing of Chinese freight stock.
+- RS-109-031 (pictures): Maker publicity photo: background looks edited. Picture address was not shown by the tool, so image_link is empty.
+- RS-109-032: Eight two-axle bogies (same page).
+- RS-109-032: Depressed-centre heavy-load cars are treated as D (heavy-load) cars, not flat cars, so they fall in this helper's part.
+- RS-109-032: The page prints 'operating peed' (sic) and gives one speed, without saying empty or loaded.
+- RS-109-032: Specification-table cells are quoted as label then value, as they stand side by side on the maker's page; spacing may differ.
+- RS-109-032: The page sits on the maker group's site but does not say which works built the class, when, or how many, so maker, first_built and number_built are empty.
+- RS-109-032: searched, none found: left side, front, interior, drawing
+- RS-109-032 (pictures): No usable Commons picture found in the grouped name search or the listing of Chinese freight stock.
+- RS-109-032 (pictures): Maker publicity photo: background looks edited. Picture address was not shown by the tool, so image_link is empty.
