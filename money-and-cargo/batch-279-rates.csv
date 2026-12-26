@@ -1,2 +1,1 @@
 id,country,railroad,year,cargo,from_place,to_place,distance,amount,currency,per_unit,rate_kind,summary
-RATE-279-001,Persia,,,European sugar,Batum,Persia,,2,krans,other: batman,,Moving sugar from the port of Batum to Persia cost 2 krans a batman (a Persian weight; the page does not give its size). The sugar itself cost 5 krans a batman at Batum. No railway or carrier is named and the rate is undated; the book is from 1926.
