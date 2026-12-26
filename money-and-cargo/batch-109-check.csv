@@ -140,3 +140,17 @@ COST-109-002,amount (unit),US dollars per other: bushel,$ (as printed) per other
 COST-109-002,currency (value),US dollars,$ (as printed),no cited page calls the money US dollars; the page prints only $
 NOTE United States 1890s,what_drove_prices,"Skill set the pay in 1891: Missouri, Kansas and Texas enginemen averaged $3.70 a day and ordinary trackmen $1.20.","Pay went by job in the year ending June 30, 1891: Missouri, Kansas and Texas enginemen averaged $3.70 a day and trackmen below foreman $1.20.",the page gives pay by job and does not say skill set it
 NOTE United States 1890s,what_in_a_game_this_could_become,Give each job its own daily wage. A driver costs about as much as three track workers.,Give each job its own daily wage. An engine driver costs about as much as three track workers.,says which driver
+WAGE-109-001,whole record,"labor around Palestine, a month's pay, 15 US dollars",moved to COST-109-029,"pay in a job that is not railway work is an everyday price, not railway pay"
+COST-109-029,whole record,moved from WAGE-109-001,"labor around Palestine, a month's pay, 15 US dollars","pay in a job that is not railway work is an everyday price, not railway pay"
+WAGE-109-002,whole record,"mechanics, Angelina County, a month's pay, 40 US dollars",moved to COST-109-030,"pay in a job that is not railway work is an everyday price, not railway pay"
+COST-109-030,whole record,moved from WAGE-109-002,"mechanics, Angelina County, a month's pay, 40 US dollars","pay in a job that is not railway work is an everyday price, not railway pay"
+WAGE-109-003,whole record,"farm labor near San Antonio, a month's pay, 12 US dollars",moved to COST-109-031,"pay in a job that is not railway work is an everyday price, not railway pay"
+COST-109-031,whole record,moved from WAGE-109-003,"farm labor near San Antonio, a month's pay, 12 US dollars","pay in a job that is not railway work is an everyday price, not railway pay"
+WAGE-109-004,whole record,"farm labor, Burleson County, a month's pay, 17 US dollars",moved to COST-109-032,"pay in a job that is not railway work is an everyday price, not railway pay"
+COST-109-032,whole record,moved from WAGE-109-004,"farm labor, Burleson County, a month's pay, 17 US dollars","pay in a job that is not railway work is an everyday price, not railway pay"
+WAGE-109-005,whole record,"farm laborers, Dallas County, a month's pay, 12 US dollars",moved to COST-109-033,"pay in a job that is not railway work is an everyday price, not railway pay"
+COST-109-033,whole record,moved from WAGE-109-005,"farm laborers, Dallas County, a month's pay, 12 US dollars","pay in a job that is not railway work is an everyday price, not railway pay"
+WAGE-109-006,whole record,"farm laborers, Tarrant County, a month's pay, 12 US dollars",moved to COST-109-034,"pay in a job that is not railway work is an everyday price, not railway pay"
+COST-109-034,whole record,moved from WAGE-109-006,"farm laborers, Tarrant County, a month's pay, 12 US dollars","pay in a job that is not railway work is an everyday price, not railway pay"
+WAGE-109-007,whole record,"farm laborers, Travis County, a month's pay, 15 US dollars",moved to COST-109-035,"pay in a job that is not railway work is an everyday price, not railway pay"
+COST-109-035,whole record,moved from WAGE-109-007,"farm laborers, Travis County, a month's pay, 15 US dollars","pay in a job that is not railway work is an everyday price, not railway pay"

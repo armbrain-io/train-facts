@@ -42,3 +42,7 @@
 ## After the check
 - All 100 records kept. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
 - The Portal to Texas History showed a robot check, so nothing from it was used.
+
+## Second recheck (batch 315)
+- 100 records compared with the page images and kept. No amount changed. Six non-railway pay rows moved from wages to costs (`COST-016-016` to `COST-016-021`). The old `WAGE-016-002` to `WAGE-016-007` IDs are retired.
+- The railroad president's addresses carry the dates January 26 and 28, 1889 on the cover, so the coal price and the three-cent fare limit are now dated 1889 and the fuel bill ("last year") 1888.
