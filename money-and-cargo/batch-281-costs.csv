@@ -1,0 +1,9 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-281-001,Costa Rica,Pacific Railway (Ferrocarril al Pacífico),1904,fuel,all fuel used in the year (combustible),25,thousand Costa Rican colones,year,The fuel bill for the whole year. The kind of fuel is not said.
+COST-281-002,Costa Rica,Pacific Railway (Ferrocarril al Pacífico),1908,fuel,all fuel used in the year (combustible),85,thousand Costa Rican colones,year,Up from 25 thousand colones in 1904. The kind of fuel is not said.
+COST-281-003,Costa Rica,Pacific Railway (Ferrocarril al Pacífico),1913,fuel,all fuel used in the year (combustible),210,thousand Costa Rican colones,year,Up from 114 thousand colones in 1912. The kind of fuel is not said.
+COST-281-004,Costa Rica,Pacific Railway (Ferrocarril al Pacífico),1916,fuel,all fuel used in the year (combustible),205,thousand Costa Rican colones,year,Up from 144 thousand colones in 1915. The kind of fuel is not said.
+COST-281-005,Costa Rica,Pacific Railway (Ferrocarril al Pacífico),1919,fuel,all fuel used in the year (combustible),252,thousand Costa Rican colones,year,Up from 178 thousand colones in 1918. The kind of fuel is not said.
+COST-281-006,Costa Rica,Pacific Railway (Ferrocarril al Pacífico),1920,fuel,all fuel used in the year (combustible),366,thousand Costa Rican colones,year,Up from 252 thousand colones in 1919. The kind of fuel is not said.
+COST-281-007,Costa Rica,Pacific Railway (Ferrocarril al Pacífico),1921,fuel,all fuel used in the year (combustible),463,thousand Costa Rican colones,year,Up from 366 thousand colones in 1920. The kind of fuel is not said.
+COST-281-008,Costa Rica,Pacific Railway (Ferrocarril al Pacífico),1927,fuel,all fuel used in the year (combustible),583,thousand Costa Rican colones,year,"The fuel bill for the whole year, on 1,970 thousand colones of total costs. The kind of fuel is not said."

@@ -1,0 +1,14 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-281-001,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1891/1892,,bananas for export (banano),21414,tonnes,,,,,"Bananas were most of the export cargo; coffee and other goods made up 8,214 tonnes."
+SHIP-281-002,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1896,,bananas for export (banano),52335,tonnes,,,,,"Bananas for export, against 10,315 tonnes of coffee and other goods. The two add to 62,650 tonnes, while the table prints 62,701 for all exports."
+SHIP-281-003,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1905/1906,,bananas for export (banano),265800,tonnes,,,,,"Bananas for export, about five times the 1896 tonnage. Coffee and other goods were 13,374 tonnes."
+SHIP-281-004,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1892/93,,coffee for export (café),10094,tonnes,,,,,Coffee for export.
+SHIP-281-005,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1895,,coffee for export (café),9630,tonnes,,,,,"Coffee for export, calendar year."
+SHIP-281-006,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1898,,coffee for export (café),18454,tonnes,,,,,"Coffee for export, up from 12,559 tonnes in 1897."
+SHIP-281-007,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1900,,coffee for export (café),12737,tonnes,,,,,"Coffee for export, down from 13,232 tonnes in 1899."
+SHIP-281-008,Panama,Panama Railroad,1914,,mail,"2,240,200",pounds,New York,Panama,"170,710.56",US dollars,"Mail from New York crossing the isthmus by rail. Year ending June 30, 1914, southbound."
+SHIP-281-009,Panama,Panama Railroad,1913,,mail,"2,002,710",pounds,New York,Panama,"149,455.30",US dollars,"Mail from New York crossing the isthmus by rail. Year ending June 30, 1913, southbound."
+SHIP-281-010,Panama,Panama Railroad,1914,,mail,"209,137",pounds,Europe,Panama,"10,995.95",US dollars,"Mail from Europe crossing the isthmus by rail, less than in 1913. Year ending June 30, 1914, southbound."
+SHIP-281-011,Panama,Panama Railroad,1914,,treasure,"2,502,352",US dollars in value,New York,Panama,"5,283.12",US dollars,"Treasure from New York, counted by value. The railroad earned about $2 for each $1,000 carried. Year ending June 30, 1914, southbound."
+SHIP-281-012,Panama,Panama Railroad,1914,,treasure,"2,686,350",US dollars in value,Europe,Panama,"7,848.94",US dollars,"Treasure from Europe, counted by value, more than twice the 1913 value. Year ending June 30, 1914, southbound."
+SHIP-281-013,Panama,Panama Railroad,1913,,treasure,"1,365,753",US dollars in value,New York,Panama,"2,916.10",US dollars,"Treasure from New York, counted by value. Year ending June 30, 1913, southbound."

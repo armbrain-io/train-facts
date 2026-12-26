@@ -1,0 +1,43 @@
+id,country,railroad,year,fiscal_year_end,revenue,freight_revenue,passenger_revenue,operating_cost,net_result,currency,passengers_carried,freight_carried,route_length,summary
+ACCT-281-001,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1891/92,,1409598,,,1047532,362066,$ (as printed),247740,60220 tonnes,,"About 247,740 passengers and 60,220 tonnes of cargo. Money is marked only $ before 1900."
+ACCT-281-002,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1892/93,,1973936,,,1276457,697479,$ (as printed),439736,,,"Passengers jumped to 439,736. Money is marked only $ before 1900. No total tonnage is printed for this year."
+ACCT-281-003,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1893/94,,2250979,,,1576527,674452,$ (as printed),491377,,,Income and costs both rose on the year before. Money is marked only $ before 1900. No total tonnage is printed.
+ACCT-281-004,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1894/95,,2446701,,,1416541,1030160,$ (as printed),518079,,,Costs fell and profit passed one million. Money is marked only $ before 1900. No total tonnage is printed.
+ACCT-281-005,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1895,,2116300,,,1386200,730100,$ (as printed),530938,108814 tonnes,,"A calendar-year row, which overlaps the 1894/95 row in the same table. Money is marked only $ before 1900."
+ACCT-281-006,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1896,,2618113,,,1503823,1114290,$ (as printed),574722,120404 tonnes,,Banana exports made up a large part of the cargo. Money is marked only $ before 1900.
+ACCT-281-007,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1897,,2894547,,,1319708,1574839,$ (as printed),629290,138866 tonnes,,Profit was larger than the running costs. Money is marked only $ before 1900.
+ACCT-281-008,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1914,,4686312,,,4252877,433435,Costa Rican colones,578113,231798 tonnes,,"Cargo was down from 339,623 tonnes in 1913. The table's note puts the US dollar at 2.17 colones that year."
+ACCT-281-009,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1927,,,2293,391,,,thousand Costa Rican colones,1043869,525143 tonnes,,Freight brought in almost six times as much as passengers. Total income is not printed.
+ACCT-281-010,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1929,,,2010,346,,,thousand Costa Rican colones,1067492,427359 tonnes,,Passengers were still above one million.
+ACCT-281-011,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1930,,,1970,345,,,thousand Costa Rican colones,1061550,457533 tonnes,,"More cargo than in 1929, but less freight income."
+ACCT-281-012,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1931,,,1632,267,,,thousand Costa Rican colones,656147,342825 tonnes,,"Passengers fell from 1,061,550 to 656,147 in one year."
+ACCT-281-013,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1932,,,1310,182,,,thousand Costa Rican colones,376535,294881 tonnes,,"Passengers fell again, to about a third of the 1930 number."
+ACCT-281-014,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1933,,,1196,147,,,thousand Costa Rican colones,311095,277589 tonnes,,Passengers and cargo both fell on 1932.
+ACCT-281-015,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1935,,,849,149,,,thousand Costa Rican colones,414681,167483 tonnes,,"Cargo was far below 1933, while passengers had begun to return."
+ACCT-281-016,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1937,,,1459,227,,,thousand Costa Rican colones,605538,262480 tonnes,,Passengers and cargo were both well above 1935.
+ACCT-281-017,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1939,,,1112,207,,,thousand Costa Rican colones,565288,223842 tonnes,,Both passengers and cargo were below 1937.
+ACCT-281-018,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1941,,,832,180,,,thousand Costa Rican colones,510248,91667 tonnes,,"Cargo fell to 91,667 tonnes, from 178,027 in 1940."
+ACCT-281-019,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1943,,,877,284,,,thousand Costa Rican colones,739400,188007 tonnes,,Passengers were far above 1941.
+ACCT-281-020,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1945,,,1040,307,,,thousand Costa Rican colones,704244,210426 tonnes,,Freight income was back above one million colones.
+ACCT-281-021,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1962,,18246397,,,13982537,4263860,Costa Rican colones,884900,539400 tonnes,,The table's income and cost columns start again this year after a long gap.
+ACCT-281-022,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1964,,23062055,,,20383484,2678571,Costa Rican colones,785800,533700 tonnes,,Costs rose faster than income compared with 1962.
+ACCT-281-023,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1966,,25778911,,,24405497,1373414,Costa Rican colones,895400,617819 tonnes,,Costs took almost all the income.
+ACCT-281-024,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1968,,34414796,,,30355870,4058926,Costa Rican colones,1243900,783816 tonnes,,Passengers were again above one million.
+ACCT-281-025,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1969,,40274541,,,34705104,5569437,Costa Rican colones,1466200,1015479 tonnes,,Cargo passed one million tonnes.
+ACCT-281-026,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1970,,41843000,,,50560000,-8717000,Costa Rican colones,1406100,1060569 tonnes,,"A loss, although more cargo was carried than in 1969."
+ACCT-281-027,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1971,,46305000,,,50857000,-4552000,Costa Rican colones,1434100,1200490 tonnes,,"A second loss in a row. The table prints 665,000 tonnes of exports, bananas included."
+ACCT-281-028,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1973,,70216000,,,64223000,5993000,Costa Rican colones,1801100,1371087 tonnes,,"A profit, with 1.8 million passengers."
+ACCT-281-029,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1974,,78629000,,,74377000,4252000,Costa Rican colones,1829800,1517806 tonnes,,"Freight income alone is printed as 62,642 thousand colones."
+ACCT-281-030,Costa Rica,Atlantic Railway (Ferrocarril al Atlántico),1975,,99919000,,,101306000,-1387000,Costa Rican colones,1510800,1367565 tonnes,,A small loss although income rose sharply; passengers and cargo both fell.
+ACCT-281-031,Costa Rica,Pacific Railway (Ferrocarril al Pacífico),1906,,233,,,281,-48,thousand Costa Rican colones,114739,25543 tonnes,,The railway ran at a loss.
+ACCT-281-032,Costa Rica,Pacific Railway (Ferrocarril al Pacífico),1908,,262,,,447,-185,thousand Costa Rican colones,135681,40451 tonnes,,Costs were far above income.
+ACCT-281-033,Costa Rica,Pacific Railway (Ferrocarril al Pacífico),1910,,406,,,384,22,thousand Costa Rican colones,153109,47846 tonnes,,Back to a small profit.
+ACCT-281-034,Costa Rica,Pacific Railway (Ferrocarril al Pacífico),1911,,678,,,582,96,thousand Costa Rican colones,182362,50916 tonnes,,Income rose by about two thirds on 1910.
+ACCT-281-035,Costa Rica,Pacific Railway (Ferrocarril al Pacífico),1913,,759,,,823,-64,thousand Costa Rican colones,203307,87589 tonnes,,"A loss, although cargo was up on 1911."
+ACCT-281-036,Costa Rica,Pacific Railway (Ferrocarril al Pacífico),1914,,768,390,303,725,43,thousand Costa Rican colones,232841,76654 tonnes,,A small profit.
+ACCT-281-037,Costa Rica,Pacific Railway (Ferrocarril al Pacífico),1917,,821,462,287,755,66,thousand Costa Rican colones,214077,73575 tonnes,,A small profit.
+ACCT-281-038,Costa Rica,Pacific Railway (Ferrocarril al Pacífico),1919,,1124,636,366,928,196,thousand Costa Rican colones,237410,70232 tonnes,,Income passed one million colones.
+ACCT-281-039,Costa Rica,Pacific Railway (Ferrocarril al Pacífico),1920,,1189,692,360,1229,-40,thousand Costa Rican colones,224049,72039 tonnes,,A small loss: costs rose faster than income.
+ACCT-281-040,Costa Rica,Pacific Railway (Ferrocarril al Pacífico),1921,,1422,844,417,1515,-93,thousand Costa Rican colones,208849,77899 tonnes,,A second loss in a row.
+ACCT-281-041,Costa Rica,Pacific Railway (Ferrocarril al Pacífico),1923,,1808,1212,444,1701,107,thousand Costa Rican colones,215958,81472 tonnes,,"Of the cargo, 72,008 tonnes was local, 4,091 imports and 5,371 exports."
+ACCT-281-042,Costa Rica,Pacific Railway (Ferrocarril al Pacífico),1926,,2234,1503,552,1781,453,thousand Costa Rican colones,277711,88926 tonnes,,"A clear profit, with more passengers and cargo than in 1923."
