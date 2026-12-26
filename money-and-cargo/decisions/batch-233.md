@@ -22,3 +22,6 @@
 
 ## Sites skipped
 - None refused or blocked. HathiTrust was not opened.
+
+## After the check
+- 98 records kept, none removed. The cover pages of the 1929, 1953 and 1965 yearbooks, cited for the country, were opened and read after the check. `tools/build.py` must not be rerun for this batch from the old data file.
