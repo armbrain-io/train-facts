@@ -24,3 +24,6 @@
 - Nothing new for British Guiana, Fiji, Barbados, Antigua or St Kitts. One search for British Guiana fares found nothing usable; the others were not searched because the record target was reached.
 - No unusual cargo rates were found in these books.
 - All rows fall between about 1907 and 1922.
+
+## After the check
+- 91 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
