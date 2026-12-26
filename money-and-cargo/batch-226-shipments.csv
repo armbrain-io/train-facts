@@ -1,8 +1,8 @@
 id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
-SHIP-226-001,Angola (Loanda),Companhia Através d'Africa,1903-1904,,express goods (grande velocidade),387,tons,,,,,Goods sent by the fast service in one business year.
-SHIP-226-002,Angola (Loanda),Companhia Através d'Africa,1904-1905,,express goods (grande velocidade),316,tons,,,,,"Goods sent by the fast service in one business year, 71 tons fewer than the year before."
-SHIP-226-003,Angola (Loanda),Companhia Através d'Africa,1903-1904,,ordinary goods (pequena velocidade),17977,tons,,,,,Goods sent by the slow service in one business year.
-SHIP-226-004,Angola (Loanda),Companhia Através d'Africa,1904-1905,,ordinary goods (pequena velocidade),21018,tons,,,,,"Goods sent by the slow service in one business year, 3,041 tons more than the year before. Goods income still fell by about 22:000$000 réis."
+SHIP-226-001,Angola,Companhia Através d'Africa,1903-1904,,express goods (grande velocidade),387,tons,,,,,"Goods sent by the fast service in one business year. The page prints Loanda (Luanda), not the word Angola."
+SHIP-226-002,Angola,Companhia Através d'Africa,1904-1905,,express goods (grande velocidade),316,tons,,,,,"Goods sent by the fast service in one business year, 71 tons fewer than the year before. The page prints Loanda (Luanda), not the word Angola."
+SHIP-226-003,Angola,Companhia Através d'Africa,1903-1904,,ordinary goods (pequena velocidade),17977,tons,,,,,"Goods sent by the slow service in one business year. The page prints Loanda (Luanda), not the word Angola."
+SHIP-226-004,Angola,Companhia Através d'Africa,1904-1905,,ordinary goods (pequena velocidade),21018,tons,,,,,"Goods sent by the slow service in one business year, 3,041 tons more than the year before. Goods income still fell by about 22:000$000 réis. The page prints Loanda (Luanda), not the word Angola."
 SHIP-226-005,Rhodesia (now Zimbabwe) and Mozambique,Beira-Mashonaland Railway,1907,,general goods,30373,tons,,,159932,pounds (£),General goods moved in one year and the money it earned.
 SHIP-226-006,Rhodesia (now Zimbabwe) and Mozambique,Beira-Mashonaland Railway,1907,,minerals,40833,tons,,,24618,pounds (£),Minerals moved in one year and the money it earned.
 SHIP-226-007,Rhodesia (now Zimbabwe) and Mozambique,Beira-Mashonaland Railway,1910,,general goods,68750,tons,,,312240,pounds (£),General goods moved in one year and the money it earned.

@@ -5,7 +5,7 @@
 - West German country report on Madagascar (1973), pages 103, 104 and 106. Batch 089 used other goods and years.
 - World Bank, The Economy of Ethiopia, Volume I (30 September 1963), page 36.
 ## Choices
-- Angola: the pages read name Loanda (Luanda) but never print the word Angola, so the country is "Angola (Loanda)" and the quote names Loanda. The report calls the railway only "a linha", so the company name is used.
+- Angola: the pages read name Loanda (Luanda) but never print the word Angola, so the quote names Loanda and each summary says so. The country field is plain "Angola": the first part of the same report (no. 430, page 347) lists the company's management and property at Loanda and surveys beyond Ambaca. The report calls the railway only "a linha", so the company name is used.
 - Angola: money is kept in the printed form, 318:652$430. The 1889-1904 receipts are printed as round figures; 1904-1905 uses the exact figure from the accounts.
 - Angola: passengers are left out. The page prints 36 first-class passengers for the first half of 1905 as 2.30 per cent, which does not fit (66 would).
 - Angola cost rows are whole-year totals, not unit prices.
@@ -28,3 +28,6 @@
 - HathiTrust and loc.gov a22000977 were not opened. No site refused the browser, and no human check appeared.
 ## Gaps
 - No passenger fares, no Ethiopian railway accounts, no Mozambique figures after 1915, no Angola railway figures between 1905 and 1965, and nothing for Madagascar before 1962.
+
+## After the check
+- 104 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
