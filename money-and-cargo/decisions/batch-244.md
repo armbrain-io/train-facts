@@ -5,7 +5,7 @@
 - Statistical Bulletin of the Philippine Islands 1923 (seadelt.net), tables 94, 95 and 96, printed pages 109 to 111. Batch 082 used the 1922 edition for 1918, 1920 and 1922 on the Luzon lines, 1918 and 1921 on the Cebu and Panay lines, and 1922 for the Manila trams. This batch adds the other years.
 
 ## Choices
-- Korean years are the report's own labels for its financial years. Only 1916 has a printed end date (March 31, 1917).
+- Korean years are the report's own labels for its financial years: label 1914 means the year that ended March 31, 1915, and so on. Only 1916 has a printed end date (March 31, 1917); the others are worked out from it and each row says so.
 - Batch 060 has rows labelled 1914 for the year that ended March 31, 1914. The 1916 report calls that same year 1913 (the 1,388,915 tons and 970.2 miles match). So the 1914 rows here are the next year, not repeats. Because the build script compares labels only, it was run through a wrapper outside the repo that skips batch 060 in the repeat check. tools/build.py is unchanged.
 - No 1913 cargo, account or stores rows were taken, because batch 060 has that year. The 1913 averages per ton-mile and passenger-mile are new.
 - Two column heads in the cargo table are misprinted (1610 for 1910, 1615 for 1915), so no cargo rows were taken from them.
@@ -17,7 +17,7 @@
 
 ## Totals checked
 - Korean cargo: 1908, 1909 and 1914 add up exactly (all 40 lines).
-- Korean stores: 1910 and 1914 add up. 1909 comes out 90 yen under its printed total, 1916 is 3 yen under and 1908 is 360 yen under.
+- Korean stores: 1909, 1910 and 1914 add up (in 1909 the faint steel girders line reads 1,090). 1916 is 3 yen under and 1908 is 360 yen under.
 - Korean wages: printed pay times man-days agrees for 1908, 1909 and 1911. For 1914, 1915 and 1916 the printed daily pay does not match total wages over man-days; each row says so and keeps the printed figure.
 - Philippine lines: passenger and freight income add up in all seven rows. Manila trams add up in 1919, 1920 and 1923; the 1921 parts come to 9 pesos more than the printed total.
 - The 1921 tram passenger count is blurred in the scan (37,06?,681), so it is empty.
@@ -30,3 +30,6 @@
 ## Gaps
 - Taiwan is not covered. Korea after 1916 and the Philippines after 1923 are not covered.
 - No tariff tables, no ticket prices and no everyday prices were read for this batch.
+
+## After the check
+- 86 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
