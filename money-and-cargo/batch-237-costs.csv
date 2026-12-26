@@ -1,0 +1,42 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-237-001,Portugal,,1981,everyday price,"beef without bone, first quality (Rindfleisch, ohne Knochen, 1. Qualität), Lisbon",400.50,Portuguese escudos,kilogram,Average shop price in Lisbon on 15 December. In Porto the same table prints 360.00.
+COST-237-002,Portugal,,1983,everyday price,"beef without bone, first quality (Rindfleisch, ohne Knochen, 1. Qualität), Lisbon",740.00,Portuguese escudos,kilogram,Average shop price in Lisbon on 15 December. In Porto the same table prints 670.00.
+COST-237-003,Portugal,,1983,everyday price,"chicken (Huhn), Lisbon",195.00,Portuguese escudos,kilogram,Average shop price in Lisbon on 15 December. In Porto the same table prints 184.00.
+COST-237-004,Portugal,,1981,everyday price,"sardines (Sardinen), Lisbon",45.60,Portuguese escudos,kilogram,Average shop price in Lisbon on 15 December. In Porto the same table prints 36.10.
+COST-237-005,Portugal,,1983,everyday price,"sardines (Sardinen), Lisbon",80.00,Portuguese escudos,kilogram,Average shop price in Lisbon on 15 December. In Porto the same table prints 47.60.
+COST-237-006,Portugal,,1981,everyday price,"eggs (Eier), Lisbon",76.50,Portuguese escudos,other: 12 eggs,Average shop price in Lisbon on 15 December. In Porto the same table prints 81.00.
+COST-237-007,Portugal,,1983,everyday price,"eggs (Eier), Lisbon",113.40,Portuguese escudos,other: 12 eggs,Average shop price in Lisbon on 15 December. In Porto the same table prints 107.50.
+COST-237-008,Portugal,,1983,everyday price,"pasteurized milk (Milch, pasteurisiert), Lisbon",32.50,Portuguese escudos,liter,Average shop price in Lisbon on 15 December. In Porto the same table prints 32.50.
+COST-237-009,Portugal,,1983,everyday price,"salted butter (Butter, gesalzen), Lisbon",457.30,Portuguese escudos,kilogram,Average shop price in Lisbon on 15 December. In Porto the same table prints 400.00.
+COST-237-010,Portugal,,1983,everyday price,"olive oil, first quality (Olivenöl, 1. Qualität), Lisbon",258.60,Portuguese escudos,liter,Average shop price in Lisbon on 15 December. The table has no Porto price for that year.
+COST-237-011,Portugal,,1981,everyday price,"wheat bread, second quality (Weizenbrot, 2. Qualität), Lisbon",26.00,Portuguese escudos,kilogram,Average shop price in Lisbon on 15 December. In Porto the same table prints 26.00.
+COST-237-012,Portugal,,1982,everyday price,"wheat bread, second quality (Weizenbrot, 2. Qualität), Lisbon",33.00,Portuguese escudos,kilogram,Average shop price in Lisbon on 15 December. In Porto the same table prints 33.00.
+COST-237-013,Portugal,,1983,everyday price,"wheat bread, second quality (Weizenbrot, 2. Qualität), Lisbon",46.00,Portuguese escudos,kilogram,Average shop price in Lisbon on 15 December. In Porto the same table prints 46.00.
+COST-237-014,Portugal,,1983,everyday price,"white rice, ""Caroline"" (Reis, weiß, ""Caroline""), Lisbon",75.50,Portuguese escudos,kilogram,Average shop price in Lisbon on 15 December. In Porto the same table prints 79.00.
+COST-237-015,Portugal,,1981,everyday price,"potatoes (Kartoffeln), Lisbon",16.00,Portuguese escudos,kilogram,Average shop price in Lisbon on 15 December. In Porto the same table prints 16.00.
+COST-237-016,Portugal,,1983,everyday price,"potatoes (Kartoffeln), Lisbon",31.20,Portuguese escudos,kilogram,Average shop price in Lisbon on 15 December. In Porto the same table prints 30.30.
+COST-237-017,Portugal,,1983,everyday price,"granulated sugar (Kristallzucker), Lisbon",60.00,Portuguese escudos,kilogram,Average shop price in Lisbon on 15 December. In Porto the same table prints 60.00.
+COST-237-018,Portugal,,1981,everyday price,"red wine (Rotwein), Lisbon",33.00,Portuguese escudos,liter,Average shop price in Lisbon on 15 December. In Porto the same table prints 28.00.
+COST-237-019,Portugal,,1983,everyday price,"red wine (Rotwein), Lisbon",48.50,Portuguese escudos,liter,Average shop price in Lisbon on 15 December. In Porto the same table prints 34.50.
+COST-237-020,Portugal,,1983,everyday price,"ground coffee (Bohnenkaffee, gemahlen), Lisbon",860.00,Portuguese escudos,kilogram,Average shop price in Lisbon on 15 December. In Porto the same table prints 930.00.
+COST-237-021,Portugal,,1983,everyday price,"butane gas in bottles (Butangas, in Flaschen), Lisbon",656.50,Portuguese escudos,other: 13 kg bottle,Average shop price in Lisbon on 15 December. In Porto the same table prints 656.50.
+COST-237-022,Portugal,,1983,everyday price,"household electricity (Elektrischer Haushaltsstrom), Lisbon",7.10,Portuguese escudos,other: kilowatt-hour,Average shop price in Lisbon on 15 December. In Porto the same table prints 7.10.
+COST-237-023,Portugal,,1979,fuel,diesel oil (Diesel),10.00,Portuguese escudos,liter,Retail price in January of the year; not a price paid by the railway.
+COST-237-024,Portugal,,1980,fuel,diesel oil (Diesel),13.00,Portuguese escudos,liter,Retail price in January of the year; not a price paid by the railway.
+COST-237-025,Portugal,,1981,fuel,diesel oil (Diesel),22.50,Portuguese escudos,liter,Retail price in January of the year; not a price paid by the railway.
+COST-237-026,Portugal,,1982,fuel,diesel oil (Diesel),28.00,Portuguese escudos,liter,Retail price in January of the year; not a price paid by the railway.
+COST-237-027,Portugal,,1983,fuel,diesel oil (Diesel),46.00,Portuguese escudos,liter,Retail price in July of the year; not a price paid by the railway.
+COST-237-028,Portugal,,1979,fuel,heating oil (Heizöl),4.00,Portuguese escudos,kilogram,Retail price in January of the year; not a price paid by the railway.
+COST-237-029,Portugal,,1983,fuel,heating oil (Heizöl),19.50,Portuguese escudos,kilogram,Retail price in July of the year; not a price paid by the railway.
+COST-237-030,Portugal,,1979,everyday price,"a day's pay for a tram driver (Straßenbahnführer), Lisbon",515.74,Portuguese escudos,day,Average agreed daily rate for skilled workers in Lisbon on 30 September; not railway company pay.
+COST-237-031,Portugal,,1983,everyday price,"a day's pay for a tram driver (Straßenbahnführer), Lisbon",992.48,Portuguese escudos,day,Average agreed daily rate for skilled workers in Lisbon on 30 September; not railway company pay.
+COST-237-032,Portugal,,1979,everyday price,"a day's pay for a lorry and van driver (Last- und Lieferkraftwagenfahrer), Lisbon",348.96,Portuguese escudos,day,Average agreed daily rate for skilled workers in Lisbon on 30 September; not railway company pay.
+COST-237-033,Portugal,,1983,everyday price,"a day's pay for a lorry and van driver (Last- und Lieferkraftwagenfahrer), Lisbon",776.57,Portuguese escudos,day,Average agreed daily rate for skilled workers in Lisbon on 30 September; not railway company pay.
+COST-237-034,Portugal,,1979,everyday price,"a day's pay for a bricklayer (Maurer), Lisbon",315.03,Portuguese escudos,day,Average agreed daily rate for skilled workers in Lisbon on 30 September; not railway company pay.
+COST-237-035,Portugal,,1983,everyday price,"a day's pay for a bricklayer (Maurer), Lisbon",689.20,Portuguese escudos,day,Average agreed daily rate for skilled workers in Lisbon on 30 September; not railway company pay.
+COST-237-036,Portugal,,1980,everyday price,"a day's farm pay, general work, men (Männer)",349.50,Portuguese escudos,day,"Average daily earnings in farming on the mainland, including the money value of agreed board."
+COST-237-037,Portugal,,1981,everyday price,"a day's farm pay, general work, men (Männer)",472.80,Portuguese escudos,day,"Average daily earnings in farming on the mainland, including the money value of agreed board."
+COST-237-038,Portugal,,1982,everyday price,"a day's farm pay, general work, men (Männer)",588.50,Portuguese escudos,day,"Average daily earnings in farming on the mainland, including the money value of agreed board."
+COST-237-039,Portugal,,1983,everyday price,"a day's farm pay, general work, men (Männer)",689.07,Portuguese escudos,day,"Average daily earnings in farming on the mainland, including the money value of agreed board."
+COST-237-040,Portugal,,1980,everyday price,"a day's farm pay, general work, women (Frauen)",224.90,Portuguese escudos,day,"Average daily earnings in farming on the mainland, including the money value of agreed board."
+COST-237-041,Portugal,,1983,everyday price,"a day's farm pay, general work, women (Frauen)",474.63,Portuguese escudos,day,"Average daily earnings in farming on the mainland, including the money value of agreed board."
