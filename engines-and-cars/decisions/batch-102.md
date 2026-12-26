@@ -1,0 +1,168 @@
+
+## Checking (2026-12-26 09:26 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-102-check.csv. No record was removed.
+- 29 records have a usable picture.
+- 353, 309, 310, 031 and 032 rest wholly on Wikipedia, and 313, 321 and 319 mostly do.
+- Source disagreements on power and weight are stated in the summaries.
+- The 316 price is for a used demonstrator. The 1800 price is a joint contract.
+- 14 pictures rest on captions plus a matching body.
+
+## Calls and gaps by record
+
+- RS-102-001: Text also gives a 200 CV Deutsche Werke engine; which of the two locomotives carried which engine was not clear from the quotes, so only the 210 CV figure is in the row.
+- RS-102-001: The 58 t weight is with armour, not the normal shunter.
+- RS-102-001: searched, none found: left side, right side, front, rear, three-quarter, cab, interior, drawing
+- RS-102-001 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-001 (pictures): Search for TM-201, TM-202 and 10201 on Commons returned nothing for this locomotive.
+- RS-102-002: The Talgo II cars are already RS-072-022; this record is the locomotive only.
+- RS-102-002: Vilanova's data sheet gives 145 km/h reached, its text 142 km/h in tests; Madrid's museum says they could reach 140 km/h.
+- RS-102-002: Wikipedia gives B'B'; the Madrid museum's Bo-Bo is used.
+- RS-102-002: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-102-002 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-003: The price is for a demonstrator about three years old; the value says so. It must not be read as the price of a new engine.
+- RS-102-003: searched, none found: left side, front, rear, cab, interior, drawing
+- RS-102-003 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-004: 1,457 kW is far above 1,800 CV (about 1,324 kW); both printed figures are kept.
+- RS-102-004: The eight million dollar loan is not a unit price: what it covered was not quoted, so price_new is empty.
+- RS-102-004: The museum text opens with the 1600 series; only facts from the 318-001 data sheet or clearly about the later engines were used.
+- RS-102-004: searched, none found: left side, right side, rear, cab, interior, drawing
+- RS-102-004 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-005: The nicknames go back to MTM prototypes according to the museum; no prototype data found.
+- RS-102-005: 1959 and 1963 are purchase dates, the museum's own engine was built in 1963.
+- RS-102-005: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-102-005 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-006: The museum's data sheet prints 0-4-0 "D", which does not fit; the text's four coupled axles are used.
+- RS-102-006: The museum's other panel says decommissioned in 1987; the 2019 article says withdrawn 1986 and sent to Madrid in February 1987.
+- RS-102-006: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-102-006 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-007: Power: the museum's 1.766 CV and Wikipedia's 2,400 hp disagree; 1,766 may be a kilowatt figure misprinted as CV. Both kept.
+- RS-102-007: Retired is empty: Wikipedia contradicts itself (withdrawn in the 1990s, but a withdrawal dated 2002).
+- RS-102-007: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-102-007 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-008: No museum, maker or trade-press page for this class was found; the whole record rests on Wikipedia.
+- RS-102-008: Vilanova's own diesel list, opened 2026-12-26, does not show 353-005, so whether it is on show there is not confirmed.
+- RS-102-008: Wikipedia mentions a record of over 220 km/h; left out of the row because date and conditions were not opened.
+- RS-102-008: Checker: Vilanova's diesel list reopened; 353-005 not on it.
+- RS-102-008: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-102-008 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-009: The PDF text prints the nickname as 'panzupdas'; listed as panzudas.
+- RS-102-009: searched, none found: left side, right side, rear, cab, interior, drawing
+- RS-102-009 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-010: CP class 1320 in Portugal is a later use of these engines, left to the Portugal helper.
+- RS-102-010: Measurements rest on Wikipedia; no better page opened.
+- RS-102-010: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-102-010 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-011: Makers: the archive names Alco, Euskalduna, CAF and SECN; Wikipedia says 8 by Alco and 72 by Euskalduna.
+- RS-102-011: Known survivors not confirmed, so left empty.
+- RS-102-011: searched, none found: left side, front, rear, cab, interior, drawing
+- RS-102-011 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-012: Wikipedia gives an end date of 1973; archive and Vía Libre both give 1972.
+- RS-102-012: The 319-200/300/400 rebuilds were not given their own record because sources call them conversions of this class; Vía Libre lists 319-300 at 117 t, 19.5 m, 1,641 kW.
+- RS-102-012: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-102-012 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-012 (pictures): Another picture in the same category (Cerro Muriano, 1979) was looked at and left out: its number is not readable and its hood end looks like class 313.
+- RS-102-012 (pictures): P01 came to Commons from another website and the file page categories show no permission or license review, so it is marked DO NOT USE.
+- RS-102-013: Sub-series 333.1 (8 with new bogies) and 333.2 are part of this record; 333.3 and 333.4 are RS-102-018.
+- RS-102-013: The Vía Libre pages carry hidden advertising links; they were ignored.
+- RS-102-013: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-102-013 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-014: Retirement: the museum says July 2009, Vía Libre December 2009.
+- RS-102-014: Power: 4,000 CV (Vía Libre article), 4.200 CV and 2.225 kW (museum), 2.250 kW (Vía Libre data sheet), 2 x 1,535 kW (Wikipedia). The museum's own pair does not match.
+- RS-102-014: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-102-014 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-015: Only Wikipedia found besides hobby sites; the whole record rests on it.
+- RS-102-015: No page opened states what they were used for, so no work tag is given.
+- RS-102-015: searched, none found: left side, front, rear, cab, interior, drawing
+- RS-102-015 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-016: Wikipedia gives 794 kW; Vía Libre 785 kW is used.
+- RS-102-016: The seven engines are those of the long-distance division only.
+- RS-102-016: searched, none found: left side, front, rear, cab, interior, drawing
+- RS-102-016 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-017: Only Wikipedia found besides hobby sites; the whole record rests on it.
+- RS-102-017: The infobox also lists 'Wesa' as a builder.
+- RS-102-017: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-102-017 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-018: Sources call these both rebuilds and new-built engines with reused parts; given their own record because body, maker and length differ from the original 333.
+- RS-102-018: Wikipedia's infobox gives 160 km/h for 333.4, its text 140 km/h, as does Vía Libre.
+- RS-102-018: Weight, length and power are from the 333-400 data sheet.
+- RS-102-018: Checker: Vía Libre's data sheet prints 32, which may be a slip for 92; both kept.
+- RS-102-018: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-102-018 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-019: Weight: 90 t (data sheet), 85 t (article), 80 t (Wikipedia); first two kept in the row.
+- RS-102-019: Vía Libre's pre-delivery article gives 3,400 CV, its data sheet 2,052 kW. The 3,256 CV figure is from the later comparison.
+- RS-102-019: The data sheet's speed cell reads '140 N', a train type mark, while the articles give 200 km/h.
+- RS-102-019: 'Euro 4000 family' comes from the data sheet's remark that they are the new Euro 4000.
+- RS-102-019: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-102-019 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-020: The 2002 article speaks of ten units, Wikipedia of 17 built by 2004.
+- RS-102-020: The PDF text misprints Caterpillar as 'Cartepillar'; quoted as shown.
+- RS-102-020: Dual-mode, listed as diesel because it carries its own diesel engine.
+- RS-102-020: Checker: removed 17.5 million euro programme investment (not a price).
+- RS-102-020: searched, none found: left side, right side, rear, cab, interior, drawing
+- RS-102-020 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-021: The museum page says the state introduced six shunters in 1947 while CP's page says they were acquired in 1948; the 1948 build date is the museum's date for CP 1002.
+- RS-102-021: The museum page says they were meant to replace steam traction, but the source gives no replaced_by for the shunters themselves.
+- RS-102-021: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-102-021 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-022: first_built left empty: CP gives the acquisition year (1955), not a build year.
+- RS-102-022: Quotes are from CP's English page; 'horsepower' there may translate metric CV.
+- RS-102-022: searched, none found: left side, right side, front, rear, cab, interior, drawing, three-quarter
+- RS-102-022 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-022 (pictures): P01 (line of withdrawn shunters, Figueira da Foz, 1990) removed by the checker: caption only, half hidden, no readable number.
+- RS-102-023: The museum page says these locomotives have been phased out, while CP says some units are restored and operational; CP's statement kept as the operator's own.
+- RS-102-023: Museum page also notes low maintenance costs.
+- RS-102-023: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-102-023 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-024: Wikipedia used only where no operator, maker or museum page gave the figure.
+- RS-102-024: CP says these were the first diesel locomotives assembled in Portugal (quoted).
+- RS-102-024: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-102-024 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-025: Checker added the National Railway Museum catalogue entry for CP 1311; wheel arrangement, Westinghouse equipment and spare-parts trouble still rest on Wikipedia only.
+- RS-102-025: Power, weight, gauge and speed left empty: neither page states them.
+- RS-102-025: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-102-025 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-026: Wikipedia used only where no operator, maker or museum page gave the figure.
+- RS-102-026: Second contract of 1968 (186,627,490 escudos) covered 17 more of this series plus the ten 1800 series; recorded under RS-102-028.
+- RS-102-026: Power: CP prints 1370 cv; Wikipedia prints 1,328 hp / 1,330 bhp. Kept CP's.
+- RS-102-026: Second order: 50 + 17 = 67 agrees with numbers 1401-1467.
+- RS-102-026: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-102-026 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-027: Wikipedia used only where no operator, maker or museum page gave the figure.
+- RS-102-027: The museum files CP 1501 as 'Diesel Shunter / Locotrator', but describes main-line passenger and goods work; not tagged shunting.
+- RS-102-027: The museum says they were modernised from 1970 to increase their power; it is not clear whether 1,500 hp is the original or later figure.
+- RS-102-027: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-102-027 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-028: Wikipedia used only where no operator, maker or museum page gave the figure.
+- RS-102-028: Power disagreement kept: CP 2020 cv; Wikipedia 2,700 hp gross / 2,500 hp net.
+- RS-102-028: Withdrawal: CP says 2002; Wikipedia says 2001.
+- RS-102-028: The price quote is from CP's 1400 series page, which says the contract also included ten locomotives with twice the power of the earlier ones; the ten-locomotive order from English Electric of June 1968 matches the 1800 series.
+- RS-102-028: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-102-028 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-029: Weight: CP 89 t, Captrain tare 90 t; both kept.
+- RS-102-029: Technical figures come from the data sheet of Captrain Portugal, an operator; it describes the locomotives as run by that company, with later train-control equipment.
+- RS-102-029: Captrain's sheet prints 15 t per axle.
+- RS-102-029: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-102-029 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-029 (pictures): A close-up given as No. 1560 was looked at and left out: it shows only a few hood doors and no number.
+- RS-102-030: Wikipedia used only where no operator, maker or museum page gave the figure.
+- RS-102-030: CP's English page says the whole fleet arrived between May and June, its Portuguese page says the second half of 1979; not used beyond the year.
+- RS-102-030: The fuel consumption quote refers, on Wikipedia, to reasons for withdrawal.
+- RS-102-030: survivors_today left empty: neither page gives present holdings.
+- RS-102-030: first_built 1979 is the build date in the Wikipedia table; CP gives 1979 as entry into service.
+- RS-102-030: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-102-030 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-031: Only Wikipedia found that could be cited; no CP page for this series turned up. Power, weight, length and wheel arrangement left empty because the page does not state them.
+- RS-102-031: The page also compares them to the SNCF CC 72000; not used as a field.
+- RS-102-031: searched, none found: right side, front, rear, cab, interior, drawing
+- RS-102-031 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-032: Only Wikipedia found that could be cited; no CP page for this series turned up.
+- RS-102-032: number_built left empty: the page prints 'Number rebuilt: 17', which is not a build total.
+- RS-102-032: CP 9000 series (9001-9006) not recorded here: CP says it was built 1958-1965 by Euskalduna/Alsthom for the Spanish Ferrocarril del Tajuña, so it belongs to Spain.
+- RS-102-032: CP 9020 series not recorded: Wikipedia's page contradicts itself on number built and running numbers.
+- RS-102-032: CP 1100 (General Electric) and 1320 (ex-RENFE) not recorded: no allowed source opened for the first; the second was first built for Spain.
+- RS-102-032: first_built 1981 is the build date in the Wikipedia table, which also gives 1981 as entry into service.
+- RS-102-032: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-102-032 (pictures): Commons only, by category listings and name searches; at most two pictures per type, so not every listed view was looked for.
+- RS-102-032 (pictures): Two pictures of No. 1942 were looked at and left out: the locomotive is too far away to be useful.
+- RS-102-032 (pictures): A search for more numbers of this series timed out and was not repeated.

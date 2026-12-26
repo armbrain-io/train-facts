@@ -1,0 +1,434 @@
+id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
+RS-104-001,name,Sr3 electric section,,,https://dnaop.com/html/54271_95.html,book of the day,Срз ЭР1 ЭР2 ЭР7 ЭР9П ЭР10 ЭР11 ЭР22 ЭР22М ЭР200,Sr3 ER1 ER2 ER7 ER9P ER10 ER11 ER22 ER22M ER200 (column heads)
+RS-104-001,kind,railcar and multiple unit,,,https://dnaop.com/html/54271_95.html,book of the day,Характеристики электропоездов,Characteristics of electric trains
+RS-104-001,country,Soviet Union,,,https://www.techinsider.ru/vehicles/1606825-ubiicy-parovozov-kak-v-sssr-poyavilis-elektrichki/,magazine,начали выпускать новые советские электропоезда серии С,began to produce new Soviet electric trains of series S
+RS-104-001,length,19830 mm per car over coupler axes,mm,,https://dnaop.com/html/54271_95.html,book of the day,"Длина вагона по осям автосцепок, мм 19830 20156 20156 20156 20156 24500 25056 25056 25056 26000","Car length over automatic coupler axes, mm (table row; Sr3 is column 1 of 10)"
+RS-104-001,length,59495 mm one three-car section over coupler axes,mm,,https://dnaop.com/html/54271_95.html,book of the day,"Общая длина поезда по осям автосцепок, мм 59495* 201493 201493 201500 201493 196000 200448 200448 200448 372600","Total train length over automatic coupler axes, mm (table row; Sr3 is column 1 of 10)"
+RS-104-001,weight,"62 t motor car, empty",t,,https://dnaop.com/html/54271_95.html,book of the day,"Тара моторного вагона, т 62 52,5 54,6 62,0 59,0 62,0 64,4 63,5 63,5 61,5","Tare of motor car, t (table row; Sr3 is column 1 of 10)"
+RS-104-001,weight,"38.5 t trailer car, empty",t,,https://dnaop.com/html/54271_95.html,book of the day,"прицепного » » 38,5 36,5 38,3 37,0 37,0 40,0 44,0 41,1 46,5 -","Tare of trailer car, t (table row; Sr3 is column 1 of 10)"
+RS-104-001,power,"792 kW one-hour rating, one three-car section",kW,,https://dnaop.com/html/54271_95.html,book of the day,"Мощность поезда в часовом режиме, кВт 792* 4000 4000 4000 3600 2960 4000 3520 3520 10320","Train power at one-hour rating, kW (table row; Sr3 is column 1 of 10)"
+RS-104-001,top_speed,design: 85 km/h,km/h,,https://dnaop.com/html/54271_95.html,book of the day,"Скорость конструкционная, км/ч 85 130 130 130 130 130 130 130 130 200","Design speed, km/h (table row; Sr3 is column 1 of 10)"
+RS-104-001,fuel_or_current,3 kV overhead line,kV,,https://dnaop.com/html/54271_95.html,book of the day,"Напряжение в контактной сети, кВ 3 3 3 25 25 3 25 3 3 3","Overhead line voltage, kV (table row; Sr3 is column 1 of 10)"
+RS-104-001,capacity,"213 seats, one three-car section",seats,,https://dnaop.com/html/54271_95.html,book of the day,в поезде 213* 1056 1050 1047 1050 972 992 988 968 816,Seats in the train (table row; Sr3 is column 1 of 10)
+RS-104-001,survivors_today,Sr3-21775 listed at the Museum of the Moscow Railway (page copy dated 4 Sep 2026),,2026,https://en.wikipedia.org/wiki/Museum_of_the_Moscow_Railway_(Moscow_Rizhsky_station),Wikipedia,Ср³-21775,Sr3-21775
+RS-104-002,name,ER1 electric train,,,https://dnaop.com/html/54271_95.html,book of the day,Срз ЭР1 ЭР2 ЭР7 ЭР9П ЭР10 ЭР11 ЭР22 ЭР22М ЭР200,Sr3 ER1 ER2 ER7 ER9P ER10 ER11 ER22 ER22M ER200 (column heads)
+RS-104-002,kind,railcar and multiple unit,,,https://dnaop.com/html/54271_95.html,book of the day,Характеристики электропоездов,Characteristics of electric trains
+RS-104-002,country,Soviet Union,,,https://en.wikipedia.org/wiki/R%C4%ABgas_vagonb%C5%ABves_r%C5%ABpn%C4%ABca,Wikipedia,it became for many years the largest producer of electric and diesel trains in the USSR,
+RS-104-002,maker,Riga Carriage Works (RVR),,,https://en.wikipedia.org/wiki/ER1_electric_trainset,Wikipedia,Rīgas Vagonbūves Rūpnīca,
+RS-104-002,first_built,1957,,1957,https://en.wikipedia.org/wiki/ER1_electric_trainset,Wikipedia,1957-1962,
+RS-104-002,last_built,1962,,1962,https://en.wikipedia.org/wiki/ER1_electric_trainset,Wikipedia,1957-1962,
+RS-104-002,number_built,259 trains plus 4 separate head carriages,,,https://en.wikipedia.org/wiki/ER1_electric_trainset,Wikipedia,259 + 4 separate head carriages,
+RS-104-002,track_gauge,"1,520 mm",mm,,https://en.wikipedia.org/wiki/ER1_electric_trainset,Wikipedia,"1,520 mm (4 ft 11+27⁄32 in) Russian gauge",
+RS-104-002,length,20156 mm per car over coupler axes,mm,,https://dnaop.com/html/54271_95.html,book of the day,"Длина вагона по осям автосцепок, мм 19830 20156 20156 20156 20156 24500 25056 25056 25056 26000","Car length over automatic coupler axes, mm (table row; ER1 is column 2 of 10)"
+RS-104-002,length,201493 mm ten-car train over coupler axes,mm,,https://dnaop.com/html/54271_95.html,book of the day,"Общая длина поезда по осям автосцепок, мм 59495* 201493 201493 201500 201493 196000 200448 200448 200448 372600","Total train length over automatic coupler axes, mm (table row; ER1 is column 2 of 10)"
+RS-104-002,weight,"52.5 t motor car, empty",t,,https://dnaop.com/html/54271_95.html,book of the day,"Тара моторного вагона, т 62 52,5 54,6 62,0 59,0 62,0 64,4 63,5 63,5 61,5","Tare of motor car, t (table row; ER1 is column 2 of 10)"
+RS-104-002,weight,"38.5 t cab car, empty",t,,https://dnaop.com/html/54271_95.html,book of the day,"головного » » - 38,5 40,9 38,0 39,0 - - - - 60,0","Tare of cab car, t (table row; ER1 is column 2 of 10)"
+RS-104-002,weight,"36.5 t trailer car, empty",t,,https://dnaop.com/html/54271_95.html,book of the day,"прицепного » » 38,5 36,5 38,3 37,0 37,0 40,0 44,0 41,1 46,5 -","Tare of trailer car, t (table row; ER1 is column 2 of 10)"
+RS-104-002,power,"4000 kW one-hour rating, ten-car train",kW,,https://dnaop.com/html/54271_95.html,book of the day,"Мощность поезда в часовом режиме, кВт 792* 4000 4000 4000 3600 2960 4000 3520 3520 10320","Train power at one-hour rating, kW (table row; ER1 is column 2 of 10)"
+RS-104-002,top_speed,design: 130 km/h,km/h,,https://dnaop.com/html/54271_95.html,book of the day,"Скорость конструкционная, км/ч 85 130 130 130 130 130 130 130 130 200","Design speed, km/h (table row; ER1 is column 2 of 10)"
+RS-104-002,fuel_or_current,3 kV overhead line,kV,,https://dnaop.com/html/54271_95.html,book of the day,"Напряжение в контактной сети, кВ 3 3 3 25 25 3 25 3 3 3","Overhead line voltage, kV (table row; ER1 is column 2 of 10)"
+RS-104-002,capacity,"1056 seats, ten-car train",seats,,https://dnaop.com/html/54271_95.html,book of the day,в поезде 213* 1056 1050 1047 1050 972 992 988 968 816,Seats in the train (table row; ER1 is column 2 of 10)
+RS-104-002,capacity,Wikipedia: 1050 seats,seats,,https://en.wikipedia.org/wiki/ER1_electric_trainset,Wikipedia,1050 seats,
+RS-104-003,name,ER2 electric train,,,https://dnaop.com/html/54271_95.html,book of the day,Срз ЭР1 ЭР2 ЭР7 ЭР9П ЭР10 ЭР11 ЭР22 ЭР22М ЭР200,Sr3 ER1 ER2 ER7 ER9P ER10 ER11 ER22 ER22M ER200 (column heads)
+RS-104-003,kind,railcar and multiple unit,,,https://dnaop.com/html/54271_95.html,book of the day,Характеристики электропоездов,Characteristics of electric trains
+RS-104-003,country,Soviet Union,,,https://en.wikipedia.org/wiki/R%C4%ABgas_vagonb%C5%ABves_r%C5%ABpn%C4%ABca,Wikipedia,it became for many years the largest producer of electric and diesel trains in the USSR,
+RS-104-003,maker,Riga Carriage Works (RVR),,,https://en.wikipedia.org/wiki/ER2_electric_trainset,Wikipedia,Rīgas Vagonbūves Rūpnīca,
+RS-104-003,first_built,1962,,1962,https://en.wikipedia.org/wiki/ER2_electric_trainset,Wikipedia,1962-1984,
+RS-104-003,last_built,1984,,1984,https://en.wikipedia.org/wiki/ER2_electric_trainset,Wikipedia,1962-1984,
+RS-104-003,number_built,850 (modifications not included),,,https://en.wikipedia.org/wiki/ER2_electric_trainset,Wikipedia,850 (modifications not included),
+RS-104-003,track_gauge,"1,520 mm",mm,,https://en.wikipedia.org/wiki/ER2_electric_trainset,Wikipedia,"1,520 mm (4 ft 11+27⁄32 in) Russian gauge",
+RS-104-003,length,20156 mm per car over coupler axes,mm,,https://dnaop.com/html/54271_95.html,book of the day,"Длина вагона по осям автосцепок, мм 19830 20156 20156 20156 20156 24500 25056 25056 25056 26000","Car length over automatic coupler axes, mm (table row; ER2 is column 3 of 10)"
+RS-104-003,length,201493 mm ten-car train over coupler axes,mm,,https://dnaop.com/html/54271_95.html,book of the day,"Общая длина поезда по осям автосцепок, мм 59495* 201493 201493 201500 201493 196000 200448 200448 200448 372600","Total train length over automatic coupler axes, mm (table row; ER2 is column 3 of 10)"
+RS-104-003,weight,"54.6 t motor car, empty",t,,https://dnaop.com/html/54271_95.html,book of the day,"Тара моторного вагона, т 62 52,5 54,6 62,0 59,0 62,0 64,4 63,5 63,5 61,5","Tare of motor car, t (table row; ER2 is column 3 of 10)"
+RS-104-003,weight,"40.9 t cab car, empty",t,,https://dnaop.com/html/54271_95.html,book of the day,"головного » » - 38,5 40,9 38,0 39,0 - - - - 60,0","Tare of cab car, t (table row; ER2 is column 3 of 10)"
+RS-104-003,weight,"38.3 t trailer car, empty",t,,https://dnaop.com/html/54271_95.html,book of the day,"прицепного » » 38,5 36,5 38,3 37,0 37,0 40,0 44,0 41,1 46,5 -","Tare of trailer car, t (table row; ER2 is column 3 of 10)"
+RS-104-003,power,"4000 kW one-hour rating, ten-car train",kW,,https://dnaop.com/html/54271_95.html,book of the day,"Мощность поезда в часовом режиме, кВт 792* 4000 4000 4000 3600 2960 4000 3520 3520 10320","Train power at one-hour rating, kW (table row; ER2 is column 3 of 10)"
+RS-104-003,top_speed,design: 130 km/h,km/h,,https://dnaop.com/html/54271_95.html,book of the day,"Скорость конструкционная, км/ч 85 130 130 130 130 130 130 130 130 200","Design speed, km/h (table row; ER2 is column 3 of 10)"
+RS-104-003,fuel_or_current,3 kV overhead line,kV,,https://dnaop.com/html/54271_95.html,book of the day,"Напряжение в контактной сети, кВ 3 3 3 25 25 3 25 3 3 3","Overhead line voltage, kV (table row; ER2 is column 3 of 10)"
+RS-104-003,capacity,"1050 seats, ten-car train",seats,,https://dnaop.com/html/54271_95.html,book of the day,в поезде 213* 1056 1050 1047 1050 972 992 988 968 816,Seats in the train (table row; ER2 is column 3 of 10)
+RS-104-003,weight,"470-484 t ten-car train, empty",t,,https://en.wikipedia.org/wiki/ER2_electric_trainset,Wikipedia,470-484 t,
+RS-104-003,top_speed,service limit: 100 km/h from January 2008,km/h,2008,https://en.wikipedia.org/wiki/ER2_electric_trainset,Wikipedia,100 km/h (62 mph) (from January 2008),
+RS-104-003,replaced_by,ER2R and ER2T in production from 1984,,1984,https://en.wikipedia.org/wiki/ER2_electric_trainset,Wikipedia,the improved ER2R and ER2T trainsets,
+RS-104-004,name,ER7 electric train,,,https://dnaop.com/html/54271_95.html,book of the day,Срз ЭР1 ЭР2 ЭР7 ЭР9П ЭР10 ЭР11 ЭР22 ЭР22М ЭР200,Sr3 ER1 ER2 ER7 ER9P ER10 ER11 ER22 ER22M ER200 (column heads)
+RS-104-004,kind,railcar and multiple unit,,,https://dnaop.com/html/54271_95.html,book of the day,Характеристики электропоездов,Characteristics of electric trains
+RS-104-004,country,Soviet Union,,,https://en.wikipedia.org/wiki/R%C4%ABgas_vagonb%C5%ABves_r%C5%ABpn%C4%ABca,Wikipedia,it became for many years the largest producer of electric and diesel trains in the USSR,
+RS-104-004,maker,Riga Carriage Works (RVR),,,https://en.wikipedia.org/wiki/R%C4%ABgas_vagonb%C5%ABves_r%C5%ABpn%C4%ABca,Wikipedia,ER-7 first produced 1957,
+RS-104-004,first_built,1957,,1957,https://en.wikipedia.org/wiki/R%C4%ABgas_vagonb%C5%ABves_r%C5%ABpn%C4%ABca,Wikipedia,ER-7 first produced 1957,
+RS-104-004,length,20156 mm per car over coupler axes,mm,,https://dnaop.com/html/54271_95.html,book of the day,"Длина вагона по осям автосцепок, мм 19830 20156 20156 20156 20156 24500 25056 25056 25056 26000","Car length over automatic coupler axes, mm (table row; ER7 is column 4 of 10)"
+RS-104-004,length,201500 mm ten-car train over coupler axes,mm,,https://dnaop.com/html/54271_95.html,book of the day,"Общая длина поезда по осям автосцепок, мм 59495* 201493 201493 201500 201493 196000 200448 200448 200448 372600","Total train length over automatic coupler axes, mm (table row; ER7 is column 4 of 10)"
+RS-104-004,weight,"62.0 t motor car, empty",t,,https://dnaop.com/html/54271_95.html,book of the day,"Тара моторного вагона, т 62 52,5 54,6 62,0 59,0 62,0 64,4 63,5 63,5 61,5","Tare of motor car, t (table row; ER7 is column 4 of 10)"
+RS-104-004,weight,"38.0 t cab car, empty",t,,https://dnaop.com/html/54271_95.html,book of the day,"головного » » - 38,5 40,9 38,0 39,0 - - - - 60,0","Tare of cab car, t (table row; ER7 is column 4 of 10)"
+RS-104-004,weight,"37.0 t trailer car, empty",t,,https://dnaop.com/html/54271_95.html,book of the day,"прицепного » » 38,5 36,5 38,3 37,0 37,0 40,0 44,0 41,1 46,5 -","Tare of trailer car, t (table row; ER7 is column 4 of 10)"
+RS-104-004,power,"4000 kW one-hour rating, ten-car train",kW,,https://dnaop.com/html/54271_95.html,book of the day,"Мощность поезда в часовом режиме, кВт 792* 4000 4000 4000 3600 2960 4000 3520 3520 10320","Train power at one-hour rating, kW (table row; ER7 is column 4 of 10)"
+RS-104-004,top_speed,design: 130 km/h,km/h,,https://dnaop.com/html/54271_95.html,book of the day,"Скорость конструкционная, км/ч 85 130 130 130 130 130 130 130 130 200","Design speed, km/h (table row; ER7 is column 4 of 10)"
+RS-104-004,fuel_or_current,25 kV overhead line,kV,,https://dnaop.com/html/54271_95.html,book of the day,"Напряжение в контактной сети, кВ 3 3 3 25 25 3 25 3 3 3","Overhead line voltage, kV (table row; ER7 is column 4 of 10)"
+RS-104-004,capacity,"1047 seats, ten-car train",seats,,https://dnaop.com/html/54271_95.html,book of the day,в поезде 213* 1056 1050 1047 1050 972 992 988 968 816,Seats in the train (table row; ER7 is column 4 of 10)
+RS-104-005,name,ER9 electric train,,,https://dnaop.com/html/54271_95.html,book of the day,Срз ЭР1 ЭР2 ЭР7 ЭР9П ЭР10 ЭР11 ЭР22 ЭР22М ЭР200,Sr3 ER1 ER2 ER7 ER9P ER10 ER11 ER22 ER22M ER200 (column heads)
+RS-104-005,kind,railcar and multiple unit,,,https://dnaop.com/html/54271_95.html,book of the day,Характеристики электропоездов,Characteristics of electric trains
+RS-104-005,country,Soviet Union,,,https://en.wikipedia.org/wiki/R%C4%ABgas_vagonb%C5%ABves_r%C5%ABpn%C4%ABca,Wikipedia,it became for many years the largest producer of electric and diesel trains in the USSR,
+RS-104-005,maker,Riga Carriage Works (RVR),,,https://en.wikipedia.org/wiki/R%C4%ABgas_vagonb%C5%ABves_r%C5%ABpn%C4%ABca,Wikipedia,ER-9 / ER-9P / ER-9M / ER-9E / ER-9ET / ER-9T first produced 1962,
+RS-104-005,first_built,1962,,1962,https://en.wikipedia.org/wiki/R%C4%ABgas_vagonb%C5%ABves_r%C5%ABpn%C4%ABca,Wikipedia,ER-9 / ER-9P / ER-9M / ER-9E / ER-9ET / ER-9T first produced 1962,
+RS-104-005,length,20156 mm per car over coupler axes,mm,,https://dnaop.com/html/54271_95.html,book of the day,"Длина вагона по осям автосцепок, мм 19830 20156 20156 20156 20156 24500 25056 25056 25056 26000","Car length over automatic coupler axes, mm (table row; ER9 is column 5 of 10)"
+RS-104-005,length,201493 mm ten-car train (ER9P) over coupler axes,mm,,https://dnaop.com/html/54271_95.html,book of the day,"Общая длина поезда по осям автосцепок, мм 59495* 201493 201493 201500 201493 196000 200448 200448 200448 372600","Total train length over automatic coupler axes, mm (table row; ER9 is column 5 of 10)"
+RS-104-005,weight,"59.0 t motor car, empty",t,,https://dnaop.com/html/54271_95.html,book of the day,"Тара моторного вагона, т 62 52,5 54,6 62,0 59,0 62,0 64,4 63,5 63,5 61,5","Tare of motor car, t (table row; ER9 is column 5 of 10)"
+RS-104-005,weight,"39.0 t cab car, empty",t,,https://dnaop.com/html/54271_95.html,book of the day,"головного » » - 38,5 40,9 38,0 39,0 - - - - 60,0","Tare of cab car, t (table row; ER9 is column 5 of 10)"
+RS-104-005,weight,"37.0 t trailer car, empty",t,,https://dnaop.com/html/54271_95.html,book of the day,"прицепного » » 38,5 36,5 38,3 37,0 37,0 40,0 44,0 41,1 46,5 -","Tare of trailer car, t (table row; ER9 is column 5 of 10)"
+RS-104-005,power,"3600 kW one-hour rating, ten-car train (ER9P)",kW,,https://dnaop.com/html/54271_95.html,book of the day,"Мощность поезда в часовом режиме, кВт 792* 4000 4000 4000 3600 2960 4000 3520 3520 10320","Train power at one-hour rating, kW (table row; ER9 is column 5 of 10)"
+RS-104-005,top_speed,design: 130 km/h,km/h,,https://dnaop.com/html/54271_95.html,book of the day,"Скорость конструкционная, км/ч 85 130 130 130 130 130 130 130 130 200","Design speed, km/h (table row; ER9 is column 5 of 10)"
+RS-104-005,fuel_or_current,25 kV overhead line,kV,,https://dnaop.com/html/54271_95.html,book of the day,"Напряжение в контактной сети, кВ 3 3 3 25 25 3 25 3 3 3","Overhead line voltage, kV (table row; ER9 is column 5 of 10)"
+RS-104-005,capacity,"1050 seats, ten-car train (ER9P)",seats,,https://dnaop.com/html/54271_95.html,book of the day,в поезде 213* 1056 1050 1047 1050 972 992 988 968 816,Seats in the train (table row; ER9 is column 5 of 10)
+RS-104-005,track_gauge,"1,520 mm",mm,,https://en.wikipedia.org/wiki/ER9_electric_trainset,Wikipedia,"1,520 mm (4 ft 11+27⁄32 in) Russian gauge",
+RS-104-005,track_gauge,"1,435 mm (also listed)",mm,,https://en.wikipedia.org/wiki/ER9_electric_trainset,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
+RS-104-005,fuel_or_current,25 kV 50 Hz AC,,,https://en.wikipedia.org/wiki/ER9_electric_trainset,Wikipedia,25 kV 50 Hz AC Catenary,
+RS-104-006,name,ER10 electric train,,,https://dnaop.com/html/54271_95.html,book of the day,Срз ЭР1 ЭР2 ЭР7 ЭР9П ЭР10 ЭР11 ЭР22 ЭР22М ЭР200,Sr3 ER1 ER2 ER7 ER9P ER10 ER11 ER22 ER22M ER200 (column heads)
+RS-104-006,kind,railcar and multiple unit,,,https://dnaop.com/html/54271_95.html,book of the day,Характеристики электропоездов,Characteristics of electric trains
+RS-104-006,country,Soviet Union,,,https://en.wikipedia.org/wiki/R%C4%ABgas_vagonb%C5%ABves_r%C5%ABpn%C4%ABca,Wikipedia,it became for many years the largest producer of electric and diesel trains in the USSR,
+RS-104-006,maker,Riga Carriage Works (RVR),,,https://en.wikipedia.org/wiki/R%C4%ABgas_vagonb%C5%ABves_r%C5%ABpn%C4%ABca,Wikipedia,ER-10 first produced 1960,
+RS-104-006,first_built,1960,,1960,https://en.wikipedia.org/wiki/R%C4%ABgas_vagonb%C5%ABves_r%C5%ABpn%C4%ABca,Wikipedia,ER-10 first produced 1960,
+RS-104-006,length,24500 mm per car over coupler axes,mm,,https://dnaop.com/html/54271_95.html,book of the day,"Длина вагона по осям автосцепок, мм 19830 20156 20156 20156 20156 24500 25056 25056 25056 26000","Car length over automatic coupler axes, mm (table row; ER10 is column 6 of 10)"
+RS-104-006,length,196000 mm eight-car train over coupler axes,mm,,https://dnaop.com/html/54271_95.html,book of the day,"Общая длина поезда по осям автосцепок, мм 59495* 201493 201493 201500 201493 196000 200448 200448 200448 372600","Total train length over automatic coupler axes, mm (table row; ER10 is column 6 of 10)"
+RS-104-006,weight,"62.0 t motor car, empty",t,,https://dnaop.com/html/54271_95.html,book of the day,"Тара моторного вагона, т 62 52,5 54,6 62,0 59,0 62,0 64,4 63,5 63,5 61,5","Tare of motor car, t (table row; ER10 is column 6 of 10)"
+RS-104-006,weight,"40.0 t trailer car, empty",t,,https://dnaop.com/html/54271_95.html,book of the day,"прицепного » » 38,5 36,5 38,3 37,0 37,0 40,0 44,0 41,1 46,5 -","Tare of trailer car, t (table row; ER10 is column 6 of 10)"
+RS-104-006,power,"2960 kW one-hour rating, eight-car train",kW,,https://dnaop.com/html/54271_95.html,book of the day,"Мощность поезда в часовом режиме, кВт 792* 4000 4000 4000 3600 2960 4000 3520 3520 10320","Train power at one-hour rating, kW (table row; ER10 is column 6 of 10)"
+RS-104-006,top_speed,design: 130 km/h,km/h,,https://dnaop.com/html/54271_95.html,book of the day,"Скорость конструкционная, км/ч 85 130 130 130 130 130 130 130 130 200","Design speed, km/h (table row; ER10 is column 6 of 10)"
+RS-104-006,fuel_or_current,3 kV overhead line,kV,,https://dnaop.com/html/54271_95.html,book of the day,"Напряжение в контактной сети, кВ 3 3 3 25 25 3 25 3 3 3","Overhead line voltage, kV (table row; ER10 is column 6 of 10)"
+RS-104-006,capacity,"972 seats, eight-car train",seats,,https://dnaop.com/html/54271_95.html,book of the day,в поезде 213* 1056 1050 1047 1050 972 992 988 968 816,Seats in the train (table row; ER10 is column 6 of 10)
+RS-104-007,name,ER11 electric train,,,https://dnaop.com/html/54271_95.html,book of the day,Срз ЭР1 ЭР2 ЭР7 ЭР9П ЭР10 ЭР11 ЭР22 ЭР22М ЭР200,Sr3 ER1 ER2 ER7 ER9P ER10 ER11 ER22 ER22M ER200 (column heads)
+RS-104-007,kind,railcar and multiple unit,,,https://dnaop.com/html/54271_95.html,book of the day,Характеристики электропоездов,Characteristics of electric trains
+RS-104-007,country,Soviet Union,,,https://en.wikipedia.org/wiki/R%C4%ABgas_vagonb%C5%ABves_r%C5%ABpn%C4%ABca,Wikipedia,it became for many years the largest producer of electric and diesel trains in the USSR,
+RS-104-007,maker,Riga Carriage Works (RVR),,,https://en.wikipedia.org/wiki/R%C4%ABgas_vagonb%C5%ABves_r%C5%ABpn%C4%ABca,Wikipedia,ER-11 produced 1965,
+RS-104-007,first_built,1965,,1965,https://en.wikipedia.org/wiki/R%C4%ABgas_vagonb%C5%ABves_r%C5%ABpn%C4%ABca,Wikipedia,ER-11 produced 1965,
+RS-104-007,length,25056 mm per car over coupler axes,mm,,https://dnaop.com/html/54271_95.html,book of the day,"Длина вагона по осям автосцепок, мм 19830 20156 20156 20156 20156 24500 25056 25056 25056 26000","Car length over automatic coupler axes, mm (table row; ER11 is column 7 of 10)"
+RS-104-007,length,200448 mm eight-car train over coupler axes,mm,,https://dnaop.com/html/54271_95.html,book of the day,"Общая длина поезда по осям автосцепок, мм 59495* 201493 201493 201500 201493 196000 200448 200448 200448 372600","Total train length over automatic coupler axes, mm (table row; ER11 is column 7 of 10)"
+RS-104-007,weight,"64.4 t motor car, empty",t,,https://dnaop.com/html/54271_95.html,book of the day,"Тара моторного вагона, т 62 52,5 54,6 62,0 59,0 62,0 64,4 63,5 63,5 61,5","Tare of motor car, t (table row; ER11 is column 7 of 10)"
+RS-104-007,weight,"44.0 t trailer car, empty",t,,https://dnaop.com/html/54271_95.html,book of the day,"прицепного » » 38,5 36,5 38,3 37,0 37,0 40,0 44,0 41,1 46,5 -","Tare of trailer car, t (table row; ER11 is column 7 of 10)"
+RS-104-007,power,"4000 kW one-hour rating, eight-car train",kW,,https://dnaop.com/html/54271_95.html,book of the day,"Мощность поезда в часовом режиме, кВт 792* 4000 4000 4000 3600 2960 4000 3520 3520 10320","Train power at one-hour rating, kW (table row; ER11 is column 7 of 10)"
+RS-104-007,top_speed,design: 130 km/h,km/h,,https://dnaop.com/html/54271_95.html,book of the day,"Скорость конструкционная, км/ч 85 130 130 130 130 130 130 130 130 200","Design speed, km/h (table row; ER11 is column 7 of 10)"
+RS-104-007,fuel_or_current,25 kV overhead line,kV,,https://dnaop.com/html/54271_95.html,book of the day,"Напряжение в контактной сети, кВ 3 3 3 25 25 3 25 3 3 3","Overhead line voltage, kV (table row; ER11 is column 7 of 10)"
+RS-104-007,capacity,"992 seats, eight-car train",seats,,https://dnaop.com/html/54271_95.html,book of the day,в поезде 213* 1056 1050 1047 1050 972 992 988 968 816,Seats in the train (table row; ER11 is column 7 of 10)
+RS-104-008,name,ER22 electric train,,,https://dnaop.com/html/54271_95.html,book of the day,Срз ЭР1 ЭР2 ЭР7 ЭР9П ЭР10 ЭР11 ЭР22 ЭР22М ЭР200,Sr3 ER1 ER2 ER7 ER9P ER10 ER11 ER22 ER22M ER200 (column heads)
+RS-104-008,kind,railcar and multiple unit,,,https://dnaop.com/html/54271_95.html,book of the day,Характеристики электропоездов,Characteristics of electric trains
+RS-104-008,country,Soviet Union,,,https://en.wikipedia.org/wiki/R%C4%ABgas_vagonb%C5%ABves_r%C5%ABpn%C4%ABca,Wikipedia,it became for many years the largest producer of electric and diesel trains in the USSR,
+RS-104-008,length,25056 mm per car over coupler axes,mm,,https://dnaop.com/html/54271_95.html,book of the day,"Длина вагона по осям автосцепок, мм 19830 20156 20156 20156 20156 24500 25056 25056 25056 26000","Car length over automatic coupler axes, mm (table row; ER22 is column 8 of 10)"
+RS-104-008,length,200448 mm eight-car train over coupler axes,mm,,https://dnaop.com/html/54271_95.html,book of the day,"Общая длина поезда по осям автосцепок, мм 59495* 201493 201493 201500 201493 196000 200448 200448 200448 372600","Total train length over automatic coupler axes, mm (table row; ER22 is column 8 of 10)"
+RS-104-008,weight,"63.5 t motor car, empty",t,,https://dnaop.com/html/54271_95.html,book of the day,"Тара моторного вагона, т 62 52,5 54,6 62,0 59,0 62,0 64,4 63,5 63,5 61,5","Tare of motor car, t (table row; ER22 is column 8 of 10)"
+RS-104-008,weight,"41.1 t trailer car, empty",t,,https://dnaop.com/html/54271_95.html,book of the day,"прицепного » » 38,5 36,5 38,3 37,0 37,0 40,0 44,0 41,1 46,5 -","Tare of trailer car, t (table row; ER22 is column 8 of 10)"
+RS-104-008,power,"3520 kW one-hour rating, eight-car train",kW,,https://dnaop.com/html/54271_95.html,book of the day,"Мощность поезда в часовом режиме, кВт 792* 4000 4000 4000 3600 2960 4000 3520 3520 10320","Train power at one-hour rating, kW (table row; ER22 is column 8 of 10)"
+RS-104-008,top_speed,design: 130 km/h,km/h,,https://dnaop.com/html/54271_95.html,book of the day,"Скорость конструкционная, км/ч 85 130 130 130 130 130 130 130 130 200","Design speed, km/h (table row; ER22 is column 8 of 10)"
+RS-104-008,fuel_or_current,3 kV overhead line,kV,,https://dnaop.com/html/54271_95.html,book of the day,"Напряжение в контактной сети, кВ 3 3 3 25 25 3 25 3 3 3","Overhead line voltage, kV (table row; ER22 is column 8 of 10)"
+RS-104-008,capacity,"988 seats, eight-car train",seats,,https://dnaop.com/html/54271_95.html,book of the day,в поезде 213* 1056 1050 1047 1050 972 992 988 968 816,Seats in the train (table row; ER22 is column 8 of 10)
+RS-104-008,weight,"46.5 t trailer car, empty (ER22M)",t,,https://dnaop.com/html/54271_95.html,book of the day,"прицепного » » 38,5 36,5 38,3 37,0 37,0 40,0 44,0 41,1 46,5 -","Tare of trailer car, t (table row; ER22M is column 9 of 10)"
+RS-104-008,capacity,"968 seats, eight-car train (ER22M)",seats,,https://dnaop.com/html/54271_95.html,book of the day,в поезде 213* 1056 1050 1047 1050 972 992 988 968 816,Seats in the train (table row; ER22M is column 9 of 10)
+RS-104-008,survivors_today,ER22-38 listed at the Museum of the Moscow Railway (page copy dated 4 Sep 2026),,2026,https://en.wikipedia.org/wiki/Museum_of_the_Moscow_Railway_(Moscow_Rizhsky_station),Wikipedia,ЭР-22.38,ER-22.38
+RS-104-009,name,ER200 high-speed electric train,,,https://dnaop.com/html/54271_95.html,book of the day,Срз ЭР1 ЭР2 ЭР7 ЭР9П ЭР10 ЭР11 ЭР22 ЭР22М ЭР200,Sr3 ER1 ER2 ER7 ER9P ER10 ER11 ER22 ER22M ER200 (column heads)
+RS-104-009,kind,railcar and multiple unit,,,https://dnaop.com/html/54271_95.html,book of the day,Характеристики электропоездов,Characteristics of electric trains
+RS-104-009,country,Soviet Union,,,https://en.wikipedia.org/wiki/R%C4%ABgas_vagonb%C5%ABves_r%C5%ABpn%C4%ABca,Wikipedia,it became for many years the largest producer of electric and diesel trains in the USSR,
+RS-104-009,maker,Riga Carriage Works (RVR),,,https://en.wikipedia.org/wiki/R%C4%ABgas_vagonb%C5%ABves_r%C5%ABpn%C4%ABca,Wikipedia,Between 1973 and 1988 it built the high-speed ER200 train.,
+RS-104-009,designer,Vsevolod Korovkin (one of its creators),,,https://rzd-museum.ru/museum/news/muzej-zeleznyh-dorog-rossii-priglasaet-na-vstrecu-s-vedusim-konstruktorom-er200-s-poseseniem-skorostnogo-elektropoezda,museum,одним из создателей скоростного электропоезда ЭР200 Всеволодом Коровкиным,"one of the creators of the high-speed electric train ER200, Vsevolod Korovkin"
+RS-104-009,first_built,1973,,1973,https://en.wikipedia.org/wiki/ER200,Wikipedia,"1973, 1988, 1991–1994",
+RS-104-009,last_built,1994,,1994,https://en.wikipedia.org/wiki/ER200,Wikipedia,"1973, 1988, 1991–1994",
+RS-104-009,number_built,"28 cars, of them 6 cab cars, making 2 (3) trains",,,https://en.wikipedia.org/wiki/ER200,Wikipedia,28 cars (of them - 6 head/control cars); 2(3) sets,
+RS-104-009,track_gauge,"1,520 mm",mm,,https://en.wikipedia.org/wiki/ER200,Wikipedia,"1,520 mm (4 ft 11+27⁄32 in) Russian gauge",
+RS-104-009,length,26000 mm per car over coupler axes,mm,,https://dnaop.com/html/54271_95.html,book of the day,"Длина вагона по осям автосцепок, мм 19830 20156 20156 20156 20156 24500 25056 25056 25056 26000","Car length over automatic coupler axes, mm (table row; ER200 is column 10 of 10)"
+RS-104-009,length,372600 mm 14-car train over coupler axes,mm,,https://dnaop.com/html/54271_95.html,book of the day,"Общая длина поезда по осям автосцепок, мм 59495* 201493 201493 201500 201493 196000 200448 200448 200448 372600","Total train length over automatic coupler axes, mm (table row; ER200 is column 10 of 10)"
+RS-104-009,weight,"61.5 t motor car, empty",t,,https://dnaop.com/html/54271_95.html,book of the day,"Тара моторного вагона, т 62 52,5 54,6 62,0 59,0 62,0 64,4 63,5 63,5 61,5","Tare of motor car, t (table row; ER200 is column 10 of 10)"
+RS-104-009,weight,"60.0 t cab car, empty",t,,https://dnaop.com/html/54271_95.html,book of the day,"головного » » - 38,5 40,9 38,0 39,0 - - - - 60,0","Tare of cab car, t (table row; ER200 is column 10 of 10)"
+RS-104-009,power,"10320 kW one-hour rating, 14-car train",kW,,https://dnaop.com/html/54271_95.html,book of the day,"Мощность поезда в часовом режиме, кВт 792* 4000 4000 4000 3600 2960 4000 3520 3520 10320","Train power at one-hour rating, kW (table row; ER200 is column 10 of 10)"
+RS-104-009,top_speed,design: 200 km/h,km/h,,https://dnaop.com/html/54271_95.html,book of the day,"Скорость конструкционная, км/ч 85 130 130 130 130 130 130 130 130 200","Design speed, km/h (table row; ER200 is column 10 of 10)"
+RS-104-009,fuel_or_current,3 kV overhead line,kV,,https://dnaop.com/html/54271_95.html,book of the day,"Напряжение в контактной сети, кВ 3 3 3 25 25 3 25 3 3 3","Overhead line voltage, kV (table row; ER200 is column 10 of 10)"
+RS-104-009,capacity,"816 seats, 14-car train",seats,,https://dnaop.com/html/54271_95.html,book of the day,в поезде 213* 1056 1050 1047 1050 972 992 988 968 816,Seats in the train (table row; ER200 is column 10 of 10)
+RS-104-009,power,"Wikipedia: 11,520 kW, 14-car train",kW,,https://en.wikipedia.org/wiki/ER200,Wikipedia,"11,520 kW (15,450 hp) (14-car set)",
+RS-104-009,top_speed,design and commercial: 200 km/h,km/h,,https://en.wikipedia.org/wiki/ER200,Wikipedia,200 km/h (124 mph),
+RS-104-009,known_faults,"short-lived in service, about 30 years, gradually declining",,,https://www.techinsider.ru/technologies/1690441-marafon-sovetskih-skorostnyh-poezdov-kak-chs200-pobedil-er200/,magazine,"ЭР200 оказались недолговечны и их эксплуатация длилась недолго, около 30 лет, постепенно сокращаясь.","The ER200s proved short-lived and their service did not last long, about 30 years, gradually shrinking."
+RS-104-009,retired,28 February 2009,,2009,https://en.wikipedia.org/wiki/ER200,Wikipedia,1 March 1984 – 28 February 2009,
+RS-104-009,survivors_today,a cab car in the open-air display of the Russian Railway Museum (checked 26 Dec 2026),,2026,https://rzd-museum.ru/museum/news/muzej-zeleznyh-dorog-rossii-priglasaet-na-vstrecu-s-vedusim-konstruktorom-er200-s-poseseniem-skorostnogo-elektropoezda,museum,"головной вагон ЭР200, который находится в экспозиции музея под открытым небом",the ER200 cab car that is in the museum's open-air display
+RS-104-009,survivors_today,ER200-105 listed at the Museum of the Moscow Railway (page copy dated 4 Sep 2026),,2026,https://en.wikipedia.org/wiki/Museum_of_the_Moscow_Railway_(Moscow_Rizhsky_station),Wikipedia,ЭР200-105,ER200-105
+RS-104-009,survivors_today,ER200-1 also listed there (page copy dated 4 Sep 2026),,2026,https://en.wikipedia.org/wiki/Museum_of_the_Moscow_Railway_(Moscow_Rizhsky_station),Wikipedia,ЭР200-1,ER200-1
+RS-104-010,name,ED4 electric train,,,https://en.wikipedia.org/wiki/ED4_(Electric_trainset),Wikipedia,"the second variant, ED4M, began exclusive production thereafter.",
+RS-104-010,kind,railcar and multiple unit,,,https://en.wikipedia.org/wiki/ED4_(Electric_trainset),Wikipedia,ED4 (Electric trainset),
+RS-104-010,country,Russia,,,https://en.wikipedia.org/wiki/ED4_(Electric_trainset),Wikipedia,Russian Railways,
+RS-104-010,railroad,Russian Railways,,,https://en.wikipedia.org/wiki/ED4_(Electric_trainset),Wikipedia,Russian Railways,
+RS-104-010,maker,Demikhovo Machinebuilding Plant (DMZ),,,https://en.wikipedia.org/wiki/ED4_(Electric_trainset),Wikipedia,DMZ,
+RS-104-010,first_built,1996,,1996,https://en.wikipedia.org/wiki/ED4_(Electric_trainset),Wikipedia,from 1996,
+RS-104-010,number_built,475 (as of August 2014),,2014,https://en.wikipedia.org/wiki/ED4_(Electric_trainset),Wikipedia,475 (as of August 2014),
+RS-104-010,track_gauge,"1,520 mm",mm,,https://en.wikipedia.org/wiki/ED4_(Electric_trainset),Wikipedia,"1,520 mm (4 ft 11+27⁄32 in) Russian gauge",
+RS-104-010,length,22.056 m per car,m,,https://en.wikipedia.org/wiki/ED4_(Electric_trainset),Wikipedia,22.056 m (72 ft 4+3⁄8 in),
+RS-104-010,top_speed,maximum: 130 km/h,km/h,,https://en.wikipedia.org/wiki/ED4_(Electric_trainset),Wikipedia,130 km/h (81 mph),
+RS-104-010,fuel_or_current,3 kV DC,,,https://en.wikipedia.org/wiki/ED4_(Electric_trainset),Wikipedia,3 kV DC Catenary,
+RS-104-011,name,EM4 Sputnik electric train,,,https://en.wikipedia.org/wiki/EM4_Electric_Trainset,Wikipedia,EM4 Electric Trainset,
+RS-104-011,kind,railcar and multiple unit,,,https://en.wikipedia.org/wiki/EM4_Electric_Trainset,Wikipedia,EM4 Electric Trainset,
+RS-104-011,country,Russia,,,https://en.wikipedia.org/wiki/EM4_Electric_Trainset,Wikipedia,Russian Railways,
+RS-104-011,railroad,Russian Railways,,,https://en.wikipedia.org/wiki/EM4_Electric_Trainset,Wikipedia,Russian Railways,
+RS-104-011,maker,Spetsremont factory,,,https://en.wikipedia.org/wiki/EM4_Electric_Trainset,Wikipedia,"JSC ""Spetsremont"" factory",
+RS-104-011,first_built,2003,,2003,https://en.wikipedia.org/wiki/EM4_Electric_Trainset,Wikipedia,2003 - 2006,
+RS-104-011,last_built,2006,,2006,https://en.wikipedia.org/wiki/EM4_Electric_Trainset,Wikipedia,2003 - 2006,
+RS-104-011,track_gauge,"1,520 mm",mm,,https://en.wikipedia.org/wiki/EM4_Electric_Trainset,Wikipedia,"1,520 mm (4 ft 11+27⁄32 in) Russian gauge",
+RS-104-011,weight,297 t (loading and train length not stated),t,,https://en.wikipedia.org/wiki/EM4_Electric_Trainset,Wikipedia,297 t (292 long tons; 327 short tons),
+RS-104-011,top_speed,maximum: 120 km/h,km/h,,https://en.wikipedia.org/wiki/EM4_Electric_Trainset,Wikipedia,120 km/h (75 mph),
+RS-104-012,name,EP2DM electric train,,,https://tmholding.ru/upload/pdf-products/%D0%AD%D0%9F2%D0%94%D0%9C.pdf,maker,ЭП2ДМ – модифицированная модель современной платформы электропоездов,EP2DM is a modified model of a modern electric train platform
+RS-104-012,kind,railcar and multiple unit,,,https://tmholding.ru/upload/pdf-products/%D0%AD%D0%9F2%D0%94%D0%9C.pdf,maker,ЭП2ДМ – модифицированная модель современной платформы электропоездов,EP2DM is a modified model of a modern electric train platform
+RS-104-012,country,Russia,,,https://tmholding.ru/upload/pdf-products/%D0%AD%D0%9F2%D0%94%D0%9C.pdf,maker,Комплект электрооборудования – 100% отечественная разработка и комплектующие,Electrical equipment set: 100% domestic development and components
+RS-104-012,maker,Demikhovo Machinebuilding Plant (DMZ),,,https://tmholding.ru/upload/pdf-products/%D0%AD%D0%9F2%D0%94%D0%9C.pdf,maker,ПРОИЗВОДИТЕЛЬ: ОАО «ДМЗ»,MANUFACTURER: JSC DMZ
+RS-104-012,first_built,2023 (series production),,2023,https://tmholding.ru/upload/pdf-products/%D0%AD%D0%9F2%D0%94%D0%9C.pdf,maker,СЕРИЙНОЕ ПРОИЗВОДСТВО: с 2023 г.,SERIES PRODUCTION: from 2023
+RS-104-012,number_built,eight trains in use (early 2024),,2024,https://tmholding.ru/journal_files/TMH_01_2024.pdf,maker,эксплуатирует восемь поездов ЭП2ДМ,operates eight EP2DM trains
+RS-104-012,power,3 000 kW traction power of the train,kW,,https://tmholding.ru/upload/pdf-products/%D0%AD%D0%9F2%D0%94%D0%9C.pdf,maker,"Тяговая мощность состава, кВт 3 000","Traction power of the train, kW 3,000"
+RS-104-012,top_speed,design: 120 km/h,km/h,,https://tmholding.ru/upload/pdf-products/%D0%AD%D0%9F2%D0%94%D0%9C.pdf,maker,"Конструкционная скорость, км/ч 120","Design speed, km/h 120"
+RS-104-012,fuel_or_current,3 000 V DC,V,,https://tmholding.ru/upload/pdf-products/%D0%AD%D0%9F2%D0%94%D0%9C.pdf,maker,"Род тока Постоянный, 3 000 В","Current: direct, 3,000 V"
+RS-104-012,capacity,586 seats per train,seats,,https://tmholding.ru/upload/pdf-products/%D0%AD%D0%9F2%D0%94%D0%9C.pdf,maker,Число мест для сидения в поезде 586,Seats in the train 586
+RS-104-012,capacity,972 people per train with 3 standing per square metre,people,,https://tmholding.ru/upload/pdf-products/%D0%AD%D0%9F2%D0%94%D0%9C.pdf,maker,"Расчетная населенность в поезде, чел. (при 3 чел/м² стоящих пассажиров) 972","Design load of the train, people (at 3 standing per m²) 972"
+RS-104-013,name,ES1 Lastochka (Siemens Desiro RUS),,,https://en.wikipedia.org/wiki/Lastochka,Wikipedia,54 Siemens Desiro RUS electric trains worth €410 million,
+RS-104-013,kind,railcar and multiple unit,,,https://en.wikipedia.org/wiki/Lastochka,Wikipedia,54 Siemens Desiro RUS electric trains worth €410 million,
+RS-104-013,country,Russia,,,https://www.globalrailwayreview.com/?p=12434,magazine,"In 2009 and 2010, Russian Railways placed contracts for a total of 54 Desiro RUS vehicles",
+RS-104-013,railroad,Russian Railways,,,https://www.globalrailwayreview.com/?p=12434,magazine,"In 2009 and 2010, Russian Railways placed contracts for a total of 54 Desiro RUS vehicles",
+RS-104-013,maker,Siemens,,,https://en.wikipedia.org/wiki/Lastochka,Wikipedia,"In 2014, manufacturing ES1 on Siemens factory was finished.",
+RS-104-013,last_built,2014,,2014,https://en.wikipedia.org/wiki/Lastochka,Wikipedia,"In 2014, manufacturing ES1 on Siemens factory was finished.",
+RS-104-013,number_built,"54 trains, all built in Germany",,,https://en.wikipedia.org/wiki/Lastochka,Wikipedia,All 54 trains were manufactured in Germany.,
+RS-104-013,price_new,€410 million for 54 trains (2009 contract),EUR,2009,https://en.wikipedia.org/wiki/Lastochka,Wikipedia,54 Siemens Desiro RUS electric trains worth €410 million,
+RS-104-013,track_gauge,"1,520 mm",mm,,https://en.wikipedia.org/wiki/Lastochka,Wikipedia,"1,520 mm (4 ft 11+27⁄32 in) Russian gauge",
+RS-104-013,length,26.031 m end car,m,,https://en.wikipedia.org/wiki/Lastochka,Wikipedia,26.031 m (85 ft 4.8 in) (end car),
+RS-104-013,length,24.8 m intermediate car,m,,https://en.wikipedia.org/wiki/Lastochka,Wikipedia,24.8 m (81 ft 4 in) (intermediate car),
+RS-104-013,weight,"264,000 kg five-car train (loading not stated)",kg,,https://en.wikipedia.org/wiki/Lastochka,Wikipedia,"264,000 kg (582,000 lb) (5 cars, train set)",
+RS-104-013,power,"2,550 kW",kW,,https://en.wikipedia.org/wiki/Lastochka,Wikipedia,"2,550 kW (3,420 hp)",
+RS-104-013,top_speed,maximum: 160 km/h,km/h,,https://www.globalrailwayreview.com/?p=12434,magazine,can reach a top speed of up to 160 kilometers per hour,
+RS-104-013,fuel_or_current,25 kV 50 Hz AC and 3 kV DC,,,https://en.wikipedia.org/wiki/Lastochka,Wikipedia,25 kV 50 Hz AC and 3 kV DC catenary,
+RS-104-013,capacity,"449 per train, suburban version (Wikipedia does not say whether all are seats)",people,,https://en.wikipedia.org/wiki/Lastochka,Wikipedia,ES1 (suburban): 449,
+RS-104-014,name,ES2G Lastochka,,,https://en.wikipedia.org/wiki/Lastochka,Wikipedia,ES2G (suburban): 386,
+RS-104-014,kind,railcar and multiple unit,,,https://www.dp.ru/a/2011/09/07/RZHD_i_Simens_vmeste,magazine,"производство 1,2 тыс. вагонов для электропоездов ""Ласточка"" (Desiro RUS)","production of 1,200 cars for Lastochka (Desiro RUS) electric trains"
+RS-104-014,country,Russia,,,https://www.dp.ru/a/2011/09/07/RZHD_i_Simens_vmeste,magazine,"С 2013 года поезда будут производиться на ООО ""Уральские локомотивы""",From 2013 the trains will be produced at Ural Locomotives LLC
+RS-104-014,railroad,Russian Railways,,,https://www.vedomosti.ru/business/articles/2015/07/03/599103-devalvatsiya-rublya-sdelala-poezda-lastochka-na-30-dorozhe,magazine,РЖД заплатит за 240 электричек «Ласточка» 118 млрд руб. с учетом НДС (495 млн руб. за один поезд),Russian Railways will pay 118 billion roubles including VAT for 240 Lastochka trains (495 million roubles per train)
+RS-104-014,maker,Ural Locomotives,,,https://en.wikipedia.org/wiki/Lastochka,Wikipedia,"On 11 November 2013, Ural Locomotives started manufacturing",
+RS-104-014,first_built,2013 (production began),,2013,https://en.wikipedia.org/wiki/Lastochka,Wikipedia,"On 11 November 2013, Ural Locomotives started manufacturing",
+RS-104-014,number_built,164 ES2G trains (as of July 2023),,2023,https://en.wikipedia.org/wiki/Lastochka,Wikipedia,ES2G: 164,
+RS-104-014,number_built,17 ES2GP trains (as of July 2023),,2023,https://en.wikipedia.org/wiki/Lastochka,Wikipedia,ES2GP: 17,
+RS-104-014,price_new,"495 million roubles per train, including VAT (240 trains, 118 billion roubles, 2015)",RUB,2015,https://www.vedomosti.ru/business/articles/2015/07/03/599103-devalvatsiya-rublya-sdelala-poezda-lastochka-na-30-dorozhe,magazine,РЖД заплатит за 240 электричек «Ласточка» 118 млрд руб. с учетом НДС (495 млн руб. за один поезд),Russian Railways will pay 118 billion roubles including VAT for 240 Lastochka trains (495 million roubles per train)
+RS-104-014,track_gauge,"1,520 mm",mm,,https://en.wikipedia.org/wiki/Lastochka,Wikipedia,"1,520 mm (4 ft 11+27⁄32 in) Russian gauge",
+RS-104-014,length,26.031 m end car,m,,https://en.wikipedia.org/wiki/Lastochka,Wikipedia,26.031 m (85 ft 4.8 in) (end car),
+RS-104-014,length,24.8 m intermediate car,m,,https://en.wikipedia.org/wiki/Lastochka,Wikipedia,24.8 m (81 ft 4 in) (intermediate car),
+RS-104-014,weight,"260,200 kg five-car train (loading not stated)",kg,,https://en.wikipedia.org/wiki/Lastochka,Wikipedia,"260,200 kg (573,600 lb) (5 cars, train set)",
+RS-104-014,power,"2,932 kW",kW,,https://en.wikipedia.org/wiki/Lastochka,Wikipedia,"2,932 kW (3,932 hp)",
+RS-104-014,fuel_or_current,3 kV DC,,,https://en.wikipedia.org/wiki/Lastochka,Wikipedia,"ES2G, ES2GP, ES104: 3 kV DC catenary",
+RS-104-014,capacity,"386 per train, suburban version (Wikipedia does not say whether all are seats)",people,,https://en.wikipedia.org/wiki/Lastochka,Wikipedia,ES2G (suburban): 386,
+RS-104-014,capacity,"346 per train, city version",people,,https://en.wikipedia.org/wiki/Lastochka,Wikipedia,ES2G (city-urban): 346,
+RS-104-015,name,ES104 Finist,,,https://www.dp.ru/a/2025/05/01/novij-jelektropoezd-finist,magazine,"Российский восьмивагонный электропоезд нового поколения ЭС104 ""Финист""","Russian eight-car electric train of the new generation, ES104 Finist"
+RS-104-015,kind,railcar and multiple unit,,,https://www.dp.ru/a/2025/05/01/novij-jelektropoezd-finist,magazine,"Российский восьмивагонный электропоезд нового поколения ЭС104 ""Финист""","Russian eight-car electric train of the new generation, ES104 Finist"
+RS-104-015,country,Russia,,,https://www.dp.ru/a/2025/05/01/novij-jelektropoezd-finist,magazine,"Российский восьмивагонный электропоезд нового поколения ЭС104 ""Финист""","Russian eight-car electric train of the new generation, ES104 Finist"
+RS-104-015,maker,Ural Locomotives,,,https://lib.rgups.ru/site/assets/files/5633/sovremennyi_passazhirskii_podvizhnoi_sostav_dlia_prigorodnogo_soobshche.pdf,other site,производства завода «Уральские локомотивы»,made by the Ural Locomotives works
+RS-104-015,first_built,July 2023 (prototype),,2023,https://lib.rgups.ru/site/assets/files/5633/sovremennyi_passazhirskii_podvizhnoi_sostav_dlia_prigorodnogo_soobshche.pdf,other site,Опытный поезд построен в июле 2023 года,The prototype train was built in July 2023
+RS-104-015,number_built,30 five-car trains delivered (November 2024),,2024,https://www1.ru/news/2024/11/04/zaversilas-priemka-novogo-vosmivagonnogo-elektropoezda-es104-finist.html,magazine,передано уже 30 пятивагонных составов,30 five-car trains have already been handed over
+RS-104-015,top_speed,maximum: 160 km/h,km/h,,https://lib.rgups.ru/site/assets/files/5633/sovremennyi_passazhirskii_podvizhnoi_sostav_dlia_prigorodnogo_soobshche.pdf,other site,позволяющим достигать скорости до 160 км/ч,allowing speeds of up to 160 km/h
+RS-104-015,fuel_or_current,3 kV DC,,,https://en.wikipedia.org/wiki/Lastochka,Wikipedia,"ES2G, ES2GP, ES104: 3 kV DC catenary",
+RS-104-015,capacity,"652 seats, eight-car train",seats,2024,https://www1.ru/news/2024/11/04/zaversilas-priemka-novogo-vosmivagonnogo-elektropoezda-es104-finist.html,magazine,в нем 652 посадочных места,it has 652 seats
+RS-104-015,capacity,"656 places, eight-car train (another newspaper)",seats,2025,https://www.dp.ru/a/2025/05/01/novij-jelektropoezd-finist,magazine,"Восьмивагонная электричка на 656 мест, включая специально оборудованные зоны","The eight-car train with 656 places, including specially equipped areas"
+RS-104-016,name,Velaro RUS (Sapsan),,,https://press.siemens.com/global/en/node/3998,maker,has ordered 13 high-speed Velaro RUS trains,
+RS-104-016,kind,railcar and multiple unit,,,https://press.siemens.com/global/en/node/3998,maker,RZD originally ordered eight Velaro trainsets from Siemens Mobility in 2006,
+RS-104-016,country,Russia,,,https://press.siemens.com/global/en/node/3998,maker,specially designed for the country's broad gauge and extreme temperatures,
+RS-104-016,railroad,Russian Railways,,,https://www.theengineer.co.uk/content/news/siemens-awarded-600-million,magazine,is to supply eight Velaro type high-speed trains to Russian Railways (RZD),
+RS-104-016,maker,Siemens,,,https://press.siemens.com/global/en/node/3998,maker,RZD originally ordered eight Velaro trainsets from Siemens Mobility in 2006,
+RS-104-016,number_built,8 trains ordered in 2006,,2006,https://press.siemens.com/global/en/node/3998,maker,RZD originally ordered eight Velaro trainsets from Siemens Mobility in 2006,
+RS-104-016,number_built,8 more ordered in 2011,,2011,https://press.siemens.com/global/en/node/3998,maker,placed a follow-up order for an additional eight trains in 2011,
+RS-104-016,number_built,13 more ordered in 2019,,2019,https://press.siemens.com/global/en/node/3998,maker,has ordered 13 high-speed Velaro RUS trains,
+RS-104-016,price_new,around €600 million for 8 trains and their maintenance (2006 contract),EUR,2006,https://www.theengineer.co.uk/content/news/siemens-awarded-600-million,magazine,The contract for the trains and the maintenance is worth around €600 million.,
+RS-104-016,price_new,around €1.1 billion for 13 trains with 30 years' maintenance (2019),EUR,2019,https://press.siemens.com/global/en/node/3998,maker,The order has a volume of around €1.1 billion.,
+RS-104-016,track_gauge,"1,520 mm",mm,,https://assets.new.siemens.com/siemens/assets/api/uuid:70d763b9-cfcc-494e-972b-a7e654592acb/velaro_rus_en.pdf,maker,"1,520 mm",
+RS-104-016,length,250 m ten-car train,m,,https://assets.new.siemens.com/siemens/assets/api/uuid:70d763b9-cfcc-494e-972b-a7e654592acb/velaro_rus_en.pdf,maker,Train length 250 m,
+RS-104-016,weight,662 t or 678 t fully occupied (DC-only and two-system versions),t,,https://assets.new.siemens.com/siemens/assets/api/uuid:70d763b9-cfcc-494e-972b-a7e654592acb/velaro_rus_en.pdf,maker,Weight of fully occupied vehicle 662 t 678 t,
+RS-104-016,power,8.0 MW at wheel rim,MW,,https://assets.new.siemens.com/siemens/assets/api/uuid:70d763b9-cfcc-494e-972b-a7e654592acb/velaro_rus_en.pdf,maker,8.0 MW,
+RS-104-016,pulling_force,328 kN maximum starting tractive effort,kN,,https://assets.new.siemens.com/siemens/assets/api/uuid:70d763b9-cfcc-494e-972b-a7e654592acb/velaro_rus_en.pdf,maker,328 kN,
+RS-104-016,top_speed,service: 250 km/h maximum operating speed,km/h,,https://assets.new.siemens.com/siemens/assets/api/uuid:70d763b9-cfcc-494e-972b-a7e654592acb/velaro_rus_en.pdf,maker,Maximum operating speed 250 km/h,
+RS-104-016,fuel_or_current,"3 kV DC, or 3 kV DC and 25 kV AC 50 Hz on the two-system version",,,https://assets.new.siemens.com/siemens/assets/api/uuid:70d763b9-cfcc-494e-972b-a7e654592acb/velaro_rus_en.pdf,maker,"3 kV DC 25 kV AC, 50 Hz",
+RS-104-016,capacity,604 seats per train,seats,,https://assets.new.siemens.com/siemens/assets/api/uuid:70d763b9-cfcc-494e-972b-a7e654592acb/velaro_rus_en.pdf,maker,Total number of seats 604,
+RS-104-017,name,Sokol high-speed train (Sokol-250),,,https://ckb-rubin.ru/en/company_profile/history/projects_shelved/high_speed_electric_train/,maker,Sokol 12-car high-speed train,
+RS-104-017,kind,railcar and multiple unit,,,https://ckb-rubin.ru/en/company_profile/history/projects_shelved/high_speed_electric_train/,maker,High-Speed Electric Train,
+RS-104-017,country,Russia,,,https://ckb-rubin.ru/en/company_profile/history/projects_shelved/high_speed_electric_train/,maker,selected general designer for the first Russian high-speed train,
+RS-104-017,designer,Rubin design bureau (general designer),,,https://ckb-rubin.ru/en/company_profile/history/projects_shelved/high_speed_electric_train/,maker,selected general designer for the first Russian high-speed train,
+RS-104-017,first_built,1999,,1999,https://ckb-rubin.ru/en/company_profile/history/projects_shelved/high_speed_electric_train/,maker,A 6-car pilot model was constructed in 1999.,
+RS-104-017,number_built,one six-car pilot train,,,https://ckb-rubin.ru/en/company_profile/history/projects_shelved/high_speed_electric_train/,maker,A 6-car pilot model was constructed in 1999.,
+RS-104-017,power,four induction motors on each powered car section; no power figure found,,,https://ckb-rubin.ru/en/company_profile/history/projects_shelved/high_speed_electric_train/,maker,four induction motors and static invertors for two supply systems (AC and DC),
+RS-104-017,top_speed,design: 250 km/h,km/h,,https://ckb-rubin.ru/en/company_profile/history/projects_shelved/high_speed_electric_train/,maker,capable of moving at 250 km/h along the then-available rails.,
+RS-104-017,top_speed,trials: up to 236 km/h,km/h,,https://ckb-rubin.ru/en/company_profile/history/projects_shelved/high_speed_electric_train/,maker,with speed up to 236 km/h and power supply from direct current overhead lines.,
+RS-104-017,fuel_or_current,"two supply systems, AC and DC",,,https://ckb-rubin.ru/en/company_profile/history/projects_shelved/high_speed_electric_train/,maker,four induction motors and static invertors for two supply systems (AC and DC),
+RS-104-017,known_faults,brakes overheated and could not be made to work well,,,https://www.techinsider.ru/technologies/1686741-horosh-no-syrovat-za-chto-hvalili-i-rugali-rossiiskii-poezd-pulyu-sokol/,magazine,Не удалось наладить тормозную систему: она перегревалась,The brake system could not be sorted out: it overheated
+RS-104-017,known_faults,25 shortcomings found in tests,,,https://www.techinsider.ru/technologies/1686741-horosh-no-syrovat-za-chto-hvalili-i-rugali-rossiiskii-poezd-pulyu-sokol/,magazine,выявлено 25 таких недостатков,25 such shortcomings were found
+RS-104-017,retired,April 2002 (project stopped),,2002,https://ckb-rubin.ru/en/company_profile/history/projects_shelved/high_speed_electric_train/,maker,in April 2002 the works were stopped,
+RS-104-017,why_replaced,Ministry of Railways funding was suspended,,2002,https://ckb-rubin.ru/en/company_profile/history/projects_shelved/high_speed_electric_train/,maker,funding from the Ministry of Railways suspended,
+RS-104-018,name,EG2Tv Ivolga,,,https://www.railwaygazette.com/traction-and-rolling-stock/prototype-emu-on-test/40707.article,magazine,The first of two prototype EG2Tv electric multiple-units,
+RS-104-018,kind,railcar and multiple unit,,,https://www.railwaygazette.com/traction-and-rolling-stock/prototype-emu-on-test/40707.article,magazine,The first of two prototype EG2Tv electric multiple-units,
+RS-104-018,country,Russia,,,https://tmholding.ru/upload/%D0%91%D1%83%D0%BA%D0%BB%D0%B5%D1%82%20%D0%98%D0%B2%D0%BE%D0%BB%D0%B3%D0%B0.pdf,maker,произвели для России и СНГ,produced for Russia and the CIS
+RS-104-018,maker,Tver Carriage Works (Transmashholding),,,https://en.wikipedia.org/wiki/Ivolga_(train),Wikipedia,produced and manufactured by Transmashholding at Tver Carriage Works (TVZ),
+RS-104-018,first_built,2014,,2014,https://en.wikipedia.org/wiki/Ivolga_(train),Wikipedia,2014–present,
+RS-104-018,number_built,"1,000th car of the family shown in March 2025",,2025,https://www.railvolution.net/news/1-000-cars-for-ivolga-emus,magazine,"On 20 March 2025, the 1,000th car for the Ivolga family was presented in Tver.",
+RS-104-018,number_built,"1326 cars, 122 trains (Wikipedia, page copy dated 4 Sep 2026)",,2026,https://en.wikipedia.org/wiki/Ivolga_(train),Wikipedia,1326 cars (122 trainsets),
+RS-104-018,track_gauge,"1,520 mm",mm,,https://en.wikipedia.org/wiki/Ivolga_(train),Wikipedia,"1,520 mm (4 ft 11+27⁄32 in)",
+RS-104-018,length,"23,800 mm end car",mm,,https://en.wikipedia.org/wiki/Ivolga_(train),Wikipedia,"23,800 mm (78 ft 1 in) (end cars)",
+RS-104-018,length,"22,800 mm intermediate car",mm,,https://en.wikipedia.org/wiki/Ivolga_(train),Wikipedia,"22,800 mm (74 ft 10 in) (intermediate cars)",
+RS-104-018,weight,"55,500 kg end car of the first version (loading not stated)",kg,,https://en.wikipedia.org/wiki/Ivolga_(train),Wikipedia,"55,500 kg (122,400 lb) (end cars)",
+RS-104-018,power,"2,400 kW with two motor cars",kW,,https://en.wikipedia.org/wiki/Ivolga_(train),Wikipedia,"2,400 kW (3,200 hp) (2 motor cars)",
+RS-104-018,power,"6,000 kW with five motor cars",kW,,https://en.wikipedia.org/wiki/Ivolga_(train),Wikipedia,"6,000 kW (8,000 hp) (5 motor cars)",
+RS-104-018,top_speed,maximum: 120 km/h (Ivolga 1.0),km/h,,https://tmholding.ru/upload/%D0%91%D1%83%D0%BA%D0%BB%D0%B5%D1%82%20%D0%98%D0%B2%D0%BE%D0%BB%D0%B3%D0%B0.pdf,maker,до 120 км/ч,up to 120 km/h
+RS-104-018,top_speed,maximum: 160 km/h (Ivolga 2.0 and 3.0),km/h,,https://tmholding.ru/upload/%D0%91%D1%83%D0%BA%D0%BB%D0%B5%D1%82%20%D0%98%D0%B2%D0%BE%D0%BB%D0%B3%D0%B0.pdf,maker,до 160 км/ч,up to 160 km/h
+RS-104-018,fuel_or_current,3 kV DC,,,https://www.railwaygazette.com/traction-and-rolling-stock/prototype-emu-on-test/40707.article,magazine,The prototype is a five-car 3 kV DC unit with 226 seats.,
+RS-104-018,capacity,"226 seats, five-car prototype",seats,2015,https://www.railwaygazette.com/traction-and-rolling-stock/prototype-emu-on-test/40707.article,magazine,The prototype is a five-car 3 kV DC unit with 226 seats.,
+RS-104-018,capacity,"1916 people including 328 seats, six-car Ivolga 1.0",people,,https://en.wikipedia.org/wiki/Ivolga_(train),Wikipedia,"1916, incl. 328 seats (6-car, v. 1.0)",
+RS-104-019,name,ESh2 double-deck train (Stadler KISS for Aeroexpress),,,https://railwaygazette.com/passenger/aeroexpress-kiss-emus-enter-revenue-service/45433.article,magazine,Stadler Kiss double-deck electric multiple-units,
+RS-104-019,kind,railcar and multiple unit,,,https://railwaygazette.com/passenger/aeroexpress-kiss-emus-enter-revenue-service/45433.article,magazine,Stadler Kiss double-deck electric multiple-units,
+RS-104-019,country,Russia,,,https://en.wikipedia.org/wiki/Eurasia_(train),Wikipedia,Aeroexpress,
+RS-104-019,railroad,Aeroexpress,,,https://en.wikipedia.org/wiki/Eurasia_(train),Wikipedia,Aeroexpress,
+RS-104-019,maker,Stadler,,,https://railwaygazette.com/passenger/aeroexpress-kiss-emus-enter-revenue-service/45433.article,magazine,Stadler Kiss double-deck electric multiple-units,
+RS-104-019,number_built,25 trains in the original order (16 four-car and nine six-car); later cut for Aeroexpress,,2013,https://railwaynews.net/stadler-supplies-double-decker-trains-for-aeroexpress.html,magazine,The order includes 16 four-car and nine six-car train sets based on Stadler's KISS family,
+RS-104-019,price_new,"€350m, original order",EUR,,https://railwaygazette.com/passenger/aeroexpress-kiss-emus-enter-revenue-service/45433.article,magazine,€350m order,
+RS-104-019,price_new,"€184m, reduced order of 2016",EUR,2016,https://railwaygazette.com/passenger/aeroexpress-kiss-emus-enter-revenue-service/45433.article,magazine,worth €184m,
+RS-104-019,price_new,385.31 million euros for 118 cars (Wikipedia),EUR,,https://en.wikipedia.org/wiki/Eurasia_(train),Wikipedia,385.31 million euros,
+RS-104-019,track_gauge,1520 mm,mm,,https://railwaygazette.com/passenger/aeroexpress-kiss-emus-enter-revenue-service/45433.article,magazine,1520 mm gauge,
+RS-104-019,top_speed,maximum: 160 km/h,km/h,,https://railwaygazette.com/passenger/aeroexpress-kiss-emus-enter-revenue-service/45433.article,magazine,maximum speed of 160 km/h,
+RS-104-019,fuel_or_current,3 kV DC,,,https://railwaygazette.com/passenger/aeroexpress-kiss-emus-enter-revenue-service/45433.article,magazine,3 kV DC units,
+RS-104-021,name,ACh2 (printed as class AC2),,,https://admin.skodagroup.com/wp-content/uploads/2021/07/Diesel-Motor-Unit-Class-Ach2-Soviet-Union-_-References-_-SKODA-VAGONKA-3.pdf,maker,Type Diesel motor unit Class AC2,
+RS-104-021,kind,railcar and multiple unit,,,https://admin.skodagroup.com/wp-content/uploads/2021/07/Diesel-Motor-Unit-Class-Ach2-Soviet-Union-_-References-_-SKODA-VAGONKA-3.pdf,maker,Type Diesel motor unit Class AC2,
+RS-104-021,country,Soviet Union,,,https://admin.skodagroup.com/wp-content/uploads/2021/07/Diesel-Motor-Unit-Class-Ach2-Soviet-Union-_-References-_-SKODA-VAGONKA-3.pdf,maker,"Operator Soviet Union Railways, SŽD",
+RS-104-021,railroad,Soviet Union Railways (SŽD),,,https://admin.skodagroup.com/wp-content/uploads/2021/07/Diesel-Motor-Unit-Class-Ach2-Soviet-Union-_-References-_-SKODA-VAGONKA-3.pdf,maker,"Operator Soviet Union Railways, SŽD",
+RS-104-021,maker,Vagonka Studénka,,1983-1984,https://admin.skodagroup.com/wp-content/uploads/2021/07/Diesel-Motor-Unit-Class-Ach2-Soviet-Union-_-References-_-SKODA-VAGONKA-3.pdf,maker,First two prototype train-sets were delivered from Vagonka Studenka in years 1983-1984,
+RS-104-021,first_built,1983 (delivery of prototypes),,1983,https://admin.skodagroup.com/wp-content/uploads/2021/07/Diesel-Motor-Unit-Class-Ach2-Soviet-Union-_-References-_-SKODA-VAGONKA-3.pdf,maker,First two prototype train-sets were delivered from Vagonka Studenka in years 1983-1984,
+RS-104-021,last_built,1991 (end of delivery term),,1991,https://admin.skodagroup.com/wp-content/uploads/2021/07/Diesel-Motor-Unit-Class-Ach2-Soviet-Union-_-References-_-SKODA-VAGONKA-3.pdf,maker,Term of delivery 1983 - 1991,
+RS-104-021,last_built,series deliveries 1988-1990,,1990,https://admin.skodagroup.com/wp-content/uploads/2021/07/Diesel-Motor-Unit-Class-Ach2-Soviet-Union-_-References-_-SKODA-VAGONKA-3.pdf,maker,series deliveries started in 1988-1990,
+RS-104-021,number_built,"122 vehicles, all copies",,,https://admin.skodagroup.com/wp-content/uploads/2021/07/Diesel-Motor-Unit-Class-Ach2-Soviet-Union-_-References-_-SKODA-VAGONKA-3.pdf,maker,Number of vehicles 122 pcs,
+RS-104-021,track_gauge,1520 mm,mm,,https://admin.skodagroup.com/wp-content/uploads/2021/07/Diesel-Motor-Unit-Class-Ach2-Soviet-Union-_-References-_-SKODA-VAGONKA-3.pdf,maker,Track gauge 1520 mm,
+RS-104-021,length,75000 (no unit printed),,,https://admin.skodagroup.com/wp-content/uploads/2021/07/Diesel-Motor-Unit-Class-Ach2-Soviet-Union-_-References-_-SKODA-VAGONKA-3.pdf,maker,Lenght 75000,
+RS-104-021,power,736 kW,kW,,https://admin.skodagroup.com/wp-content/uploads/2021/07/Diesel-Motor-Unit-Class-Ach2-Soviet-Union-_-References-_-SKODA-VAGONKA-3.pdf,maker,Power 736 kW,
+RS-104-021,top_speed,maximum: 120 km/h,km/h,,https://admin.skodagroup.com/wp-content/uploads/2021/07/Diesel-Motor-Unit-Class-Ach2-Soviet-Union-_-References-_-SKODA-VAGONKA-3.pdf,maker,Maximum speed 120 kmph,
+RS-104-021,capacity,316 seats,,,https://admin.skodagroup.com/wp-content/uploads/2021/07/Diesel-Motor-Unit-Class-Ach2-Soviet-Union-_-References-_-SKODA-VAGONKA-3.pdf,maker,Number of seats 316,
+RS-104-022,name,RA-3 diesel railbus,,,https://www.railtech.com/?p=11160,magazine,The RA-3 diesel railbus was designed by TMH Engineering (also a part of Transmashholding).,
+RS-104-022,kind,railcar and multiple unit,,2020,https://www.railvolution.net/news/a-three-car-class-ra3-authorised,magazine,On 7 February 2020 Transmashholding announced that its new Metrovagonmash-built three-car Class RA-3 DMU,
+RS-104-022,country,Russia,,,https://fas.gov.ru/news/31415/export_to_file.pdf,other site,ФАС России утвердила ставки аренды для новых серий вагонов и рельсовых автобусов РА-3,FAS Russia has approved rental rates for new series of cars and RA-3 railbuses
+RS-104-022,railroad,"TsPPK, first order",,2018,https://www.railvolution.net/news/a-three-car-class-ra3-authorised,magazine,"The first order for RA3 DMUs was placed by TsPPK, this announced on 5 December 2018,",
+RS-104-022,maker,Metrovagonmash (Transmashholding),,,https://www.railtech.com/?p=11160,magazine,"Metrovagonmash, a subsidiary of Transmashholding, is constructing a new type of diesel railbus RA-3.",
+RS-104-022,designer,TMH Engineering,,,https://www.railtech.com/?p=11160,magazine,The RA-3 diesel railbus was designed by TMH Engineering (also a part of Transmashholding).,
+RS-104-022,designer,Italdesign contributed,,,https://www.italdesign.it/railbus-ra-3-the-new-convenient-and-technological-mobility-project-for-unelectrified-railways/,other site,contributed to the design of the train.,
+RS-104-022,first_built,2019 (first prototype presented),,2019,https://www.railvolution.net/news/a-three-car-class-ra3-authorised,magazine,"In February 2019 MVM presented the first prototype, RA3-001",
+RS-104-022,number_built,45 trains delivered (as reported in 2020),,2020,https://www.railvolution.net/news/more-ra3-dmus-for-sakhalin,magazine,the company has delivered 45 Class RA3 DMUs in total,
+RS-104-022,power,two 360 kW engines per train,kW,,https://www.railvolution.net/news/a-three-car-class-ra3-authorised,magazine,both are powered by two 360 kW MTU 6H 1800 R83P diesel engines with electric power transmission.,
+RS-104-022,top_speed,maximum: 120 km/h,km/h,,https://www.railwaygazette.com/traction-and-rolling-stock/central-ppk-orders-metrovagonmash-dmus/47773.article,magazine,"The RA-3 offers a maximum speed of 120 km/h, compared to 100 km/h for older designs, with improved crashworthiness.",
+RS-104-022,capacity,133 seats (two-car train),,,https://www.railvolution.net/news/a-three-car-class-ra3-authorised,magazine,are fitted with 133 seats,
+RS-104-022,capacity,229 seats (three-car train),,,https://www.railvolution.net/news/a-three-car-class-ra3-authorised,magazine,have 229 seats and will be able to accommodate up to 377 standing passengers,
+RS-104-023,name,RA-2 (model 750),,2007,https://eanews.ru/rossiya/20070801095319/otkryto-uskorennoe-passazhirskoe-soobschenie-po-marshrutu-sverdlovsk-passazhirskiy-chelyabinsk,magazine,Рельсовый автобус РА-2 модели 750,"Railbus RA-2, model 750"
+RS-104-023,kind,railcar and multiple unit,,2007,https://eanews.ru/rossiya/20070801095319/otkryto-uskorennoe-passazhirskoe-soobschenie-po-marshrutu-sverdlovsk-passazhirskiy-chelyabinsk,magazine,Рельсовый автобус РА-2 модели 750,"Railbus RA-2, model 750"
+RS-104-023,country,Russia,,,https://en.wikipedia.org/wiki/RA2_Multiple_Unit,Wikipedia,"Metrovagonmash, Russia",
+RS-104-023,maker,Metrovagonmash (Transmashholding),,2007,https://eanews.ru/rossiya/20070801095319/otkryto-uskorennoe-passazhirskoe-soobschenie-po-marshrutu-sverdlovsk-passazhirskiy-chelyabinsk,magazine,завод «Метровагонмаш» (ОАО «Трансмашхолдинг»),the Metrovagonmash works (OAO Transmashholding)
+RS-104-023,first_built,2005,,2005,https://en.wikipedia.org/wiki/RA2_Multiple_Unit,Wikipedia,2005–2015,
+RS-104-023,last_built,2015,,2015,https://en.wikipedia.org/wiki/RA2_Multiple_Unit,Wikipedia,2005–2015,
+RS-104-023,number_built,"at least 115, all copies",,,https://en.wikipedia.org/wiki/RA2_Multiple_Unit,Wikipedia,at least 115,
+RS-104-023,length,70 m (train of basic make-up),m,,https://tatarstan.ru/file/press_release/pr_2597.doc,other site,70,
+RS-104-023,weight,empty: end car 44 t,t,,https://tatarstan.ru/file/press_release/pr_2597.doc,other site,44,
+RS-104-023,weight,empty: trailer car 43 t,t,,https://tatarstan.ru/file/press_release/pr_2597.doc,other site,43,
+RS-104-023,weight,trailer car 37 t,t,,https://en.wikipedia.org/wiki/RA2_Multiple_Unit,Wikipedia,Trailer cars: 37 t (36 long tons; 41 short tons),
+RS-104-023,power,315 x 3 kW,kW,,https://tatarstan.ru/file/press_release/pr_2597.doc,other site,315х3,
+RS-104-023,power,2 x 350 kW,kW,,https://en.wikipedia.org/wiki/RA2_Multiple_Unit,Wikipedia,2 × 350 kW (470 hp),
+RS-104-023,top_speed,design: 100 km/h,km/h,,https://tatarstan.ru/file/press_release/pr_2597.doc,other site,100,
+RS-104-023,capacity,222 seats (whole train),,,https://tatarstan.ru/file/press_release/pr_2597.doc,other site,222,
+RS-104-023,capacity,68 seats (end car),,,https://tatarstan.ru/file/press_release/pr_2597.doc,other site,68,
+RS-104-023,capacity,86 seats (trailer car),,,https://tatarstan.ru/file/press_release/pr_2597.doc,other site,86,
+RS-104-024,name,RA-1 railbus,,2009,https://eanews.ru/rossiya/20090127143602/na-uchastke-sterlitamak-salavat-nachal-kursirovat-zheleznodorozhnyy-avtobus,magazine,Рельсовые автобусы РА-1 могут эксплуатироваться в составе поезда из трех-шести вагонов,RA-1 railbuses can be run in trains of three to six cars
+RS-104-024,kind,railcar and multiple unit,,2009,https://eanews.ru/rossiya/20090127143602/na-uchastke-sterlitamak-salavat-nachal-kursirovat-zheleznodorozhnyy-avtobus,magazine,Рельсовые автобусы РА-1 могут эксплуатироваться в составе поезда из трех-шести вагонов,RA-1 railbuses can be run in trains of three to six cars
+RS-104-024,country,Russia,,2000,https://en.wikipedia.org/wiki/RA1_(railbus),Wikipedia,First unit was operated in motor-car depot South-Eastern Railway since August 2000.,
+RS-104-024,railroad,South-Eastern Railway (first unit),,2000,https://en.wikipedia.org/wiki/RA1_(railbus),Wikipedia,First unit was operated in motor-car depot South-Eastern Railway since August 2000.,
+RS-104-024,maker,Metrovagonmash,,,https://en.wikipedia.org/wiki/RA1_(railbus),Wikipedia,Metrowagonmash,
+RS-104-024,first_built,1997,,1997,https://en.wikipedia.org/wiki/RA1_(railbus),Wikipedia,Only three copies of this bus were issued for the first 4 years of production (1997-2002).,
+RS-104-024,number_built,"173, all copies",,,https://en.wikipedia.org/wiki/RA1_(railbus),Wikipedia,173,
+RS-104-024,track_gauge,"1,520 mm",mm,,https://en.wikipedia.org/wiki/RA1_(railbus),Wikipedia,"1,520 mm (4 ft 11+27⁄32 in)",
+RS-104-024,power,315 kW,kW,2009,https://eanews.ru/rossiya/20090127143602/na-uchastke-sterlitamak-salavat-nachal-kursirovat-zheleznodorozhnyy-avtobus,magazine,дизельным двигателем Mercedes мощностью 315 кВт,with a Mercedes diesel engine of 315 kW
+RS-104-024,pulling_force,140 kN,kN,,https://en.wikipedia.org/wiki/RA1_(railbus),Wikipedia,"140 kN (31,500 lbf)",
+RS-104-024,top_speed,maximum: 120 km/h,km/h,2009,https://eanews.ru/rossiya/20090127143602/na-uchastke-sterlitamak-salavat-nachal-kursirovat-zheleznodorozhnyy-avtobus,magazine,способный развивать скорость до 120 километров в час,able to reach a speed of up to 120 kilometres per hour
+RS-104-024,capacity,74 seats per car,,2009,https://eanews.ru/rossiya/20090127143602/na-uchastke-sterlitamak-salavat-nachal-kursirovat-zheleznodorozhnyy-avtobus,magazine,В салоне каждого автобуса – 74 сидячих места,There are 74 seats in the saloon of each railbus
+RS-104-025,name,AS-1A service railcar,,,https://stalin-line.by/en/avtomotrisa-as-1a-na-linii-stalina/,museum,"Belarusian Railway has donated an AS-1A railcar (Service Railcar, Type 1, Version A).",
+RS-104-025,kind,railcar and multiple unit,,,https://stalin-line.by/en/avtomotrisa-as-1a-na-linii-stalina/,museum,"In essence, it is a powered, self-propelled railway vehicle used to carry passengers or railway maintenance personnel.",
+RS-104-025,country,Soviet Union,,1964,https://stalin-line.by/en/avtomotrisa-as-1a-na-linii-stalina/,museum,built in the Soviet Union from 1964 to 1980 at the Locomotive and Carriage Repair Plant,
+RS-104-025,railroad,Belarusian Railway (donor of the displayed car),,,https://stalin-line.by/en/avtomotrisa-as-1a-na-linii-stalina/,museum,"Belarusian Railway has donated an AS-1A railcar (Service Railcar, Type 1, Version A).",
+RS-104-025,maker,"Locomotive and Carriage Repair Plant, Velikiye Luki",,,https://stalin-line.by/en/avtomotrisa-as-1a-na-linii-stalina/,museum,built in the Soviet Union from 1964 to 1980 at the Locomotive and Carriage Repair Plant,
+RS-104-025,maker,in Velikiye Luki,,,https://stalin-line.by/en/avtomotrisa-as-1a-na-linii-stalina/,museum,in Velikiye Luki.,
+RS-104-025,first_built,1964,,1964,https://stalin-line.by/en/avtomotrisa-as-1a-na-linii-stalina/,museum,built in the Soviet Union from 1964 to 1980 at the Locomotive and Carriage Repair Plant,
+RS-104-025,last_built,1980,,1980,https://stalin-line.by/en/avtomotrisa-as-1a-na-linii-stalina/,museum,built in the Soviet Union from 1964 to 1980 at the Locomotive and Carriage Repair Plant,
+RS-104-025,number_built,"2,143, all copies",,,https://stalin-line.by/en/avtomotrisa-as-1a-na-linii-stalina/,museum,"A total of 2,143 AS-1A railcars were built.",
+RS-104-025,power,70 hp,hp,,https://stalin-line.by/en/avtomotrisa-as-1a-na-linii-stalina/,museum,It is powered by a 70 hp engine from a GAZ-51 vehicle.,
+RS-104-025,top_speed,maximum: 82 km/h,km/h,,https://stalin-line.by/en/avtomotrisa-as-1a-na-linii-stalina/,museum,Its maximum speed is 82 km/h and its load capacity is 2.4 tonnes.,
+RS-104-025,fuel_or_current,GAZ-51 road vehicle engine,,,https://stalin-line.by/en/avtomotrisa-as-1a-na-linii-stalina/,museum,It is powered by a 70 hp engine from a GAZ-51 vehicle.,
+RS-104-025,capacity,load: 2.4 tonnes,tonnes,,https://stalin-line.by/en/avtomotrisa-as-1a-na-linii-stalina/,museum,Its maximum speed is 82 km/h and its load capacity is 2.4 tonnes.,
+RS-104-025,what_it_pulled,passengers or railway maintenance personnel,,,https://stalin-line.by/en/avtomotrisa-as-1a-na-linii-stalina/,museum,"In essence, it is a powered, self-propelled railway vehicle used to carry passengers or railway maintenance personnel.",
+RS-104-025,survivors_today,"one displayed at the Stalin Line, Belarus (page read 2026-12-26)",,2026,https://stalin-line.by/en/avtomotrisa-as-1a-na-linii-stalina/,museum,"Belarusian Railway has donated an AS-1A railcar (Service Railcar, Type 1, Version A).",
+RS-104-026,name,DP-M,,,https://www.railwaygazette.com/stadler-power-module-for-russian-dmu/38753.article,magazine,RUSSIA: Metrowagonmash has developed a prototype DP-M diesel multiple-unit jointly with Stadler.,
+RS-104-026,kind,railcar and multiple unit,,,https://www.railwaygazette.com/stadler-power-module-for-russian-dmu/38753.article,magazine,RUSSIA: Metrowagonmash has developed a prototype DP-M diesel multiple-unit jointly with Stadler.,
+RS-104-026,country,Russia,,,https://www.railwaygazette.com/stadler-power-module-for-russian-dmu/38753.article,magazine,RUSSIA: Metrowagonmash has developed a prototype DP-M diesel multiple-unit jointly with Stadler.,
+RS-104-026,railroad,Central Suburban Passenger Company,,,https://www.railway-technology.com/news/newsmetrovagonmash-to-deliver-new-class-dp-m-dmus-to-cspc-4766837/,magazine,OAO Metrovagonmash (MVM) has signed a contract with OJSC Central Suburban Passenger Company,
+RS-104-026,maker,"Metrovagonmash, jointly with Stadler",,,https://www.railwaygazette.com/stadler-power-module-for-russian-dmu/38753.article,magazine,RUSSIA: Metrowagonmash has developed a prototype DP-M diesel multiple-unit jointly with Stadler.,
+RS-104-026,first_built,2013 (ready for trials),,2013,https://www.techinsider.ru/technologies/1617313-gde-v-rossii-rabotaet-takoi-poezd-vot-neskolko-faktov-o-zagadochnom-dp-m/,magazine,был готов к 2013 году,was ready by 2013
+RS-104-026,wheel_arrangement,power section with four axles,,,https://www.railwaygazette.com/stadler-power-module-for-russian-dmu/38753.article,magazine,"However the Russian GTW+ version is larger, with four rather than two axles on the powered section.",
+RS-104-026,power,1.12 MW,MW,,https://railwaygazette.com/traction-and-rolling-stock/central-suburban-passenger-co-orders-gtw-dmu/41866.article,magazine,1·12 MW Cummins engine,
+RS-104-026,top_speed,design: 160 km/h on intercity lines,km/h,,https://www.techinsider.ru/technologies/1617313-gde-v-rossii-rabotaet-takoi-poezd-vot-neskolko-faktov-o-zagadochnom-dp-m/,magazine,На междугородных линиях он мог перевозить до 1188 пассажиров со скоростью 160 км/ч.,On intercity lines it could carry up to 1188 passengers at 160 km/h.
+RS-104-026,capacity,652 seats (five-car train),,,https://railwaygazette.com/traction-and-rolling-stock/central-suburban-passenger-co-orders-gtw-dmu/41866.article,magazine,five cars with a total of 652 seats,
+RS-104-026,retired,entered service in 2016,,2016,https://www.techinsider.ru/technologies/1617313-gde-v-rossii-rabotaet-takoi-poezd-vot-neskolko-faktov-o-zagadochnom-dp-m/,magazine,"В 2016 году первый состав ДП-М, прошел испытания и начал ходить на пригородных линиях",In 2016 the first DP-M set passed its trials and began running on suburban lines
+RS-104-026,retired,withdrawn 3 years later,,,https://www.techinsider.ru/technologies/1617313-gde-v-rossii-rabotaet-takoi-poezd-vot-neskolko-faktov-o-zagadochnom-dp-m/,magazine,всего 3 года спустя его сняли без объяснения причин,just 3 years later it was withdrawn without explanation
+RS-104-027,name,SVL turbojet laboratory railcar,,1970,https://www.gw2ru.com/articles/2817-train-jet-engine,magazine,"The wagon was ready on October 20, 1970.",
+RS-104-027,kind,railcar and multiple unit,,1970,https://www.gw2ru.com/articles/2817-train-jet-engine,magazine,"The wagon was ready on October 20, 1970.",
+RS-104-027,country,Soviet Union,,,https://www.techinsider.ru/technologies/9077-dorogi-ognedyshashchego-poezda-reaktivnyy-poezd/,magazine,Калининский вагоностроительный завод,Kalinin Carriage Works
+RS-104-027,maker,Kalinin Carriage Works (now Tver Carriage Works),,,https://www.gw2ru.com/articles/2817-train-jet-engine,magazine,the Kalininsky Carriage Works designed its own train,
+RS-104-027,first_built,1970,,1970,https://www.gw2ru.com/articles/2817-train-jet-engine,magazine,"The wagon was ready on October 20, 1970.",
+RS-104-027,track_gauge,1520 mm,mm,,https://www.techinsider.ru/technologies/9077-dorogi-ognedyshashchego-poezda-reaktivnyy-poezd/,magazine,рекордную для колеи 1520 мм скорость 249 км/ч,a record speed of 249 km/h for 1520 mm gauge
+RS-104-027,weight,59 tons,tons,,https://www.gw2ru.com/articles/2817-train-jet-engine,magazine,Weighing 59 tons,
+RS-104-027,weight,including six tons of kerosene,tons,,https://www.gw2ru.com/articles/2817-train-jet-engine,magazine,the supply of kerosine accounting for six of those tons.,
+RS-104-027,power,two AI-25 turbojet engines,,,https://www.gw2ru.com/articles/2817-train-jet-engine,magazine,A couple of AI-25 engines,
+RS-104-027,pulling_force,1500 kgf thrust from each engine,kgf,,https://www.techinsider.ru/technologies/9077-dorogi-ognedyshashchego-poezda-reaktivnyy-poezd/,magazine,с тягой 1500 кгс каждый,with a thrust of 1500 kgf each
+RS-104-027,top_speed,record: 249 km/h (274 km/h according to others),km/h,,https://www.gw2ru.com/articles/2817-train-jet-engine,magazine,"a record speed of 249 km/h (274 km/h, according to others)",
+RS-104-027,top_speed,record: 249 km/h,km/h,,https://www.techinsider.ru/technologies/9077-dorogi-ognedyshashchego-poezda-reaktivnyy-poezd/,magazine,рекордную для колеи 1520 мм скорость 249 км/ч,a record speed of 249 km/h for 1520 mm gauge
+RS-104-027,fuel_or_current,kerosene,,,https://www.gw2ru.com/articles/2817-train-jet-engine,magazine,the supply of kerosine accounting for six of those tons.,
+RS-104-027,retired,tests ran 1971-1975,,1975,https://www.techinsider.ru/technologies/9077-dorogi-ognedyshashchego-poezda-reaktivnyy-poezd/,magazine,в 1971—1975 годах,in 1971-1975
+RS-104-027,retired,mothballed,,,https://www.gw2ru.com/articles/2817-train-jet-engine,magazine,it was mothballed and eventually began to gather rust at the station of Doroshikha in the Tver Region.,
+RS-104-027,why_replaced,the railway needed major upgrading,,,https://www.gw2ru.com/articles/2817-train-jet-engine,magazine,was not able to handle high-speed trains and required major upgrading.,
+RS-104-027,survivors_today,nose kept as a monument (stored copy of 2026-11-18),,2008,https://www.gw2ru.com/articles/2817-train-jet-engine,magazine,as a commemorative stele in honor of the 110th anniversary of the Tver Carriage Works.,
+RS-104-028,name,Abakovsky aerowagon,,,https://rodina-history.ru/2021/07/24/tovarishch-artyom-smert-v-aerovagone.html,magazine,"По одним данным, аэровагон строили в Тамбове, по другим - в столице.","By some accounts the aerowagon was built in Tambov, by others in the capital."
+RS-104-028,kind,railcar and multiple unit,,1921,https://rodina-history.ru/2021/07/24/tovarishch-artyom-smert-v-aerovagone.html,magazine,В 1921 году он предложил построить новое передвижное средство для железных дорог,In 1921 he proposed building a new means of transport for the railways
+RS-104-028,country,Russia,,1921,https://rodina-history.ru/2021/07/24/tovarishch-artyom-smert-v-aerovagone.html,magazine,"По одним данным, аэровагон строили в Тамбове, по другим - в столице.","By some accounts the aerowagon was built in Tambov, by others in the capital."
+RS-104-028,maker,Tambov or Moscow (accounts differ),,,https://rodina-history.ru/2021/07/24/tovarishch-artyom-smert-v-aerovagone.html,magazine,"По одним данным, аэровагон строили в Тамбове, по другим - в столице.","By some accounts the aerowagon was built in Tambov, by others in the capital."
+RS-104-028,designer,Valerian Abakovsky,,,https://en.wikipedia.org/wiki/Aerowagon,Wikipedia,"invented by Valerian Abakovsky, a Soviet engineer from Latvia",
+RS-104-028,first_built,1921 (proposal),,1921,https://rodina-history.ru/2021/07/24/tovarishch-artyom-smert-v-aerovagone.html,magazine,В 1921 году он предложил построить новое передвижное средство для железных дорог,In 1921 he proposed building a new means of transport for the railways
+RS-104-028,first_built,1917,,1917,https://en.wikipedia.org/wiki/Aerowagon,Wikipedia,1917,
+RS-104-028,number_built,1,,,https://en.wikipedia.org/wiki/Aerowagon,Wikipedia,1,
+RS-104-028,power,aircraft engine,,,https://rodina-history.ru/2021/07/24/tovarishch-artyom-smert-v-aerovagone.html,magazine,"Машину оснастили авиационным двигателем, который установили впереди кабины.","The machine was fitted with an aircraft engine, mounted ahead of the cab."
+RS-104-028,power,two-blade wooden propeller nearly three metres across,m,,https://rodina-history.ru/2021/07/24/tovarishch-artyom-smert-v-aerovagone.html,magazine,деревянный двухлопастный винт диаметром почти три метра,a two-blade wooden propeller almost three metres in diameter
+RS-104-028,top_speed,maximum: 140 km/h,km/h,,https://en.wikipedia.org/wiki/Aerowagon,Wikipedia,It produced speeds of up to 140 kilometres per hour (87 miles per hour).,
+RS-104-028,top_speed,on its last trip: 80-85 km/h,km/h,1921,https://rodina-history.ru/2021/07/24/tovarishch-artyom-smert-v-aerovagone.html,magazine,Увеличили скорость до 80-85 километров в час.,The speed was raised to 80-85 kilometres per hour.
+RS-104-028,capacity,20-25 people (whole car),,,https://rodina-history.ru/2021/07/24/tovarishch-artyom-smert-v-aerovagone.html,magazine,размеры позволяли перевозить до 20-25 человек.,its size allowed up to 20-25 people to be carried.
+RS-104-028,known_faults,"derailment on 24 July 1921, 6 of 22 aboard killed",,1921,https://en.wikipedia.org/wiki/Aerowagon,Wikipedia,killing six of the 22 people on board.,
+RS-104-028,known_faults,6 of 22 killed,,1921,https://rodina-history.ru/2021/07/24/tovarishch-artyom-smert-v-aerovagone.html,magazine,Из находившихся в вагоне 22 чел. убито 6,Of the 22 people in the car 6 were killed
+RS-104-028,retired,1921 (destroyed),,1921,https://en.wikipedia.org/wiki/Aerowagon,Wikipedia,1921 (destroyed),
+RS-104-029,country,Soviet Union,,,https://en.wikipedia.org/wiki/D1_multiple_unit,Wikipedia,built in 1960s-1980s by Hungarian producer Ganz-MAVAG for Soviet railways.,
+RS-104-029,railroad,Soviet railways,,,https://en.wikipedia.org/wiki/D1_multiple_unit,Wikipedia,built in 1960s-1980s by Hungarian producer Ganz-MAVAG for Soviet railways.,
+RS-104-029,maker,Ganz-MÁVAG,,,https://en.wikipedia.org/wiki/D1_multiple_unit,Wikipedia,built in 1960s-1980s by Hungarian producer Ganz-MAVAG for Soviet railways.,
+RS-104-029,first_built,1960s,,,https://en.wikipedia.org/wiki/D1_multiple_unit,Wikipedia,built in 1960s-1980s by Hungarian producer Ganz-MAVAG for Soviet railways.,
+RS-104-029,last_built,1980s,,,https://en.wikipedia.org/wiki/D1_multiple_unit,Wikipedia,built in 1960s-1980s by Hungarian producer Ganz-MAVAG for Soviet railways.,
+RS-104-029,name,D1,,,https://en.wikipedia.org/wiki/D1_multiple_unit,Wikipedia,"for D1 units (as D1M), with most of the parts changed, including installation of a new engine by Volvo Penta.",
+RS-104-029,kind,railcar and multiple unit,,,https://en.wikipedia.org/wiki/D1_multiple_unit,Wikipedia,"for D1 units (as D1M), with most of the parts changed, including installation of a new engine by Volvo Penta.",
+RS-104-029,track_gauge,"1,520 mm",mm,,https://en.wikipedia.org/wiki/D1_multiple_unit,Wikipedia,"1,520 mm (4 ft 11+27⁄32 in) Russian gauge",
+RS-104-030,name,DR1 diesel train,,,https://en.wikipedia.org/wiki/DR1_diesel_train,Wikipedia,each DR1 train was equipped with only one type of seat.,
+RS-104-030,kind,railcar and multiple unit,,1963,https://railroads.dot.gov/sites/fra.dot.gov/files/fra_net/14640/Report%20of%20August%201977%20US%20Railroad%20Delegations%20Visit%20to%20the%20USSR%20To%20Study%20Soviet%20Rolling%20Stock%20Technology%20Sept%201979.pdf,other site,developed a diesel train,
+RS-104-030,country,Soviet Union,,1963,https://railroads.dot.gov/sites/fra.dot.gov/files/fra_net/14640/Report%20of%20August%201977%20US%20Railroad%20Delegations%20Visit%20to%20the%20USSR%20To%20Study%20Soviet%20Rolling%20Stock%20Technology%20Sept%201979.pdf,other site,developed a diesel train,
+RS-104-030,railroad,Samara commuter services,,2012,https://en.wikipedia.org/wiki/DR1_diesel_train,Wikipedia,were withdrawn from Samara commuter services in 2012.,
+RS-104-030,railroad,Kaliningrad commuter services,,2016,https://en.wikipedia.org/wiki/DR1_diesel_train,Wikipedia,were withdrawn from Kaliningrad commuter services in 2016.,
+RS-104-030,maker,Rīgas Vagonbūves Rūpnīca,,,https://en.wikipedia.org/wiki/DR1_diesel_train,Wikipedia,was manufactured by Rīgas Vagonbūves Rūpnīca from 1963 to 1998.,
+RS-104-030,first_built,1963,,1963,https://en.wikipedia.org/wiki/DR1_diesel_train,Wikipedia,was manufactured by Rīgas Vagonbūves Rūpnīca from 1963 to 1998.,
+RS-104-030,last_built,1998,,1998,https://en.wikipedia.org/wiki/DR1_diesel_train,Wikipedia,was manufactured by Rīgas Vagonbūves Rūpnīca from 1963 to 1998.,
+RS-104-030,track_gauge,"1,520 mm",mm,,https://en.wikipedia.org/wiki/DR1_diesel_train,Wikipedia,"1,520 mm (4 ft 11+27⁄32 in) Russian gauge",
+RS-104-030,length,15 435 cm (six-car train),cm,,https://en.wikipedia.org/wiki/DR1_diesel_train,Wikipedia,15 435 cm (six car train),
+RS-104-030,weight,motor car 90 tons; trailer car 40 tons,tons,,https://en.wikipedia.org/wiki/DR1_diesel_train,Wikipedia,"90 tons (motor car), 40 tons (trail car)",
+RS-104-030,fuel_or_current,diesel (M756B engine),,,https://en.wikipedia.org/wiki/DR1_diesel_train,Wikipedia,M756B,
+RS-104-030,retired,Samara 2012,,2012,https://en.wikipedia.org/wiki/DR1_diesel_train,Wikipedia,were withdrawn from Samara commuter services in 2012.,
+RS-104-030,retired,Kaliningrad 2016,,2016,https://en.wikipedia.org/wiki/DR1_diesel_train,Wikipedia,were withdrawn from Kaliningrad commuter services in 2016.,
+RS-104-030,retired,Estonia (DR1B) 2014,,2014,https://en.wikipedia.org/wiki/DR1_diesel_train,Wikipedia,were all withdrawn from service in 2014.,
+RS-104-030,survivors_today,Samara Rail Museum,,2012,https://en.wikipedia.org/wiki/DR1_diesel_train,Wikipedia,The last units were delivered to the Samara Rail Museum in 2012.,
+RS-104-030,survivors_today,Kaliningrad Rail Museum,,2016,https://en.wikipedia.org/wiki/DR1_diesel_train,Wikipedia,the last Russia-based DR1A unit was delivered to the Kaliningrad Rail Museum in 2016.,
+RS-104-031,name,DP2D,,2026,https://www1.ru/news/2026/10/15/pervyi-prigorodnyi-poezd-dp2d-s-texnologiei-push-pull-budet-xodit-iz-peterburga-v-napravlenii-ivangoroda.html,magazine,ДП2Д состоит из тепловоза ТЭП70БС и модифицированных вагонов электропоезда,The DP2D consists of a TEP70BS diesel locomotive and modified electric train cars
+RS-104-031,kind,railcar and multiple unit,,2026,https://www1.ru/news/2026/10/15/pervyi-prigorodnyi-poezd-dp2d-s-texnologiei-push-pull-budet-xodit-iz-peterburga-v-napravlenii-ivangoroda.html,magazine,ДП2Д состоит из тепловоза ТЭП70БС и модифицированных вагонов электропоезда,The DP2D consists of a TEP70BS diesel locomotive and modified electric train cars
+RS-104-031,country,Russia,,2025,https://www.dp.ru/a/2025/09/10/na-linii-peterburg--ivangorod,magazine,На линии Петербург — Ивангород в 2026 году начнёт курсировать новый дизель–поезд,A new diesel train will start running on the Petersburg-Ivangorod line in 2026
+RS-104-031,railroad,Saint Petersburg-Ivangorod line (planned),,2025,https://www.dp.ru/a/2025/09/10/na-linii-peterburg--ivangorod,magazine,На линии Петербург — Ивангород в 2026 году начнёт курсировать новый дизель–поезд,A new diesel train will start running on the Petersburg-Ivangorod line in 2026
+RS-104-031,maker,Transmashholding works,,2026,https://www1.ru/news/2026/10/15/pervyi-prigorodnyi-poezd-dp2d-s-texnologiei-push-pull-budet-xodit-iz-peterburga-v-napravlenii-ivangoroda.html,magazine,их построили на заводах «Трансмашхолдинга»,they were built at Transmashholding's works
+RS-104-031,number_built,first series set at 30 trains,,2026,https://www1.ru/news/2026/06/11/tmx-zaversil-ispytaniia-dp2d-k-proizvodstvu-gotoviat-30-novyx-poezdov.html,magazine,определила установочную серию из 30 поездов,set an initial series of 30 trains
+RS-104-031,power,2942 kW (4000 hp),kW,2026,https://www1.ru/news/2026/10/15/pervyi-prigorodnyi-poezd-dp2d-s-texnologiei-push-pull-budet-xodit-iz-peterburga-v-napravlenii-ivangoroda.html,magazine,Мощность двигателя 2942 кВт (4000 л.с.),Engine power 2942 kW (4000 hp)
+RS-104-031,top_speed,design: 120 km/h,km/h,2026,https://www1.ru/news/2026/06/11/tmx-zaversil-ispytaniia-dp2d-k-proizvodstvu-gotoviat-30-novyx-poezdov.html,magazine,Конструкционная скорость достигает 120 км/ч,The design speed reaches 120 km/h
+RS-104-031,capacity,172 to 636 passengers,,2026,https://www1.ru/news/2026/06/11/tmx-zaversil-ispytaniia-dp2d-k-proizvodstvu-gotoviat-30-novyx-poezdov.html,magazine,способен перевозить от 172 до 636 пассажиров,able to carry from 172 to 636 passengers
+RS-104-031,capacity,two to six cars,,2026,https://www1.ru/news/2026/06/11/tmx-zaversil-ispytaniia-dp2d-k-proizvodstvu-gotoviat-30-novyx-poezdov.html,magazine,могут присоединяться от двух до шести вагонов,from two to six cars can be attached
