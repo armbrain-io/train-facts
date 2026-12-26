@@ -1,0 +1,92 @@
+id,field,old value,new value,reason
+WAGE-237-033,railroad.exact_quote,Pelo SMAQ — Sindicato Nacional dos Maquinistas dos Caminhos de Ferro Portugueses:,"Pela Caminhos de Ferro Portugueses, E. P.:","quote should be the company signing, not the union, same page"
+WAGE-237-033,railroad.english_translation,For SMAQ - National Union of Train Drivers of the Portuguese Railways:,"For Portuguese Railways, public company:",translation of the new quote
+WAGE-237-034,railroad.exact_quote,Pelo SMAQ — Sindicato Nacional dos Maquinistas dos Caminhos de Ferro Portugueses:,"Pela Caminhos de Ferro Portugueses, E. P.:","quote should be the company signing, not the union, same page"
+WAGE-237-034,railroad.english_translation,For SMAQ - National Union of Train Drivers of the Portuguese Railways:,"For Portuguese Railways, public company:",translation of the new quote
+WAGE-237-035,railroad.exact_quote,Pelo SMAQ — Sindicato Nacional dos Maquinistas dos Caminhos de Ferro Portugueses:,"Pela Caminhos de Ferro Portugueses, E. P.:","quote should be the company signing, not the union, same page"
+WAGE-237-035,railroad.english_translation,For SMAQ - National Union of Train Drivers of the Portuguese Railways:,"For Portuguese Railways, public company:",translation of the new quote
+WAGE-237-036,railroad.exact_quote,Pelo SMAQ — Sindicato Nacional dos Maquinistas dos Caminhos de Ferro Portugueses:,"Pela Caminhos de Ferro Portugueses, E. P.:","quote should be the company signing, not the union, same page"
+WAGE-237-036,railroad.english_translation,For SMAQ - National Union of Train Drivers of the Portuguese Railways:,"For Portuguese Railways, public company:",translation of the new quote
+WAGE-237-037,railroad.exact_quote,Pelo SMAQ — Sindicato Nacional dos Maquinistas dos Caminhos de Ferro Portugueses:,"Pela Caminhos de Ferro Portugueses, E. P.:","quote should be the company signing, not the union, same page"
+WAGE-237-037,railroad.english_translation,For SMAQ - National Union of Train Drivers of the Portuguese Railways:,"For Portuguese Railways, public company:",translation of the new quote
+WAGE-237-038,railroad.exact_quote,Pelo SMAQ — Sindicato Nacional dos Maquinistas dos Caminhos de Ferro Portugueses:,"Pela Caminhos de Ferro Portugueses, E. P.:","quote should be the company signing, not the union, same page"
+WAGE-237-038,railroad.english_translation,For SMAQ - National Union of Train Drivers of the Portuguese Railways:,"For Portuguese Railways, public company:",translation of the new quote
+WAGE-237-039,railroad.exact_quote,Pelo SMAQ — Sindicato Nacional dos Maquinistas dos Caminhos de Ferro Portugueses:,"Pela Caminhos de Ferro Portugueses, E. P.:","quote should be the company signing, not the union, same page"
+WAGE-237-039,railroad.english_translation,For SMAQ - National Union of Train Drivers of the Portuguese Railways:,"For Portuguese Railways, public company:",translation of the new quote
+WAGE-237-040,railroad.exact_quote,Pelo SMAQ — Sindicato Nacional dos Maquinistas dos Caminhos de Ferro Portugueses:,"Pela Caminhos de Ferro Portugueses, E. P.:","quote should be the company signing, not the union, same page"
+WAGE-237-040,railroad.english_translation,For SMAQ - National Union of Train Drivers of the Portuguese Railways:,"For Portuguese Railways, public company:",translation of the new quote
+WAGE-237-041,railroad.exact_quote,Pelo SMAQ — Sindicato Nacional dos Maquinistas dos Caminhos de Ferro Portugueses:,"Pela Caminhos de Ferro Portugueses, E. P.:","quote should be the company signing, not the union, same page"
+WAGE-237-041,railroad.english_translation,For SMAQ - National Union of Train Drivers of the Portuguese Railways:,"For Portuguese Railways, public company:",translation of the new quote
+WAGE-237-042,railroad.exact_quote,Pelo SMAQ — Sindicato Nacional dos Maquinistas dos Caminhos de Ferro Portugueses:,"Pela Caminhos de Ferro Portugueses, E. P.:","quote should be the company signing, not the union, same page"
+WAGE-237-042,railroad.english_translation,For SMAQ - National Union of Train Drivers of the Portuguese Railways:,"For Portuguese Railways, public company:",translation of the new quote
+WAGE-237-043,railroad.exact_quote,Pelo SMAQ — Sindicato Nacional dos Maquinistas dos Caminhos de Ferro Portugueses:,"Pela Caminhos de Ferro Portugueses, E. P.:","quote should be the company signing, not the union, same page"
+WAGE-237-043,railroad.english_translation,For SMAQ - National Union of Train Drivers of the Portuguese Railways:,"For Portuguese Railways, public company:",translation of the new quote
+WAGE-237-044,railroad.exact_quote,Pelo SMAQ — Sindicato Nacional dos Maquinistas dos Caminhos de Ferro Portugueses:,"Pela Caminhos de Ferro Portugueses, E. P.:","quote should be the company signing, not the union, same page"
+WAGE-237-044,railroad.english_translation,For SMAQ - National Union of Train Drivers of the Portuguese Railways:,"For Portuguese Railways, public company:",translation of the new quote
+ACCT-237-007,revenue.exact_quote,Prov Operacionais 344.959.139 325.003.454,Prov Operacionais 344.959.139 325.003.454 ...,two change columns left out of the quote are now marked
+ACCT-237-007,revenue.english_translation,Operating income 344.959.139 325.003.454,Operating income 344.959.139 325.003.454 ...,kept in step with the quote
+ACCT-237-007,operating_cost.exact_quote,Custos Operacionais 444.706.149 430.957.959,Custos Operacionais 444.706.149 430.957.959 ...,two change columns left out of the quote are now marked
+ACCT-237-007,operating_cost.english_translation,Operating costs 444.706.149 430.957.959,Operating costs 444.706.149 430.957.959 ...,kept in step with the quote
+ACCT-237-007,net_result.exact_quote,RL -190.385.876 -183.888.783,RL -190.385.876 -183.888.783 ...,two change columns left out of the quote are now marked
+ACCT-237-007,net_result.english_translation,Net result (RL) -190.385.876 -183.888.783,Net result (RL) -190.385.876 -183.888.783 ...,kept in step with the quote
+ACCT-237-008,revenue.exact_quote,Prov Operacionais 344.959.139 325.003.454,Prov Operacionais 344.959.139 325.003.454 ...,two change columns left out of the quote are now marked
+ACCT-237-008,revenue.english_translation,Operating income 344.959.139 325.003.454,Operating income 344.959.139 325.003.454 ...,kept in step with the quote
+ACCT-237-008,operating_cost.exact_quote,Custos Operacionais 444.706.149 430.957.959,Custos Operacionais 444.706.149 430.957.959 ...,two change columns left out of the quote are now marked
+ACCT-237-008,operating_cost.english_translation,Operating costs 444.706.149 430.957.959,Operating costs 444.706.149 430.957.959 ...,kept in step with the quote
+ACCT-237-008,net_result.exact_quote,RL -190.385.876 -183.888.783,RL -190.385.876 -183.888.783 ...,two change columns left out of the quote are now marked
+ACCT-237-008,net_result.english_translation,Net result (RL) -190.385.876 -183.888.783,Net result (RL) -190.385.876 -183.888.783 ...,kept in step with the quote
+ACCT-237-009,revenue.exact_quote,Proveitos Operacionais (mil) * - 75.280,Proveitos Operacionais (mil) * - 75.280 ...,two change columns left out of the quote are now marked
+ACCT-237-009,revenue.english_translation,Operating income (thousand) * - 75.280,Operating income (thousand) * - 75.280 ...,kept in step with the quote
+ACCT-237-009,freight_revenue.exact_quote,Proveitos de Tráfego (mil) 68.294 69.091,Proveitos de Tráfego (mil) 68.294 69.091 ...,two change columns left out of the quote are now marked
+ACCT-237-009,freight_revenue.english_translation,Traffic income (thousand) 68.294 69.091,Traffic income (thousand) 68.294 69.091 ...,kept in step with the quote
+ACCT-237-009,operating_cost.exact_quote,Custos Operacionais (mil) * - 100.145,Custos Operacionais (mil) * - 100.145 ...,two change columns left out of the quote are now marked
+ACCT-237-009,operating_cost.english_translation,Operating costs (thousand) * - 100.145,Operating costs (thousand) * - 100.145 ...,kept in step with the quote
+ACCT-237-009,freight_carried.exact_quote,Toneladas (mil) 10.556 10.425,Toneladas (mil) 10.556 10.425 ...,two change columns left out of the quote are now marked
+ACCT-237-009,freight_carried.english_translation,Tonnes (thousand) 10.556 10.425,Tonnes (thousand) 10.556 10.425 ...,kept in step with the quote
+ACCT-237-010,freight_revenue.exact_quote,Proveitos de Tráfego (mil) 68.294 69.091,Proveitos de Tráfego (mil) 68.294 69.091 ...,two change columns left out of the quote are now marked
+ACCT-237-010,freight_revenue.english_translation,Traffic income (thousand) 68.294 69.091,Traffic income (thousand) 68.294 69.091 ...,kept in step with the quote
+ACCT-237-010,freight_carried.exact_quote,Toneladas (mil) 10.556 10.425,Toneladas (mil) 10.556 10.425 ...,two change columns left out of the quote are now marked
+ACCT-237-010,freight_carried.english_translation,Tonnes (thousand) 10.556 10.425,Tonnes (thousand) 10.556 10.425 ...,kept in step with the quote
+SHIP-237-001,cargo.exact_quote,Tráfego de Contentores (TEU's) Exportação 10.679 9.497,Tráfego de Contentores (TEU's) Exportação 10.679 9.497 ...,two change columns left out of the quote are now marked
+SHIP-237-001,cargo.english_translation,Container traffic (TEU) export 10.679 9.497,Container traffic (TEU) export 10.679 9.497 ...,kept in step with the quote
+SHIP-237-001,quantity.exact_quote,Exportação 10.679 9.497,Exportação 10.679 9.497 ...,two change columns left out of the quote are now marked
+SHIP-237-001,quantity.english_translation,export 10.679 9.497,export 10.679 9.497 ...,kept in step with the quote
+SHIP-237-001,unit.value,TEU (twenty-foot containers),TEU,"the page prints only TEU, which is not a count of twenty-foot boxes"
+SHIP-237-002,cargo.exact_quote,Tráfego de Contentores (TEU's) Exportação 10.679 9.497,Tráfego de Contentores (TEU's) Exportação 10.679 9.497 ...,two change columns left out of the quote are now marked
+SHIP-237-002,cargo.english_translation,Container traffic (TEU) export 10.679 9.497,Container traffic (TEU) export 10.679 9.497 ...,kept in step with the quote
+SHIP-237-002,quantity.exact_quote,Exportação 10.679 9.497,Exportação 10.679 9.497 ...,two change columns left out of the quote are now marked
+SHIP-237-002,quantity.english_translation,export 10.679 9.497,export 10.679 9.497 ...,kept in step with the quote
+SHIP-237-002,unit.value,TEU (twenty-foot containers),TEU,"the page prints only TEU, which is not a count of twenty-foot boxes"
+SHIP-237-003,cargo.exact_quote,Tráfego de Contentores (TEU's) Importação 9.253 9.436,Tráfego de Contentores (TEU's) Importação 9.253 9.436 ...,two change columns left out of the quote are now marked
+SHIP-237-003,cargo.english_translation,Container traffic (TEU) import 9.253 9.436,Container traffic (TEU) import 9.253 9.436 ...,kept in step with the quote
+SHIP-237-003,quantity.exact_quote,Importação 9.253 9.436,Importação 9.253 9.436 ...,two change columns left out of the quote are now marked
+SHIP-237-003,quantity.english_translation,import 9.253 9.436,import 9.253 9.436 ...,kept in step with the quote
+SHIP-237-003,unit.value,TEU (twenty-foot containers),TEU,"the page prints only TEU, which is not a count of twenty-foot boxes"
+SHIP-237-004,cargo.exact_quote,Tráfego de Contentores (TEU's) Importação 9.253 9.436,Tráfego de Contentores (TEU's) Importação 9.253 9.436 ...,two change columns left out of the quote are now marked
+SHIP-237-004,cargo.english_translation,Container traffic (TEU) import 9.253 9.436,Container traffic (TEU) import 9.253 9.436 ...,kept in step with the quote
+SHIP-237-004,quantity.exact_quote,Importação 9.253 9.436,Importação 9.253 9.436 ...,two change columns left out of the quote are now marked
+SHIP-237-004,quantity.english_translation,import 9.253 9.436,import 9.253 9.436 ...,kept in step with the quote
+SHIP-237-004,unit.value,TEU (twenty-foot containers),TEU,"the page prints only TEU, which is not a count of twenty-foot boxes"
+SHIP-237-005,cargo.exact_quote,Tráfego de Contentores (TEU's) Nacional 165.141 170.474,Tráfego de Contentores (TEU's) Nacional 165.141 170.474 ...,two change columns left out of the quote are now marked
+SHIP-237-005,cargo.english_translation,Container traffic (TEU) domestic 165.141 170.474,Container traffic (TEU) domestic 165.141 170.474 ...,kept in step with the quote
+SHIP-237-005,quantity.exact_quote,Nacional 165.141 170.474,Nacional 165.141 170.474 ...,two change columns left out of the quote are now marked
+SHIP-237-005,quantity.english_translation,domestic 165.141 170.474,domestic 165.141 170.474 ...,kept in step with the quote
+SHIP-237-005,unit.value,TEU (twenty-foot containers),TEU,"the page prints only TEU, which is not a count of twenty-foot boxes"
+SHIP-237-006,cargo.exact_quote,Tráfego de Contentores (TEU's) Nacional 165.141 170.474,Tráfego de Contentores (TEU's) Nacional 165.141 170.474 ...,two change columns left out of the quote are now marked
+SHIP-237-006,cargo.english_translation,Container traffic (TEU) domestic 165.141 170.474,Container traffic (TEU) domestic 165.141 170.474 ...,kept in step with the quote
+SHIP-237-006,quantity.exact_quote,Nacional 165.141 170.474,Nacional 165.141 170.474 ...,two change columns left out of the quote are now marked
+SHIP-237-006,quantity.english_translation,domestic 165.141 170.474,domestic 165.141 170.474 ...,kept in step with the quote
+SHIP-237-006,unit.value,TEU (twenty-foot containers),TEU,"the page prints only TEU, which is not a count of twenty-foot boxes"
+FARE-237-002,per_unit.exact_quote,Distâncias (em quilómetros),Distâncias (em quilómetos),the page prints quilómetos
+SHIP-237-001,unit,TEU (twenty-foot containers),TEU,"the page prints only TEU, which is not a count of twenty-foot boxes"
+SHIP-237-002,unit,TEU (twenty-foot containers),TEU,"the page prints only TEU, which is not a count of twenty-foot boxes"
+SHIP-237-003,unit,TEU (twenty-foot containers),TEU,"the page prints only TEU, which is not a count of twenty-foot boxes"
+SHIP-237-004,unit,TEU (twenty-foot containers),TEU,"the page prints only TEU, which is not a count of twenty-foot boxes"
+SHIP-237-005,unit,TEU (twenty-foot containers),TEU,"the page prints only TEU, which is not a count of twenty-foot boxes"
+SHIP-237-006,unit,TEU (twenty-foot containers),TEU,"the page prints only TEU, which is not a count of twenty-foot boxes"
+FARE-237-001,summary,Correct charge given by the commercial division: 97$80 for transport at $25 a kilometer plus 28$00 speed charge for the fast train (rápido) from Campanhã. The passenger changed from 1st class at Vizela. The year is that of the magazine issue.,"Correct charge given by the commercial division: 97$80 for transport at $25 a kilometer (391 x $25 is 97$75, but the page prints 97$80) plus 28$00 speed charge for the fast train (rápido) from Campanhã. The passenger changed from 1st class at Vizela. The year is that of the magazine issue.",5 centavo difference on the page now stated
+WAGE-237-022,summary,"For staff other than graduates and train drivers, who have their own driving bonus.","For staff other than graduates and the train driving career, which has its own driving bonus.","the driving bonus covers the whole driving career, not only drivers"
+game-notes 1980s,what_in_a_game_this_could_become,"A high-inflation level: fuel, food and pay climb every year while passengers slowly fall and freight tons grow.","A high-inflation level: diesel, bread and farm pay climb every year while passengers slowly fall and freight tons dip once, then grow.","potatoes fell in 1982 and freight tons fell in 1981, so not every food price or year rose"
+game-notes 1980s,ids_used,COST-237-001 COST-237-002 COST-237-003 COST-237-004 COST-237-005 COST-237-006 COST-237-007 COST-237-008 COST-237-009 COST-237-010 COST-237-011 COST-237-012 COST-237-013 COST-237-014 COST-237-015 COST-237-016 COST-237-017 COST-237-018 COST-237-019 COST-237-020 COST-237-021 COST-237-022 COST-237-024 COST-237-025 COST-237-026 COST-237-027 COST-237-036 COST-237-037 COST-237-038 COST-237-039 ACCT-237-003 ACCT-237-004 ACCT-237-005 ACCT-237-006,COST-237-001 COST-237-002 COST-237-004 COST-237-005 COST-237-006 COST-237-007 COST-237-011 COST-237-012 COST-237-013 COST-237-015 COST-237-016 COST-237-018 COST-237-019 COST-237-024 COST-237-025 COST-237-026 COST-237-027 COST-237-036 COST-237-037 COST-237-038 COST-237-039 ACCT-237-003 ACCT-237-004 ACCT-237-005 ACCT-237-006,rows with one year only do not show a rise
+game-notes 1990s,ids_used,WAGE-237-009 WAGE-237-010 WAGE-237-012 WAGE-237-016,WAGE-237-009 WAGE-237-012 WAGE-237-016,row does not support a claim in the note
+game-notes 2000s,ids_used,WAGE-237-023 WAGE-237-024 WAGE-237-025 WAGE-237-026 WAGE-237-027 WAGE-237-028 WAGE-237-029 WAGE-237-030 WAGE-237-031 WAGE-237-032 WAGE-237-033 WAGE-237-034 WAGE-237-035 WAGE-237-036 WAGE-237-037 WAGE-237-038 WAGE-237-039 WAGE-237-040 WAGE-237-041 WAGE-237-042 ACCT-237-007 ACCT-237-009 SHIP-237-005 SHIP-237-006,WAGE-237-023 WAGE-237-024 WAGE-237-025 WAGE-237-026 WAGE-237-027 WAGE-237-028 WAGE-237-030 WAGE-237-031 WAGE-237-033 WAGE-237-034 WAGE-237-035 WAGE-237-036 WAGE-237-037 WAGE-237-038 WAGE-237-039 WAGE-237-040 WAGE-237-041 WAGE-237-042 ACCT-237-009 SHIP-237-005 SHIP-237-006,rows do not support a claim in the note

@@ -22,3 +22,6 @@
 - www1.cp.pt: connection failure in the browser (a server error, not a refusal). The same report was read on cp.pt.
 - cp.pt staff magazines nos. 249 (1950), 272 (1952), 446 (1966), 473 (1968), 490 (1970), 513 (1972) and 535-537 (1974) were checked through page summaries only: no pay table and no food price list was seen, though some summaries were cut short before the end.
 - No CP pay for the 1950s to the 1980s and no yearly accounts for 1950 to 1974 were found.
+
+## After the check
+- 113 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
