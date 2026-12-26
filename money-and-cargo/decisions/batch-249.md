@@ -16,3 +16,7 @@
 - No site refused a page in this batch.
 - The 1991 fare figures were read from the text of the law database page as shown in the browser, not from a scan of the gazette.
 - Page links: each document was opened in the browser and every cited page was seen, some by turning pages from a neighbour or with an extra "?n=" in the address. The exact links in the files were loaded only for the 1967 report's cover, the 1973 report's page 4 and the 1991 decree.
+- Independent check: every cited page was opened with its exact stored link and all figures were compared with the page. Changes are listed in batch-249-check.csv. The gazette print of the 1991 decree was not seen, only the law database text.
+
+## After the check
+- 93 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
