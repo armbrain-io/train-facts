@@ -1,0 +1,8 @@
+id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
+FARE-240-001,Bolivia,Arica-La Paz Railway,,,Arica,La Paz,446,66.50,Chilean pesos,trip,The through trip on the weekly train. Also printed as 34.90 bolivianos. The class is not given. The handbook was printed in 1921 and gives no date for the fare.
+FARE-240-002,Bolivia,,,,La Paz,Oruro,233,17.20,bolivianos,,The class is not given. The handbook was printed in 1921 and gives no date for the fare.
+FARE-240-003,Bolivia,,,,Oruro,Antofagasta,930,66.05,bolivianos,,The class is not given. The handbook was printed in 1921 and gives no date for the fare.
+FARE-240-004,Bolivia,Bolivia Railway,,,Oruro,Cochabamba,211,17.40,bolivianos,other: one-way fare,The class is not given. The handbook was printed in 1921 and gives no date for the fare.
+FARE-240-005,Bolivia,Cochabamba-Arani line,,first-class,Cochabamba,Arani,62,3.60,bolivianos,,Third class cost half as much. The handbook was printed in 1921 and gives no date for the fare.
+FARE-240-006,Bolivia,Yungas Railway,,first-class,La Paz (Chijini Station),Cumbre (summit),,5.20,bolivianos,other: one-way fare,A weekly train to the mountain summit. Second class cost half as much. The handbook was printed in 1921 and gives no date for the fare.
+FARE-240-007,Bolivia,,,,Atocha,La Paz,,38.90,bolivianos,,By train with a change at Uyuni. The class is not given. The handbook was printed in 1921 and gives no date for the fare.
