@@ -34,3 +34,6 @@
 
 ## After the check
 - All 99 records kept; 53 had quote, name or summary fixes. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite those fixes.
+
+## Book date (added later)
+- The railway reform book cited here as 1865 prints 1864 on its title page. Summaries and source labels were corrected.
