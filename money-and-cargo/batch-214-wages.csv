@@ -1,7 +1,7 @@
 id,country,railroad,year,job,amount,currency,per_unit,hours_worked,extras,who_it_covers,summary
-WAGE-214-001,Greece,,1958,freight loader (Verladearbeiter),5.29,drachmas,hour,,,,"Agreed minimum pay in October. Worked out from monthly pay on an 8-hour day, the footnotes say."
-WAGE-214-002,Greece,,1958,track worker (Streckenarbeiter),4.53,drachmas,hour,,,,"Agreed minimum pay in October. Worked out from monthly pay on an 8-hour day, the footnotes say."
-WAGE-214-003,Greece,,1955,"driver (Fahrer), trams and buses",6.47,drachmas,hour,,,,"Agreed minimum pay in October. Trams and buses, not trains."
-WAGE-214-004,Greece,,1956,"driver (Fahrer), trams and buses",7.44,drachmas,hour,,,,"Agreed minimum pay in October. Trams and buses, not trains."
-WAGE-214-005,Greece,,1955,"conductor (Schaffner), trams and buses",5.19,drachmas,hour,,,,"Agreed minimum pay in October. Trams and buses, not trains."
-WAGE-214-006,Greece,,1959,"conductor (Schaffner), trams and buses",6.73,drachmas,hour,,,,"Agreed minimum pay in October. Worked out from monthly pay on an 8-hour day, the footnotes say. Applies only to Athens. Trams and buses, not trains."
+WAGE-214-001,Greece,,1958,freight loader (Verladearbeiter),5.29,drachmas,hour,,,,"Agreed minimum pay in October; extra allowances are generally not included. Worked out from monthly pay on an 8-hour day, the footnotes say."
+WAGE-214-002,Greece,,1958,track worker (Streckenarbeiter),4.53,drachmas,hour,,,,"Agreed minimum pay in October; extra allowances are generally not included. Worked out from monthly pay on an 8-hour day, the footnotes say."
+WAGE-214-003,Greece,,1955,"driver (Fahrer), trams and buses",6.47,drachmas,hour,,,,"Agreed minimum pay in October; extra allowances are generally not included. Trams and buses, not trains."
+WAGE-214-004,Greece,,1956,"driver (Fahrer), trams and buses",7.44,drachmas,hour,,,,"Agreed minimum pay in October; extra allowances are generally not included. Trams and buses, not trains."
+WAGE-214-005,Greece,,1955,"conductor (Schaffner), trams and buses",5.19,drachmas,hour,,,,"Agreed minimum pay in October; extra allowances are generally not included. Trams and buses, not trains."
+WAGE-214-006,Greece,,1959,"conductor (Schaffner), trams and buses",6.73,drachmas,hour,,,,"Agreed minimum pay in October; extra allowances are generally not included. Worked out from monthly pay on an 8-hour day, the footnotes say. Applies only to Athens. Trams and buses, not trains."

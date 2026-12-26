@@ -1,9 +1,9 @@
 id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
-SHIP-214-001,Finland,Finnish State Railways,1924,January,goods of all kinds,609.0,thousand tons,,,,,"Goods carried in January 1924. Goods sent on credit are left out until the end of the year, a footnote says."
-SHIP-214-002,Finland,Finnish State Railways,1924,April,goods of all kinds,712.2,thousand tons,,,,,"Goods carried in April 1924. Goods sent on credit are left out until the end of the year, a footnote says."
-SHIP-214-003,Finland,Finnish State Railways,1924,July,goods of all kinds,868.1,thousand tons,,,,,"Goods carried in July 1924, twice as much as in December. Goods sent on credit are left out until the end of the year, a footnote says."
-SHIP-214-004,Finland,Finnish State Railways,1924,October,goods of all kinds,700.1,thousand tons,,,,,"Goods carried in October 1924. Goods sent on credit are left out until the end of the year, a footnote says."
-SHIP-214-005,Finland,Finnish State Railways,1924,December,goods of all kinds,426.8,thousand tons,,,,,"Goods carried in December 1924, about half of July. Goods sent on credit are left out until the end of the year, a footnote says."
+SHIP-214-001,Finland,Finnish State Railways,1924,January,goods of all kinds,609.0,thousand tons,,,,,"Goods carried in January 1924. Goods sent on credit are not included, a footnote says, as their details are only available at the end of the year."
+SHIP-214-002,Finland,Finnish State Railways,1924,April,goods of all kinds,712.2,thousand tons,,,,,"Goods carried in April 1924. Goods sent on credit are not included, a footnote says, as their details are only available at the end of the year."
+SHIP-214-003,Finland,Finnish State Railways,1924,July,goods of all kinds,868.1,thousand tons,,,,,"Goods carried in July 1924, about twice as much as in December. Goods sent on credit are not included, a footnote says, as their details are only available at the end of the year."
+SHIP-214-004,Finland,Finnish State Railways,1924,October,goods of all kinds,700.1,thousand tons,,,,,"Goods carried in October 1924. Goods sent on credit are not included, a footnote says, as their details are only available at the end of the year."
+SHIP-214-005,Finland,Finnish State Railways,1924,December,goods of all kinds,426.8,thousand tons,,,,,"Goods carried in December 1924, about half of July. Goods sent on credit are not included, a footnote says, as their details are only available at the end of the year."
 SHIP-214-006,Finland,Finnish State Railways,1937,January,goods of all kinds,1075.6,thousand tons,,,,,Goods carried in January 1937.
 SHIP-214-007,Finland,Finnish State Railways,1937,July,goods of all kinds,1496.4,thousand tons,,,,,Goods carried in July 1937.
 SHIP-214-008,Finland,Finnish State Railways,1937,December,goods of all kinds,1208.6,thousand tons,,,,,Goods carried in December 1937.
