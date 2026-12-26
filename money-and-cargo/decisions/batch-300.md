@@ -13,3 +13,10 @@
 - No site refused a page in this batch. Two yearbook pages timed out once and loaded on a later try. HathiTrust and the other sites refused earlier were not opened.
 ## Gaps
 - Nothing for 1850 to 1883, 1885 to 1912 or 1932 to 1945. No fares or everyday prices were taken.
+## Check
+- All 86 records were compared with the cited scans; no amount changed. The Danzig report is signed by a consular agency, not a consulate, and the wording was corrected.
+- Barmen stokers and brakemen: p. 291 looks like 1½ cents a German mile, but p. 39 prints a different, blurred fraction, so no figure was added.
+- Reuse: no reprint notice on the title page, its back or the preface of the 1926 and 1931 yearbooks. The University of Mannheim's general site notice says its site texts and pictures are usually protected and may be copied for private use only unless stated otherwise. Only single figures and short quotes are used here, no scans.
+
+## After the check
+- 86 records kept, none removed. The Mannheim University Library site notice says its images are usually for private copying; only single figures and short quotes from old official yearbooks are used, so the rows are kept. `tools/build.py` must not be rerun for this batch from the old data file.
