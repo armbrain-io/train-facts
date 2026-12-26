@@ -1,0 +1,149 @@
+
+## Checking (2026-12-26 16:10 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-114-check.csv.
+- RS-114-021 was dropped: it was first built in 1911, before this batch starts. Its number is not reused.
+- 16 records have a usable picture.
+- Facts from an enthusiast site were removed and RS-114-014 was rebuilt from trade news.
+- RS-114-015 rests on Wikipedia, RS-114-003 mostly. RS-114-025 has some quotes from a garbled scan.
+- One picture removed: the type could not be confirmed.
+
+## Calls and gaps by record
+
+- RS-114-001: Sources disagree on passenger capacity: 1,200, more than 1,300, and 1,088 to 1,218; the first two are kept.
+- RS-114-001: Railway Technology says the train has 'two bogies', which cannot be right for six cars; not used.
+- RS-114-001: 600 is the number ordered, not the number built; no dated count of finished trains was opened.
+- RS-114-001: Railway Technology gives the order as EUR 4bn; Railway Gazette's rand figure is used.
+- RS-114-001: searched, none found: cab, side
+- RS-114-002: Bombardier's own launch page came back empty with a bot-protection script; not pursued.
+- RS-114-002: searched, none found: front, side, cab
+- RS-114-002 (pictures): Exterior not seen, so no outside build notes.
+- RS-114-003: Build data rests on Wikipedia: no opened maker or operator page gave it. The Wikipedia page's maker link (UCW) is dead.
+- RS-114-003: A thesis on Gauteng motor coaches (https://core.ac.uk/download/334754568.pdf) says it is one of PRASA's oldest fleets; read only in part, not cited.
+- RS-114-003: searched, none found: cab, interior
+- RS-114-004: Order reports say 80 'EMUs' but mean 80 cars: ten eight-car sets.
+- RS-114-004: Order reports say about 590 passengers; the 2024 arrival report says 589.
+- RS-114-004: searched, none found: front, side, three-quarter, cab, interior
+- RS-114-004 (pictures): Grouped Commons title searches found no file for this type.
+- RS-114-004 (pictures): Only file titles were searched; pictures with other titles may exist.
+- RS-114-005: No current operating status recorded: no page about 2026 service was opened.
+- RS-114-005: searched, none found: front, side, three-quarter, cab, interior
+- RS-114-005 (pictures): Grouped Commons title searches found no file for this type.
+- RS-114-005 (pictures): Only file titles were searched; pictures with other titles may exist.
+- RS-114-006: The sheet says 'single-deck power cars and double-deck trailer cars'; there is no field for it, so it is only in the summary.
+- RS-114-006: Sheet also gives body width 2,820 mm, height 4,640 mm, end car 26,226 mm and middle car 25,200 mm long (useful for build notes).
+- RS-114-006: searched, none found: front, side, three-quarter, cab, interior
+- RS-114-006 (pictures): Grouped Commons title searches found no file for this type.
+- RS-114-006 (pictures): Only file titles were searched; pictures with other titles may exist.
+- RS-114-007: The number is the 2016 order; how many were delivered was not checked.
+- RS-114-007: searched, none found: front, side, cab
+- RS-114-007 (pictures): Still from a video with the channel name on it. No licence review shows on Commons and the video page was not opened, so DO NOT USE.
+- RS-114-007 (pictures): Exterior not seen, so no outside build notes.
+- RS-114-008: The 2013 order report planned four sets built in Korea and the rest assembled in Egypt; the completion report says 11 and nine, which is used.
+- RS-114-008: The completion report rounds the price to around E£2.2bn (US$250m) and includes warranty and eight years' maintenance.
+- RS-114-008: searched, none found: front, side, three-quarter, cab, interior
+- RS-114-008 (pictures): Grouped Commons title searches found no file for this type.
+- RS-114-008 (pictures): Only file titles were searched; pictures with other titles may exist.
+- RS-114-009: Delivery was first planned for 2018 to 2020; the later report says completion in 2023. No first or last build year is given for that reason.
+- RS-114-009: searched, none found: front, side, cab, interior
+- RS-114-009 (pictures): Left out: Cairo_Metro_line_3_-_Gamat_El_Dowal_station.jpg. Opened: a green, yellow and grey train, but nothing shows the maker, and the caption does not say.
+- RS-114-010: The Railway Gazette report of 24 November 2026 on the start of service returned a server error and was not opened.
+- RS-114-010: searched, none found: side, cab, interior
+- RS-114-010 (pictures): Dark night picture, so side details are not described.
+- RS-114-011: Called light rail in some reports, but it is a six-car heavy electric train on its own line, not a street tram.
+- RS-114-011: searched, none found: front, side, three-quarter, cab, interior
+- RS-114-011 (pictures): Grouped Commons title searches found no file for this type.
+- RS-114-011 (pictures): Only file titles were searched; pictures with other titles may exist.
+- RS-114-012: Sources disagree on delivery of the first batch: International Railway Journal says 2007-08, Railway Technology says November 2008 to November 2011. No build year is filled.
+- RS-114-012: A Siemens sheet gives 26 six-car trains, which matches 14 plus 12 (https://assets.new.siemens.com/siemens/assets/api/uuid:ef127a83-7022-41a4-8bff-fc3e49169544/ficheprojetalger.pdf).
+- RS-114-012: CAF's own case-study page now redirects to its home page.
+- RS-114-012: searched, none found: front, cab
+- RS-114-012 (pictures): Left out: 093Algiers_Metro.jpg. Opened: car M1206 is partly visible, but it is a family snapshot with a child in front.
+- RS-114-012 (pictures): The picture does not show which of the two CAF batches this is.
+- RS-114-013: The 2019 report writes SNTF for Tunisia's railway; the usual abbreviation is SNCFT.
+- RS-114-013: The 2016 report expected signature that month; the 2019 report dates the award to October 2018, so no contract year is stated.
+- RS-114-013: The dollar value is US$189m in the 2016 report and US$147m in the 2019 one.
+- RS-114-013: Checker: the 2019 report ties Dinars 416m to the October 2018 award, so 2018 is given as the price year.
+- RS-114-013: searched, none found: front, side, three-quarter, cab, interior
+- RS-114-013 (pictures): Grouped Commons title searches found no file for this type.
+- RS-114-013 (pictures): Only file titles were searched; pictures with other titles may exist.
+- RS-114-014: ferrovie.it (cited by the researcher) is an enthusiast web magazine for railways and modelling and was replaced. It is the only opened page that uses the name Z2M, so Z2M is kept only as an other name for searching; Firema as joint maker and the 413-seat figure were removed with it.
+- RS-114-014: A 2003 Albawaba report garbles the seating ('Each car ... 413 seated passengers'), so it is not used.
+- RS-114-014: MEED (July 2002) expected the order to be worth $150 million; not recorded as a price.
+- RS-114-014: La Vie eco (23 February 2007) reports late deliveries: only two trains received by then where ten were due.
+- RS-114-014: searched, none found: cab, interior
+- RS-114-015: Rests on Wikipedia alone, which cites South African Railways General Manager's reports for 1930 and 1931.
+- RS-114-015: Regular service date: the page says 'After initial trial runs, the railmotor entered regular service on 24 September 1929.' There is no field for it, so it is in the summary.
+- RS-114-015: searched, none found: front, cab, interior
+- RS-114-015 (pictures): Public-domain tag with an unknown author, so links and details only. A second picture (SAR_Railmotor_no._RM11_(Clayton)_b.JPG) has the same licence problem and was not opened.
+- RS-114-016: Thin record: all from archive captions in the DRISA THL Image Collection. 1938 is the caption's date, not a proven first build year.
+- RS-114-016: The caption spells the maker 'Metropolitan-Cammel'.
+- RS-114-016: searched, none found: front, side, three-quarter, cab, interior
+- RS-114-016 (pictures): Grouped Commons title searches found no file for this type.
+- RS-114-016 (pictures): Only file titles were searched; pictures with other titles may exist.
+- RS-114-017: Alstom's 2021 and 2024 releases name three versions: Xiinbal, Janal and P'atal. The page text is paraphrased here; the 2024 release counts 31, 8 and 3.
+- RS-114-017: The 2023 release dated the end of deliveries to late 2024 as a plan; no last_built entered.
+- RS-114-017: searched, none found: front, cab
+- RS-114-017 (pictures): Which of the three versions is shown is not stated.
+- RS-114-018: The CAF project page redirected to a page with no train data; the Proyectos México government page could not be fetched.
+- RS-114-018: 80 km/h is the operating speed the article gives for the service; no design speed was found.
+- RS-114-018: searched, none found: front, cab
+- RS-114-018 (pictures): P01 is mostly a station view, with the train at the right edge.
+- RS-114-019: A later order for 60 four-car units (US$306.5m, signed October 24, 2012) from the same makers is not counted here: https://www.railwaygazette.com/passenger/supervia-orders-60-suburban-emus/37442.article
+- RS-114-019: searched, none found: cab, front, interior, side
+- RS-114-019 (pictures): The licence tag was added from a government press page, with no licence review shown on Commons and the press page not opened, so DO NOT USE.
+- RS-114-019 (pictures): Left out: SuperVia Serie 3000 Fase III pictures (2015); the title and date point to a later batch. Not opened.
+- RS-114-019 (pictures): Exterior not seen, so no outside build notes.
+- RS-114-019 (pictures): P01 (Série 3000 interior, 2012) removed at the check: the caption names only series 3000, and nothing in the record or on the page ties that series to the 2009 Changchun order.
+- RS-114-020: The same article mentions a further 35 sets from CAF, which are a different class and not counted.
+- RS-114-020: searched, none found: cab
+- RS-114-021: dropped. First built 1911 (Wikipedia: 1911-1919, two more 1944), before this batch's 1920 start; measurements rested on uncited Wikipedia infobox figures.
+- RS-114-022: The article prices only the whole line upgrade (US$332m), so no train price is entered.
+- RS-114-022: searched, none found: cab, interior
+- RS-114-022 (pictures): The picture is marked "Xtrapotrenes 2010"; the credited photographer is as given on Commons, and the Flickr page was not opened.
+- RS-114-023: The maker's 2012 release covers a first order of 12 trains; a 2014 release adds 12 more (4 for Rancagua, 8 for Metro de Valparaíso), agreeing with 24. The latter also shows these are separate from Valparaíso's earlier fleet of 27 (RS-114-022).
+- RS-114-023: The type is usually called X'Trapolis Modular; no opened source used that word, so it is only in other_names.
+- RS-114-023: searched, none found: front, side, cab, interior
+- RS-114-023 (pictures): Left out: Metrotren_Rancagua_(36045395673).jpg. Opened: a small distant three-car train on a bridge, not the two-car type of the record.
+- RS-114-024: The article was written while the first train was on test, so seats are as planned.
+- RS-114-024: searched, none found: front, side, three-quarter, cab, interior
+- RS-114-024 (pictures): Grouped Commons title searches found no file for this type.
+- RS-114-024 (pictures): Only file titles were searched; pictures with other titles may exist.
+- RS-114-025: Source is the Periodica Polytechnica paper by E. Kopta. Its scanned text has reading errors (for example 'fiye-unit', '193B'); quotes are kept as the text layer shows them, so a checker should compare with the page image.
+- RS-114-025: The table is scrambled in the text layer: length and speed values were matched to their labels (Total length over buffers; Maximum travelling speed) and should be checked on the page image.
+- RS-114-025: The weights are unreadable and left out. The paper's date is not shown in the text, so no build years are entered.
+- RS-114-025: searched, none found: front, side, three-quarter, cab, interior
+- RS-114-025 (pictures): Grouped Commons title searches found no file for this type.
+- RS-114-025 (pictures): Only file titles were searched; pictures with other titles may exist.
+- RS-114-026: The maker's page writes 'Matt Line' for the Mitre line.
+- RS-114-026: The Sarmiento/Mitre and Roca trains differ (third rail against 25 kV AC); each value says which it covers.
+- RS-114-026: searched, none found: cab, interior
+- RS-114-026 (pictures): Shows the Mitre line version only. The Roca line version was not looked at.
+- RS-114-027: The August 2026 article says withdrawal will start towards 2030, so retired is left empty.
+- RS-114-027: The article reports a fire on a Line 5 train at Santa Isabel station but gives no class fault, so it is not listed as one.
+- RS-114-027: Alstom of today is the successor company; the maker's name at the time was not confirmed on an opened page.
+- RS-114-027: searched, none found: cab
+- RS-114-027 (pictures): The colours in P01 look altered by a photo filter, so treat the exact shades with care.
+- RS-114-028: Status as of the January 2026 release (checked December 26, 2026): first train shown, delivery planned for the second half of 2026, line opening planned for 2028.
+- RS-114-028: searched, none found: front, side, three-quarter, cab, interior
+- RS-114-028 (pictures): Grouped Commons title searches found no file for this type.
+- RS-114-028 (pictures): Only file titles were searched; pictures with other titles may exist.
+- RS-114-029: The city document gives 1084 standing at 6 per square metre plus 144 seated (1228), against 1 259 in Railway Gazette; the difference is not explained.
+- RS-114-029: Lengths use a decimal comma as printed: 109,104 m means 109.104 metres.
+- RS-114-029: searched, none found: front, side, cab
+- RS-114-029 (pictures): Left out: Metro_de_Quito_2023.jpg. Opened: a station entrance with no train.
+- RS-114-029 (pictures): Exterior not seen, so no outside build notes.
+- RS-114-030: The article says new Marcopolo units were due in service in September 2025; whether the old ones have since stopped was not confirmed, so replaced_by and retired are empty.
+- RS-114-030: The year 1962 is the start of service, not a build year. Number built and measurements not found.
+- RS-114-030: searched, none found: side, cab, interior
+- RS-114-030 (pictures): The two pictures show different front fittings; whether this is one vehicle rebuilt or two vehicles is not stated.
+- RS-114-031: Now rests on the abstract of a Hitachi Review paper (Vol. 24 No. 4, April 1975, pp. 204-216). It does not name the maker outright, so maker is empty.
+- RS-114-031: Wikipedia says six units were built in 1973 by Kawasaki and Hitachi, against two four-coach trains here; not used because it cites a hobby site.
+- RS-114-031: searched, none found: side, cab
+- RS-114-031 (pictures): The colours are those of 2002; the original scheme was not seen.
+- RS-114-032: The article also gives Bombardier the design and production of all 810 twin-motored, rubber-tyre bogies.
+- RS-114-032: Railway Gazette also prints a value of about C$761m for the contract, C$508m of it Bombardier's share. Deliveries were planned from autumn 2004 to mid-2006; no build years entered.
+- RS-114-032: The class name NM-02 comes from Wikipedia (which cites Metro CDMX); it names the same makers, line and 45 trains as the 2002 order.
+- RS-114-032: searched, none found: cab
+- RS-114-032 (pictures): P02 was tagged from a city web page, with no licence review shown on Commons and the page not opened, so DO NOT USE.
+- RS-114-032 (pictures): P01 is a small file (499 x 355).

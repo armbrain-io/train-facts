@@ -1,0 +1,116 @@
+id,field,old value,new value,reason
+RS-116-001,other_names,KTX-1,,not seen on any cited page
+RS-116-001,other_names,Korea Train Express first-generation train,,not seen on any cited page
+RS-116-001,other_names,한국고속철도 KTX,,not seen on any cited page
+RS-116-001,fact:name,,KTX-I | The initial KTX-I trainsets,added from opened page
+RS-116-001,fact:maker:value,Alstom built the first twelve in France,"Alstom built the first twelve in France, Rotem the rest in South Korea",row value also covers the other 34
+RS-116-001,fact:maker:exact_quote,46 trains were built - the initial twelve in France by Alstom,"the initial twelve in France by Alstom, the remainder in South Korea by Rotem.",row value also covers the other 34
+RS-116-001,maker,"Alstom (first 12, in France); the rest built in South Korea","Alstom (first 12, in France); Rotem (the rest, in South Korea)",source names the second maker
+RS-116-001,fact:capacity,,955 seats plus 30 jump seats | The total number of seats for 1 train set is 955.,added from opened page
+RS-116-001,summary,"The KTX-I is Korail's 20-car high-speed train, 388 m long with 935 seats in regular use according to one Korail page. It runs at up to 305 km/h in service, and 46 trains were built.","The KTX-I is Korail's 20-car high-speed train, 388 m long, and 46 were built by Alstom and Rotem. It runs at up to 305 km/h in service, and Korail's own pages disagree on its seats, printing 935 and 955.",source disagreement stated
+RS-116-002,other_names,KTX2,,not seen on any cited page
+RS-116-002,summary,"The KTX-Sancheon is a 10-car Hyundai Rotem high-speed train that began running on March 2, 2010. It is 201 m long and runs at up to 305 km/h in service.","The KTX-Sancheon is a 10-car Hyundai Rotem high-speed train, 201 m long, that began running on March 2, 2010 and reaches 305 km/h in service. Sources disagree on the fleet: Wikipedia gives 71 sets and Korail lists 61 trains.",source disagreement stated
+RS-116-003,fact:length,,150.5 m | 150.5 m (493 ft 9+3⁄16 in),second source; Korail 105.5 m looks like a misprint
+RS-116-003,fact:weight,,318 t | 318 t (313 long tons; 351 short tons),second source disagrees with Korail
+RS-116-003,length,105.5 m as printed by Korail for the train,150.5 m per Wikipedia; Korail prints 105.5 m,"six cars, with a 26,250 mm lead vehicle on the same Korail page, cannot fit 105.5 m"
+RS-116-003,weight,425 ton (train),425 ton (train) per Korail; 318 t per Wikipedia,sources disagree
+RS-116-003,summary,"The KTX-Eum is a Hyundai Rotem high-speed electric multiple unit with 381 seats, run by Korail. Its service speed is 260 km/h and its design speed 286 km/h.","The KTX-Eum is a Hyundai Rotem high-speed electric multiple unit with 381 seats, run by Korail at up to 260 km/h in service and designed for 286 km/h. Sources disagree on its size: Wikipedia gives 150.5 m and 318 t, while Korail prints 105.5 m and 425 ton.",source disagreement stated
+RS-116-004,other_names,KTX-Chungyong,,not seen on any cited page
+RS-116-004,fact:top_speed:value,service: 320 km/h,operating maximum: 320 km/h (page says trains run at 300 km/h until a line upgrade),"Hyundai page: 320 is the operating maximum, trains still run at 300"
+RS-116-004,fact:top_speed,,service: 305 km/h | 305 km/h (190 mph),second source for present service speed
+RS-116-004,top_speed,service: 320 km/h (operating maximum); design: 352 km/h,service: 305 km/h per Wikipedia; operating maximum: 320 km/h per Hyundai; design: 352 km/h,320 km/h is not yet run in service
+RS-116-004,summary,The KTX-Cheongryong is an eight-car Hyundai Rotem high-speed electric multiple unit with 515 seats. The maker gives an operating maximum of 320 km/h and a design speed of 352 km/h.,"The KTX-Cheongryong is an eight-car Hyundai Rotem high-speed electric multiple unit with 515 seats, designed for 352 km/h. Hyundai gives an operating maximum of 320 km/h, while Wikipedia gives a service speed of 305 km/h.",source disagreement stated
+RS-116-006,other_names,台灣高鐵700T型,,not seen on any cited page
+RS-116-006,maker,"Kawasaki Heavy Industries (main contractor for train production), with other Japanese firms",Kawasaki Heavy Industries (main contractor for train production),"""other Japanese firms"" had no fact behind it"
+RS-116-007,other_names,TEMU1000型,,not seen on any cited page
+RS-116-007,other_names,太魯閣號,,not seen on any cited page
+RS-116-007,fact:track_gauge,,"1,067 mm | 1,067mm",maker source
+RS-116-007,fact:top_speed,,service: 130 km/h | 130km/h,maker source (maximum operating speed)
+RS-116-007,fact:fuel_or_current,,25 kV 60 Hz AC catenary | AC 25kV 60 Hz catenary system,added from opened page
+RS-116-007,fuel_or_current,,25 kV 60 Hz AC catenary,filled from maker table
+RS-116-008,other_names,普悠瑪號,,not seen on any cited page
+RS-116-008,fact:name,,Puyuma Express | has been named the Puyuma Express,row name needs a source
+RS-116-008,fact:track_gauge,,1 067 mm | TRA's 1 067 mm gauge east coast route,added from opened page
+RS-116-008,track_gauge,,"1,067 mm",filled from trade magazine
+RS-116-008,tags,,narrow-gauge,"1,067 mm gauge sourced"
+RS-116-009,other_names,EMU3000型,,"first unsourced; second is the name of the business class cabin, not the train"
+RS-116-009,other_names,騰雲座艙列車,,"first unsourced; second is the name of the business class cabin, not the train"
+RS-116-009,fact:railroad,,Taiwan Railways Administration | for Intercity Express service from the Taiwan Railways Administration,row value needs a source
+RS-116-009,summary,"The EMU3000 is a 12-car Hitachi intercity electric train for Taiwan's 1,067 mm gauge network, with 538 seats. The 600 cars were ordered in 2019 for about NT$44.3 billion.","The EMU3000 is a 12-car Hitachi intercity electric train with 538 seats for Taiwan's 1,067 mm gauge network, and 600 cars were ordered in 2019 for about NT$44.3 billion. Hitachi gives a maximum operating speed of 140 km/h, while Wikipedia gives 130 km/h.",source disagreement stated
+RS-116-010,fact:railroad,,Taiwan Railways Administration | Taiwan Railways Administration has selected Hyundai Rotem,row value needs a source
+RS-116-010,fact:price_new:year,,2018,article dated June 4 2018
+RS-116-010,price_new,908.9 billion won for 52 ten-car trains (order); NT$25.34 billion in a 2021 Taiwanese report,908.9 billion won for 52 ten-car trains (2018 order); NT$25.34 billion for 520 cars in a 2021 Taiwanese report,order year found
+RS-116-011,other_names,Kuang Hua,,cited pages print Kuang Hwa
+RS-116-011,fact:maker,,Tokyu Car Corporation | 名為「光華號」的DR2700型柴油列車（東急車輛製造株式会社製造）正式運行,second source beside Wikipedia
+RS-116-011,fact:number_built,,25 cars bought | DR2700型柴油列車，當年購買了25輛,second source
+RS-116-011,fact:top_speed,,110 km/h | 曾經是台灣跑得最快的列車（時速110公里）,second source
+RS-116-011,fact:retired,,"July 15, 2013 | 2013年7月15日晚間7點27分，最後一班「光華號」抵達花蓮火車站，正式退役",second source gives another year
+RS-116-011,fact:replaced_by:value,EMU400,"EMU400, on the Neiwan Line only",sentence is about one branch line only
+RS-116-011,replaced_by,EMU400,EMU400 (on the Neiwan Line only),sentence is about one branch line only
+RS-116-011,retired,"July 15, 2014 (final regular service)","July 15, 2014 (final regular service) per Wikipedia; July 15, 2013 per a Taiwanese magazine",sources disagree
+RS-116-011,top_speed,design: 69 mph,design: 69 mph; 110 km/h per a Taiwanese magazine,second source
+RS-116-011,summary,"The DR2700 was a diesel railcar class built by Tokyu Car in 1966 for the Taiwan Railways Administration, with 25 power cars and 6 trailers. Its last regular service ran on July 15, 2014.","The DR2700 was a diesel railcar class built by Tokyu Car in 1966 for the Taiwan Railways Administration, with 25 power cars and 6 trailers. Sources disagree on its last regular service, giving July 15 of 2013 or 2014.",source disagreement stated
+RS-116-012,other_names,Metro Cammell EMU (DC),,not seen on any cited page in this form
+RS-116-012,other_names,港鐵都城嘉慕電動列車,,not seen on any cited page in this form
+RS-116-012,other_names,,Modernisation Train,on the Wikipedia page
+RS-116-012,fact:survivors_today,,"368 cars (46 sets) in service, as of November 10, 2026 | 368 cars (46 sets), as of November 10, 2026",count found
+RS-116-012,survivors_today,,"368 cars (46 sets) in service, as of November 10, 2026",count found
+RS-116-012,replaced_by,Q-Trains (93 eight-car trains by CSR Qingdao Sifang),Q-Trains (93 eight-car trains),maker not named by the cited source
+RS-116-012,summary,"The M-Train is Hong Kong's first-generation metro train, built by Metro-Cammell and GEC-Alsthom from 1977 to 1997, with 768 cars. It is being replaced by Q-Trains because it was nearing the end of its asset life.","The M-Train is Hong Kong's first-generation metro train, built by Metro-Cammell and GEC-Alsthom from 1977 to 1997, with 768 cars. It is being replaced by Q-Trains as it gradually reaches the end of its asset life, and 368 cars were still in service in November 2026.",survivor count added
+RS-116-012,fact:country,,"Hong Kong first-generation trains, in service since 1979 | Some of the first generation trains (commonly known as M-Trains) running on the four urban lines","existing country quote is about the Q-Train; supports ""first-generation"""
+RS-116-012,fact:country,being shipped to Hong Kong,,quote is about the replacement trains
+RS-116-013,fact:name,,MTR Urban Lines Vision Train | also named MTR Urban Lines Vision Train and also known as Q-Train,row name needs a source
+RS-116-013,fact:top_speed,,service: 80 km/h | 80 km/h (50 mph) (service),added from opened page
+RS-116-013,fact:number_built,,92 sets (736 cars) | 92 sets (736 cars),second source disagrees
+RS-116-013,top_speed,100 km/h (maximum),service: 80 km/h; maximum: 100 km/h,service speed added
+RS-116-013,number_built,93 eight-car trains ordered,93 eight-car trains ordered; Wikipedia lists 92 sets (736 cars),sources disagree
+RS-116-014,fact:name,,R-Train | The Hyundai Rotem EMU (also known as R-Train or 1141B),name source
+RS-116-014,other_names,East Rail Line nine-car train,,"a description, not a name"
+RS-116-015,fact:number_built,,nine trainsets | the third of the nine trainsets for the future service,second source beside Wikipedia
+RS-116-015,fact:capacity,,579 seats plus two wheelchair spaces | eight cars offering a total of 579 seats plus two wheelchair spaces,second source
+RS-116-015,fact:top_speed,,350 km/h trains | The 350 km/h XRL trainsets are based on the CRH380A design.,second source
+RS-116-015,fact:maker,,"CSR Qingdao Sifang, rolling stock contract 840 | CSR Qingdao Sifang Co. Ltd.",second source
+RS-116-015,other_names,CRH380A Hong Kong version,,"a description, not a name"
+RS-116-015,capacity,"581 (68 first class, 511 second class, 2 wheelchair)","579 seats plus 2 wheelchair spaces (68 first class, 511 second class)",two sources agree on this split
+RS-116-015,top_speed,"service: 350 km/h limit, 200 km/h on the Hong Kong section; design: 380 km/h",operational: 350 km/h; service on the Hong Kong section: 200 km/h; design: 380 km/h,wording
+RS-116-016,other_names,Pyongyang Metro new train,,not seen on any cited page
+RS-116-016,other_names,평양지하철 지하전동차,,not seen on any cited page
+RS-116-016,fact:kind:exact_quote,The four-car trainset includes screens with real-time passenger information.,The four-car trainset includes screens with real-time passenger information,quote ended early with a false full stop
+RS-116-016,fact:first_built:exact_quote,In October First Secretary of the Workers’ Party of Korea Kim Jong Un visited the factory.,In October First Secretary of the Workers’ Party of Korea Kim Jong Un visited the factory to inspect the trainset.,quote ended early with a false full stop
+RS-116-017,name fact source_link,https://www.thestar.com.my/aseanplus/aseanplus-news/2025/09/28/last-of-singapores-first-mrt-trains-retires-after-over-35-years-of-service,https://en.wikipedia.org/wiki/Kawasaki_Heavy_Industries_C151,class number was on neither cited page
+RS-116-017,name fact source_type,newspaper,Wikipedia,class number was on neither cited page
+RS-116-017,name fact exact_quote,the first-generation Kawasaki Heavy Industries trains started entering service,The Kawasaki Heavy Industries (KHI) C151 is a class of retired trains that were the first generation of,class number was on neither cited page
+RS-116-017,survivors_today,26 train cabins preserved (reported 28 September 2025; page opened 26 December 2026),26 train cabins preserved (reported 28 September 2025; page copy of 30 October 2026),page read as a stored copy of 30 Oct 2026
+RS-116-017,survivors_today fact value,26 train cabins preserved (reported 28 September 2025; page opened 26 December 2026),26 train cabins preserved (reported 28 September 2025; page copy of 30 October 2026),same
+RS-116-017,why_replaced,reaching the end of their working life after more than three decades,the trains were reaching end-of-life,restated to what the quote says
+RS-116-017,why_replaced fact value,reaching the end of their working life after more than three decades,the trains were reaching end-of-life,same
+RS-116-017,retired fact exact_quote,will commence decommissioning of the first-generation fleet,will commence decommissioning of the first-generation fleet of North-South and East-West Lines (NSEWL) trains from June 2020,quote extended to include the date
+RS-116-018,name fact source_link,https://lta.gov.sg/content/ltagov/en/newsroom/2018/7/2/factsheet-unveiling-the-first-thomson-east-coast-line-train.html,https://en.wikipedia.org/wiki/Kawasaki_Heavy_Industries_%26_CRRC_Qingdao_Sifang_T251,contract number was not on the cited page
+RS-116-018,name fact source_type,transport agency,Wikipedia,contract number was not on the cited page
+RS-116-018,name fact exact_quote,LTA purchased a total of 91 new four-car TEL trains for about S$749 million in May 2014,The Kawasaki Heavy Industries & CRRC Qingdao Sifang T251 is the first generation electric multiple unit rolling stock,contract number was not on the cited page
+RS-116-019,first_built,,2002 (manufactured and supplied 2002 to 2004),stated on the cited sheet
+RS-116-019,first_built fact,,2002 (manufactured and supplied 2002 to 2004),stated on the cited sheet
+RS-116-019,last_built,,2004 (manufactured and supplied 2002 to 2004),stated on the cited sheet
+RS-116-019,last_built fact,,2004 (manufactured and supplied 2002 to 2004),stated on the cited sheet
+RS-116-020,country,Thailand (Bangkok),Thailand,city removed from country
+RS-116-020,country fact value,Thailand (Bangkok),Thailand,same
+RS-116-021,number_built fact exact_quote,A further five three-car units will be supplied.,A further five three-car units will be supplied for the City Line commuter service,quote ran on past the printed words
+RS-116-024,capacity,750 passengers,750 passengers in total for the two train sets,article says the total is for the two train sets
+RS-116-024,capacity fact value,750 passengers,750 passengers in total for the two train sets,same
+RS-116-024,capacity fact exact_quote,750 passengers carrying capacity,With a total of 750 passengers carrying capacity,same
+RS-116-027,number_built,3 trains ordered,"3 trains ordered, two of them meant for Solo airport",source says only one was for this service
+RS-116-027,number_built fact value,3 trains ordered,"3 trains ordered, two of them meant for Solo airport",same
+RS-116-027,summary,"PT INKA built this four-car diesel-electric train for the Minangkabau Express airport service in West Sumatra. It runs on 1,067 mm gauge at up to 100 km/h, and its cars have 46 to 56 seats each.","PT INKA built this four-car diesel-electric train for the Minangkabau Express airport service in West Sumatra; three trains were ordered, two of them meant for Solo airport. It runs on 1,067 mm gauge at up to 100 km/h, and its cars have 46 to 56 seats each.",number ordered explained
+RS-116-028,capacity fact value,"740 passengers normal; 1,300 (newspaper) or 1,480 (maker) maximum","740 passengers normal; 1,300 maximum (newspaper)",one value per source
+RS-116-029,capacity,"64 seats and 178 standing, 242 in total","64 seats and 178 standing, 242 in total (page does not say whether per car)",unit counted is not stated
+RS-116-029,capacity fact value,"64 seats and 178 standing, 242 in total",242 in total (page does not say whether per car),same
+RS-116-029,capacity fact,,64 seats,component had no fact
+RS-116-029,capacity fact,,178 standing,component had no fact
+RS-116-029,summary,"PT INKA's KRL KfW is an Indonesian electric multiple unit with cars 20 m long on 1,067 mm gauge. The maker gives a service speed of 80 to 100 km/h and room for 242 people, 64 of them seated.","PT INKA's KRL KfW is an Indonesian electric multiple unit with cars 20 m long on 1,067 mm gauge. The maker gives a service speed of 80 to 100 km/h and a capacity of 242 people, 64 of them seated, without saying whether that is per car.",unit counted is not stated
+RS-116-030,name fact source_link,https://www.mitsubishicorp.com/jp/en/pr/archive/2017/html/0000033623.html,https://www.jica.go.jp/philippine/english/office/topics/news/210202.html,old quote did not show the name
+RS-116-030,name fact source_type,contractor press release,development agency,old quote did not show the name
+RS-116-030,name fact exact_quote,LRT Line-1 is a 20-kilometer elevated metro line connecting north and south Metro Manila,First Train Set of the 4th Generation LRVs for LRT-1 arrive in PH,old quote did not show the name
+RS-116-030,tags,numerous,,30 trains ordered; 100 or more built not shown
+RS-116-032,capacity,up to 178 passengers,"up to 178 passengers (as printed for ""this train"")","page also lists 64 and 72 seats per car, so the count is unclear"
+RS-116-032,capacity fact value,up to 178 passengers,"up to 178 passengers (as printed for ""this train"")",same
+RS-116-027,number_built fact,,two of the 3 trains meant for Solo airport,supports the split

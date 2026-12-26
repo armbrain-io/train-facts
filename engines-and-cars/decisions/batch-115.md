@@ -1,0 +1,164 @@
+
+## Checking (2026-12-26 16:10 CST)
+
+- Other helpers reopened the sources. Changes are in batch-115-check.csv. No record was removed.
+- Pictures: searched, none found. 13 candidates were opened and none showed the exact type. Build notes come from the records only, confidence low.
+- RS-115-001 to 012 rest on an official Russian Railways wagon album held by a document library.
+- A country that could only be inferred was left blank.
+
+## Calls and gaps by record
+
+- RS-115-001: Sheet for model 12-132 in the Russian Railways design-bureau album 002I-2006 PKB TsV, read on a standards-library site (meganorm.ru); dates are as of the 2006-era album.
+- RS-115-001: Other sizes on the same sheet, for the build notes: bogie centres 8650 mm; frame 12780 mm over end sills; greatest width 3158 mm; greatest height 3800 mm above rail; 1415 mm from rail to lower side sill; 14 unloading (floor) hatches; clearance gauge 1-VM (0-T).
+- RS-115-001: The maker cell also lists MogilevTransVagon and the Mogilev Wagon Works on its next line: ЗАО "МогилевТрансВагон", СЗАО "Могилевский ВСЗ".
+- RS-115-001: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-001 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-002: Sheet for model 11-715 in the Russian Railways design-bureau album 002I-2006 PKB TsV, read on a standards-library site (meganorm.ru); dates are as of the 2006-era album.
+- RS-115-002: Other sizes on the same sheet, for the build notes: bogie centres 7700 mm; frame 10700 mm; greatest width 3278 mm; greatest height 4180 mm above rail; 315 mm from rail to unloading gear; 4 loading and 4 unloading hatches; unloading hatch 500 x 400 mm; clearance gauge 1-T.
+- RS-115-002: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-002 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-002 (pictures): Opened, not used: https://commons.wikimedia.org/wiki/File:Хоппер_(вагон-цементовоз)_03.jpg (CC0, Ural-66) shows a cement hopper with no readable model number. Files 01 and 02 in that set are captioned as model 19-3018, another type.
+- RS-115-003: Sheet for model 19-758 in the Russian Railways design-bureau album 002I-2006 PKB TsV, read on a standards-library site (meganorm.ru); dates are as of the 2006-era album.
+- RS-115-003: Other sizes on the same sheet, for the build notes: bogie centres 7700 mm; frame 10700 mm; greatest width 3278 mm; greatest height 4405 mm above rail; 315 mm from rail to unloading gear; 4 loading and 4 unloading hatches; unloading hatch 500 x 400 mm; clearance gauge 1-T.
+- RS-115-003: The sheet heading says 19-758 but its model line prints 11-758; the heading is followed. The source does not say it replaced 11-715, so replaced_by is empty.
+- RS-115-003: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-003 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-003 (pictures): Opened, not used: https://commons.wikimedia.org/wiki/File:Хоппер_(вагон-цементовоз)_03.jpg (CC0, Ural-66) shows a cement hopper with no readable model number. Files 01 and 02 in that set are captioned as model 19-3018, another type.
+- RS-115-004: Sheet for model 10-475 in the Russian Railways design-bureau album 002I-2006 PKB TsV, read on a standards-library site (meganorm.ru); dates are as of the 2006-era album.
+- RS-115-004: Other sizes on the same sheet, for the build notes: bogie centres 7500 mm; frame 10410 mm; greatest width 3520 mm; greatest height 3710 mm above rail; 2 loading and 4 unloading hatches; clearance gauge T with the side rollers (begunki) fitted, 1-T with them removed.
+- RS-115-004: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-004 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-005: Sheet for model 20-403 in the Russian Railways design-bureau album 002I-2006 PKB TsV, read on a standards-library site (meganorm.ru); dates are as of the 2006-era album.
+- RS-115-005: Other sizes on the same sheet, for the build notes: bogie centres 13370 mm; frame 16280 mm; greatest width 3112 mm; greatest height 4315 mm above rail; 10 loading and 8 unloading hatches; clearance gauge 1-T.
+- RS-115-005: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-005 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-006: Sheet for model 19-795 in the Russian Railways design-bureau album 002I-2006 PKB TsV, read on a standards-library site (meganorm.ru); dates are as of the 2006-era album.
+- RS-115-006: Other sizes on the same sheet, for the build notes: bogie centres 11500 mm; frame 15400 mm; greatest width 3212 mm; greatest height 4460 mm above rail; floor 1275 mm above rail; 3 loading hatches (1592 x 562 mm) and 6 unloading hatches (500 x 400 mm); clearance gauge 1-VM.
+- RS-115-006: Country set to Ukraine from the maker; the first customer is not named.
+- RS-115-006: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-006 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-007: Sheet for model 15-150 in the Russian Railways design-bureau album 002I-2006 PKB TsV, read on a standards-library site (meganorm.ru); dates are as of the 2006-era album.
+- RS-115-007: Other sizes on the same sheet, for the build notes: bogie centres 7800 mm; frame 10800 mm over end sills; greatest height 4600 mm above rail; tank 3000 mm inside diameter, 10818 mm outside length; 1 top hatch; 1 outer and 1 inner ladder; no end platform, steam jacket or insulation; working pressure 0,15 MPa; filled from the top, emptied from the bottom by gravity or from the top by vacuum pump.
+- RS-115-007: Variants 15-150-01 to -05 have their own sheets and are not separate records.
+- RS-115-007: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-007 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-007 (pictures): Opened, not used: https://commons.wikimedia.org/wiki/File:Вагон-цистерна_для_нефти_и_светлых_нефтепродуктов_f001.jpg (no model number seen) and f011 (a tank with pairs of bogies at one end, not this type). About 15 other files in that set were not opened.
+- RS-115-008: Sheet for model 15-886 in the Russian Railways design-bureau album 002I-2006 PKB TsV, read on a standards-library site (meganorm.ru); dates are as of the 2006-era album.
+- RS-115-008: Other sizes on the same sheet, for the build notes: bogie centres 7800 mm; frame 10800 mm over end sills; greatest height 4475 mm above rail; tank 2012 mm inside diameter, 10870 mm outside length; insulation 300 mm thick; 3 top hatches; no steam jacket; filled from the top, emptied from the bottom by gravity; clearance gauge 1-VM (0-T).
+- RS-115-008: MZTM is printed as an abbreviation only; the Azovmash history page links MZTM to the Zhdanov (Mariupol) works. The sheet uses the maker's later company name, not the one of the Soviet period.
+- RS-115-008: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-008 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-009: Sheet for model 15-144 in the Russian Railways design-bureau album 002I-2006 PKB TsV, read on a standards-library site (meganorm.ru); dates are as of the 2006-era album.
+- RS-115-009: Other sizes on the same sheet, for the build notes: bogie centres 7800 mm; frame 10800 mm over end sills; greatest width 3241 mm; greatest height 5213 mm above rail; tank 3000 mm inside diameter, 11004 mm outside length; 1 top hatch; 2 outer ladders; no sunshade, insulation or end platform; working pressure 2,3 MPa, test pressure 3,0 MPa; clearance gauge 1-T.
+- RS-115-009: Variant 15-144-01 has its own sheet and is not a separate record.
+- RS-115-009: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-009 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-009 (pictures): Opened, not used: https://commons.wikimedia.org/wiki/File:Вагон-цистерна_для_сжиженных_углеводородов_f002.jpg, f003 and f005. Tare painted as 34.7 t on f002 and f003, and volume painted as 54.8 cubic metres on f005; none matches this type.
+- RS-115-010: Sheet for model 15-157 in the Russian Railways design-bureau album 002I-2006 PKB TsV, read on a standards-library site (meganorm.ru); dates are as of the 2006-era album.
+- RS-115-010: Other sizes on the same sheet, for the build notes: bogie centres 7800 mm; frame 10800 mm over end sills; greatest width 3091 mm; greatest height 3906 mm above rail; tank 2200 mm inside diameter, 10478 or 10550 mm outside length; 1 top hatch; 2 outer ladders; tank-end shield fitted; no insulation or sunshade; emptied from the top by pressure or siphon; clearance gauge 02-VM.
+- RS-115-010: Variants 15-157-01 (oleum) and 15-157-02 (caustic soda) have their own sheets and are not separate records.
+- RS-115-010: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-010 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-010 (pictures): Opened, not used: https://commons.wikimedia.org/wiki/File:Вагон-цистерна_для_серной_кислоты_f009.jpg (69 t painted, as in the record, but tare 24.1 t and no model number) and f001 (tare about 22 t). About 9 other files in that set were not opened.
+- RS-115-011: Sheet for model 15-854 in the Russian Railways design-bureau album 002I-2006 PKB TsV, read on a standards-library site (meganorm.ru); dates are as of the 2006-era album.
+- RS-115-011: Other sizes on the same sheet, for the build notes: bogie centres 7800 mm; frame 10800 mm over end sills; greatest height 4610 mm above rail; tank 3000 mm inside diameter, 8490 mm outside length; 2 loading hatches and 1 manhole; working pressure 0,2 MPa; clearance gauge 02-VM (02-T).
+- RS-115-011: MZTM is printed as an abbreviation only; the Azovmash history page links MZTM to the Zhdanov (Mariupol) works. The sheet uses the maker's later company name, not the one of the Soviet period.
+- RS-115-011: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-011 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-012: Sheet for model 15-884 in the Russian Railways design-bureau album 002I-2006 PKB TsV, read on a standards-library site (meganorm.ru); dates are as of the 2006-era album.
+- RS-115-012: Other sizes on the same sheet, for the build notes: bogie centres 11500 mm; frame 14500 mm; greatest height 4670 mm above rail; tank 3000 mm inside diameter, 14690 mm outside length; 5 loading hatches and 1 manhole; working pressure 0,22 MPa; clearance gauge 1-VM (0-T).
+- RS-115-012: MZTM is printed as an abbreviation only; the Azovmash history page links MZTM to the Zhdanov (Mariupol) works. The sheet uses the maker's later company name, not the one of the Soviet period.
+- RS-115-012: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-012 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-013: Both reports are from July and August 2021; whether series cars followed was not checked, so number_built is empty. A commission recommended a first batch of 1,000 cars, which is not a count of cars built.
+- RS-115-013: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-013 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-014: One record for two closely related types reported together. For the build notes: Railway Gazette says "can tilt the body 45° to either side". Orders of 20 and 25 cars are reported but not proof of cars built.
+- RS-115-014: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-014 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-015: The article does not state the number of axles, so wheel_arrangement is empty.
+- RS-115-015: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-015 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-016: The page is the maker's own product text on a Russian manufacturers' directory, last edited 21 January 2015. It gives no building year, so first_built is empty; the album 002I-2006 lists model 33-682 in its contents, but that sheet was not readable.
+- RS-115-016: Unloads to both sides ("Разгрузка вагона - двухсторонняя").
+- RS-115-016: The same page also describes model 33-692, not recorded separately.
+- RS-115-016: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-016 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-017: Source is part 1 of the 002I-2006 album of Russian Railways' wagon design bureau, reproduced by a document library; read as a stored copy retrieved 2026-12-25.
+- RS-115-017: Also listed by the album: 23,240 mm over end beams, 17,000 mm base, 3185 mm maximum width, 5114 mm maximum height, 12 Niva, 8 GAZ, 10 Moskvich, 12 Oka.
+- RS-115-017: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-017 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-017 (pictures): Opened, not used: https://commons.wikimedia.org/wiki/File:Крытый_вагон_для_перевозки_автомобилей_f001.jpg (RM Rail car built in 2016), f003 and f005 (mesh-sided cars, no model number readable).
+- RS-115-018: Source is part 1 of the 002I-2006 album of Russian Railways' wagon design bureau, reproduced by a document library; read as a stored copy retrieved 2026-12-25.
+- RS-115-018: Also listed: 17,000 mm base, 3150 mm outside body width, 5125 mm maximum height, 10 Moskvich or 12 Niva/ZAZ/LuAZ.
+- RS-115-018: Country left blank: the sheet names no buyer; one more search found no page that does.
+- RS-115-018: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-018 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-018 (pictures): Opened, not used: https://commons.wikimedia.org/wiki/File:Крытый_вагон_для_перевозки_автомобилей_f001.jpg (RM Rail car built in 2016), f003 and f005 (mesh-sided cars, no model number readable).
+- RS-115-019: Source is part 1 of the 002I-2006 album of Russian Railways' wagon design bureau, reproduced by a document library; read as a stored copy retrieved 2026-12-25.
+- RS-115-019: Also listed: 25,000 mm over end beams, 19,400 mm base, 3046 mm maximum width, 5100 mm maximum height.
+- RS-115-019: The sheet gives the maker only as ZAO UK BMZ; kept as printed.
+- RS-115-019: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-019 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-019 (pictures): Opened, not used: https://commons.wikimedia.org/wiki/File:Крытый_вагон_для_перевозки_автомобилей_f001.jpg (RM Rail car built in 2016), f003 and f005 (mesh-sided cars, no model number readable).
+- RS-115-020: Source is part 1 of the 002I-2006 album of Russian Railways' wagon design bureau, reproduced by a document library; read as a stored copy retrieved 2026-12-25.
+- RS-115-020: Form is a gondola, kept here because its stated purpose is carrying automobiles.
+- RS-115-020: Also listed: 8650 mm base, 3158 mm maximum width, 4440 mm maximum height, floor 1360 mm above rail; two vans or cars per wagon (RAF, UAZ, Volga, GAZ-3302).
+- RS-115-020: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-020 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-021: Row quotes come from table P.1.1 of the 2008 CIS operating rules; its columns run TSCh-500K, TSCh-400, TSCh-300M, TSCh-240, TSCh-220.
+- RS-115-021: Country and supply years come from a 2013 review of transporter types, which names the cars only as 500 t articulated transporters built by Krupp; the match to TSCh-500K rests on maker, type and load. It also mentions one 500 t transporter built at Stakhanov, not covered here.
+- RS-115-021: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-021 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-022: Row quotes come from table P.1.1 of the 2008 CIS operating rules; its columns run TSCh-500K, TSCh-400, TSCh-300M, TSCh-240, TSCh-220.
+- RS-115-022: Railroad rests on Russian Railways' own maintenance manual 705-TsV-2007. Country left blank: the first buyer was not found.
+- RS-115-022: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-022 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-023: Row quotes come from table P.1.1 of the 2008 CIS operating rules; its columns run TSCh-500K, TSCh-400, TSCh-300M, TSCh-240, TSCh-220.
+- RS-115-023: The table prints paired values (300/250 t, 160/203 t) for two arrangements; kept as printed.
+- RS-115-023: Railroad rests on Russian Railways' own maintenance manual 705-TsV-2007. Country left blank: the first buyer was not found.
+- RS-115-023: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-023 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-024: Row quotes come from table P.1.1 of the 2008 CIS operating rules; its columns run TSCh-500K, TSCh-400, TSCh-300M, TSCh-240, TSCh-220.
+- RS-115-024: Railroad rests on Russian Railways' own maintenance manual 705-TsV-2007. Country left blank: the first buyer was not found.
+- RS-115-024: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-024 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-025: Tare row is from table P.1.4 of the 2008 CIS operating rules; TSTs-480 is the first column.
+- RS-115-025: Length is the first value of row 7 'Длина по осям автосцепки, мм' in the same table.
+- RS-115-025: Railroad rests on Russian Railways' own maintenance manual 705-TsV-2007. Country left blank: the first buyer was not found.
+- RS-115-025: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-025 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-026: Maker: the archive names VEB Waggonbau Dessau as origin and commissioner of the works photographs; the title itself does not say who built the wagon.
+- RS-115-026: Figures for unnamed 'autonomous refrigerator wagons' in a Soviet station design handbook were not used, because that table names no type.
+- RS-115-026: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-026 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-026 (pictures): Opened, not used: https://commons.wikimedia.org/wiki/File:Вагон-рефрижератор_виробництва_заводу_Дессау,_Полтава,_2019.jpg (CC BY-SA 4.0, Slovolyub). DESSAU works is painted on it, but not the type, so it could be a single wagon or one from a set.
+- RS-115-027: A specific type; RS-040-019 is the general Soviet refrigerator unit.
+- RS-115-027: The handbook row '5-wagon section of GDR works' was not used: it does not say which Dessau type it means.
+- RS-115-027: Country left blank: the archive never spells out SU for this type (a sister record, MK 4 SU, reads "Ausführung UdSSR").
+- RS-115-027: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-027 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-027 (pictures): Opened, not used: https://commons.wikimedia.org/wiki/File:Вагон-рефрижератор_виробництва_заводу_Дессау,_Полтава,_2019.jpg (CC BY-SA 4.0, Slovolyub). DESSAU works is painted on it, but not the type, so it could be a single wagon or one from a set.
+- RS-115-028: A specific maker's section; RS-040-019 is the general Soviet refrigerator unit.
+- RS-115-028: Column headings (load t, tare t, volume m3, length over coupler axes mm) are on the preceding page of the same table, https://dnaop.com/html/54271_96.html, opened too.
+- RS-115-028: Wikipedia dates Bryansk section building to about 1965-1990 with a question mark; not used.
+- RS-115-028: Country left blank: the handbook page names only the Bryansk works.
+- RS-115-028: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-028 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-028 (pictures): Seen in search, not opened: https://commons.wikimedia.org/wiki/File:Group_refrigerator_rail_cars_section.jpg (CC BY-SA 3.0, Glucke); the caption names no maker or type.
+- RS-115-029: Models differ in bogie: 18-100 on 13-9834, 18-9810 on 13-9834-01. Wheel base 19,000 mm; stated service life 32 years.
+- RS-115-029: The sheet has no date, so no first building year.
+- RS-115-029: The specification is a table with one column per model; both columns give the same length, tare and payload.
+- RS-115-029: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-029 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-030: The two trade reports differ slightly on capacity; both kept.
+- RS-115-030: Railway Gazette reported the wagon on 24 July 2021; no building year is stated, so first_built is blank.
+- RS-115-030: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-030 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-031: The article also states 25 tonne axleload bogies and a 40 year service life.
+- RS-115-031: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-031 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-032: The article also states a 25 tonne axleload and a 40 year service life.
+- RS-115-032: searched, none found: side, front, three-quarter, interior, drawing
+- RS-115-032 (pictures): Commons searched in grouped calls: file texts mentioning both the Russian word for wagon and this model number, file texts in the Russian wagon categories, and title lists of Russian and Ukrainian wagon categories. No caption names this type; not every listed file was opened.
+- RS-115-032 (pictures): Opened, not used: the TikhvinSpetsMash timber flat car at https://commons.wikimedia.org/?curid=62447460 (CC BY-SA 4.0, Ev geny1). The wagon number starts 06852 and it is marked experimental, 2015, but neither the caption nor the wagon gives the type, so the -02 version cannot be confirmed.
