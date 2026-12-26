@@ -30,3 +30,6 @@ All numbers were read on zoomed page images on December 26, 2026.
 ## Gaps
 
 - No railway pay by job, and nothing new for Greece or Romania. Nothing after 1913. Leads are in leads-295.csv.
+
+## After the check
+- 94 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
