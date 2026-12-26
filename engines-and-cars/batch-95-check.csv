@@ -1,0 +1,90 @@
+id,field,old value,new value,reason
+RS-095-002,kind (fact),,railcar and multiple unit,supports 16-car sleeping train in summary
+RS-095-004,top_speed (fact),,"maximum (CRH2A, Wikipedia): 250 km/h",added from an opened page
+RS-095-004,top_speed,"maximum (2004 order): 200 km/h; test, CRH2C set 061C: 394.2 km/h","maximum (2004 order): 200 km/h; maximum (CRH2A, Wikipedia): 250 km/h; test, CRH2C set 061C: 394.2 km/h",sources differ; both kept
+RS-095-004,summary,"The CRH2 was ordered in 2004 as 60 eight-car trains for about 140 billion yen, with a design based on Japan's E2-1000 Shinkansen. The order called for a top speed of 200 km/h, and a later CRH2C set reached 394.2 km/h on test.","The CRH2 was ordered in 2004 as 60 eight-car trains for about 140 billion yen, with a design based on Japan's E2-1000 Shinkansen. The order called for a top speed of 200 km/h while Wikipedia gives 250 km/h for the CRH2A, and a later CRH2C set reached 394.2 km/h on test.",disagreement mentioned
+RS-095-006,price_new (fact),,"1.3 billion euros (2005), whole deal for 60 trains",added from an opened page
+RS-095-006,price_new,"669 million euros (2005), Siemens' share only of the order for 60 trains","1.3 billion euros (2005), whole deal for 60 trains; Siemens' share: 669 million euros",whole price found on page already cited
+RS-095-006,power (fact),,CNR-built CRH3C (Wikipedia): 8.8 MW,added from an opened page
+RS-095-006,power,"9,200 kW traction output (eight-car set, 2014 data sheet)","9,200 kW traction output (eight-car set, 2014 data sheet); CNR-built CRH3C (Wikipedia): 8.8 MW",sources differ; both kept
+RS-095-006,track_gauge (exact_quote),"Track gauge 1,435 mm","1,435 mm","table cell only, not label and two columns joined"
+RS-095-006,length (exact_quote),Length of train 200.7 m 399.3 m,200.7 m,"table cell only, not label and two columns joined"
+RS-095-006,power (exact_quote),"Traction output 9,200 kW 18,400 kW","9,200 kW","table cell only, not label and two columns joined"
+RS-095-006,top_speed (exact_quote),Maximum operating speed 300 km/h 350 km/h,300 km/h,"table cell only, not label and two columns joined"
+RS-095-006,fuel_or_current (exact_quote),Voltage 25 kV / 50 Hz,25 kV / 50 Hz,"table cell only, not label and two columns joined"
+RS-095-006,capacity (exact_quote),"Number of seats 601 (72 1st class,","601 (72 1st class,","table cell only, not label and two columns joined"
+RS-095-006,summary,"China ordered 60 eight-car Velaro CN trains in November 2005 from Siemens and the Tangshan works. They run at up to 300 km/h, and one reached 394.3 km/h in June 2008.","China ordered 60 eight-car Velaro CN trains in November 2005 from Siemens and the Tangshan works. They run at up to 300 km/h and one reached 394.3 km/h in June 2008; sources differ on power, 9,200 kW against 8.8 MW.",disagreement mentioned
+RS-095-008,year of Huanqiu facts,,2017,"pages dated January 6 and November 4, 2017"
+RS-095-008,summary,"The CRH6A is a 200 km/h train by CRRC Qingdao Sifang for intercity and suburban lines in Guangdong and Beijing. An eight-car set carries up to about 1,470 to 1,490 people.","The CRH6A is a 200 km/h train by CRRC Qingdao Sifang for intercity and suburban lines in Guangdong and Beijing. Two 2017 reports differ on how many people an eight-car set can carry at most, 1,471 or 1,488.",disagreement stated
+RS-095-009,number_built (exact_quote),"113 trainsets (1,808 cars)",113 trainsets (1808 cars),printed without comma
+RS-095-009,number_built (fact),,"CRH380A EC type (8 cars): 279+9 trainsets (2,304 cars)",added from an opened page
+RS-095-009,number_built,"CRH380AL (16 cars): 113 trainsets (1,808 cars); CRH380A first type (8 cars): 40 trainsets (320 cars)","CRH380AL (16 cars): 113 trainsets (1,808 cars); CRH380A first type (8 cars): 40 trainsets (320 cars); CRH380A EC type (8 cars): 279+9 trainsets (2,304 cars)","third type was missing, count looked complete"
+RS-095-010,track_gauge (source_link),https://assets.new.siemens.com/siemens/assets/api/uuid:09b97318-f3d5-48b2-bcb3-2e5def30b47c/high-speed-train-velaro-cn-data-sheet-en.pdf,https://en.wikipedia.org/wiki/China_Railway_CRH3,Siemens sheet does not name CRH380B/BL
+RS-095-010,top_speed (fact),,"record date in Wikipedia: January 10, 2011",added from an opened page
+RS-095-010,known_faults (fact),,54 CRH380BL trains recalled in August 2011 for automatic braking system flaws,count had no quote
+RS-095-010,top_speed,"CRH380BL service: 350 km/h; maximum: 380 km/h; record: 487.3 km/h, January 9, 2011 (CRH380BL)","CRH380BL service: 350 km/h; maximum: 380 km/h; record: 487.3 km/h, January 9, 2011 (January 10 in Wikipedia) (CRH380BL)",sources differ on date
+RS-095-010,summary,"The CRH380BL is a 16-car train that reached 487.3 km/h on test in January 2011, and the CRH380B is its eight-car version. In August 2011 China CNR recalled 54 CRH380BL trains because of flaws in their automatic braking systems.","The CRH380BL is a 16-car train that reached 487.3 km/h on test in January 2011 (sources give the 9th or the 10th, and 1,004 or 1,043 seats), and the CRH380B is its eight-car version. In August 2011 China CNR recalled 54 CRH380BL trains because of flaws in their automatic braking systems.",disagreement mentioned
+RS-095-011,name (fact),,CRH380D (Zefiro 380),Zefiro name had no quote
+RS-095-012,capacity,"17-car set: 1,283 seats; 16-car set: 1,193 seats","CR400AF-B: 1,283 seats","The Paper does not name the type; 1,193 removed, 1,283 re-sourced"
+RS-095-012,length (fact),17-car set: 439.9 m,CR400AF-B: 439.8 m,The Paper does not name the type; re-sourced
+RS-095-012,length (fact),,CR400AF-A: 414 m (long set),added from an opened page
+RS-095-012,length (fact),,CR400AF-B: 439.8 m (long set),added from an opened page
+RS-095-012,capacity (fact),,"CR400AF-B: 1,283 seats (whole set)",added from an opened page
+RS-095-012,summary,"The CR400AF is the Sifang-built version of the Fuxing train, which entered service between Beijing and Shanghai in June 2017 at up to 350 km/h. Eight, 16 and 17-car sets exist, the longest being 439.9 m with 1,283 seats.","The CR400AF is the Sifang-built version of the Fuxing train, which entered service between Beijing and Shanghai in June 2017 at up to 350 km/h. The basic set is 209 m long, and the longer CR400AF-B is 439.8 m with 1,283 seats.",restates remaining facts only
+RS-095-013,top_speed (value),record: 420 km/h,record: CR400BF 420 km/h,page gives a separate figure for CR400BF-J
+RS-095-013,top_speed (fact),,record: CR400BF-J 450 km/h,added from an opened page
+RS-095-013,top_speed,service: 350 km/h; suitable for up to 400 km/h; record: 420 km/h,"service: 350 km/h; suitable for up to 400 km/h; record: CR400BF 420 km/h, CR400BF-J 450 km/h",page gives both
+RS-095-014,price_new (exact_quote),160公里复兴号动力集中动车组采用“一动八拖”相对固定编组模式，本次招标总价值约40亿元。,本次招标总价值约40亿元。,two sentences had been run together
+RS-095-014,capacity (value),"first type: 720 (short set), up to 1,102 (long set)","160 km/h power-car Fuxing (2018 report): 720 (short set), up to 1,102 (long set)",source does not say first type
+RS-095-014,price_new,2026 tender,2026 tender estimate,"tender value, not a contract"
+RS-095-015,top_speed (exact_quote),Design: 300 km/h (190 mph),300 km/h (190 mph),cell text only
+RS-095-015,railroad (fact),,"China Railway (trial running between Guiyang and Liupanshui from December 21, 2020)",summary statement had no fact
+RS-095-015,summary,"The CR300AF is a 209 m Fuxing train that runs at up to 250 km/h and seats 613. Trial running from Guiyang began in December 2020, and 64 trains had been delivered by January 2021.","The CR300AF is a 209 m Fuxing train that runs at up to 250 km/h and seats 613. Trial running between Guiyang and Liupanshui began in December 2020, and 64 trains had been delivered by January 2021.",route made exact
+RS-095-016,top_speed (exact_quote),Design: 300 km/h (190 mph),300 km/h (190 mph),cell text only
+RS-095-018,name,design speed of 140 km/h (87.0 mph),The KDZ1 is the first electrical multiple unit built in China.,old quote did not contain the name
+RS-095-018,retired,,never in passenger service / never saw passenger service,added from page opened by checker
+RS-095-020,name,designed and manufactured by CRRC Sifang and CRRC Changchun Railway Vehicles,The NYJ1 is one of the DMU models of China Railway,old quote did not contain the name
+RS-095-020,kind,The rear of the power car is a passenger compartment with 38 seats.,The NYJ1 is one of the DMU models of China Railway,old quote did not show the type
+RS-095-020,number_built,16 sets (all named batches),16 sets,"page gives 16 as total; batches it describes add up to 13, so ""all named batches"" was wrong"
+RS-095-020,first_built,,1998 (trial production),page gives it
+RS-095-020,first_built,,1998 (trial production) / trial production was completed in December 1998,added from page opened by checker
+RS-095-020,fuel_or_current,,diesel,page gives it
+RS-095-020,fuel_or_current,,diesel / Caterpillar 3508B diesel engine,added from page opened by checker
+RS-095-020,summary,"NYJ1 was a diesel trainset type with two power cars and normally four trailers, of which 16 sets are listed. It ran at 120 to 140 km/h depending on the batch.","NYJ1 was a diesel trainset type, first completed as a trial in December 1998, with two power cars and normally four trailers. Sixteen sets are given as built, and they ran at 120 to 140 km/h.",restated from facts
+RS-095-021,maker,,Zhuzhou Electric Locomotive Research Institute (partner) / 株洲电力机车研究所,partner had no quote
+RS-095-021,maker,,Kunming Railway Bureau (partner) / 昆明铁路局,partner had no quote
+RS-095-021,what_it_pulled,,six-car set / The KDZ1A is a six car EMU,summary and weight say six cars; no fact did
+RS-095-021,what_it_pulled,,six-car set,as fact
+RS-095-021,top_speed,首次开通时速120km/h的城际列车,沪昆铁路昆明至曲靖首次开通时速120km/h的城际列车,fuller literal quote naming the route
+RS-095-022,known_faults,“大白鲨”动车组就由于机车可靠性差，耗电量高等原因停运，并封存于广州东车辆段。,研制成功并投入运营不足3年，“大白鲨”动车组就由于机车可靠性差，耗电量高等原因停运,"quote extended to carry the ""less than three years"" of the summary"
+RS-095-022,top_speed,,service (another source): limited to 180 km/h / the set was speed limited to 180 km/h (112 mph),disagreement between sources
+RS-095-022,top_speed,test: 223.2 km/h (August 1999); service: 200 km/h class,test: 223.2 km/h (August 1999); service: 200 km/h class; service (another source): limited to 180 km/h,disagreement between sources
+RS-095-022,summary,DDJ1 was a single push-pull electric set of 1999 with one Zhuzhou power car and six coaches for the Guangzhou-Shenzhen Railway. It reached 223.2 km/h on test but was laid up after less than three years for poor reliability and high power use.,"DDJ1 was a single push-pull electric set of 1999 with one power car and six coaches for the Guangzhou-Shenzhen Railway, which reached 223.2 km/h on test. Sources give its service speed as 200 km/h or a 180 km/h limit, and it was stopped after less than three years for poor reliability and high power use.",mentions disagreement; laid-up wording matched to quote
+RS-095-023,power,,whole set: 5520 kW,printed on cited page
+RS-095-023,power,,whole set: 5520 kW / 动车组总功率为5520kW,added from page opened by checker
+RS-095-024,name,,DJJ1 Lanjian (Blue Arrow) / 8 DJJ1 sets were made.,no fact carried the DJJ1 designation
+RS-095-024,number_built,,8 trainsets / 8 DJJ1 sets were made.,old quote says 8 were to be developed; this says made
+RS-095-024,top_speed,,design (whole set): 200 km/h / 设计时速200公里,decision note said it was in the facts but it was not
+RS-095-024,top_speed,service: 200 km/h; test: 235.6 km/h; design (power car): 305 km/h,service: 200 km/h; test: 235.6 km/h; design (power car): 305 km/h; design (whole set): 200 km/h,as facts
+RS-095-024,known_faults,line stoppages in 2001-2002; a maintenance worker counted more than 10 failures / 大概出过10多次故障,a maintenance worker counted roughly more than 10 failures by September 2002 / 大概出过10多次故障,"""line stoppages"" not in the quote"
+RS-095-024,known_faults,line stoppages in 2001-2002; a maintenance worker counted more than 10 failures,a maintenance worker counted roughly more than 10 failures by September 2002,"""line stoppages"" not in the quote"
+RS-095-024,summary,"Blue Arrow was a push-pull electric trainset with a 4,800 kW power car and six trailers, eight of which were made for the Guangzhou-Shenzhen line. It entered service at 200 km/h on 8 January 2001 and had more than ten reported failures by September 2002.","Blue Arrow was a push-pull electric trainset with a 4,800 kW power car and six trailers, eight of which were made and used on the Guangzhou-Shenzhen line from January 2001. Its service speed was 200 km/h, while sources give the design speed as 305 km/h for the power car and 200 km/h for the set.",mentions disagreement; failure count was one worker's estimate
+RS-095-025,name,,NZJ2 Shenzhou / NZJ2型“神州”号双层内燃动车组,no fact carried the NZJ2 designation
+RS-095-025,name,,NZJ2 Jinlun / 因此“金轮号”也和“神州号”一样使用NZJ2的编号,shows both are one type
+RS-095-026,name,,"DJF2 Xianfeng / The DJF2 ""Xianfeng""",no fact carried the DJF2 designation
+RS-095-026,first_built,,2000 (another source) / 2000年，“先锋号”就已经出厂,disagreement between sources
+RS-095-026,first_built,"2001 (left the works, May 2001 report)","2001 (left the works, May 2001 report); 2000 (another source)",disagreement between sources
+RS-095-026,number_built,,1 set / 1 set,added from page opened by checker
+RS-095-026,number_built,,1 set,as fact
+RS-095-026,top_speed,,test (third source): 292.8 km/h / achieving a top test speed of 292.8 km/h (181.9 mph) in tests,disagreement between sources
+RS-095-026,top_speed,service: up to 200 km/h; test: 270 km/h; test (another source): 250 km/h,service: up to 200 km/h; test: 270 km/h; test (another source): 250 km/h; test (third source): 292.8 km/h,disagreement between sources
+RS-095-026,railroad,,trials on the Guangzhou-Shenzhen and Qinhuangdao-Shenyang lines / 2001年至2002年在广深铁路试运营，2003年至2004年在秦沈铁路试运营,trial lines had no quote
+RS-095-026,summary,"Xianfeng was a six-car electric trainset from Nanjing Puzhen with power spread through the train and room for 424 people. It ran for years on trial, worked Chengdu-Chongqing expresses from 2007 and was out of service by the end of 2009.","Xianfeng was a six-car electric trainset from Nanjing Puzhen with power spread through the train and room for 424 people; sources disagree on its completion (2000 or 2001) and its top test speed (250, 270 or 292.8 km/h). It ran trials on two lines, worked Chengdu-Chongqing expresses from 2007 and was out of service by the end of 2009.",mentions disagreements
+RS-095-027,name,,"DJF1 / The DJF1 ""Zhongyuan Star"" was an electric multiple unit of China Railway.",no fact carried the DJF1 designation
+RS-095-028,kind,2002年11月27日，‘中华之星’电动车组冲刺试验,电动车组冲刺试验创造了每小时321.5公里,quote made literal
+RS-095-028,name,,DJJ2 China Star / an indigenously designed experimental high speed train manufactured in China,page for the DJJ2 designation
+RS-095-028,what_it_pulled,,11-car set / 编组11节,11 cars had no quote under this field
+RS-095-029,summary,"Changchun Railway Vehicles built two of these nine-car electric trainsets, the first leaving the works in early 2005. They were designed for 210 km/h, and after a breakdown in August 2008 ordinary locomotive-hauled coaches took over their train.","Changchun Railway Vehicles built two of these nine-car electric trainsets, a type that left the works in early 2005. They were designed for 210 km/h, and after a breakdown in August 2008 ordinary locomotive-hauled coaches took over their train.",source does not say only the first set left in early 2005
+RS-095-030,name,,NDJ3 / NDJ3型柴油动车组,no fact carried the NDJ3 designation
+RS-095-030,railroad,,line S2 / 行走北京城市铁路S2线的近郊旅游线路,S2 had no quote
+RS-095-030,railroad,,Beijing North-Badaling-Yanqing / 来往北京北、八达岭与延庆南菜园火车站之间,route had no quote

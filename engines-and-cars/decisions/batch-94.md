@@ -1,0 +1,170 @@
+
+## Checking (2026-12-26 04:23 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-94-check.csv. No record was removed.
+- 23 records have a usable picture.
+- Many dimensions and build counts rest on Wikipedia; WCAM-1 and WAG4 rest wholly or almost wholly on it.
+- Facts from 1960s journal scans that did not name the class were removed from WAM1, WAM2 and YAM1.
+- 014: only an order is documented, not delivery.
+- 024 has a picture of the WAG6C only; 023 rests on captions.
+- The RDSO data book, likely the best official source, could not be opened.
+
+## Calls and gaps by record
+
+- RS-094-001: Makers disagree: the Kalyan shed account names Vulcan Foundry with Metropolitan-Vickers electrics; Wikipedia's box names SLM and Metrovick. Both kept.
+- RS-094-001: Counts of 22 built and 21 maintained at Kalyan both kept.
+- RS-094-001: Wikipedia's box gives build years 1928-1930, its text 1928-1929; the text is used.
+- RS-094-001: Kalyan shed article is a Livemint report (Tamal Nandi) read on the inkl news service; the page shows no date, the text refers to June 2019.
+- RS-094-001: Wikipedia is used only where no better page opened. RDSO's Data Book of Electric Locomotives 2016 would settle dimensions, but the RDSO site could not be fetched.
+- RS-094-001 (pictures): At most two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-094-002: The Swiss National Museum says 40 in total but adds 10 and 31, which is 41; Wikipedia and the Kalyan account say 41. All kept.
+- RS-094-002: The museum blog says the line used 3,000 volts DC; Central Railway and other sources give 1,500 volts, so 1.5 kV is used.
+- RS-094-002: The museum page calls 4502 the last survivor; Central Railway shows a second at the CSMT Heritage Gully. Wikipedia's 'built in England 1928-1929' conflicts with the 1927 Winterthur engines.
+- RS-094-002: Central Railway's heritage booklet was read on pubhtml5.com; who uploaded it is not stated.
+- RS-094-002: Kalyan shed article is a Livemint report (Tamal Nandi) read on the inkl news service; the page shows no date, the text refers to June 2019.
+- RS-094-002: Wikipedia is used only where no better page opened. RDSO's Data Book of Electric Locomotives 2016 would settle dimensions, but the RDSO site could not be fetched.
+- RS-094-002 (pictures): At most two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-094-003: Central Railway names Metropolitan-Vickers as maker; Wikipedia names SLM. Both kept.
+- RS-094-003: Wikipedia says in use until the 1980s; Central Railway says donated in 1979, which is preferred.
+- RS-094-003: Wikipedia is used only where no better page opened. RDSO's Data Book of Electric Locomotives 2016 would settle dimensions, but the RDSO site could not be fetched.
+- RS-094-003 (pictures): At most two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-094-004: The Kalyan account says it was the first Co-Co electric used in India; the claim stays in the quote only.
+- RS-094-004: The Kalyan account names the Deccan Express, Wikipedia the Deccan Queen; the shed account is used.
+- RS-094-004: Kalyan shed article is a Livemint report (Tamal Nandi) read on the inkl news service; the page shows no date, the text refers to June 2019.
+- RS-094-004: Wikipedia is used only where no better page opened. RDSO's Data Book of Electric Locomotives 2016 would settle dimensions, but the RDSO site could not be fetched.
+- RS-094-004 (pictures): At most two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-094-005: Wikipedia's text once says seven were procured; its count of 12 built, repeated in its box, is used.
+- RS-094-005: Mostly a Wikipedia record; the modification to 1,500 volts is confirmed by the Kalyan shed account.
+- RS-094-005: Kalyan shed article is a Livemint report (Tamal Nandi) read on the inkl news service; the page shows no date, the text refers to June 2019.
+- RS-094-005: Wikipedia is used only where no better page opened. RDSO's Data Book of Electric Locomotives 2016 would settle dimensions, but the RDSO site could not be fetched.
+- RS-094-005: searched, none found: all views
+- RS-094-005 (pictures): Commons searched for WCM-2; no file that shows the class was seen in the titles returned.
+- RS-094-006: Wikipedia's box gives a top speed of 120.7 km/h, its text 105 km/h as the maker's offer; only the text figure is used.
+- RS-094-006: Wikipedia's box lists four numbers, 20073-20076, for three engines.
+- RS-094-006: Kalyan shed article is a Livemint report (Tamal Nandi) read on the inkl news service; the page shows no date, the text refers to June 2019.
+- RS-094-006: Wikipedia is used only where no better page opened. RDSO's Data Book of Electric Locomotives 2016 would settle dimensions, but the RDSO site could not be fetched.
+- RS-094-006: searched, none found: all views
+- RS-094-006 (pictures): Commons searched for WCM-3; no file that shows the class was seen in the titles returned.
+- RS-094-007: Wikipedia says 21 built; the Kalyan account says 20 maintained. Both kept.
+- RS-094-007: The first engine was named Lokmanya (Kalyan account).
+- RS-094-007: Kalyan shed article is a Livemint report (Tamal Nandi) read on the inkl news service; the page shows no date, the text refers to June 2019.
+- RS-094-007: Wikipedia is used only where no better page opened. RDSO's Data Book of Electric Locomotives 2016 would settle dimensions, but the RDSO site could not be fetched.
+- RS-094-007 (pictures): At most two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-094-008: Sources disagree on the end: Kalyan account 2012, Wikipedia August 2012, RailPost mid-2015. The first and last are kept.
+- RS-094-008: Wikipedia gives build years as 1970-1976 and also 1978-1983; RailPost's 1971-1977 is used.
+- RS-094-008: RailPost's number range 20104-20161 would be 58; Wikipedia gives 20104-20160 for 57.
+- RS-094-008: Kalyan shed article is a Livemint report (Tamal Nandi) read on the inkl news service; the page shows no date, the text refers to June 2019.
+- RS-094-008: Wikipedia is used only where no better page opened. RDSO's Data Book of Electric Locomotives 2016 would settle dimensions, but the RDSO site could not be fetched.
+- RS-094-008 (pictures): At most two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-094-009: All facts rest on Wikipedia; no better page could be opened. Drop if the checker finds that too thin.
+- RS-094-009: Wikipedia's box gives 100 km/h on DC and 120 km/h on AC; its text line is used.
+- RS-094-009: Wikipedia is used only where no better page opened. RDSO's Data Book of Electric Locomotives 2016 would settle dimensions, but the RDSO site could not be fetched.
+- RS-094-009 (pictures): At most two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-094-010: Wikipedia's text says 3 were working in March 2026 but its table lists 12 active in May 2026; the text is kept and the conflict noted.
+- RS-094-010: Wikipedia's box gives build years 1995-1998; its text says 1995-1996.
+- RS-094-010: Wikipedia is used only where no better page opened. RDSO's Data Book of Electric Locomotives 2016 would settle dimensions, but the RDSO site could not be fetched.
+- RS-094-010 (pictures): At most two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-094-011: The Kalyan account says the class was at the shed since 1996, Wikipedia says service began in 1997.
+- RS-094-011: How many run today was not established from a clear statement, so survivors_today is empty.
+- RS-094-011: Kalyan shed article is a Livemint report (Tamal Nandi) read on the inkl news service; the page shows no date, the text refers to June 2019.
+- RS-094-011: Wikipedia is used only where no better page opened. RDSO's Data Book of Electric Locomotives 2016 would settle dimensions, but the RDSO site could not be fetched.
+- RS-094-011 (pictures): At most two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-094-012: The Kalyan account says the class was at the shed since 1998; Wikipedia's build dates are 1999-2000.
+- RS-094-012: Similarity to the WCAM-3 comes from the Kalyan account: 'These locos were similar to WCAM/3 except having different Gear Ratio and Heavier.'
+- RS-094-012: Kalyan shed article is a Livemint report (Tamal Nandi) read on the inkl news service; the page shows no date, the text refers to June 2019.
+- RS-094-012: Wikipedia is used only where no better page opened. RDSO's Data Book of Electric Locomotives 2016 would settle dimensions, but the RDSO site could not be fetched.
+- RS-094-012: searched, none found: all views
+- RS-094-012 (pictures): Commons searched for WCAG-1; no file that shows the class was seen in the titles returned.
+- RS-094-013: End dates differ: Dawn 2007, The Nation 2008, Express Tribune 2010 (opened, not quoted). A range is shown.
+- RS-094-013: Dawn says all 29 were sold as scrap; The Nation (23 Aug 2013) says half were scrap and the rest rusting in the shed. Nothing newer was found, so survivors_today is empty.
+- RS-094-013: A photo site credits British Rail Traction (1966) as maker; Wikipedia's table says English Electric. Photo site not cited; build years left empty.
+- RS-094-013: Dawn gives a total cost of Rs142 million, but what it covered was not clear, so The Nation's figure is used.
+- RS-094-013: searched, none found: all views
+- RS-094-013 (pictures): Commons searched for BCU30E; no file that shows the class was seen in the titles returned.
+- RS-094-014: Only the 2022 order is documented; no page confirming delivery was found, so build dates and survivors are empty.
+- RS-094-014: BHEL called it the first order for 6,000 hp electrics by an industrial user in India; the claim is not repeated as our own.
+- RS-094-014: searched, none found: all views
+- RS-094-014 (pictures): Commons searched for NTPC Lara electric locomotive: no results.
+- RS-094-015: RDSO Data Book of Electric Locomotives 2016 and the AC Traction Manual vol. III (Indian Railways) could not be fetched (site's robots.txt unreachable, retried); no copy sought elsewhere
+- RS-094-015: Member firms of the 50 cycles group are named only on Wikipedia, whose page spells Krauss-Maffei as Kraus-Maffei; the railway page names the group and the year 1960
+- RS-094-015: Checker removed facts from the 1960s Mitsubishi journal (and the Railway Board page on 1960 imports, for WAM1): neither names the class, and no opened page makes the tie
+- RS-094-015 (pictures): At most two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-094-016: RDSO Data Book of Electric Locomotives 2016 and the AC Traction Manual vol. III (Indian Railways) could not be fetched (site's robots.txt unreachable, retried); no copy sought elsewhere
+- RS-094-016: Checker removed facts from the 1960s Mitsubishi journal (and the Railway Board page on 1960 imports, for WAM1): neither names the class, and no opened page makes the tie
+- RS-094-016: searched, none found: all views
+- RS-094-016 (pictures): Commons searched for WAM-2; no file that shows the class was seen in the titles returned.
+- RS-094-017: RDSO Data Book of Electric Locomotives 2016 and the AC Traction Manual vol. III (Indian Railways) could not be fetched (site's robots.txt unreachable, retried); no copy sought elsewhere
+- RS-094-017: Wikipedia also lists No. 21922 as kept but gives two places for it, and the August 2025 inventory rows seen do not list it, so it is left out
+- RS-094-017: Length left blank: the scan's coupler length could not be read with confidence
+- RS-094-017: Metre gauge tagged narrow-gauge
+- RS-094-017: Checker removed facts from the 1960s Mitsubishi journal (and the Railway Board page on 1960 imports, for WAM1): neither names the class, and no opened page makes the tie
+- RS-094-017: searched, none found: side, cab
+- RS-094-017 (pictures): At most two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-094-018: RDSO Data Book of Electric Locomotives 2016 and the AC Traction Manual vol. III (Indian Railways) could not be fetched (site's robots.txt unreachable, retried); no copy sought elsewhere
+- RS-094-018: Wikipedia counts six kept; the August 2025 inventory rows seen list three. The inventory is used
+- RS-094-018: RDSO's haulage tables for WAM4 run to 110 km/h, Wikipedia gives 120 km/h as the maximum
+- RS-094-018 (pictures): At most two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-094-019: RDSO Data Book of Electric Locomotives 2016 and the AC Traction Manual vol. III (Indian Railways) could not be fetched (site's robots.txt unreachable, retried); no copy sought elsewhere
+- RS-094-019: The Railway Board page says production at CLW was taken up in 1965, while CLW's own milestone list dates the first WAG1 to 16 November 1963; the milestone date is used
+- RS-094-019: Names of the European member firms come from Wikipedia's infobox, which misspells Krauss-Maffei
+- RS-094-019 (pictures): At most two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-094-020: RDSO Data Book of Electric Locomotives 2016 and the AC Traction Manual vol. III (Indian Railways) could not be fetched (site's robots.txt unreachable, retried); no copy sought elsewhere
+- RS-094-020: The 1965 maker article names the class in a figure caption (WAG2)
+- RS-094-020: Wikipedia's length (14.600 m), weight (76 t) and power (3,450 hp) disagree with the makers' 1965 table and repeat its WAM2 figures; the makers' table is used
+- RS-094-020: Journal text is machine-read from a scan with some garbled characters
+- RS-094-020 (pictures): The page claims own work, but the picture looks like an old slide or a cropped copy with no original source shown, so it is DO NOT USE.
+- RS-094-020 (pictures): At most two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-094-021: RDSO Data Book of Electric Locomotives 2016 and the AC Traction Manual vol. III (Indian Railways) could not be fetched (site's robots.txt unreachable, retried); no copy sought elsewhere
+- RS-094-021: Wikipedia gives two sets of build dates, 1967-1969 and 1966-71; the infobox dates are used
+- RS-094-021: Rests on Wikipedia alone; no railway or maker page on the class could be opened
+- RS-094-021: The one engine not scrapped is not placed by the source, so survivors_today is blank
+- RS-094-021 (pictures): The page claims own work, but the picture looks like an old slide or a cropped copy with no original source shown, so it is DO NOT USE.
+- RS-094-021 (pictures): At most two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-094-022: RDSO Data Book of Electric Locomotives 2016 and the AC Traction Manual vol. III (Indian Railways) could not be fetched (site's robots.txt unreachable, retried); no copy sought elsewhere
+- RS-094-022: Wikipedia gives 119 tonnes; RDSO's haulage publication gives 118.8 T for WAG5A and 126 T for WAG5H
+- RS-094-022 (pictures): At most two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-094-023: RDSO Data Book of Electric Locomotives 2016 and the AC Traction Manual vol. III (Indian Railways) could not be fetched (site's robots.txt unreachable, retried); no copy sought elsewhere
+- RS-094-023: Wikipedia's text says built 1987-1988, its infobox 1988-1989; the infobox is used
+- RS-094-023: Listed as working the Kothavalasa-Kirandul line in Wikipedia's infobox
+- RS-094-023 (pictures): At most two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-094-024: RDSO Data Book of Electric Locomotives 2016 and the AC Traction Manual vol. III (Indian Railways) could not be fetched (site's robots.txt unreachable, retried); no copy sought elsewhere
+- RS-094-024: Kept as one record: same maker, order period, size and ratings, differing in bogies
+- RS-094-024 (pictures): The picture shows a WAG6C; no picture of a WAG6B was found.
+- RS-094-024 (pictures): At most two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-094-025: RDSO Data Book of Electric Locomotives 2016 and the AC Traction Manual vol. III (Indian Railways) could not be fetched (site's robots.txt unreachable, retried); no copy sought elsewhere
+- RS-094-025: Pulling force left blank: Wikipedia marks its figures with question marks (48 tons starting); RDSO's table starts at 44.0 t
+- RS-094-025: CLW's list calls the August 1992 engine the 1st 5000 hp High Adhesion WAG-7, while Wikipedia dates the class from 1990; both kept
+- RS-094-025 (pictures): At most two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-094-026: RDSO Data Book of Electric Locomotives 2016 and the AC Traction Manual vol. III (Indian Railways) could not be fetched (site's robots.txt unreachable, retried); no copy sought elsewhere
+- RS-094-026: CLW also flagged off a first WAG9 assembled from kits on 27 December 1996
+- RS-094-026: The WAG9HH and twin engines are kept inside this record as versions
+- RS-094-026: The Rs. 22 crore figure covers the 1993 import order of 30 engines, both WAG9 and WAP5; the page is undated
+- RS-094-026 (pictures): At most two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-094-027: RDSO Data Book of Electric Locomotives 2016 and the AC Traction Manual vol. III (Indian Railways) could not be fetched (site's robots.txt unreachable, retried); no copy sought elsewhere
+- RS-094-027: Wikipedia's running total (668 as of November 2026) is kept as a second fact; Alstom's dated figure is used in the row
+- RS-094-027: Entered service 18 May 2020 according to the government release
+- RS-094-027: searched, none found: front
+- RS-094-027 (pictures): At most two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-094-028: RDSO Data Book of Electric Locomotives 2016 and the AC Traction Manual vol. III (Indian Railways) could not be fetched (site's robots.txt unreachable, retried); no copy sought elsewhere
+- RS-094-028: number_built holds the order size; no count of finished engines was found in the pages opened
+- RS-094-028: Siemens handed over the first set for commercial operation in a release dated 4 May 2026
+- RS-094-028: The Rs 260 billion covers the whole contract; Siemens also maintains the engines for 35 years, and the split is not stated
+- RS-094-028: searched, none found: all views
+- RS-094-028 (pictures): Commons searched for WAG-D9; no file that shows the class was seen in the titles returned.
+- RS-094-029: RDSO Data Book of Electric Locomotives 2016 and the AC Traction Manual vol. III (Indian Railways) could not be fetched (site's robots.txt unreachable, retried); no copy sought elsewhere
+- RS-094-029: The WAP3 (Jawahar, commissioned 6 April 1987) was not given its own record; see lead
+- RS-094-029 (pictures): At most two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-094-030: RDSO Data Book of Electric Locomotives 2016 and the AC Traction Manual vol. III (Indian Railways) could not be fetched (site's robots.txt unreachable, retried); no copy sought elsewhere
+- RS-094-030: Wikipedia gives 778 built in one place and calls the last engine the 776th in another
+- RS-094-030: CLW dates the first engine to 27 August 1994, Wikipedia's build dates start in 1993; CLW is used
+- RS-094-030: RDSO gives 114 T, Wikipedia 116 t; RDSO is used
+- RS-094-030 (pictures): At most two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-094-031: RDSO Data Book of Electric Locomotives 2016 and the AC Traction Manual vol. III (Indian Railways) could not be fetched (site's robots.txt unreachable, retried); no copy sought elsewhere
+- RS-094-031: Power differs: 4,000 kW on the Railway Board page, 6,000 hp (4,474 kW) on Wikipedia; the railway figure is used
+- RS-094-031: last_built left blank: Wikipedia says production stopped in 2024 but also lists engines of 2025 and 2026
+- RS-094-031: CLW's 2024-25 annual report says WAP5 engines were paired as push-pull sets for Amrit Bharat trains
+- RS-094-031 (pictures): At most two pictures were taken per type; views not listed here were not looked for one by one.
+- RS-094-032: RDSO Data Book of Electric Locomotives 2016 and the AC Traction Manual vol. III (Indian Railways) could not be fetched (site's robots.txt unreachable, retried); no copy sought elsewhere
+- RS-094-032: CLW dates the first WAP7 to 10 May 2000, Wikipedia says 1999; CLW is used
+- RS-094-032 (pictures): A second file named WAP7 (No 30066) shows a WAP5 and was moved to RS-094-031.
+- RS-094-032 (pictures): At most two pictures were taken per type; views not listed here were not looked for one by one.

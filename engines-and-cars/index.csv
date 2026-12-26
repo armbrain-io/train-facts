@@ -2938,3 +2938,35 @@ RS-093-029,Pullman parlour cars of 1951 (Cygnus and Perseus),Festival of Britain
 RS-093-030,British Railways Mark 1 Post Office sorting van,POS; Mark 1 TPO; Royal Mail sorting coach; NSA,93,passenger car,United Kingdom,British Railways / British Rail,1950s,,,preserved,2,no,no,batch-93.csv
 RS-093-031,Talyllyn Railway standard bogie carriages (Nos 18 to 23),Talyllyn Railway bogie carriages Nos 18 to 23; Tisdale carriages,93,passenger car,United Kingdom,Talyllyn Railway,1960s,,,narrow-gauge; passenger,2,no,no,batch-93.csv
 RS-093-032,Snowdon Mountain Railway carriages of 2012-13,Snowdon Mountain Railway diesel carriages; Garmendale carriages,93,passenger car,United Kingdom,Snowdon Mountain Railway,2010s,,800 mm (2 ft 7 1/2 in),mountain; narrow-gauge; passenger,2,no,yes,batch-93.csv
+RS-094-001,Indian Railways class WCP-1 (GIPR EA/1),WCP1; GIPR EA/1; EA/1; EA-1,94,electric,India,Great Indian Peninsula Railway,1920s,2'Bo(A1),5 ft 6 in,passenger; broad-gauge; preserved,2,no,no,batch-94.csv
+RS-094-002,Indian Railways class WCG-1 (GIPR EF/1) 'Crocodile',WCG1; GIPR EF/1; EF/1; EF-1; Indian Crocodile; Krokodil; Khekada (crab),94,electric,India,Great Indian Peninsula Railway,1920s,C + C,5 ft 6 in,goods; broad-gauge; preserved,2,no,no,batch-94.csv
+RS-094-003,Indian Railways class WCP-2 (No. 20024),WCP2; GIPR 4025; IR 20024,94,electric,India,Great Indian Peninsula Railway,1930s,2'Bo(A1),5 ft 6 in,passenger; broad-gauge; preserved; one-off,2,no,no,batch-94.csv
+RS-094-004,Indian Railways class WCM-1 (EM/1),WCM1; EM/1,94,electric,India,Indian Railways,1950s,Co-Co,5 ft 6 in,mixed-traffic; express; broad-gauge; preserved,1,no,no,batch-94.csv
+RS-094-005,Indian Railways class WCM-2 (EM/2),WCM2; EM/2; BlueBird,94,electric,India,Indian Railways,1950s,Co-Co,5 ft 6 in,mixed-traffic; express; broad-gauge,0,no,no,batch-94.csv
+RS-094-006,Indian Railways class WCM-3 (EM/3),WCM3; EM/3,94,electric,India,Indian Railways,1950s,Co-Co,5 ft 6 in,mixed-traffic; broad-gauge,0,no,no,batch-94.csv
+RS-094-007,Indian Railways class WCM-5,WCM5; Lokmanya (first engine),94,electric,India,Indian Railways,1960s,Co-Co,5 ft 6 in,passenger; broad-gauge; preserved,1,no,no,batch-94.csv
+RS-094-008,Indian Railways class WCG-2,WCG2; Howlers,94,electric,India,Indian Railways (Central Railway),1970s,Co-Co,5 ft 6 in,goods; broad-gauge; preserved,2,no,no,batch-94.csv
+RS-094-009,Indian Railways class WCAM-1,WCAM1; Vallabh (No. 21800),94,electric,India,"Indian Railways (Western Railway, Central Railway)",1970s,Co-Co,5 ft 6 in,mixed-traffic; broad-gauge,2,no,no,batch-94.csv
+RS-094-010,Indian Railways class WCAM-2,WCAM2; WCAM-2P; Balwant (No. 21861),94,electric,India,Indian Railways,1990s,Co-Co,5 ft 6 in,broad-gauge,2,no,no,batch-94.csv
+RS-094-011,Indian Railways class WCAM-3,WCAM3,94,electric,India,Indian Railways (Central Railway),1990s,Co-Co,5 ft 6 in,broad-gauge,2,no,no,batch-94.csv
+RS-094-012,Indian Railways class WCAG-1,WCAG1,94,electric,India,Indian Railways (Central Railway),1990s,Co-Co,5 ft 6 in,goods; broad-gauge,0,no,no,batch-94.csv
+RS-094-013,Pakistan Railways class BCU30E,BCU-30E; BCU30; Pakistan Railways 7001-7029,94,electric,Pakistan,Pakistan Railways,,,,passenger,0,no,yes,batch-94.csv
+RS-094-014,"NTPC Lara 6,000 hp industrial electric locomotive (BHEL)","BHEL 6,000 HP industrial electric locomotive; NTPC Lara electric locomotive",94,electric,India,"NTPC Ltd, Lara Super Thermal Power Station",,,,industrial; goods,0,no,no,batch-94.csv
+RS-094-015,Indian Railways class WAM1,WAM-1; Jagjivan Ram (preserved No. 20202),94,electric,India,Indian Railways,1950s,B-B,"5 ft 6 in (1,676 mm)",mixed-traffic; broad-gauge; preserved; numerous,1,no,no,batch-94.csv
+RS-094-016,Indian Railways class WAM2,WAM-2; WAM-3 (two modified engines); WAM-2/3,94,electric,India,Indian Railways,1960s,B-B,"5 ft 6 in (1,676 mm)",mixed-traffic; broad-gauge,0,no,no,batch-94.csv
+RS-094-017,Indian Railways class YAM1,YAM-1,94,electric,India,Indian Railways (Southern Railway),1960s,B'B',"1,000 mm (3 ft 3 3/8 in)",narrow-gauge; preserved,2,no,no,batch-94.csv
+RS-094-018,Indian Railways class WAM4,WAM-4; WAM4 6P; WAM4B,94,electric,India,Indian Railways,1970s,Co-Co,broad gauge,broad-gauge; preserved; numerous,2,no,no,batch-94.csv
+RS-094-019,Indian Railways class WAG1,WAG-1; Bidhan (first Chittaranjan engine),94,electric,India,Indian Railways,1960s,B-B,broad gauge,goods; mixed-traffic; broad-gauge; preserved; numerous,2,no,no,batch-94.csv
+RS-094-020,Indian Railways class WAG2,WAG-2,94,electric,India,Indian Railways,1960s,B-B,"1,676 mm",goods; broad-gauge,0,no,no,batch-94.csv
+RS-094-021,Indian Railways class WAG4,WAG-4,94,electric,India,Indian Railways,1960s,B-B,"5 ft 6 in (1,676 mm)",goods; mixed-traffic; numerous; broad-gauge,0,no,no,batch-94.csv
+RS-094-022,Indian Railways class WAG5,WAG-5; WAG-5A; WAG-5B; WAG-5H,94,electric,India,Indian Railways,1970s,Co-Co,broad gauge,goods; mixed-traffic; broad-gauge; preserved; numerous,2,no,no,batch-94.csv
+RS-094-023,Indian Railways class WAG6A,WAG-6A,94,electric,India,Indian Railways,1980s,Bo-Bo-Bo,"5 ft 6 in (1,676 mm)",goods; preserved; broad-gauge,2,no,no,batch-94.csv
+RS-094-024,Indian Railways classes WAG6B and WAG6C,WAG-6B; WAG-6C; WAG-6,94,electric,India,Indian Railways,1980s,WAG6B: Bo-Bo-Bo; WAG6C: Co-Co,"5 ft 6 in (1,676 mm)",goods; preserved; broad-gauge,1,no,no,batch-94.csv
+RS-094-025,Indian Railways class WAG7,WAG-7; WAG-7H; Shantidan (Chittaranjan engine of 1992),94,electric,India,Indian Railways,1990s,Co-Co,"5 ft 6 in (1,676 mm)",goods; numerous; broad-gauge,2,no,no,batch-94.csv
+RS-094-026,Indian Railways class WAG9,WAG-9; WAG-9H; WAG-9i; WAG-9HC; WAG-9HH; WAG-9 twin / EF12K; Navyug (first Chittaranjan-built engine); Navshakti (first WAG-9H),94,electric,India,Indian Railways,1990s,Co-Co,"5 ft 6 in (1,676 mm)",goods; numerous; broad-gauge,2,no,yes,batch-94.csv
+RS-094-027,Indian Railways class WAG12B,WAG-12; WAG-12B; Alstom Prima T8,94,electric,India,Indian Railways,2010s,twin Bo-Bo,"1,676 mm",goods; broad-gauge; numerous,2,no,yes,batch-94.csv
+RS-094-028,Indian Railways class WAG-D9,WAG-D9; WAG D-9; EF-9K; Siemens D9,94,electric,India,Indian Railways,2020s,,,goods,0,no,yes,batch-94.csv
+RS-094-029,Indian Railways class WAP1,WAP-1,94,electric,India,Indian Railways,1980s,Co-Co,broad gauge,express; passenger; broad-gauge; preserved,2,no,no,batch-94.csv
+RS-094-030,Indian Railways class WAP4,WAP-4; Ashok (first engine),94,electric,India,Indian Railways,1990s,Co-Co,"5 ft 6 in (1,676 mm)",passenger; numerous; broad-gauge,2,no,no,batch-94.csv
+RS-094-031,Indian Railways class WAP5,WAP-5; WAP-5A; Navodit (first Chittaranjan-built engine),94,electric,India,Indian Railways,1990s,Bo-Bo,"5 ft 6 in (1,676 mm)",passenger; numerous; broad-gauge,2,no,yes,batch-94.csv
+RS-094-032,Indian Railways class WAP7,WAP-7; WAP-7HS; WAP-7AD; Navkiran (first engine),94,electric,India,Indian Railways,2000s,Co-Co,"5 ft 6 in (1,676 mm)",passenger; numerous; broad-gauge,1,no,no,batch-94.csv

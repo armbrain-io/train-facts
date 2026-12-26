@@ -28,6 +28,7 @@ RS-095-002,weight,890 t (whole set; loading not stated),t,,https://en.wikipedia.
 RS-095-002,power,11 MW,MW,,https://en.wikipedia.org/wiki/China_Railway_CRH1,Wikipedia,"11 MW (14,751 hp)",
 RS-095-002,top_speed,service: 250 km/h,km/h,2015,https://www.globenewswire.com/news-release/2015/12/18/1506152/0/en/Bombardier-s-Joint-Venture-Awarded-Another-Contract-to-Build-80-High-Speed-New-Generation-Sleeper-Train-Cars-for-China.html?print=1,maker,operating speed of 250 km/h.,
 RS-095-002,capacity,618 or 642 (whole set),,,https://en.wikipedia.org/wiki/China_Railway_CRH1,Wikipedia,618 or 642,
+RS-095-002,kind,railcar and multiple unit,,,https://en.wikipedia.org/wiki/China_Railway_CRH1,Wikipedia,The CRH1E is the first high-speed 16-car sleeper train (10M6T) in the world.,
 RS-095-003,name,CRH1A-A,,2017,https://www.globenewswire.com/news-release/2017/03/01/1506346/0/en/Bombardier-s-Joint-Venture-Wins-Contract-to-Build-144-New-Generation-High-Speed-Train-Cars-for-China.html,maker,to supply 144 CRH1A-A new generation high speed train cars,
 RS-095-003,kind,railcar and multiple unit,,2017,https://www.globenewswire.com/news-release/2017/03/01/1506346/0/en/Bombardier-s-Joint-Venture-Wins-Contract-to-Build-144-New-Generation-High-Speed-Train-Cars-for-China.html,maker,The contract for 18 eight-car trainsets,
 RS-095-003,country,China,,2017,https://www.globenewswire.com/news-release/2017/03/01/1506346/0/en/Bombardier-s-Joint-Venture-Wins-Contract-to-Build-144-New-Generation-High-Speed-Train-Cars-for-China.html,maker,Bombardier's Joint Venture Wins Contract to Build 144 New Generation High Speed Train Cars for China,
@@ -49,6 +50,7 @@ RS-095-004,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/China_Railwa
 RS-095-004,length,201.4 m (eight-car set),m,,https://en.wikipedia.org/wiki/China_Railway_CRH2,Wikipedia,201.4 m (660 ft 9 in),
 RS-095-004,top_speed,maximum (2004 order): 200 km/h,km/h,2004,https://global.kawasaki.com/en/corp/newsroom/news/detail/ba041020.html,maker,maximum speed of 200km/h.,
 RS-095-004,top_speed,"test, CRH2C set 061C: 394.2 km/h",km/h,2009,https://en.wikipedia.org/wiki/China_Railway_CRH2,Wikipedia,CRH2-061C reached a top speed of 394.2 km/h (244.9 mph),
+RS-095-004,top_speed,"maximum (CRH2A, Wikipedia): 250 km/h",km/h,,https://en.wikipedia.org/wiki/China_Railway_CRH2,Wikipedia,CRH2A/B/E: 250 km/h (155 mph),
 RS-095-005,name,CRH2G,,2015,https://china.huanqiu.com/article/9CaKrnJRm72,magazine,CRH2G型高寒动车组时速250公里,The CRH2G cold-climate EMU runs at 250 km/h
 RS-095-005,kind,railcar and multiple unit,,2015,https://china.huanqiu.com/article/9CaKrnJRm72,magazine,CRH2G型高寒动车组时速250公里,The CRH2G cold-climate multiple-unit trainset runs at 250 km/h
 RS-095-005,country,China,,2015,https://china.huanqiu.com/article/9CaKrnJRm72,magazine,预计2015年底，CRH2G将在兰新高铁正式投入运营,CRH2G is expected to enter service on the Lanzhou-Xinjiang high-speed line at the end of 2015
@@ -63,13 +65,15 @@ RS-095-006,railroad,China Railway (Ministry of Railways),,2008,https://www.railw
 RS-095-006,maker,Siemens and Tangshan Locomotive & Rolling Stock Works,,2007,https://www.railwaygazette.com/news/2007/12/20/siemens-high-speed-train-sets-sail-for-china/,magazine,a consortium of Siemens Transportation Systems and Tangshan Locomotive & Rolling Stock Works,
 RS-095-006,number_built,"60 eight-car trains ordered (original contract, November 2005)",,2005,https://www.railwaygazette.com/news/2007/12/20/siemens-high-speed-train-sets-sail-for-china/,magazine,The 60 eight-car trains were ordered in November 2005,
 RS-095-006,price_new,"669 million euros (2005), Siemens' share only of the order for 60 trains",EUR,2005,https://www.azom.com/news.aspx?newsID=4308,magazine,The order content share allotted to Siemens is worth 669 million euros.,
-RS-095-006,track_gauge,"1,435 mm",mm,,https://assets.new.siemens.com/siemens/assets/api/uuid:09b97318-f3d5-48b2-bcb3-2e5def30b47c/high-speed-train-velaro-cn-data-sheet-en.pdf,maker,"Track gauge 1,435 mm",
-RS-095-006,length,200.7 m (eight-car set),m,,https://assets.new.siemens.com/siemens/assets/api/uuid:09b97318-f3d5-48b2-bcb3-2e5def30b47c/high-speed-train-velaro-cn-data-sheet-en.pdf,maker,Length of train 200.7 m 399.3 m,
-RS-095-006,power,"9,200 kW traction output (eight-car set, 2014 data sheet)",kW,2014,https://assets.new.siemens.com/siemens/assets/api/uuid:09b97318-f3d5-48b2-bcb3-2e5def30b47c/high-speed-train-velaro-cn-data-sheet-en.pdf,maker,"Traction output 9,200 kW 18,400 kW",
-RS-095-006,top_speed,service: 300 km/h,km/h,,https://assets.new.siemens.com/siemens/assets/api/uuid:09b97318-f3d5-48b2-bcb3-2e5def30b47c/high-speed-train-velaro-cn-data-sheet-en.pdf,maker,Maximum operating speed 300 km/h 350 km/h,
+RS-095-006,track_gauge,"1,435 mm",mm,,https://assets.new.siemens.com/siemens/assets/api/uuid:09b97318-f3d5-48b2-bcb3-2e5def30b47c/high-speed-train-velaro-cn-data-sheet-en.pdf,maker,"1,435 mm",
+RS-095-006,length,200.7 m (eight-car set),m,,https://assets.new.siemens.com/siemens/assets/api/uuid:09b97318-f3d5-48b2-bcb3-2e5def30b47c/high-speed-train-velaro-cn-data-sheet-en.pdf,maker,200.7 m,
+RS-095-006,power,"9,200 kW traction output (eight-car set, 2014 data sheet)",kW,2014,https://assets.new.siemens.com/siemens/assets/api/uuid:09b97318-f3d5-48b2-bcb3-2e5def30b47c/high-speed-train-velaro-cn-data-sheet-en.pdf,maker,"9,200 kW",
+RS-095-006,top_speed,service: 300 km/h,km/h,,https://assets.new.siemens.com/siemens/assets/api/uuid:09b97318-f3d5-48b2-bcb3-2e5def30b47c/high-speed-train-velaro-cn-data-sheet-en.pdf,maker,300 km/h,
 RS-095-006,top_speed,"record: 394.3 km/h, June 24, 2008",km/h,2008,https://www.railwaygazette.com/news/velaro-sets-chinese-speed-record/33078.article,magazine,set a Chinese steel-wheel rail speed record of 394·3 km/h,
-RS-095-006,fuel_or_current,25 kV / 50 Hz,"kV, Hz",,https://assets.new.siemens.com/siemens/assets/api/uuid:09b97318-f3d5-48b2-bcb3-2e5def30b47c/high-speed-train-velaro-cn-data-sheet-en.pdf,maker,Voltage 25 kV / 50 Hz,
-RS-095-006,capacity,"601 seats (eight-car set, 2014 data sheet)",,2014,https://assets.new.siemens.com/siemens/assets/api/uuid:09b97318-f3d5-48b2-bcb3-2e5def30b47c/high-speed-train-velaro-cn-data-sheet-en.pdf,maker,"Number of seats 601 (72 1st class,",
+RS-095-006,fuel_or_current,25 kV / 50 Hz,"kV, Hz",,https://assets.new.siemens.com/siemens/assets/api/uuid:09b97318-f3d5-48b2-bcb3-2e5def30b47c/high-speed-train-velaro-cn-data-sheet-en.pdf,maker,25 kV / 50 Hz,
+RS-095-006,capacity,"601 seats (eight-car set, 2014 data sheet)",,2014,https://assets.new.siemens.com/siemens/assets/api/uuid:09b97318-f3d5-48b2-bcb3-2e5def30b47c/high-speed-train-velaro-cn-data-sheet-en.pdf,maker,"601 (72 1st class,",
+RS-095-006,price_new,"1.3 billion euros (2005), whole deal for 60 trains",EUR,2005,https://www.railwaygazette.com/news/velaro-sets-chinese-speed-record/33078.article,magazine,in a €1·3bn deal signed on November 10 2005,
+RS-095-006,power,CNR-built CRH3C (Wikipedia): 8.8 MW,MW,,https://en.wikipedia.org/wiki/China_Railway_CRH3,Wikipedia,"CRH3C (CNR): 8.8 MW (11,801 hp)",
 RS-095-007,name,CRH5 (CRH5A),,,https://en.wikipedia.org/wiki/China_Railway_CRH5,Wikipedia,The CRH5A trains experienced a number of failures in early stages.,
 RS-095-007,kind,railcar and multiple unit,,2004,https://alstom.com/press-releases-news/2004/10/ALSTOM-awarded-business-worth-one-billion-euros-by-Chinese-railways-20041011,maker,They represent ALSTOMs latest EMU (Electrical Multiple Units) technology.,
 RS-095-007,country,China,,2004,https://alstom.com/press-releases-news/2004/10/ALSTOM-awarded-business-worth-one-billion-euros-by-Chinese-railways-20041011,maker,The contract specifies that 60 regional trains are to be supplied and built in China by ALSTOM,
@@ -85,24 +89,24 @@ RS-095-007,top_speed,planned service (2004): 200 km/h,km/h,2004,https://alstom.c
 RS-095-007,top_speed,maximum: 250 km/h,km/h,,https://en.wikipedia.org/wiki/China_Railway_CRH5,Wikipedia,250 km/h (155 mph),
 RS-095-007,capacity,"622 or 586/570 (whole set, fixed or rotating seats)",,,https://en.wikipedia.org/wiki/China_Railway_CRH5,Wikipedia,Fixed seats: 622 Rolling seats: 586 or 570,
 RS-095-007,known_faults,a number of failures in the early period of service,,,https://en.wikipedia.org/wiki/China_Railway_CRH5,Wikipedia,The CRH5A trains experienced a number of failures in early stages.,
-RS-095-008,name,CRH6A,,,https://china.huanqiu.com/article/9CaKrnJZBjN,magazine,CRH6A城际动车组是中车四方股份公司自主研制的我国首款城际动车组,The CRH6A intercity EMU was developed by CRRC Sifang as China's first intercity EMU
-RS-095-008,kind,railcar and multiple unit,,,https://china.huanqiu.com/article/9CaKrnJZBjN,magazine,CRH6A城际动车组是中车四方股份公司自主研制的我国首款城际动车组,The CRH6A intercity multiple unit was developed by CRRC Sifang as China's first intercity EMU
-RS-095-008,country,China,,,https://china.huanqiu.com/article/9CaKrnJZBjN,magazine,目前，CRH6A城际动车组已经在广佛肇城际和莞惠城际投入载客运营。,CRH6A EMUs now carry passengers on the Guangzhou-Foshan-Zhaoqing and Dongguan-Huizhou intercity lines.
-RS-095-008,railroad,Guangzhou-Foshan-Zhaoqing and Dongguan-Huizhou intercity railways,,,https://china.huanqiu.com/article/9CaKrnJZBjN,magazine,目前，CRH6A城际动车组已经在广佛肇城际和莞惠城际投入载客运营。,CRH6A EMUs now carry passengers on the Guangzhou-Foshan-Zhaoqing and Dongguan-Huizhou intercity lines.
-RS-095-008,railroad,Beijing Sub-Center Line (suburban),,,https://m.huanqiu.com/article/9CaKrnK5E6N,magazine,为北京市郊铁路城市副中心线量身打造的首列CRH6A型城际动车组11月3日在中车四方下线。,The first CRH6A made for the Beijing suburban railway Sub-Center Line rolled out at CRRC Sifang on November 3.
-RS-095-008,maker,CRRC Qingdao Sifang,,,https://china.huanqiu.com/article/9CaKrnJZBjN,magazine,CRH6A城际动车组是中车四方股份公司自主研制的我国首款城际动车组,The CRH6A intercity EMU was developed by CRRC Sifang as China's first intercity EMU
+RS-095-008,name,CRH6A,,2017,https://china.huanqiu.com/article/9CaKrnJZBjN,magazine,CRH6A城际动车组是中车四方股份公司自主研制的我国首款城际动车组,The CRH6A intercity EMU was developed by CRRC Sifang as China's first intercity EMU
+RS-095-008,kind,railcar and multiple unit,,2017,https://china.huanqiu.com/article/9CaKrnJZBjN,magazine,CRH6A城际动车组是中车四方股份公司自主研制的我国首款城际动车组,The CRH6A intercity multiple unit was developed by CRRC Sifang as China's first intercity EMU
+RS-095-008,country,China,,2017,https://china.huanqiu.com/article/9CaKrnJZBjN,magazine,目前，CRH6A城际动车组已经在广佛肇城际和莞惠城际投入载客运营。,CRH6A EMUs now carry passengers on the Guangzhou-Foshan-Zhaoqing and Dongguan-Huizhou intercity lines.
+RS-095-008,railroad,Guangzhou-Foshan-Zhaoqing and Dongguan-Huizhou intercity railways,,2017,https://china.huanqiu.com/article/9CaKrnJZBjN,magazine,目前，CRH6A城际动车组已经在广佛肇城际和莞惠城际投入载客运营。,CRH6A EMUs now carry passengers on the Guangzhou-Foshan-Zhaoqing and Dongguan-Huizhou intercity lines.
+RS-095-008,railroad,Beijing Sub-Center Line (suburban),,2017,https://m.huanqiu.com/article/9CaKrnK5E6N,magazine,为北京市郊铁路城市副中心线量身打造的首列CRH6A型城际动车组11月3日在中车四方下线。,The first CRH6A made for the Beijing suburban railway Sub-Center Line rolled out at CRRC Sifang on November 3.
+RS-095-008,maker,CRRC Qingdao Sifang,,2017,https://china.huanqiu.com/article/9CaKrnJZBjN,magazine,CRH6A城际动车组是中车四方股份公司自主研制的我国首款城际动车组,The CRH6A intercity EMU was developed by CRRC Sifang as China's first intercity EMU
 RS-095-008,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/China_Railway_CRH6,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
 RS-095-008,length,199.5 m (eight-car set),m,,https://en.wikipedia.org/wiki/China_Railway_CRH6,Wikipedia,199.5 m (654 ft 6 in),
-RS-095-008,top_speed,service: 200 km/h,km/h,,https://m.huanqiu.com/article/9CaKrnK5E6N,magazine,CRH6A型城际动车组最高能以时速200公里跨站持续运行，也可站站停运行。,"The CRH6A can run at up to 200 km/h skipping stations, or stop at every station."
+RS-095-008,top_speed,service: 200 km/h,km/h,2017,https://m.huanqiu.com/article/9CaKrnK5E6N,magazine,CRH6A型城际动车组最高能以时速200公里跨站持续运行，也可站站停运行。,"The CRH6A can run at up to 200 km/h skipping stations, or stop at every station."
 RS-095-008,fuel_or_current,25 kV 50 Hz AC,"kV, Hz",,https://en.wikipedia.org/wiki/China_Railway_CRH6,Wikipedia,25 kV 50 Hz AC,
-RS-095-008,capacity,"at most 1,471 passengers (eight-car set, Beijing order)",,,https://m.huanqiu.com/article/9CaKrnK5E6N,magazine,8辆编组的CRH6A最大载客量达1471人，约为现行同编组高速动车组载客量的2倍。,"The eight-car CRH6A carries up to 1,471 people, about twice a high-speed EMU of the same length."
-RS-095-008,capacity,"at most 1,488 passengers (eight-car set, earlier report)",,,https://china.huanqiu.com/article/9CaKrnJZBjN,magazine,8辆编组的CRH6A最多可载客1488人，约为现行同编组高速动车组载客量的2倍,"The eight-car CRH6A can carry up to 1,488 people, about twice a high-speed EMU of the same length"
+RS-095-008,capacity,"at most 1,471 passengers (eight-car set, Beijing order)",,2017,https://m.huanqiu.com/article/9CaKrnK5E6N,magazine,8辆编组的CRH6A最大载客量达1471人，约为现行同编组高速动车组载客量的2倍。,"The eight-car CRH6A carries up to 1,471 people, about twice a high-speed EMU of the same length."
+RS-095-008,capacity,"at most 1,488 passengers (eight-car set, earlier report)",,2017,https://china.huanqiu.com/article/9CaKrnJZBjN,magazine,8辆编组的CRH6A最多可载客1488人，约为现行同编组高速动车组载客量的2倍,"The eight-car CRH6A can carry up to 1,488 people, about twice a high-speed EMU of the same length"
 RS-095-009,name,CRH380A,,,https://en.wikipedia.org/wiki/China_Railway_CRH380A,Wikipedia,a Chinese electric high-speed train that was developed by CSR Corporation Limited (CSR).,
 RS-095-009,kind,railcar and multiple unit,,,https://en.wikipedia.org/wiki/China_Railway_CRH380A,Wikipedia,a Chinese electric high-speed train that was developed by CSR Corporation Limited (CSR).,
 RS-095-009,country,China,,,https://en.wikipedia.org/wiki/China_Railway_CRH380A,Wikipedia,a Chinese electric high-speed train that was developed by CSR Corporation Limited (CSR).,
 RS-095-009,railroad,China Railway (Beijing-Shanghai high-speed line tests),,2010,https://china.huanqiu.com/article/9CaKrnJpYFj,magazine,2010年12月3日，在京沪高铁枣庄至蚌埠间的先导段联调联试和综合试验中，国产“和谐号”CRH380A新一代高速动车组最高运行时速达到486.1公里。,"On December 3, 2010, in tests on the Zaozhuang-Bengbu section of the Beijing-Shanghai high-speed line, the Chinese-built Hexie CRH380A new-generation high-speed EMU reached a top running speed of 486.1 km/h."
 RS-095-009,maker,CSR Qingdao Sifang,,2010,https://china.huanqiu.com/article/9CaKrnJpvpW,magazine,南车青岛四方机车车辆股份有限公司,"CSR Qingdao Sifang Co., Ltd."
-RS-095-009,number_built,"CRH380AL (16 cars): 113 trainsets (1,808 cars)",,,https://en.wikipedia.org/wiki/China_Railway_CRH380A,Wikipedia,"113 trainsets (1,808 cars)",
+RS-095-009,number_built,"CRH380AL (16 cars): 113 trainsets (1,808 cars)",,,https://en.wikipedia.org/wiki/China_Railway_CRH380A,Wikipedia,113 trainsets (1808 cars),
 RS-095-009,number_built,CRH380A first type (8 cars): 40 trainsets (320 cars),,,https://en.wikipedia.org/wiki/China_Railway_CRH380A,Wikipedia,40 trainsets (320 cars),
 RS-095-009,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/China_Railway_CRH380A,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
 RS-095-009,length,CRH380A: 203 m (eight-car set),m,,https://en.wikipedia.org/wiki/China_Railway_CRH380A,Wikipedia,203 m (666 ft 0 in),
@@ -113,12 +117,13 @@ RS-095-009,top_speed,"record: 486.1 km/h, December 3, 2010, Zaozhuang-Bengbu",km
 RS-095-009,top_speed,"test, Shanghai-Hangzhou line, September 28, 2010: 416.6 km/h",km/h,2010,https://china.huanqiu.com/article/9CaKrnJpvpW,magazine,时速达到416.6公里,the speed reached 416.6 km/h
 RS-095-009,top_speed,service: 350 km/h,km/h,,https://en.wikipedia.org/wiki/China_Railway_CRH380A,Wikipedia,350 km/h (217 mph),
 RS-095-009,capacity,CRH380A: 480 seats (eight-car set),,,https://en.wikipedia.org/wiki/China_Railway_CRH380A,Wikipedia,480,
+RS-095-009,number_built,"CRH380A EC type (8 cars): 279+9 trainsets (2,304 cars)",,,https://en.wikipedia.org/wiki/China_Railway_CRH380A,Wikipedia,279+9 trainsets (2304 cars),
 RS-095-010,name,CRH380B / CRH380BL,,2010,https://en.wikipedia.org/wiki/China_Railway_CRH3,Wikipedia,These trains have been designated as CRH380B (8-car set) and CRH380BL (16-car set) in September 2010.,
 RS-095-010,kind,railcar and multiple unit,,2011,https://china.huanqiu.com/article/9CaKrnJpYFj,magazine,CRH380BL动车组采取16辆长编组型式，持续运营时速350公里，最高运行时速达380公里，全车定员1004人。,"The CRH380BL multiple unit is a 16-car set, 350 km/h sustained service, 380 km/h maximum, 1,004 seats."
 RS-095-010,country,China,,2011,https://www.chinadaily.com.cn/china/2011-08/12/content_13101354.htm,magazine,China CNR Corp Ltd (CNR),
 RS-095-010,railroad,China Railway (Shanghai-Hangzhou high-speed line),,2011,https://en.wikipedia.org/wiki/China_Railway_CRH3,Wikipedia,"Since 13 January 2011, the CRH380BL enter regular service at the Shanghai–Hangzhou High-Speed Railway.",
 RS-095-010,maker,Tangshan company (CRH380BL),,2011,https://china.huanqiu.com/article/9CaKrnJpYFj,magazine,‘和谐号’CRH380BL高速动车组是唐车公司自主创新研制的国产新一代高速动车组,The Hexie CRH380BL is a new-generation Chinese high-speed EMU developed by the Tangshan company
-RS-095-010,track_gauge,"1,435 mm",mm,,https://assets.new.siemens.com/siemens/assets/api/uuid:09b97318-f3d5-48b2-bcb3-2e5def30b47c/high-speed-train-velaro-cn-data-sheet-en.pdf,maker,"Track gauge 1,435 mm",
+RS-095-010,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/China_Railway_CRH3,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
 RS-095-010,length,CRH380BL: 399.27 m (16-car set),m,,https://en.wikipedia.org/wiki/China_Railway_CRH3,Wikipedia,"CRH380BL: 399.27 m (1,309 ft 11+1⁄4 in)",
 RS-095-010,weight,CRH380BL: 980 t (whole set; loading not stated),t,,https://en.wikipedia.org/wiki/China_Railway_CRH3,Wikipedia,"CRH380BL: 980 t (960 long tons; 1,080 short tons)",
 RS-095-010,power,CRH380BL: 18.4 MW,MW,,https://en.wikipedia.org/wiki/China_Railway_CRH3,Wikipedia,"CRH380BL: 18.4 MW (24,675 hp)",
@@ -129,6 +134,8 @@ RS-095-010,capacity,"CRH380BL: 1,004 seats (whole 16-car set, January 2011)",,20
 RS-095-010,capacity,"CRH380BL: 1,043 seats (whole set, later figure)",,,https://en.wikipedia.org/wiki/China_Railway_CRH3,Wikipedia,CRH380BL: 1043,
 RS-095-010,capacity,CRH380B: 551 seats (eight-car set),,,https://en.wikipedia.org/wiki/China_Railway_CRH3,Wikipedia,CRH380B: 551,
 RS-095-010,known_faults,54 CRH380BL trains recalled in August 2011 for automatic braking system flaws,,2011,https://www.chinadaily.com.cn/china/2011-08/12/content_13101354.htm,magazine,the trains have flaws in their automatic braking systems.,
+RS-095-010,top_speed,"record date in Wikipedia: January 10, 2011",,2011,https://en.wikipedia.org/wiki/China_Railway_CRH3,Wikipedia,"during a subsequent test on 10 January 2011, a CRH380BL set reached a new record speed of 487.3 km/h",
+RS-095-010,known_faults,54 CRH380BL trains recalled in August 2011 for automatic braking system flaws,,2011,https://www.chinadaily.com.cn/china/2011-08/12/content_13101354.htm,magazine,China CNR Corp Ltd (CNR) will recall 54 high-speed trains,
 RS-095-011,name,CRH380D (Zefiro 380),,2015,https://www.globenewswire.com/news-release/2015/09/02/1506111/0/en/Bombardier-s-Joint-Venture-Wins-Contract-to-Build-15-Very-High-Speed-Trains-for-China.html,maker,supply 15 CRH380D very high speed trains.,
 RS-095-011,kind,railcar and multiple unit,,2015,https://www.globenewswire.com/news-release/2015/09/02/1506111/0/en/Bombardier-s-Joint-Venture-Wins-Contract-to-Build-15-Very-High-Speed-Trains-for-China.html,maker,supply 15 CRH380D very high speed trains.,
 RS-095-011,country,China,,2015,https://www.globenewswire.com/news-release/2015/09/02/1506111/0/en/Bombardier-s-Joint-Venture-Wins-Contract-to-Build-15-Very-High-Speed-Trains-for-China.html,maker,Bombardier's Joint Venture Wins Contract to Build 15 Very High Speed Trains for China,
@@ -142,6 +149,7 @@ RS-095-011,weight,450 t (whole set; loading not stated),t,,https://en.wikipedia.
 RS-095-011,power,10 MW,MW,,https://en.wikipedia.org/wiki/China_Railway_CRH1,Wikipedia,"10 MW (13,410 hp)",
 RS-095-011,top_speed,maximum operating: 380 km/h,km/h,2015,https://www.globenewswire.com/news-release/2015/09/02/1506111/0/en/Bombardier-s-Joint-Venture-Wins-Contract-to-Build-15-Very-High-Speed-Trains-for-China.html,maker,With a maximum operating speed of 380 km/h.,
 RS-095-011,capacity,495 seats (eight-car set),,,https://en.wikipedia.org/wiki/China_Railway_CRH1,Wikipedia,495,
+RS-095-011,name,CRH380D (Zefiro 380),,2009,https://railwaygazette.com/news/china-orders-380-km/h-zefiro-high-speed-trains/34414.article,magazine,designated Zefiro 380.,
 RS-095-012,name,CR400AF,,2020,https://www.xinhuanet.com/politics/2020-12/23/c_1126894418.htm,magazine,CR400AF和CR400BF两种型号,the two types CR400AF and CR400BF
 RS-095-012,kind,railcar and multiple unit,,2026,https://en.wikipedia.org/wiki/China_Railway_CR400AF,Wikipedia,"As of August 2026, there are 672 CR400AF series EMU in service (661 in China and 11 in Indonesia).",
 RS-095-012,country,China,,2026,https://en.wikipedia.org/wiki/China_Railway_CR400AF,Wikipedia,"As of August 2026, there are 672 CR400AF series EMU in service (661 in China and 11 in Indonesia).",
@@ -150,11 +158,12 @@ RS-095-012,maker,CRRC Sifang,,2017,https://www.railwaygazette.com/fuxing-china-s
 RS-095-012,first_built,2015,,2015,https://en.wikipedia.org/wiki/China_Railway_CR400AF,Wikipedia,The first EMU rolled off the production line on 30 June 2015.,
 RS-095-012,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/China_Railway_CR400AF,Wikipedia,"1,435 mm",
 RS-095-012,length,CR400AF: 209 m (eight-car set),m,,https://en.wikipedia.org/wiki/China_Railway_CR400AF,Wikipedia,209 m (685 ft 8 in),
-RS-095-012,length,17-car set: 439.9 m,m,2018,https://www.thepaper.cn/newsDetail_forward_2769125,magazine,这种17辆编组的车长度是439.9米,this 17-car train is 439.9 m long
 RS-095-012,power,CR400AF: 10.4 MW,MW,,https://en.wikipedia.org/wiki/China_Railway_CR400AF,Wikipedia,"10.4 MW (13,947 hp)",
 RS-095-012,top_speed,service: 350 km/h; suitable for up to 400 km/h,km/h,2017,https://www.railwaygazette.com/fuxing-china-standard-high-speed-trainsets-enter-service/44731.article,magazine,"designed to be suitable for operation at speeds up to 400 km/h, but will run at a maximum of 350 km/h in service",
-RS-095-012,capacity,"17-car set: 1,283 seats; 16-car set: 1,193 seats",,2018,https://www.thepaper.cn/newsDetail_forward_2769125,magazine,定员1283人，比原来16辆编组的1193人增加7.5%,"1,283 seats, 7.5% more than the 1,193 of the earlier 16-car set"
 RS-095-012,survivors_today,"672 CR400AF-series trains in service as of August 2026 (661 in China, 11 in Indonesia); page read as stored October 26, 2026",,2026,https://en.wikipedia.org/wiki/China_Railway_CR400AF,Wikipedia,"As of August 2026, there are 672 CR400AF series EMU in service (661 in China and 11 in Indonesia).",
+RS-095-012,length,CR400AF-A: 414 m (long set),m,,https://en.wikipedia.org/wiki/China_Railway_CR400AF,Wikipedia,"414 m (1,358 ft 3 in)",
+RS-095-012,length,CR400AF-B: 439.8 m (long set),m,,https://en.wikipedia.org/wiki/China_Railway_CR400AF,Wikipedia,"439.8 m (1,442 ft 11 in)",
+RS-095-012,capacity,"CR400AF-B: 1,283 seats (whole set)",,,https://en.wikipedia.org/wiki/China_Railway_CR400AF,Wikipedia,"1283: 22 business, 148 first and 1113 standard",
 RS-095-013,name,CR400BF,,2020,https://www.xinhuanet.com/politics/2020-12/23/c_1126894418.htm,magazine,CR400AF和CR400BF两种型号,the two types CR400AF and CR400BF
 RS-095-013,kind,railcar and multiple unit,,2026,https://en.wikipedia.org/wiki/China_Railway_CR400BF,Wikipedia,"As of August 2026, there are 742 CR400BF series EMU in service.",
 RS-095-013,country,China,,2017,https://www.xinhuanet.com/politics/2020-12/23/c_1126894418.htm,magazine,2017年6月，中国标准动车组被命名为“复兴号”并在京沪高铁上线运营,In June 2017 the China standard EMU was named Fuxing and entered service on the Beijing-Shanghai high-speed line
@@ -164,20 +173,21 @@ RS-095-013,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/China_Railwa
 RS-095-013,length,209 m (eight-car set),m,,https://en.wikipedia.org/wiki/China_Railway_CR400BF,Wikipedia,209 m (685 ft 8 in),
 RS-095-013,power,10.14 MW (eight-car set),MW,,https://en.wikipedia.org/wiki/China_Railway_CR400BF,Wikipedia,"10.14 MW (13,598 hp)",
 RS-095-013,top_speed,service: 350 km/h; suitable for up to 400 km/h,km/h,2017,https://www.railwaygazette.com/fuxing-china-standard-high-speed-trainsets-enter-service/44731.article,magazine,"designed to be suitable for operation at speeds up to 400 km/h, but will run at a maximum of 350 km/h in service",
-RS-095-013,top_speed,record: 420 km/h,km/h,,https://en.wikipedia.org/wiki/China_Railway_CR400BF,Wikipedia,420 km/h (260 mph),
+RS-095-013,top_speed,record: CR400BF 420 km/h,km/h,,https://en.wikipedia.org/wiki/China_Railway_CR400BF,Wikipedia,420 km/h (260 mph),
 RS-095-013,capacity,"556 seats (one eight-car layout: 10 business, 28 first, 518 standard)",,,https://en.wikipedia.org/wiki/China_Railway_CR400BF,Wikipedia,"556: 10 business, 28 first and 518 standard",
 RS-095-013,survivors_today,"742 CR400BF-series trains in service as of August 2026; page read as stored September 4, 2026",,2026,https://en.wikipedia.org/wiki/China_Railway_CR400BF,Wikipedia,"As of August 2026, there are 742 CR400BF series EMU in service.",
+RS-095-013,top_speed,record: CR400BF-J 450 km/h,km/h,,https://en.wikipedia.org/wiki/China_Railway_CR400BF,Wikipedia,CR400BF-J: 450 km/h (280 mph),
 RS-095-014,name,CR200J,,2022,https://m.bjnews.com.cn/detail/167175759914203.html,magazine,与以往不同的是新型CR200J复兴号动车组采用9节编组，包含1节动力车、1节控制车和7节二等座车。,"Unlike before, the new CR200J Fuxing EMU has 9 cars: 1 power car, 1 control car and 7 second-class cars."
 RS-095-014,kind,railcar and multiple unit,,2022,https://m.bjnews.com.cn/detail/167175759914203.html,magazine,与以往不同的是新型CR200J复兴号动车组采用9节编组，包含1节动力车、1节控制车和7节二等座车。,"Unlike before, the new CR200J Fuxing multiple unit has 9 cars: 1 power car, 1 control car and 7 second-class cars."
 RS-095-014,country,China,,2022,https://m.bjnews.com.cn/detail/167175759914203.html,magazine,12月23日8时40分，一列新型CR200J复兴号动车组准点从成都南站发出，驶往攀枝花南站。,At 8:40 on December 23 a new CR200J Fuxing EMU left Chengdu South on time for Panzhihua South.
 RS-095-014,railroad,China Railway (new Chengdu-Kunming line among others),,2022,https://m.bjnews.com.cn/detail/167175759914203.html,magazine,12月23日8时40分，一列新型CR200J复兴号动车组准点从成都南站发出，驶往攀枝花南站。,At 8:40 on December 23 a new CR200J Fuxing EMU left Chengdu South on time for Panzhihua South.
 RS-095-014,maker,CRRC Tangshan with CRRC Dalian (2022 Chengdu-Kunming sets),,2022,https://m.bjnews.com.cn/detail/167175759914203.html,magazine,此次上线首秀的CR200J型复兴号动车组，由中车唐山机车车辆有限公司和中车大连机车车辆有限公司联合研制生产。,The CR200J making its debut was jointly developed and built by CRRC Tangshan and CRRC Dalian.
-RS-095-014,price_new,"about 4 billion yuan (2026 tender) for 60 sets of mixed length (6 short plateau, 44 for 18-car trains, 10 for 19-car trains)",yuan,2026,https://cj.sina.com.cn/articles/view/1650111241/625ab30902001ge1i,magazine,160公里复兴号动力集中动车组采用“一动八拖”相对固定编组模式，本次招标总价值约40亿元。,"The 160 km/h Fuxing power-car EMU uses a largely fixed one-power-car, eight-trailer formation; the tender is worth about 4 billion yuan in total."
-RS-095-014,price_new,"about 4 billion yuan (2026 tender) for 60 sets of mixed length (6 short plateau, 44 for 18-car trains, 10 for 19-car trains)",yuan,2026,https://cj.sina.com.cn/articles/view/1650111241/625ab30902001ge1i,magazine,分别采购160公里复兴号动力集中动车组高原型短编组6组；普通型18辆编组44组（22列）；普通型19辆编组10组（5列），本次招标共计60组复兴号。,Buying 160 km/h Fuxing power-car EMUs: 6 short plateau sets; 44 sets for 18-car trains (22 trains); 10 sets for 19-car trains (5 trains); 60 sets in all.
+RS-095-014,price_new,"about 4 billion yuan (2026 tender estimate) for 60 sets of mixed length (6 short plateau, 44 for 18-car trains, 10 for 19-car trains)",yuan,2026,https://cj.sina.com.cn/articles/view/1650111241/625ab30902001ge1i,magazine,本次招标总价值约40亿元。,The tender is worth about 4 billion yuan in total.
+RS-095-014,price_new,"about 4 billion yuan (2026 tender estimate) for 60 sets of mixed length (6 short plateau, 44 for 18-car trains, 10 for 19-car trains)",yuan,2026,https://cj.sina.com.cn/articles/view/1650111241/625ab30902001ge1i,magazine,分别采购160公里复兴号动力集中动车组高原型短编组6组；普通型18辆编组44组（22列）；普通型19辆编组10组（5列），本次招标共计60组复兴号。,Buying 160 km/h Fuxing power-car EMUs: 6 short plateau sets; 44 sets for 18-car trains (22 trains); 10 sets for 19-car trains (5 trains); 60 sets in all.
 RS-095-014,length,"232.5 m (new nine-car set, 2022)",m,2022,https://m.bjnews.com.cn/detail/167175759914203.html,magazine,新型CR200J车长232.5米，定员676人，其中二等座642人、一等座28人、商务座6人。,"The new CR200J is 232.5 m long with 676 seats: 642 second class, 28 first class, 6 business."
 RS-095-014,top_speed,service: 160 km/h,km/h,2022,https://m.bjnews.com.cn/detail/167175759914203.html,magazine,最高运营速度为160公里/小时。,The maximum operating speed is 160 km/h.
 RS-095-014,capacity,"676 seats (new nine-car set, 2022)",,2022,https://m.bjnews.com.cn/detail/167175759914203.html,magazine,新型CR200J车长232.5米，定员676人，其中二等座642人、一等座28人、商务座6人。,"The new CR200J is 232.5 m long with 676 seats: 642 second class, 28 first class, 6 business."
-RS-095-014,capacity,"first type: 720 (short set), up to 1,102 (long set)",,2018,https://www.thepaper.cn/newsDetail_forward_2769125,magazine,动力集中动车组的定员短编组720人，长编组最多1102人。,"The power-car EMU seats 720 as a short set and at most 1,102 as a long set."
+RS-095-014,capacity,"160 km/h power-car Fuxing (2018 report): 720 (short set), up to 1,102 (long set)",,2018,https://www.thepaper.cn/newsDetail_forward_2769125,magazine,动力集中动车组的定员短编组720人，长编组最多1102人。,"The power-car EMU seats 720 as a short set and at most 1,102 as a long set."
 RS-095-015,name,CR300AF,,2020,https://www.eguizhou.gov.cn/guiyang/2020-12/22/c_737211.htm,other site,"new Fuxing (Rejuvenation) high-speed trains, CR300AF",
 RS-095-015,kind,railcar and multiple unit,,,https://en.wikipedia.org/wiki/China_Railway_CR300AF,Wikipedia,is one of the electric multiple unit developed for China Railway High-speed network.,
 RS-095-015,country,China,,2020,https://www.eguizhou.gov.cn/guiyang/2020-12/22/c_737211.htm,other site,self-developed by China.,
@@ -187,8 +197,9 @@ RS-095-015,number_built,64 trains delivered by January 2021,,2021,https://en.wik
 RS-095-015,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/China_Railway_CR300AF,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
 RS-095-015,length,209 m (whole set),m,2020,https://www.eguizhou.gov.cn/guiyang/2020-12/22/c_737211.htm,other site,209 meters long,
 RS-095-015,top_speed,service: 250 km/h,km/h,2020,https://www.eguizhou.gov.cn/guiyang/2020-12/22/c_737211.htm,other site,a maximum running speed of 250 kilometers per hour,
-RS-095-015,top_speed,design: 300 km/h,km/h,,https://en.wikipedia.org/wiki/China_Railway_CR300AF,Wikipedia,Design: 300 km/h (190 mph),
+RS-095-015,top_speed,design: 300 km/h,km/h,,https://en.wikipedia.org/wiki/China_Railway_CR300AF,Wikipedia,300 km/h (190 mph),
 RS-095-015,capacity,"613 seats (whole set: 48 first class, 565 second class)",,2020,https://www.eguizhou.gov.cn/guiyang/2020-12/22/c_737211.htm,other site,"613 passengers, including 48 first-class seats and 565 second-class seats",
+RS-095-015,railroad,"China Railway (trial running between Guiyang and Liupanshui from December 21, 2020)",,2020,https://www.eguizhou.gov.cn/guiyang/2020-12/22/c_737211.htm,other site,started pilot operations between Guiyang and Liupanshui in Southwest China's Guizhou province on Dec 21.,
 RS-095-016,name,CR300BF,,2020,https://en.wikipedia.org/wiki/China_Railway_CR300BF,Wikipedia,a total of 71 CR300BF Fuxing Hao EMUs have been delivered,
 RS-095-016,kind,railcar and multiple unit,,2020,https://en.wikipedia.org/wiki/China_Railway_CR300BF,Wikipedia,is one of the electric multiple unit developed for China Railway High-speed network,
 RS-095-016,country,China,,2020,https://www.xinhuanet.com/politics/2020-12/23/c_1126894418.htm,magazine,时速250公里CR300型复兴号动车组成功研发投用,The 250 km/h CR300 Fuxing EMU has been developed and put into use
@@ -198,7 +209,7 @@ RS-095-016,number_built,71 trains delivered by January 2021,,2021,https://en.wik
 RS-095-016,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/China_Railway_CR300BF,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in) standard gauge",
 RS-095-016,length,about 209 m (eight-car set),m,,https://en.wikipedia.org/wiki/China_Railway_CR300BF,Wikipedia,approx. 209 m (686 ft),
 RS-095-016,top_speed,service: 250 km/h,km/h,2020,https://www.xinhuanet.com/politics/2020-12/23/c_1126894418.htm,magazine,时速250公里CR300型复兴号动车组成功研发投用,The 250 km/h CR300 Fuxing EMU has been developed and put into use
-RS-095-016,top_speed,design: 300 km/h,km/h,,https://en.wikipedia.org/wiki/China_Railway_CR300BF,Wikipedia,Design: 300 km/h (190 mph),
+RS-095-016,top_speed,design: 300 km/h,km/h,,https://en.wikipedia.org/wiki/China_Railway_CR300BF,Wikipedia,300 km/h (190 mph),
 RS-095-016,capacity,613 seats (whole eight-car set),,2020,https://www.xinhuanet.com/politics/2020-12/23/c_1126894418.htm,magazine,R300BF型复兴号动车组全列采用8辆编组，总定员613人,The [C]R300BF Fuxing EMU is an eight-car set seating 613 in total
 RS-095-017,name,Dongfeng diesel trainset,,,http://www.qingdaonews.com/content/2011-05/18/content_8784045.htm,magazine,“东风”型摩托动车试制成功,"the ""Dongfeng"" type motor train was successfully trial-built"
 RS-095-017,kind,railcar and multiple unit,,,https://m.abook.qq.com/read/1000924400/19,book of the day,它是由两辆600马力液压力传动内燃动车和4辆双层客车组成。,It was made up of two 600 hp hydraulic-transmission diesel motor cars and 4 double-deck coaches.
@@ -217,7 +228,7 @@ RS-095-017,capacity,"816 seats, whole set",seats,,https://en.wikipedia.org/wiki/
 RS-095-017,what_it_pulled,4 double-deck coaches between two motor cars,,,https://m.abook.qq.com/read/1000924400/19,book of the day,它是由两辆600马力液压力传动内燃动车和4辆双层客车组成。,It was made up of two 600 hp hydraulic-transmission diesel motor cars and 4 double-deck coaches.
 RS-095-017,known_faults,"structural and performance problems, so no series production",,,http://www.qingdaonews.com/content/2011-05/18/content_8784045.htm,magazine,因为结构性能上存在不少问题，所以没有批量生产，但为下一步研制工作开创了新路。,"Because there were many problems of structure and performance it was not mass-produced, but it opened the way for the next development work."
 RS-095-017,retired,16 June 1982,,1982,https://en.wikipedia.org/wiki/Dongfeng_DMU,Wikipedia,"on 16 June 1982, the Dongfeng was withdrawn",
-RS-095-018,name,KDZ1,,,https://en.wikipedia.org/wiki/China_Railway_KDZ1,Wikipedia,design speed of 140 km/h (87.0 mph),
+RS-095-018,name,KDZ1,,,https://en.wikipedia.org/wiki/China_Railway_KDZ1,Wikipedia,The KDZ1 is the first electrical multiple unit built in China.,
 RS-095-018,kind,railcar and multiple unit (electric),,,https://en.wikipedia.org/wiki/China_Railway_KDZ1,Wikipedia,a four car unit with two trailers and two motors,
 RS-095-018,country,China,,,https://en.wikipedia.org/wiki/China_Railway_KDZ1,Wikipedia,Changchun Railway Vehicles,
 RS-095-018,maker,Changchun Railway Vehicles,,,https://en.wikipedia.org/wiki/China_Railway_KDZ1,Wikipedia,Changchun Railway Vehicles,
@@ -227,6 +238,7 @@ RS-095-018,length,25.500 m (each car),m,,https://en.wikipedia.org/wiki/China_Rai
 RS-095-018,top_speed,design: 140 km/h,km/h,,https://en.wikipedia.org/wiki/China_Railway_KDZ1,Wikipedia,design speed of 140 km/h (87.0 mph),
 RS-095-018,capacity,"88 (driving trailer), 103 (motor car)",seats,,https://en.wikipedia.org/wiki/China_Railway_KDZ1,Wikipedia,"lower capacity at 88 people, compared to 103 in the motor cars",
 RS-095-018,retired,never in passenger service; stored at Changchun after tests,,,https://en.wikipedia.org/wiki/China_Railway_KDZ1,Wikipedia,where it has been stored since,
+RS-095-018,retired,never in passenger service,,,https://en.wikipedia.org/wiki/China_Railway_KDZ1,Wikipedia,never saw passenger service,
 RS-095-019,name,DMU type double-deck diesel trainset (Tangshan),,,https://cloud.kepuchina.cn/newSearch/imgText?id=6974157473275453441,other site,唐山机车车辆厂于1998年自行开发研制成功,independently developed by Tangshan Locomotive and Rolling Stock Works in 1998
 RS-095-019,kind,railcar and multiple unit,,,https://cloud.kepuchina.cn/newSearch/imgText?id=6974157473275453441,other site,动车组总功率为1320kW,total power of the trainset is 1320 kW
 RS-095-019,country,China,,,https://cloud.kepuchina.cn/newSearch/imgText?id=6974157473275453441,other site,并于当年6月在南昌至九江间投入运行。,and entered service between Nanchang and Jiujiang in June of that year.
@@ -238,18 +250,20 @@ RS-095-019,top_speed,design: 120 km/h,km/h,,https://cloud.kepuchina.cn/newSearch
 RS-095-019,fuel_or_current,diesel,,,https://cloud.kepuchina.cn/newSearch/imgText?id=6974157473275453441,other site,DMU型双层内燃动车组,DMU type double-deck diesel trainset
 RS-095-019,capacity,"540, whole set",seats,,https://cloud.kepuchina.cn/newSearch/imgText?id=6974157473275453441,other site,总定员540人,total capacity 540 people
 RS-095-019,what_it_pulled,"2 trailers with 2 motor cars, fixed set",,,https://cloud.kepuchina.cn/newSearch/imgText?id=6974157473275453441,other site,设计编组为2动2拖（2M+2T）固定编组,designed as a fixed set of 2 motor cars and 2 trailers (2M+2T)
-RS-095-020,name,NYJ1,,,https://en.wikipedia.org/wiki/China_Railway_NYJ1,Wikipedia,designed and manufactured by CRRC Sifang and CRRC Changchun Railway Vehicles,
-RS-095-020,kind,railcar and multiple unit,,,https://en.wikipedia.org/wiki/China_Railway_NYJ1,Wikipedia,The rear of the power car is a passenger compartment with 38 seats.,
+RS-095-020,name,NYJ1,,,https://en.wikipedia.org/wiki/China_Railway_NYJ1,Wikipedia,The NYJ1 is one of the DMU models of China Railway,
+RS-095-020,kind,railcar and multiple unit,,,https://en.wikipedia.org/wiki/China_Railway_NYJ1,Wikipedia,The NYJ1 is one of the DMU models of China Railway,
 RS-095-020,country,China,,,https://en.wikipedia.org/wiki/China_Railway_NYJ1,Wikipedia,China Ministry of Railways,
 RS-095-020,railroad,China Ministry of Railways; Shenhua Group,,,https://en.wikipedia.org/wiki/China_Railway_NYJ1,Wikipedia,China Ministry of Railways,
 RS-095-020,maker,Sifang and Changchun works (now CRRC Sifang and CRRC Changchun),,,https://en.wikipedia.org/wiki/China_Railway_NYJ1,Wikipedia,designed and manufactured by CRRC Sifang and CRRC Changchun Railway Vehicles,
-RS-095-020,number_built,16 sets (all named batches),,,https://en.wikipedia.org/wiki/China_Railway_NYJ1,Wikipedia,16 sets,
+RS-095-020,number_built,16 sets,,,https://en.wikipedia.org/wiki/China_Railway_NYJ1,Wikipedia,16 sets,
 RS-095-020,track_gauge,"1,435 mm (4 ft 8 1/2 in)",mm,,https://en.wikipedia.org/wiki/China_Railway_NYJ1,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
 RS-095-020,length,22.500 m (power car),m,,https://en.wikipedia.org/wiki/China_Railway_NYJ1,Wikipedia,22.500 m (73.82 ft),
 RS-095-020,power,"2 x 1,000 kW (engines)",kW,,https://en.wikipedia.org/wiki/China_Railway_NYJ1,Wikipedia,"2 × 1,000 kW (1,300 hp)",
 RS-095-020,top_speed,service: 120 to 140 km/h,km/h,,https://en.wikipedia.org/wiki/China_Railway_NYJ1,Wikipedia,120 to 140 km/h (75 to 87 mph),
 RS-095-020,capacity,38 seats in the power car,seats,,https://en.wikipedia.org/wiki/China_Railway_NYJ1,Wikipedia,The rear of the power car is a passenger compartment with 38 seats.,
 RS-095-020,what_it_pulled,4 trailers between two power cars (standard set),,,https://en.wikipedia.org/wiki/China_Railway_NYJ1,Wikipedia,The standard formation is two power cars and four trailer cars (Mc+4T+Mc),
+RS-095-020,first_built,1998 (trial production),,1998,https://en.wikipedia.org/wiki/China_Railway_NYJ1,Wikipedia,trial production was completed in December 1998,
+RS-095-020,fuel_or_current,diesel,,,https://en.wikipedia.org/wiki/China_Railway_NYJ1,Wikipedia,Caterpillar 3508B diesel engine,
 RS-095-021,name,KDZ1A Chuncheng (Spring City),,,https://m.thepaper.cn/baijiahao_17472656,railway company,春城号（KDZ1A型电力动车组）,Chuncheng (KDZ1A type electric trainset)
 RS-095-021,kind,railcar and multiple unit (electric),,,https://www.yndaily.com/html/2016/yaowenyunnan_1229/105674.html,magazine,成为中国大陆首列投入商业运行的电力动车组,became the first electric trainset in commercial service in mainland China
 RS-095-021,country,China,,,https://www.yndaily.com/html/2016/yaowenyunnan_1229/105674.html,magazine,成为中国大陆首列投入商业运行的电力动车组,became the first electric trainset in commercial service in mainland China
@@ -260,11 +274,14 @@ RS-095-021,number_built,1 set,,,https://en.wikipedia.org/wiki/China_Railway_KDZ1
 RS-095-021,length,25.77 m (driving trailer),m,,https://en.wikipedia.org/wiki/China_Railway_KDZ1A,Wikipedia,25.77 m (84 ft 7 in),
 RS-095-021,weight,381 tons (whole six-car set),tons,,https://en.wikipedia.org/wiki/China_Railway_KDZ1A,Wikipedia,The KDZ1A weights 381 tons in total,
 RS-095-021,power,whole set: 2160 kW,kW,,https://en.wikipedia.org/wiki/China_Railway_KDZ1A,Wikipedia,a traction output of 2160 kW,
-RS-095-021,top_speed,"Kunming-Qujing service, 2007: 120 km/h",km/h,2007,https://m.thepaper.cn/baijiahao_17472656,railway company,首次开通时速120km/h的城际列车,first opening of a 120 km/h intercity train
+RS-095-021,top_speed,"Kunming-Qujing service, 2007: 120 km/h",km/h,2007,https://m.thepaper.cn/baijiahao_17472656,railway company,沪昆铁路昆明至曲靖首次开通时速120km/h的城际列车,first opening of a 120 km/h intercity train between Kunming and Qujing on the Shanghai-Kunming railway
 RS-095-021,top_speed,test: 132 km/h,km/h,,https://en.wikipedia.org/wiki/China_Railway_KDZ1A,Wikipedia,reached a maximum speed of 132 km/h (82 mph),
 RS-095-021,capacity,"600 people (whole set, full load)",people,,https://en.wikipedia.org/wiki/China_Railway_KDZ1A,Wikipedia,full capacity of 600 people,
 RS-095-021,retired,from 2009,,2009,https://en.wikipedia.org/wiki/China_Railway_KDZ1A,Wikipedia,"From 2009 onwards, the KDZ1A was withdrawn",
 RS-095-021,survivors_today,a driving trailer and a motor car on display (page copy of 2026-09-04),,2026,https://en.wikipedia.org/wiki/China_Railway_KDZ1A,Wikipedia,a driving trailer and a motor has been on display,
+RS-095-021,maker,Zhuzhou Electric Locomotive Research Institute (partner),,1999,https://m.thepaper.cn/baijiahao_17472656,railway company,株洲电力机车研究所,Zhuzhou Electric Locomotive Research Institute
+RS-095-021,maker,Kunming Railway Bureau (partner),,1999,https://m.thepaper.cn/baijiahao_17472656,railway company,昆明铁路局,Kunming Railway Bureau
+RS-095-021,what_it_pulled,six-car set,,,https://en.wikipedia.org/wiki/China_Railway_KDZ1A,Wikipedia,The KDZ1A is a six car EMU,
 RS-095-022,name,DDJ1 Dabaisha (Great White Shark),,,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,命名为“大白鲨”的DDJ1型电力动车组于1999年4月研制成功。,"The DDJ1 electric trainset, named ""Great White Shark"", was completed in April 1999."
 RS-095-022,kind,railcar and multiple unit (electric),,,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,命名为“大白鲨”的DDJ1型电力动车组于1999年4月研制成功。,"The DDJ1 electric trainset, named ""Great White Shark"", was completed in April 1999."
 RS-095-022,country,China,,,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,这是中国研究的第一套电力动车组。,This was the first electric trainset researched in China.
@@ -282,8 +299,9 @@ RS-095-022,top_speed,service: 200 km/h class,km/h,1999,https://www.sohu.com/a/31
 RS-095-022,fuel_or_current,"electric, DC traction drive",,,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,列车采用动力集中式及直流电传动，包括1节动力机车和6节无动力客车车厢。,"The train used concentrated power and DC drive, with 1 power car and 6 unpowered coaches."
 RS-095-022,capacity,"438 passengers, whole set",people,,https://en.wikipedia.org/wiki/China_Railway_DDJ1,Wikipedia,a capacity for 438 passengers in total,
 RS-095-022,what_it_pulled,6 unpowered passenger cars,,,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,列车采用动力集中式及直流电传动，包括1节动力机车和6节无动力客车车厢。,"The train used concentrated power and DC drive, with 1 power car and 6 unpowered coaches."
-RS-095-022,known_faults,poor locomotive reliability and high power use,,,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,“大白鲨”动车组就由于机车可靠性差，耗电量高等原因停运，并封存于广州东车辆段。,"The trainset was taken out of service for poor locomotive reliability, high power use and other reasons, and stored at Guangzhou East depot."
+RS-095-022,known_faults,poor locomotive reliability and high power use,,,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,研制成功并投入运营不足3年，“大白鲨”动车组就由于机车可靠性差，耗电量高等原因停运,"Less than 3 years after completion and entry into service, the trainset was stopped for poor locomotive reliability, high power use and other reasons"
 RS-095-022,retired,about mid-2002,,2002,https://en.wikipedia.org/wiki/China_Railway_DDJ1,Wikipedia,"Around mid-2002, the DDJ1 was removed from service",
+RS-095-022,top_speed,service (another source): limited to 180 km/h,km/h,,https://en.wikipedia.org/wiki/China_Railway_DDJ1,Wikipedia,the set was speed limited to 180 km/h (112 mph),
 RS-095-023,name,NZJ1 Xinshuguang (New Dawn),,,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,1999年10月1日NZJ1型内燃动车组在沪宁线进行轨道动态测试,On 1 October 1999 the NZJ1 diesel trainset ran dynamic track tests on the Shanghai-Nanjing line
 RS-095-023,kind,railcar and multiple unit,,,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,1999年10月1日NZJ1型内燃动车组在沪宁线进行轨道动态测试,On 1 October 1999 the NZJ1 diesel trainset ran dynamic track tests on the Shanghai-Nanjing line
 RS-095-023,country,China,,,https://cloud.kepuchina.cn/newSearch/imgText?id=6974157473275453441,other site,并于当年10月在沪宁线上投入商业运行,and entered commercial service on the Shanghai-Nanjing line in October of that year
@@ -297,6 +315,7 @@ RS-095-023,top_speed,test: 194 km/h (1 October 1999),km/h,1999,https://www.dzwww
 RS-095-023,fuel_or_current,diesel,,,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,“新曙光号”利用了东风11型准高速内燃机车和25K型双层客车的成熟技术。,Xinshuguang used the proven technology of the DF11 diesel locomotive and the 25K double-deck coach.
 RS-095-023,capacity,"1140, whole set",seats,,https://cloud.kepuchina.cn/newSearch/imgText?id=6974157473275453441,other site,总定员1140人,total capacity 1140 people
 RS-095-023,what_it_pulled,"9 trailers with 2 power cars, 11-car fixed set",,,https://cloud.kepuchina.cn/newSearch/imgText?id=6974157473275453441,other site,该动车组为2动9拖11节固定编组方式,the trainset is a fixed 11-car set of 2 power cars and 9 trailers
+RS-095-023,power,whole set: 5520 kW,kW,,https://cloud.kepuchina.cn/newSearch/imgText?id=6974157473275453441,other site,动车组总功率为5520kW,total power of the trainset is 5520 kW
 RS-095-024,name,DJJ1 Lanjian (Blue Arrow),,,https://www.cae.cn/cae/html/main/col107/2012-02/28/20120228105913723559107_1.html,other site,"被命名为""蓝箭""的高速动力车","the high-speed power car named ""Blue Arrow"""
 RS-095-024,kind,railcar and multiple unit (electric),,,https://www.cae.cn/cae/html/main/col107/2012-02/28/20120228105913723559107_1.html,other site,最高设计时速达305公里的交流传动电动车组动力车,AC-drive electric trainset power car with a top design speed of 305 km/h
 RS-095-024,country,China,,,http://zqb.cyol.com/content/2001-01/09/content_144994.htm,magazine,株洲电力机车厂、长春客车厂、广州铁路（集团）公司等联合开发制造,"jointly developed and made by Zhuzhou, Changchun, Guangzhou Railway (Group) and others"
@@ -312,7 +331,10 @@ RS-095-024,top_speed,design (power car): 305 km/h,km/h,,https://www.cae.cn/cae/h
 RS-095-024,fuel_or_current,"electric, AC traction drive",,,https://www.cae.cn/cae/html/main/col107/2012-02/28/20120228105913723559107_1.html,other site,最高设计时速达305公里的交流传动电动车组动力车,AC-drive electric trainset power car with a top design speed of 305 km/h
 RS-095-024,capacity,"422 passengers, whole set",people,2001,http://zqb.cyol.com/content/2001-01/09/content_144994.htm,magazine,可载客422人,can carry 422 passengers
 RS-095-024,what_it_pulled,6 trailers with 1 power car,,2001,http://zqb.cyol.com/content/2001-01/09/content_144994.htm,magazine,全车组由一个动力车和6个拖车组成,the whole set is made up of one power car and 6 trailers
-RS-095-024,known_faults,line stoppages in 2001-2002; a maintenance worker counted more than 10 failures,,2002,http://news.sina.com.cn/c/2002-09-05/1115707837.html,magazine,大概出过10多次故障,there have been roughly more than 10 failures
+RS-095-024,known_faults,a maintenance worker counted roughly more than 10 failures by September 2002,,2002,http://news.sina.com.cn/c/2002-09-05/1115707837.html,magazine,大概出过10多次故障,there have been roughly more than 10 failures
+RS-095-024,name,DJJ1 Lanjian (Blue Arrow),,,https://en.wikipedia.org/wiki/China_Railway_DJJ1,Wikipedia,8 DJJ1 sets were made.,
+RS-095-024,number_built,8 trainsets,,,https://en.wikipedia.org/wiki/China_Railway_DJJ1,Wikipedia,8 DJJ1 sets were made.,
+RS-095-024,top_speed,design (whole set): 200 km/h,km/h,,https://www.yicai.com/news/709383.html,magazine,设计时速200公里,design speed 200 km/h
 RS-095-025,name,NZJ2 Shenzhou and Jinlun,,,https://www.crrcgc.cc/crrcgc/2015-06/04/article_5053405E97C64F199C5CBC486159D0CD.html,maker,北京神州号属于动力集中式双层内燃动车组,The Beijing Shenzhou is a concentrated-power double-deck diesel trainset
 RS-095-025,kind,railcar and multiple unit,,,https://www.crrcgc.cc/crrcgc/2015-06/04/article_5053405E97C64F199C5CBC486159D0CD.html,maker,北京神州号属于动力集中式双层内燃动车组,The Beijing Shenzhou is a concentrated-power double-deck diesel trainset
 RS-095-025,country,China,,,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,所有“金轮号”均配属兰州铁路局。,All Jinlun sets are allocated to the Lanzhou Railway Bureau.
@@ -326,10 +348,12 @@ RS-095-025,fuel_or_current,diesel,,,https://www.crrcgc.cc/crrcgc/2015-06/04/arti
 RS-095-025,capacity,158 (hard-seat trailer),seats,,https://www.crrcgc.cc/crrcgc/2015-06/04/article_5053405E97C64F199C5CBC486159D0CD.html,maker,158人,158 people
 RS-095-025,capacity,103 (soft-seat trailer),seats,,https://www.crrcgc.cc/crrcgc/2015-06/04/article_5053405E97C64F199C5CBC486159D0CD.html,maker,103人,103 people
 RS-095-025,what_it_pulled,10 double-deck trailers between two power cars (Shenzhou),,,https://www.crrcgc.cc/crrcgc/2015-06/04/article_5053405E97C64F199C5CBC486159D0CD.html,maker,动车+10辆双层拖车+动车,power car + 10 double-deck trailers + power car
+RS-095-025,name,NZJ2 Shenzhou,,,https://www.crrcgc.cc/crrcgc/2015-06/04/article_5053405E97C64F199C5CBC486159D0CD.html,maker,NZJ2型“神州”号双层内燃动车组,"NZJ2 type ""Shenzhou"" double-deck diesel trainset"
+RS-095-025,name,NZJ2 Jinlun,,,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,因此“金轮号”也和“神州号”一样使用NZJ2的编号,"so Jinlun, like Shenzhou, also uses the NZJ2 number"
 RS-095-026,name,DJF2 Xianfeng (Pioneer),,,https://news.sina.com.cn/c/261694.html,magazine,“先锋”号是我国首列动力分散型交流传动电动车组,Xianfeng is our country's first distributed-power AC-drive electric trainset
 RS-095-026,kind,railcar and multiple unit (electric),,,https://news.sina.com.cn/c/261694.html,magazine,“先锋”号是我国首列动力分散型交流传动电动车组,Xianfeng is our country's first distributed-power AC-drive electric trainset
 RS-095-026,country,China,,,https://news.sina.com.cn/c/261694.html,magazine,前天由南京浦镇车辆厂出厂的我国第一列时速200公里的电动列车车组,"our country's first 200 km/h electric trainset, which left Nanjing Puzhen works the day before yesterday"
-RS-095-026,railroad,trials on the Guangzhou-Shenzhen and Qinhuangdao-Shenyang lines; later Chengdu-Chongqing intercity,,,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,2007年返场修理，部署于成渝城际特快运行，现已退出运行。,"Returned to the works for repair in 2007, assigned to Chengdu-Chongqing intercity expresses, now out of service."
+RS-095-026,railroad,later Chengdu-Chongqing intercity,,,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,2007年返场修理，部署于成渝城际特快运行，现已退出运行。,"Returned to the works for repair in 2007, assigned to Chengdu-Chongqing intercity expresses, now out of service."
 RS-095-026,maker,Nanjing Puzhen works,,,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,“先锋号”由南京浦镇车辆厂负责研制，车辆吸收了日本新干线300系的技术，IGBT牵引逆变器使用日本三菱电机产品。,"Nanjing Puzhen developed Xianfeng, drawing on Japan's 300 series Shinkansen, with IGBT inverters by Mitsubishi Electric."
 RS-095-026,first_built,"2001 (left the works, May 2001 report)",,2001,https://news.sina.com.cn/c/261694.html,magazine,前天由南京浦镇车辆厂出厂的我国第一列时速200公里的电动列车车组,"our country's first 200 km/h electric trainset, which left Nanjing Puzhen works the day before yesterday"
 RS-095-026,top_speed,service: up to 200 km/h,km/h,,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,列车最高运营速度可达200Km/h。,The train's top operating speed is up to 200 km/h.
@@ -339,6 +363,11 @@ RS-095-026,fuel_or_current,"electric, AC traction drive",,,https://news.sina.com
 RS-095-026,capacity,"424, whole set",seats,2001,https://news.sina.com.cn/c/261694.html,magazine,总定员为424人,total capacity is 424 people
 RS-095-026,what_it_pulled,"6 cars: two units, each 2 motor cars and 1 trailer",,2001,https://news.sina.com.cn/c/261694.html,magazine,它由两个单元组成，每个单元3节车厢，其中两节车自带动力，另一节车为拖车。,"It is made of two units of 3 cars each, two of them powered and the other a trailer."
 RS-095-026,retired,out of service by December 2009,,2009,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,2007年返场修理，部署于成渝城际特快运行，现已退出运行。,"Returned to the works for repair in 2007, assigned to Chengdu-Chongqing intercity expresses, now out of service."
+RS-095-026,name,DJF2 Xianfeng,,,https://en.wikipedia.org/wiki/China_Railway_DJF2,Wikipedia,"The DJF2 ""Xianfeng""",
+RS-095-026,first_built,2000 (another source),,2000,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,2000年，“先锋号”就已经出厂,In 2000 Xianfeng had already left the works
+RS-095-026,number_built,1 set,,,https://en.wikipedia.org/wiki/China_Railway_DJF2,Wikipedia,1 set,
+RS-095-026,top_speed,test (third source): 292.8 km/h,km/h,,https://en.wikipedia.org/wiki/China_Railway_DJF2,Wikipedia,achieving a top test speed of 292.8 km/h (181.9 mph) in tests,
+RS-095-026,railroad,trials on the Guangzhou-Shenzhen and Qinhuangdao-Shenyang lines,,,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,2001年至2002年在广深铁路试运营，2003年至2004年在秦沈铁路试运营,trial running on the Guangzhou-Shenzhen railway 2001-2002 and the Qinhuangdao-Shenyang railway 2003-2004
 RS-095-027,name,DJF1 Zhongyuan Zhixing (Star of the Central Plains),,,https://m.abook.qq.com/read/1000924400/19,book of the day,2001年9月21日，首列“中原之星”动车组下线。,On 21 September 2001 the first Zhongyuan Zhixing trainset was rolled out.
 RS-095-027,kind,railcar and multiple unit (electric),,,https://m.abook.qq.com/read/1000924400/19,book of the day,11月18日，“中原之星”动车组正式在京广线郑州至武昌段运行。,On 18 November the trainset formally began running on the Zhengzhou-Wuchang section of the Beijing-Guangzhou line.
 RS-095-027,country,China,,,https://m.abook.qq.com/read/1000924400/19,book of the day,11月18日，“中原之星”动车组正式在京广线郑州至武昌段运行。,On 18 November the trainset formally began running on the Zhengzhou-Wuchang section of the Beijing-Guangzhou line.
@@ -350,8 +379,9 @@ RS-095-027,top_speed,service: up to 160 km/h,km/h,,https://m.abook.qq.com/read/1
 RS-095-027,capacity,"548 passengers, whole set",people,,https://m.abook.qq.com/read/1000924400/19,book of the day,可载客548人,can carry 548 passengers
 RS-095-027,retired,about half a year after entering service in November 2001,,2002,https://m.abook.qq.com/read/1000924400/19,book of the day,“中原之星”运行半年后，即因维修成本过高而停驶。,After half a year in service it was stopped because maintenance cost too much.
 RS-095-027,known_faults,maintenance cost too high,,,https://m.abook.qq.com/read/1000924400/19,book of the day,“中原之星”运行半年后，即因维修成本过高而停驶。,After half a year in service it was stopped because maintenance cost too much.
+RS-095-027,name,DJF1,,,https://en.wikipedia.org/wiki/China_Railway_DJF1,Wikipedia,"The DJF1 ""Zhongyuan Star"" was an electric multiple unit of China Railway.",
 RS-095-028,name,DJJ2 China Star (Zhonghua Zhixing),,,https://m.abook.qq.com/read/1000924400/19,book of the day,2002年9月，“中华之星”动车组下线后,after the China Star trainset was rolled out in September 2002
-RS-095-028,kind,railcar and multiple unit (electric),,,https://www.yicai.com/news/709383.html,magazine,2002年11月27日，‘中华之星’电动车组冲刺试验,"27 November 2002, sprint test of the China Star electric trainset"
+RS-095-028,kind,railcar and multiple unit (electric),,,https://www.yicai.com/news/709383.html,magazine,电动车组冲刺试验创造了每小时321.5公里,the electric trainset set 321.5 km/h in a sprint test
 RS-095-028,country,China,,,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,2005年8月1日起正式投入载客运营，运行秦沈客运专线,From 1 August 2005 it formally carried passengers on the Qinhuangdao-Shenyang passenger line
 RS-095-028,railroad,Qinhuangdao-Shenyang passenger line,,2005,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,2005年8月1日起正式投入载客运营，运行秦沈客运专线,From 1 August 2005 it formally carried passengers on the Qinhuangdao-Shenyang passenger line
 RS-095-028,maker,Zhuzhou Electric Locomotive Works (named as developer),,,https://m.voc.com.cn/xhn/news/202208/14059790.html,magazine,1999年起，中车株机先后研制出“蓝箭”“中原之星”“奥星”“中华之星”动车组，被称为“一箭三星”。,"From 1999 CRRC Zhuzhou developed in turn Blue Arrow, Zhongyuan Star, Aoxing and China Star, known as ""one arrow, three stars""."
@@ -367,6 +397,8 @@ RS-095-028,what_it_pulled,11-car set with a power car at each end,,,https://www.
 RS-095-028,known_faults,"major safety failure in tests, November 2002",,2002,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,2002年9月，“中华之星”完成试制，2002年11月在试验中出现重大安全故障。,"Trial production was finished in September 2002, and in November 2002 a major safety failure occurred in tests."
 RS-095-028,known_faults,repeated failures up to 2005,,2005,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,此后一直试验到2005年，依然故障不断。,"Tests went on until 2005, with failures still occurring."
 RS-095-028,retired,"2 August 2006, stored at Shenyang",,2006,https://m.abook.qq.com/read/1000924400/19,book of the day,2006年8月2日，“中华之星”在试验运行了80万公里后，被封存在了沈阳机务段,"On 2 August 2006, after 800,000 km of trial running, China Star was put in store at Shenyang locomotive depot"
+RS-095-028,name,DJJ2 China Star,,,https://en.wikipedia.org/wiki/DJJ2,Wikipedia,an indigenously designed experimental high speed train manufactured in China,
+RS-095-028,what_it_pulled,11-car set,,,https://m.abook.qq.com/read/1000924400/19,book of the day,编组11节,formed of 11 cars
 RS-095-029,name,Changbaishan (Changbai Mountain),,,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,“长白山号”是中国长春轨道客车股份有限公司自行研发的高速铁路动车组，车辆造价接近1亿元人民币。,Changbaishan is a high-speed trainset developed by Changchun Railway Vehicles itself; the train cost close to 100 million yuan.
 RS-095-029,kind,railcar and multiple unit (electric),,,https://www.kepuchina.cn/article/articleinfo?business_type=100&ar_id=365079,other site,动力分散型电动车组,distributed-power electric trainset
 RS-095-029,country,China,,,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,“长白山号”是中国长春轨道客车股份有限公司自行研发的高速铁路动车组，车辆造价接近1亿元人民币。,Changbaishan is a high-speed trainset developed by Changchun Railway Vehicles itself; the train cost close to 100 million yuan.
@@ -396,3 +428,6 @@ RS-095-030,pulling_force,"121 kN (continuous, one power car)",kN,,https://www.cr
 RS-095-030,top_speed,service: up to 160 km/h,km/h,,https://www.crrcgc.cc/qsy/2013-12/26/article_19872BB6945343AEB7A9A55AD4565D7D.html,maker,最大运行速度：160km/h,maximum running speed: 160 km/h
 RS-095-030,fuel_or_current,diesel; 5500 L tank (power car),L,,https://www.crrcgc.cc/qsy/2013-12/26/article_19872BB6945343AEB7A9A55AD4565D7D.html,maker,燃油箱容积：5500Ｌ,fuel tank capacity: 5500 L
 RS-095-030,what_it_pulled,7 trailers between two power cars,,,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,列车动力配置为二动七拖，头尾每端各配有一台柴油机车，以推挽式运行，最大运行速度为160km/h。,"The train has two power cars and seven trailers, with a diesel locomotive at each end running push-pull, and a top running speed of 160 km/h."
+RS-095-030,name,NDJ3,,,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,NDJ3型柴油动车组,NDJ3 type diesel trainset
+RS-095-030,railroad,line S2,,,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,行走北京城市铁路S2线的近郊旅游线路,runs the suburban tourist route of Beijing line S2
+RS-095-030,railroad,Beijing North-Badaling-Yanqing,,,https://www.dzwww.com/special/ts/jdf/200912/t20091230_5293551_2.htm,magazine,来往北京北、八达岭与延庆南菜园火车站之间,"between Beijing North, Badaling and Yanqing Nancaiyuan stations"
