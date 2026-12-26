@@ -6,7 +6,7 @@ All numbers were read on zoomed page images on December 26, 2026.
 
 - Supplement to the Railway Commissioners' Annual Reports, New South Wales, dated November 19, 1894 (Parliament of New South Wales, historic tabled papers, PA000548_016, 37 pages): PDF pages 1, 12, 13, 29 and 30.
 - Annual Report of the Railway Commissioners, New South Wales, year ending June 30, 1893 (same site, PA000536_016, 87 pages): PDF pages 1, 25 and 26.
-- Site conditions (parliament.nsw.gov.au/copyright), read through the page fetcher only: copying and downloading are allowed with a notice; charging others for access or altering the documents needs permission; papers whose copyright belongs to another author are outside the permission. These are government reports of 1893 and 1894. Only figures and short quotes were taken.
+- Site conditions (parliament.nsw.gov.au/copyright), opened in the browser by the checker: the general permission to copy and share (with the notice "© State of New South Wales through the Parliament of New South Wales", and permission needed to charge for access or to modify) leaves out third party material, "such as papers tabled in Parliament", where the copyright rests with the author. So the site gives no licence for these papers either way. They are government reports printed in 1894 or earlier; the Australian government copyright fact sheet gives works made by a State body before 1968 a term of 50 years from making, which ended long ago (read through the page fetcher). Only figures and short quotes were taken, with a link to each page.
 
 ## Choices
 
@@ -31,3 +31,11 @@ All numbers were read on zoomed page images on December 26, 2026.
 ## Gaps
 
 - Nothing from New Zealand, Victoria, Queensland, South Australia or Western Australia, and nothing before 1888. Searches of the parliament sites found no early pay list by job.
+
+## Independent check (December 26, 2026)
+
+- All 90 records were compared with the page images. No figure changed. Summaries of 14 records were made fuller; see batch-294-check.csv.
+- The October 1888 fractions were read on both reports and agree.
+
+## After the check
+- 90 records kept, none removed. The reports are 1890s government works whose copyright has run out. `tools/build.py` must not be rerun for this batch from the old data file.
