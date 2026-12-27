@@ -22,3 +22,6 @@
 
 ## Gaps
 - No fares, rates or pay found for the 1930s to the 2010s, and none before 1884. Those decades stay thin.
+
+## After the check
+- 97 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
