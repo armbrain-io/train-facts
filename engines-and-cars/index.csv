@@ -3988,3 +3988,43 @@ RS-127-029,Saloon coach of President T. G. Masaryk,Masarykův salonní vůz; T. 
 RS-127-030,"ČSD open coach Bai (Vagónka Studénka, 1969-1975)",Bai 55 54 21-24; Btm (from 1983); Bt (from 1990),127,passenger car,Czech Republic,ČSD,1960s,4 axles,,passenger; numerous,0,no,no,batch-127.csv
 RS-127-031,"ZSSK first-class long-distance coach Ampz (ŽOS Vrútky, 2020 order)",Ampz ZSSK; ŽOS Vrútky Ampz,127,passenger car,Slovakia,ZSSK,,,,express; passenger,0,no,yes,batch-127.csv
 RS-127-032,ČD ComfortJet coach,ComfortJet Afmpz; Ampz; BRmpz; Bbmpz; Bmpz; Bdmpz,127,passenger car,Czech Republic,České dráhy (ČD),2020s,,,express; passenger,2,no,yes,batch-127.csv
+RS-128-011,PKP Cargo Sggrs 80-foot container flat wagon (Greenbrier),Sggrs 80; PKP Cargo Greenbrier flat wagon,128,freight car,Poland,PKP Cargo,,,1 435 mm,goods; standard-gauge,0,no,yes,batch-128.csv
+RS-128-012,Laude Smart Intermodal container wagon type 13-6724,Model 13-6724; UWC 46-foot container wagon,128,freight car,Poland,Laude Smart Intermodal,,,1 520 mm,goods; broad-gauge,0,no,no,batch-128.csv
+RS-128-013,Laude Smart Intermodal Sgmmns 40-foot container flat wagon,UWC Sgmmns 40-foot flat car,128,freight car,Poland,Laude Smart Intermodal,,4 axles,"1,435 mm",goods; standard-gauge,0,no,no,batch-128.csv
+RS-128-017,ČSD Zav parcels van,Zav 2-29005; Zav,128,freight car,Czech Republic,ČSD (Czechoslovak State Railways),1930s,4 axles,,goods; preserved,0,no,no,batch-128.csv
+RS-128-018,ČSD Zdv large-area covered van,Zdv 2-23210; Zdv,128,freight car,Czech Republic,ČSD (Czechoslovak State Railways),1930s,2 axles,,goods; preserved,0,no,no,batch-128.csv
+RS-128-019,Austrian State Railways covered van with all-wood body (ČSD Z 1-53475),Z 1-53475; Z (wooden body),128,freight car,Czech Republic,Austrian State Railways; later ČSD,,2 axles,,goods; preserved,0,no,no,batch-128.csv
+RS-128-020,Austrian-design covered van with steel body frame (ČSD Z 1-19157),Z 1-19157; Z (steel-framed body),128,freight car,Czech Republic,"ČSD (ordered by the Austrian railways, or possibly by ČSD itself)",1910s,2 axles,,goods; preserved,0,no,no,batch-128.csv
+RS-128-021,ČSD D/ú narrow-gauge service and brake van,D/ú 823; D/ú,128,freight car,Czech Republic,"ČSD, Třemešná–Osoblaha line",1960s,2 axles,narrow gauge (figure not printed),goods; narrow-gauge; preserved,0,no,no,batch-128.csv
+RS-128-022,ČSD Ds goods-train service van,Ds 6-3273; Ds,128,freight car,Czech Republic,ČSD (Czechoslovak State Railways),1940s,2 axles,,goods; numerous; preserved,2,no,no,batch-128.csv
+RS-128-023,ČSD Zsa covered grain wagon,Zsa 1-94015; Zsa,128,freight car,Czech Republic,ČSD (Czechoslovak State Railways),1950s,4 axles,,goods; numerous; preserved,0,no,no,batch-128.csv
+RS-128-024,ČSD Zaz (Taes) opening-roof covered wagon,Zaz; Taes; Taes / Zaz 31 54 585 8892-0,128,freight car,Czech Republic,ČSD (Czechoslovak State Railways),1960s,4 axles,,goods; numerous; preserved,2,no,no,batch-128.csv
+RS-128-025,Nsk long low-sided wagon (1963-1965 series),Nsk 3-46915; Nsk,128,freight car,Czech Republic,,1960s,2 axles,,goods; numerous,0,no,no,batch-128.csv
+RS-128-026,Na four-axle low-sided wagon (Studénka),Na 3-41404; Na,128,freight car,Czech Republic,,1950s,4 axles,,goods; numerous; preserved,0,no,no,batch-128.csv
+RS-128-027,ČSD Nas four-axle low-sided wagon (first series),Nas 31 54 390 3362-4; Nas,128,freight car,Czech Republic,ČSD (Czechoslovak State Railways),1960s,4 axles,,goods; numerous; preserved,0,no,no,batch-128.csv
+RS-128-028,ČSD Px six-axle tank-carrying flat wagon,Px 3-58997; Px,128,freight car,Czech Republic,ČSD (Czechoslovak State Railways),1950s,6 axles,,goods; numerous; preserved,2,no,no,batch-128.csv
+RS-128-029,ČSD Vtr two-axle coal wagon,Vtr 4-09297; Vtr,128,freight car,Czech Republic,ČSD (Czechoslovak State Railways),1930s,2 axles,,goods; numerous; preserved,2,no,no,batch-128.csv
+RS-128-030,ČSD Vtdr multi-purpose high-sided wagon (1947-1949 series),Vtdr 4-45743; Vtdr; 42 54 557 0718-1,128,freight car,Czech Republic,ČSD (Czechoslovak State Railways),1940s,2 axles,,goods; numerous; preserved,0,no,no,batch-128.csv
+RS-129-001,NZR K 6 series wooden box wagon,K class box wagon; K-6; K 448,129,freight car,New Zealand,New Zealand Railways,1890s,four-wheel,,goods; preserved,0,no,no,batch-129.csv
+RS-129-002,NZR N class four-wheel timber truck,N class log and timber wagon; N 76; E 4195,129,freight car,New Zealand,New Zealand Railways,,four-wheel,,goods; preserved,0,no,no,batch-129.csv
+RS-129-003,NZR Xa 6 type ventilated box wagon,Xa class; Xa-6; Xa 2241,129,freight car,New Zealand,New Zealand Railways,1930s,four-wheel,,goods; preserved; numerous,0,no,no,batch-129.csv
+RS-129-004,NZR M class low-side wagon,M wagon; M 3095; E 2258,129,freight car,New Zealand,New Zealand Railways,,four-wheel,,goods; preserved,0,no,no,batch-129.csv
+RS-129-005,NZR KP 1 type steel covered goods wagon,Kp class; KP 3347; KP 26027,129,freight car,New Zealand,New Zealand Railways,1960s,four-wheel (Kp class); 13 ft wheelbase,,goods; preserved; numerous,0,no,no,batch-129.csv
+RS-129-006,NZR X 4 series dairy produce box wagon,X class; X-4; X 317,129,freight car,New Zealand,New Zealand Railways,1900s,four-wheel,,goods; preserved,0,no,no,batch-129.csv
+RS-129-007,NZR W 7 type insulated meat wagon,W class; W-7; W 569; W 16,129,freight car,New Zealand,New Zealand Railways,1930s,four-wheel,,goods; preserved,0,no,no,batch-129.csv
+RS-129-008,NZR U 3 series 30 ft flat wagon,U class flat wagon; U-3; U 776,129,freight car,New Zealand,New Zealand Railways,1900s,bogie,,goods; preserved; numerous,0,no,no,batch-129.csv
+RS-129-009,NZR H 9 type four-wheel cattle wagon,H class cattle wagon; H-9; H 948; H 13,129,freight car,New Zealand,New Zealand Railways,1930s,four-wheel,,goods; preserved; numerous,0,no,no,batch-129.csv
+RS-129-010,NZR Zp 2 series 33 ft bogie covered goods wagon,Zp class; Zp-2; Zp 237; Z 237,129,freight car,New Zealand,New Zealand Railways,1920s,bogie,,goods; preserved,0,no,no,batch-129.csv
+RS-129-011,NZR Ub 2 series steel platform wagon,Ub class flat wagon; Ub-2; Ub 526,129,freight car,New Zealand,New Zealand Railways,1920s,bogie,,goods; preserved,0,no,no,batch-129.csv
+RS-129-012,NZR Yb class ballast hopper wagon,YB class; Yb 27; Yb hopper wagon,129,freight car,New Zealand,New Zealand Railways,1890s,four-wheel,,goods; preserved,0,no,no,batch-129.csv
+RS-129-013,NZR Yc class ballast hopper wagon,YC class; Yc-1,129,freight car,New Zealand,New Zealand Railways,1950s,"four-wheel, 13 ft wheelbase",,goods; preserved; numerous,0,no,no,batch-129.csv
+RS-129-014,NZR Yf class side-discharge ballast hopper wagon,YF class; Yf 902; Yf 913,129,freight car,New Zealand,New Zealand Railways,1960s,four-wheel,,goods; preserved,0,no,no,batch-129.csv
+RS-129-015,NZR Yh class ballast wagon,YH class,129,freight car,New Zealand,New Zealand Railways,1970s,,,goods,0,no,no,batch-129.csv
+RS-129-016,NZR Uc 3 type twin-dome tank wagon,Uc class; Uc-3; Uc 804; Uc 185; Uc 826; Plume tank wagon,129,freight car,New Zealand,New Zealand Railways; owned by the Vacuum Oil Company,1920s,bogie,,goods; preserved,0,no,no,batch-129.csv
+RS-129-017,NZR Uc 15 type 6300 gallon tank wagon,Uc class; Uc-15; Uc 2471; Uc 1315,129,freight car,New Zealand,New Zealand Railways,1940s,,,goods; preserved,0,no,no,batch-129.csv
+RS-129-018,"NZR 50 ft guard's van (F class, 1930)",F class van; F 524; 50 foot van,129,freight car,New Zealand,New Zealand Railways,1930s,"bogie, 6 ft bogie wheelbase",,goods; preserved,0,no,no,batch-129.csv
+RS-129-019,"NZR 56 ft Main Trunk guard's van (F class, 1943)",F class van; F 609; 56 foot van,129,freight car,New Zealand,New Zealand Railways,1940s,,,goods; preserved,0,no,no,batch-129.csv
+RS-129-021,NZR Ur class 30 ton bogie flat wagon,UR class,129,freight car,New Zealand,New Zealand Railways,,bogie,,goods,0,no,no,batch-129.csv
+RS-129-022,NZR C type coal wagon (1969),C-type waggon; C class coal hopper,129,freight car,New Zealand,New Zealand Railways,1960s,,,goods,0,no,no,batch-129.csv
+RS-129-023,KiwiRail ZWT3 container-body wagon,ZWT wagon; ZWT3; GWT bodies on IA wagon,129,freight car,New Zealand,KiwiRail,2010s,,,goods,0,no,no,batch-129.csv
+RS-129-024,"KiwiRail CFT container flat wagon (China CNR, 2011)",CFT class; container flat top; container flat deck wagon,129,freight car,New Zealand,KiwiRail,2010s,,,goods; numerous,0,no,yes,batch-129.csv

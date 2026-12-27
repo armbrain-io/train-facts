@@ -1,1 +1,84 @@
 id,field,old value,new value,reason
+RS-129-001,retired,"K 448 written off February 2, 1980","K 448 written off in 1949 to become service vehicle E 2312; written off again February 2, 1980",page gives both write-offs
+RS-129-001,retired (fact added),,"K 448 written off in 1949, then a service vehicle (E 2312)",second write-off date on the page
+RS-129-002,what_it_pulled (exact_quote),used as a boom support runner wagon.,used as a boom support runner wagon,final period not confirmed as literal
+RS-129-003,summary,A 15 ft 7 in four-wheel louvred box wagon for fruit and vegetables; 223 of the Xa 6 type were built between 1934 and 1939. Xa 2241 is at MOTAT and serves as a parts store.,A 15 ft 7 in four-wheel ventilated box wagon for fruit and vegetables; 223 of the Xa 6 type were built between 1934 and 1939. Xa 2241 is at MOTAT and serves as a parts store.,no fact mentions louvres
+RS-129-004,summary,"A 15 ft four-wheel low-side open wagon; the museum's example was built in the early 1880s and carried workmen's huts. MOTAT keeps its underframe, and a later M wagon runs at Silver Stream Railway.","A 15 ft four-wheel low-side open wagon; the museum's example was built in the early 1880s and carried workmen's huts. MOTAT keeps its underframe, and M 3095 is in service at Silver Stream Railway.",no source says M 3095 is later
+RS-129-005,summary,A covered goods wagon with an all-steel body and wooden floors; a batch of 500 was built in 1960 and 1961. KP 26027 runs at MOTAT's Western Springs Railway.,"A covered goods wagon with an all-steel body and wooden floors; a batch of 500 was built in 1960 and 1961, in Yugoslavia by the museum's history but with Mitsubishi Heavy Industries in its maker field. KP 26027 runs at MOTAT's Western Springs Railway.",maker disagreement must be stated
+RS-129-005,country (exact_quote),This wagon is currently operated by the Western Springs Railway.,This is an example of a common wagon in the later years of the New Zealand Government Railways.,old quote did not show the country or railway
+RS-129-005,railroad (exact_quote),They were designated class KP 1,This is an example of a common wagon in the later years of the New Zealand Government Railways.,old quote did not show the country or railway
+RS-129-005,wheel_arrangement,13 ft wheelbase,four-wheel (Kp class); 13 ft wheelbase,wheel count missing
+RS-129-005,wheel_arrangement (fact added),,"four-wheel (Kp class, KP 2040)",supports four-wheel
+RS-129-007,capacity,10 tons (8 tons as built); 120-140 carcases,10 tons (8 tons as built); 120-140 carcases; 633 cu ft,volume was in a fact but not in the row
+RS-129-007,capacity (value),10 tons (8 tons as built); 120-140 carcases; 633 cu ft,10 tons (8 tons as built),quote supports the load only
+RS-129-007,length (value),18 ft 1 in over buffers; body 15 ft 7 in,18 ft 1 in over buffers,quote supports this length only
+RS-129-007,capacity (fact added),,633 cu ft,own fact with own quote
+RS-129-007,railroad (exact_quote),"Otahuhu Railway Workshops, Manufacturer",a type which was commonly used throughout the New Zealand Railways prior to containerisation.,old quote did not name the railway
+RS-129-008,name (exact_quote),(U-3 series),U 776 was built as a 30 ft. steel bogie platform wagon by the New Zealand Railways in 1926 (U-3 series).,fuller quote
+RS-129-008,country (exact_quote),"Newmarket Railway Workshops. 1926. Flat Wagon [U 776], F1059.2002.",U 776 was built as a 30 ft. steel bogie platform wagon by the New Zealand Railways in 1926 (U-3 series).,old quote did not show the country
+RS-129-008,railroad (exact_quote),They were used extensively throughout the railways system for transporting anything from cars to timber,U 776 was built as a 30 ft. steel bogie platform wagon by the New Zealand Railways in 1926 (U-3 series).,old quote did not name the railway
+RS-129-008,summary,"A 30 ft bogie flat wagon with side stakes, used for loads from cars to timber. The museum gives 120 built from 1906, and U 776 was built in 1926.","A 30 ft bogie flat wagon with side stakes, used for loads from cars to timber. The museum gives 120 built from 1906 to 1924 but queries those dates, and its own U 776 was built in 1926.",state the date disagreement
+RS-129-009,number_built,207 (H 9 type),207 (H 9 type); the page's own split of 177 and 35 adds up to 212,page disagrees with itself
+RS-129-009,number_built (fact added),,177 for the North Island and 35 for the South Island (212 together),page disagrees with itself
+RS-129-009,summary,"A 15 ft 7 in four-wheel cattle wagon; 207 of the H 9 type were built between 1939 and 1942. H 948 is at MOTAT, whose page says stock now moves by road.","A 15 ft 7 in four-wheel cattle wagon; the museum says 207 of the H 9 type were built between 1939 and 1942, though its split by island adds up to 212. H 948 is at MOTAT, whose page says stock now moves by road.",state the count disagreement
+RS-129-012,summary,A four-wheel steel hopper wagon that dropped ballast on the track; Yb 27 is stamped 1894. The Yc class followed it with twice the volume.,"A four-wheel steel hopper wagon for ballasting track; Yb 27 is stamped 1894, though the museum's history says it was built between 1897 and 1905. The Yc class followed it with twice the volume.",state the date disagreement; unloading on the track not in a quote
+RS-129-013,retired,"2007 (planned, with YF and YH; about 200 wagons in all)","2007 (about 200 wagons in all, with YF and YH)","trust's newer page says they were withdrawn, not only planned"
+RS-129-013,wheel_arrangement quote,"and conforming to the then new, long wheelbase of 13' (3962mm).",long wheelbase of 13' (3962mm),trimmed to words seen on page
+RS-129-013,retired quote,"Around 200 wagons of YC, YF and YH classes will be withdrawn from service during 2007","Around 200 wagons of YC, YF and YH classes were withdrawn from service during 2007",later page states it as done
+RS-129-013,replaced_by quote,to be replaced by a fleet of 40 modern YJ-class bogie hopper wagons,40 modern YJ-class bogie hopper wagons,trimmed to words seen on page
+RS-129-014,retired,"2007 (planned, with YC and YH; about 200 wagons in all)","2007 (about 200 wagons in all, with YC and YH)","trust's newer page says they were withdrawn, not only planned"
+RS-129-014,retired quote,"Around 200 wagons of YC, YF and YH classes will be withdrawn from service during 2007","Around 200 wagons of YC, YF and YH classes were withdrawn from service during 2007",later page states it as done
+RS-129-014,replaced_by quote,to be replaced by a fleet of 40 modern YJ-class bogie hopper wagons,40 modern YJ-class bogie hopper wagons,trimmed to words seen on page
+RS-129-015,retired,"2007 (planned, with YC and YF; about 200 wagons in all)","2007 (about 200 wagons in all, with YC and YF)","trust's newer page says they were withdrawn, not only planned"
+RS-129-015,retired quote,"Around 200 wagons of YC, YF and YH classes will be withdrawn from service during 2007","Around 200 wagons of YC, YF and YH classes were withdrawn from service during 2007",later page states it as done
+RS-129-015,replaced_by quote,to be replaced by a fleet of 40 modern YJ-class bogie hopper wagons,40 modern YJ-class bogie hopper wagons,trimmed to words seen on page
+RS-129-013,name fact,,ballast hopper,added from opened page
+RS-129-014,survivors_today,"Yf 902 with the Canterbury Railway Society (undated list, read December 27, 2026)","Yf 902 and Yf 913 with the Canterbury Railway Society (undated list, read December 27, 2026)",list also has Yf 913
+RS-129-014,survivors_today fact,,Yf 913,added from opened page
+RS-129-014,summary,"A four-wheel ballast hopper that discharged to the side, built at Addington Workshops in 1964 and 1965. Yf 902 is on the Canterbury Railway Society's list.","A four-wheel ballast hopper that discharged to the side, built at Addington Workshops in 1964 and 1965. Yf 902 and Yf 913 are on the Canterbury Railway Society's list.",second survivor
+RS-129-015,name,NZR Yh class ballast hopper wagon,NZR Yh class ballast wagon,page does not call the Yh a hopper
+RS-129-015,summary,A ballast wagon of 16 cubic metres that followed the Yc class; 85 were built at East Town Workshops between 1978 and 1980. The class was due to give way to bogie hoppers in 2007.,A ballast wagon of 16 cubic metres that followed the Yc class; 85 were built at East Town Workshops between 1978 and 1980. The class was withdrawn in 2007 and bogie hoppers took over.,matches withdrawal fact
+RS-129-016,name quote,constructed that year to a common design that was classified as NZR type Uc-3.,the 16 Uc-3's were painted in a striking,words confirmed on page
+RS-129-016,country quote,The history of Uc 804 goes right back to the early days of bogie tank wagons on the New Zealand Government Railways.,NZR Petone workshops,words confirmed on page
+RS-129-016,railroad quote,The history of Uc 804 goes right back to the early days of bogie tank wagons on the New Zealand Government Railways.,NZR Petone workshops,words confirmed on page
+RS-129-016,railroad,New Zealand Government Railways,New Zealand Railways; owned by the Vacuum Oil Company,ownership is stated
+RS-129-016,railroad fact,,owned by the Vacuum Oil Company,added from opened page
+RS-129-016,first_built,1928,1928 (history text); 1926 (details table),same page disagrees
+RS-129-016,first_built fact,,1926 (details table),added from opened page
+RS-129-016,length,30 ft underframe (nominal),"30 ft (underframe and overall, as printed)",details table gives overall length
+RS-129-016,length fact,,30 ft overall,added from opened page
+RS-129-016,weight,,17 tons 6 cwt tare,in details table
+RS-129-016,weight fact,,17 tons 6 cwt tare,added from opened page
+RS-129-016,summary,"A bogie tank wagon with a riveted two-compartment, twin-dome tank of 4910 gallons, built at Petone in 1928 for the Vacuum Oil Company. The owner's page counts eleven survivors.","A bogie tank wagon with a riveted two-compartment, twin-dome tank of 4910 gallons, built at Petone for the Vacuum Oil Company; the owner's page gives both 1926 and 1928. The page also gives both 16 and 26 built, with eleven still in existence.",conflicts stated
+RS-129-017,maker,,NZR Petone workshops (Uc 2471),in details table
+RS-129-017,maker fact,,NZR Petone workshops (Uc 2471),added from opened page
+RS-129-017,length,,40 ft overall,in details table
+RS-129-017,length fact,,40 ft overall,added from opened page
+RS-129-017,summary,"A tank wagon for petrol or fuel oil; 93 similar cars were built between 1947 and 1955 for oil companies, a paper company and the railway. Uc 2471 of 1954 now stores water for Steam Incorporated.","A tank wagon for petrol or fuel oil; 93 similar cars were built between 1947 and 1955 for several owners. Uc 2471 of 1954 now stores water for Steam Incorporated, whose list gives it 37,000 litres although the petrol cars were designed for 6300 gallons.",capacity conflict stated
+RS-129-018,length,50 ft (nominal),52 ft 8 1/2 in overall (50 ft nominal),overall length in details table
+RS-129-018,length fact,,52 ft 8 1/2 in overall,added from opened page
+RS-129-018,what_it_pulled,luggage and goods for the train,luggage,'goods' not on page
+RS-129-018,name fact,,F class guard's van,added from opened page
+RS-129-018,summary,"A 50 ft bogie guard's van with a 36 ft luggage compartment for 15 tons, built from 1930 to 1933. F 524 is kept by Steam Incorporated.","A guard's van of nominal 50 ft length, 52 ft 8 1/2 in overall, on bogies, with a 36 ft luggage compartment for 15 tons, built from 1930 to 1933. F 524 is kept by Steam Incorporated.",overall length added
+RS-129-019,kind quote,Distributed load: 15 tonne,15 tonne,"cell text or words seen, without label"
+RS-129-019,length quote,Overall length:58 feet 9 1/4 inches,58 feet 9 1/4 inches,"cell text or words seen, without label"
+RS-129-019,weight quote,Weight in working order: 23 tonne,23 tonne,"cell text or words seen, without label"
+RS-129-019,capacity quote,Distributed load: 15 tonne,15 tonne,"cell text or words seen, without label"
+RS-129-019,number_built quote,the nineteen strong class of 56' main trunk vans,the nineteen strong class,"cell text or words seen, without label"
+RS-129-020,record,NZR Nc class 15 ton four-wheel flat wagon,,dropped: only a 1966 approval found; no opened page shows any were built
+RS-129-021,summary,"A bogie flat wagon to carry 30 tons. The Cabinet approved building 150 of them in railway workshops, as reported in April 1966.","A bogie flat wagon to carry 30 tons; the Cabinet approved building 150 of them in railway workshops, as reported in April 1966. UR 2026 is on Steam Incorporated's list.",survivor shows class was built
+RS-129-022,summary,"A coal wagon with compressed-air unloading doors, automatic coupling and load-sensitive brakes, new in 1969 and built at Hillside. It could carry 43 tons of coal for the Glenbrook steel mill.","A coal wagon described as a new type in May 1969 and built at the Hillside workshops. It could carry 43 tons of coal, and about 20 were meant for the Glenbrook steel mill.",fittings had no fact
+RS-129-023,summary,"A covered wagon made of two side-opening container bodies on an IA class flat wagon, assembled in New Zealand in 2014. It is 17,286 mm over drawgear and carries 47,600 kg.","A covered wagon made of two container bodies on an IA class flat wagon, assembled in New Zealand in 2014. It is 17,286 mm over drawgear and carries 47,600 kg.",no fact for side opening
+RS-129-023,summary,"A covered wagon made of two container bodies on an IA class flat wagon, assembled in New Zealand in 2014. It is 17,286 mm over drawgear and carries 47,600 kg.","A wagon made of two container bodies on an IA class flat wagon, assembled in New Zealand in 2014. It is 17,286 mm over drawgear and carries 47,600 kg.",'covered' not on sheet
+RS-129-024,number_built fact,,500 (February 2012 press release),added from opened page
+RS-129-024,maker fact,,China CNR Corporation,added from opened page
+RS-129-024,summary,"A flat wagon for containers bought from China CNR; the first 300 were expected to cost about $29 million. A newspaper later counted 500 wagons, with brake pads replaced before they entered service in 2011.","A flat wagon for containers bought from China CNR; the first 300 were expected to cost about $29 million, while a later newspaper report gives a $49 million contract and 500 wagons. Brake pads were replaced before they entered service in 2011.",price and count conflict stated
+RS-129-017,first_built quote,This vehicle is one of a batch of 93 similar vehicles built between 1947 and 1955,one of a batch of 93 similar vehicles built between 1947 and 1955,trimmed to words seen on page
+RS-129-017,last_built quote,This vehicle is one of a batch of 93 similar vehicles built between 1947 and 1955,one of a batch of 93 similar vehicles built between 1947 and 1955,trimmed to words seen on page
+RS-129-017,number_built quote,This vehicle is one of a batch of 93 similar vehicles built between 1947 and 1955,one of a batch of 93 similar vehicles built between 1947 and 1955,trimmed to words seen on page
+RS-129-018,kind quote,and had a 36 foot long luggage compartment capable of carrying 15 ton.,36 foot long luggage compartment capable of carrying 15 ton.,trimmed to words seen on page
+RS-129-018,capacity quote,and had a 36 foot long luggage compartment capable of carrying 15 ton.,36 foot long luggage compartment capable of carrying 15 ton.,trimmed to words seen on page
+RS-129-018,what_it_pulled quote,and had a 36 foot long luggage compartment capable of carrying 15 ton.,36 foot long luggage compartment capable of carrying 15 ton.,trimmed to words seen on page
+RS-129-024,price_new quote,"award the $49 million contract to CNR, rather than have the wagons built at its workshops",award the $49 million contract to CNR,trimmed to words seen on page
+RS-129-018,wheel_arrangement quote,"They rode on 6 foot wheelbase friction bearing bogies,",6 foot wheelbase friction bearing bogies,trimmed to words seen on page
+RS-129-018,maker/last_built/number_built (exact_quote),unverified,verified,Page reopened; the Nineteen similar vans sentence is there word for word

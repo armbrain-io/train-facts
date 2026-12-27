@@ -1,0 +1,187 @@
+
+## Checking (2026-12-27 09:12 CST)
+
+- Other helpers reopened the sources. Changes are in batch-129-check.csv.
+- RS-129-020 was removed: only a 1966 approval was found.
+- No picture that may be used was found. RS-129-013 and 016 to 019 have DO NOT USE links only. Two Papers Past pages and the MOTAT collection site showed a bot or human check and were left.
+- RS-129-022 rests on one photo caption. Conflicting counts and dates are stated.
+
+## Calls and gaps by record
+
+- RS-129-001: Museum page was served to the reader as a stored copy with no copy date.
+- RS-129-001: Track gauge left blank: not stated on the pages opened.
+- RS-129-001: The page's history also says K 448 was written off in 1949, the year it was reclassified as E 2312; the dated 1980 write-off is used.
+- RS-129-001: The tare order tons-cwt-quarters is read from the three-part figure on the wagon.
+- RS-129-001: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-129-001 (pictures): Commons: two grouped searches and the New Zealand wagon category gave no picture that could be tied to this type.
+- RS-129-001 (pictures): The museum's collection site showed a human check, so its pictures were not opened.
+- RS-129-001 (pictures): K wagon 474 (1900, Commons) was opened but nothing shows it is a K 6, so it is not listed.
+- RS-129-001 (pictures): No build note was written.
+- RS-129-002: Museum page was served to the reader as a stored copy with no copy date.
+- RS-129-002: Track gauge left blank: not stated on the pages opened.
+- RS-129-002: First year of the class is not stated; about 1890 is the date of the museum's wagon.
+- RS-129-002: MOTAT says this was the smallest class of conventional wagon on the New Zealand Railways.
+- RS-129-002: The write-off date is read as day/month/year.
+- RS-129-002: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-129-002 (pictures): Commons: two grouped searches and the New Zealand wagon category gave no picture that could be tied to this type.
+- RS-129-002 (pictures): The museum's collection site showed a human check, so its pictures were not opened.
+- RS-129-002 (pictures): A Commons picture captioned with two N class flat wagons (Little River) was opened; nothing ties them to the early timber truck.
+- RS-129-002 (pictures): The Silver Stream Railway wagon list shows no photo for its wagon of this class.
+- RS-129-002 (pictures): No build note was written.
+- RS-129-003: Museum page was served to the reader as a stored copy with no copy date.
+- RS-129-003: Track gauge left blank: not stated on the pages opened.
+- RS-129-003: The page prints the load as 8 tonnes, but the wagon's own plate says 8 tons.
+- RS-129-003: The page prints quarters as 'qtl'.
+- RS-129-003: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-129-003 (pictures): Commons: two grouped searches and the New Zealand wagon category gave no picture that could be tied to this type.
+- RS-129-003 (pictures): The museum's collection site showed a human check, so its pictures were not opened.
+- RS-129-003 (pictures): No build note was written.
+- RS-129-004: Museum page was served to the reader as a stored copy with no copy date.
+- RS-129-004: Track gauge left blank: not stated on the pages opened.
+- RS-129-004: MOTAT's maker field names the Railway Axle Box Company, which is the axle box patent plate; the history says New Zealand Railways built the wagon.
+- RS-129-004: M 3095 may be a later series than the 1880s wagon; the page does not say.
+- RS-129-004: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-129-004 (pictures): Commons: two grouped searches and the New Zealand wagon category gave no picture that could be tied to this type.
+- RS-129-004 (pictures): The museum's collection site showed a human check, so its pictures were not opened.
+- RS-129-004 (pictures): The Silver Stream Railway wagon list shows no photo for its wagon of this class.
+- RS-129-004 (pictures): No build note was written.
+- RS-129-005: Museum page was served to the reader as a stored copy with no copy date.
+- RS-129-005: Track gauge left blank: not stated on the pages opened.
+- RS-129-005: Maker unresolved: the page gives both Yugoslavia and Mitsubishi Heavy Industries; both are kept as facts.
+- RS-129-005: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-129-005 (pictures): Commons: two grouped searches and the New Zealand wagon category gave no picture that could be tied to this type.
+- RS-129-005 (pictures): The museum's collection site showed a human check, so its pictures were not opened.
+- RS-129-005 (pictures): The Silver Stream Railway wagon list shows no photo for its wagon of this class.
+- RS-129-005 (pictures): No build note was written.
+- RS-129-006: Museum page was served to the reader as a stored copy with no copy date.
+- RS-129-006: Track gauge left blank: not stated on the pages opened.
+- RS-129-006: Number built is not stated.
+- RS-129-006: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-129-006 (pictures): Commons: two grouped searches and the New Zealand wagon category gave no picture that could be tied to this type.
+- RS-129-006 (pictures): The museum's collection site showed a human check, so its pictures were not opened.
+- RS-129-006 (pictures): Wagon X 116 (1900-1910, Commons) was opened but nothing shows it is an X 4, so it is not listed.
+- RS-129-006 (pictures): No build note was written.
+- RS-129-007: Museum page was served to the reader as a stored copy with no copy date.
+- RS-129-007: Track gauge left blank: not stated on the pages opened.
+- RS-129-007: The page names Otahuhu Railway Workshops, a New Zealand Railways works, rather than the railway itself.
+- RS-129-007: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-129-007 (pictures): Commons: two grouped searches and the New Zealand wagon category gave no picture that could be tied to this type.
+- RS-129-007 (pictures): The museum's collection site showed a human check, so its pictures were not opened.
+- RS-129-007 (pictures): The Silver Stream Railway wagon list shows no photo for its wagon of this class.
+- RS-129-007 (pictures): No build note was written.
+- RS-129-008: Museum page was served to the reader as a stored copy with no copy date.
+- RS-129-008: Track gauge left blank: not stated on the pages opened.
+- RS-129-008: The page itself marks the end year 1924 with question marks, and its own wagon was built in 1926; both kept.
+- RS-129-008: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-129-008 (pictures): Commons: two grouped searches and the New Zealand wagon category gave no picture that could be tied to this type.
+- RS-129-008 (pictures): The museum's collection site showed a human check, so its pictures were not opened.
+- RS-129-008 (pictures): No build note was written.
+- RS-129-009: Museum page was served to the reader as a stored copy with no copy date.
+- RS-129-009: Track gauge left blank: not stated on the pages opened.
+- RS-129-009: Different from RS-056-028, the later Hc class.
+- RS-129-009: The page gives 207 built but splits them 177 North Island and 35 South Island, which is 212; both kept.
+- RS-129-009: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-129-009 (pictures): Commons: two grouped searches and the New Zealand wagon category gave no picture that could be tied to this type.
+- RS-129-009 (pictures): The museum's collection site showed a human check, so its pictures were not opened.
+- RS-129-009 (pictures): The Commons cattle wagon at Little River is captioned Hc 1018, a different class.
+- RS-129-009 (pictures): No build note was written.
+- RS-129-010: Museum page was served to the reader as a stored copy with no copy date.
+- RS-129-010: Track gauge left blank: not stated on the pages opened.
+- RS-129-010: Number built and year range of the series are not stated.
+- RS-129-010: The page names Otahuhu Railway Workshops, a New Zealand Railways works, rather than the railway itself.
+- RS-129-010: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-129-010 (pictures): Commons: two grouped searches and the New Zealand wagon category gave no picture that could be tied to this type.
+- RS-129-010 (pictures): The museum's collection site showed a human check, so its pictures were not opened.
+- RS-129-010 (pictures): No build note was written.
+- RS-129-011: Museum page was served to the reader as a stored copy with no copy date.
+- RS-129-011: Track gauge left blank: not stated on the pages opened.
+- RS-129-011: Number built is not stated.
+- RS-129-011: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-129-011 (pictures): Commons: two grouped searches and the New Zealand wagon category gave no picture that could be tied to this type.
+- RS-129-011 (pictures): The museum's collection site showed a human check, so its pictures were not opened.
+- RS-129-011 (pictures): No build note was written.
+- RS-129-012: Museum page was served to the reader as a stored copy with no copy date.
+- RS-129-012: Track gauge left blank: not stated on the pages opened.
+- RS-129-012: MOTAT disagrees with itself on the date: stamp 1894, production field 1891 to 1894, history 1897 to 1905.
+- RS-129-012: Average tare and painted tare differ; both kept. The three-part figures are read as tons-cwt-quarters.
+- RS-129-012: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-129-012 (pictures): Commons: two grouped searches and the New Zealand wagon category gave no picture that could be tied to this type.
+- RS-129-012 (pictures): The museum's collection site showed a human check, so its pictures were not opened.
+- RS-129-012 (pictures): No build note was written.
+- RS-129-013: Track gauge left blank: not stated on the pages opened.
+- RS-129-013: The owning trust's own page is the source.
+- RS-129-013: Other Yc wagons are listed by the Canterbury Railway Society (Yc 700, 870, 885), undated list.
+- RS-129-013: One trust page words the 2007 withdrawal as a plan, its projects page as done; the later wording is used.
+- RS-129-013: searched, none found: left side, right side, front, rear, interior, drawing
+- RS-129-013 (pictures): Commons: two grouped searches and the New Zealand wagon category gave no picture that could be tied to this type.
+- RS-129-013 (pictures): The picture's own address was not shown in the page reading, so image_link is blank. No free picture was found.
+- RS-129-014: Track gauge left blank: not stated on the pages opened.
+- RS-129-014: Number built is not stated.
+- RS-129-014: The Canterbury list is a table with no date; the quote is one row with column gaps shown as spaces.
+- RS-129-014: One trust page words the 2007 withdrawal as a plan, its projects page as done; the later wording is used.
+- RS-129-014: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-129-014 (pictures): Commons: two grouped searches and the New Zealand wagon category gave no picture that could be tied to this type.
+- RS-129-014 (pictures): No build note was written.
+- RS-129-015: Track gauge left blank: not stated on the pages opened.
+- RS-129-015: East Town is a New Zealand Railways works; the page calls the Yc maker 'New Zealand Railways workshops' and says 'again at East Town'.
+- RS-129-015: One trust page words the 2007 withdrawal as a plan, its projects page as done; the later wording is used.
+- RS-129-015: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-129-015 (pictures): Commons: two grouped searches and the New Zealand wagon category gave no picture that could be tied to this type.
+- RS-129-015 (pictures): No build note was written.
+- RS-129-016: Track gauge left blank: not stated on the pages opened.
+- RS-129-016: The page gives 16 built in one place and 26 in another; both kept.
+- RS-129-016: Owner of the wagons was the Vacuum Oil Company; they ran on the government railway.
+- RS-129-016: The details table gives 1926 and the history 1928 for the build year; both kept.
+- RS-129-016: searched, none found: left side, right side, front, rear, interior
+- RS-129-016 (pictures): Commons: two grouped searches and the New Zealand wagon category gave no picture that could be tied to this type.
+- RS-129-016 (pictures): Commons pictures of Uc 1031 and a Texaco tank are not captioned as Uc 3.
+- RS-129-016 (pictures): The picture's own address was not shown in the page reading, so image_link is blank. No free picture was found.
+- RS-129-017: Track gauge left blank: not stated on the pages opened.
+- RS-129-017: The owner's list gives 37,000 litres, which does not match 6300 gallons; both kept.
+- RS-129-017: The batch of 93 may cover more than one Uc type number; the page says only 'similar vehicles'.
+- RS-129-017: searched, none found: left side, right side, front, rear, interior, drawing
+- RS-129-017 (pictures): Commons: two grouped searches and the New Zealand wagon category gave no picture that could be tied to this type.
+- RS-129-017 (pictures): The picture's own address was not shown in the page reading, so image_link is blank. No free picture was found.
+- RS-129-018: Track gauge left blank: not stated on the pages opened.
+- RS-129-018: The page mentions no passenger seats, so the van is recorded as a freight car.
+- RS-129-018: searched, none found: left side, right side, front, rear, interior, drawing
+- RS-129-018 (pictures): Commons: two grouped searches and the New Zealand wagon category gave no picture that could be tied to this type.
+- RS-129-018 (pictures): The picture's own address was not shown in the page reading, so image_link is blank. No free picture was found.
+- RS-129-019: Track gauge left blank: not stated on the pages opened.
+- RS-129-019: The page mentions no passenger seats, so the van is recorded as a freight car.
+- RS-129-019: The name quote is from the owner's fleet list, https://steaminc.org.nz/our-rail-fleet/wagons-and-other/.
+- RS-129-019: searched, none found: left side, right side, front, rear, interior
+- RS-129-019 (pictures): Commons: two grouped searches and the New Zealand wagon category gave no picture that could be tied to this type.
+- RS-129-019 (pictures): The picture's own address was not shown in the page reading, so image_link is blank. No free picture was found.
+- RS-129-020: dropped. True
+- RS-129-021: Track gauge left blank: not stated on the pages opened.
+- RS-129-021: Source is The Press, April 9, 1966 (date from the Papers Past page code).
+- RS-129-021: 'dogie' is the archive's scanned text for 'bogie'.
+- RS-129-021: The report announces an order; when wagons were completed is not stated, so first_built is blank.
+- RS-129-021: Kept because UR 2026 stands on Steam Incorporated's fleet list, so the class was built; no page opened gives a build year.
+- RS-129-021: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-129-021 (pictures): Commons: two grouped searches and the New Zealand wagon category gave no picture that could be tied to this type.
+- RS-129-021 (pictures): No build note was written.
+- RS-129-022: Track gauge left blank: not stated on the pages opened.
+- RS-129-022: Source is a photo caption in The Press, May 16, 1969 (date from the Papers Past page code).
+- RS-129-022: The caption also calls it a '20-ton C-type'; what the 20 tons measures is not stated, so it is not entered as a weight.
+- RS-129-022: About 20 were meant for Glenbrook; the total built is not stated.
+- RS-129-022: The caption does not name the railway; Hillside was a New Zealand Railways works.
+- RS-129-022: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-129-022 (pictures): Commons: two grouped searches and the New Zealand wagon category gave no picture that could be tied to this type.
+- RS-129-022 (pictures): No build note was written.
+- RS-129-023: A source page was served to the reader as a stored copy with no copy date.
+- RS-129-023: Track gauge left blank: not stated on the pages opened.
+- RS-129-023: The bodies were new in 2014; whether the IA flat wagon under them was new is not stated.
+- RS-129-023: The sheet prints the cubic sign for 106 m3 on the next line.
+- RS-129-023: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-129-023 (pictures): Commons: two grouped searches and the New Zealand wagon category gave no picture that could be tied to this type.
+- RS-129-023 (pictures): No build note was written.
+- RS-129-024: A source page was served to the reader as a stored copy with no copy date.
+- RS-129-024: Track gauge left blank: not stated on the pages opened.
+- RS-129-024: Different from RS-056-034, the later UGL and PT Inka wagon.
+- RS-129-024: Bogies, weight and payload are not stated on the pages opened.
+- RS-129-024: The Otago Daily Times article does not print the class letters; a February 2012 release ties the 500 CNR wagons to container flat tops ordered in December 2010.
+- RS-129-024: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-129-024 (pictures): Commons: two grouped searches and the New Zealand wagon category gave no picture that could be tied to this type.
+- RS-129-024 (pictures): No build note was written.

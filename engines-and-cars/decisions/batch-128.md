@@ -1,0 +1,119 @@
+
+## Checking (2026-12-27 09:12 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-128-check.csv.
+- 12 records were removed. RS-128-001 to 010: no maker or first buyer was found, so they could not be shown to be first built for Hungary. RS-128-031 and 032: nothing opened names a Slovak buyer.
+- RS-128-017 to 030 rest on one museum paper dated Jan 6, 2021. Survivor counts date from then.
+
+## Calls and gaps by record
+
+- RS-128-001: dropped. True
+- RS-128-002: dropped. True
+- RS-128-003: dropped. True
+- RS-128-004: dropped. True
+- RS-128-005: dropped. True
+- RS-128-006: dropped. True
+- RS-128-007: dropped. True
+- RS-128-008: dropped. True
+- RS-128-009: dropped. True
+- RS-128-010: dropped. True
+- RS-128-011: 80 ft is loading length, not length over buffers, so length is empty.
+- RS-128-011: Whether all 220 were delivered was not checked; the articles date from January 2020 and May 2021.
+- RS-128-011: The price sentence follows the statement on the 220 Greenbrier wagons in the article; it is a contract total, not a unit price.
+- RS-128-011: first_built left empty: sources give delivery dates, not a building date.
+- RS-128-011: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-128-011 (pictures): One grouped Commons search for the PKP Cargo, Laude and United Wagon container wagons returned nothing.
+- RS-128-011 (pictures): No build note was written.
+- RS-128-012: Counted under Poland because it was developed for a Polish customer; it was built in Russia and runs on 1 520 mm gauge.
+- RS-128-012: How many of the 1 000 were delivered was not found, so it is not tagged numerous.
+- RS-128-012: 46 ft is loading length, so length over couplers is empty.
+- RS-128-012: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-128-012 (pictures): One grouped Commons search for the PKP Cargo, Laude and United Wagon container wagons returned nothing.
+- RS-128-012 (pictures): No build note was written.
+- RS-128-013: The 40 ft is the article's wording ('in length'); it may mean loading length rather than length over buffers.
+- RS-128-013: The article is an order report; deliveries were expected by mid-2020 and were not confirmed here.
+- RS-128-013: Tare plus load is 90 t, which matches four axles at 22.5 t.
+- RS-128-013: Kept under Poland at check: the contract report says the first prototypes were still to be built when Laude ordered; no source says outright that the type was designed for Laude. Length removed: 40 ft is not shown to be a measured length.
+- RS-128-013: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-128-013 (pictures): One grouped Commons search for the PKP Cargo, Laude and United Wagon container wagons returned nothing.
+- RS-128-013 (pictures): No build note was written.
+- RS-128-017: Source is the National Technical Museum's paper of 6 January 2021 giving reasons for buying vehicles from Ceske drahy (written by the documentalist of its Railway Museum), hosted by the news site zdopravy.cz. Its price figures are scrap estimates for one wagon, so no price is recorded.
+- RS-128-017: The paper also mentions Diamond bogies, an air brake and electric light in the load space (quotes: 's podvozky typu Diamond'; 'Vůz měl dokonce elektrické osvětlení nákladového prostoru.').
+- RS-128-017: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-128-017 (pictures): Two grouped Commons searches (class letters, then class categories) gave one file in the Zav category (Brno, Královo Pole, staré nádraží (06)); its caption names no wagon, so it was not opened or used.
+- RS-128-017 (pictures): No build note was written.
+- RS-128-018: Source is the National Technical Museum's paper of 6 January 2021 giving reasons for buying vehicles from Ceske drahy (written by the documentalist of its Railway Museum), hosted by the news site zdopravy.cz. Its price figures are scrap estimates for one wagon, so no price is recorded.
+- RS-128-018: The paper says the slump of the 1930s stopped larger production but gives no number built ('ale jejich masivnější výrobě zabránila hospodářská krize třicátých let.').
+- RS-128-018: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-128-018 (pictures): Two grouped Commons searches (class letters, then class categories) found no picture of a Zdv.
+- RS-128-018 (pictures): No build note was written.
+- RS-128-019: Source is the National Technical Museum's paper of 6 January 2021 giving reasons for buying vehicles from Ceske drahy (written by the documentalist of its Railway Museum), hosted by the news site zdopravy.cz. Its price figures are scrap estimates for one wagon, so no price is recorded.
+- RS-128-019: Country is the present land of the builder; the Austrian State Railways ran far beyond the Czech lands.
+- RS-128-019: The class letter Z is the later ČSD marking; the Austrian class is not given.
+- RS-128-019: The paper adds that wagons of this and similar types often carried soldiers in wartime.
+- RS-128-019: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-128-019 (pictures): Two grouped Commons searches (class letters, then class categories) found only narrow-gauge and German vans under class Z; none could be tied to this wooden type.
+- RS-128-019 (pictures): No build note was written.
+- RS-128-020: Source is the National Technical Museum's paper of 6 January 2021 giving reasons for buying vehicles from Ceske drahy (written by the documentalist of its Railway Museum), hosted by the news site zdopravy.cz. Its price figures are scrap estimates for one wagon, so no price is recorded.
+- RS-128-020: Maker is unknown in the source and left empty.
+- RS-128-020: The order history is described as uncertain by the source; the ČSD delivery quote gives one possibility.
+- RS-128-020: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-128-020 (pictures): Two grouped Commons searches (class letters, then class categories) found only narrow-gauge and German vans under class Z; none could be tied to this steel-framed type.
+- RS-128-020 (pictures): No build note was written.
+- RS-128-021: Source is the National Technical Museum's paper of 6 January 2021 giving reasons for buying vehicles from Ceske drahy (written by the documentalist of its Railway Museum), hosted by the news site zdopravy.cz. Its price figures are scrap estimates for one wagon, so no price is recorded.
+- RS-128-021: The paper says Česká Lípa had a large order of freight wagons for Indonesian railways in the early 1960s, from which these vans derive ('dostala počátkem šedesátých let velkou zakázku na výrobu nákladních vozů pro Indonéské železnice').
+- RS-128-021: Brake vans are in scope of the batch guide, so kind = freight car.
+- RS-128-021: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-128-021 (pictures): Two grouped Commons searches (class letters, then class categories) found no picture of a D/ú van.
+- RS-128-021 (pictures): No build note was written.
+- RS-128-022: Source is the National Technical Museum's paper of 6 January 2021 giving reasons for buying vehicles from Ceske drahy (written by the documentalist of its Railway Museum), hosted by the news site zdopravy.cz. Its price figures are scrap estimates for one wagon, so no price is recorded.
+- RS-128-022: The paper adds that some later ran in passenger trains too.
+- RS-128-022: searched, none found: left side, right side, front, rear, interior, drawing
+- RS-128-022 (pictures): Dates, author and license taken from the Commons data service, not from the full file page.
+- RS-128-023: Source is the National Technical Museum's paper of 6 January 2021 giving reasons for buying vehicles from Ceske drahy (written by the documentalist of its Railway Museum), hosted by the news site zdopravy.cz. Its price figures are scrap estimates for one wagon, so no price is recorded.
+- RS-128-023: Roof filling hatches, floor chutes and wide end doors are described in the paper ('na obou koncích široké čelní dveře, které umožňují nakládku silniční vojenské techniky').
+- RS-128-023: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-128-023 (pictures): Two grouped Commons searches (class letters, then class categories) found no picture of a Zsa.
+- RS-128-023 (pictures): No build note was written.
+- RS-128-024: Source is the National Technical Museum's paper of 6 January 2021 giving reasons for buying vehicles from Ceske drahy (written by the documentalist of its Railway Museum), hosted by the news site zdopravy.cz. Its price figures are scrap estimates for one wagon, so no price is recorded.
+- RS-128-024: Roof and 5 m wide side doors are described in the paper ('nakládku až 7 metrů dlouhých kusových zásilek shora jeřábem'; 'V každé bočnici má 5 metru široká dvoudílná vrata').
+- RS-128-024: The paper says ČD Cargo still ran the last few in 2018 ('Posledních několik z nich ČD Cargo provozovalo ještě v roce 2018.').
+- RS-128-024: searched, none found: left side, right side, front, rear, interior, drawing
+- RS-128-024 (pictures): Dates, author and license taken from the Commons data service, not from the full file page.
+- RS-128-025: Source is the National Technical Museum's paper of 6 January 2021 giving reasons for buying vehicles from Ceske drahy (written by the documentalist of its Railway Museum), hosted by the news site zdopravy.cz. Its price figures are scrap estimates for one wagon, so no price is recorded.
+- RS-128-025: Railroad left empty: the fetched text for this item does not name ČSD, although the number style is that of ČSD.
+- RS-128-025: Wagons of the same size and letters were built from the later 1930s ('Rozměrově stejný nákladní vůz stejného řadového označení Nsk byl vyráběn už od druhé poloviny třicátých let'); this record covers the later series.
+- RS-128-025: Loading length quote: 's neobvykle dlouhou ložnou plochou, téměř 15 metrů délky.'
+- RS-128-025: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-128-025 (pictures): Pictures of Nsk wagons exist (Nsk1991smichov1.jpg was opened and shows Nsk on the side), but older Nsk wagons had the same size and letters by the record, and nothing seen proves the 1963-1965 series, so none is listed.
+- RS-128-025 (pictures): No build note was written.
+- RS-128-026: Source is the National Technical Museum's paper of 6 January 2021 giving reasons for buying vehicles from Ceske drahy (written by the documentalist of its Railway Museum), hosted by the news site zdopravy.cz. Its price figures are scrap estimates for one wagon, so no price is recorded.
+- RS-128-026: Railroad left empty: the fetched text for this item does not name the railway.
+- RS-128-026: The Nas class followed on from it in design ('Tento vůz konstrukčně přímo navazoval na vůz řady Na').
+- RS-128-026: Tag 'numerous' rests on 'několika set kusů' (several hundred).
+- RS-128-026: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-128-026 (pictures): Pictures captioned Na (Res) groups 51 and 67 exist, but nothing in their captions ties them to the early Studénka Na of the record, so they were not opened or listed.
+- RS-128-026 (pictures): No build note was written.
+- RS-128-027: Source is the National Technical Museum's paper of 6 January 2021 giving reasons for buying vehicles from Ceske drahy (written by the documentalist of its Railway Museum), hosted by the news site zdopravy.cz. Its price figures are scrap estimates for one wagon, so no price is recorded.
+- RS-128-027: Later versions were also built; figures here are for the first series.
+- RS-128-027: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-128-027 (pictures): Two grouped Commons searches (class letters, then class categories) found no picture of a Nas.
+- RS-128-027 (pictures): No build note was written.
+- RS-128-028: Source is the National Technical Museum's paper of 6 January 2021 giving reasons for buying vehicles from Ceske drahy (written by the documentalist of its Railway Museum), hosted by the news site zdopravy.cz. Its price figures are scrap estimates for one wagon, so no price is recorded.
+- RS-128-028: Design origin quote: 'Tento typ vozu má počátek své historie v Německu v době druhé světové války,'. Record covers the Czechoslovak-built wagons.
+- RS-128-028: Scrapping quote: 'Proto se přikročilo k jejich hromadné likvidaci, kterou přežilo jen několik málo vozů'; no year is given in it, so retired is empty.
+- RS-128-028: One of the four works, Poprad, is in Slovakia; country follows the other three.
+- RS-128-028: searched, none found: left side, right side, front, rear, interior, drawing
+- RS-128-028 (pictures): Dates, author and license taken from the Commons data service, not from the full file page.
+- RS-128-029: Source is the National Technical Museum's paper of 6 January 2021 giving reasons for buying vehicles from Ceske drahy (written by the documentalist of its Railway Museum), hosted by the news site zdopravy.cz. Its price figures are scrap estimates for one wagon, so no price is recorded.
+- RS-128-029: searched, none found: left side, right side, front, rear, interior, drawing
+- RS-128-029 (pictures): Dates, author and license taken from the Commons data service, not from the full file page.
+- RS-128-029 (pictures): File Železniční muzeum Lužná u Rakovníka (90).jpg not used: its caption does not name the type and no class letters can be read on the wagon.
+- RS-128-030: Source is the National Technical Museum's paper of 6 January 2021 giving reasons for buying vehicles from Ceske drahy (written by the documentalist of its Railway Museum), hosted by the news site zdopravy.cz. Its price figures are scrap estimates for one wagon, so no price is recorded.
+- RS-128-030: The source says the first version was made as simply as possible, without a brake ('v co nejjednodušší verzi, tedy bez brzdy').
+- RS-128-030: Design origin quote: 'Jeho základem je konstrukce železničního vozu, zavedená v Rakousko-Uhersku už před první světovou válkou'.
+- RS-128-030: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-128-030 (pictures): Pictures captioned Vtdr/El exist (Vtdr2011Trebova 01.jpg was opened), but nothing seen proves the simple 1947-1949 series; the wagon shown has a brake hose while the record says that series had no brake, so none is listed.
+- RS-128-030 (pictures): No build note was written.
+- RS-128-031: dropped. True
+- RS-128-032: dropped. True
