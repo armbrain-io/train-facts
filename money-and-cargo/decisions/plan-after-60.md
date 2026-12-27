@@ -41,3 +41,6 @@ All planned batches through 230 are finished apart from 075, which waits for 3 J
 
 ## Batches 331 to 344
 - The best leads and thin pay and fare rows, three more second rechecks and a second repair pass on country quotes.
+
+## Batches 345 to 362 (added 27 December 2026)
+- Gaps in fares, rates and pay by job for the sixteen listed countries by decade, unusual cargo, the unused tables of the 1885 consuls labour book, and a third pass on country quotes.

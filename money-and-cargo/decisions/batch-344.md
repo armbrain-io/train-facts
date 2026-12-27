@@ -11,6 +11,8 @@
 
 ## Total mismatches
 - Machinists: the printed average is 58.82 cents; the rows give 58.83. Kept as printed.
+- Car repairers and inspectors: the 56-cent row prints 28, 8 and 8 men but a total of 36, so the shop columns add up to 84 men and the total column to 76. The printed average (50.79) fits 76. Kept as printed, with a note in the summary.
+- Patternmakers: the 75-cent row has no printed total, but its shop column prints 2 men, and the average fits.
 - Carpenters: the printed average is 62.03 cents; the rows give 56.76. Row left out.
 - Car repairers: one rate is blank, so the average could not be checked. Row left out.
 - Planing-mill hands: the row totals do not agree with the shop columns. Row left out.
@@ -25,3 +27,6 @@
 
 ## Gaps
 - Nothing here after 1908, and no pay for train crews on the Panama Railroad itself.
+
+## After the check
+- 97 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
