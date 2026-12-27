@@ -1,0 +1,132 @@
+
+## Checking (2026-12-26 18:55 CST)
+
+- Other helpers reopened the sources and pictures. Nine quotes were then confirmed in a browser. Changes are in batch-119-check.csv. No record was removed.
+- 32 records have a usable picture.
+- Several classes rest on Wikipedia alone.
+- Class 307 was built 1954 to 1956 and entered service in 1956; it is kept in this batch.
+- Conflicting figures are stated in the summaries.
+- The pictures for 222 and 312 rest on captions or titles.
+
+## Calls and gaps by record
+
+- RS-119-001: The society treats the 1957 and 1959 batches together; Wikipedia dates Class 126 to 1959-60 only. Both kept. Wikipedia does not say whether its 132 vehicles include the earlier batch.
+- RS-119-001: Wikipedia is cited only where no maker, operator, museum, society or trade source with the figure was found; the pages were read as stored copies.
+- RS-119-001: Wikipedia speed figures are the class maximum; the page does not say whether design or service.
+- RS-119-001 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-002: The Science Museum Group object page (unit 6077, later 4308) carries no measurements.
+- RS-119-002: Wikipedia is cited only where no maker, operator, museum, society or trade source with the figure was found; the pages were read as stored copies.
+- RS-119-002: Wikipedia speed figures are the class maximum; the page does not say whether design or service.
+- RS-119-002 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-003: The Class 313 speed on the Moorgate line is a limit on third-rail supply as told by The Railway Magazine; other third-rail routes are not covered by that statement.
+- RS-119-003: Wikipedia is cited only where no maker, operator, museum, society or trade source with the figure was found; the pages were read as stored copies.
+- RS-119-003: Wikipedia speed figures are the class maximum; the page does not say whether design or service.
+- RS-119-003 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-003 (pictures): A second file (a Class 313 near Newhaven) was opened, but the train is too small in it to be of use and was not listed.
+- RS-119-004: The two-car set 52071+52077 is at the Lakeside & Haverthwaite Railway per its own page.
+- RS-119-004: Wikipedia is cited only where no maker, operator, museum, society or trade source with the figure was found; the pages were read as stored copies.
+- RS-119-004: Wikipedia speed figures are the class maximum; the page does not say whether design or service.
+- RS-119-004 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-005: The Railway Magazine page reports restoration of trailer 77172, captioned Wolverton 1959.
+- RS-119-005: Wikipedia is cited only where no maker, operator, museum, society or trade source with the figure was found; the pages were read as stored copies.
+- RS-119-005: Wikipedia speed figures are the class maximum; the page does not say whether design or service.
+- RS-119-005 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-006: Withdrawal: Wikipedia gives 2003 for the c2c units and 25 June 2004 for the last First Great Eastern sets; the later date is used.
+- RS-119-006: The Railway Magazine page https://www.railwaymagazine.co.uk/?p=12661 lists 78037 at the Colne Valley Railway but gives no class data.
+- RS-119-006: Wikipedia is cited only where no maker, operator, museum, society or trade source with the figure was found; the pages were read as stored copies.
+- RS-119-006: Wikipedia speed figures are the class maximum; the page does not say whether design or service.
+- RS-119-006 (pictures): P02: public-domain tag, but the page only assumes the author, so DO NOT USE.
+- RS-119-006 (pictures): P01 is a poor view; no better file was looked for.
+- RS-119-007: Construction began in 1954 but the units entered service in 1956, so the class is kept in this batch; the coordinator may judge the 1955 start line.
+- RS-119-007: Wikipedia lists four 170 hp motors (680 hp) but prints 700 hp as output; the printed output is used.
+- RS-119-007: Wikipedia's infobox also names Ashford Works; the text names Eastleigh only.
+- RS-119-007: Wikipedia is cited only where no maker, operator, museum, society or trade source with the figure was found; the pages were read as stored copies.
+- RS-119-007: Wikipedia speed figures are the class maximum; the page does not say whether design or service.
+- RS-119-007 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-008: Wikipedia gives both 1964 and 1963 as the start of building; 1964 used with the other noted.
+- RS-119-008: Wikipedia is cited only where no maker, operator, museum, society or trade source with the figure was found; the pages were read as stored copies.
+- RS-119-008: Wikipedia speed figures are the class maximum; the page does not say whether design or service.
+- RS-119-008 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-009: Not tagged suburban: no opened source calls the class suburban.
+- RS-119-009: Wikipedia is cited only where no maker, operator, museum, society or trade source with the figure was found; the pages were read as stored copies.
+- RS-119-009: Wikipedia speed figures are the class maximum; the page does not say whether design or service.
+- RS-119-009 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-010: End of service: Wikipedia's infobox says 1957-1993 while its text says withdrawn in 1995; the text date is used, the conflict is unresolved.
+- RS-119-010: Wikipedia is cited only where no maker, operator, museum, society or trade source with the figure was found; the pages were read as stored copies.
+- RS-119-010: Wikipedia speed figures are the class maximum; the page does not say whether design or service.
+- RS-119-010 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-011: Wikipedia's infobox gives service to 2002, which the text does not explain; kept as a labelled fact.
+- RS-119-011: Wikipedia is cited only where no maker, operator, museum, society or trade source with the figure was found; the pages were read as stored copies.
+- RS-119-011: Wikipedia speed figures are the class maximum; the page does not say whether design or service.
+- RS-119-011: The page's table of survivors also lists a single car, 54047, beyond the two sets.
+- RS-119-011 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-012: Survivors left blank: the page opened says nothing about preservation.
+- RS-119-012: Wikipedia is cited only where no maker, operator, museum, society or trade source with the figure was found; the pages were read as stored copies.
+- RS-119-012: Wikipedia speed figures are the class maximum; the page does not say whether design or service.
+- RS-119-012 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-013: Railnews (17 September 2024) covers the cost of keeping the old Merseyrail fleet running (half a million pounds) but its text does not name the class, so it is a lead only.
+- RS-119-013: Wikipedia is cited only where no maker, operator, museum, society or trade source with the figure was found; the pages were read as stored copies.
+- RS-119-013: Wikipedia speed figures are the class maximum; the page does not say whether design or service.
+- RS-119-013 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-014: Wikipedia's text says built 1955/56 but its infobox says entered service 1957-58; both noted.
+- RS-119-014: Wikipedia is cited only where no maker, operator, museum, society or trade source with the figure was found; the pages were read as stored copies.
+- RS-119-014: Wikipedia speed figures are the class maximum; the page does not say whether design or service.
+- RS-119-014 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-015: Rail Business Daily (11 December 2019) announces a farewell trip for 18 December 2019, after the last ordinary passenger service of 14 December given by Wikipedia.
+- RS-119-015: Wikipedia is cited only where no maker, operator, museum, society or trade source with the figure was found; the pages were read as stored copies.
+- RS-119-015: Wikipedia speed figures are the class maximum; the page does not say whether design or service.
+- RS-119-015 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-016: The Class 126 society page independently says a solitary Class 120 trailer survives.
+- RS-119-016: Wikipedia is cited only where no maker, operator, museum, society or trade source with the figure was found; the pages were read as stored copies.
+- RS-119-016: Wikipedia speed figures are the class maximum; the page does not say whether design or service.
+- RS-119-016 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-016 (pictures): P02: the train mixes two classes; only the nearest part is used for the notes.
+- RS-119-017: The railway's page also shows 'Year of Manufacture: 1950s', which contradicts its own text (1987-1989 and 1991-1992); ignored.
+- RS-119-017: The DfT report (4th edition) gives 1987 – 1988 for the building years of its Class 153 cars; the railway's page gives 1987–1989.
+- RS-119-017 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-017 (pictures): 153385 has equipment in the gangway from its later inspection work, not from passenger service.
+- RS-119-017 (pictures): P02: the date on the page has an unlikely time of day, so the year was left empty.
+- RS-119-018: Railway Gazette (2000) says some sets were to have had stronger engines for 200 km/h, an idea First North Western gave up.
+- RS-119-018: The price covers the 27 trains; the separate Chester depot cost is not included.
+- RS-119-018 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-019: Building years, works, engine power and first operator rest on Wikipedia; no better open page was found.
+- RS-119-019: Wikipedia (copy of November 30, 2026) lists four units as stored; not entered as a row fact.
+- RS-119-019 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-020: Rail magazine says they were to take over from three-car Class 158 trains.
+- RS-119-020 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-021: The 2002 report planned 16 four-car and 7 nine-car units; the present make-up is different.
+- RS-119-021: The other 16 vehicles were a separate order whose buyer was not opened, so it is not named.
+- RS-119-021 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-021 (pictures): P01: the title says Meridian and the caption says Pioneer set; both names are the uploader's and no number can be read.
+- RS-119-022: No total for the whole class was found in an allowed source: the DfT table counts 232 vehicles in one franchise and Angel Trains lists 37 units of its own. number_built left empty.
+- RS-119-022 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-023: The owner gives 1986 as entry into service, not as the building year; first_built left empty.
+- RS-119-023: The owner's present fleet of 21 units is not stated to be the number built; number_built left empty.
+- RS-119-023 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-024: Weight, power and current rest on Wikipedia; no better open page was found.
+- RS-119-024: The trade report says Royal Mail bought the trains in 1995; no building year or maker could be quoted from an allowed source, so first_built and maker are empty.
+- RS-119-024: railfreight.com article was behind a paywall.
+- RS-119-024 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-025: The 2015 trade report speaks of 66 trains; the later TfL sheet says 70. The later figure is used.
+- RS-119-025 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-026: The railroad quote is the line printed directly under the heading 'Class 378 Stock' on TfL's data sheet.
+- RS-119-026 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-027: Siemens in 2010 says the owner Eversholt Rail Group invested £185million; the 2008 order value is used and may cover more than the trains.
+- RS-119-027: Entry into service was 2010-2011 (owner); no building year stated, so first_built is empty.
+- RS-119-027: The 2008 order release says only 'Desiro UK type'; tied to Class 380 by the same count of 38 and Siemens' 2010 Class 380 release.
+- RS-119-027 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-028: 'Weigth' is the maker's own misprint, kept in the quote.
+- RS-119-028 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-029: The sheet calls itself a first edition; 54 is the sum of the three unit counts it prints (30 + 18 + 6).
+- RS-119-029 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-030: 'Weigth' is the maker's own misprint, kept in the quote.
+- RS-119-030: The operator's release of March 2019 gives the start of public running, not a building year; first_built left empty.
+- RS-119-030 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-031: The Stadler sheet does not print 'Class 745'; the link is confirmed by International Railway Journal (January 9, 2020), which gives the same 10 + 10 twelve-car units from Stadler for Greater Anglia.
+- RS-119-031: Rail magazine says the first ran in passenger traffic on January 8 (2020), taking over from Class 90 and Mk 3 sets; no building year stated.
+- RS-119-031 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
+- RS-119-032: July 29, 2019 start of service: 'began revenue operation on Abellio’s Greater Anglia routes from Norwich to Lowestoft and Yarmouth on July 29.' (Rail Business UK, July 29, 2019).
+- RS-119-032: The £600m package reported covers more than this class, so no price is entered.
+- RS-119-032: The Stadler sheet is in German; quotes are kept in German with translations.
+- RS-119-032: The Stadler sheet does not print 'Class 755'; matched by customer and its counts of 24 four-car and 14 three-car trains.
+- RS-119-032 (pictures): Files were picked from a list of titles; cab, interior and drawing views were not looked for separately.
