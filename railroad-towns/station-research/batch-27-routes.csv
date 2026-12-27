@@ -1,0 +1,32 @@
+route_id,route,railroad,station_ids,towns,opened,closed,status_today
+B27-R01,"Noroeste do Brasil trunk line, Bauru to Corumbá",E. F. Noroeste do Brasil,B27-S20; B27-S19,Bauru; Campo Grande,1906 (from Bauru); from 1912 (Jupiá to Água Clara); 1952 (tracks reached Corumbá),end of 1995 (passenger trains),
+B27-R02,"Oeste de Minas narrow-gauge line, Sítio (Antônio Carlos) to São João del-Rei and beyond",E. F. Oeste de Minas,B27-S28; B27-S29,São João del-Rei; Tiradentes,1880; 1881 (extended to São João del-Rei),"in pieces from 1960 to 1984, except São João del-Rei to Tiradentes","open as a steam tourist line, São João del-Rei to Tiradentes (checked 2026-12-26)"
+B27-R03,"Rede Mineira de Viação trunk line, Angra dos Reis to Goiandira",E. F. Oeste de Minas; later Rede Mineira de Viação,B27-S30,Ribeirão Vermelho,,1970s (Monte Carmelo to Goiandira); early 1990s (passenger trains),
+B27-R04,"Bahia and São Francisco railway, Salvador (Calçada) to Alagoinhas",Bahia and São Francisco Railway,B27-S11,Salvador,1860-1863,1980s (long-distance passenger trains); 2021-02-16 (suburban trains),
+B27-R05,Linha Centro (Leste Brasileiro) to Juazeiro,E. F. do São Francisco; later V. F. F. Leste Brasileiro,B27-S13,Juazeiro,1880-1896,"1989 (passenger trains, Alagoinhas to Senhor do Bonfim)",open to freight (page updated 2022)
+B27-R06,"Salvador and Mapele to Monte Azul line, through Cachoeira",V. F. F. Leste Brasileiro,B27-S12,Cachoeira,1951 (link to Monte Azul),"1979 (passenger trains, Iaçu to Monte Azul)",open to freight (page updated 2022)
+B27-R07,"E. F. Central de Pernambuco, Recife to Salgueiro",Great Western of Brazil Railway; Rede Ferroviária do Nordeste from 1950,B27-S09,Recife,1885 (Recife to Jaboatão); 1963 (Salgueiro reached),no rail traffic beyond Jaboatão (2005),
+B27-R08,"Campina Grande branch, from Itabaiana",Great Western; Rede Ferroviária do Nordeste,B27-S07; B27-S08,Campina Grande,1907-10-02; 1958 (Patos to Campina Grande),late 1970s (passenger trains); whole line abandoned by 2021,
+B27-R09,"Baturité railway south line, Fortaleza to Crato",E. F. de Baturité; Rede de Viação Cearense,B27-S06,Fortaleza,1872 (from Fortaleza); 1926 (Crato),"1980s (passenger trains, as one source supposes); 1988-12-12 (last passenger train from Fortaleza towards Crato)",
+B27-R10,Camocim branch of the Sobral railway,E. F. de Sobral; Rede de Viação Cearense,B27-S05,Camocim,1881 and 1882 (Camocim to Sobral),1977-08-24,
+B27-R11,"Madeira-Mamoré railway, Porto Velho to Guajará-Mirim",E. F. Madeira-Mamoré,B27-S14; B27-S15,Porto Velho; Guajará-Mirim,1912,1971 (per the Guajará-Mirim text); 1972 (company dates),
+B27-R12,"Amapá railway, Santana to Serra do Navio",E. F. do Amapá,B27-S01,Serra do Navio,1957,"March 2015; 2014 (ore, per Wikipedia)",
+B27-R13,São Luís to Teresina railway,E. F. São Luís-Teresina,B27-S03; B27-S04,São Luís; Teresina,1895 (Caxias to Cajazeiras),1991 (passenger trains),open to freight (undated page)
+B27-R14,"Goiaz railway trunk line, Araguari to Goiânia",E. F. Goiaz,B27-S32; B27-S17; B27-S16,Araguari; Pires do Rio; Goiânia,1911 (Araguari station); 1950 (Goiânia reached),1980s (passenger trains),open to freight on much of the line (undated page)
+B27-R15,"Brasília line, from Roncador",RFFSA,B27-S18,Brasília,1968 (to Bernardo Sayão); 1981 (Brasília station),1991 (passenger trains),
+B27-R16,Porto Alegre to Uruguaiana line,E. F. Porto Alegre a Uruguaiana; later V. F. Rio Grande do Sul,B27-S38,Santa Maria,1883,1996-02-02 (passenger trains),
+B27-R17,Cacequi to Marítima line (Rio Grande),Southern Brazilian Rio Grande do Sul Railway; later V. F. Rio Grande do Sul,B27-S39,Rio Grande,1884 (Rio Grande and Pelotas stations),mid-1990s (mixed passenger trains),
+B27-R18,"Canela line, Rio dos Sinos to Canela",V. F. Rio Grande do Sul,B27-S40,Canela,1876 (Rio dos Sinos to Novo Hamburgo); 1922 (Canela station),1963-03-11 (Taquara to Canela); 1966-12-31 (Rio dos Sinos to Novo Hamburgo),
+B27-R19,Curitiba to Paranaguá railway,E. F. Paraná; later Rede de Viação Paraná-Santa Catarina,B27-S33; B27-S34,Curitiba; Morretes,1883 (Paranaguá to Morretes); 1885 (Curitiba station),,
+B27-R20,Antonina branch,E. F. Paraná,B27-S35,Antonina,1892; 1980 (reopened for freight),between 1977 and 1979; freight operator had stopped using it by March 2009,
+B27-R21,"São Paulo Railway, Santos to Jundiaí",São Paulo Railway; E. F. Santos-Jundiaí,B27-S22; B27-S21,Paranapiacaba; São Paulo,1867,1997 (long-distance passenger trains),
+B27-R22,"Sorocabana trunk line, São Paulo to Presidente Epitácio",E. F. Sorocabana,B27-S23,Mairinque,1875 (to Sorocaba); 1922 (Presidente Epitácio),1999-01-16 (passenger trains),open to freight (undated page)
+B27-R23,Bananal railway,E. F. Bananal,B27-S24,Bananal,1888-12 (tracks reached Bananal); 1889-01-01 (line to Bananal inaugurated),1964-06-01,
+B27-R24,"Mauá railway, from Guia de Pacobaíba on Guanabara Bay",E. F. Mauá; later E. F. Leopoldina,B27-S25,Magé,1854-04-30,"1962-12-19 (passenger service, Bongaba to Guia de Pacobaíba)",
+B27-R25,"Central do Brasil Linha do Centro, from Rio de Janeiro",E. F. Dom Pedro II; E. F. Central do Brasil,B27-S26,Rio de Janeiro,"1858 (Dom Pedro II to Belém, now Japeri)","1996 (passenger trains, Montes Claros to Monte Azul)","whole line still in place, for freight (undated page)"
+B27-R26,Vitória a Minas railway,E. F. Vitória a Minas,B27-S27,Vila Velha,1904 (section from Vitória port),,"open, with passenger trains (page updated in 2022 or later)"
+B27-R27,Carajás railway,E. F. Carajás,B27-S02,Parauapebas,January 1986,,
+B27-R28,"Paulo Afonso railway, from Piranhas",E. F. Paulo Afonso,B27-S10,Piranhas,1881-1883 (built),1964,
+B27-R29,São Francisco line (Santa Catarina),E. F. São Paulo-Rio Grande,B27-S36,São Francisco do Sul,1906 (opening section),January 1991 (regular passenger railcars),
+B27-R30,"Tereza Cristina railway, Imbituba to Lauro Müller",E. F. Dona Tereza Cristina,B27-S37,Tubarão,1884,,
+B27-R31,Cruzeiro to Juréia line,E. F. Minas e Rio; later Rede Mineira de Viação,B27-S31,Passa Quatro,1884 (Passa Quatro),"passenger trains: 1966 (Varginha to Juréia), 1978 (Três Corações to Varginha), 1983 (Cruzeiro to Três Corações)",

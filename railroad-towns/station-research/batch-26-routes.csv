@@ -1,0 +1,15 @@
+route_id,route,railroad,station_ids,towns,opened,closed,status_today
+B26-R01,"Jamaica Railway main line, Kingston to Montego Bay",Jamaica Railway,B26-S01; B26-S02; B26-S05; B26-S04; B26-S03; B26-S06,Kingston; Spanish Town; Williamsfield; Catadupa; Montpelier; Montego Bay,1845 (Kingston to Spanish Town); 1869 (Spanish Town to Old Harbour); 1895 (Porus to Montego Bay),October 1992 (public passenger services),
+B26-R02,"Panama Railroad, Panama City and Balboa to Colón",Panama Railroad Company,B26-S07; B26-S08,"Panama City; Balboa Heights, Ancón",1855-01-27 (line completed),,
+B26-R03,"Railway from Corinto to Granada (Ferrocarril del Pacífico), Nicaragua",,B26-S13,Granada,1882-03-10 (Corinto to Chinandega); 1884 (to Masaya); 1886 (completed to Granada),1993-12-31 (most lines in Nicaragua),
+B26-R04,"Ferrocarril al Atlántico, San José to Limón",Ferrocarril al Atlántico,B26-S14,San José,1890 (completed),,
+B26-R05,"Hershey Electric Railway, Havana (Casablanca) to Matanzas",Hershey Electric Railway,B26-S20,Matanzas,1917 (Hershey to Casablanca); 1918 (Hershey to Matanzas Versalles),,
+B26-R06,"Ferrocarril de Antioquia, Puerto Berrío to Medellín",Ferrocarril de Antioquia,B26-S21; B26-S25,"Medellín, Antioquia; Cisneros, Antioquia",1929-08-07 (through line),1961 (railway sold),
+B26-R07,"Ferrocarril de Bolívar, Barranquilla to Sabanilla and Puerto Colombia",The Barranquilla Railway and Pier Company Limited,B26-S24,Puerto Colombia,1871-01-01 (Barranquilla to Sabanilla),,
+B26-R08,"Trinidad Government Railway, Port of Spain to San Fernando and Siparia",Trinidad Government Railway,B26-S27; B26-S28; B26-S29,Port of Spain; San Fernando; Siparia,1876-08-30 (Port of Spain to Arima); 1882 (San Fernando); 1913-11-17 (Siparia extension),1965-08-30 (Siparia and southern main lines); 1968-12-28 (last scheduled passenger train),
+B26-R09,"Demerara Railway (East Coast Railway), Georgetown to Rosignol",East Coast Railway (Demerara Railway),B26-S30,Georgetown (Kingston),1848-11-03 (to Plaisance); 1897-1900 (to Rosignol),1970 (Burma to Rosignol); 1972 (Georgetown to Burma),
+B26-R10,"Lawa Railway, Paramaribo to Dam",Lawa Railway,B26-S31,Kwakoegron,1905-1912 (built),1987 (last train); 1988 (closed by then),
+B26-R11,Puerto Cabello and Valencia Railway,Puerto Cabello and Valencia Railway,B26-S32,Valencia,1888,1950s,
+B26-R12,"Ezequiel Zamora I line, Caracas to the Tuy valley",,B26-S33,Caracas,2006-10-15,,open (checked 2026-12-26)
+B26-R13,"PCS line, Port-au-Prince (Gare du Nord) to Croix-des-Bouquets, Thomazeau and Manneville",Compagnie des Chemins de fer de la Plaine du Cul-de-Sac (PCS),B26-S34,Port-au-Prince,1903,about 1990,
+B26-R14,"St Nicholas Abbey Heritage Railway, St Nicholas Abbey to Cherry Tree Hill",St Nicholas Abbey Heritage Railway,B26-S36,St Nicholas Abbey,2019-01-21,,open (checked 2026-12-26)

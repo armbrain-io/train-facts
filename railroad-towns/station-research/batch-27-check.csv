@@ -1,0 +1,452 @@
+id,field,old value,new value,reason
+B27-S01,fact: status_today,abandoned (checked 2026-12-26),removed,"evidence is from 2018 and 2020, too old for a present-day status"
+B27-S01,fact: status_today,abandoned (checked 2026-12-26),removed,"evidence is from 2018 and 2020, too old for a present-day status"
+B27-S01,status_today,abandoned (checked 2026-12-26),,"evidence is from 2018 and 2020, too old for a present-day status"
+B27-S01,fact: use_today,,"added: none, abandoned (photographed October 2018)",dated evidence moved here from status_today
+B27-S01,use_today,,"none, abandoned (photographed October 2018)",dated evidence moved here from status_today
+B27-S02,fact: country / source_link and exact_quote,https://www.estacoesferroviarias.com.br/index.html / Novidades no site -- Estações Ferroviárias do Brasil,https://www.estacoesferroviarias.com.br/carajas/parauapebas.htm / Parauapebas -- Estações Ferroviárias do Estado do Pará,home page title replaced with a quote that places the station in Brazil
+B27-S03,fact: country / source_link and exact_quote,https://www.estacoesferroviarias.com.br/index.html / Novidades no site -- Estações Ferroviárias do Brasil,https://www.estacoesferroviarias.com.br/ma-pi/sluiz.htm / São Luiz -- Estações Ferroviárias do Estado do Maranhão,home page title replaced with a quote that places the station in Brazil
+B27-S03,fact: opened / exact_quote,A estação em São Luis foi inaugurada em 14 de março de 1921,A estação em São Luís foi inaugurada em 14 de março de 1921,live page spells São Luís
+B27-S03,fact: rebuilt / value,1929 (present building),1929-11-15 (present building opened),page gives the full date
+B27-S03,fact: rebuilt / exact_quote,Data de construção do prédio atual: 1929,A estação atual de São Luis foi inaugurada em 15 de novembro de 1929,page gives the full date
+B27-S03,fact: rebuilt / english_translation,Building date of the present building: 1929,The present station of São Luís was opened on 15 November 1929,page gives the full date
+B27-S03,rebuilt,1929 (present building),1929-11-15 (present building opened),page gives the full date
+B27-S03,fact: closed / value,"date not given (passenger train stopped, line lifted back to Tirirical)",1986 (year a newspaper reported that the passenger train had stopped),the live page does give a year
+B27-S03,fact: closed / year,,1986,the live page does give a year
+B27-S03,fact: closed / exact_quote,o trem de passageiros deixou de circular e a linha foi retirada até o Tirirical,"a estação central de São Luís funcionou até que, em 1986, Raimundo Borges, do jornal ludovicense O Imparcial, informa que o trem de passageiros deixou de circular",the live page does give a year
+B27-S03,fact: closed / english_translation,the passenger train stopped running and the line was removed as far as Tirirical,"the central station of São Luís worked until, in 1986, Raimundo Borges of the São Luís newspaper O Imparcial reports that the passenger train stopped running",the live page does give a year
+B27-S03,closed,"date not given (passenger train stopped, line lifted back to Tirirical)",1986 (year a newspaper reported that the passenger train had stopped),the live page does give a year
+B27-S03,fact: use_today,railway museum planned in the former RFFSA building (2021),removed,oimparcial.com.br refuses the browser; no other page found
+B27-S03,fact: interior_features,stained glass and floor tiles (restored by 2020),removed,oimparcial.com.br refuses the browser; no other page found
+B27-S03,interior_features,stained glass and floor tiles (restored by 2020),,oimparcial.com.br refuses the browser; no other page found
+B27-S03,fact: use_today,,added: state public security department (until 2015),missed on the opened page
+B27-S03,use_today,closed (2015); railway museum planned in the former RFFSA building (2021),state public security department (until 2015); closed (2015),"museum plan removed (source refuses the browser), earlier use added"
+B27-S03,fact: exterior_materials,,added: built on made ground over the old Praia do Prego beach,summary mentions the filled ground; fact row was missing
+B27-S03,exterior_materials,"large, wide building with four storeys","large, wide building with four storeys; built on made ground over the old Praia do Prego beach",summary mentions the filled ground; fact row was missing
+B27-S03,summary,"São Luís station opened in 1921 on filled land at the mouth of the Anil river, and its four-storey building dates from 1929. The line was later lifted back to Tirirical; the state security department used the building until 2015, and by 2020 it was being restored for a railway museum.","São Luís station opened in 1921; its present four-storey building, on filled land at the mouth of the Anil river, opened on 15 November 1929. Passenger trains had stopped by 1986, and the state security department used the building until 2015.","the filled land is the site of the 1929 building, not the 1921 one; museum claim rested on a refused site"
+B27-S04,fact: railroad / value,E. F. São Luiz-Teresina,E. F. São Luiz-Teresina (1926-1975); RFFSA (1975-1997),page header gives the companies and dates
+B27-S04,fact: railroad / exact_quote,"A E. F. São Luiz-Teresina foi aberta em seu primeiro trecho em 1895, ligando Caxias a Cajazeiras (Flores).",E. F. São Luiz-Teresina (1926-1975) RFFSA (1975-1997),page header gives the companies and dates
+B27-S04,fact: railroad / english_translation,"The São Luiz-Teresina railway opened its first section in 1895, linking Caxias to Cajazeiras (Flores).",,page header gives the companies and dates
+B27-S04,railroad,E. F. São Luiz-Teresina,E. F. São Luiz-Teresina (1926-1975); RFFSA (1975-1997),page header gives the companies and dates
+B27-S04,fact: country / source_link and exact_quote,https://agenciagov.ebc.com.br/noticias/202503/iphan-inaugura-nova-superintendencia-em-estacao-ferroviaria-restaurada-no-piaui / de um Brasil ainda integrado essencialmente por ferrovias,https://www.estacoesferroviarias.com.br/ma-pi/teresina.htm / Teresina -- Estações Ferroviárias do Estado do Piauí,old quote mentioned Brazil in passing; replaced with the state named on the station page
+B27-S04,fact: use_today / value,metro runs beneath the old station (undated page),"museum in the old station, with the metro stop beneath it (page updated 2023)",museum use was missing from the value; page is dated 10.02.2023
+B27-S04,fact: use_today / exact_quote,"debaixo da antiga estação, que serve como museu.","tem o nome de Miguel Rosa, debaixo da antiga estação, que serve como museu",museum use was missing from the value; page is dated 10.02.2023
+B27-S04,fact: use_today / english_translation,"beneath the old station, which serves as a museum.","is named Miguel Rosa, beneath the old station, which serves as a museum",museum use was missing from the value; page is dated 10.02.2023
+B27-S04,use_today,"exhibitions and cultural events, planned at the March 2025 opening; metro runs beneath the old station (undated page)","exhibitions and cultural events, planned at the March 2025 opening; museum in the old station, with the metro stop beneath it (page updated 2023)",museum use was missing; page is dated 10.02.2023
+B27-S05,fact: country / source_link and exact_quote,https://www.estacoesferroviarias.com.br/index.html / Novidades no site -- Estações Ferroviárias do Brasil,https://www.estacoesferroviarias.com.br/ce_sobral/camocim.htm / Camocim -- Estações Ferroviárias do Estado do Ceará,home page title replaced with a quote that places the station in Brazil
+B27-S05,fact: station / exact_quote,"Gare da estação de Camocim, restaurada, com um balcão horroroso da Previdencia Social no seu interior.","Município de Camocim, CE",quote names the state
+B27-S05,fact: station / english_translation,"Train shed of Camocim station, restored, with a horrible Social Security counter inside it.","Municipality of Camocim, Ceará",quote names the state
+B27-S05,fact: town / exact_quote,"Gare da estação de Camocim, restaurada, com um balcão horroroso da Previdencia Social no seu interior.","Município de Camocim, CE",quote names the state
+B27-S05,fact: town / english_translation,"Train shed of Camocim station, restored, with a horrible Social Security counter inside it.","Municipality of Camocim, Ceará",quote names the state
+B27-S05,fact: interior_features / value,"train shed with a Social Security counter inside (after restoration, undated)",train shed with a Social Security counter inside (February 2013),caption is dated 2/2013
+B27-S05,fact: interior_features / year,,2013,caption is dated 2/2013
+B27-S05,fact: interior_features / exact_quote,"Gare da estação de Camocim, restaurada, com um balcão horroroso da Previdencia Social no seu interior.","Gare da estação de Camocim, restaurada, com um balcão horroroso da Previdencia Social no seu interior. Aqui existiam plataformas e trilhos.",caption is dated 2/2013
+B27-S05,fact: interior_features / english_translation,"Train shed of Camocim station, restored, with a horrible Social Security counter inside it.","Train shed of Camocim station, restored, with a horrible Social Security counter inside it. Platforms and tracks used to be here.",caption is dated 2/2013
+B27-S05,interior_features,"train shed with a Social Security counter inside (after restoration, undated)",train shed with a Social Security counter inside (February 2013),caption is dated 2/2013
+B27-R10,fact: opened,,added: 1881 and 1882 (Camocim to Sobral),missed on the opened page
+B27-R10,opened,,1881 and 1882 (Camocim to Sobral),missed on the opened page
+B27-S06,fact: country / source_link and exact_quote,https://www.estacoesferroviarias.com.br/index.html / Novidades no site -- Estações Ferroviárias do Brasil,https://www.estacoesferroviarias.com.br/ce_crato/professor.htm / Professor João Felipe -- Estações Ferroviárias do Estado do Ceará,home page title replaced with a quote that places the station in Brazil
+B27-S06,fact: rebuilt / source_link,https://www.estacoesferroviarias.com.br/ce_crato/professor.htm,https://diariodonordeste.verdesmares.com.br/ceara/com-a-memoria-dos-trens-sonho-azul-e-asa-branca-predio-da-estacao-central-de-fortaleza-faz-143-anos-1.3380589,old quote could not be seen in the browser; date confirmed on a newspaper page
+B27-S06,fact: rebuilt / source_type,enthusiast site,newspaper,old quote could not be seen in the browser; date confirmed on a newspaper page
+B27-S06,fact: rebuilt / exact_quote,"sendo, assim, inaugurada em 9 de junho de 1880","Fortaleza, dia 9 de junho de 1880, 14h. Naquela quarta-feira, a capital cearense avançava rumo à modernização com a abertura oficial da Estação Central",old quote could not be seen in the browser; date confirmed on a newspaper page
+B27-S06,fact: rebuilt / english_translation,thus being opened on 9 June 1880,"Fortaleza, 9 June 1880, 2 pm. That Wednesday the capital of Ceará moved towards modernisation with the official opening of the Central Station",old quote could not be seen in the browser; date confirmed on a newspaper page
+B27-S06,fact: closed / value,2014 (per O Povo),2014-01-11 (per Diário do Nordeste),O Povo shows a subscription wall in the browser; re-sourced
+B27-S06,fact: closed / source_link,https://www.opovo.com.br/noticias/fortaleza/2025/10/19/visita-guiada-a-estacao-joao-felipe-resgata-historia-da-ferrovia-e-sua-importancia-para-fortaleza.html,https://diariodonordeste.verdesmares.com.br/ceara/com-a-memoria-dos-trens-sonho-azul-e-asa-branca-predio-da-estacao-central-de-fortaleza-faz-143-anos-1.3380589,O Povo shows a subscription wall in the browser; re-sourced
+B27-S06,fact: closed / exact_quote,A Estação foi desativada em 2014,"No dia 11 de janeiro de 2014, os trilhos silenciaram para a construção da Linha Leste do Metrô de Fortaleza (Metrofor).",O Povo shows a subscription wall in the browser; re-sourced
+B27-S06,fact: closed / english_translation,The station was closed in 2014,On 11 January 2014 the tracks fell silent for the building of the East Line of the Fortaleza metro (Metrofor).,O Povo shows a subscription wall in the browser; re-sourced
+B27-S06,closed,end of 2013; 2014 (per O Povo),end of 2013; 2014-01-11 (per Diário do Nordeste),O Povo shows a subscription wall in the browser; re-sourced
+B27-S06,fact: use_today / value,"railway museum, art gallery and cultural events in the Estação das Artes complex (October 2025)","cultural complex Estação das Artes, with railway museum, art gallery, food market and design centre (reopened March 2022; article of June 2023)",O Povo shows a subscription wall in the browser; re-sourced
+B27-S06,fact: use_today / year,2025,2023,O Povo shows a subscription wall in the browser; re-sourced
+B27-S06,fact: use_today / source_link,https://www.opovo.com.br/noticias/fortaleza/2025/10/19/visita-guiada-a-estacao-joao-felipe-resgata-historia-da-ferrovia-e-sua-importancia-para-fortaleza.html,https://diariodonordeste.verdesmares.com.br/ceara/com-a-memoria-dos-trens-sonho-azul-e-asa-branca-predio-da-estacao-central-de-fortaleza-faz-143-anos-1.3380589,O Povo shows a subscription wall in the browser; re-sourced
+B27-S06,fact: use_today / exact_quote,"abrigando o Museu Ferroviário do Ceará, a Pinacoteca e eventos culturais","o local foi reaberto como o Complexo Cultural Estação das Artes Belchior, formado pela Estação das Artes, o Mercado Gastronômico, a Pinacoteca do Ceará, o Centro de Design e o Museu Ferroviário",O Povo shows a subscription wall in the browser; re-sourced
+B27-S06,fact: use_today / english_translation,"housing the Railway Museum of Ceará, the Pinacoteca and cultural events","the place was reopened as the Estação das Artes Belchior cultural complex, made up of the Estação das Artes, the food market, the Pinacoteca do Ceará, the Design Centre and the Railway Museum",O Povo shows a subscription wall in the browser; re-sourced
+B27-S06,use_today,"railway museum, art gallery and cultural events in the Estação das Artes complex (October 2025)","cultural complex Estação das Artes, with railway museum, art gallery, food market and design centre (reopened March 2022; article of June 2023)",O Povo shows a subscription wall in the browser; re-sourced
+B27-S06,fact: status_today / year,2025,2023,O Povo shows a subscription wall in the browser; re-sourced
+B27-S06,fact: status_today / source_link,https://www.opovo.com.br/noticias/fortaleza/2025/10/19/visita-guiada-a-estacao-joao-felipe-resgata-historia-da-ferrovia-e-sua-importancia-para-fortaleza.html,https://diariodonordeste.verdesmares.com.br/ceara/com-a-memoria-dos-trens-sonho-azul-e-asa-branca-predio-da-estacao-central-de-fortaleza-faz-143-anos-1.3380589,O Povo shows a subscription wall in the browser; re-sourced
+B27-S06,fact: status_today / exact_quote,hoje parte do Complexo Cultural Estação das Artes,"o local foi reaberto como o Complexo Cultural Estação das Artes Belchior, formado pela Estação das Artes, o Mercado Gastronômico, a Pinacoteca do Ceará, o Centro de Design e o Museu Ferroviário",O Povo shows a subscription wall in the browser; re-sourced
+B27-S06,fact: status_today / english_translation,today part of the Estação das Artes cultural complex,"the place was reopened as the Estação das Artes Belchior cultural complex, made up of the Estação das Artes, the food market, the Pinacoteca do Ceará, the Design Centre and the Railway Museum",O Povo shows a subscription wall in the browser; re-sourced
+B27-S06,fact: interior_features,,"added: two ticket windows, for first and second class (1880)",missed on the opened page
+B27-S06,interior_features,,"two ticket windows, for first and second class (1880)",missed on the opened page
+B27-S06,fact: local_customs / value,a siren sounded three times before a train left and ticket sales stopped,a siren sounded three times before a train left and ticket sales stopped (2009),text is dated July 2009
+B27-S06,fact: local_customs / year,,2009,text is dated July 2009
+B27-S06,local_customs,a siren sounded three times before a train left and ticket sales stopped; built mostly by refugees from the 1877 drought,a siren sounded three times before a train left and ticket sales stopped (2009); built mostly by refugees from the 1877 drought,text is dated July 2009
+B27-R09,fact: closed,,added: 1988-12-12 (last passenger train from Fortaleza towards Crato),missed on the opened page
+B27-R09,closed,"1980s (passenger trains, as the source supposes)","1980s (passenger trains, as one source supposes); 1988-12-12 (last passenger train from Fortaleza towards Crato)",exact date found on an opened page
+B27-R09,fact: closed / value,"1980s (passenger trains, as the source supposes)","1980s (passenger trains, as one source supposes)",matches the cell
+B27-S06,summary,"Fortaleza's Central Station building opened on 9 June 1880, planned by the engineer Henrique Foglare and built mostly by refugees from the drought of 1877. It closed for metro works in 2013 or 2014, depending on the source, and is now part of the Estação das Artes cultural complex with a railway museum.","Fortaleza's Central Station building opened on 9 June 1880, planned by the engineer Henrique Foglare and built mostly by refugees from the drought of 1877. It closed for metro works at the end of 2013 or in January 2014, depending on the source, and reopened in March 2022 as a cultural complex with a railway museum.",follows the new sources
+B27-S06,"fact: architect, exterior_materials, local_customs (refugees)",kept,kept,text not shown in the browser snapshot; a web fetch of the same address (same update date 05.05.2023) returned all of these quotes
+B27-S07,fact: country / source_link and exact_quote,https://www.estacoesferroviarias.com.br/paraiba/campina.htm / O transporte de produtos - como o algodão - para outros portos do Brasil e Europa levava e trazia novidades e riquezas,https://www.estacoesferroviarias.com.br/paraiba/campina.htm / Campina Grande -- Estações Ferroviárias do Estado da Paraíba,old quote mentioned Brazil in passing; replaced with the state named on the station page
+B27-S08,fact: country / source_link and exact_quote,https://www.estacoesferroviarias.com.br/paraiba/campina.htm / O transporte de produtos - como o algodão - para outros portos do Brasil e Europa levava e trazia novidades e riquezas,https://www.estacoesferroviarias.com.br/paraiba/campina.htm / Campina Grande -- Estações Ferroviárias do Estado da Paraíba,old quote mentioned Brazil in passing; replaced with the state named on the station page
+B27-S07,fact: railroad / value,Great Western (line it joined at Itabaiana),Great Western do Brasil (1907-1950); Rede Ferroviária do Nordeste (1950-1975),page header gives the companies and dates
+B27-S07,fact: railroad / exact_quote,"entre a estação de Itabaiana, na linha da Great Western que ligava Recife a Natal, e a cidade paraibana de Campina Grande",Great Western do Brasil (1907-1950) Rede Ferroviária do Nordeste (1950-1975),page header gives the companies and dates
+B27-S07,fact: railroad / english_translation,"between Itabaiana station, on the Great Western line that linked Recife to Natal, and the Paraíba city of Campina Grande",,page header gives the companies and dates
+B27-S07,railroad,Great Western (line it joined at Itabaiana),Great Western do Brasil (1907-1950); Rede Ferroviária do Nordeste (1950-1975),page header gives the companies and dates
+B27-S07,fact: use_today / exact_quote,Uso atual: velha: museu; nova: abandonada (2018),Uso atual: velha: museu (2018); nova: abandonada (2018),live wording
+B27-S07,fact: use_today / english_translation,Present use: old: museum; new: abandoned (2018),Present use: old: museum (2018); new: abandoned (2018),live wording
+B27-S07,fact: local_customs / value,the forró train leaves the old station for Galante,the forró train of the São João festival leaves the old station for Galante (2006),newspaper text quoted on the page is of 2006
+B27-S07,fact: local_customs / year,,2006,newspaper text quoted on the page is of 2006
+B27-S07,local_customs,a band played and fireworks invited people to the opening (1907); the forró train leaves the old station for Galante; families set their day by the train times,a band played and fireworks invited people to the opening (1907); the forró train of the São João festival leaves the old station for Galante (2006); families set their day by the train times,dated
+B27-S07,fact: exterior_materials,,added: platform roof carried on columns,missed on the opened page
+B27-S07,exterior_materials,rectangular block with a two-pitch roof of channel tiles,rectangular block with a two-pitch roof of channel tiles; platform roof carried on columns,missed on the opened page
+B27-S08,fact: closed / value,1980s (passenger traffic on the branch),late 1970s (passenger traffic on the branch),"the live page says late 1970s, not 1980s"
+B27-S08,fact: closed / exact_quote,O tráfego de passageiros no ramal foi desativado nos anos 1980,O tráfego de passageiros havia sido desativado já np final dos anos 1970.,"the live page says late 1970s, not 1980s"
+B27-S08,fact: closed / english_translation,Passenger traffic on the branch ended in the 1980s,Passenger traffic had already ended by the late 1970s.,"the live page says late 1970s, not 1980s"
+B27-S08,closed,1980s (passenger traffic on the branch),late 1970s (passenger traffic on the branch),"the live page says late 1970s, not 1980s"
+B27-R08,fact: closed / value,1980s (passenger trains),late 1970s (passenger trains),"the live page says late 1970s, not 1980s"
+B27-R08,fact: closed / exact_quote,O tráfego de passageiros no ramal foi desativado nos anos 1980,O tráfego de passageiros havia sido desativado já np final dos anos 1970.,"the live page says late 1970s, not 1980s"
+B27-R08,fact: closed / english_translation,Passenger traffic on the branch ended in the 1980s,Passenger traffic had already ended by the late 1970s.,"the live page says late 1970s, not 1980s"
+B27-R08,closed,1980s (passenger trains),late 1970s (passenger trains); whole line abandoned by 2021,"the live page says late 1970s, not 1980s"
+B27-R08,fact: closed,,added: whole line abandoned by 2021,missed on the opened page
+B27-S08,fact: status_today,abandoned (checked 2026-12-26),removed,paraibabusiness.com.br refuses the browser
+B27-S08,fact: use_today,in ruins; works out to tender (February 2025),removed,paraibabusiness.com.br refuses the browser
+B27-S08,fact: exterior_materials,art deco style (per Paraíba Business),removed,paraibabusiness.com.br refuses the browser
+B27-S08,status_today,abandoned (checked 2026-12-26),,paraibabusiness.com.br refuses the browser; no newer page
+B27-S08,fact: use_today,,"added: none, abandoned (2018)",re-sourced
+B27-S08,use_today,in ruins; works out to tender (February 2025),"none, abandoned (2018)",paraibabusiness.com.br refuses the browser; re-sourced
+B27-S08,exterior_materials,Modernist style; art deco style (per Paraíba Business); decorative panel by Paulo Neves on the front (1960),Modernist style; decorative panel by Paulo Neves on the front (1960),paraibabusiness.com.br refuses the browser
+B27-S08,summary,"The new station of Campina Grande opened on 14 February 1961 with a decorative front panel by Paulo Neves; one source calls it Modernist and another art deco. It was in ruins in February 2025, with works out to tender.","The new station of Campina Grande opened on 14 February 1961 in a Modernist style, with a decorative front panel by Paulo Neves. Passenger traffic on the branch had ended by the late 1970s, and in 2018 the station stood abandoned.",follows the live page
+B27-R12,fact: status_today,abandoned (checked 2026-12-26),removed,page speaks of 2020; not evidence for today
+B27-R12,status_today,abandoned (checked 2026-12-26),,page speaks of 2020; not evidence for today
+B27-S08,fact: use_today,,"added: planned to house the administration of a park (city study, 2025)",newer council source found (PDF read by web fetch)
+B27-S08,use_today,"none, abandoned (2018)","none, abandoned (2018); planned to house the administration of a park (city study, 2025)",newer council source found
+B27-S09,fact: opened / value,1885 (per Estações Ferroviárias),1885-03-25 (per Estações Ferroviárias),page header gives the full date
+B27-S09,fact: opened / exact_quote,"foi inaugurada em 1885 pela Great Western, que, na época, construiu e tornou-se a dona da E. F. Central de Pernambuco",Inauguração: 25.03.1885,page header gives the full date
+B27-S09,fact: opened / english_translation,"was opened in 1885 by the Great Western, which at the time built and became owner of the Central de Pernambuco railway",Opened: 25.03.1885,page header gives the full date
+B27-S09,opened,1885 (per Estações Ferroviárias); 1888 (per Diário de Pernambuco),1885-03-25 (per Estações Ferroviárias); 1888 (per Diário de Pernambuco),page header gives the full date
+B27-S09,fact: railroad / value,Great Western (E. F. Central de Pernambuco),E. F. Central de Pernambuco (1885-1904); Great Western (1904-1950); Rede Ferroviária do Nordeste (1950-1975); RFFSA (1975-1982); METROREC (1982-),page header gives the companies and dates
+B27-S09,fact: railroad / exact_quote,"foi inaugurada em 1885 pela Great Western, que, na época, construiu e tornou-se a dona da E. F. Central de Pernambuco",E. F. Central de Pernambuco (1885-1904) Great Western (1904-1950) Rede Ferroviária do Nordeste (1950-1975) RFFSA (1975-1982) METROREC (1982-),page header gives the companies and dates
+B27-S09,fact: railroad / english_translation,"was opened in 1885 by the Great Western, which at the time built and became owner of the Central de Pernambuco railway",,page header gives the companies and dates
+B27-S09,railroad,Great Western (E. F. Central de Pernambuco),E. F. Central de Pernambuco (1885-1904); Great Western (1904-1950); Rede Ferroviária do Nordeste (1950-1975); RFFSA (1975-1982); METROREC (1982-),page header gives the companies and dates
+B27-S09,fact: use_today,,"added: museum since 1971, at first while still a station",missed on the opened page
+B27-S09,use_today,Train Museum (September 2026); one of the ways into Recife metro station (undated page),"Train Museum (September 2026); one of the ways into Recife metro station (undated page); museum since 1971, at first while still a station",missed on the opened page
+B27-S10,fact: country / source_link and exact_quote,https://www.estacoesferroviarias.com.br/index.html / Novidades no site -- Estações Ferroviárias do Brasil,https://www.estacoesferroviarias.com.br/alagoas/piranhas.htm / Piranhas -- Estações Ferroviárias do Estado de Alagoas,home page title replaced with a quote that places the station in Brazil
+B27-S10,fact: status_today,reused (checked 2026-12-26),removed,"evidence is from 2020, too old for a present-day status"
+B27-S10,status_today,reused (checked 2026-12-26),,"evidence is from 2020, too old for a present-day status; use_today keeps museum (2020)"
+B27-S11,fact: country / source_link and exact_quote,https://www.estacoesferroviarias.com.br/index.html / Novidades no site -- Estações Ferroviárias do Brasil,https://www.estacoesferroviarias.com.br/ba_monte%20azul/salvador.htm / Salvador -- Estações Ferroviárias do Estado da Bahia,home page title replaced with a quote that places the station in Brazil
+B27-S11,fact: railroad,partial list,"all companies in the page header, one row",page header gives the companies and dates
+B27-S11,railroad,Cia. Chemins de Fer Federaux du L'Est Brésilien (1911-1935); CBTU (suburban trains until 2021),E. F. Bahia ao São Francisco (1860-1911); Cia. Chemins de Fer Federaux du L'Est Brésilien (1911-1935); V. F. F. Leste Brasileiro (1935-1975); RFFSA (1975-1996); CBTU (1996-),page header gives the companies and dates
+B27-S11,fact: opened / value,1860,1860-06-28,page header gives the full date
+B27-S11,fact: opened / exact_quote,A estação de Salvador foi aberta com o nome de Jequitaia em 1860,Inauguração: 28.06.1860,page header gives the full date
+B27-S11,fact: opened / english_translation,Salvador station was opened under the name Jequitaia in 1860,Opened: 28.06.1860,page header gives the full date
+B27-S11,opened,1860,1860-06-28,page header gives the full date
+B27-S11,fact: shipped_in / exact_quote,nos anos 1980 somente os trens de minério de magnesita é que trafegavam para o porto,"nos anos 1980 somente os trens de minério de magnesita é que trafegavam para o porto, pois a empresa Magnesita tinha um terminal de exportação ao lado do parque de containers",quote now says why the ore came
+B27-S11,fact: shipped_in / english_translation,in the 1980s only the magnesite ore trains ran to the port,"in the 1980s only the magnesite ore trains ran to the port, as the company Magnesita had an export terminal beside the container park",quote now says why the ore came
+B27-S11,fact: shipped_in / value,magnesite ore trains to the port (1980s),"magnesite ore, for export through the port (1980s)",quote now says why the ore came
+B27-S11,shipped_in,magnesite ore trains to the port (1980s),"magnesite ore, for export through the port (1980s)",quote now says why the ore came
+B27-S12,fact: country / source_link and exact_quote,https://www.estacoesferroviarias.com.br/index.html / Novidades no site -- Estações Ferroviárias do Brasil,https://www.estacoesferroviarias.com.br/ba_monte%20azul/cachoeira.htm / Cachoeira -- Estações Ferroviárias do Estado da Bahia,home page title replaced with a quote that places the station in Brazil
+B27-S12,fact: railroad,partial list,"all companies in the page header, one row",page header gives the companies and dates
+B27-S12,railroad,E. F. Central da Bahia (1876-1911); V. F. F. Leste Brasileiro (1935-1975),E. F. Central da Bahia (1876-1911); Cia. Chemins de Fer Federaux du L'Est Brésilien (1911-1935); V. F. F. Leste Brasileiro (1935-1975); RFFSA (1975-1996),page header gives the companies and dates
+B27-S12,fact: opened / value,1876,1876-12-02,page header gives the full date
+B27-S12,fact: opened / exact_quote,A estação de Cachoeira foi aberta em 1876 e inicialmente não havia ponte que cruzasse o rio para a linha férrea,Inauguração: 02.12.1876,page header gives the full date
+B27-S12,fact: opened / english_translation,Cachoeira station was opened in 1876 and at the start there was no bridge taking the railway across the river,Opened: 02.12.1876,page header gives the full date
+B27-S12,opened,1876,1876-12-02,page header gives the full date
+B27-S12,fact: rebuilt,,added: 1884 (present building),missed on the opened page
+B27-S12,rebuilt,"about 1885 (larger building, at the time of the bridge); 2007 (outside restored)",1884 (present building; the text puts it at about the time of the 1885 bridge); 2007 (outside restored),page header gives the building date
+B27-S12,fact: interior_features,,added: platform track runs through a tunnel inside the building (1987),missed on the opened page
+B27-S12,interior_features,,platform track runs through a tunnel inside the building (1987),missed on the opened page
+B27-R06,fact: status_today,,added: open to freight (page updated 2022),missed on the opened page
+B27-R06,status_today,,open to freight (page updated 2022),missed on the opened page
+B27-R05,fact: status_today,,added: open to freight (page updated 2022),missed on the opened page
+B27-R05,status_today,,open to freight (page updated 2022),missed on the opened page
+B27-S14,fact: country / source_link and exact_quote,https://www.estacoesferroviarias.com.br/index.html / Novidades no site -- Estações Ferroviárias do Brasil,https://www.estacoesferroviarias.com.br/efmm/ptvelho.htm / Porto Velho -- Estações Ferroviárias do Estado de Rondônia,home page title replaced with a quote that places the station in Brazil
+B27-S15,fact: country / source_link and exact_quote,https://www.estacoesferroviarias.com.br/index.html / Novidades no site -- Estações Ferroviárias do Brasil,https://www.estacoesferroviarias.com.br/efmm/guajara.htm / Guajará-Mirim -- Estações Ferroviárias do Estado de Rondônia,home page title replaced with a quote that places the station in Brazil
+B27-S15,fact: interior_features / value,museum with odd exhibits such as Siamese cats and three-legged pigs,museum with odd exhibits such as Siamese cats and three-legged pigs (2014),the page dates this visit to 2014
+B27-S15,fact: interior_features / year,,2014,the page dates this visit to 2014
+B27-S15,interior_features,museum with odd exhibits such as Siamese cats and three-legged pigs,museum with odd exhibits such as Siamese cats and three-legged pigs (2014),the page dates this visit to 2014
+B27-S15,fact: local_customs / value,trolley rides along the line for amusement,trolley rides along the line for amusement (2014),the page dates this visit to 2014
+B27-S15,fact: local_customs / year,,2014,the page dates this visit to 2014
+B27-S15,local_customs,trolley rides along the line for amusement,trolley rides along the line for amusement (2014),the page dates this visit to 2014
+B27-S16,fact: country / source_link and exact_quote,https://www.estacoesferroviarias.com.br/index.html / Novidades no site -- Estações Ferroviárias do Brasil,https://www.estacoesferroviarias.com.br/efgoiaz/goiania.htm / Goiânia -- Estações Ferroviárias de Goiás,home page title replaced with a quote that places the station in Brazil
+B27-S16,fact: latitude,,added: -16.663544,missed on the opened page
+B27-S16,latitude,,-16.663544,"position stated on the station page, missed"
+B27-S16,fact: longitude,,added: -49.261828,missed on the opened page
+B27-S16,longitude,,-49.261828,"position stated on the station page, missed"
+B27-S16,fact: opened,,"added: 1952-11-11 (per Flávio Cavalcânti, on the same page)",missed on the opened page
+B27-S16,opened,1950-09-07,"1950-09-07; 1952-11-11 (per Flávio Cavalcânti, on the same page)",disagreement on the opened page was missed
+B27-S16,fact: rebuilt / value,restored by IPHAN and the city,2019-05-10 (restoration by IPHAN and the city handed over),live page gives the date
+B27-S16,fact: rebuilt / year,,2019,live page gives the date
+B27-S16,fact: rebuilt / exact_quote,a estação foi entregue totalmente restaurada pelo IPHAN e pela Prefeitura,"Em 10/5/2019, a estação foi entregue totalmente restaurada pelo IPHAN e pela Prefeitura",live page gives the date
+B27-S16,fact: rebuilt / english_translation,the station was handed over fully restored by IPHAN and the city,On 10/5/2019 the station was handed over fully restored by IPHAN and the city,live page gives the date
+B27-S16,rebuilt,restored by IPHAN and the city,2019-05-10 (restoration by IPHAN and the city handed over),live page gives the date
+B27-S16,fact: use_today,,"added: craft centre (1987), craftsmen's cooperative and city marching band (2005)",missed on the opened page
+B27-S16,use_today,Frei Confaloni museum and community space (April 2025),Frei Confaloni museum and community space (April 2025); craftsmen's cooperative and city marching band (2005),missed on the opened page
+B27-S16,summary,Goiânia's art deco station opened in 1950 and has murals painted in 1953 by Friar Nazareno Confaloni. Sources place its closing in the 1970s or the end of its passenger trains in the 1980s; the restored building now holds a museum named after the painter.,"Goiânia's art deco station opened in 1950, or in 1952 according to another account on the same page, and has murals painted in 1953 by Friar Nazareno Confaloni. It closed as a station between the 1970s and the 1980s, was restored in 2019 and now holds a museum named after the painter.",opening disagreement and restoration date added
+B27-S17,fact: latitude,,added: -17.297608,missed on the opened page
+B27-S17,latitude,,-17.297608,"position of the station stated on its page, missed"
+B27-S17,fact: longitude,,added: -48.275500,missed on the opened page
+B27-S17,longitude,,-48.275500,"position of the station stated on its page, missed"
+B27-S17,fact: country / source_link and exact_quote,https://goias.gov.br/cultura/museuferroviario/a-moving-history/ / the rest of Brazil,https://www.estacoesferroviarias.com.br/efgoiaz/pires.htm / Pires do Rio -- Estações Ferroviárias de Goiás,"old quote ""the rest of Brazil"" does not place the station"
+B27-S17,fact: local_customs,,added: the present town grew up around the station,missed on the opened page
+B27-S17,local_customs,,the present town grew up around the station,missed on the opened page
+B27-S17,fact: use_today / value,railway museum in the old workshop buildings,railway museum in the old workshop buildings (page of 2019),page is dated 31.07.2019
+B27-S17,fact: use_today / year,,2019,page is dated 31.07.2019
+B27-S17,use_today,railway museum in the old workshop buildings; use of the station building not known (2019),railway museum in the old workshop buildings (page of 2019); use of the station building not known (2019),page is dated 31.07.2019
+B27-S18,fact: country / source_link and exact_quote,https://www.estacoesferroviarias.com.br/index.html / Novidades no site -- Estações Ferroviárias do Brasil,https://www.estacoesferroviarias.com.br/efgoiaz/brasilia.htm / Brasília -- Estações Ferroviárias do Distrito Federal,home page title replaced with a quote that places the station in Brazil
+B27-S18,fact: shipped_in / value,coke (undated page),coke (2007),text is dated 11/2007
+B27-S18,fact: shipped_in / year,,2007,text is dated 11/2007
+B27-S18,shipped_in,coke (undated page),coke (2007),text is dated 11/2007
+B27-S18,fact: shipped_out / value,soya (undated page),soya (2007),text is dated 11/2007
+B27-S18,fact: shipped_out / year,,2007,text is dated 11/2007
+B27-S18,shipped_out,soya (undated page),soya (2007),text is dated 11/2007
+B27-S18,fact: use_today,,added: long-distance bus terminal and station together (before 2007),missed on the opened page
+B27-S18,use_today,traffic department (2016),traffic department (2016); shared with the interstate bus station (2008),missed on the opened page
+B27-S18,fact: opened,,added: building ready in 1976 but unused,missed on the opened page
+B27-S18,opened,1981-04-28 (building dated 1978),1981-04-28 (building dated 1978); building ready in 1976 but unused (per another text on the page),page gives two dates for the building
+B27-S19,fact: country / source_link and exact_quote,https://www.estacoesferroviarias.com.br/ms_nob/campogrande.htm / E. F. Noroeste do Brasil (1917-1975),https://www.estacoesferroviarias.com.br/ms_nob/campogrande.htm / Campo Grande -- Estações Ferroviárias do Estado de Mato Grosso do Sul,company name replaced with the state named on the station page
+B27-S19,fact: opened / exact_quote,06.09.1914,Inauguração: 06.09.1914,quote needs the word it dates
+B27-S19,fact: opened / english_translation,,Opened: 06.09.1914,quote needs the word it dates
+B27-S19,fact: architect / exact_quote,"O prédio atual da estação não é o original; ele foi projetado pelo engenheiro Aurélio Ibiapina,",ele foi projetado pelo engenheiro Aurélio Ibiapina,quote trimmed to end cleanly
+B27-S19,fact: architect / english_translation,"The present station building is not the original; it was designed by the engineer Aurélio Ibiapina,",it was designed by the engineer Aurélio Ibiapina,quote trimmed to end cleanly
+B27-S20,fact: rebuilt / source_link,https://en.wikipedia.org/wiki/Bauru_station_(NOB),https://www.estacoesferroviarias.com.br/b/bauru.htm,"better source than Wikipedia, seen live"
+B27-S20,fact: rebuilt / source_type,Wikipedia,enthusiast site,"better source than Wikipedia, seen live"
+B27-S20,fact: rebuilt / exact_quote,1 September 1939,"Em 1 de setembro de 1939, com a conclusão da nova e enorme estação da Noroeste","better source than Wikipedia, seen live"
+B27-S20,fact: rebuilt / english_translation,,"On 1 September 1939, with the completion of the new and enormous Noroeste station","better source than Wikipedia, seen live"
+B27-S20,fact: rebuilt / value,1939 (present building; begun 1935),1939-09-01 (present building opened),"better source than Wikipedia, seen live"
+B27-S20,fact: rebuilt / value,1939 (present building; begun 1935),begun 1935-12-04,value matches the quote
+B27-S20,rebuilt,1939 (present building; begun 1935),1939-09-01 (present building opened; begun 1935-12-04),full dates on the opened page
+B27-S20,fact: architect,,"added: Leão, Ribeiro e Companhia (builder of the 1939 station)",missed on the opened page
+B27-S20,architect,,"Leão, Ribeiro e Companhia (builder of the 1939 station)",missed on the opened page
+B27-S20,fact: interior_features / value,entrance hall with a counter whose awning is covered in information (undated),entrance hall with a counter whose awning is covered in information from the RFFSA period (2008),caption is dated 2008
+B27-S20,fact: interior_features / year,,2008,caption is dated 2008
+B27-S20,interior_features,entrance hall with a counter whose awning is covered in information (undated),entrance hall with a counter whose awning is covered in information from the RFFSA period (2008),caption is dated 2008
+B27-S20,fact: local_customs / value,loudspeaker call for the Corumbá train,"loudspeaker call before the Corumbá train left at 14.30, answered by the conductor's whistle (mid-1960s)",the letter speaks of the mid-1960s
+B27-S20,fact: local_customs / year,,1965,the letter speaks of the mid-1960s
+B27-S20,local_customs,loudspeaker call for the Corumbá train,"loudspeaker call before the Corumbá train left at 14.30, answered by the conductor's whistle (mid-1960s)",the letter speaks of the mid-1960s
+B27-S20,fact: closed,,added: end of 1995 (Noroeste passenger trains),missed on the opened page
+B27-S20,fact: closed / value,2001-03-14,"2001-03-14 (last passenger trains, on the former Paulista line)",page says which trains
+B27-S20,closed,2001-03-14,"end of 1995 (Noroeste passenger trains); 2001-03-14 (last passenger trains, on the former Paulista line)",page says which trains
+B27-S21,fact: use_today,,added: fire on 21 December 2014 (per Estações Ferroviárias; other source says 2015),the opened page gives another year for the fire
+B27-S21,use_today,metropolitan train station and museum; Museum of the Portuguese Language (opened 2006; fire on 21 December 2015),"metropolitan train station and museum; Museum of the Portuguese Language (opened 2006; fire on 21 December 2015, or 2014 per Estações Ferroviárias)",the opened page gives another year for the fire
+B27-S21,fact: status_today / year,,2022,dated evidence that the station is in use
+B27-S21,fact: status_today / exact_quote,Uso atual: estação de trens metropolitanos e museu com trilhos,"Em 29 de março de 2022, foi entregue aos usuários a ligação subterrânea ligando a estação à estação Julio Prestes",dated evidence that the station is in use
+B27-S21,fact: status_today / english_translation,"Present use: metropolitan train station and museum, with tracks",On 29 March 2022 the underground link from the station to Julio Prestes station was handed over to users,dated evidence that the station is in use
+B27-S21,fact: rebuilt,,added: 2004 (restored),missed on the opened page
+B27-S21,rebuilt,1901 (present building); 1951 (reopened with an extra floor after the 1946 fire),1901 (present building); 1951 (reopened with an extra floor after the 1946 fire); 2004 (restored),missed on the opened page
+B27-S21,summary,"Luz station opened with the São Paulo Railway in 1867, and its present building dates from 1901, with materials brought from Britain. It burned in 1946, reopened in 1951 with an extra floor, burned again in 2015, and serves metropolitan trains.","Luz station opened with the São Paulo Railway in 1867, and its present building dates from 1901, with materials brought from Britain. It burned in 1946, reopened in 1951 with an extra floor, burned again in December 2014 or 2015, depending on the source, and serves metropolitan trains.",sources disagree on the year of the second fire
+B27-S22,fact: station / value,Paranapiacaba station,Paranapiacaba station (Alto da Serra until 1945),earlier name was missed; old quote did not name the station
+B27-S22,fact: station / exact_quote,"Município de Santo André, SP (1934-)","A estação de Paranapiacaba, aberta com o nome de Alto da Serra em 1867",earlier name was missed; old quote did not name the station
+B27-S22,fact: station / english_translation,"Municipality of Paranapiacaba, Santo André, São Paulo","Paranapiacaba station, opened under the name Alto da Serra in 1867",earlier name was missed; old quote did not name the station
+B27-S22,station,Paranapiacaba station,Paranapiacaba station (Alto da Serra until 1945),earlier name was missed
+B27-S22,fact: station,,added: Alto da Serra until 1945,missed on the opened page
+B27-S22,fact: rebuilt,,"added: about 1900 (second, larger station)",missed on the opened page
+B27-S22,rebuilt,1977 (new building); January 1981 (old station burned down),"about 1900 (second, larger station); 1977 (new building); January 1981 (old station burned down)",missed on the opened page
+B27-S22,fact: exterior_materials / value,"stone platform edge, partly visible","stone platform edge of the original station, partly visible",page says it belongs to the first station
+B27-S22,exterior_materials,"stone platform edge, partly visible; clock saved from the fire, on a new tower beside the new building","stone platform edge of the original station, partly visible; clock saved from the fire, on a new tower beside the new building",page says it belongs to the first station
+B27-S22,fact: interior_features,,added: station restaurant (1875),missed on the opened page
+B27-S22,interior_features,,station restaurant (1875),missed on the opened page
+B27-S22,summary,"Paranapiacaba opened in 1867 as the yard for the São Paulo Railway's cable-worked mountain section, and a workers' village was built in 1896. The old station burned down in January 1981; its clock was saved and set on a new tower beside the 1977 building.","Paranapiacaba opened in 1867, as Alto da Serra, as the yard for the São Paulo Railway's cable-worked mountain section, and a workers' village was built in 1896. The second station, of about 1900, burned down in January 1981; its clock was saved and set on a new tower beside the 1977 building.",second building of about 1900 added
+B27-S23,fact: country / source_link and exact_quote,"https://revistas.usp.br/posfau/en/article/view/111415 / In Brazil, the style had little appropriation among the architects, gaining distinction, however,",https://www.estacoesferroviarias.com.br/m/mairinque.htm / Mairinque -- Estações Ferroviárias do Estado de São Paulo,"old quote spoke of an architectural style in Brazil, not of the station"
+B27-S23,fact: main_industries / value,"railway workshops, moved from Sorocaba","railway workshops, moved from Sorocaba (1902)",page gives the year
+B27-S23,fact: main_industries / year,,1902,page gives the year
+B27-S23,fact: main_industries / exact_quote,"as oficinas da linha, que estavam em Sorocaba, foram todas transferidas para Mairinque","em 1902, as oficinas da linha, que estavam em Sorocaba, foram todas transferidas para Mairinque",page gives the year
+B27-S23,fact: main_industries / english_translation,"the line's workshops, which were in Sorocaba, were all moved to Mairinque","in 1902 the line's workshops, which were in Sorocaba, were all moved to Mairinque",page gives the year
+B27-S23,main_industries,"railway workshops, moved from Sorocaba","railway workshops, moved from Sorocaba (1902)",page gives the year
+B27-S23,fact: use_today,,added: railway memory centre opened 2004-05-29,missed on the opened page
+B27-S23,use_today,memory centre (2021); poor condition (2022),railway memory centre (opened 2004-05-29; so used in 2021); poor condition (2022),opening date on the opened page
+B27-S23,fact: status_today / year,2021,2022,later evidence on the same page
+B27-S23,fact: status_today / exact_quote,Uso atual: centro de memória (2021) com trilhos,"O prédio da estação, mesmo com a reforma e o museu, permanecia em mau estado em 2022.",later evidence on the same page
+B27-S23,fact: status_today / english_translation,"Present use: memory centre (2021), with tracks","The station building, even with the works and the museum, was still in poor condition in 2022.",later evidence on the same page
+B27-S23,fact: interior_features,,added: station bar (advertised in 1953),missed on the opened page
+B27-S23,interior_features,ticket windows (since removed); two clocks replaced by stained glass; light green glass replaced by a stronger colour,ticket windows (since removed); two clocks replaced by stained glass; light green glass replaced by a stronger colour; station bar (advertised in 1953),missed on the opened page
+B27-S24,fact: opened / value,1889 (per Catraca Livre),1889-01-01 (line to Bananal inaugurated),page explains both dates; news article no longer needed
+B27-S24,fact: opened / source_link,https://catracalivre.com.br/noticias/a-cidade-paulista-que-enriqueceu-com-o-cafe-preserva-casaroes-do-seculo-xix-e-possui-uma-estacao-ferroviaria-de-1889-construida-com-pecas-importadas-da-belgica/,https://www.estacoesferroviarias.com.br/b/bananal.htm,page explains both dates; news article no longer needed
+B27-S24,fact: opened / source_type,newspaper,enthusiast site,page explains both dates; news article no longer needed
+B27-S24,fact: opened / exact_quote,foi inaugurada em 1889,"Somente em 1/1/1889 é que se inaugurou a linha até Bananal, onde os trilhos haviam chegado em 24/12/1888.",page explains both dates; news article no longer needed
+B27-S24,fact: opened / english_translation,was opened in 1889,"Only on 1/1/1889 was the line to Bananal inaugurated, where the tracks had arrived on 24/12/1888.",page explains both dates; news article no longer needed
+B27-S24,fact: opened / value,1888-12-24,1888-12-24 (per the page header; tracks arrived),page explains both dates
+B27-S24,opened,1888-12-24; 1889 (per Catraca Livre),1888-12-24 (per the page header; tracks arrived); 1889-01-01 (line to Bananal inaugurated),page explains both dates
+B27-S24,fact: main_industries / value,coffee growing (second producer in São Paulo Province),coffee growing (second producer in São Paulo Province in 1836),page gives the year
+B27-S24,fact: main_industries / year,,1836,page gives the year
+B27-S24,fact: main_industries / exact_quote,era o segundo produtor de café da Província de São Paulo,"Em 1836, Bananal era o segundo produtor de café da Província de São Paulo",page gives the year
+B27-S24,fact: main_industries / english_translation,was the second coffee producer of São Paulo Province,In 1836 Bananal was the second coffee producer of São Paulo Province,page gives the year
+B27-S24,main_industries,coffee growing (second producer in São Paulo Province),coffee growing (second producer in São Paulo Province in 1836),page gives the year
+B27-S24,fact: railroad,several rows,one row with the whole page header,page header
+B27-S24,railroad,E. F. Bananal (1888-1918); E. F. Central do Brasil (1918-1931; 1931-1964); E. F. Oeste de Minas (1931),E. F. Bananal (1888-1918); E. F. Central do Brasil (1918-1931); E. F. Oeste de Minas (1931); E. F. Central do Brasil (1931-1964),page header
+B27-S24,summary,"Bananal station is a two-storey metal building imported from Belgium and put up in a coffee-growing town at the end of 1888; one article gives 1889. The branch closed in 1964, and the building was later a post office and a bus station.","Bananal station is a two-storey metal building imported from Belgium and put up in a coffee-growing town. Tracks arrived on 24 December 1888 and the line was inaugurated on 1 January 1889; it closed in 1964, and the building was later a post office and a bus station.",page explains both dates
+B27-R23,fact: opened,,added: 1889-01-01 (line to Bananal inaugurated),missed on the opened page
+B27-R23,opened,1888-12 (reached Bananal),1888-12 (tracks reached Bananal); 1889-01-01 (line to Bananal inaugurated),page explains both dates
+B27-S25,fact: closed,,added: 1926 (boat and train link ended),missed on the opened page
+B27-S25,closed,1962-12-19 (passenger service),1926 (boat and train link ended); 1962-12-19 (passenger service),missed on the opened page
+B27-S26,fact: railroad,separate rows,E. F. Dom Pedro II (1858-1889); E. F. Central do Brasil (1889-1975); RFFSA (1975-1997); Supervia (1997-),whole page header
+B27-S26,fact: rebuilt,,added: 1871 (central part rebuilt),missed on the opened page
+B27-S26,rebuilt,1936-1941 (present building),1871 (central part rebuilt); 1936-1941 (present building),missed on the opened page
+B27-S27,fact: opened / value,1905,1905-12-20 (page header),header and text of the same page differ
+B27-S27,fact: opened / value,1905,"1905-05-20 (page text, as Porto Velho)",header and text of the same page differ
+B27-S27,opened,1905,1905-12-20 (page header) or 1905-05-20 (page text),the page gives two dates
+B27-S27,fact: rebuilt / value,1927 (building later used as museum),"1927-11-19 (second building, later the museum)",full date on the opened page
+B27-S27,fact: rebuilt / source_link,https://tribunaonline.com.br/_/160878,https://www.estacoesferroviarias.com.br/efvm/pedro.htm,full date on the opened page
+B27-S27,fact: rebuilt / source_type,newspaper,enthusiast site,full date on the opened page
+B27-S27,fact: rebuilt / exact_quote,construída em 1927,"Em 19/11/1927, foi inaugurado um novo prédio para a estação.",full date on the opened page
+B27-S27,fact: rebuilt / english_translation,built in 1927,On 19/11/1927 a new building for the station was opened.,full date on the opened page
+B27-S27,fact: rebuilt / value,1985-05-20 (new station),"1985-05-20 (new station, 1.6 km away)",the record covers two buildings; now said plainly
+B27-S27,fact: rebuilt / exact_quote,Uma nova estação somente seria construída e entregue em 20/05/1985.,"Uma nova estação somente seria construída e entregue em 20/05/1985. Este prédio que hoje é utilizado como estação fica a 1,60 km do antigo prédio",the record covers two buildings; now said plainly
+B27-S27,fact: rebuilt / english_translation,A new station would only be built and handed over on 20/05/1985.,"A new station would only be built and handed over on 20/05/1985. This building, used today as the station, is 1.60 km from the old building",the record covers two buildings; now said plainly
+B27-S27,rebuilt,1927 (building later used as museum); 1985-05-20 (new station),"1927-11-19 (second building, later the museum); 1985-05-20 (new station, 1.6 km away)",the record covers two buildings; now said plainly
+B27-S27,fact: exterior_materials / value,eclectic style,eclectic style (1927 building),says which building
+B27-S27,exterior_materials,eclectic style,eclectic style (1927 building),says which building
+B27-S27,summary,"Pedro Nolasco is the coast end of the Vitória a Minas railway, opened in 1905. The eclectic building of 1927 stopped serving trains in 1962 and became the railway company's museum, which was still closed in December 2023, while passenger trains use a station opened in 1985.","Pedro Nolasco is the coast end of the Vitória a Minas railway, opened in 1905. The 1927 building stopped serving trains in 1962 and became the railway company's museum, still closed in December 2023, while passenger trains use a separate station opened in 1985, 1.6 km away.",the record covers two buildings; now said plainly
+B27-S28,fact: railroad,separate rows,E. F. Oeste de Minas (1881-1931); Rede Mineira de Viação (1931-1965); V. F. Centro-Oeste (1965-1969); RFFSA (1975-1996); Ferrovia Centro-Atlântica (1996-),whole page header
+B27-S28,railroad,E. F. Oeste de Minas (1881-1931); Rede Mineira de Viação (1931-1965); RFFSA (1975-1996); Ferrovia Centro-Atlântica (1996-),E. F. Oeste de Minas (1881-1931); Rede Mineira de Viação (1931-1965); V. F. Centro-Oeste (1965-1969); RFFSA (1975-1996); Ferrovia Centro-Atlântica (1996-),whole page header
+B27-S29,fact: railroad,separate rows,E. F. Oeste de Minas (1881-1931); Rede Mineira de Viação (1931-1965); V. F. Centro-Oeste (1965-1975); RFFSA (1975-1996); Ferrovia Centro-Atlântica (1996-),whole page header
+B27-S29,railroad,E. F. Oeste de Minas (1881-1931); Rede Mineira de Viação (1931-1965); RFFSA (1975-1996); Ferrovia Centro-Atlântica (1996-),E. F. Oeste de Minas (1881-1931); Rede Mineira de Viação (1931-1965); V. F. Centro-Oeste (1965-1975); RFFSA (1975-1996); Ferrovia Centro-Atlântica (1996-),whole page header
+B27-S30,fact: country / source_link and exact_quote,https://www.estacoesferroviarias.com.br/index.html / Novidades no site -- Estações Ferroviárias do Brasil,https://www.estacoesferroviarias.com.br/rmv_tronco/ribvermelho.htm / Ribeirão Vermelho -- Estações Ferroviárias do Estado de Minas Gerais,home page title replaced by the station page title naming the state
+B27-S31,fact: country / source_link and exact_quote,https://www.estacoesferroviarias.com.br/index.html / Novidades no site -- Estações Ferroviárias do Brasil,https://www.estacoesferroviarias.com.br/rmv_cruz_jureia/passaquatro.htm / Passa-Quatro -- Estações Ferroviárias do Estado de Minas Gerais,home page title replaced by the station page title naming the state
+B27-S32,fact: country / source_link and exact_quote,https://www.estacoesferroviarias.com.br/index.html / Novidades no site -- Estações Ferroviárias do Brasil,https://www.estacoesferroviarias.com.br/efgoiaz/araguari.htm / Araguari-EFG -- Estações Ferroviárias de Minas Gerais,home page title replaced by the station page title naming the state
+B27-S33,fact: country / source_link and exact_quote,https://www.estacoesferroviarias.com.br/index.html / Novidades no site -- Estações Ferroviárias do Brasil,https://www.estacoesferroviarias.com.br/pr-cur-paran/curitiba.htm / Curitiba -- Estações Ferroviárias do Paraná,home page title replaced by the station page title naming the state
+B27-S34,fact: country / source_link and exact_quote,https://www.estacoesferroviarias.com.br/index.html / Novidades no site -- Estações Ferroviárias do Brasil,https://www.estacoesferroviarias.com.br/pr-cur-paran/morretes.htm / Morretes -- Estações Ferroviárias do Paraná,home page title replaced by the station page title naming the state
+B27-S35,fact: country / source_link and exact_quote,https://www.estacoesferroviarias.com.br/index.html / Novidades no site -- Estações Ferroviárias do Brasil,https://www.estacoesferroviarias.com.br/pr-cur-paran/antonina.htm / Antonina -- Estações Ferroviárias do Paraná,home page title replaced by the station page title naming the state
+B27-S36,fact: country / source_link and exact_quote,https://www.estacoesferroviarias.com.br/index.html / Novidades no site -- Estações Ferroviárias do Brasil,https://www.estacoesferroviarias.com.br/sc-saofranc/sfrancisco.htm / São Francisco do Sul -- Estações Ferroviárias de Santa Catarina,home page title replaced by the station page title naming the state
+B27-S37,fact: country / source_link and exact_quote,https://www.estacoesferroviarias.com.br/index.html / Novidades no site -- Estações Ferroviárias do Brasil,https://www.estacoesferroviarias.com.br/eftc/tubarao.htm / Tubarão -- Estações Ferroviárias do Estado de Santa Catarina,home page title replaced by the station page title naming the state
+B27-S30,station,Ribeirão Vermelho station,Ribeirão Vermelho station (earlier Lavras),earlier name on the opened page
+B27-S30,fact: station,,added: earlier Lavras,missed on the opened page
+B27-S31,summary,"Passa Quatro station opened on 14 June 1884 on the Minas and Rio railway and had a large yard and locomotive depot. A preservation society has run steam tourist trains from it since 2003, and it was in good condition in 2017.","Passa Quatro station opened on 14 June 1884 on the Minas and Rio railway and had a large yard and locomotive depot. A preservation society has run tourist trains from it since 2003, and it was in good condition in 2017.",page says tourist trains; steam is stated only for the 1997 service
+B27-S31,fact: railroad,separate rows,E. F. Minas e Rio (1884-1910); Rede Sul-Mineira (1910-1931); Rede Mineira de Viação (1931-1965); V. F. Centro-Oeste (1965-1975); RFFSA (1975-1996); ABPF (2003-),whole page header
+B27-S32,fact: railroad,separate rows,E. F. Goiaz (1911-1965); V. F. Centro Oeste (1965-1975); RFFSA (1975-1996),whole page header
+B27-S33,fact: railroad,separate rows,E. F. Paraná (1885-1942); Rede de Viação Paraná-Santa Catarina (1942-1975); RFFSA (1975-1990),whole page header
+B27-S34,fact: railroad,separate rows,E. F. Paraná (1883-1942); Rede de Viação Paraná-Santa Catarina (1942-1975); RFFSA (1975-1997); Serra Verde (1997-),whole page header
+B27-S35,fact: railroad,separate rows,E. F. Paraná (1892-1942); Rede de Viação Paraná-Santa Catarina (1942-1975); RFFSA (1975-1996),whole page header
+B27-S36,fact: railroad,separate rows,C. E. F. São Paulo-Rio Grande (1906-1942); Rede de Viação Paraná-Santa Catarina (1942-1975); RFFSA (1975-1996),whole page header
+B27-S32,fact: latitude,,added: -18.644111,missed on the opened page
+B27-S32,fact: longitude,,added: -48.198025,missed on the opened page
+B27-S32,latitude,,-18.644111,stated on the station page
+B27-S32,longitude,,-48.198025,stated on the station page
+B27-S32,fact: closed / value,1980s (passenger trains),1983-06-25 (passenger train to Goiânia),the page dates the RFFSA passenger train
+B27-S32,fact: closed / exact_quote,trens de passageiros acabaram nos anos 1980.,partiu de Araguari para Goiânia em 25 de junho de 1983,the page dates the RFFSA passenger train
+B27-S32,fact: closed / english_translation,passenger trains ended in the 1980s.,left Araguari for Goiânia on 25 June 1983,the page dates the RFFSA passenger train
+B27-S32,fact: closed / year,,1983,the page dates the RFFSA passenger train
+B27-S32,fact: closed / value,2001 (tracks and yard removed from the city centre),2001 (yard moved out of the city centre),the same page later says only the Mogiana tracks went and the Goiaz tracks remain unused
+B27-S32,fact: closed / exact_quote,"Em 2001, os trilhos e o pátio foram retirados do centro da cidade","Em 2001, os trilhos e o pátio foram retirados do centro da cidade, indo para a estação de Araguari-nova",the same page later says only the Mogiana tracks went and the Goiaz tracks remain unused
+B27-S32,fact: closed / english_translation,In 2001 the tracks and the yard were removed from the city centre,"In 2001 the tracks and the yard were removed from the city centre, going to Araguari-nova station",the same page later says only the Mogiana tracks went and the Goiaz tracks remain unused
+B27-S32,closed,1980s (passenger trains); 2001 (tracks and yard removed from the city centre),1983-06-25 (passenger train to Goiânia); 2001 (yard moved out of the city centre),page details; the page disagrees with itself on the tracks
+B27-S32,summary,"Araguari station opened on 28 September 1911 as the start of the Goiaz railway, and its present building dates from 1928. The tracks and yard left the city centre in 2001, and the city government occupied the station in 2023.","Araguari station opened on 28 September 1911 as the start of the Goiaz railway, and its present building dates from 1928. The yard moved out of the city centre in 2001, and the city government occupied the station in 2023.",the page says elsewhere that the Goiaz tracks remain
+B27-R19,fact: opened / exact_quote,"A linha unindo Curitiba a Paranaguá, a mais antiga do Estado, foi aberta de Paranaguá a Morretes em 1883","foi aberta pela E. F. Paraná de Paranaguá a Morretes em 1883, chegando a Curitiba em fevereiro ded 1885",quote corrected to the live wording
+B27-R19,fact: opened / english_translation,"The line joining Curitiba to Paranaguá, the oldest in the state, was opened from Paranaguá to Morretes in 1883","was opened by the E. F. Paraná from Paranaguá to Morretes in 1883, reaching Curitiba in February 1885",quote corrected to the live wording
+B27-R19,fact: route / exact_quote,"A linha unindo Curitiba a Paranaguá, a mais antiga do Estado, foi aberta de Paranaguá a Morretes em 1883","A linha unindo Curitiba a Paranaguá, a mais antiga do Estado, foi aberta pela E. F. Paraná",quote corrected to the live wording
+B27-R19,fact: route / english_translation,"The line joining Curitiba to Paranaguá, the oldest in the state, was opened from Paranaguá to Morretes in 1883","The line joining Curitiba to Paranaguá, the oldest in the state, was opened by the E. F. Paraná",quote corrected to the live wording
+B27-R20,fact: opened,,added: reopened for freight 1980 and 2003,missed on the opened page
+B27-R20,fact: opened / value,reopened for freight 1980 and 2003,1980 (reopened for freight),one item per row
+B27-R20,opened,1892,1892; 1980 (reopened for freight),missed on the opened page
+B27-S37,fact: exterior_materials,,"added: brick and stone (original station, 1887 report)",missed on the opened page
+B27-S37,exterior_materials,,"brick and stone (original station, 1887 report)",missed on the opened page
+B27-S35,opened,1892-08-25,1892-08-25 kept,page header gives 25.08.1892; a caption on the same page says the branch opened on 18 August
+B27-S38,fact: country / source_link and exact_quote,https://www.estacoesferroviarias.com.br/rs_marcelino-stamaria/stamaria.htm / Cie. Auxiliaire des Chemins de Fer au Brésil (1898-1920),https://www.estacoesferroviarias.com.br/rs_marcelino-stamaria/stamaria.htm / Santa Maria -- Estações Ferroviárias do Rio Grande do Sul,home page title replaced by the station page title naming the state
+B27-S38,fact: exterior_materials / value,covered platform,covered platform (early 1920s),page gives the date
+B27-S38,fact: exterior_materials / exact_quote,foi construída a plataforma coberta para embarque e desembarque de passageiros,"No começo da década de 1920, já com a VFRGS na administração da ferrovia, foi construída a plataforma coberta para embarque e desembarque de passageiros",page gives the date
+B27-S38,fact: exterior_materials / english_translation,the covered platform for boarding and alighting passengers was built,"At the start of the 1920s, with the VFRGS now running the railway, the covered platform for boarding and alighting passengers was built",page gives the date
+B27-S38,exterior_materials,central building of two storeys with a one-storey wing on the east (original form); covered platform,central building of two storeys with a one-storey wing on the east (original form); covered platform (early 1920s),page gives the date
+B27-S39,fact: country / source_link and exact_quote,https://www.estacoesferroviarias.com.br/rs_bage_riogrande/riogrande.htm / Southern Brazilian R. G. do Sul Ry. Co. Ltd. (1884-1905),https://www.estacoesferroviarias.com.br/rs_bage_riogrande/riogrande.htm / Rio Grande -- Estações Ferroviárias do Rio Grande do Sul,home page title or company name replaced by the station page title naming the state
+B27-S40,fact: country / source_link and exact_quote,https://www.estacoesferroviarias.com.br/index.html / Novidades no site -- Estações Ferroviárias do Brasil,https://www.estacoesferroviarias.com.br/rs_linhaspoa/canela.htm / Canela -- Estações Ferroviárias do Rio Grande do Sul,home page title or company name replaced by the station page title naming the state
+B27-S39,fact: railroad,separate rows,Southern Brazilian R. G. do Sul Ry. Co. Ltd. (1884-1905); Cie. Auxiliaire des Chemins de Fer au Brésil (1905-1920); V. F. Rio Grande do Sul (1920-1975); RFFSA (1975-1996),whole page header
+B27-S39,fact: use_today,,"added: roof partly fallen in, emergency works by the council (August 2026)",missed on the opened page
+B27-S39,fact: use_today / value,council tourism department (undated note on the page),council tourism department (2006),the passage on the page is dated 09/2006
+B27-S39,fact: use_today / year,,2006,the passage on the page is dated 09/2006
+B27-S39,use_today,"good outside condition, use not known (2022); council tourism department (undated note on the page)","council tourism department (2006); good outside condition, use not known (2022); roof partly fallen in, emergency works by the council (August 2026)",newer report added; tourism note is dated 09/2006 on the page
+B27-S39,summary,"Rio Grande station opened on 2 December 1884 as the port end and, until 1905, the head office of the Rio Grande to Bagé railway. The line brought cattle and dried beef to the port, and the old workshops have been given new uses.","Rio Grande station opened on 2 December 1884 as the port end and, until 1905, the head office of the Rio Grande to Bagé railway. The line brought cattle and dried beef to the port; in August 2026 the council began emergency works after part of the station roof fell in.",every claim now has a fact row
+B27-S40,fact: status_today / source_link,https://www.estacoesferroviarias.com.br/rs_linhaspoa/canela.htm,https://www.jornaldocomercio.com/jornal-cidades/2024/08/1167439-antiga-estacao-ferrea-de-canela-completa-100-anos-de-existencia.html,newer evidence than the 2020 page
+B27-S40,fact: status_today / source_type,enthusiast site,newspaper,newer evidence than the 2020 page
+B27-S40,fact: status_today / exact_quote,abrigando a Casa do Artesão e também o Centro de Informações Turísticas,"A antiga estação, que abriga um centro de compras e de gastronomia da cidade desde 2017",newer evidence than the 2020 page
+B27-S40,fact: status_today / english_translation,housing the Craftsman's House and also the Tourist Information Centre,"The old station, which has housed a shopping and food centre of the town since 2017",newer evidence than the 2020 page
+B27-S40,fact: status_today / year,2020,2024,newer evidence than the 2020 page
+B27-S40,fact: use_today,,added: shopping and food centre since 2017 (article of August 2024),missed on the opened page
+B27-S40,use_today,craft house and tourist information centre (2020); an old Belgian Double Ender locomotive stands beside the building (2020),shopping and food centre since 2017 (article of August 2024); craft house and tourist information centre (2020); an old Belgian Double Ender locomotive stands beside the building (2020),newer article added
+B27-S40,summary,"The town of Canela grew up with its station, opened on 13 October 1922, from which timber was brought out. The line above Taquara closed in March 1963, and in 2020 the building held a craft house and tourist information centre.","The town of Canela grew up with its station, opened on 13 October 1922, from which timber was brought out. The line above Taquara closed in March 1963, and the old station has held a shopping and food centre since 2017.",newer article
+B27-S15,fact: status_today,,added: abandoned (checked 2026-12-26),missed on the opened page
+B27-S15,status_today,,abandoned (checked 2026-12-26),page of 14 August 2024 opened live
+B27-S15,fact: use_today,,"added: municipal museum, closed for at least four years and falling into ruin (August 2024)",missed on the opened page
+B27-S15,use_today,museum (2014),"museum (2014); municipal museum, closed for at least four years and falling into ruin (August 2024)",page opened live
+B27-S15,summary,"Guajará-Mirim station, on the Madeira-Mamoré railway, opened on 1 August 1912 and got a new building in 1934. It closed with the line in 1971 and was a museum in 2014.","Guajará-Mirim station, on the Madeira-Mamoré railway, opened on 1 August 1912 and got a new building in 1934. It closed with the line in 1971 and became a museum, which by August 2024 had been shut for at least four years and was falling into ruin.",newer article
+B27-S18,fact: architect,,"added: Lucio Costa (per Agência Brasil, 2020)",missed on the opened page
+B27-S18,architect,"Niemeyer (design, 1970); Construtora Soares Leone (builder)","Niemeyer (design, 1970, per estacoesferroviarias.com.br) or Lucio Costa (per Agência Brasil, 2020); Construtora Soares Leone (builder)",sources disagree; both kept
+B27-S18,summary,"Brasília station, designed by Niemeyer in 1970 according to the source, was built by Construtora Soares Leone and opened on 28 April 1981. Passenger trains ended in 1991, and in 2016 the building housed the traffic department.","Brasília station, credited to Niemeyer by one source and to Lucio Costa by another, was built by Construtora Soares Leone and opened on 28 April 1981. Passenger trains ended in 1991, and in 2016 the building housed the traffic department.",sources disagree on the architect
+B27-S33,fact: exterior_materials,box text of 21/11/2009,kept,the box does not show in the browser view; a direct fetch of the same page (updated 26.03.2020) gave both sentences
+B27-S09,fact: latitude / value,-8.0675,-8.067469,live page gives this more exact position
+B27-S09,fact: latitude / exact_quote,8°04′03″S 34°53′01″W,8.067469°S 34.883589°W,live page gives this more exact position
+B27-S09,latitude,-8.0675,-8.067469,live page gives this more exact position
+B27-S09,fact: longitude / value,-34.8836,-34.883589,live page gives this more exact position
+B27-S09,fact: longitude / exact_quote,8°04′03″S 34°53′01″W,8.067469°S 34.883589°W,live page gives this more exact position
+B27-S09,longitude,-34.8836,-34.883589,live page gives this more exact position
+B27-S24,fact: latitude / value,-22.67972,-22.679722,live page shows the position in this form
+B27-S24,fact: latitude / exact_quote,22.67972°S 44.31944°W,22°40′47″S 44°19′10″W,live page shows the position in this form
+B27-S24,latitude,-22.67972,-22.679722,live page shows the position in this form
+B27-S24,fact: longitude / value,-44.31944,-44.319444,live page shows the position in this form
+B27-S24,fact: longitude / exact_quote,22.67972°S 44.31944°W,22°40′47″S 44°19′10″W,live page shows the position in this form
+B27-S24,longitude,-44.31944,-44.319444,live page shows the position in this form
+B27-S04,fact: status_today / exact_quote,abrigará exposições e eventos culturais,celebrou a mudança da sua superintendência no Piauí para o Complexo da Estação Ferroviária de Teresina,"states a finished move, not a plan"
+B27-S04,fact: status_today / english_translation,will house exhibitions and cultural events,celebrated the move of its Piauí office to the Teresina railway station complex,"states a finished move, not a plan"
+B27-S04,fact: use_today,,added: Iphan heritage office for Piauí (since March 2025),missed on the opened page
+B27-S04,use_today,"exhibitions and cultural events, planned at the March 2025 opening; museum in the old station, with the metro stop beneath it (page updated 2023)","Iphan heritage office for Piauí (since March 2025); exhibitions and cultural events, planned at the March 2025 opening; museum in the old station, with the metro stop beneath it (page updated 2023)",missed on the opened page
+B27-S12,fact: source_link,jornalgrandebahia.com.br/?p=962968,full article address,short address leads there
+B27-S09,fact: status_today / exact_quote,atualmente abriga o Museu do Trem,a Estação Central do Recife (atual Museu do Trem) foram tombados definitivamente,wording seen on the live page
+B27-S09,fact: status_today / english_translation,currently houses the Train Museum,the Recife Central Station (today the Train Museum) were given final heritage listing,wording seen on the live page
+B27-S09,fact: use_today / exact_quote,atualmente abriga o Museu do Trem,a Estação Central do Recife (atual Museu do Trem) foram tombados definitivamente,wording seen on the live page
+B27-S09,fact: use_today / english_translation,currently houses the Train Museum,the Recife Central Station (today the Train Museum) were given final heritage listing,wording seen on the live page
+B27-S22,fact: latitude,-23.778926,removed,"the position sits behind the site's free-account wall (""Create a free account""), so it was not used"
+B27-S22,latitude,-23.778926,,"the position sits behind the site's free-account wall (""Create a free account""), so it was not used"
+B27-S22,fact: longitude,-46.30188,removed,"the position sits behind the site's free-account wall (""Create a free account""), so it was not used"
+B27-S22,longitude,-46.30188,,"the position sits behind the site's free-account wall (""Create a free account""), so it was not used"
+B27-S22,fact: country / source_link and exact_quote,"https://atlasobscura.com/places/paranapiacaba-train-station / R. Direita - Paranapiacaba, Santo André, Brazil",https://www.estacoesferroviarias.com.br/p/paranapiacaba.htm / Paranapiacaba -- Estações Ferroviárias do Estado de São Paulo,station page title in place of the walled page
+B27-S09,fact: rebuilt,,added: 2022-2026 (restored; museum reopened in 2026),missed on the opened page
+B27-S09,rebuilt,,2022-2026 (restored; museum reopened in 2026),missed on the opened page
+B27-S09,fact: opened / exact_quote,Inaugurado em 1888,"Inaugurado em 1888, o conjunto histórico e arquitetônico da Estação Central do Recife",full article text read by direct fetch
+B27-S09,fact: opened / english_translation,Opened in 1888,"Opened in 1888, the historic and architectural complex of Recife Central Station",full article text read by direct fetch
+B27-S11,fact: status_today,,added: open (checked 2026-12-26),missed on the opened page
+B27-S11,status_today,,open (checked 2026-12-26),article of 16 September 2026 shows light rail trains running from the station
+B27-S11,fact: use_today / value,"light rail (VLT) station with a railway museum, as announced in June 2026",railway museum planned inside (June 2026),split from the light rail use
+B27-S11,fact: use_today,,"added: light rail (VLT) station, in service (September 2026)",missed on the opened page
+B27-S11,use_today,"light rail (VLT) station with a railway museum, as announced in June 2026","light rail (VLT) station, in service (September 2026); railway museum planned inside (June 2026)",service is now running
+B27-S11,summary,Calçada station in Salvador opened in 1860 as Jequitaia and was heavily rebuilt in 1936. Suburban trains used it until February 2021; in June 2026 the restored building was inaugurated as a light rail station with a railway museum planned inside.,Calçada station in Salvador opened in 1860 as Jequitaia and was heavily rebuilt in 1936. Suburban trains used it until February 2021; the restored building was opened in June 2026 and by September 2026 light rail trains were running from it.,service is now running
+B27-S30,fact: closed,,"added: 1996 (last passenger express to Barra Mansa, per Iepha)",missed on the opened page
+B27-S30,closed,"early 1980s (passenger trains); 1968 (railway complex, except the station)","early 1980s (passenger trains, per estacoesferroviarias.com.br) or 1996 (last passenger express, per Iepha); 1968 (railway complex, except the station)",sources disagree
+B27-S30,summary,"Ribeirão Vermelho station opened on 14 April 1888 under the name Lavras, beside a yard with workshops, a river station and a 75-metre roundhouse. The last passenger trains came in the early 1980s, and the state listed the railway complex in 2014.","Ribeirão Vermelho station opened on 14 April 1888 under the name Lavras, beside a yard with workshops, a river station and a 75-metre roundhouse. Sources put the last passenger trains in the early 1980s or in 1996, and the state listed the railway complex in 2014.",sources disagree
+B27-S21,fact: interior_features / value,lobby and ticket office on the first floor of the central body,earlier (second) station: lobby and ticket office on the first floor of the central body (1900 description),the passage describes the building before the present one
+B27-S21,interior_features,lobby and ticket office on the first floor of the central body,earlier (second) station: lobby and ticket office on the first floor of the central body (1900 description),the passage describes the building before the present one
+B27-S28,fact: main_industries,railway workshops,removed,"almg.gov.br address answers 403 live, so the quote could not be confirmed"
+B27-S28,main_industries,railway workshops,,"almg.gov.br address answers 403 live, so the quote could not be confirmed"
+B27-S28,fact: interior_features,railway museum on the site (opened 1981),removed,"almg.gov.br address answers 403 live, so the quote could not be confirmed"
+B27-S28,interior_features,railway museum on the site (opened 1981),,"almg.gov.br address answers 403 live, so the quote could not be confirmed"
+B27-S28,fact: exterior_materials / value,circular engine house (rotunda) in the complex,"roundhouse (rotunda) in the yard, photographed 2003","almg.gov.br address answers 403 live, so the quote could not be confirmed; re-sourced to the station page"
+B27-S28,fact: exterior_materials / year,,2003,"almg.gov.br address answers 403 live, so the quote could not be confirmed; re-sourced to the station page"
+B27-S28,fact: exterior_materials / source_link,https://www.almg.gov.br/acompanhe/noticias/arquivos/2018/09/11_material_especial_patrimonio_cultural_ferroviario.html,https://www.estacoesferroviarias.com.br/rmv_efom/sjdrey.htm,"almg.gov.br address answers 403 live, so the quote could not be confirmed; re-sourced to the station page"
+B27-S28,fact: exterior_materials / source_type,government report,enthusiast site,"almg.gov.br address answers 403 live, so the quote could not be confirmed; re-sourced to the station page"
+B27-S28,fact: exterior_materials / exact_quote,construção circular utilizada para armazenar veículos ferroviários,A rotunda de São João del Rey em 02/2003.,"almg.gov.br address answers 403 live, so the quote could not be confirmed; re-sourced to the station page"
+B27-S28,fact: exterior_materials / english_translation,circular building used to store railway vehicles,The São João del Rey roundhouse in 02/2003.,"almg.gov.br address answers 403 live, so the quote could not be confirmed; re-sourced to the station page"
+B27-S28,exterior_materials,circular engine house (rotunda) in the complex,"roundhouse (rotunda) in the yard, photographed 2003","almg.gov.br address answers 403 live, so the quote could not be confirmed"
+B27-S28,summary,"São João del-Rei station was opened in 1881 on the narrow-gauge Oeste de Minas railway, with Emperor Pedro II present. The town had railway workshops with a round engine house, a museum opened there in 1981, and steam tourist trains still run to Tiradentes.","São João del-Rei station was opened in 1881 on the narrow-gauge Oeste de Minas railway, with Emperor Pedro II present. When the rest of that narrow-gauge line was removed in 1984 the section to Tiradentes was kept, and steam tourist trains still run on it.",claims from the refused page dropped
+B27-S25,fact: use_today,upgrading project with a planned R$ 9.59 million,removed,"diariodorio.com answers ""Your request was blocked"", so the quote could not be confirmed"
+B27-S25,use_today,vandalised (2019); upgrading project with a planned R$ 9.59 million,vandalised (2019),"diariodorio.com answers ""Your request was blocked"", so the quote could not be confirmed"
+B27-S25,fact: exterior_materials,old pier about 150 metres long,removed,"diariodorio.com answers ""Your request was blocked"", so the quote could not be confirmed"
+B27-S25,exterior_materials,tiled platform canopy (tiles gone by 2019); old pier about 150 metres long,tiled platform canopy (tiles gone by 2019),"diariodorio.com answers ""Your request was blocked"", so the quote could not be confirmed"
+B27-S25,summary,"Guia de Pacobaíba, opened on 30 April 1854 on what sources call Brazil's first railway, joined trains to bay boats at a pier. Its present building dates from 1896; passenger trains ended in 1962, and the listed station was vandalised by 2019 and an upgrading project is now planned.","Guia de Pacobaíba, opened on 30 April 1854 on what sources call Brazil's first railway, joined trains to bay boats at a pier. Its present building dates from 1896; passenger trains ended in 1962, and the listed station was vandalised by 2019.","diariodorio.com answers ""Your request was blocked"", so the quote could not be confirmed"
+B27-R24,fact: route / source_link,https://diariodorio.com/historias-do-rio-de-janeiro/2026/12/01/inaugurada-ha-172-anos-primeira-ferrovia-do-brasil-tinha-145-km-e-comecava-num-porto-em-mage.html,https://www.estacoesferroviarias.com.br/efl_rj_petropolis/guia.htm,"diariodorio.com answers ""Your request was blocked"", so the quote could not be confirmed; re-sourced"
+B27-R24,fact: route / source_type,newspaper,enthusiast site,"diariodorio.com answers ""Your request was blocked"", so the quote could not be confirmed; re-sourced"
+B27-R24,fact: route / exact_quote,"Com 14,5 quilômetros de extensão, a linha partia de um porto às margens da Baía de Guanabara","ligando o porto de Mauá, no ""fundo"" da baía de Guanabara, a Fragoso, estação situada a cerca de 14 km","diariodorio.com answers ""Your request was blocked"", so the quote could not be confirmed; re-sourced"
+B27-R24,fact: route / english_translation,"With a length of 14.5 kilometres, the line started from a port on the shore of Guanabara Bay","linking the port of Mauá, at the ""back"" of Guanabara Bay, to Fragoso, a station about 14 km away","diariodorio.com answers ""Your request was blocked"", so the quote could not be confirmed; re-sourced"
+B27-R24,fact: opened / source_link,https://diariodorio.com/historias-do-rio-de-janeiro/2026/12/01/inaugurada-ha-172-anos-primeira-ferrovia-do-brasil-tinha-145-km-e-comecava-num-porto-em-mage.html,https://www.estacoesferroviarias.com.br/efl_rj_petropolis/guia.htm,"diariodorio.com answers ""Your request was blocked"", so the quote could not be confirmed; re-sourced"
+B27-R24,fact: opened / source_type,newspaper,enthusiast site,"diariodorio.com answers ""Your request was blocked"", so the quote could not be confirmed; re-sourced"
+B27-R24,fact: opened / exact_quote,"Em 30 de abril de 1854, na presença do imperador Dom Pedro II",Em 30 de abril de 1854 foi solenemente inaugurado o tráfego da 1ª secção dessa estrada,"diariodorio.com answers ""Your request was blocked"", so the quote could not be confirmed; re-sourced"
+B27-R24,fact: opened / english_translation,"On 30 April 1854, in the presence of Emperor Pedro II",On 30 April 1854 traffic on the first section of this railway was solemnly opened,"diariodorio.com answers ""Your request was blocked"", so the quote could not be confirmed; re-sourced"
+B27-S28,fact: interior_features,,added: railway museum in the former goods shed next to the station (opened 1981),"re-sourced from the refused page to the photo page text, opened live"
+B27-S28,interior_features,,railway museum in the former goods shed next to the station (opened 1981),"re-sourced from the refused page to the photo page text, opened live"
+B27-S28,fact: main_industries,,added: railway workshops,"re-sourced from the refused page to the photo page text, opened live; describes the maintenance workshops"
+B27-S28,main_industries,,railway workshops,"re-sourced from the refused page to the photo page text, opened live"
+B27-S28,fact: exterior_materials,,added: platform cover with an iron structure,missed on the opened page
+B27-S28,exterior_materials,"roundhouse (rotunda) in the yard, photographed 2003","roundhouse (rotunda) in the yard, photographed 2003; platform cover with an iron structure",missed on the opened photo page
+B27-S29,fact: exterior_materials,,added: French-tile roof; platform canopy edged with fretted timber,missed on the opened page
+B27-S29,exterior_materials,,French-tile roof; platform canopy edged with fretted timber,missed on the opened photo page
+B27-S31-P01,rolling_stock,two dark red wooden-style coaches; flat wagon,two faded red wooden-style coaches; flat wagon,coaches look faded red in the picture
+B27-S19-P01,other_details,"taken 8 March 2018; seen only as a small preview on the category page because the large picture did not load; status doubtful: free for any use with credit, but the camera data says copyright protected with use agreed for the ministry and its partners; palm and taller town buildings behind","taken 8 March 2018; status doubtful: free for any use with credit, but the camera data says copyright protected with use agreed for the ministry and its partners; palm and taller town buildings behind",large picture seen live
+B27-S19-P01,rolling_stock,,"one old passenger coach, dark blue below and cream above, by the platform",seen in the large picture
+B27-S22-P01,other_details,"taken 20 January 2018; four clock faces, two in view; lattice wire frames across the tracks; wooded hills in cloud",taken 20 January 2018; clock faces on the sides in view; lattice wire frames across the tracks; wooded hills in cloud,number of faces was a guess
+B27-S09,use_today,"Train Museum (September 2026); one of the ways into Recife metro station (undated page); museum since 1971, at first while still a station","Train Museum (September 2026); one of the ways into Recife metro station (undated page); museum since 1971, while trains still used it at the start",wording; no superlative word
+B27-S26,build note: materials,smooth pale floor,pale floor of small paving blocks,floor pattern seen in the picture
+B27-S27,fact: use_today / source_link,https://tribunaonline.com.br/_/160878,https://tribunaonline.com.br/coluna/contemporaneo/tribunalivre/teremos-o-nosso-museu-de-volta/,old address redirects here
+B27-S27,fact: exterior_materials / source_link,https://tribunaonline.com.br/_/160878,https://tribunaonline.com.br/coluna/contemporaneo/tribunalivre/teremos-o-nosso-museu-de-volta/,old address redirects here
+B27-S04,coordinates,,not added,offered position comes from a Commons category page that was not confirmed as the station position
+B27-S05,coordinates,,not added,offered position comes from a iPatrimônio map marker that was not confirmed as the station position
+B27-S06,coordinates,,not added,offered position comes from a iPatrimônio map marker that was not confirmed as the station position
+B27-S07,coordinates,,not added,offered position comes from a Commons category page that was not confirmed as the station position
+B27-S10,coordinates,,not added,offered position comes from a Commons category page that was not confirmed as the station position
+B27-S11,coordinates,,not added,offered position comes from a camera position of the photo that was not confirmed as the station position
+B27-S29,coordinates,,not added,offered position comes from a Commons category page that was not confirmed as the station position
+B27-S05-P01,photo,,not seen live,"page text and licence read live, but the picture itself was hidden behind a pop-up"
+B27-S16-P01,licence,,not seen live,"page opened, licence line did not load; photo stays DO NOT USE"

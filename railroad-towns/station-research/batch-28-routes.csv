@@ -1,0 +1,17 @@
+route_id,route,railroad,station_ids,towns,opened,closed,status_today
+B28-R01,"Ferrocarril Carlos Antonio López main line, Asunción to Encarnación","Ferrocarril Carlos Antonio López; Paraguay Central Railway Company (English company, 1910)",B28-S28; B28-S29; B28-S30; B28-S31; B28-S32; B28-S33; B28-S34; B28-S35; B28-S36; B28-S37; B28-S38; B28-S39,"Asunción; Luque; Ypacaraí; Pirayú, Paraguarí; Cerro León, Pirayú, Paraguarí; Paraguarí; Escobar, Paraguarí; Sapucai, Paraguarí; Ybytymí, Paraguarí; Villarrica, Guairá; Carmen del Paraná, Itapúa; Encarnación, Itapúa","1911 (to Encarnación, per ABC Color 2021); 1913 (to Encarnación, per ABC Color 2025); 1861-10-21 (Asunción to Trinidad)",1999 (passenger train),
+B28-R02,Binational train from Encarnación over the San Roque González de Santa Cruz bridge,Ferrocarriles del Paraguay SA (Fepasa),B28-S40,"Encarnación, Itapúa",2014,,open (checked 2026-12-26)
+B28-R03,San José de Mayo to Rosario and Puerto Sauce line,Ferrocarril Central del Uruguay,B28-S20,"Mal Abrigo, San José",1899-08,,
+B28-R04,Mal Abrigo to Mercedes line,,B28-S20,"Mal Abrigo, San José",begun three years after the 1899 line,,
+B28-R05,Salto to Itapebí and Santa Rosa line,Ferrocarril del Noreste (as named in the resolution),B28-S22,Salto,1874 (Salto to Itapebí); 1875 (to Santa Rosa),,
+B28-R06,Algorta to Fray Bentos branch,Midland Uruguay Railway,B28-S23,Fray Bentos,"1911-08-17 (whole branch, per Wikipedia); 1910 (railway brought to Fray Bentos, per the monument resolution)",,
+B28-R07,Durazno to Trinidad line,State-owned line,B28-S24,"Trinidad, Flores",1915-08,,
+B28-R08,Maldonado to Punta del Este line,AFE (after English-owned railways),B28-S27,"Punta del Este, Maldonado",1930-01-01,1982-11-28,
+B28-R09,Constitución (Buenos Aires) to Mar del Plata line,Buenos Aires Great Southern Railway; Trenes Argentinos Operaciones today,B28-S01; B28-S07,"Buenos Aires; Mar del Plata, Buenos Aires Province",1886-09-26 (trains to an earlier Mar del Plata station),,open (checked 2026-12-26)
+B28-R10,"Mitre lines from Retiro: commuter trains to José León Suárez, Tigre and Bartolomé Mitre, long-distance trains to Rosario and Tucumán",Trenes Argentinos,B28-S02,Buenos Aires,,,open (checked 2026-12-26)
+B28-R11,Buenos Aires to Rosario branch through Vagues,Ferrocarril Central Argentino,B28-S11,"Vagues, Buenos Aires Province",,,
+B28-R12,Rosario to Rafaela and Córdoba line,Córdoba Central Railway,B28-S10,"Rosario, Santa Fe Province",,1952 (passengers from Rosario Central Córdoba),
+B28-R13,"Central Chubut Railway, Puerto Madryn to Trelew, Gaiman, Dolavon and Las Plumas",Ferrocarril Central del Chubut (Central Chubut Railway),B28-S13; B28-S14,"Trelew, Chubut Province; Gaiman, Chubut Province",1888-11-11 (Puerto Madryn to Trelew); 1908-12-31 (to Gaiman); 1915-10-12 (to Dolavon),1958 (per Wikipedia); 1961 (per a tourism site),
+B28-R14,"Branch C-14 (Huaytiquina railway), Salta to Socompa",Ferrocarriles del Estado,B28-S17,"San Antonio de los Cobres, Salta Province","1929-07 (Salta to San Antonio de los Cobres); 1948-02-20 (whole line, official opening in Argentina)",,
+B28-R15,San Cristóbal to Santa Fe branch,Ferrocarril Central Norte,B28-S16,"Laguna Paiva, Santa Fe Province",,,
+B28-R16,University train of La Plata,,B28-S05,"La Plata, Buenos Aires Province",2013,,open (checked 2026-12-26)

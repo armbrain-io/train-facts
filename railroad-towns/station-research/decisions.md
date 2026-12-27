@@ -130,3 +130,12 @@ Kept 20 stations and 10 routes; no station records removed. Checker: 45 facts co
 
 ## Dec 25 2026, 2:01 PM CT - Batch 25 (Mexico) done; today's 3 batches used
 Kept 26 stations and 17 routes; no station records removed. Checker: 151 facts corrected, 48 added, 14 removed; 35 photos kept, 2 corrected, 5 DO NOT USE. 7 photo pages were not reopened live (Commons "Too many requests"), 3 INAH register entries showed "Website is Offline", and several PDFs were read by web fetch only. Facts whose only sources refused the browser were removed. For later batches: space Commons photo pages about 110 seconds apart.
+
+## Dec 26 2026, 10:40 AM CT - Batch 26 (Central America, Caribbean, northern South America) done
+Kept 36 stations and 14 routes; none removed. Checker: 164 facts corrected, 55 added, 10 removed; 2 photos removed (no town named; no date). 14 stations have an empty status. 14 Commons photo pages were not reopened by the checker (the photo helper had viewed them); their author, date and licence were rechecked through Commons' public data interface in one request. From here on: a page not reopened is logged as not reopened, and no other address or interface stands in for it after a refusal. No record for the Dominican Republic, Honduras, Belize, French Guiana or Curacao (no good enough page opened).
+
+## Dec 26 2026, 1:22 PM CT - Batch 27 (Brazil) done
+Kept 40 stations and 31 routes; none removed. Checker: about 117 facts corrected, 55 added, 15 removed (736 now). 23 stations have an empty status. Sites that refused access were not retried; their facts were re-sourced or removed. Photos: 1 OK, 14 OK share-alike, 20 DO NOT USE; 8 stations have no photo (short searches).
+
+## Dec 26 2026, 4:32 PM CT - Batch 28 (Argentina, Uruguay, Paraguay) done; batches 26-28 finished today
+Kept 40 stations and 16 routes; none removed. Checker: 150 facts corrected, 43 added, 19 removed (506 now). 20 stations have an empty status. Photo B28-S08-P01 set to DO NOT USE (card says reproduction is forbidden). PDFs from several stations were read by web fetch only; one Uruguayan museum page timed out; 16 DO NOT USE article pictures were not compared again. Blocked sites were not retried.
