@@ -21,8 +21,10 @@ Sourced railroad money and cargo figures, 1830 to today, for game designers: fre
 | `batch-NNN-game-notes.csv` | What drove prices, by country and decade, resting only on the listed record IDs |
 | `batch-NNN-check.csv` | Every change made by the independent check |
 | `leads-NNN.csv` | Promising sources not yet used |
+| `reuse-terms.csv` | Records whose source site has reuse terms to check before commercial use |
 
 Record IDs are `RATE`, `FARE`, `WAGE`, `COST`, `ACCT` or `SHIP`, then batch and record number (`RATE-007-012` is batch 7, record 12). IDs are never reused or renumbered.
 
 ## Source notices
 - Figures cited to gazzettaufficiale.it come from the Gazzetta Ufficiale della Repubblica Italiana. The web text is not the authentic version and is free of charge.
+- Rows listed in `reuse-terms.csv` cite documents on a World Bank site whose terms allow non-commercial use only unless stated otherwise. Check that list before using those rows in a commercial product.
