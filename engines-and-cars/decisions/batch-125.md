@@ -1,0 +1,153 @@
+
+## Checking (2026-12-27 07:50 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-125-check.csv. No record was removed.
+- 29 records have a usable picture. RS-125-012, 013 and 014 have only DO NOT USE links.
+- RS-125-002 to 015 rest mostly or wholly on Wikipedia text, much of it read through Austria-Forum. No museum, maker or operator data sheet could be opened for them.
+- Where sources disagree, both figures are stated.
+
+## Calls and gaps by record
+
+- RS-125-001: Weight is the 1926 journal's adhesion weight; that all axles are driven is stated by the C + C description.
+- RS-125-001: The journal scan is OCR text with misreadings; quotes were kept to clean pieces.
+- RS-125-001: The class was later given new, more modern bodies (Wikipedia); top speed was not found in an allowed source.
+- RS-125-001: ICOMOS journal page at Heidelberg returned a bot-protection page and was skipped.
+- RS-125-001: searched, none found: left side, right side, rear, cab, interior, drawing
+- RS-125-001 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-002: Only Wikipedia text (partly via Austria-Forum's AustriaWiki copy) was found open for most figures; no museum, maker or operator data sheet could be opened.
+- RS-125-002: Deutsches Museum's archive title calls 1060.004 a '1D-Lokomotive'; Wikipedia gives 1'C, which is used here.
+- RS-125-002: The three Pressburg line engines were ordered in 1914 according to Wikipedia; last_built left empty because the build date itself is not quoted.
+- RS-125-002: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-125-002 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-003: Only Wikipedia text (partly via Austria-Forum's AustriaWiki copy) was found open for most figures; no museum, maker or operator data sheet could be opened.
+- RS-125-003: Both sub-series are kept in one record because the source treats them as one design.
+- RS-125-003: 1089.06 is reported at Sinsheim and 1189.09 as a monument at Wolfurt; not put in the field because the wording is about the past or needs checking.
+- RS-125-003: searched, none found: left side, front, rear, cab, interior, drawing
+- RS-125-003 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-004: Only Wikipedia text (partly via Austria-Forum's AustriaWiki copy) was found open for most figures; no museum, maker or operator data sheet could be opened.
+- RS-125-004: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-125-004 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-004 (pictures): A picture titled 1073 20 was left out: the part number seen on it did not match.
+- RS-125-005: Only Wikipedia text (partly via Austria-Forum's AustriaWiki copy) was found open for most figures; no museum, maker or operator data sheet could be opened.
+- RS-125-005: Both sub-series are kept in one record because the source treats them as one design.
+- RS-125-005: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-125-005 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-006: Only Wikipedia text (partly via Austria-Forum's AustriaWiki copy) was found open for most figures; no museum, maker or operator data sheet could be opened.
+- RS-125-006: The follow-on class was the BBÖ 1670, but it was ordered instead of more 1570s rather than replacing them, so replaced_by is empty.
+- RS-125-006: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-125-006 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-007: Only Wikipedia text (partly via Austria-Forum's AustriaWiki copy) was found open for most figures; no museum, maker or operator data sheet could be opened.
+- RS-125-007: 1670.21 is reported as a heating unit at Knittelfeld; not counted as kept by a museum or society.
+- RS-125-007: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-125-007 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-008: Only Wikipedia text (partly via Austria-Forum's AustriaWiki copy) was found open for most figures; no museum, maker or operator data sheet could be opened.
+- RS-125-008: The page says the short build 'would tend' to unsteady running (a conditional wording), so known_faults is left empty.
+- RS-125-008: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-125-008 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-009: Only Wikipedia text (partly via Austria-Forum's AustriaWiki copy) was found open for most figures; no museum, maker or operator data sheet could be opened.
+- RS-125-009: 'Vorspann' means a pilot engine in front of the train; the row says pilot work.
+- RS-125-009: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-125-009 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-010: Only Wikipedia text (partly via Austria-Forum's AustriaWiki copy) was found open for most figures; no museum, maker or operator data sheet could be opened.
+- RS-125-010: The page cites a Strasshof museum page for 1245.04; that page did not turn up in searches and was not opened.
+- RS-125-010: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-125-010 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-011: Only Wikipedia text (partly via Austria-Forum's AustriaWiki copy) was found open for most figures; no museum, maker or operator data sheet could be opened.
+- RS-125-011: The page's text names AEG for the electrical part of the first three engines, its table names ELIN; both kept.
+- RS-125-011: The page's table gives 1988 for the end of class 1061 but its text gives 1 April 1993; the text's exact date is used.
+- RS-125-011: 27 is the sum of the three lots the page gives.
+- RS-125-011: Lienz museum article (Land Tirol PDF) dates 1161.020-1 to 1942; Wikipedia dates the last six to 1940 and 1941.
+- RS-125-011: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-125-011 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-012: Only Wikipedia text (partly via Austria-Forum's AustriaWiki copy) was found open for most figures; no museum, maker or operator data sheet could be opened.
+- RS-125-012: Whether anything of the snow plough survives is not stated.
+- RS-125-012: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-125-012 (pictures): The tag is PD-old-70 with a named photographer, but the source is only "scan" and nothing covers other countries, so not for use.
+- RS-125-013: Only Wikipedia text (partly via Austria-Forum's AustriaWiki copy) was found open for most figures; no museum, maker or operator data sheet could be opened.
+- RS-125-013: The quote on Kandó describes the 1923 test locomotive that led to this design.
+- RS-125-013: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-125-013 (pictures): The tag is PD-old-70 with a named photographer, but the source is only "scan" and nothing covers other countries, so not for use.
+- RS-125-014: Only Wikipedia text (partly via Austria-Forum's AustriaWiki copy) was found open for most figures; no museum, maker or operator data sheet could be opened.
+- RS-125-014: Not to be confused with the later ÖBB class 1180, which is the renumbered BBÖ 1080.1 (RS-125-005).
+- RS-125-014: The quote on Kandó describes the 1923 test locomotive that led to this design.
+- RS-125-014: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-125-014 (pictures): The tag is PD-old-70 with a named photographer, but the source is only "scan" and nothing covers other countries, so not for use.
+- RS-125-015: Only Wikipedia text (partly via Austria-Forum's AustriaWiki copy) was found open for most figures; no museum, maker or operator data sheet could be opened.
+- RS-125-015: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-125-015 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-016: Only Wikipedia text (partly via Austria-Forum's AustriaWiki copy) was found open for most figures; no museum, maker or operator data sheet could be opened.
+- RS-125-016: Kept apart from RS-026-014 (the German-built E 18) because these eight were ordered by Austria, built at Floridsdorf and geared differently.
+- RS-125-016: The maker is named SGP on the club page although that firm name is later than the build date; Floridsdorf is the works in both sources.
+- RS-125-016: Axle layout, sizes and power are left empty: the page gives them only for the class as a whole.
+- RS-125-016: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-125-016 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-016 (pictures): No. 1018.101 was looked at and left out: it is not one of the Austrian engines in the record.
+- RS-125-017: Museum data-table cells quoted exactly as printed, without their labels; length = Länge über Puffer (over buffers), weight = Dienstgewicht (in working order), single figures are for the museum's engine.
+- RS-125-017: Renumbering: 1170.301 became 1040.01 in 1953.
+- RS-125-017: The country/railroad quotes come from the industry-association document and the museum page; renumbered from 1170.3 to 1040 in 1953.
+- RS-125-017: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-125-017 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-018: Museum data-table cells quoted exactly as printed, without their labels; length = Länge über Puffer (over buffers), weight = Dienstgewicht (in working order), single figures are for the museum's engine.
+- RS-125-018: Maker is the one listed for 1041 001; other engines may have had other electrical firms.
+- RS-125-018: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-125-018 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-019: Museum data-table cells quoted exactly as printed, without their labels; length = Länge über Puffer (over buffers), weight = Dienstgewicht (in working order), single figures are for the museum's engine.
+- RS-125-019: The museum also lists 1141 022-2 (page seen in its collection list, not opened).
+- RS-125-019: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-125-019 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-020: Museum data-table cells quoted exactly as printed, without their labels; length = Länge über Puffer (over buffers), weight = Dienstgewicht (in working order), single figures are for the museum's engine.
+- RS-125-020: Last year built: the Strasshof museum gives 1955-1958; another museum page (Lette) says the twenty were delivered between 1955 and 1956. The Strasshof figure is in the row.
+- RS-125-020: The museum also lists 1010 011-3 (seen in its collection list, not opened).
+- RS-125-020: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-125-020 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-021: Museum data-table cells quoted exactly as printed, without their labels; length = Länge über Puffer (over buffers), weight = Dienstgewicht (in working order), single figures are for the museum's engine.
+- RS-125-021: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-125-021 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-022: Museum data-table cells quoted exactly as printed, without their labels; length = Länge über Puffer (over buffers), weight = Dienstgewicht (in working order), single figures are for the museum's engine.
+- RS-125-022: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-125-022 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-022 (pictures): A 1970 picture titled 1062.03 was left out: its number cannot be read.
+- RS-125-023: Museum data-table cells quoted exactly as printed, without their labels; length = Länge über Puffer (over buffers), weight = Dienstgewicht (in working order), single figures are for the museum's engine.
+- RS-125-023: The ÖBB first numbered these 4061 as railcars; recorded as a locomotive because the museum calls it a Lok / E-Lok.
+- RS-125-023: Figures are for 1046 016 as rebuilt in 1990.
+- RS-125-023: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-125-023 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-024: The 1142 data-sheet cells are quoted without their labels.
+- RS-125-024: Wikipedia gives both 257 and 258 built; the trade magazine's 257 is used.
+- RS-125-024: Railway Magazine page undated in the copy opened; a caption on it is dated December 2016.
+- RS-125-024: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-125-024 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-025: The museum gives 126 built, 1974-1987, which counts only the first number series; the operator's 217 covers both.
+- RS-125-025: 1144 data-sheet cells are quoted without their labels.
+- RS-125-025: The museum text says 1044.01 was the most powerful four-axle electric loco in the world when new (its claim, not in the row).
+- RS-125-025: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-125-025 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-026: Data-sheet cells are quoted exactly as printed, without their labels (length = Länge über Puffer, weight = Dienstgewicht, speed = Zugelassene Höchstgeschwindigkeit, force = Anfahrzugkraft).
+- RS-125-026: The operator's list skips 1063 005 and 006, so the number delivered new may have been higher; the row says what is counted.
+- RS-125-026: searched, none found: left side, right side, rear, three-quarter, cab, interior, drawing
+- RS-125-026 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-027: Data-sheet cells are quoted exactly as printed, without their labels (length = Länge über Puffer, weight = Dienstgewicht, speed = Zugelassene Höchstgeschwindigkeit, force = Anfahrzugkraft).
+- RS-125-027: searched, none found: right side, front, rear, three-quarter, cab, interior, drawing
+- RS-125-027 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-028: Data-sheet cells are quoted exactly as printed, without their labels (length = Länge über Puffer, weight = Dienstgewicht, speed = Zugelassene Höchstgeschwindigkeit, force = Anfahrzugkraft).
+- RS-125-028: searched, none found: right side, front, rear, three-quarter, cab, interior, drawing
+- RS-125-028 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-029: Top speed: the audit office says 160 km/h, Wikipedia 175 km/h; the government figure is in the row.
+- RS-125-029: Maker, wheel arrangement and length rest on Wikipedia; the audit report does not name the makers.
+- RS-125-029: Later history (withdrawal 2016, Romania, return in 2018, Tanzania 2021) rests on Wikipedia; its sentence that all engines went to Romania does not fit its own note that 001 stayed at Linz.
+- RS-125-029: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-125-029 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-030: Data-sheet cells are quoted exactly as printed, without their labels (length = Länge über Puffer, weight = Dienstgewicht, speed = Zugelassene Höchstgeschwindigkeit, force = Anfahrzugkraft).
+- RS-125-030: Order price: Railway Gazette printed 3 billion schillings when the order was placed and 2.7 billion later; the later figure is in the row.
+- RS-125-030: The operator lists 50 of Class 1016, although the first order was for 75 Taurus engines.
+- RS-125-030: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-125-030 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-031: Data-sheet cells are quoted exactly as printed, without their labels (length = Länge über Puffer, weight = Dienstgewicht, speed = Zugelassene Höchstgeschwindigkeit, force = Anfahrzugkraft).
+- RS-125-031: The same design for Hungary is not counted here.
+- RS-125-031: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-125-031 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-125-032: Data-sheet cells are quoted exactly as printed, without their labels (length = Länge über Puffer, weight = Dienstgewicht, speed = Zugelassene Höchstgeschwindigkeit, force = Anfahrzugkraft).
+- RS-125-032: The record run hauled one dynamometer car with an engine only slightly changed, on the Nürnberg-Ingolstadt line in Germany.
+- RS-125-032: The journal prints the record date as September 2; the year comes from its issue date, October 1 2006.
+- RS-125-032: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-125-032 (pictures): License and author taken from the Commons data service, not from the full file page.

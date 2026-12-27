@@ -21,6 +21,7 @@ RS-126-001,retired,2008 (last one),,2008,https://www.spoorwegmuseum.nl/?p=6412,m
 RS-126-001,why_replaced,fall in rail goods traffic in the 1970s and later new safety requirements,,,https://www.spoorwegmuseum.nl/?p=6412,museum,New safety requirements signalled the end of the line for the shunting engines,
 RS-126-001,why_replaced,fall in rail goods traffic in the 1970s,,,https://www.spoorwegmuseum.nl/?p=6412,museum,"Goods transport by rail declined drastically in the 1970s, and with it the use of locomotors as well.",
 RS-126-001,survivors_today,"about 70, as stated by the Spoorwegmuseum (page checked 2026-12-27)",,,https://www.spoorwegmuseum.nl/?p=6412,museum,Some 70 of these engines remain today.,
+RS-126-001,number_built,168 (VSM table),,,https://stoomtrein.org/en/collectie/ns-100-200-300-serie/,preserved railway,168,
 RS-126-002,name,NS Class 400 (Grote Sik),,,https://en.wikipedia.org/wiki/NS_Class_400,Wikipedia,"The Nederlandse Spoorwegen (NS) Class 400 was a derivative of the successful Class 200, also built for shunting duties.",
 RS-126-002,kind,diesel,,,https://en.wikipedia.org/wiki/NS_Class_400,Wikipedia,Diesel-electric,
 RS-126-002,country,Netherlands,,,https://en.wikipedia.org/wiki/NS_Class_400,Wikipedia,"The Nederlandse Spoorwegen (NS) Class 400 was a derivative of the successful Class 200, also built for shunting duties.",
@@ -40,6 +41,7 @@ RS-126-002,what_it_pulled,shunting work,,,https://en.wikipedia.org/wiki/NS_Class
 RS-126-002,known_faults,generally unsuccessful,,,https://en.wikipedia.org/wiki/NS_Class_400,Wikipedia,"Unlike their predecessors, they were generally unsuccessful and in 10 years were replaced by the larger Series 500 and 600.",
 RS-126-002,retired,1958 to 1961,,,https://en.wikipedia.org/wiki/NS_Class_400,Wikipedia,1958-1961,
 RS-126-002,replaced_by,NS 500 and 600 series,,,https://en.wikipedia.org/wiki/NS_Class_400,Wikipedia,"Unlike their predecessors, they were generally unsuccessful and in 10 years were replaced by the larger Series 500 and 600.",
+RS-126-002,survivors_today,none: all scrapped (page copy of 2026-12-21),,,https://en.wikipedia.org/wiki/NS_Class_400,Wikipedia,All scrapped,
 RS-126-003,name,NS 500 series,,,https://www.spoorwegmuseum.nl/?p=6411,museum,The NS donated the 508 to the Railway Museum in 1975.,
 RS-126-003,name,NS 500 series,,,https://stoomtrein.org/en/collectie/ns-500-600-serie/,preserved railway,De 500-serie kwam daarmee uit op 45 exemplaren.,The 500 series thus came to 45 engines.
 RS-126-003,kind,diesel,,,https://en.wikipedia.org/wiki/NS_Class_600,Wikipedia,"a Class 500 has a ""6K"" diesel engine of 350 hp (260 kW) and only an engine brake.",
@@ -58,11 +60,14 @@ RS-126-003,weight,"47,000 kg",kg,,https://www.spoorwegmuseum.nl/?p=6411,museum,4
 RS-126-003,power,350 hp,hp,,https://en.wikipedia.org/wiki/NS_Class_600,Wikipedia,"a Class 500 has a ""6K"" diesel engine of 350 hp (260 kW) and only an engine brake.",
 RS-126-003,top_speed,32 km/h (source does not say design or service),km/h,,https://www.spoorwegmuseum.nl/?p=6411,museum,32 km/u,32 km/h
 RS-126-003,fuel_or_current,diesel-electric,,,https://stoomtrein.org/en/collectie/ns-500-600-serie/,preserved railway,Diesel-elektrisch,diesel-electric
-RS-126-003,what_it_pulled,shunting at larger stations,,,https://www.spoorwegmuseum.nl/?p=6411,museum,"Due to their low maximum speed, these huge and strong locomotives were primarily suited for shunting purposes",
-RS-126-003,known_faults,low maximum speed; early engines had only a locomotive brake,,,https://www.spoorwegmuseum.nl/?p=6411,museum,"Due to their low maximum speed, these huge and strong locomotives were primarily suited for shunting purposes",
-RS-126-003,known_faults,"only a locomotive brake, no train brake",,,https://stoomtrein.org/en/collectie/ns-500-600-serie/,preserved railway,De locomotieven hadden slechts een locomotiefrem.,The locomotives had only a locomotive brake.
+RS-126-003,what_it_pulled,shunting at larger stations,,,https://www.spoorwegmuseum.nl/?p=6411,museum,strong locomotives were primarily suited for shunting purposes at major stations.,
+RS-126-003,known_faults,low maximum speed; only a locomotive brake,,,https://www.spoorwegmuseum.nl/?p=6411,museum,"Due to their low maximum speed, these huge and strong locomotives were primarily suited for shunting purposes",
+RS-126-003,known_faults,"only a locomotive brake, which gave trouble when braking heavier trains",,,https://stoomtrein.org/en/collectie/ns-500-600-serie/,preserved railway,"De locomotieven hadden slechts een locomotiefrem, wat bij zwaardere treinen nogal eens problemen opleverde bij het remmen.","The locomotives had only a locomotive brake, which fairly often caused problems when braking heavier trains."
 RS-126-003,survivors_today,508 and 512 (Spoorwegmuseum) and 532 (VSM) named; total not stated (page checked 2026-12-27),,,https://www.spoorwegmuseum.nl/?p=6411,museum,The NS donated the 508 to the Railway Museum in 1975.,
 RS-126-003,survivors_today,532 listed serviceable at the VSM (page checked 2026-12-27),,,https://stoomtrein.org/en/collectie/ns-500-600-serie/,preserved railway,Bedrijfsvaardig,serviceable
+RS-126-003,number_built,35 (VSM table),,,https://stoomtrein.org/en/collectie/ns-500-600-serie/,preserved railway,35 stuks,35 units
+RS-126-003,power,400 pk (VSM table),pk,,https://stoomtrein.org/en/collectie/ns-500-600-serie/,preserved railway,400 pk,400 hp
+RS-126-003,railroad,ten bought from army stock by the NS after the war,,,https://www.spoorwegmuseum.nl/?p=6411,museum,the NS bought ten of them from the army surplus depot.,
 RS-126-004,name,NS Class 600,,,https://ribblesteam.org.uk/exhibits/diesel/english-electric-vf2160-d350-1956-663,preserved railway,The Nederlandse Spoorwegen (NS) bought sixty-five Class 600 diesel shunters (numbered 601-665).,
 RS-126-004,kind,diesel,,,https://ribblesteam.org.uk/exhibits/diesel/english-electric-vf2160-d350-1956-663,preserved railway,The Nederlandse Spoorwegen (NS) bought sixty-five Class 600 diesel shunters (numbered 601-665).,
 RS-126-004,country,Netherlands,,,https://ribblesteam.org.uk/exhibits/diesel/english-electric-vf2160-d350-1956-663,preserved railway,"1956 English Electric built, Nederland Spoorwagen (NS, Dutch Railways) class 600 number 663.",
@@ -82,27 +87,10 @@ RS-126-004,top_speed,30 km/h (source does not say design or service),km/h,,https
 RS-126-004,fuel_or_current,diesel-electric,,,https://stoomtrein.org/en/collectie/ns-500-600-serie/,preserved railway,Diesel-elektrisch,diesel-electric
 RS-126-004,what_it_pulled,shunting work; VSM No. 636 also works engineering trains,,,https://stoomtrein.org/en/collectie/ns-500-600-serie/,preserved railway,De 636 wordt regelmatig ingezet voor rangeertreinen en werktreinen,The 636 is regularly used for shunting and works trains
 RS-126-004,retired,early 2000s (by NS),,,https://en.wikipedia.org/wiki/NS_Class_600,Wikipedia,This class was withdrawn by NS in the early 2000s.,
-RS-126-004,survivors_today,"663 at the Ribble Steam Railway, England; 636 and others at the VSM; total not stated (page checked 2026-12-27)",,,https://ribblesteam.org.uk/exhibits/diesel/english-electric-vf2160-d350-1956-663,preserved railway,before being purchased by RSR & returning to Preston.,
+RS-126-004,survivors_today,"663 at the Ribble Steam Railway, England; 636 at the VSM; total not stated (page checked 2026-12-27)",,,https://ribblesteam.org.uk/exhibits/diesel/english-electric-vf2160-d350-1956-663,preserved railway,before being purchased by RSR & returning to Preston.,
 RS-126-004,survivors_today,636 in use at the VSM (page checked 2026-12-27),,,https://stoomtrein.org/en/collectie/ns-500-600-serie/,preserved railway,De 636 wordt regelmatig ingezet voor rangeertreinen en werktreinen,The 636 is regularly used for shunting and works trains
-RS-126-005,name,NS 2000 series,,,https://stoomtrein.org/en/collectie/ns-2000-serie/,preserved railway,zijn de locomotieven omgenummerd in de serie 2000.,the locomotives were renumbered into the 2000 series.
-RS-126-005,kind,diesel,,,https://stoomtrein.org/en/collectie/ns-2000-serie/,preserved railway,Dit waren daarmee de eerste hoofdlijndiesels van de NS.,These were thus the first main-line diesels of the NS.
-RS-126-005,country,Netherlands (class user; type built for the US Army),,,https://stoomtrein.org/en/collectie/ns-2000-serie/,preserved railway,Dit waren daarmee de eerste hoofdlijndiesels van de NS.,These were thus the first main-line diesels of the NS.
-RS-126-005,railroad,"Nederlandse Spoorwegen (NS), taken over from the US Army",,,https://stoomtrein.org/en/collectie/ns-2000-serie/,preserved railway,"maar de NS heeft er 20 overgenomen, welke als serie 600 zijn ingezet.","but the NS took over 20 of them, which were put to work as series 600."
-RS-126-005,maker,Whitcomb,,,https://stoomtrein.org/en/collectie/ns-2000-serie/,preserved railway,Whitcomb,
-RS-126-005,first_built,1944,,1944,https://stoomtrein.org/en/collectie/ns-2000-serie/,preserved railway,In 1944 zijn voor het Amerikaanse leger door de firma Whitcomb 169 locomotieven van het type 65DE19 gebouwd.,In 1944 the Whitcomb company built 169 locomotives of type 65DE19 for the American army.
-RS-126-005,number_built,169 (type 65DE19 for the US Army); 20 of them came to the NS,,,https://stoomtrein.org/en/collectie/ns-2000-serie/,preserved railway,In 1944 zijn voor het Amerikaanse leger door de firma Whitcomb 169 locomotieven van het type 65DE19 gebouwd.,In 1944 the Whitcomb company built 169 locomotives of type 65DE19 for the American army.
-RS-126-005,number_built,20 (taken over by the NS),,,https://stoomtrein.org/en/collectie/ns-2000-serie/,preserved railway,"maar de NS heeft er 20 overgenomen, welke als serie 600 zijn ingezet.","but the NS took over 20 of them, which were put to work as series 600."
-RS-126-005,wheel_arrangement,Bo'Bo',,,https://stoomtrein.org/en/collectie/ns-2000-serie/,preserved railway,Bo’Bo’,
-RS-126-005,length,13040 mm over buffers,mm,,https://stoomtrein.org/en/collectie/ns-2000-serie/,preserved railway,13040 mm,
-RS-126-005,weight,63 t (source does not say empty or loaded),t,,https://stoomtrein.org/en/collectie/ns-2000-serie/,preserved railway,63 ton,63 tonnes
-RS-126-005,power,600 pk,pk,,https://stoomtrein.org/en/collectie/ns-2000-serie/,preserved railway,600 pk,600 metric hp
-RS-126-005,top_speed,65 km/h (source does not say design or service),km/h,,https://stoomtrein.org/en/collectie/ns-2000-serie/,preserved railway,65 km/h,
-RS-126-005,fuel_or_current,diesel-electric,,,https://stoomtrein.org/en/collectie/ns-2000-serie/,preserved railway,Diesel-elektrisch,diesel-electric
-RS-126-005,what_it_pulled,shunting and light goods; oil trains from Schoonebeek to Zwolle,,,https://stoomtrein.org/en/collectie/ns-2000-serie/,preserved railway,De locomotieven werden voornamelijk in de rangeerdienst en lichte goederendienst ingezet,The locomotives were mainly used for shunting and light goods service
-RS-126-005,what_it_pulled,oil trains from Schoonebeek to Zwolle,,,https://stoomtrein.org/en/collectie/ns-2000-serie/,preserved railway,de olietreinen vanuit Schoonebeek naar Zwolle werden door 1 of meerdere multiple geschakelde 2000’en gereden.,the oil trains from Schoonebeek to Zwolle were run by one or more 2000s coupled in multiple.
-RS-126-005,known_faults,"fault-prone Buda engines, replaced after a few years",,,https://stoomtrein.org/en/collectie/ns-2000-serie/,preserved railway,Na enkele jaren zijn de storingsgevoelige motoren van het merk Buda vervangen,After a few years the fault-prone Buda engines were replaced
-RS-126-005,retired,"1960 (whole NS series, scrapped)",,1960,https://stoomtrein.org/en/collectie/ns-2000-serie/,preserved railway,is de hele serie reeds in 1960 afgevoerd en gesloopt.,the whole series was already withdrawn and scrapped in 1960.
-RS-126-005,survivors_today,"no NS engine; US Army No. 8147 of the same type at the VSM, Beekbergen (page checked 2026-12-27)",,,https://stoomtrein.org/en/collectie/ns-2000-serie/,preserved railway,De locomotief is gebouwd met fabrieksnummer 60388 en met nummer 8147 in 1944 aan het Amerikaanse leger geleverd.,The locomotive was built with works number 60388 and delivered to the American army in 1944 as number 8147.
+RS-126-004,name,"Nos. 601-665, later 671-693 with remote control",,,https://en.wikipedia.org/wiki/NS_Class_600,Wikipedia,"601-665 (as delivered), 671-693 (after fitment with remote control)",
+RS-126-004,name,23 later given radio remote control and renumbered 671-693,,,https://ribblesteam.org.uk/exhibits/diesel/english-electric-vf2160-d350-1956-663,preserved railway,"Twenty-three locomotives were later fitted with radio remote-control, and renumbered in the range 671-693.",
 RS-126-006,name,NS 2200 series,,,https://www.spoorwegmuseum.nl/?p=6901,museum,"The 2201-2350 series was intended for use with heavy goods trains, but saw occasional service in passenger transport.",
 RS-126-006,kind,diesel,,,https://www.spoorwegmuseum.nl/?p=6901,museum,the NS ordered 280 diesel-electric locomotives to replace the last of its steam engines,
 RS-126-006,country,Netherlands,,,https://www.spoorwegmuseum.nl/?p=6901,museum,Nederlandsche Spoorwegen (NS),
@@ -124,6 +112,7 @@ RS-126-006,known_faults,"flames from the exhaust when starting, until silencers 
 RS-126-006,known_faults,silencers fitted later,,,https://www.spoorwegmuseum.nl/?p=6901,museum,Mufflers were later installed on the chimneys.,
 RS-126-006,survivors_today,"2215 (Spoorwegmuseum); 2203, 2207, 2233 and 2299 (VSM); total not stated (page checked 2026-12-27)",,,https://www.spoorwegmuseum.nl/?p=6901,museum,The 2215 arrived at the Railway Museum at the start of the 21st century.,
 RS-126-006,survivors_today,"2203, 2207, 2233 and 2299 at the VSM (page checked 2026-12-27)",,,https://stoomtrein.org/en/collectie/ns-2200-2300-serie/,preserved railway,"Dit zijn de 2203, 2207, 2233 en de 2299.","These are the 2203, 2207, 2233 and the 2299."
+RS-126-006,what_it_pulled,up to four could be worked together by one driver,,,https://stoomtrein.org/en/collectie/ns-2200-2300-serie/,preserved railway,Dit wil zeggen dat maximaal vier locomotieven tegelijk door één machinist bediend kon worden.,This means that at most four locomotives could be operated at once by one driver.
 RS-126-007,name,NS 2400 series,,,https://www.spoorwegmuseum.nl/?p=6407,museum,The 2400 series was used to pull freight train.,
 RS-126-007,kind,diesel,,,https://stoomtrein.org/en/collectie/ns-2400-2500-serie/,preserved railway,Tegelijk met de serie 2200 bestelde de NS nog eens 130 diesellocomotieven van de serie 2400.,"Together with the 2200 series, the NS ordered another 130 diesel locomotives of the 2400 series."
 RS-126-007,country,Netherlands,,,https://www.spoorwegmuseum.nl/?p=6407,museum,Nederlandsche Spoorwegen (NS),
@@ -143,27 +132,34 @@ RS-126-007,what_it_pulled,oil trains,,,https://www.spoorwegmuseum.nl/?p=6407,mus
 RS-126-007,retired,from 1982 (withdrawal began),,1982,https://www.spoorwegmuseum.nl/?p=6407,museum,These locomotives began to be taken out of service in 1982.,
 RS-126-007,survivors_today,"2498 (Spoorwegmuseum); 2412, 2459 and 2530 (VSM); total not stated (page checked 2026-12-27)",,,https://www.spoorwegmuseum.nl/?p=6407,museum,NS2498,
 RS-126-007,survivors_today,three at the VSM (page checked 2026-12-27),,,https://stoomtrein.org/en/collectie/ns-2400-2500-serie/,preserved railway,De VSM bezit momenteel drie locomotieven van de 2400-serie.,The VSM currently owns three locomotives of the 2400 series.
+RS-126-007,first_built,1954 (first one in service),,1954,https://stoomtrein.org/en/collectie/ns-2400-2500-serie/,preserved railway,De eerste locomotief kwam in 1954 op de baan.,The first locomotive came onto the line in 1954.
+RS-126-007,retired,50 sold to France for high-speed line building,,,https://stoomtrein.org/en/collectie/ns-2400-2500-serie/,preserved railway,werden 50 locomotieven aan Frankrijk verkocht voor de aanleg van de hogesnelheidslijnen.,50 locomotives were sold to France for the building of the high-speed lines.
+RS-126-007,survivors_today,2412 at the VSM (page checked 2026-12-27),,,https://stoomtrein.org/en/collectie/ns-2400-2500-serie/,preserved railway,De 2412 is in 2009 uit Frankrijk overgekomen,The 2412 came over from France in 2009
+RS-126-007,survivors_today,2459 at the VSM (page checked 2026-12-27),,,https://stoomtrein.org/en/collectie/ns-2400-2500-serie/,preserved railway,De 2459 is uit Frankrijk teruggehaald door de VSM en geheel gereviseerd.,The 2459 was brought back from France by the VSM and fully overhauled.
+RS-126-007,survivors_today,2530 at the VSM (page checked 2026-12-27),,,https://stoomtrein.org/en/collectie/ns-2400-2500-serie/,preserved railway,"De 2530, met als bijnaam De Bisschop, is in 1992 in haar lila kleurstelling bij de VSM gekomen.","The 2530, nicknamed De Bisschop, came to the VSM in 1992 in its lilac colours."
 RS-126-008,name,Staatsmijnen 151-155 (NS 2900 series),,,https://en.wikipedia.org/wiki/NS_Class_2900_(1956),Wikipedia,SM: 151-155 NS: 2901-2905 FEVE: 1421-1425,
-RS-126-008,kind,diesel,,,https://en.wikipedia.org/wiki/NS_Class_2900_(1956),Wikipedia,The NS locomotive series 2900 is a small series of five diesel-electric locomotives,
+RS-126-008,kind,diesel,,,https://www.boekengilde.nl/wp-content/uploads/2024/12/638655-RKU.pdf,book of the day,"in totaal vijf vier-assige dieselelektrische locomotieven geleverd,","a total of five four-axle diesel-electric locomotives were delivered,"
 RS-126-008,country,Netherlands,,,https://en.wikipedia.org/wiki/NS_Class_2900_(1956),Wikipedia,Staatsmijnen in Limburg Nederlandse Spoorwegen Ferrocarriles de Vía Estrecha,
 RS-126-008,railroad,Staatsmijnen in Limburg (Dutch State Mines); later NS and FEVE,,,https://en.wikipedia.org/wiki/NS_Class_2900_(1956),Wikipedia,They were taken over by the NS from the State Mines in 1970.,
 RS-126-008,maker,"Henschel, Kassel, under licence from EMD",,,https://en.wikipedia.org/wiki/NS_Class_2900_(1956),Wikipedia,"built in 1956–1959 by Henschel & Son, since 1957 called Henschel-Werke, in Kassel",
 RS-126-008,maker,EMD licence,,,https://en.wikipedia.org/wiki/NS_Class_2900_(1956),Wikipedia,"under license from the Electro-Motive Division (EMD), part of General Motors.",
-RS-126-008,first_built,1956,,1956,https://en.wikipedia.org/wiki/NS_Class_2900_(1956),Wikipedia,1956-1959,
-RS-126-008,last_built,1959,,1959,https://en.wikipedia.org/wiki/NS_Class_2900_(1956),Wikipedia,1956-1959,
-RS-126-008,number_built,5 (whole series),,,https://en.wikipedia.org/wiki/NS_Class_2900_(1956),Wikipedia,The NS locomotive series 2900 is a small series of five diesel-electric locomotives,
+RS-126-008,first_built,1956,,1956,https://www.boekengilde.nl/wp-content/uploads/2024/12/638655-RKU.pdf,book of the day,In de periode 1956 - 1959 worden door Henschel (tot 1957: Henschel & Sohn en na 1957: Henschel-Werke),"In the period 1956-1959, by Henschel (until 1957 Henschel & Sohn and after 1957 Henschel-Werke)"
+RS-126-008,last_built,1959,,1959,https://www.boekengilde.nl/wp-content/uploads/2024/12/638655-RKU.pdf,book of the day,In de periode 1956 - 1959 worden door Henschel (tot 1957: Henschel & Sohn en na 1957: Henschel-Werke),"In the period 1956-1959, by Henschel (until 1957 Henschel & Sohn and after 1957 Henschel-Werke)"
+RS-126-008,number_built,5 (whole series),,,https://www.boekengilde.nl/wp-content/uploads/2024/12/638655-RKU.pdf,book of the day,"in totaal vijf vier-assige dieselelektrische locomotieven geleverd,","a total of five four-axle diesel-electric locomotives were delivered,"
 RS-126-008,wheel_arrangement,Bo'Bo',,,https://en.wikipedia.org/wiki/NS_Class_2900_(1956),Wikipedia,Bo'Bo',
 RS-126-008,track_gauge,"1,435 mm (4 ft 8+1⁄2 in)",mm,,https://en.wikipedia.org/wiki/NS_Class_2900_(1956),Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
 RS-126-008,length,"14,370 mm over buffers",mm,,https://en.wikipedia.org/wiki/NS_Class_2900_(1956),Wikipedia,"14,370 mm (47 ft 2 in)",
 RS-126-008,weight,74 t (source does not say empty or loaded),t,,https://en.wikipedia.org/wiki/NS_Class_2900_(1956),Wikipedia,74 t (73 long tons; 82 short tons),
 RS-126-008,top_speed,100 km/h at the State Mines; 80 km/h at the NS (service or design not stated),km/h,,https://en.wikipedia.org/wiki/NS_Class_2900_(1956),Wikipedia,SM: 100 km/h (62 mph) NS: 80 km/h (50 mph),
-RS-126-008,fuel_or_current,diesel-electric,,,https://en.wikipedia.org/wiki/NS_Class_2900_(1956),Wikipedia,Diesel-electric,
+RS-126-008,fuel_or_current,diesel-electric,,,https://www.boekengilde.nl/wp-content/uploads/2024/12/638655-RKU.pdf,book of the day,"in totaal vijf vier-assige dieselelektrische locomotieven geleverd,","a total of five four-axle diesel-electric locomotives were delivered,"
 RS-126-008,capacity,"3,028 L fuel",L,,https://en.wikipedia.org/wiki/NS_Class_2900_(1956),Wikipedia,"3,028 L (666 imp gal; 800 US gal)",
 RS-126-008,what_it_pulled,coal trains from the mines at Brunssum and Hoensbroek to Nuth and Stein harbour,,,https://en.wikipedia.org/wiki/NS_Class_2900_(1956),Wikipedia,from the mines in Brunssum and Hoensbroek to Nuth and the harbor in Stein.,
 RS-126-008,what_it_pulled,coal trains,,,https://en.wikipedia.org/wiki/NS_Class_2900_(1956),Wikipedia,pulling coal trains over the mining track,
 RS-126-008,retired,1970-1971 (State Mines); 1975 (NS); 1982 (FEVE),,,https://en.wikipedia.org/wiki/NS_Class_2900_(1956),Wikipedia,1970-1971 (SM) 1975 (NS) 1982 (FEVE),
 RS-126-008,why_replaced,mines closed; the engines were surplus and sold to the NS,,,https://en.wikipedia.org/wiki/NS_Class_2900_(1956),Wikipedia,"Due to the closure of the mines, the locomotives became superfluous and were subsequently sold to the Dutch Railways",
 RS-126-008,survivors_today,none: all scrapped after 1982 (page copy of 2026-12-21),,,https://en.wikipedia.org/wiki/NS_Class_2900_(1956),Wikipedia,the 1421–1425 were taken out of service and scrapped.,
+RS-126-008,maker,Henschel,,,https://www.boekengilde.nl/wp-content/uploads/2024/12/638655-RKU.pdf,book of the day,In de periode 1956 - 1959 worden door Henschel (tot 1957: Henschel & Sohn en na 1957: Henschel-Werke),"In the period 1956-1959, by Henschel (until 1957 Henschel & Sohn and after 1957 Henschel-Werke)"
+RS-126-008,what_it_pulled,trains on the Mijnspoorweg (mine railway),,,https://www.boekengilde.nl/wp-content/uploads/2024/12/638655-RKU.pdf,book of the day,die bestemd zijn voor de treindienst op de Mijnspoorweg.,which are intended for train service on the mine railway.
 RS-126-009,name,NS Class 6400,,,https://www.spoorwegmuseum.nl/?p=6956,museum,"Ultimately, the 6400 series was designed and built by a German manufacturer, Machinenfabrik Kiel (MaK).",
 RS-126-009,kind,diesel,,,https://www.spoorwegmuseum.nl/?p=6956,museum,he was asked to design a new series of diesel-electric freight locomotives.,
 RS-126-009,country,Netherlands,,,https://en.wikipedia.org/wiki/NS_Class_6400,Wikipedia,120 were built by MaK and ABB between 1988 and 1994 for Nederlandse Spoorwegen.,
@@ -183,7 +179,10 @@ RS-126-009,pulling_force,290 kN,kN,,https://en.wikipedia.org/wiki/NS_Class_6400,
 RS-126-009,top_speed,120 km/h (source does not say design or service),km/h,,https://en.wikipedia.org/wiki/NS_Class_6400,Wikipedia,120 km/h (75 mph),
 RS-126-009,fuel_or_current,diesel-electric,,,https://www.spoorwegmuseum.nl/?p=6956,museum,he was asked to design a new series of diesel-electric freight locomotives.,
 RS-126-009,capacity,"2,900 L fuel",L,,https://en.wikipedia.org/wiki/NS_Class_6400,Wikipedia,"2,900 L (640 imp gal; 770 US gal)",
-RS-126-009,what_it_pulled,"goods trains, often in pairs or threes on heavy trains",,,https://en.wikipedia.org/wiki/NS_Class_6400,Wikipedia,The locomotives often work in pairs or in threes on heavy trains.,
+RS-126-009,what_it_pulled,goods trains,,,https://www.spoorwegmuseum.nl/?p=6956,museum,he was asked to design a new series of diesel-electric freight locomotives.,
+RS-126-009,designer,NS designer Niels Greif wanted a cab on both sides; not adopted,,,https://www.spoorwegmuseum.nl/?p=6956,museum,"He envisioned a robust engine with an engine driver’s cab on both sides, but this proved too expensive.",
+RS-126-009,designer,"Niels Greif, NS designer (design model, 1986)",,1986,https://www.spoorwegmuseum.nl/?p=6956,museum,built at the request of NS designer Niels Greif in 1986.,
+RS-126-009,survivors_today,"60 in the DB Cargo fleet, Netherlands and Belgium (August 2022); total not stated",,2022,https://www.alstom.com/nl/press-releases-news/2022/8/alstom-db-cargo-belgium-en-db-cargo-netherlands-ondertekenen-een,maker,voor de vloot van 60 DE-6400 locomotieven die in België en Nederland rijden,for the fleet of 60 DE-6400 locomotives running in Belgium and the Netherlands
 RS-126-010,name,RTM M 67 (ex Maas-Buurtspoorweg EL 103),,,https://rtm-ouddorp.nl/tractievoertuigen/,museum,Ooit gebouwd als postbagagewagen EL103 voor de Maas Buurt Spoorweg.,Once built as post and luggage van EL103 for the Maas Buurt Spoorweg.
 RS-126-010,kind,diesel,,,https://rtm-ouddorp.nl/tractievoertuigen/,museum,diesel-elektrische loc,diesel-electric locomotive
 RS-126-010,country,Netherlands,,,https://rtm-ouddorp.nl/tractievoertuigen/,museum,Heeft tot in 1967 dienst gedaan bij het opbreken van de tramlijn in Rotterdam-Zuid.,Served until 1967 in lifting the tram line in Rotterdam-Zuid.
@@ -193,7 +192,7 @@ RS-126-010,first_built,"1930s (as a diesel locomotive); rebuilt after a fire of 
 RS-126-010,first_built,1949 (museum table year),,1949,https://rtm-ouddorp.nl/tractievoertuigen/,museum,1949,
 RS-126-010,fuel_or_current,"diesel-electric, four motors in two bogies",,,https://rtm-ouddorp.nl/tractievoertuigen/,museum,In de dertigerjaren omgebouwd tot dieselloc (vier elektromotoren in twee draaistellen).,Converted to a diesel locomotive in the 1930s (four electric motors in two bogies).
 RS-126-010,what_it_pulled,"track-lifting work on the tram line in Rotterdam-Zuid, until 1967",,,https://rtm-ouddorp.nl/tractievoertuigen/,museum,Heeft tot in 1967 dienst gedaan bij het opbreken van de tramlijn in Rotterdam-Zuid.,Served until 1967 in lifting the tram line in Rotterdam-Zuid.
-RS-126-010,known_faults,burnt out in 1947 and rebuilt in the old style,,,https://rtm-ouddorp.nl/tractievoertuigen/,museum,"Na de oorlog indienst bij de RTM als M68, helaas uitgebrand in 1947 en opnieuw in oude stijl opgebouwd.","After the war in service with the RTM as M68, unfortunately burnt out in 1947 and built up again in the old style."
+RS-126-010,first_built,burnt out in 1947 and rebuilt in the old style,,,https://rtm-ouddorp.nl/tractievoertuigen/,museum,"Na de oorlog indienst bij de RTM als M68, helaas uitgebrand in 1947 en opnieuw in oude stijl opgebouwd.","After the war in service with the RTM as M68, unfortunately burnt out in 1947 and built up again in the old style."
 RS-126-010,retired,1967,,1967,https://rtm-ouddorp.nl/tractievoertuigen/,museum,Heeft tot in 1967 dienst gedaan bij het opbreken van de tramlijn in Rotterdam-Zuid.,Served until 1967 in lifting the tram line in Rotterdam-Zuid.
 RS-126-010,survivors_today,"kept at the RTM museum, Ouddorp; full overhaul, partly new build, finished in 2009 (page checked 2026-12-27)",,,https://rtm-ouddorp.nl/tractievoertuigen/,museum,"Complete revisie, deels nieuwbouw, afgesloten in 2009.","Complete overhaul, partly new construction, finished in 2009."
 RS-126-011,name,RTM M 1651 'Puttershoek',,,https://rtm-ouddorp.nl/tractievoertuigen/,museum,"Draagt de naam ‘Puttershoek’, maar ook de naam ‘Steenbergen’ komt voor.","Bears the name Puttershoek, but the name Steenbergen also occurs."
@@ -216,18 +215,20 @@ RS-126-012,first_built,1952,,1952,https://rtm-ouddorp.nl/tractievoertuigen/,muse
 RS-126-012,fuel_or_current,diesel-electric,,,https://rtm-ouddorp.nl/tractievoertuigen/,museum,diesel-elektrische loc,diesel-electric locomotive
 RS-126-012,survivors_today,"kept at the RTM museum, Ouddorp; restoration finished in 1988 (page checked 2026-12-27)",,,https://rtm-ouddorp.nl/tractievoertuigen/,museum,In 1967 in het museum en grote revisie/restauratie afgerond in 1988.,To the museum in 1967; major overhaul and restoration finished in 1988.
 RS-126-013,name,Hoogovens (Tata Steel) 900 series,,,https://rollingstockworld.com/locomotives/tata-steel-and-bemo-rail-convert-diesel-locomotive-to-hybrid-traction-in-netherlands/,magazine,The modernisation was carried out on one of the General Electric 900 series diesel locomotives dating from 1963–1971.,
-RS-126-013,kind,diesel,,,https://railwaygazette.com/traction-and-rolling-stock/rebuilt-diesel-battery-hybrid-loco-in-service/67809.article,magazine,Bo-Bo diesel-electric locomotives dating from 1963-71 which are being rebuilt into diesel-battery hybrids.,
-RS-126-013,country,Netherlands,,,https://railwaygazette.com/traction-and-rolling-stock/rebuilt-diesel-battery-hybrid-loco-in-service/67809.article,magazine,NETHERLANDS: Tata Steel's Velsen-Noord plant has put into service the first of 10 General Electric 90 tonne,
-RS-126-013,railroad,"Steelworks railway, Velsen-Noord (Tata Steel, in 2024)",,2024,https://rollingstockworld.com/locomotives/tata-steel-and-bemo-rail-convert-diesel-locomotive-to-hybrid-traction-in-netherlands/,magazine,The four-axle shunting locomotive was put into operation at the Tata Steel steelworks in Velsen-Noord.,
-RS-126-013,maker,General Electric,,,https://railwaygazette.com/traction-and-rolling-stock/rebuilt-diesel-battery-hybrid-loco-in-service/67809.article,magazine,NETHERLANDS: Tata Steel's Velsen-Noord plant has put into service the first of 10 General Electric 90 tonne,
-RS-126-013,first_built,1963,,1963,https://railwaygazette.com/traction-and-rolling-stock/rebuilt-diesel-battery-hybrid-loco-in-service/67809.article,magazine,Bo-Bo diesel-electric locomotives dating from 1963-71 which are being rebuilt into diesel-battery hybrids.,
-RS-126-013,last_built,1971,,1971,https://railwaygazette.com/traction-and-rolling-stock/rebuilt-diesel-battery-hybrid-loco-in-service/67809.article,magazine,Bo-Bo diesel-electric locomotives dating from 1963-71 which are being rebuilt into diesel-battery hybrids.,
-RS-126-013,wheel_arrangement,Bo-Bo,,,https://railwaygazette.com/traction-and-rolling-stock/rebuilt-diesel-battery-hybrid-loco-in-service/67809.article,magazine,Bo-Bo diesel-electric locomotives dating from 1963-71 which are being rebuilt into diesel-battery hybrids.,
-RS-126-013,weight,90 t (source does not say empty or loaded),t,,https://railwaygazette.com/traction-and-rolling-stock/rebuilt-diesel-battery-hybrid-loco-in-service/67809.article,magazine,NETHERLANDS: Tata Steel's Velsen-Noord plant has put into service the first of 10 General Electric 90 tonne,
+RS-126-013,kind,diesel,,,https://railwaygazette.com/traction-and-rolling-stock/rebuilt-diesel-battery-hybrid-loco-in-service/67809.article,magazine,diesel-electric locomotives dating from 1963-71 which are being rebuilt into diesel-battery hybrids.,
+RS-126-013,country,Netherlands,,,https://railwaygazette.com/traction-and-rolling-stock/rebuilt-diesel-battery-hybrid-loco-in-service/67809.article,magazine,NETHERLANDS: Tata Steel’s Velsen-Noord plant has put into service the first of 10 General Electric 90 tonne Bo-Bo,
+RS-126-013,railroad,"Tata Steel, Velsen-Noord (2024)",,2024,https://rollingstockworld.com/locomotives/tata-steel-and-bemo-rail-convert-diesel-locomotive-to-hybrid-traction-in-netherlands/,magazine,The four-axle shunting locomotive was put into operation at the Tata Steel steelworks in Velsen-Noord.,
+RS-126-013,maker,General Electric,,,https://railwaygazette.com/traction-and-rolling-stock/rebuilt-diesel-battery-hybrid-loco-in-service/67809.article,magazine,NETHERLANDS: Tata Steel’s Velsen-Noord plant has put into service the first of 10 General Electric 90 tonne Bo-Bo,
+RS-126-013,first_built,1963,,1963,https://railwaygazette.com/traction-and-rolling-stock/rebuilt-diesel-battery-hybrid-loco-in-service/67809.article,magazine,diesel-electric locomotives dating from 1963-71 which are being rebuilt into diesel-battery hybrids.,
+RS-126-013,last_built,1971,,1971,https://railwaygazette.com/traction-and-rolling-stock/rebuilt-diesel-battery-hybrid-loco-in-service/67809.article,magazine,diesel-electric locomotives dating from 1963-71 which are being rebuilt into diesel-battery hybrids.,
+RS-126-013,wheel_arrangement,Bo-Bo,,,https://railwaygazette.com/traction-and-rolling-stock/rebuilt-diesel-battery-hybrid-loco-in-service/67809.article,magazine,the first of 10 General Electric 90 tonne Bo-Bo,
+RS-126-013,weight,90 t (source does not say empty or loaded),t,,https://railwaygazette.com/traction-and-rolling-stock/rebuilt-diesel-battery-hybrid-loco-in-service/67809.article,magazine,NETHERLANDS: Tata Steel’s Velsen-Noord plant has put into service the first of 10 General Electric 90 tonne Bo-Bo,
 RS-126-013,power,"405 kW (two Cummins engines together, before the hybrid rebuild)",kW,,https://rollingstockworld.com/locomotives/tata-steel-and-bemo-rail-convert-diesel-locomotive-to-hybrid-traction-in-netherlands/,magazine,Bemo Rail of the Netherlands replaced two Cummins engines totalling 405 kW,
-RS-126-013,fuel_or_current,diesel-electric; diesel-battery hybrid after rebuilding from 2024,,,https://railwaygazette.com/traction-and-rolling-stock/rebuilt-diesel-battery-hybrid-loco-in-service/67809.article,magazine,Bo-Bo diesel-electric locomotives dating from 1963-71 which are being rebuilt into diesel-battery hybrids.,
+RS-126-013,fuel_or_current,diesel-electric; diesel-battery hybrid after rebuilding from 2024,,,https://railwaygazette.com/traction-and-rolling-stock/rebuilt-diesel-battery-hybrid-loco-in-service/67809.article,magazine,diesel-electric locomotives dating from 1963-71 which are being rebuilt into diesel-battery hybrids.,
 RS-126-013,what_it_pulled,steelworks shunting,,,https://rollingstockworld.com/locomotives/tata-steel-and-bemo-rail-convert-diesel-locomotive-to-hybrid-traction-in-netherlands/,magazine,The four-axle shunting locomotive was put into operation at the Tata Steel steelworks in Velsen-Noord.,
 RS-126-013,survivors_today,"10 being rebuilt as hybrids, all due by the end of 2026 (article of 14 November 2024)",,2024,https://railwaygazette.com/traction-and-rolling-stock/rebuilt-diesel-battery-hybrid-loco-in-service/67809.article,magazine,All 10 locos are scheduled to be delivered by the end of 2026.,
+RS-126-013,railroad,Hoogovens IJmuiden steelworks,,1977,https://trid.trb.org/View/59643,engineering journal,"The author reports that Hoogovens Ijmuiden BV steel works, in North Holland,",
+RS-126-013,railroad,Hoogovens had a 90 t General Electric Bo-Bo in 1977,,1977,https://trid.trb.org/View/59643,engineering journal,and a General Electric Bo-Bo of 90 t.,
 RS-126-017,name,CFL Class 450,,,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Série CFL : 451-455,CFL series: 451-455
 RS-126-017,country,Luxembourg,,,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Série CFL : 451-455,CFL series: 451-455
 RS-126-017,railroad,CFL (Luxembourg national railways),,,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Série CFL : 451-455,CFL series: 451-455
@@ -240,6 +241,7 @@ RS-126-017,number_built,5 (whole CFL class),,,https://en.wikipedia.org/wiki/List
 RS-126-017,top_speed,35 km/h (listed top speed),km/h,,https://en.wikipedia.org/wiki/List_of_CFL_classes,Wikipedia,35,
 RS-126-017,survivors_today,"No. 455, being restored in the Feb 2013 paper; 1 preserved per Wikipedia (copy of 14 Sep 2026, checked 27 Dec 2026)",,,https://en.wikipedia.org/wiki/List_of_CFL_classes,Wikipedia,1 preserved,
 RS-126-017,survivors_today,"No. 455, being restored in the Feb 2013 paper",,2013,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Les machines suivantes sont en cour des restauration,The following machines are being restored
+RS-126-017,first_built,1953 (class list),,1953,https://en.wikipedia.org/wiki/List_of_CFL_classes,Wikipedia,1953,
 RS-126-018,name,CFL Class 800,,,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Série CFL : 801-806,CFL series: 801-806
 RS-126-018,country,Luxembourg,,,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Série CFL : 801-806,CFL series: 801-806
 RS-126-018,railroad,CFL (Luxembourg national railways),,,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Série CFL : 801-806,CFL series: 801-806
@@ -249,7 +251,8 @@ RS-126-018,power,800 ch (engine),ch,,https://gouvernement.lu/dam-assets/fr/actua
 RS-126-018,retired,No. 804 left regular service in 2010,,2010,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Mise hors service régulier : 2010,Taken out of regular service: 2010
 RS-126-018,kind,diesel,,,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Locomotive diesel-électrique « 804 »,Diesel-electric locomotive 804
 RS-126-018,number_built,6 CFL numbers (801 to 806),,,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Série CFL : 801-806,CFL series: 801-806
-RS-126-018,survivors_today,"No. 804, being restored in the Feb 2013 paper (checked 27 Dec 2026)",,2013,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Les machines suivantes sont en cour des restauration,The following machines are being restored
+RS-126-018,survivors_today,No. 804 was being restored in Feb 2013,,2013,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Les machines suivantes sont en cour des restauration,The following machines are being restored
+RS-126-018,survivors_today,"three preserved, one by CFL (list copy of 14 Sep 2026, checked 27 Dec 2026)",,,https://en.wikipedia.org/wiki/List_of_CFL_classes,Wikipedia,"Three preserved, one by CFL",
 RS-126-019,name,CFL Class 850,,,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Série CFL : 851-858,CFL series: 851-858
 RS-126-019,country,Luxembourg,,,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Série CFL : 851-858,CFL series: 851-858
 RS-126-019,railroad,CFL (Luxembourg national railways),,,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Série CFL : 851-858,CFL series: 851-858
@@ -259,7 +262,8 @@ RS-126-019,power,825 ch (engine),ch,,https://gouvernement.lu/dam-assets/fr/actua
 RS-126-019,retired,No. 856 left regular service in 2008,,2008,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Mise hors service régulier : 2008,Taken out of regular service: 2008
 RS-126-019,kind,diesel,,,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Locomotive diesel-électrique « 856 »,Diesel-electric locomotive 856
 RS-126-019,number_built,8 CFL numbers (851 to 858),,,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Série CFL : 851-858,CFL series: 851-858
-RS-126-019,survivors_today,"No. 856, being restored in the Feb 2013 paper (checked 27 Dec 2026)",,2013,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Les machines suivantes sont en cour des restauration,The following machines are being restored
+RS-126-019,survivors_today,No. 856 was being restored in Feb 2013,,2013,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Les machines suivantes sont en cour des restauration,The following machines are being restored
+RS-126-019,survivors_today,"one preserved by CFL, many sold to French operators (list copy of 14 Sep 2026, checked 27 Dec 2026)",,,https://en.wikipedia.org/wiki/List_of_CFL_classes,Wikipedia,"One preserved by CFL, many sold to French operators",
 RS-126-020,name,CFL Class 1600,,,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Série CFL : 1601-1604,CFL series: 1601-1604
 RS-126-020,kind,diesel,,,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Locomotive diesel-électrique 1604,Diesel-electric locomotive 1604
 RS-126-020,country,Luxembourg,,,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Série CFL : 1601-1604,CFL series: 1601-1604
@@ -267,26 +271,38 @@ RS-126-020,railroad,CFL (Luxembourg national railways),,,https://de.wikipedia.or
 RS-126-020,maker,"Anglo-Franco-Belge (AFB), under General Motors licence",,,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Constructeur : « AFB » sous licence de « General Motors USA »,Maker: AFB under licence from General Motors USA
 RS-126-020,first_built,1955,,1955,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Année de construction : 1955,Year built: 1955
 RS-126-020,number_built,4 (CFL class),,,https://en.wikipedia.org/wiki/List_of_CFL_classes,Wikipedia,4,
-RS-126-020,power,1800 ch (engine),ch,,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Moteur : 1800 ch.,Engine: 1800 metric horsepower
-RS-126-020,top_speed,120 km/h (listed top speed),km/h,,https://en.wikipedia.org/wiki/List_of_CFL_classes,Wikipedia,120,
+RS-126-020,power,"1800 ch (engine, 2013 paper)",ch,,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Moteur : 1800 ch.,Engine: 1800 metric horsepower
+RS-126-020,top_speed,120 km/h,km/h,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,120 km/u,
 RS-126-020,what_it_pulled,fast trains to Trier,,,https://de.wikipedia.org/wiki/CFL-Baureihe_16,Wikipedia,Sie liefen bis zuletzt im Schnellzugverkehr nach Trier,To the end they ran in fast-train service to Trier
 RS-126-020,retired,No. 1604: September 1994,,1994,https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf,other site,Mise hors service régulier : septembre 1994,Taken out of regular service: September 1994
 RS-126-020,survivors_today,"three: all but No. 1601 (copy of 14 Sep 2026, checked 27 Dec 2026)",,,https://en.wikipedia.org/wiki/List_of_CFL_classes,Wikipedia,All but 1601 preserved.,
+RS-126-020,power,"1600 ch (engine, society data sheet)",Cv,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,1600 Cv,1600 metric horsepower
+RS-126-020,length,19007 mm,mm,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,19007 mm,
+RS-126-020,weight,"108 t (locomotive, working order)",t,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,108 tonnes,108 tonnes
+RS-126-020,wheel_arrangement,Co Co,,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,Co Co,
+RS-126-020,survivors_today,Nos. 1602 and 1603 in working order with PFT (checked 27 Dec 2026),,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,"En état de marche, restaurée en livrée SNCB, homologué par Infrabel","In working order, restored in SNCB livery, approved by Infrabel (No. 1602)"
+RS-126-020,number_built,"four Belgian engines, 202.019 to 202.022, sold by SNCB to CFL",,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,les 202.019 – 202.022 ont été vendues par la SNCB aux CFL,202.019 to 202.022 were sold by SNCB to CFL
 RS-126-021,name,SNCB/NMBS Class 52 and 53 (Types 202 and 203),,,https://www.belgiantrain.be/fr/about-sncb/100years/evolution-trains,railway company,les locomotives diesel de ligne performantes des séries 51 à 55 et 59 à 62,the high-performing main-line diesel locomotives of series 51 to 55 and 59 to 62
 RS-126-021,kind,diesel,,,https://www.belgiantrain.be/fr/about-sncb/100years/evolution-trains,railway company,les locomotives diesel de ligne performantes des séries 51 à 55 et 59 à 62,the high-performing main-line diesel locomotives of series 51 to 55 and 59 to 62
 RS-126-021,country,Belgium,,,https://www.belgiantrain.be/fr/about-sncb/100years/evolution-trains,railway company,les locomotives diesel de ligne performantes des séries 51 à 55 et 59 à 62,the high-performing main-line diesel locomotives of series 51 to 55 and 59 to 62
 RS-126-021,railroad,SNCB/NMBS,,,https://de.wikipedia.org/wiki/CFL-Baureihe_16,Wikipedia,Die Staatsbahnen orderten insgesamt 40 Maschinen,The state railways ordered 40 machines in all
 RS-126-021,maker,"Anglo-Franco-Belge (AFB), under NoHAB licence",,,https://de.wikipedia.org/wiki/CFL-Baureihe_16,Wikipedia,Der belgische Hersteller Anglo-Franco-Belge (AFB) erhielt hierfür eine Lizenz der NoHAB,The Belgian maker Anglo-Franco-Belge (AFB) received a licence from NoHAB for this
 RS-126-021,first_built,1955 (first delivered February 1955),,1955,https://de.wikipedia.org/wiki/CFL-Baureihe_16,Wikipedia,Die ersten Maschinen wurden im Februar 1955 ausgeliefert,The first machines were delivered in February 1955
-RS-126-021,number_built,ordered: 22 Type 202 and 18 Type 203,,,https://de.wikipedia.org/wiki/CFL-Baureihe_16,Wikipedia,22 Stück auf die Reihe 202 und 18 Stück auf die Reihe 203 entfallen sollten,22 were to be series 202 and 18 series 203
-RS-126-021,number_built,another list gives 17 of Class 52,,,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,17,
-RS-126-021,number_built,20 of Class 53,,,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,20,
-RS-126-021,wheel_arrangement,six axles,,,https://de.wikipedia.org/wiki/CFL-Baureihe_16,Wikipedia,eine 43 Fahrzeuge umfassende Serie von sechsachsigen,a series of 43 six-axle vehicles
-RS-126-021,power,1265 kW (listed),kW,,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,1265 kW (1700 hp),
-RS-126-021,top_speed,120 km/h (stated by comparison with Type 204),km/h,,https://de.wikipedia.org/wiki/CFL-Baureihe_16,Wikipedia,eine Höchstgeschwindigkeit von 140 km/h (anstatt 120 km/h) aufwiesen,had a top speed of 140 km/h (instead of 120 km/h)
+RS-126-021,number_built,40 ordered in 1954: 22 Type 202 and 18 Type 203,,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,"En 1954 la SNCB commande 40 locomotives chez Anglo-Franco-Belge, dont 22 série 202","In 1954 SNCB ordered 40 locomotives from Anglo-Franco-Belge, 22 of them series 202"
+RS-126-021,number_built,class list: 17 of Class 52,,,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,17,
+RS-126-021,number_built,class list: 20 of Class 53,,,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,20,
+RS-126-021,power,1265 kW (Class 52),kW,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,Puissance: 1265 Kw,Power: 1265 kW
+RS-126-021,top_speed,120 km/h (Class 52),km/h,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,Vitesse: 120 km/h,Speed: 120 km/h
 RS-126-021,what_it_pulled,Type 202: planned for passenger trains in the Ardennes,,,https://de.wikipedia.org/wiki/CFL-Baureihe_16,Wikipedia,Vorgesehen war der Einsatz vor Personenzügen in den Ardennen.,They were intended for passenger trains in the Ardennes.
-RS-126-021,what_it_pulled,Type 203: freight,,,https://de.wikipedia.org/wiki/CFL-Baureihe_16,Wikipedia,für den Güterzugverkehr vorgesehen,intended for freight traffic
+RS-126-021,what_it_pulled,"Type 203: freight, no steam heating",,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,18 série 203 (203.001 – 203.018 / plus tard série 53) sans chauffage vapeur pour le trafic marchandise.,"18 series 203 (203.001-203.018, later series 53) without steam heating for freight traffic"
 RS-126-021,retired,"all stored June 2009, withdrawn 2011",,2011,https://de.wikipedia.org/wiki/CFL-Baureihe_16,Wikipedia,Alle Lokomotiven wurden im Juni 2009 abgestellt und 2011 ausgemustert.,All locomotives were stored in June 2009 and withdrawn in 2011.
+RS-126-021,number_built,18 Type 203 ordered,,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,18 série 203 (203.001 – 203.018 / plus tard série 53) sans chauffage vapeur pour le trafic marchandise.,"18 series 203 (203.001-203.018, later series 53) without steam heating for freight traffic"
+RS-126-021,number_built,only 13 Type 202 (202.001 to 202.013) delivered as such,,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,seul 13 locomotives du série 202 (202.001 – 202.013) étaient livrées au lieu des 22 prévues.,only 13 series 202 locomotives (202.001-202.013) were delivered instead of the 22 planned
+RS-126-021,wheel_arrangement,Co Co (Class 52),,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,Co Co,
+RS-126-021,length,19007 mm (Class 52),mm,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,Longueur: 19007 mm,Length: 19007 mm
+RS-126-021,weight,"108 t (Class 52 locomotive, working order)",t,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,Poids en ordre de marche: 108 tonnes,Weight in working order: 108 tonnes
+RS-126-021,retired,withdrawn 2008 in a class list,,2008,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,2008,
+RS-126-021,survivors_today,"No. 5205 in working order, under restoration, with PFT (checked 27 Dec 2026)",,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,"En état de marche, en restauration","In working order, being restored"
 RS-126-022,name,SNCB/NMBS Class 54 (Type 204),,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_54,Wikipedia,"Along with Series 52, 53 and 59, they were the first generation of Belgian diesel locomotives, built in the 1950s.",
 RS-126-022,kind,diesel,,,https://www.belgiantrain.be/fr/about-sncb/100years/evolution-trains,railway company,les locomotives diesel de ligne performantes des séries 51 à 55 et 59 à 62,the high-performing main-line diesel locomotives of series 51 to 55 and 59 to 62
 RS-126-022,country,Belgium,,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_54,Wikipedia,"Along with Series 52, 53 and 59, they were the first generation of Belgian diesel locomotives, built in the 1950s.",
@@ -299,12 +315,16 @@ RS-126-022,track_gauge,standard gauge,,,https://en.wikipedia.org/wiki/Belgian_Ra
 RS-126-022,length,18.85 m,m,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_54,Wikipedia,18.85 m,
 RS-126-022,weight,108 t (locomotive),t,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_54,Wikipedia,108 t,
 RS-126-022,power,1350 kW (listed),kW,,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,1350 kW (1810 hp),
-RS-126-022,top_speed,140 km/h (as built),km/h,,https://de.wikipedia.org/wiki/CFL-Baureihe_16,Wikipedia,eine Höchstgeschwindigkeit von 140 km/h (anstatt 120 km/h) aufwiesen,had a top speed of 140 km/h (instead of 120 km/h)
-RS-126-022,what_it_pulled,prestige passenger trains; helped launch the Trans Europ Express between Paris and Brussels,,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_54,Wikipedia,"They hauled various prestige passenger trains,",
-RS-126-022,retired,all parked by the end of 2009,,2009,https://en.wikipedia.org/wiki/Belgian_Railways_Class_54,Wikipedia,"All units were parked at Stockem by the end of 2009, hoping for an eventual sale.",
-RS-126-022,why_replaced,the Athus-Meuse line was electrified,,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_54,Wikipedia,"By 2002, the opening of the electrified Athus-Meuse line eliminated their main purpose, after 45 years of service.",
+RS-126-022,top_speed,140 km/h (as built),km/h,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,trains TEE (Trans Europ Express) entre Cologne et Paris aptes à 140 km/h à partir de 1957.,TEE (Trans Europ Express) trains between Cologne and Paris able to run at 140 km/h from 1957
+RS-126-022,what_it_pulled,prestige passenger trains,,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_54,Wikipedia,They hauled various prestige passenger trains,
+RS-126-022,retired,all parked at Stockem by the end of 2009,,2009,https://en.wikipedia.org/wiki/Belgian_Railways_Class_54,Wikipedia,"All units were parked at Stockem by the end of 2009, hoping for an eventual sale.",
+RS-126-022,why_replaced,the Athus-Meuse line was electrified,,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_54,Wikipedia,the opening of the electrified Athus-Meuse line eliminated their main purpose,
 RS-126-022,survivors_today,"No. 5404 at Train World (copy of 21 Dec 2026, checked 27 Dec 2026)",,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_54,Wikipedia,Unit 5404 has been preserved at Train World since retirement in 1999.,
 RS-126-022,what_it_pulled,helped launch the Trans Europ Express between Paris and Brussels,,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_54,Wikipedia,These units helped launch the Trans Europ Express between Paris and Brussels after the Second World War,
+RS-126-022,retired,withdrawn 2008 in a class list,,2008,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,2008,
+RS-126-022,power,1265 kW (in the class article text),kW,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_54,Wikipedia,These diesel engines had a power output of 1265 kW (1700 hp).,
+RS-126-022,top_speed,120 km/h after a 1980 change to the trucks,km/h,1980,https://en.wikipedia.org/wiki/Belgian_Railways_Class_54,Wikipedia,their trucks were modified in 1980 to return them to a maximum speed of 120 km/h,
+RS-126-022,what_it_pulled,Trans Europ Express between Cologne and Paris,,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,trains TEE (Trans Europ Express) entre Cologne et Paris aptes à 140 km/h à partir de 1957.,TEE (Trans Europ Express) trains between Cologne and Paris able to run at 140 km/h from 1957
 RS-126-023,name,SNCB/NMBS Class 55,,,https://www.belgiantrain.be/fr/about-sncb/100years/evolution-trains,railway company,les locomotives diesel de ligne performantes des séries 51 à 55 et 59 à 62,the high-performing main-line diesel locomotives of series 51 to 55 and 59 to 62
 RS-126-023,kind,diesel,,,https://www.belgiantrain.be/fr/about-sncb/100years/evolution-trains,railway company,les locomotives diesel de ligne performantes des séries 51 à 55 et 59 à 62,the high-performing main-line diesel locomotives of series 51 to 55 and 59 to 62
 RS-126-023,country,Belgium,,,https://www.belgiantrain.be/fr/about-sncb/100years/evolution-trains,railway company,les locomotives diesel de ligne performantes des séries 51 à 55 et 59 à 62,the high-performing main-line diesel locomotives of series 51 to 55 and 59 to 62
@@ -321,113 +341,154 @@ RS-126-023,power,"1,435 kW (listed output)",kW,,https://en.wikipedia.org/wiki/Be
 RS-126-023,power,1360 kW in another list,kW,,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,1360 kW (1823 hp),
 RS-126-023,pulling_force,272 kN,kN,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_55,Wikipedia,"272 kN (61,000 lbf)",
 RS-126-023,top_speed,120 km/h (listed top speed),km/h,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_55,Wikipedia,120 km/h (75 mph),
-RS-126-023,capacity,4000 L fuel,L,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_55,Wikipedia,4000 L,
-RS-126-023,what_it_pulled,broken-down or unpowered TGVs on line 1 (six fitted engines),,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_55,Wikipedia,This is for hauling broken-down or unpowered TGVs on line 1.,
-RS-126-024,name,CFL Class 1800,,,https://www.railwaymagazine.co.uk/1782/luxembourgs-last-gm-in-regular-service/,magazine,For many years the CFL 1800 class was used for both passenger and freight trains,
+RS-126-023,capacity,4000 L fuel,L,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_55,Wikipedia,"4000L 879 imp gallon (1,056 US Gallon)",
+RS-126-023,what_it_pulled,broken-down or unpowered TGVs on line 1 (six fitted engines),,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_55,Wikipedia,This is for hauling broken-down or unpowered TGVs on line 1,
+RS-126-023,what_it_pulled,six engines fitted with TVM 430 signalling and a Scharfenberg coupler,,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_55,Wikipedia,"Six of these locomotives (5501, 5506, 5509, 5511, 5512 and 5514) are outfitted with TVM 430 signaling and a Scharfenberg",
+RS-126-024,name,CFL Class 1800,,,https://www.railwaymagazine.co.uk/1782/luxembourgs-last-gm-in-regular-service/,magazine,ONLY one of the 20 1800 Class Co-Co diesel locos,
 RS-126-024,kind,diesel,,,https://en.wikipedia.org/wiki/List_of_CFL_classes,Wikipedia,Diesel locomotive,
-RS-126-024,country,Luxembourg,,,https://www.railwaymagazine.co.uk/1782/luxembourgs-last-gm-in-regular-service/,magazine,one is preserved in a non-operational state by SSMN in Luxembourg,
-RS-126-024,railroad,CFL (Luxembourg national railways),,,https://www.railwaymagazine.co.uk/1782/luxembourgs-last-gm-in-regular-service/,magazine,For many years the CFL 1800 class was used for both passenger and freight trains,
+RS-126-024,country,Luxembourg,,,https://www.railwaymagazine.co.uk/1782/luxembourgs-last-gm-in-regular-service/,magazine,preserved in a non-operational state by SSMN in Luxembourg,
+RS-126-024,railroad,CFL (Luxembourg national railways),,,https://en.wikipedia.org/wiki/List_of_CFL_classes,Wikipedia,Operated by CFL Cargo.,
 RS-126-024,maker,La Brugeoise et Nivelles (BN),,,https://www.railwaymagazine.co.uk/1782/luxembourgs-last-gm-in-regular-service/,magazine,built between 1963 and 1964 by La Brugeoise et Nivelles (BN),
-RS-126-024,designer,"based on the Belgian Class 55 design, with EMD engine",,,https://www.railwaymagazine.co.uk/1782/luxembourgs-last-gm-in-regular-service/,magazine,The locos are fitted with an EMD 16-567C engine and were based upon the very similar Class 55 design,
+RS-126-024,designer,based on the very similar Belgian Class 55 design,,,https://www.railwaymagazine.co.uk/1782/luxembourgs-last-gm-in-regular-service/,magazine,"the very similar Class 55 design, also built by BN",
 RS-126-024,first_built,1963,,1963,https://www.railwaymagazine.co.uk/1782/luxembourgs-last-gm-in-regular-service/,magazine,built between 1963 and 1964 by La Brugeoise et Nivelles (BN),
 RS-126-024,first_built,another list says 1961-1962,,,https://en.wikipedia.org/wiki/List_of_CFL_classes,Wikipedia,1961-1962,
 RS-126-024,last_built,1964,,1964,https://www.railwaymagazine.co.uk/1782/luxembourgs-last-gm-in-regular-service/,magazine,built between 1963 and 1964 by La Brugeoise et Nivelles (BN),
-RS-126-024,number_built,20 (whole class),,,https://www.railwaymagazine.co.uk/1782/luxembourgs-last-gm-in-regular-service/,magazine,ONLY one of the 20 1800 Class Co-Co diesel locos built between 1963 and 1964,
-RS-126-024,wheel_arrangement,Co-Co,,,https://www.railwaymagazine.co.uk/1782/luxembourgs-last-gm-in-regular-service/,magazine,ONLY one of the 20 1800 Class Co-Co diesel locos built between 1963 and 1964,
+RS-126-024,number_built,20 (whole class),,,https://www.railwaymagazine.co.uk/1782/luxembourgs-last-gm-in-regular-service/,magazine,ONLY one of the 20 1800 Class Co-Co diesel locos,
+RS-126-024,wheel_arrangement,Co-Co,,,https://www.railwaymagazine.co.uk/1782/luxembourgs-last-gm-in-regular-service/,magazine,ONLY one of the 20 1800 Class Co-Co diesel locos,
 RS-126-024,top_speed,120 km/h (listed top speed),km/h,,https://en.wikipedia.org/wiki/List_of_CFL_classes,Wikipedia,120,
-RS-126-024,what_it_pulled,passenger and freight trains,,,https://www.railwaymagazine.co.uk/1782/luxembourgs-last-gm-in-regular-service/,magazine,For many years the CFL 1800 class was used for both passenger and freight trains,
-RS-126-024,retired,passenger work largely ended in 2004; most withdrawn,,2004,https://www.railwaymagazine.co.uk/1782/luxembourgs-last-gm-in-regular-service/,magazine,passenger work largely ended in 2004,
-RS-126-024,survivors_today,"one preserved, not running, in Luxembourg; CFL Cargo used six in Denmark (undated magazine article, probably 2017; checked 27 Dec 2026)",,2017,https://www.railwaymagazine.co.uk/1782/luxembourgs-last-gm-in-regular-service/,magazine,one is preserved in a non-operational state by SSMN in Luxembourg,
-RS-126-024,survivors_today,CFL Cargo used six in Denmark,,2017,https://www.railwaymagazine.co.uk/1782/luxembourgs-last-gm-in-regular-service/,magazine,"CFL Cargo still uses six, but in Denmark with its Danish subsidiary",
+RS-126-024,what_it_pulled,passenger and freight trains,,,https://www.railwaymagazine.co.uk/1782/luxembourgs-last-gm-in-regular-service/,magazine,"was used for both passenger and freight trains,",
+RS-126-024,retired,passenger work largely ended in 2004,,2004,https://www.railwaymagazine.co.uk/1782/luxembourgs-last-gm-in-regular-service/,magazine,passenger work largely ended in 2004,
+RS-126-024,survivors_today,"one preserved, not running, in Luxembourg",,2017,https://www.railwaymagazine.co.uk/1782/luxembourgs-last-gm-in-regular-service/,magazine,preserved in a non-operational state by SSMN in Luxembourg,
+RS-126-024,survivors_today,CFL Cargo used six in Denmark,,2017,https://www.railwaymagazine.co.uk/1782/luxembourgs-last-gm-in-regular-service/,magazine,"CFL Cargo still uses six, but in Denmark",
+RS-126-024,retired,most withdrawn (list copy of 14 Sep 2026),,,https://en.wikipedia.org/wiki/List_of_CFL_classes,Wikipedia,Most withdrawn.,
 RS-126-025,name,SNCB/NMBS Class 51 (Type 200),,,http://site.cfv3v.eu/site/portfolio-category/diesels/,history society,"La série 200 de la SNCB, numérotée ultérieurement série 51","SNCB series 200, later numbered series 51"
 RS-126-025,kind,diesel,,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_51,Wikipedia,The NMBS/SNCB Class 51 is a class of Co′Co′ diesel locomotive formerly used in Belgium.,
 RS-126-025,country,Belgium,,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_51,Wikipedia,The NMBS/SNCB Class 51 is a class of Co′Co′ diesel locomotive formerly used in Belgium.,
 RS-126-025,railroad,SNCB/NMBS,,,http://site.cfv3v.eu/site/portfolio-category/diesels/,history society,"La série 200 de la SNCB, numérotée ultérieurement série 51","SNCB series 200, later numbered series 51"
-RS-126-025,maker,Cockerill,,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_51,Wikipedia,Cockerill,
-RS-126-025,first_built,1961,,1961,https://en.wikipedia.org/wiki/Belgian_Railways_Class_51,Wikipedia,1961-1963,
-RS-126-025,last_built,1963,,1963,https://en.wikipedia.org/wiki/Belgian_Railways_Class_51,Wikipedia,1961-1963,
+RS-126-025,maker,Cockerill,,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,Constructeur : Cockerill,Maker: Cockerill
+RS-126-025,first_built,1961,,1961,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,Années de Construction : 1961 – 1963,Years built: 1961-1963
+RS-126-025,last_built,1963,,1963,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,Années de Construction : 1961 – 1963,Years built: 1961-1963
 RS-126-025,number_built,93 (whole class),,,http://site.cfv3v.eu/site/portfolio-category/diesels/,history society,a été construite en 93 exemplaires.,was built in 93 examples.
-RS-126-025,wheel_arrangement,Co′Co′,,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_51,Wikipedia,Co′Co′,
+RS-126-025,wheel_arrangement,Co Co,,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,Disposition d’essieux: Co Co,Axle layout: Co Co
 RS-126-025,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_51,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
-RS-126-025,length,20.16 m,m,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_51,Wikipedia,20.16 m (66 ft 2 in),
-RS-126-025,weight,117 t (locomotive),t,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_51,Wikipedia,117 t (115.2 long tons; 129.0 short tons),
+RS-126-025,length,20160 mm,mm,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,Longueur : 20160 mm,Length: 20160 mm
+RS-126-025,weight,"117 or 113.2 t (locomotive, working order)",t,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,"Poids en ordre de marche: 117/113,2 ton",Weight in working order: 117/113.2 tonnes
 RS-126-025,power,"1,450 kW (listed output)",kW,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_51,Wikipedia,"1,450 kW (1,940 hp)",
 RS-126-025,pulling_force,272 kN,kN,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_51,Wikipedia,"272 kN (61,000 lbf)",
-RS-126-025,top_speed,120 km/h (listed top speed),km/h,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_51,Wikipedia,120 km/h (75 mph),
+RS-126-025,top_speed,120 km/h,km/h,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,Vitesse : 120 km/u,Speed: 120 km/h
 RS-126-025,capacity,"4,000 L fuel",L,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_51,Wikipedia,"4,000L (1,056 US Gallon)",
 RS-126-025,what_it_pulled,heavy trains on fairly level lines,,,http://site.cfv3v.eu/site/portfolio-category/diesels/,history society,Elles étaient destinées à la traction de trains lourds sur des lignes présentant peu de relief.,They were meant to haul heavy trains on lines with few gradients.
-RS-126-025,retired,no longer in SNCB/NMBS service (no year given),,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_51,Wikipedia,No class 51s remain in service with NMBS/SNCB although a number have been preserved.,
 RS-126-025,survivors_today,"several preserved in Belgium, others went back to work in Italy (checked 27 Dec 2026, copy date not given)",,,http://site.cfv3v.eu/site/portfolio-category/diesels/,history society,"Quelques engins ont été préservés en Belgique, plusieurs autres ont repris du service en Italie","A few have been preserved in Belgium, several others returned to work in Italy"
-RS-126-026,name,SNCB/NMBS Class 59 (Type 201),,,https://www.stoomtrein.be/en/erfgoed/8914-2/hld-5922/,history society,The HLD5922 was built by Cockerill-Sambre in 1954.,
-RS-126-026,kind,diesel,,,https://www.stoomtrein.be/en/erfgoed/8914-2/hld-5922/,history society,SNCB wanted to order 95 heavy diesel locomotives,
+RS-126-025,power,"1435 kW, 1950 ch (society data sheet)",kW,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,"Puissance : 1435 kW, 1950 Cv","Power: 1435 kW, 1950 metric horsepower"
+RS-126-025,what_it_pulled,goods trains from the Antwerp depot late in their career,,,http://site.cfv3v.eu/site/portfolio-category/diesels/,history society,en tractant des convois de marchandises.,hauling goods trains
+RS-126-025,replaced_by,"Class 77, in August 2003",,2003,http://site.cfv3v.eu/site/portfolio-category/diesels/,history society,Elles ont été remplacées en août 2003 par les nouvelles machines de la série 77.,They were replaced in August 2003 by the new series 77 engines.
+RS-126-025,retired,2003,,2003,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,2003,
+RS-126-025,survivors_today,"No. 5128 in working order, under restoration, with PFT (checked 27 Dec 2026)",,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,"En état de marche, en restauration","In working order, being restored"
+RS-126-026,name,SNCB/NMBS Class 59 (Type 201),,,https://www.stoomtrein.be/en/?p=16569,history society,The HLD5922 was built by Cockerill-Sambre in 1954.,
+RS-126-026,kind,diesel,,,https://www.stoomtrein.be/en/?p=16569,history society,SNCB wanted to order 95 heavy diesel locomotives,
 RS-126-026,country,Belgium,,,https://www.belgiantrain.be/fr/about-sncb/100years/evolution-trains,railway company,les locomotives diesel de ligne performantes des séries 51 à 55 et 59 à 62,the high-performing main-line diesel locomotives of series 51 to 55 and 59 to 62
-RS-126-026,railroad,SNCB/NMBS,,,https://www.stoomtrein.be/en/erfgoed/8914-2/hld-5922/,history society,SNCB wanted to order 95 heavy diesel locomotives,
-RS-126-026,maker,"Cockerill, Seraing; bodies by Ateliers Métallurgiques de Nivelles and Baume et Marpent",,,https://www.stoomtrein.be/en/erfgoed/8914-2/hld-5922/,history society,subcontracted to Atelier Métallurgiques de Nivelles and Baume et Marpent,
-RS-126-026,designer,"engine to a Baldwin design, built under licence by Cockerill",,,https://www.stoomtrein.be/en/erfgoed/8914-2/hld-5922/,history society,"existing and proven design by Baldwin, type Hamilton, built under licence by Cockerill",
+RS-126-026,railroad,SNCB/NMBS,,,https://www.stoomtrein.be/en/?p=16569,history society,SNCB wanted to order 95 heavy diesel locomotives,
+RS-126-026,maker,bodies by Ateliers Métallurgiques de Nivelles,,,https://www.stoomtrein.be/en/?p=16569,history society,Construction of the bare boxes was subcontracted to Atelier Métallurgiques de Nivelles,
+RS-126-026,designer,engine to a Baldwin design,,,https://www.stoomtrein.be/en/?p=16569,history society,"an existing and proven design by Baldwin, type Hamilton",
 RS-126-026,first_built,1954 (first delivered December 1954),,1954,https://en.wikipedia.org/wiki/Belgian_Railways_Class_59,Wikipedia,The first units the series were delivered in December 1954.,
-RS-126-026,number_built,55 (whole class),,,https://www.stoomtrein.be/en/erfgoed/8914-2/hld-5922/,history society,Cockerill at Seraing assembled the 55 locomotives,
-RS-126-026,wheel_arrangement,Bo'Bo',,,https://www.stoomtrein.be/en/erfgoed/8914-2/hld-5922/,history society,'Bo'Bo',
+RS-126-026,number_built,55 (whole class),,,https://www.stoomtrein.be/en/?p=16569,history society,Cockerill at Seraing assembled the 55 locomotives,
+RS-126-026,wheel_arrangement,Bo'Bo',,,https://www.stoomtrein.be/en/?p=16569,history society,'Bo'Bo',
 RS-126-026,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_59,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
-RS-126-026,weight,84 t (locomotive),t,,https://www.stoomtrein.be/en/erfgoed/8914-2/hld-5922/,history society,84 T,
-RS-126-026,power,"1050 kW (No. 5922, society figure)",kW,,https://www.stoomtrein.be/en/erfgoed/8914-2/hld-5922/,history society,1050 kW,
+RS-126-026,weight,84 t (No. 5922),t,,https://www.stoomtrein.be/en/?p=16569,history society,84 T,
+RS-126-026,power,"1050 kW (No. 5922, society figure)",kW,,https://www.stoomtrein.be/en/?p=16569,history society,1050 kW,
 RS-126-026,power,1275 kW in a class list,kW,,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,1275 kW (1710 hp),
-RS-126-026,top_speed,120 km/h (listed top speed),km/h,,https://www.stoomtrein.be/en/erfgoed/8914-2/hld-5922/,history society,120km/h,
-RS-126-026,what_it_pulled,"mainly heavy goods trains, occasionally a passenger train",,,https://www.stoomtrein.be/en/erfgoed/8914-2/hld-5922/,history society,mainly hauled heavy goods trains but also the occasional passenger train,
-RS-126-026,retired,still on work trains in June 2002,,2002,https://en.wikipedia.org/wiki/Belgian_Railways_Class_59,Wikipedia,They were still being used in June 2002 to haul work trains building the high speed rail lines in France and Belgium.,
+RS-126-026,top_speed,120 km/h,km/h,,https://www.stoomtrein.be/en/?p=16569,history society,120km/h,
+RS-126-026,what_it_pulled,mainly heavy goods trains (No. 5922),,,https://www.stoomtrein.be/en/?p=16569,history society,the 5922 mainly hauled heavy goods trains,
+RS-126-026,retired,still on work trains in June 2002,,2002,https://en.wikipedia.org/wiki/Belgian_Railways_Class_59,Wikipedia,They were still being used in June 2002 to haul work trains,
 RS-126-026,survivors_today,"No. 5922 in service on the Dendermonde-Puurs museum railway (copy of 21 Dec 2026, checked 27 Dec 2026)",,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_59,Wikipedia,Operational. Located at the Dendermonde–Puurs Steam Railway.,
+RS-126-026,maker,"Cockerill, Seraing",,,https://www.stoomtrein.be/en/?p=16569,history society,Cockerill at Seraing assembled the 55 locomotives,
+RS-126-026,maker,Baume et Marpent also named as maker,,,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,"Baume & Marpent, Cockerill (1954–1955)",
+RS-126-026,what_it_pulled,occasionally a passenger train (No. 5922),,,https://www.stoomtrein.be/en/?p=16569,history society,but also the occasional passenger train.,
+RS-126-026,what_it_pulled,work trains (June 2002),,2002,https://en.wikipedia.org/wiki/Belgian_Railways_Class_59,Wikipedia,They were still being used in June 2002 to haul work trains,
+RS-126-026,retired,2002 (class list),,2002,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,2002,
+RS-126-026,retired,No. 5922 left SNCB service in 1988,,1988,https://www.stoomtrein.be/en/?p=16569,history society,Out of service (SNCB)1988,
+RS-126-026,first_built,1955 (society data sheet for the class),,1955,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,Années de construction : 1955,Years built: 1955
+RS-126-026,weight,"87.2 t (working order, society data sheet)",t,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,"Poids en ordre de marche : 87,2 ton",Weight in working order: 87.2 tonnes
+RS-126-026,weight,"84 t for freight service, 87.2 t for passenger service",t,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_59,Wikipedia,84 t (freight service) 87.2 t (passenger service),
+RS-126-026,power,1280 kW (society data sheet for the class),kW,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,Puissance : 1280 kW,Power: 1280 kW
+RS-126-026,length,16180 mm,mm,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,Longueur : 16180 mm,Length: 16180 mm
+RS-126-026,pulling_force,196 kN (No. 5922),kN,,https://www.stoomtrein.be/en/?p=16569,history society,196 kN,
+RS-126-026,survivors_today,No. 5922 in service with its owning society (checked 27 Dec 2026),,,https://www.stoomtrein.be/en/?p=16569,history society,Current state: in service,
+RS-126-026,designer,diesel engines built under licence by Cockerill,,,https://www.stoomtrein.be/en/?p=16569,history society,Cockerill at Seraing assembled the 55 locomotives and thus built the diesel engines under licence.,
 RS-126-027,name,SNCB/NMBS Class 62 (Type 212),,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_62,Wikipedia,The Class 62 is a diesel locomotive of the Belgian State Railways.,
 RS-126-027,kind,diesel,,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_62,Wikipedia,The Class 62 is a diesel locomotive of the Belgian State Railways.,
 RS-126-027,country,Belgium,,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_62,Wikipedia,These diesels found use all over Belgium.,
 RS-126-027,railroad,SNCB/NMBS,,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_62,Wikipedia,The Class 62 is a diesel locomotive of the Belgian State Railways.,
 RS-126-027,maker,BN / ACEC,,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_62,Wikipedia,BN/ACEC,
-RS-126-027,first_built,1961,,1961,https://en.wikipedia.org/wiki/Belgian_Railways_Class_62,Wikipedia,1961-1966,
-RS-126-027,last_built,1966,,1966,https://en.wikipedia.org/wiki/Belgian_Railways_Class_62,Wikipedia,1961-1966,
+RS-126-027,first_built,1961,,1961,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,1961-1966,
+RS-126-027,last_built,1966,,1966,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,1961-1966,
 RS-126-027,number_built,136 (whole class),,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_62,Wikipedia,136,
-RS-126-027,wheel_arrangement,Bo′Bo′,,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_62,Wikipedia,Bo′Bo′,
+RS-126-027,wheel_arrangement,BoBo,,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,BoBo,
 RS-126-027,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_62,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
-RS-126-027,length,16.79 m,m,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_62,Wikipedia,16.79 m (55 ft 1 in),
+RS-126-027,length,16790 mm,mm,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,16790 mm,
 RS-126-027,weight,78.6 t (locomotive),t,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_62,Wikipedia,78.6 t (77.4 long tons; 86.6 short tons),
 RS-126-027,power,"1,030 kW (listed output)",kW,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_62,Wikipedia,"1,030 kW (1,380 hp)",
 RS-126-027,pulling_force,212 kN,kN,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_62,Wikipedia,"212 kN (48,000 lbf)",
-RS-126-027,top_speed,120 km/h (listed top speed),km/h,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_62,Wikipedia,120 km/h (75 mph),
+RS-126-027,top_speed,120 km/h,km/h,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,120 km/u,
 RS-126-027,what_it_pulled,broken-down or unpowered TGVs on line 2 (four fitted engines),,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_62,Wikipedia,This is for hauling broken-down or unpowered TGVs on line 2.,
+RS-126-027,maker,GM-BN (society data sheet),,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,GM-BN,
+RS-126-027,weight,"80 t (locomotive, working order)",t,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,80 tonnes,80 tonnes
+RS-126-027,power,1425 metric horsepower (society data sheet),Pk,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,1425 Pk,1425 metric horsepower
+RS-126-027,what_it_pulled,four engines fitted with TBL2 signalling and a Scharfenberg coupler,,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_62,Wikipedia,"Four units (6225, 6227, 6313 and 6324) are outfitted with TBL2 signaling and a Scharfenberg coupler.",
+RS-126-027,survivors_today,"about fifty still used by Infrabel (operator page, checked 27 Dec 2026, copy date not given)",,,https://www.belgiantrain.be/fr/about-sncb/100years/evolution-trains,railway company,avec une cinquantaine encore utilisées par Infrabel.,with about fifty still used by Infrabel
+RS-126-027,survivors_today,No. 6289 under restoration with PFT (checked 27 Dec 2026),,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,En restauration,Under restoration
 RS-126-028,name,SNCB/NMBS Class 60 and 61 (Type 210),,,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,ex type 210,
 RS-126-028,kind,diesel,,,http://site.cfv3v.eu/site/portfolio-category/diesels/,history society,Ancienne locomotive diesel de ligne de la SNCB (pour trains légers).,Former SNCB main-line diesel locomotive (for light trains).
 RS-126-028,country,Belgium,,,https://www.belgiantrain.be/fr/about-sncb/100years/evolution-trains,railway company,les locomotives diesel de ligne performantes des séries 51 à 55 et 59 à 62,the high-performing main-line diesel locomotives of series 51 to 55 and 59 to 62
 RS-126-028,railroad,SNCB/NMBS,,,http://site.cfv3v.eu/site/portfolio-category/diesels/,history society,Ancienne locomotive diesel de ligne de la SNCB (pour trains légers).,Former SNCB main-line diesel locomotive (for light trains).
-RS-126-028,maker,Cockerill,,,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,Cockerill (1964–1965),
-RS-126-028,first_built,1964,,1964,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,Cockerill (1964–1965),
-RS-126-028,last_built,1965,,1965,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,Cockerill (1964–1965),
+RS-126-028,maker,Cockerill,,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,Cockerill,
+RS-126-028,first_built,1964 (class list),,1964,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,Cockerill (1964–1965),
+RS-126-028,last_built,1965 (class list),,1965,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,Cockerill (1964–1965),
 RS-126-028,number_built,106 (whole class),,,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,106,
 RS-126-028,power,1020 kW (listed),kW,,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,1020 kW (1370 hp),
 RS-126-028,what_it_pulled,light trains,,,http://site.cfv3v.eu/site/portfolio-category/diesels/,history society,Ancienne locomotive diesel de ligne de la SNCB (pour trains légers).,Former SNCB main-line diesel locomotive (for light trains).
 RS-126-028,what_it_pulled,"stone trains at the Wallers quarries, 1993 to 2007 (No. 6086)",,,http://site.cfv3v.eu/site/portfolio-category/diesels/,history society,En service aux carrières de Wallers de 1993 à 2007 pour assurer la traction des trains de cailloux,In service at the Wallers quarries from 1993 to 2007 hauling stone trains
-RS-126-028,retired,2002,,2002,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,2002,
-RS-126-028,survivors_today,"No. 6086 with the CFV3V at Mariembourg (checked 27 Dec 2026, copy date not given)",,,http://site.cfv3v.eu/site/portfolio-category/diesels/,history society,D’importants travaux de rénovation de la carrosserie ont été menés jusqu’en avril 2009,Major body renovation work was carried out until April 2009
+RS-126-028,retired,2002 (class list),,2002,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,2002,
+RS-126-028,survivors_today,"No. 6086 with the CFV3V at Mariembourg (checked 27 Dec 2026, copy date not given)",,,http://site.cfv3v.eu/site/portfolio-category/diesels/,history society,"Remis sur rails à Mariembourg, le mercredi 30 avril 2008.",Put back on rails at Mariembourg on Wednesday 30 April 2008.
+RS-126-028,first_built,"1963 (society data sheet, No. 6077)",,1963,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,1963 – 1965,
+RS-126-028,last_built,"1966 (society data sheet, No. 6106)",,1966,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,1965 – 1966,
+RS-126-028,power,1030 kW (society data sheet),kW,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,1030 kW,
+RS-126-028,length,17150 mm,mm,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,17150 mm,
+RS-126-028,weight,"78 t (locomotive, working order)",t,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,78 tonnes,78 tonnes
+RS-126-028,top_speed,120 km/h,km/h,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,120 km/h,
+RS-126-028,wheel_arrangement,Bo Bo,,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,Bo Bo,
+RS-126-028,survivors_today,Nos. 6077 and 6106 in working order with PFT (checked 27 Dec 2026),,,https://www.pfttsp.be/locomotives-diesels-de-ligne-hld/,history society,"En état de marche, non restaurée, homologué par Infrabel","In working order, not restored, approved by Infrabel (No. 6106)"
 RS-126-029,name,SNCB/NMBS Class 73,,,https://fr.wikipedia.org/wiki/S%C3%A9rie_73_SNCB,Wikipedia,La série 73 est une série de locomotives diesel de manœuvre de la SNCB.,Series 73 is a series of SNCB diesel shunting locomotives.
 RS-126-029,kind,diesel,,,https://fr.wikipedia.org/wiki/S%C3%A9rie_73_SNCB,Wikipedia,La série 73 est une série de locomotives diesel de manœuvre de la SNCB.,Series 73 is a series of SNCB diesel shunting locomotives.
 RS-126-029,country,Belgium,,,https://fr.wikipedia.org/wiki/S%C3%A9rie_73_SNCB,Wikipedia,La série a été utilisée dans la plupart des triages de Belgique,The series was used in most of Belgium's marshalling yards
 RS-126-029,railroad,SNCB/NMBS,,,https://fr.wikipedia.org/wiki/S%C3%A9rie_73_SNCB,Wikipedia,La série 73 est une série de locomotives diesel de manœuvre de la SNCB.,Series 73 is a series of SNCB diesel shunting locomotives.
-RS-126-029,maker,La Brugeoise et Nivelles (first batch); Ateliers Belges Réunis also built,,,https://fr.wikipedia.org/wiki/S%C3%A9rie_73_SNCB,Wikipedia,La première tranche de la série 73 est livrée entre 1965 et 1967 par la Brugeoise et Nivelles,The first batch of series 73 was delivered between 1965 and 1967 by La Brugeoise et Nivelles
-RS-126-029,maker,Ateliers Belges Réunis also built,,,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,BN/ABR (1965–1974),
 RS-126-029,first_built,1965,,1965,http://site.cfv3v.eu/site/portfolio-category/diesels/,history society,En service à la SNCB du 29-10-1965 au 12-12-2004.,In SNCB service from 29 Oct 1965 to 12 Dec 2004 (No. 7304).
-RS-126-029,last_built,1974,,1974,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,BN/ABR (1965–1974),
+RS-126-029,last_built,1974 (class list),,1974,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,BN/ABR (1965–1974),
 RS-126-029,number_built,"95 (whole class, 35+40+20)",,,http://site.cfv3v.eu/site/portfolio-category/diesels/,history society,95 exemplaires de cette machine ont été construits (35+40+20).,95 examples of this machine were built (35+40+20).
-RS-126-029,weight,56 t (locomotive),t,,https://fr.wikipedia.org/wiki/S%C3%A9rie_73_SNCB,Wikipedia,56 t,
-RS-126-029,power,550 kW,kW,,https://fr.wikipedia.org/wiki/S%C3%A9rie_73_SNCB,Wikipedia,"Elle est dérivée de la série 82, mais en disposant d'un moteur plus puissant (550 kW contre 475 kW).",It is derived from series 82 but has a more powerful engine (550 kW against 475 kW).
-RS-126-029,what_it_pulled,"shunting in most Belgian marshalling yards, the heaviest duties",,,https://fr.wikipedia.org/wiki/S%C3%A9rie_73_SNCB,Wikipedia,"Les 73, plus puissantes se verront attribuer les services les plus lourds",The more powerful 73s were given the heaviest duties
-RS-126-029,retired,2012 (listed),,2012,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,2012,
-RS-126-029,replaced_by,Class 77,,,https://fr.wikipedia.org/wiki/S%C3%A9rie_73_SNCB,Wikipedia,"Leur livraison au début des années 2000 induira la mise à la retraite des séries 73, 74 et 82","Their delivery in the early 2000s led to the retirement of series 73, 74 and 82"
+RS-126-029,weight,56 t (locomotive),t,,https://www.pfttsp.be/locomotives-diesel-de-manoeuvre-hlr/,history society,56 ton,
+RS-126-029,power,550 kW (Nos. 7301-7335); 530 kW (Nos. 7336-7395),kW,,https://www.pfttsp.be/locomotives-diesel-de-manoeuvre-hlr/,history society,Cockerill type TH695SA de 550 kW (7301-7335) ou 6T2240C0 de 530 kW (7336-7395),Cockerill type TH695SA of 550 kW (7301-7335) or 6T2240C0 of 530 kW (7336-7395)
+RS-126-029,what_it_pulled,the heaviest shunting duties,,,https://fr.wikipedia.org/wiki/S%C3%A9rie_73_SNCB,Wikipedia,"Les 73, plus puissantes se verront attribuer les services les plus lourds",The more powerful 73s were given the heaviest duties
+RS-126-029,retired,2012 (class list),,2012,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,2012,
+RS-126-029,replaced_by,Class 77,,,https://fr.wikipedia.org/wiki/S%C3%A9rie_73_SNCB,Wikipedia,"Leur livraison au début des années 2000 induira la mise à la retraite des séries 73, 74 et 82 entre 2002","Their delivery in the early 2000s led to the retirement of series 73, 74 and 82"
 RS-126-029,survivors_today,"four preserved by associations (copy of 9 Apr 2025, checked 27 Dec 2026)",,2025,https://fr.wikipedia.org/wiki/S%C3%A9rie_73_SNCB,Wikipedia,Quatre engins ont été préservés ; ils sont la propriété de diverses associations,Four engines have been preserved; they belong to various associations
+RS-126-029,maker,La Brugeoise et Nivelles; some by Ateliers Belges Réunis (ABR),,,https://www.pfttsp.be/locomotives-diesel-de-manoeuvre-hlr/,history society,La Brugeoise et Nivelles 7326 t/m 7355 par ABR (Ateliers Belges Réunis),La Brugeoise et Nivelles; 7326 to 7355 by ABR (Ateliers Belges Réunis)
+RS-126-029,last_built,1977,,1977,https://www.pfttsp.be/locomotives-diesel-de-manoeuvre-hlr/,history society,"Les 73 furent produites en trois sous-séries, de 1965 à 1977","The 73s were produced in three sub-series, from 1965 to 1977"
+RS-126-029,length,"11,170 mm (Nos. 7301-7335); 11,404 mm (Nos. 7336-7395)",mm,,https://www.pfttsp.be/locomotives-diesel-de-manoeuvre-hlr/,history society,"7301-7335: 11.170 mm, 7336-7395: 11.404 mm",
+RS-126-029,top_speed,60 km/h,km/h,,https://www.pfttsp.be/locomotives-diesel-de-manoeuvre-hlr/,history society,60 km/h,
+RS-126-029,wheel_arrangement,C,,,https://www.pfttsp.be/locomotives-diesel-de-manoeuvre-hlr/,history society,C,
+RS-126-029,retired,last work 3 July 2009,,2009,https://www.pfttsp.be/locomotives-diesel-de-manoeuvre-hlr/,history society,les 73 cesseront finalement toutes prestations le 3 juillet 2009,the 73s finally ended all work on 3 July 2009
+RS-126-029,survivors_today,Nos. 7305 and 7324 in working order with PFT (checked 27 Dec 2026),,,https://www.pfttsp.be/locomotives-diesel-de-manoeuvre-hlr/,history society,"En état de marche, non restaurée","In working order, not restored"
+RS-126-029,what_it_pulled,shunting in most Belgian marshalling yards,,,https://fr.wikipedia.org/wiki/S%C3%A9rie_73_SNCB,Wikipedia,La série a été utilisée dans la plupart des triages de Belgique,The series was used in most of Belgium's marshalling yards
+RS-126-029,designer,derived from Class 82,,,https://fr.wikipedia.org/wiki/S%C3%A9rie_73_SNCB,Wikipedia,"Elle est dérivée de la série 82, mais en disposant d'un moteur plus puissant (550 kW contre 475 kW).",It is derived from series 82 but has a more powerful engine (550 kW against 475 kW).
 RS-126-030,name,SNCB/NMBS Class 77,,,https://www.railwaygazette.com/news/2000/05/01/vsft-aims-to-corner-europes-diesel-market/,magazine,the Belgian Class 77 was built to a traditional railway specification,
 RS-126-030,kind,diesel,,,https://www.railwaygazette.com/news/2000/05/01/vsft-aims-to-corner-europes-diesel-market/,magazine,Both are diesel-hydraulic units,
-RS-126-030,country,Belgium,,,https://www.railwaygazette.com/news/2000/05/01/vsft-aims-to-corner-europes-diesel-market/,magazine,First on the order books was the contract for 90 locomotives for Belgian National Railways which VSFT inherited from Siemens,
-RS-126-030,railroad,SNCB/NMBS,,,https://www.railwaygazette.com/news/2000/05/01/vsft-aims-to-corner-europes-diesel-market/,magazine,First on the order books was the contract for 90 locomotives for Belgian National Railways which VSFT inherited from Siemens,
+RS-126-030,country,Belgium,,,https://www.railwaygazette.com/news/2000/05/01/vsft-aims-to-corner-europes-diesel-market/,magazine,the contract for 90 locomotives for Belgian National Railways which VSFT inherited from Siemens,
+RS-126-030,railroad,SNCB/NMBS,,,https://www.railwaygazette.com/news/2000/05/01/vsft-aims-to-corner-europes-diesel-market/,magazine,the contract for 90 locomotives for Belgian National Railways which VSFT inherited from Siemens,
 RS-126-030,maker,"Vossloh (VSFT), Kiel; contract taken over from Siemens",,,https://www.railwaygazette.com/news/2000/05/01/vsft-aims-to-corner-europes-diesel-market/,magazine,Locos destined for Belgium occupy a production line at VSFT at Kiel,
-RS-126-030,first_built,1999 (first delivered October 1999),,1999,https://en.wikipedia.org/wiki/Belgian_Railways_Class_77,Wikipedia,"The first locomotive was delivered in October 1999, and worked satisfactorily;",
-RS-126-030,last_built,2005,,2005,https://en.wikipedia.org/wiki/Belgian_Railways_Class_77,Wikipedia,1999–2005,
-RS-126-030,number_built,"170 (90, then 80)",,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_77,Wikipedia,All 170 units were operational by June 2005.,
-RS-126-030,number_built,90 in the first order,,,https://www.railwaygazette.com/news/2000/05/01/vsft-aims-to-corner-europes-diesel-market/,magazine,First on the order books was the contract for 90 locomotives for Belgian National Railways which VSFT inherited from Siemens,
+RS-126-030,first_built,1999 (first delivered October 1999),,1999,https://en.wikipedia.org/wiki/Belgian_Railways_Class_77,Wikipedia,"The first locomotive was delivered in October 1999, and worked satisfactorily",
+RS-126-030,last_built,2005 (class article),,2005,https://en.wikipedia.org/wiki/Belgian_Railways_Class_77,Wikipedia,1999–2005,
+RS-126-030,number_built,170 (both orders),,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_77,Wikipedia,All 170 units were operational by June 2005.,
+RS-126-030,number_built,90 in the first order,,,https://www.railwaygazette.com/news/2000/05/01/vsft-aims-to-corner-europes-diesel-market/,magazine,the contract for 90 locomotives for Belgian National Railways which VSFT inherited from Siemens,
 RS-126-030,number_built,80 in the second order,,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_77,Wikipedia,a second order for 80 locomotives was given in June 2001.,
 RS-126-030,wheel_arrangement,B'B',,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_77,Wikipedia,B'B',
 RS-126-030,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_77,Wikipedia,"1,435 mm (4 ft 8+1⁄2 in)",
@@ -437,9 +498,10 @@ RS-126-030,power,"1,150 kW (listed output)",kW,,https://en.wikipedia.org/wiki/Be
 RS-126-030,pulling_force,210–265 kN,kN,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_77,Wikipedia,"210–265 kN (47,000–60,000 lbf)",
 RS-126-030,top_speed,100 or 60 km/h (two settings: line and shunting),km/h,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_77,Wikipedia,100 or 60 km/h (62 or 37 mph),
 RS-126-030,capacity,"4,200 L fuel",L,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_77,Wikipedia,"4,200 L (920 imp gal; 1,100 US gal)",
-RS-126-030,what_it_pulled,shunting and main-line trains; coupled in multiple on heavy freight,,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_77,Wikipedia,Due to its relatively low power the locomotives work in multiple on heavy freight trains.,
+RS-126-030,what_it_pulled,coupled in multiple on heavy freight,,,https://en.wikipedia.org/wiki/Belgian_Railways_Class_77,Wikipedia,the locomotives work in multiple on heavy freight trains.,
+RS-126-030,last_built,2006 (class list),,2006,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,Vossloh (1999–2006),
+RS-126-030,what_it_pulled,"mixed traffic, both freight and shunting",,,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,"Mixed traffic, both freight and shunting",
 RS-126-031,name,SNCB/NMBS Class 80 (Type 260),,,https://fr.wikipedia.org/wiki/S%C3%A9rie_80_SNCB,Wikipedia,SNCB série 80 (ex type 260),SNCB series 80 (former type 260)
-RS-126-031,kind,diesel,,,https://fr.wikipedia.org/wiki/S%C3%A9rie_80_SNCB,Wikipedia,La série 80 est une série de locomotives diesel de manœuvre de la SNCB.,Series 80 is a series of SNCB diesel shunting locomotives.
 RS-126-031,country,Belgium,,,https://fr.wikipedia.org/wiki/S%C3%A9rie_80_SNCB,Wikipedia,Deux constructeurs Belges sont sollicités,Two Belgian makers were approached
 RS-126-031,railroad,SNCB/NMBS,,,https://fr.wikipedia.org/wiki/S%C3%A9rie_80_SNCB,Wikipedia,La série 80 est une série de locomotives diesel de manœuvre de la SNCB.,Series 80 is a series of SNCB diesel shunting locomotives.
 RS-126-031,maker,Ateliers Belges Réunis (ABR),,,https://fr.wikipedia.org/wiki/S%C3%A9rie_80_SNCB,Wikipedia,Ateliers Belges Réunis (ABR),
@@ -450,18 +512,37 @@ RS-126-031,power,475 kW (listed),kW,,https://en.wikipedia.org/wiki/List_of_SNCB/
 RS-126-031,what_it_pulled,yard shunting at Schaerbeek and shunting passenger carriages,,,https://fr.wikipedia.org/wiki/S%C3%A9rie_80_SNCB,Wikipedia,le triage à Schaerbeek ou la manœuvre des rames voyageurs,marshalling at Schaerbeek or shunting passenger rakes
 RS-126-031,retired,2002 (laid aside),,2002,https://fr.wikipedia.org/wiki/S%C3%A9rie_80_SNCB,Wikipedia,Leur livraison au début des années 2000 induira la mise en disponibilité des série 80 en 2002.,Their delivery in the early 2000s led to series 80 being laid aside in 2002.
 RS-126-031,replaced_by,Class 82 on some duties,,,https://fr.wikipedia.org/wiki/S%C3%A9rie_80_SNCB,Wikipedia,Après leur remplacement par des locotracteurs de la série 82,After their replacement by series 82 shunters
-RS-126-031,survivors_today,"several, including 8040 (Maldegem) and 8061 (PFT, Saint-Ghislain) (copy of 9 Apr 2025, checked 27 Dec 2026)",,2025,https://fr.wikipedia.org/wiki/S%C3%A9rie_80_SNCB,Wikipedia,Plusieurs machines sont préservées par des chemins de fer touristiques,Several machines are preserved by tourist railways
-RS-126-032,name,SNCB/NMBS Class 85 (Type 252),,,https://fr.wikipedia.org/wiki/S%C3%A9rie_85_SNCB,Wikipedia,La série 85 est une série de locomotives diesel de manœuvre de la Société nationale des chemins de fer belges,Series 85 is a series of diesel shunting locomotives of the Belgian national railway company
-RS-126-032,kind,diesel,,,https://fr.wikipedia.org/wiki/S%C3%A9rie_85_SNCB,Wikipedia,La série 85 est une série de locomotives diesel de manœuvre de la Société nationale des chemins de fer belges,Series 85 is a series of diesel shunting locomotives of the Belgian national railway company
-RS-126-032,country,Belgium,,,https://fr.wikipedia.org/wiki/S%C3%A9rie_85_SNCB,Wikipedia,La série 85 est une série de locomotives diesel de manœuvre de la Société nationale des chemins de fer belges,Series 85 is a series of diesel shunting locomotives of the Belgian national railway company
-RS-126-032,railroad,SNCB/NMBS,,,https://fr.wikipedia.org/wiki/S%C3%A9rie_85_SNCB,Wikipedia,La série 85 est une série de locomotives diesel de manœuvre de la Société nationale des chemins de fer belges,Series 85 is a series of diesel shunting locomotives of the Belgian national railway company
-RS-126-032,maker,"FUF, Haine-Saint-Pierre (bodies)",,,https://fr.wikipedia.org/wiki/S%C3%A9rie_85_SNCB,Wikipedia,dont FUF (Haine St Pierre) construisit les caisses,for which FUF (Haine St Pierre) built the bodies
+RS-126-031,survivors_today,several preserved by tourist railways (copy of 9 Apr 2025),,2025,https://fr.wikipedia.org/wiki/S%C3%A9rie_80_SNCB,Wikipedia,Plusieurs machines sont préservées par des chemins de fer touristiques,Several machines are preserved by tourist railways
+RS-126-031,maker,"BN in a class list, dated 1969",,,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,BN (1969),
+RS-126-031,first_built,1969 (class list),,1969,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,BN (1969),
+RS-126-031,first_built,No. 8061 delivered 8 July 1963,,1963,https://www.pfttsp.be/locomotives-diesel-de-manoeuvre-hlr/,history society,livrée à la SNCB le 08-07-1963,delivered to SNCB on 8 July 1963
+RS-126-031,retired,No. 8061 out of service 1 December 2002,,2002,https://www.pfttsp.be/locomotives-diesel-de-manoeuvre-hlr/,history society,Hors service : 01-12-2002,Out of service: 1 December 2002
+RS-126-031,retired,2003 (class list),,2003,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,2003,
+RS-126-031,survivors_today,No. 8061 in working order with PFT (checked 27 Dec 2026),,,https://www.pfttsp.be/locomotives-diesel-de-manoeuvre-hlr/,history society,"État actuel : En état de marche, non restaurée","Present state: in working order, not restored"
+RS-126-031,survivors_today,former No. 8040 at the Stoomcentrum Maldegem (copy of 9 Apr 2025),,2025,https://fr.wikipedia.org/wiki/S%C3%A9rie_80_SNCB,Wikipedia,l'ex 8040 au Stoomcentrum Maldegem,the former 8040 at the Stoomcentrum Maldegem
+RS-126-031,kind,diesel,,,https://fr.wikipedia.org/wiki/S%C3%A9rie_80_SNCB,Wikipedia,diesel-hydraulique Voith,Voith diesel-hydraulic (transmission)
+RS-126-032,name,SNCB/NMBS Class 85 (Type 252),,,https://fr.wikipedia.org/wiki/S%C3%A9rie_85_SNCB,Wikipedia,La série 85 est une série de locomotives diesel de manœuvre,Series 85 is a series of diesel shunting locomotives
+RS-126-032,kind,diesel,,,https://fr.wikipedia.org/wiki/S%C3%A9rie_85_SNCB,Wikipedia,La série 85 est une série de locomotives diesel de manœuvre,Series 85 is a series of diesel shunting locomotives
+RS-126-032,country,Belgium,,,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,FUF – Haine–Saint–Pierre (1965),"FUF, Haine-Saint-Pierre (Belgian town)"
+RS-126-032,railroad,SNCB/NMBS,,,https://fr.wikipedia.org/wiki/S%C3%A9rie_85_SNCB,Wikipedia,"(SNCB) de la première génération, inspirées par le type V36 allemand.","(SNCB) of the first generation, inspired by the German V36 type."
+RS-126-032,maker,"Forges, Usines et Fonderies (FUF), Haine-Saint-Pierre",,,https://www.stoomtrein.be/en/?p=13787,history society,built by Forges Usines et Fonderies de et à Haine-St-Pierre in 1956.,
 RS-126-032,designer,inspired by the German V36,,,https://fr.wikipedia.org/wiki/S%C3%A9rie_85_SNCB,Wikipedia,"(SNCB) de la première génération, inspirées par le type V36 allemand.","of the first generation, inspired by the German V36 type."
-RS-126-032,number_built,25 (first Type 252 batch),,,https://fr.wikipedia.org/wiki/S%C3%A9rie_85_SNCB,Wikipedia,Trois séries de 25 machines à trois essieux sont fournies par l'industrie nationale.,Three series of 25 three-axle machines were supplied by Belgian industry.
-RS-126-032,number_built,10 later ones joined the class,,,https://fr.wikipedia.org/wiki/S%C3%A9rie_85_SNCB,Wikipedia,les 10 derniers engins du type 252 qui avait déjà été équipées d'un moteur ABC,"the last 10 engines of type 252, which had already been fitted with an ABC engine"
-RS-126-032,wheel_arrangement,three axles,,,https://fr.wikipedia.org/wiki/S%C3%A9rie_85_SNCB,Wikipedia,Trois séries de 25 machines à trois essieux sont fournies par l'industrie nationale.,Three series of 25 three-axle machines were supplied by Belgian industry.
-RS-126-032,power,400 kW (listed),kW,,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,400 kW (540 hp),
+RS-126-032,number_built,25 (whole class),,,https://www.stoomtrein.be/en/?p=13787,history society,25 units,
+RS-126-032,power,400 kW (class list),kW,,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,400 kW (540 hp),
 RS-126-032,known_faults,the original SEM engine was unsatisfactory; whole class re-engined in the 1970s,,,https://fr.wikipedia.org/wiki/S%C3%A9rie_85_SNCB,Wikipedia,"Le moteur SEM ne donnant pas satisfaction, toute la série sera remotorisée dans les années 1970","As the SEM engine was not satisfactory, the whole series was re-engined in the 1970s"
 RS-126-032,retired,2002 (last withdrawn),,2002,https://fr.wikipedia.org/wiki/S%C3%A9rie_85_SNCB,Wikipedia,Leur radiation se termine en 2002.,Their withdrawal ended in 2002.
-RS-126-032,replaced_by,Class 77,,,https://fr.wikipedia.org/wiki/S%C3%A9rie_85_SNCB,Wikipedia,"Fin des années 1990, à l'occasion de la livraison de la série 77, la série perds progressivement ses services.","In the late 1990s, as series 77 was delivered, the series gradually lost its duties."
+RS-126-032,replaced_by,Class 77,,,https://www.stoomtrein.be/en/?p=13787,history society,"Partly due to the arrival of the HLD77-78 in 1999, they were permanently taken out of service.",
 RS-126-032,survivors_today,"three preserved by associations, including 8509 (copy of 9 Apr 2025, checked 27 Dec 2026)",,2025,https://fr.wikipedia.org/wiki/S%C3%A9rie_85_SNCB,Wikipedia,Trois exemplaires sont préservés par des associations,Three examples are preserved by associations
+RS-126-032,first_built,1956,,1956,https://www.pfttsp.be/locomotives-diesel-de-manoeuvre-hlr/,history society,1956 – 1957,
+RS-126-032,last_built,1957,,1957,https://www.pfttsp.be/locomotives-diesel-de-manoeuvre-hlr/,history society,1956 – 1957,
+RS-126-032,first_built,1965 (class list),,1965,https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes,Wikipedia,FUF – Haine–Saint–Pierre (1965),
+RS-126-032,wheel_arrangement,C,,,https://www.pfttsp.be/locomotives-diesel-de-manoeuvre-hlr/,history society,C,
+RS-126-032,power,405 kW,kW,,https://www.stoomtrein.be/en/?p=13787,history society,405 kW,
+RS-126-032,length,10000 mm,mm,,https://www.pfttsp.be/locomotives-diesel-de-manoeuvre-hlr/,history society,10000 mm,
+RS-126-032,weight,"57.3 t (locomotive, PFT data sheet)",t,,https://www.pfttsp.be/locomotives-diesel-de-manoeuvre-hlr/,history society,"57,3 tonnes",57.3 tonnes
+RS-126-032,weight,"35 t (No. 8509, owning society)",t,,https://www.stoomtrein.be/en/?p=13787,history society,35 T,
+RS-126-032,top_speed,50 km/h,km/h,,https://www.pfttsp.be/locomotives-diesel-de-manoeuvre-hlr/,history society,50 km/h,
+RS-126-032,what_it_pulled,"shunting, mainly at Antwerp and Monceau",,,https://www.stoomtrein.be/en/?p=13787,history society,The HLR85 series were mainly used in Antwerp and Monceau for shunting operations.,
+RS-126-032,retired,first withdrawals in 1997,,1997,https://www.stoomtrein.be/en/?p=13787,history society,The first locomotives were taken out of service in 1997 after some damage.,
+RS-126-032,survivors_today,No. 8509 in service on a museum railway (checked 27 Dec 2026),,,https://www.stoomtrein.be/en/?p=13787,history society,Current state: in service,
+RS-126-032,survivors_today,No. 8524 in working order with PFT (checked 27 Dec 2026),,,https://www.pfttsp.be/locomotives-diesel-de-manoeuvre-hlr/,history society,"En état de marche, non restaurée","In working order, not restored"

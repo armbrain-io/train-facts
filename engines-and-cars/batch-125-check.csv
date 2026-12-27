@@ -105,3 +105,6 @@ RS-125-030,summary,"Fifty of these Siemens engines were built in 2000 and 2001 f
 RS-125-032,top_speed fact 11 value,"permitted: 230 km/h (Italy: 160 km/h); record: 357 km/h (1216 050, 2 September 2006)",permitted: 230 km/h (Italy: 160 km/h),record is not on this sheet; it has its own facts
 RS-125-032,decisions,,"The journal prints the record date as September 2; the year comes from its issue date, October 1 2006.",note brought in line with sources
 RS-125-029,survivors_today fact,16 taken over in 2018 by Zeller Transporttechnik and brought back to Austria,16 taken over in 2018 by Zeller Transporttechnik (ZTT),quote does not show the return
+RS-125-013-P01,description,No. 1470.01 in the Bludenz engine shed,No. 1470.001 in the Bludenz engine shed,"record and plate give 1470.001, not 1470.01"
+RS-125-018-P01,description,No. 1041 003-2 in a shed at Selzthal,No. 1041 008-2 in a shed at Selzthal,number painted on the side reads 1041 008-2; the file title is wrong
+RS-125-018-P01,how_confirmed,1041 and the last figure are on the front and side; the file title gives 1041 003-2; class 1041 is in the record.,"1041 008-2 is painted on front (worn) and side; the file title says 1041 003-2, which does not match the engine; class 1041 is in the record.","enlarged the picture; number is 008-2 and the check digit 2 fits 008, not 003"
