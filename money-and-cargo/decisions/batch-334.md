@@ -24,3 +24,11 @@
 
 ## Gaps
 - Nothing for Taiwan or Siam. Only 1948 for Indonesia and 1969 for Korea. No fares, rates or accounts.
+
+## Second check
+- All 77 records were compared with the source pages: Korea tables 17 and 9, and Indonesia file pages 57, 71 and 92. No amount, job name or date changed. All four stored links open.
+- Korea, table 9: the page text holds only one set of amounts (2,000, 1,800 and 1,600), all in the first row, so nothing was put under the wrong grade. The full list of stations was not read name by name.
+- Korea, main text: Articles 6, 10 and 52 and the closing clause were read. The clause gives earlier start dates only to Articles 14, 15, 26, 30, 40 and 54, so tables 9 and 17 apply from November 5, 1969. The 23 Korean summaries now say the allowance is on top of base pay and paid within the budget; the driver summaries also say the Minister of Transport sets the amount and the way it is paid.
+- Indonesia: the lowest and top steps also match the tables of pay by years of service (file pages 46, 60, 73 and 74), except the known 280 against 230 on group IV scale b. The special rules used in the summaries were read on file pages 61, 63, 74 and 76.
+- No duplicates with batches 321, 323 or any other wages file.
+- 77 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
