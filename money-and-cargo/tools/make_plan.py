@@ -334,6 +334,23 @@ EXTRA += [
     ("Older batches", "1830", "2026", "fix country quotes that do not name the country"),
 ]
 
+EXTRA += [
+    ("China", "1930", "1934", "railway pay by job, unread tables of the 1933 labour statistics"),
+    ("Europe", "1875", "1886", "consul report pay tables still in the leads"),
+    ("Cuba", "1900", "1930", "railway accounts and pay from unread magazine issues"),
+    ("South Korea and Indonesia", "1948", "1975", "railway pay tables still in the leads"),
+    ("United States", "1870", "1919", "narrow gauge fares from the leads"),
+    ("New Zealand", "1896", "1912", "railway pay scales of the 1896 and 1907 Acts"),
+    ("Colombia", "1900", "1975", "railway pay scales, leads not yet loaded"),
+    ("Africa", "1880", "1975", "railway pay by job"),
+    ("Central America and the Andes", "1870", "1975", "passenger fares from travel guides"),
+    ("Older batches", "1830", "2026", "second recheck of early Italy records"),
+    ("Older batches", "1830", "2026", "second recheck of early Canada records"),
+    ("Older batches", "1830", "2026", "second recheck of early Spain records"),
+    ("Older batches", "1830", "2026", "second pass on country quotes"),
+    ("Finland, Iceland and other countries with no pay rows", "1850", "1975", "railway pay by job"),
+]
+
 for r, a, b, sc in EXTRA:
     add(r, a, b, sc)
     order.append(len(P))

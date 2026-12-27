@@ -73,7 +73,7 @@ batch,country_or_region,from_year,to_year,scope,run_order
 072,Canada,1900,1969,thin decades,72
 073,United States,1900,1939,missing wages and fares,73
 074,Unusual cargo worldwide,1830,2026,,74
-075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",330
+075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",344
 076,United States,2000,2026,thin decades,75
 077,Britain,1990,2026,thin decades,76
 078,France,1950,2001,thin decades,77
@@ -329,3 +329,17 @@ batch,country_or_region,from_year,to_year,scope,run_order
 328,Older batches,1830,2026,second recheck of early Britain records,327
 329,Older batches,1830,2026,second recheck of early France records,328
 330,Older batches,1830,2026,fix country quotes that do not name the country,329
+331,China,1930,1934,"railway pay by job, unread tables of the 1933 labour statistics",330
+332,Europe,1875,1886,consul report pay tables still in the leads,331
+333,Cuba,1900,1930,railway accounts and pay from unread magazine issues,332
+334,South Korea and Indonesia,1948,1975,railway pay tables still in the leads,333
+335,United States,1870,1919,narrow gauge fares from the leads,334
+336,New Zealand,1896,1912,railway pay scales of the 1896 and 1907 Acts,335
+337,Colombia,1900,1975,"railway pay scales, leads not yet loaded",336
+338,Africa,1880,1975,railway pay by job,337
+339,Central America and the Andes,1870,1975,passenger fares from travel guides,338
+340,Older batches,1830,2026,second recheck of early Italy records,339
+341,Older batches,1830,2026,second recheck of early Canada records,340
+342,Older batches,1830,2026,second recheck of early Spain records,341
+343,Older batches,1830,2026,second pass on country quotes,342
+344,"Finland, Iceland and other countries with no pay rows",1850,1975,railway pay by job,343
