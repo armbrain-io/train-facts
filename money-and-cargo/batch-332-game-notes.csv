@@ -1,0 +1,6 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Denmark,1880s,"In 1884 locomotive drivers averaged 482.40 US dollars a year, firemen 289.84 and laborers 240, and train crews got a premium for every 100 Danish miles run.",,,Pay crews a base wage plus a small bonus for distance.,WAGE-332-013 WAGE-332-014 WAGE-332-019 WAGE-332-018,medium
+Netherlands,1880s,At Rotterdam in 1884 master of a large station averaged 960 US dollars a year and of a small one 360.,,,Staff cost that grows with station size.,WAGE-332-020 WAGE-332-021,medium
+Spain,1880s,"In Western Andalusia in 1884 engineers averaged 11.13 US dollars a week, firemen got 6.50 and switchmen averaged 3.04 for 16-hour days, 7 days a week.",,,"Cheap staff on long shifts, with a choice to pay for shorter ones.",WAGE-332-043 WAGE-332-044 WAGE-332-039,medium
+Spain,1880s,At Malaga in 1884 engineers and firemen got extra pay for nights away from the depot and rewards for saving coal and oil and for long monthly runs.,,,Crew bonuses that trade higher pay for lower fuel use.,WAGE-332-087 WAGE-332-088,medium
+Spain,1880s,"On the Rio Tinto mining company's railways engine-drivers got 38.60 US dollars a month, and level crossing guards averaged 0.3860 a day.",,,A mine that runs its own railway and pays its own crews.,WAGE-332-049 WAGE-332-054,medium
