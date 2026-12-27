@@ -32,3 +32,6 @@ All archive.org numbers were read on page images, most of them zoomed, on Decemb
 - No railway pay by job was found for the 1930s or for the 1980s to 2020s beyond what earlier batches hold.
 - No fares were added for the 1860s, 1880s, 1900s, or 1970s to 2000s.
 - No accounts or shipments.
+
+## After the check
+- 101 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
