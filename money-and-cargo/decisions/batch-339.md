@@ -16,9 +16,11 @@
 
 ## Conflicts
 - Guatemala baggage: 14 cents per 1,000 pounds a mile over 198 miles gives $27.72, but the guide prints $26.82. Both are kept and the summary says so. The freight figure ($15.84) agrees with its 8-cent rate.
+- Tarma to Cerro de Pasco: the guide prints 30 miles beside the car fare and 56 miles in the distance list of the same entry. Both are in the summary.
 
 ## Left out
 - Price ranges (hotel rates, customs broker fees, Chitre horses and coaches, rail and coach to Sucre at $18 to $25).
+- Removed at checking as duplicates of batch 240 (1921 Bolivia handbook): La Paz to Oruro, Oruro to Antofagasta and Oruro to Cochabamba train fares, the Potosi to Sucre car fare, and the Bolivia game note.
 - Already in other batches: Guatemala per-mile fares, Nicaragua, Ecuador, Venezuela and Santa Marta fares, Costa Rica and Panama baggage rates, Atocha to La Paz, and the Villazon to Atocha car fare.
 
 ## Skipped or not found
@@ -29,3 +31,6 @@
 
 ## Gaps
 - No train fares for Honduras, Costa Rica, El Salvador, Colombia, Ecuador or Venezuela beyond those in earlier batches, and nothing after 1922.
+
+## After the check
+- 68 records kept, 4 removed. `tools/build.py` must not be rerun for this batch from the old data file.
