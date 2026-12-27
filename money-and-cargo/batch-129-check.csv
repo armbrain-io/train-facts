@@ -52,3 +52,16 @@ COST-129-037,facts item: english_translation,"Taxi fares taxi fare, distance sys
 FARE-129-001,facts country: source_link,https://www.toukei.metro.tokyo.lg.jp/tnenkan/1960/tn60qa0120.pdf#page=19,https://www.toukei.metro.tokyo.lg.jp/tnenkan/1960/tn60qa0120.pdf#page=14,a tree name does not show the country; the table title names Tokyo
 FARE-129-001,facts country: exact_quote,"Board ... Japan cedar, 2nd class, 0.7cm×15cm×182cm",137. Retail Prices of Principal Items in Tokyo (1960),a tree name does not show the country; the table title names Tokyo
 game-notes Japan 1990s,what_in_a_game_this_could_become,"An earthquake event that cuts a year's income, and a one-time pension bill that turns a profit into a loss.","An earthquake event that cuts a year's income, and a large one-time payment in a year that ends in a loss.",the source does not call the payment a pension bill
+COST-129-009,country quote,137. Retail Prices of Principal Items in Tokyo (1960),日本銀行統計局産業統計課,the old quote did not name the country; new quote is from the same document
+COST-129-010,country quote,137. Retail Prices of Principal Items in Tokyo (1960),日本銀行統計局産業統計課,the old quote did not name the country; new quote is from the same document
+COST-129-011,country quote,137. Retail Prices of Principal Items in Tokyo (1960),日本銀行統計局産業統計課,the old quote did not name the country; new quote is from the same document
+COST-129-012,country quote,137. Retail Prices of Principal Items in Tokyo (1960),日本銀行統計局産業統計課,the old quote did not name the country; new quote is from the same document
+COST-129-013,country quote,137. Retail Prices of Principal Items in Tokyo (1960),日本銀行統計局産業統計課,the old quote did not name the country; new quote is from the same document
+COST-129-014,country quote,137. Retail Prices of Principal Items in Tokyo (1960),日本銀行統計局産業統計課,the old quote did not name the country; new quote is from the same document
+COST-129-015,country quote,137. Retail Prices of Principal Items in Tokyo (1960),日本銀行統計局産業統計課,the old quote did not name the country; new quote is from the same document
+COST-129-016,country quote,137. Retail Prices of Principal Items in Tokyo (1960),日本銀行統計局産業統計課,the old quote did not name the country; new quote is from the same document
+COST-129-017,country quote,137. Retail Prices of Principal Items in Tokyo (1960),日本銀行統計局産業統計課,the old quote did not name the country; new quote is from the same document
+COST-129-018,country quote,137. Retail Prices of Principal Items in Tokyo (1960),日本銀行統計局産業統計課,the old quote did not name the country; new quote is from the same document
+COST-129-019,country quote,137. Retail Prices of Principal Items in Tokyo (1960),日本銀行統計局産業統計課,the old quote did not name the country; new quote is from the same document
+COST-129-020,country quote,137. Retail Prices of Principal Items in Tokyo (1960),日本銀行統計局産業統計課,the old quote did not name the country; new quote is from the same document
+FARE-129-001,country quote,137. Retail Prices of Principal Items in Tokyo (1960),日本銀行統計局産業統計課,the old quote did not name the country; new quote is from the same document
