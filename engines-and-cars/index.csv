@@ -3803,3 +3803,35 @@ RS-121-029,Alstom Coradia iLint hydrogen train,Coradia iLint; iLint; LNVG hydrog
 RS-121-030,Siemens Mireo for DB Regio (Rhine Valley),Mireo; Mireo Rheintal; Siemens Mireo DB Regio,121,railcar and multiple unit,Germany,DB Regio,,Bo' 2'2' Bo',1.435 mm (the point marks thousands),passenger; standard-gauge,1,no,no,batch-121.csv
 RS-121-031,Hamburg S-Bahn class 490,BR 490; Baureihe 490; Class 490; 490.0; 490.1,121,railcar and multiple unit,Germany,S-Bahn Hamburg,2010s,,,passenger; suburban,1,no,yes,batch-121.csv
 RS-121-032,DB class 420 (ET 420) S-Bahn train,ET 420; BR 420; Class 420; Olympiatriebwagen; Baureihe 420/421,121,railcar and multiple unit,Germany,"Munich S-Bahn (first), then other German S-Bahn networks",1960s,,"1,435 mm",passenger; suburban; standard-gauge; numerous; preserved,1,no,no,batch-121.csv
+RS-122-001,SNCF X 73500 (A TER),A-TER; Autorail TER; X 73753; Coradia A TER,122,railcar and multiple unit,France,,1990s,,,passenger; numerous,2,no,no,batch-122.csv
+RS-122-002,"Renault ABJ railcar (ABJ4 type, SNCF X 3601)",ABJ4; X 3600; X 3601; Renault ABJ,122,railcar and multiple unit,France,"The large French networks, then SNCF",1930s,,standard gauge,passenger; standard-gauge; preserved; numerous,0,no,no,batch-122.csv
+RS-122-003,SNCF X 3700 (De Dietrich),X 3710; De Dietrich 320 ch railcar,122,railcar and multiple unit,France,SNCF,1940s,,,passenger; preserved,0,no,no,batch-122.csv
+RS-122-004,SNCF X 2400 (U 600),U 600; U600; X 2403; X 2419; 600 ch unified railcar,122,railcar and multiple unit,France,SNCF,1950s,,,passenger; preserved,2,yes,no,batch-122.csv
+RS-122-005,De Dion-Bouton NTM railcar (No. 104),NTM; De Dion NTM 104; De Dion-Bouton 180 ch two-axle railcar,122,railcar and multiple unit,France,"Franche-Comté network, then the Société des chemins de fer économiques (Gironde)",1930s,two axles,standard gauge,passenger; standard-gauge; preserved,0,no,no,batch-122.csv
+RS-122-006,"Billard FNC light railcar (X 8013, La Richelaise)",La Richelaise; FNC; X 8013; Billard FNC No. 3,122,railcar and multiple unit,France,"SNCF; Richelieu line, Indre-et-Loire",1940s,two axles,standard gauge,passenger; standard-gauge; preserved,0,no,no,batch-122.csv
+RS-122-007,"EAD Caravelle, Basse-Normandie batch (X 4790)",EAD; Élément Automoteur Double; Caravelle; X 4790; X 4795; X 4750,122,railcar and multiple unit,France,,1980s,,,passenger; preserved,0,no,no,batch-122.csv
+RS-122-008,MI 79 (SNCF Z 8100),MI79; Matériel d'Interconnexion 79; Z 8100; RER B train,122,railcar and multiple unit,France,SNCF and RATP (ordered jointly),1980s,,"1,435 mm",suburban; passenger; standard-gauge; numerous,2,yes,no,batch-122.csv
+RS-122-009,MI 09 double-deck train (RER A),MI09; Matériel d'Interconnexion 2009,122,railcar and multiple unit,France,,2010s,,,suburban; passenger; numerous,2,no,yes,batch-122.csv
+RS-122-010,SNCF Z 50000 Francilien,Z 50000; Francilien; Nouvelle Automotrice Transilien; NAT; Bombardier Spacium,122,railcar and multiple unit,France,SNCF (contract shared with STIF),,,,suburban; passenger; articulated,2,no,yes,batch-122.csv
+RS-122-011,SNCF TGV Atlantique,TGV-A; TGV A; SNCF Class TGV 24000,122,railcar and multiple unit,France,SNCF,1980s,,,express; passenger; numerous,1,no,no,batch-122.csv
+RS-122-012,SNCF TGV Duplex,TGV-D; TGV 2N; TGV Duplex first generation,122,railcar and multiple unit,France,SNCF,1990s,,,express; passenger,1,no,yes,batch-122.csv
+RS-122-013,SNCF TGV M (Avelia Horizon),TGV-M; TGV INOUI M; Avelia Horizon,122,railcar and multiple unit,France,SNCF Voyageurs; Eurostar,,,,express; passenger,2,no,no,batch-122.csv
+RS-122-014,Régiolis (Alstom Coradia Polyvalent),Régiolis; Regiolis; Coradia Polyvalent; B 83500; B 84500; B 85000; Z 51500,122,railcar and multiple unit,France,"SNCF, for the French regions",,,,passenger; numerous,1,no,yes,batch-122.csv
+RS-122-015,Omneo Régio2N,Regio 2N; Régio2N; Omneo; Omneo Premium; Z 55500; Z 56300; Z 57000,122,railcar and multiple unit,France,SNCF Voyageurs,,,,passenger; suburban; numerous,1,no,no,batch-122.csv
+RS-122-016,Autorail à Grande Capacité (AGC),AGC; X 76500; Z 27500; B 81500; B 82500; Autorail à grande capacité,122,railcar and multiple unit,France,SNCF,2000s,,,passenger; numerous,2,yes,yes,batch-122.csv
+RS-122-017,FS Class ALb 48 (Littorina),Littorina; ALb 48,122,railcar and multiple unit,Italy,Ferrovie dello Stato (FS),1930s,,,passenger,0,no,no,batch-122.csv
+RS-122-018,FS Class ALn 556,"ALn556; ALn 556 series 1200, 1300 and 2200",122,railcar and multiple unit,Italy,Ferrovie dello Stato (FS),1930s,(1A)(A1),,passenger,2,no,no,batch-122.csv
+RS-122-019,FS Class ALn 772,ALn772,122,railcar and multiple unit,Italy,Ferrovie dello Stato (FS),1930s,(1A)(A1),,passenger,1,no,no,batch-122.csv
+RS-122-020,FS Class ALn 773,ALn773,122,railcar and multiple unit,Italy,Ferrovie dello Stato (FS),1950s,(1A)(A1),,passenger,1,no,no,batch-122.csv
+RS-122-021,FS Class ALn 668,"ALn668; ALn 668 series 1200, 1400, 1600, 1800, 1900",122,railcar and multiple unit,Italy,Ferrovie dello Stato (FS),,series 1400 and 1600: 1A' 1A'; series 1900: (1A)(A1),,passenger; numerous; preserved,2,no,no,batch-122.csv
+RS-122-022,FS Class E.623 Varesine,E.623; E 623; Varesine,122,railcar and multiple unit,Italy,Ferrovie dello Stato (FS),,Bo' Bo',,passenger; preserved,1,no,no,batch-122.csv
+RS-122-023,FS Class ALe 883,ALe883,122,railcar and multiple unit,Italy,Ferrovie dello Stato (FS),1940s,Bo' Bo',,passenger,1,yes,no,batch-122.csv
+RS-122-024,FS Class ETR 250 Arlecchino,Arlecchino; ETR 251; ETR 252; ETR 253,122,railcar and multiple unit,Italy,Ferrovie dello Stato (FS),,,,express; passenger; preserved,2,no,no,batch-122.csv
+RS-122-025,FS Class ALe 601,ALe601; later ALe 841 and ALe 783 (rebuilds),122,railcar and multiple unit,Italy,Ferrovie dello Stato (FS),,,,express; passenger,1,no,no,batch-122.csv
+RS-122-026,FS Class ETR 401 Pendolino,ETR.401; Pendolino prototype,122,railcar and multiple unit,Italy,Ferrovie dello Stato (FS),1970s,,,express; passenger,1,no,no,batch-122.csv
+RS-122-027,FS Class ETR 500,ETR.500; ETR 500-X (prototype); Frecciarossa,122,railcar and multiple unit,Italy,Ferrovie dello Stato (FS),,,1435 mm,express; passenger; standard-gauge,2,yes,no,batch-122.csv
+RS-122-028,Minuetto,,122,railcar and multiple unit,Italy,Trenitalia,,,,passenger,2,no,no,batch-122.csv
+RS-122-029,AGV 575 (Italo),.italo AGV,122,railcar and multiple unit,Italy,NTV (Italo),,twelve bogies under eleven cars,,express; passenger; articulated,2,no,yes,batch-122.csv
+RS-122-030,ETR 1000 (Frecciarossa 1000),ETR 1000; Frecciarossa 1000; V300ZEFIRO (platform),122,railcar and multiple unit,Italy,Trenitalia,,half the axles motored (16 motors),,express; passenger,1,no,yes,batch-122.csv
+RS-122-031,"Rock (Caravaggio, ETR 421 and ETR 521)",Caravaggio; ETR421 (four cars); ETR521 (five cars); ETR621 (further version),122,railcar and multiple unit,Italy,Trenitalia,,,1.435 mm,passenger; standard-gauge,2,no,yes,batch-122.csv
+RS-122-032,Blues,Masaccio (platform); HTR 312 (three cars); HTR 412 (four cars),122,railcar and multiple unit,Italy,Trenitalia,,,,passenger,1,no,yes,batch-122.csv

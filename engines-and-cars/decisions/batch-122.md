@@ -1,0 +1,152 @@
+
+## Checking (2026-12-26 20:48 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-122-check.csv. No record was removed.
+- 26 records have a usable picture. None for RS-122-002, 003, 005, 006, 007 and 017.
+- RS-122-011 rests wholly on Wikipedia; 008, 012 and 026 mostly.
+- TGV M, MI 09, Regiolis, Francilien and some other counts are orders, not builds. Rock and Blues prices are framework ceilings.
+
+## Calls and gaps by record
+
+- RS-122-001: Source spells Linke-Hofmann-Busch as 'Linke-Hoffmann-Bush'; quote left as printed.
+- RS-122-001: The same document mentions a German version, VT 641; it is not clear whether 318 leaves it out, so the count is labelled as the source's.
+- RS-122-001: Railroad left blank: the page names regions but no quoted line names SNCF as owner.
+- RS-122-001: One motor axle on each bogie per the source; no axle code given, so wheel_arrangement is blank.
+- RS-122-001: POP and other pages were read through the fetch tool, whose quotations are capped at 125 characters, so quotes are short fragments.
+- RS-122-001: searched, none found: left side, right side, drawing
+- RS-122-002: The page gives the survivor count without a date.
+- RS-122-002: POP and other pages were read through the fetch tool, whose quotations are capped at 125 characters, so quotes are short fragments.
+- RS-122-002: Length left blank: the page prints 2494 with no unit.
+- RS-122-002: searched, none found: front, cab, interior, drawing
+- RS-122-002 (pictures): The author is named as CFVE but the uploader is a different user name, so the right to license is not clear: DO NOT USE.
+- RS-122-002 (pictures): File CFVE ABJ4 X3601.jpg was left out: the photographer named (S. Zanaroli) is not the uploader and the only licence is the GPL.
+- RS-122-003: The page prints the final withdrawal year as '197 6' with a stray space; read as 1976.
+- RS-122-003: The page calls X 3710 the only surviving example of one of the two largest French railcar builders; that wording is about the builder's railcars, so it is not turned into a wider claim.
+- RS-122-003: POP and other pages were read through the fetch tool, whose quotations are capped at 125 characters, so quotes are short fragments.
+- RS-122-003: searched, none found: side view, front, three-quarter, cab, interior, drawing
+- RS-122-003 (pictures): Commons searches for X 3700 and X 3710 gave no photograph of the type; X 3700.svg is a drawn file and was not opened.
+- RS-122-004: Total of 68 seats is the sum of 56 and 12.
+- RS-122-004: Wikipedia gives 612 hp in its table and 600 PS in the text, and 11 or 12 preserved in different places; both noted, none resolved.
+- RS-122-004: Wikipedia used only for figures the register does not give.
+- RS-122-004: POP and other pages were read through the fetch tool, whose quotations are capped at 125 characters, so quotes are short fragments.
+- RS-122-004: searched, none found: cab, interior, drawing
+- RS-122-005: 1938 is the date of No. 104, not necessarily of the first NTM.
+- RS-122-005: POP and other pages were read through the fetch tool, whose quotations are capped at 125 characters, so quotes are short fragments.
+- RS-122-005: The unit of length comes from the page's heading 'Dimensions normalisées (en cm)'.
+- RS-122-005: searched, none found: side view, front, three-quarter, cab, interior, drawing
+- RS-122-005 (pictures): Commons searches for NTM and No. 104 gave only other De Dion-Bouton types.
+- RS-122-006: The register misprints SNCF as 'SCNF'; quote left as printed.
+- RS-122-006: The page does not explain what FNC stands for.
+- RS-122-006: POP and other pages were read through the fetch tool, whose quotations are capped at 125 characters, so quotes are short fragments.
+- RS-122-006: Length left blank: the figure 1224 carried no confirmed unit. For the checker only the title and location fields of the page loaded.
+- RS-122-006: searched, none found: side view, front, three-quarter, cab, interior, drawing
+- RS-122-006 (pictures): Commons searches for X 8013, La Richelaise and Billard gave only other Billard types.
+- RS-122-007: Quotes come from the society's own English version of its page.
+- RS-122-007: Railroad left blank because the page names only the region.
+- RS-122-007: The society's page dates the whole EAD family 1963-1981 and X 4790 to X 4796 to 1981.
+- RS-122-007: searched, none found: three-quarter, front, cab, interior, drawing
+- RS-122-007 (pictures): File X 4753 en gare de Frénouville-Cagny.JPG (CC BY-SA 4.0) was looked at and left out: 4753 is painted on the end, which is outside the record's X 4790 to X 4796.
+- RS-122-007 (pictures): File X4790.jpg (CC BY-SA 2.0) was looked at and left out: 8792 is painted on the end, a number that is not in the record, and the file page text does not name the type.
+- RS-122-008: No report, maker or museum page with technical figures could be opened, so figures rest on Wikipedia (page copy of 2026-09-04).
+- RS-122-008: A BEA-TT note on Bourg-la-Reine (2023-12) was opened; it only captions an MI 79 photo.
+- RS-122-008: Power is left out: Wikipedia prints a two-value range (2,824–2,480 kW) with no explanation.
+- RS-122-008: searched, none found: cab, interior, drawing
+- RS-122-009: Alstom gives two passenger capacities, 1,725 in 2011 and 2,600 in 2015, without explaining the difference; both kept. The larger may use another standing density or a pair of sets.
+- RS-122-009: Alstom says it was to replace the MI84 single-deck trains; no field holds that, so it is noted here only.
+- RS-122-009: The 2011 page is a stored copy of 2026-11-17.
+- RS-122-009: searched, none found: cab, drawing
+- RS-122-010: The article calls the train Francilien, not Z 50000; the class number is the common SNCF designation.
+- RS-122-010: bombardier.com returned a bot-protection page instead of its press release, so it was skipped and the maker, length and power are blank.
+- RS-122-010: Trials at 140 to 160 km/h are mentioned, but no service speed, so top_speed is blank.
+- RS-122-010: Later orders exist, so 172 is only the first firm order.
+- RS-122-010: searched, none found: cab, drawing
+- RS-122-011: Only Wikipedia could be opened with figures for this type; every fact here rests on it.
+- RS-122-011: The 1990 record run is mentioned without a figure on the lines read, so no record speed is filled in.
+- RS-122-011: The UIC high-speed rolling stock atlas (2025 extract) could not be read by the fetch tool.
+- RS-122-011: searched, none found: cab, interior, drawing
+- RS-122-011 (pictures): The file page calls 515.3 km/h a world record run; the mark on this set is special to it and not normal service paint.
+- RS-122-012: Alstom's 2004 release says the order would bring the fleet to 104 trainsets, while Wikipedia gives 89 for the first generation; the seven dual-voltage sets and spare trailers in that order may explain part of the gap.
+- RS-122-012: Alstom gives 516 seats and Wikipedia 510; both kept.
+- RS-122-012: The BEA-TT Eckwersheim report could not be fetched (client error).
+- RS-122-012: searched, none found: cab, interior, drawing
+- RS-122-013: number_built is orders, not trains finished.
+- RS-122-013: Alstom's May 2026 release (stored copy of 2026-12-26) expected first passengers in early September 2026; no page confirming the start was opened, so nothing is claimed about current service.
+- RS-122-013: The releases read give no length, weight, power or speed.
+- RS-122-013: searched, none found: cab, interior, drawing
+- RS-122-014: number_built is orders at October 2015, not the total built; later orders followed.
+- RS-122-014: Speed and voltages come from the 2009 order release, before the first train was built.
+- RS-122-014: SNCF class numbers are listed as search names only.
+- RS-122-014: searched, none found: front, cab, interior, drawing
+- RS-122-015: The train was launched by Bombardier, whose Crespin works Alstom later took over; the page read names Alstom only, so maker follows it.
+- RS-122-015: No speed, weight or power on the page read.
+- RS-122-015: searched, none found: front, cab, interior, drawing
+- RS-122-016: The full framework was up to 500 sets for €1.65bn; only the firm first order is recorded as a price.
+- RS-122-016: The Railway Gazette article is dated January 2002; the contract year 2001 comes from Global Railway Review.
+- RS-122-016: bombardier.com press pages were skipped because the site returned a bot-protection page.
+- RS-122-016: The UIC news item on the 700th AGC redirected to a general news page.
+- RS-122-016: searched, none found: three-quarter, cab, interior, drawing
+- RS-122-017: Maker left empty: the page does not say who built the ALb 48.
+- RS-122-017: Later diesel ALn 56 is a separate type, not recorded here (page gives 1933-1936 building years).
+- RS-122-017: searched, none found: cab, interior, drawing
+- RS-122-017 (pictures): The public-domain tag gives an anonymous author and only "Antica immagine" as the source, so the picture is DO NOT USE.
+- RS-122-018: Catalogue table gives only 'Anni di costruzione' as a range; first and last year are its two ends.
+- RS-122-018: Lengths use the Italian thousands point: 22.740 mm is 22,740 mm.
+- RS-122-018: Fuel left empty: no fuel wording on the class page itself.
+- RS-122-018: searched, none found: cab, interior, drawing
+- RS-122-019: Catalogue table gives only 'Anni di costruzione' as a range; first and last year are its two ends.
+- RS-122-019: 24.560 mm is 24,560 mm (Italian thousands point).
+- RS-122-019: searched, none found: front, cab, interior, drawing
+- RS-122-019 (pictures): File ALn772 belvedere.png was left out: its own description calls it an ALtn 444, which is not in the record.
+- RS-122-020: Catalogue table gives only 'Anni di costruzione' as a range; first and last year are its two ends.
+- RS-122-020: 25.400 mm is 25,400 mm (Italian thousands point).
+- RS-122-020: The source prints 'automotrci' (sic); quote kept as printed.
+- RS-122-020: searched, none found: front, cab, interior, drawing
+- RS-122-020 (pictures): The date on the file page (2015) is that of the corrected copy, not of the picture, so year_taken is blank.
+- RS-122-021: The catalogue covers only series 1400, 1600 and 1900; build years for the other series were not found, so the true first and last years of the whole family are not claimed.
+- RS-122-021: The 1900 series has two power figures: 2 x 206 kW hourly in the table and 147 kW per engine as set in the text. Both kept.
+- RS-122-021: Wheel arrangement of series 1400/1600 is printed 1A' 1A' in the catalogue; only the 1900 form is entered.
+- RS-122-021: The 11 survivors are counted by the article as light diesel railcars; its list is made up only of ALn 668s (2+2+2+2+3).
+- RS-122-021: searched, none found: cab, interior, drawing
+- RS-122-022: The catalogue says the cars were obtained by converting third-rail motor coaches E 10 and E 60 ('Furono ottenute dalla trasformazione delle elettromotrici a terza rotaia E 10 ed E 60').
+- RS-122-022: The catalogue lists construction 1931-1932, but a 2021 newspaper article says the rebuilt cars were renumbered in the 1950s, so the years may be those of the original cars rather than of the conversion.
+- RS-122-022: Checker: The catalogue's 'Anni di costruzione: 1931 - 1932' is left out of the row because it does not say whether it means the original or the converted cars.
+- RS-122-022: searched, none found: front, cab, interior, drawing
+- RS-122-023: Catalogue table gives only 'Anni di costruzione' as a range; first and last year are its two ends.
+- RS-122-023: The catalogue says they are 'still today' the longest vehicles in FS passenger service; undated text, so it is not used as a present-day fact.
+- RS-122-023: searched, none found: front, three-quarter, cab, interior, drawing
+- RS-122-024: Maker left empty: the page credits Breda with joint design and says the train was built at Sesto San Giovanni, but no single quoted line names the builder.
+- RS-122-024: 200 km/h was a target for the 1970 upgrade; the source does not say on the opened lines that the train then reached it, so the summary does not use it.
+- RS-122-024: Catalogue page for this class (08_elettrotreni.pdf) holds pictures only, no data.
+- RS-122-024: Checker: Capacity figures come from an article about the restored ETR 252.
+- RS-122-024: searched, none found: cab, drawing
+- RS-122-024 (pictures): File ETR252 Sna Giovanni Valdarno (Davide Campo).png was looked at and left out: locomotives fill the picture and the train is small behind them.
+- RS-122-024 (pictures): File FS ETR.250.jpg (1960) was left out unopened: public-domain tag with an unknown photographer.
+- RS-122-025: The years for the test runs (1963, end of 1968) and the late-1980s move to local work come from the same page but outside the quoted words.
+- RS-122-025: No number built, length or power on the page; left empty.
+- RS-122-025: searched, none found: cab, interior, drawing
+- RS-122-025 (pictures): Milano Smistamento - ALe 601.jpg was copied from the photographer's own site by an uploader with another name, so it is DO NOT USE.
+- RS-122-026: FS News text dates the debut 2 July 1976, while a photo caption on the same page says 2 July 1972; 1976 also appears on Wikipedia.
+- RS-122-026: Checker: Length of service, builder, retirement and survival rest on Wikipedia only.
+- RS-122-026: searched, none found: left side, cab, interior, drawing
+- RS-122-027: Source is a trade-site project page; its consortium list uses later company names.
+- RS-122-027: searched, none found: cab, interior, drawing
+- RS-122-028: About 700 million euros is quoted as an 'overall investment', not clearly the price of the trains; price_new left empty.
+- RS-122-028: Checker: Class numbers ALe 501/502 and ALn 501/502 left out: only enthusiast pages showed them.
+- RS-122-028: searched, none found: cab, interior, drawing
+- RS-122-029: Seat count differs: 462 (operator) and 460 (maker, 2012); both kept.
+- RS-122-029: Alstom's 2008 page prints '650 million' with no currency; recorded as printed.
+- RS-122-029: 'articulated' tag rests on twelve bogies for eleven cars.
+- RS-122-029: Checker: 'articulated' is also shown by the maker's 2012 words 'combines highly articulated architecture with shared bogies'.
+- RS-122-029: searched, none found: cab, drawing
+- RS-122-029 (pictures): The file name says train 18 and the description says ETR 575.17; the number painted on the train is 18.
+- RS-122-030: Entry into service differs: summer 2014 (FS page) and April 2015 (Hitachi page: 'The first four vehicles entered into revenue service in April 2015.').
+- RS-122-030: Hitachi's own seat breakdown does not add up to 455 as fetched; only the total is used.
+- RS-122-030: searched, none found: cab, interior, drawing
+- RS-122-031: Seat counts differ between the 2017 pre-production sheet (629/479) and the maker's current page (598/466); both kept.
+- RS-122-031: The price is the ceiling of a framework agreement for up to 300 trains, not a unit price.
+- RS-122-031: Italian number format kept in values taken from the sheet (1.435 mm = 1,435 mm; 3.400 kW = 3,400 kW).
+- RS-122-031: searched, none found: cab, interior, drawing
+- RS-122-032: Masaccio platform name is from the trade page.
+- RS-122-032: The €1.2bn is the ceiling of a framework agreement, not a unit price.
+- RS-122-032: Checker: HTR numbers confirmed in Trenitalia's 2022 presentation at cifi.it: 'Denominazione HTR 312 HTR 412'.
+- RS-122-032: searched, none found: cab, interior, drawing

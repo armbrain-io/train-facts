@@ -1,1 +1,140 @@
 id,field,old value,new value,reason
+RS-123-003,name (quote),Motorvagn 3019 sparades som museifordon,"Elektriskt motorvagnståg, pendeltåg, SJ/SL X1 nr 3019 A+B.",page sentence states this directly
+RS-123-003,kind (quote),Motorvagn 3019 sparades som museifordon,"Elektriskt motorvagnståg, pendeltåg, SJ/SL X1 nr 3019 A+B.",page sentence states this directly
+RS-123-003,fuel_or_current (quote),Motoreffekt: 4 motorer ger 1120 kW,"Elektriskt motorvagnståg, pendeltåg, SJ/SL X1 nr 3019 A+B.",page sentence states this directly
+RS-123-003,maker,ASEA,"ASEA; AB Svenska Järnvägsverkstäderna, Linköping, also named as producer",page lists two producers
+RS-123-003,maker (fact added),,"ASEA; AB Svenska Järnvägsverkstäderna, Linköping, also named as producer",AB Svenska Järnvägsverkstäderna Linköping
+RS-123-004,railroad (quote),köptes av järnvägsbolaget TGOJ 1966,Signering/märkning: Statens Järnvägar,names SJ; TGOJ quote kept as second fact
+RS-123-004,railroad (fact added),,SJ (Swedish State Railways); later TGOJ,köptes av järnvägsbolaget TGOJ 1966
+RS-123-007,maker (quote),the project started in Salzgitter in 2002.,since it started in Salzgitter in 2002,old quote not on page
+RS-123-008,top_speed,design: 120 km/h; service: about 100 km/h,quoted: 120 km/h (called hypothetical on Norwegian lines); service: about 100 km/h,page does not call 120 a design speed
+RS-123-008,number_built (quote),"I alt ble det produsert fire elektriske sett (type 66) ved Skabo på Skøyen, og seks sett med dieseldrevne motorvogner (type 88) på Strømmens Værksted.",I alt ble det produsert fire elektriske sett (type 66) ved Skabo på Skøyen,cut to the part confirmed word for word
+RS-123-009,capacity,305 seats and 218 standing spaces,305 seats; 218 standing spaces (printed for folding seats in use),"page prints two standing figures, 218 and 55"
+RS-123-009,designer,,Pininfarina,stated on page
+RS-123-009,designer (fact added),,Pininfarina,The train sets are designed by Pininfarina
+RS-123-010,kind (quote),It has been delivered 16 train sets 73A for long distance standard with restaurant area.,"Class 73A is an electric motor coach consisting of four carriages, three of them with traction.",shows the kind directly
+RS-123-010,kind (fact added),,railcar and multiple unit,The train sets are built with active heeling and secured pressure.
+RS-123-010,fuel_or_current,,electric,stated on page
+RS-123-010,fuel_or_current (fact added),,electric,"Class 73A is an electric motor coach consisting of four carriages, three of them with traction."
+RS-123-011,kind (quote),"In total, 36 train sets have been produced and delivered from 2012 to 2016.",Class 74 is an electric motor coach consisting of five carriages,shows the kind directly
+RS-123-011,fuel_or_current,,electric,stated on both pages
+RS-123-011,fuel_or_current (fact added),,electric,Class 74 is an electric motor coach consisting of five carriages
+RS-123-011,fuel_or_current (fact added),,electric,Class 75 is an electric motor coach with five carriages and traction on three of them.
+RS-123-011,number_built,"36 sets of type 74 (2012-2016) and 51 sets of type 75 (2012-2017), as the page counts them","sources conflict: type 74, 36 sets (2012-2016) or 53 motor coaches; type 75, 51 sets (2012-2017) or 63 motor coaches",each page gives two counts
+RS-123-011,number_built (fact added),,"sources conflict: type 74, 36 sets (2012-2016) or 53 motor coaches; type 75, 51 sets (2012-2017) or 63 motor coaches",53
+RS-123-011,number_built (fact added),,"sources conflict: type 74, 36 sets (2012-2016) or 53 motor coaches; type 75, 51 sets (2012-2017) or 63 motor coaches",63
+RS-123-011,summary,"Stadler built these trains for Norway in Switzerland and Poland, with deliveries from 2012 and a top speed of 200 km/h. Type 74 has 192 seats and type 75 has 235.","Stadler built these electric trains for Norway in Switzerland and Poland, with deliveries from 2012 and a top speed of 200 km/h; type 74 has 192 seats and type 75 has 235. The owner's pages disagree on numbers: 36 sets or 53 motor coaches for type 74, and 51 sets or 63 motor coaches for type 75.",state the disagreement
+RS-123-012,kind (fact added),,railcar and multiple unit,The trainsets have low floors and active heeling.
+RS-123-015,what_it_pulled (fact added),,regional passenger service on lines without electric wires,"used in regional transport on the services of the Joensuu, Tampere and Pieksämäki depots."
+RS-123-016,summary,"Stadler delivered 81 of these 75.2-metre broad-gauge electric trains for the Helsinki region between 2009 and 2017. They run at 160 km/h, and the later units have fewer seats and more standing room.","Stadler delivered 81 of these 75.2-metre broad-gauge electric trains for the Helsinki region between 2009 and 2017. They run at 160 km/h, and units 42-81 have fewer seats and more standing room than units 1-41.","source gives unit numbers, not dates"
+RS-123-017,length,19.80 m (museum coach),19.80 m (museum page; vehicle not named),page lists the figures without saying which vehicle each belongs to
+RS-123-017,length (value),19.80 m (museum coach),19.80 m (museum page; vehicle not named),page lists the figures without saying which vehicle each belongs to
+RS-123-017,weight,"61,000 kg, 39,000 kg and 40,000 kg (the museum's three coaches; loading not stated)","61,000 kg, 39,000 kg and 40,000 kg (three figures on the museum page; vehicles and loading not named)",page lists the figures without saying which vehicle each belongs to
+RS-123-017,weight (value),"61,000 kg, 39,000 kg and 40,000 kg (the museum's three coaches; loading not stated)","61,000 kg, 39,000 kg and 40,000 kg (three figures on the museum page; vehicles and loading not named)",page lists the figures without saying which vehicle each belongs to
+RS-123-017,survivors_today (fact),,"Coach Cecr 8553, converted to a restaurant car",value had no quote for this part
+RS-123-017,summary,"The Mat '24 Blokkendoos was the first series of electric steel trains of the NS, built by Werkspoor and Beijnes. The Railway Museum lists a series size of 259 and holds three coaches.","The Mat '24 Blokkendoos was the first series of electric steel trains of the NS, built by Werkspoor and Beijnes. The Railway Museum lists a series size of 259 and holds coach Cecr 8553 and two others.",wording
+RS-123-018,length,43.48 m (two-coach set 252),43.48 m (set 252; page does not say if with or without its later middle coach),page says the set later got a middle coach and does not say which form the figure is for
+RS-123-018,length (value),43.48 m (two-coach set 252),43.48 m (set 252; page does not say if with or without its later middle coach),page says the set later got a middle coach and does not say which form the figure is for
+RS-123-018,weight,"79,000 kg (two-coach set 252; loading not stated)","79,000 kg (set 252; loading not stated)",page says the set later got a middle coach and does not say which form the figure is for
+RS-123-018,weight (value),"79,000 kg (two-coach set 252; loading not stated)","79,000 kg (set 252; loading not stated)",page says the set later got a middle coach and does not say which form the figure is for
+RS-123-018,survivors_today,"Set 252 is in the Railway Museum's collection; it was saved from scrapping in the 1970s (museum page read Dec 27, 2026)","Set 252 is in the Railway Museum's collection; it was saved from scrapping in the 1970s and is being restored at Blerick (museum page read Dec 27, 2026)",page says it is being restored
+RS-123-018,survivors_today (value),"Set 252 is in the Railway Museum's collection; it was saved from scrapping in the 1970s (museum page read Dec 27, 2026)","Set 252 is in the Railway Museum's collection; it was saved from scrapping in the 1970s and is being restored at Blerick (museum page read Dec 27, 2026)",page says it is being restored
+RS-123-018,survivors_today (fact),,Set 252 under restoration at Blerick,confirmed on opened page
+RS-123-018,summary,"The Mat '36 was a streamlined, arc-welded NS electric train series counted by the museum as 217 carriages. Two-coach set 252, built by Werkspoor, is 43.48 m long and survives in the Railway Museum.","The Mat '36 was an NS multiple-unit train series that the museum counts as 217 carriages. Set 252, built by Werkspoor as a two-coach train, is listed at 43.48 m and is in the Railway Museum's collection.","streamlined, welded and electric had no fact entry"
+RS-123-019,first_built,,1948 (on the rails),stated on the page
+RS-123-019,first_built (fact),,1948 (on the rails),confirmed on opened page
+RS-123-019,name (exact_quote),The Mat '46 was fully restored when it was added to the museum's collection.,Muizeneus (Mat '46),nickname is in the heading
+RS-123-019,summary,The Mat '46 was an NS train that looked much like the streamlined stock of the 1930s; the museum gives a series size of 79. The museum's 44.18 m Werkspoor set ran as a local and express train until the 1980s.,The Mat '46 was an NS train type that first ran on the rails in 1948; the museum gives a series size of 79. The museum's 44.18 m Werkspoor set ran as a local and express train until the 1980s.,1930s look had no fact entry
+RS-123-020,survivors_today (exact_quote),1026,Mat '64 - NS876,clearer quote
+RS-123-020,summary,"The Mat '64 family of NS trains came as four-carriage Plan T and two-carriage Plan V sets. The museum's set 876, by Talbot, is 52.10 m long and rated for 140 km/h.","The Mat '64 family of NS trains came as four-carriage Plan T and two-carriage Plan V sets, the latter built from 1966 by Werkspoor and then Talbot. The museum's set 876 is 52.10 m long and is listed at 140 km/h.",wording kept to sourced facts
+RS-123-021,survivors_today (exact_quote),Object number 51781,Mat '74 (NS 2133),clearer quote
+RS-123-022,survivors_today (exact_quote),The Railway Museum seized the opportunity to add a Diesel Rolling Stock (DM) ’90 to its collection.,De Buffel (NS 3426),set number shown
+RS-123-022,why_replaced (exact_quote),"As NS no longer requires diesel trains, they are saying goodbye to the Buffel.","Due to the electrification of the railways across almost the whole of the Netherlands,",quote did not show electrification
+RS-123-024,name (fact),SNCB/NMBS Desiro (MR08 / AM 08),,"unsigned, undated sheet: re-sourced"
+RS-123-024,kind (fact),railcar and multiple unit,,"unsigned, undated sheet: re-sourced"
+RS-123-024,country (fact),Belgium,,"unsigned, undated sheet: re-sourced"
+RS-123-024,railroad (fact),SNCB/NMBS,,"unsigned, undated sheet: re-sourced"
+RS-123-024,number_built (fact),305 three-car trains ordered by SNCB,,"unsigned, undated sheet: re-sourced"
+RS-123-024,price_new (fact),"1,425 million euros for the 305-train order",,"unsigned, undated sheet: re-sourced"
+RS-123-024,length (fact),79.9 m,,"unsigned, undated sheet: removed"
+RS-123-024,weight (fact),"146.8 tonnes, empty",,"unsigned, undated sheet: removed"
+RS-123-024,power (fact),"2,200 kW, maximum",,"unsigned, undated sheet: removed"
+RS-123-024,top_speed (fact),"160 km/h, maximum",,"unsigned, undated sheet: re-sourced"
+RS-123-024,fuel_or_current (fact),electric: 210 trains for 3 kV DC only,,"unsigned, undated sheet: re-sourced"
+RS-123-024,fuel_or_current (fact),95 trains for 3 kV DC and 25 kV AC,,"unsigned, undated sheet: re-sourced"
+RS-123-024,capacity (fact),280 seats,,"unsigned, undated sheet: re-sourced"
+RS-123-024,length,79.9 m,,"rested only on an undated, unsigned sheet; not found on any sounder page"
+RS-123-024,weight,"146.8 tonnes, empty",,"rested only on an undated, unsigned sheet; not found on any sounder page"
+RS-123-024,power,"2,200 kW, maximum",,"rested only on an undated, unsigned sheet; not found on any sounder page"
+RS-123-024,name,SNCB/NMBS Desiro (MR08 / AM 08),SNCB/NMBS Desiro ML (AM 08),name as printed by the sounder sources
+RS-123-024,price_new,"1,425 million euros for the 305-train order",1.425 billion euros for the 305-train order,re-sourced to La Libre (2010)
+RS-123-024,fuel_or_current,electric: 210 trains for 3 kV DC only; 95 trains for 3 kV DC and 25 kV AC,"electric: some trains for 3 kV only, others for 3 kV and 25 kV",210/95 split rested only on the unsigned sheet
+RS-123-024,capacity,280 seats,280 seats (Siemens figure),re-sourced to La Libre
+RS-123-024,name (fact),,SNCB/NMBS Desiro ML (AM 08),re-sourced from the unsigned sheet
+RS-123-024,kind (fact),,railcar and multiple unit,re-sourced from the unsigned sheet
+RS-123-024,country (fact),,Belgium,re-sourced from the unsigned sheet
+RS-123-024,railroad (fact),,SNCB/NMBS,re-sourced from the unsigned sheet
+RS-123-024,number_built (fact),,305 three-car trains ordered by SNCB,re-sourced from the unsigned sheet
+RS-123-024,price_new (fact),,1.425 billion euros for the 305-train order,re-sourced from the unsigned sheet
+RS-123-024,capacity (fact),,280 seats (Siemens figure),re-sourced from the unsigned sheet
+RS-123-024,top_speed (fact),,"160 km/h, maximum",re-sourced from the unsigned sheet
+RS-123-024,fuel_or_current (fact),,"electric: some trains for 3 kV only, others for 3 kV and 25 kV",re-sourced from the unsigned sheet
+RS-123-024,maker (exact_quote),The 305 Siemens Mobility Desiro EMUs would be deployed to operate the Brussels RER network.,"The 305 Siemens Mobility Desiro EMUs would be deployed to operate the Brussels RER network and stopping trains elsewhere,",quote ended early with a false full stop
+RS-123-024,summary,"SNCB ordered 305 three-car Siemens Desiro electric trains in 2008 at a stated cost of 1,425 million euros. Each is 79.9 m long, has 280 seats and can run at 160 km/h.",SNCB ordered 305 three-car Siemens Desiro electric trains at a stated cost of 1.425 billion euros. Each has 280 seats and can run at 160 km/h.,only facts that remain
+RS-123-024,other_names,MR08,,"rested only on an undated, unsigned sheet; not found on any sounder page"
+RS-123-026,railroad (fact),"Paulatinamente fueron sustituidos por los ""electrotrenes"" de la serie 432 y los Talgo.",,quote did not name Renfe
+RS-123-026,railroad (fact),,Renfe,archive title names Renfe
+RS-123-026,summary,The TER was a Spanish-built diesel train to Italian FIAT design that ran all over the Spanish network from 1965 to 1995. Railcar 597-010-8 is on show in the Madrid Railway Museum.,The TER was a diesel train built in Spain under FIAT licence that ran all over the Spanish network from 1965 to 1995. Railcar 597-010-8 has been on show in the Madrid Railway Museum since 2015.,"""to Italian FIAT design"" softened to the licence in the facts"
+RS-123-027,survivors_today,"Renfe 590-021-2 (ex 9021), left the works March 13, 1934; restoration by AREMAF finished (museum sheet of Dec 2016, read Dec 27, 2026)","Renfe 590-021-2 (ex 9021), left the works March 13, 1934; restoration finished (museum sheet of Dec 2016, read Dec 27, 2026)",AREMAF had no quote
+RS-123-027,survivors_today (value),"Renfe 590-021-2 (ex 9021), left the works March 13, 1934; restoration by AREMAF finished (museum sheet of Dec 2016, read Dec 27, 2026)","Renfe 590-021-2 (ex 9021), left the works March 13, 1934; restoration finished (museum sheet of Dec 2016, read Dec 27, 2026)",AREMAF had no quote
+RS-123-027,survivors_today (exact_quote),"Los trabajos de restauración y puesta en marcha del antiguo automotor 9121-M de Renfe, han finalizado","trabajos de restauración y puesta en marcha del antiguo automotor 9121-M de Renfe, han finalizado",opening words trimmed to the literal text
+RS-123-027,survivors_today (english_translation),Work to restore the old Renfe railcar 9121-M and put it in running order has finished,work to restore the old Renfe railcar 9121-M and put it in running order has finished,opening words trimmed to the literal text
+RS-123-027,survivors_today (fact),,"Surviving car left the works March 13, 1934",confirmed on opened page
+RS-123-027,summary,"Norte ordered thirteen of these light two-engined petrol railcars, built in Zaragoza under licence from Wismar, to cut running costs on quiet lines. One that left the works in March 1934 was later rebuilt with a Barreiros diesel and has been restored.","Norte ordered thirteen of these light two-engined petrol railcars, built in Zaragoza under licence from Wismar. One that left the works in March 1934 was later rebuilt with a Barreiros diesel and has been restored.",purpose had no fact entry
+RS-123-027,fuel_or_current (fact),,diesel after the 1962 rebuild,confirmed on opened page
+RS-123-028,maker,CAF and WESA,"CAF and WESA, later also Macosa and GEE",page names two more makers
+RS-123-028,maker (value),CAF and WESA,"CAF and WESA, later also Macosa and GEE",page names two more makers
+RS-123-028,maker (exact_quote),"Las unidades 440 fueron construidas en España por CAF y WESA,","Las unidades 440 fueron construidas en España por CAF y WESA, y posteriormente también por Macosa y GEE.",full sentence
+RS-123-028,maker (english_translation),"The 440 units were built in Spain by CAF and WESA,","The 440 units were built in Spain by CAF and WESA, and later also by Macosa and GEE.",full sentence
+RS-123-028,weight,150.4 t (three-car); 110 t (two-car); loading not stated,"150.4 t (three-car); 110 t (two-car), empty","detailed table row is ""Masa unidad vacía"""
+RS-123-028,weight (value),150.4 t (three-car); 110 t (two-car); loading not stated,"150.4 t (three-car); 110 t (two-car), empty","detailed table row is ""Masa unidad vacía"""
+RS-123-028,weight (exact_quote),"150,4 t / 110 t","Masa unidad vacía M-R-Rc / M-Rc 150,4 / 110",row that states the condition
+RS-123-028,weight (english_translation),,"Mass of empty unit, three-car / two-car, 150.4 / 110",row that states the condition
+RS-123-028,railroad (exact_quote),Las labores de reforma fueron desarrolladas por CAF y por los Talleres de Renfe de Valladolid y de Málaga.,Las 21 unidades de la serie 440 sin reformar son los últimos vehículos del parque comercial de viajeros de Renfe,quote ties the 440 to Renfe
+RS-123-028,railroad (english_translation),The rebuilding was done by CAF and by the Renfe workshops at Valladolid and Málaga.,The 21 unrebuilt units of series 440 are the last vehicles in Renfe's commercial passenger fleet,quote ties the 440 to Renfe
+RS-123-028,capacity,"260 seats (three-car, as built)","260 seats (three-car, as built); 160 seats (two-car, as built)",two-car figure on the same row
+RS-123-028,capacity (fact),,"160 seats (two-car, as built)",confirmed on opened page
+RS-123-028,summary,"The Renfe 440 was a 3 kV electric multiple unit built in Spain by CAF and WESA, with 255 units made from 1974 to 1985. A three-car set was about 80 m long, seated 260 and could run at 140 km/h.","The Renfe 440 was a 3 kV electric multiple unit built in Spain by CAF, WESA, Macosa and GEE, with 255 units made from 1974 to 1985. A three-car set was about 80 m long, seated 260 and could run at 140 km/h.",makers completed
+RS-123-029,fuel_or_current (value),"electric, 3,000 V DC (able to run at 25,000 V AC)","electric, 3,000 V DC",quote covers the DC part
+RS-123-029,fuel_or_current (fact),,"able to run at 25,000 V AC",confirmed on opened page
+RS-123-030,name,Renfe Velaro E,Renfe series 103 (Siemens Velaro E),series confirmed by Via Libre
+RS-123-030,name (value),Renfe Velaro E,Renfe series 103 (Siemens Velaro E),series confirmed
+RS-123-030,name (fact),,Renfe series 103 (Siemens Velaro E),confirmed on opened page
+RS-123-030,wheel_arrangement,"32 axles, 16 driven","Bo'Bo'+2'2'+Bo'Bo'+2'2'+2'2'+Bo'Bo'+2'2'+Bo'Bo' (32 axles, 16 driven)",sheet prints the full arrangement
+RS-123-030,wheel_arrangement (exact_quote),32 (16 driven),Number of axles 32 (16 driven),sheet prints the full arrangement
+RS-123-030,wheel_arrangement (fact),,Bo'Bo'+2'2'+Bo'Bo'+2'2'+2'2'+Bo'Bo'+2'2'+Bo'Bo',confirmed on opened page
+RS-123-030,number_built (fact),,eight cars per train,summary states eight cars
+RS-123-030,number_built,16 trains ordered by Renfe in July 2001; 10 more ordered in December 2005,16 eight-car trains ordered by Renfe in July 2001; 10 more ordered in December 2005,car count sourced
+RS-123-030,summary,"The Velaro E is an eight-car, 200 m high-speed electric train that Renfe ordered from Siemens for the Madrid-Barcelona-French border line. Siemens rates it at 8,800 kW and a maximum of 350 km/h.","The Velaro E, Renfe series 103, is an eight-car, 200 m high-speed electric train of which Renfe ordered 26 from Siemens in two batches. Siemens rates it at 8,800 kW and a maximum of 350 km/h.",route had no fact entry
+RS-123-031,maker (exact_quote),o fabricante sueco NOHAB,pelo fabricante sueco NOHAB,literal wording
+RS-123-031,maker (english_translation),the Swedish maker NOHAB,by the Swedish maker NOHAB,literal wording
+RS-123-031,kind (exact_quote),As automotoras NOHAB,As automotoras diesel NOHAB entraram ao serviço da Companhia dos Caminhos de Ferro entre 1948 e 1949.,longer literal quote
+RS-123-031,kind (english_translation),The NOHAB railcars,The NOHAB diesel railcars entered the service of the Companhia dos Caminhos de Ferro between 1948 and 1949.,longer literal quote
+RS-123-031,fuel_or_current,,diesel,stated on the page
+RS-123-031,fuel_or_current (fact),,diesel,confirmed on opened page
+RS-123-031,number_built,24 units of different types (whole order); 15 longer cars (later 0100); 5 shorter cars (later 0050); 3 narrow-gauge cars (later 9100),24 units of different types (whole order); 21 of them broad-gauge; 15 longer cars (later 0100); 5 shorter cars (later 0050; page also numbers them 051 to 056); 3 narrow-gauge cars (later 9100),page count conflict shown
+RS-123-031,number_built (fact),,21 broad-gauge,confirmed on opened page
+RS-123-031,number_built (fact),,short cars numbered 051 to 056 (six numbers),confirmed on opened page
+RS-123-031,track_gauge (fact),,broad gauge for the others,confirmed on opened page
+RS-123-031,retired,0101 to 0115: 2005; 0050 series: mid-1980s,0101 to 0115: 2005; 0050 series: mid-1980s; 9100 series: 2002,year confirmed on the page
+RS-123-031,retired (fact),,9100 series: 2002,confirmed on opened page
+RS-123-031,survivors_today (fact),,"On show at the National Railway Museum, Entroncamento",value had no quote for this part
+RS-123-031,summary,"CP bought Swedish NOHAB railcars after a 1945 tender, and they entered service in 1948 and 1949 in long, short and narrow-gauge versions. The long 0100 cars ran until 2005, and car 0111 is preserved.","CP's diesel railcars from the Swedish maker NOHAB entered service in 1948 and 1949 in long, short and narrow-gauge versions; CP counts 24 in all, but its figures by version add up to 23. The long 0100 cars ran until 2005, and car 0111 is preserved.",1945 tender had no fact entry; count conflict must be mentioned
+RS-123-032,first_built (value),first train reached Portugal December 1998; in service 1999,first train reached Portugal December 1998,quote covers this part
+RS-123-032,first_built (fact),,in service 1999,confirmed on opened page
+RS-123-032,number_built (fact),,six cars per train,value had no quote for this part
+RS-123-032,maker,FIAT Ferroviaria,"FIAT Ferroviaria; nine of the ten assembled at the former Sorefame works, Amadora",assembly place stated on the page
+RS-123-032,maker (fact),,"assembled at the former Sorefame works, Amadora (all but the first train)",confirmed on opened page
+RS-123-028,weight (exact_quote),"Masa unidad vacía M-R-Rc / M-Rc 150,4 / 110","150,4 t / 110 t",label and value are not on one line
+RS-123-028,weight (fact),,the weights are for the empty unit,row label shows the condition
+RS-123-032,maker (exact_quote),,"longer quote with ""nove""",shows nine units
