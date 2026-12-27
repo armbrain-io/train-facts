@@ -27,3 +27,6 @@
 ## Gaps
 - No pay by railway job before 1910 was found on a usable page, and nothing by job for 1980 to 2013.
 - No fares for 1880 to 1910 or for 1980 to 2012 were added.
+
+## After the check
+- 101 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
