@@ -1,0 +1,8 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-354-001,France,,1878,everyday price,"agricultural laborer, a day's pay",50,US cents,day,"Farm labourers around Nice earned 50 to 60 US cents a day; the lower figure is stored. From a United States consul's report of May 1878, in US money."
+COST-354-002,France,,1878,everyday price,"mason, an hour's pay",8,US cents,hour,"Masons in Nice earned 8 to 10 US cents an hour and never more than 90 cents a day; the lower figure is stored. From a United States consul's report of May 1878, in US money."
+COST-354-003,France,,1878,everyday price,"carpenter or blacksmith, a day's pay",90,US cents,day,"Carpenters and blacksmiths in Nice earned 90 US cents to 1 dollar a day; the lower figure is stored. From a United States consul's report of May 1878, in US money."
+COST-354-004,France,,1878,everyday price,coarse bread,4,US cents,pound,"Coarse bread in Nice cost 4 to 5 US cents a pound; the lower figure is stored. From a United States consul's report of May 1878, in US money."
+COST-354-005,France,,1878,everyday price,"meal (Indian-meal, maize flour)",3,US cents,pound,"Maize meal, a main food of labourers in Nice, cost 3 US cents a pound. From a United States consul's report of May 1878, in US money."
+COST-354-006,France,,1878,everyday price,wine,6,US cents,other: bottle,"Wine in Nice cost about 6 US cents a bottle. From a United States consul's report of May 1878, in US money."
+COST-354-007,France,,1878,everyday price,cost of living of an ordinary laboring man,30,US cents,day,"An ordinary labourer in Nice needed 30 to 40 US cents a day to live; the lower figure is stored. From a United States consul's report of May 1878, in US money."
