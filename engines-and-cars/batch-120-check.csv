@@ -130,3 +130,17 @@ RS-120-032,fact what_it_pulled,,"Track ballast, gravel or soil",second trade sou
 RS-120-032,summary,"An open box wagon ordered by Infrabel from Millet AFR in 2024 to carry track ballast in Belgium. The contract covers 300 wagons over four years with an option for 300 more, to take the place of about 900 flat wagons.","An open box wagon ordered by the Belgian rail manager Infrabel from Millet AFR in 2024, 300 with an option for 300 more, to take the place of about 900 flat wagons for track ballast. Reports differ on when the option falls (2026 to 2028, or the four years after the first four), and no delivery was confirmed.",disagreement and order status stated
 RS-120-032,number_built,"300 ordered, with an option for 300 more (2024 contract)",,"Order figures are not a count of wagons built, and one quote was only partly seen"
 RS-120-032,summary,"An open box wagon ordered by the Belgian rail manager Infrabel from Millet AFR in 2024, 300 with an option for 300 more, to take the place of about 900 flat wagons for track ballast. Reports differ on when the option falls (2026 to 2028, or the four years after the first four), and no delivery was confirmed.","An open box ballast wagon that the Belgian rail manager Infrabel contracted to buy from Millet AFR, up to 600 over eight years, to replace about 900 flat wagons. No delivery was confirmed.",Kept only what the remaining quotes show
+RS-120-010,look 1 look,as preserved,"as preserved, after the rebuilds of 1920 and 1951 named by the museum","museum page: rebuilt as magnetite wagon 1920, as flat wagon 1951"
+RS-120-018,P01 how_confirmed,"The page and file name give K 101; the wagon is lettered MOB X 21, not 101, so the match rests on the museum caption.","Caption K 101 on the museum page; lettered X 21 here, but a 1975 picture on the same page shows MOB 101 X with the same hatches, sliding door and bogies.",weak one checked: 1975 picture and diagram on the museum page match
+RS-120-018,look 1 body_shape,Van with upright planks and a curved roof.,Van with upright planks and a curved roof. The end is boarded in; a 1975 picture on the museum page shows an open platform with railings there.,difference seen between the 2015 and 1975 pictures
+RS-120-028,P01 how_confirmed,The file title names a Mega II twin wagon of Hupac; no wagon number can be read. The twin sections match the record.,The file page describes an eight-axle Mega II twin wagon of Hupac; a HUPAC plate can be read on the frame. The twin sections match the record.,"weak one checked: owner plate read, description names the type"
+RS-120-032,P01,New open box wagon on a track,,"type not confirmed: finished wagon, owner lettering not readable, shown in September 2024, deliveries planned for 2026"
+RS-120-032,look 1 look,as new,"from the record only, no picture seen",picture removed
+RS-120-032,look 1 wheel_sizes_and_spacing,Two-axle bogies.,,picture removed
+RS-120-032,look 1 body_shape,Tall open box with ribbed straight sides and a thick top edge.,,picture removed
+RS-120-032,look 1 windows_and_doors,Narrow door in the side near one end.,,picture removed
+RS-120-032,look 1 moving_parts,Yellow hand wheel low on the side.,,picture removed
+RS-120-032,look 1 lights_and_couplers,Round buffers.,,picture removed
+RS-120-032,look 1 materials,Metal.,,picture removed
+RS-120-032,look 1 colors_and_lettering,Dark blue with white lettering and yellow handles.,,picture removed
+RS-120-032,look 1 picture_ids_seen,RS-120-032-P01,,picture removed

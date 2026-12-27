@@ -3739,3 +3739,35 @@ RS-119-029,Class 710 Aventra (London Overground),BR Class 710; Aventra,119,railc
 RS-119-030,Class 717 Desiro City (Moorgate),BR Class 717; Desiro City Moorgate,119,railcar and multiple unit,Britain,Great Northern (Govia Thameslink Railway),,,"1,435 mm",passenger; standard-gauge,1,no,yes,batch-119.csv
 RS-119-031,Class 745 FLIRT (Greater Anglia),BR Class 745; 745/0; 745/1; Stadler FLIRT UK electric,119,railcar and multiple unit,Britain,Greater Anglia,,,1435 mm,express; passenger; standard-gauge,1,no,no,batch-119.csv
 RS-119-032,Class 755 FLIRT bi-mode (Greater Anglia),BR Class 755; 755/3; 755/4; Stadler FLIRT UK bi-mode,119,railcar and multiple unit,Britain,Greater Anglia,,four-car: Bo'2'2'2'2'Bo'; three-car: Bo'2'2'2'Bo',1435 mm,passenger; standard-gauge,2,yes,no,batch-119.csv
+RS-120-001,Swedish & Norwegian Railway three-axle ore wagon of 1888 (later SJ M1),S&NJ M1 350; SJ M1 12462; SNJ ore wagon; malmvagn,120,freight car,Sweden,"Swedish & Norwegian Railway (Sverige & Norge Järnväg), 1888-1891; then Statens Järnvägar (SJ), 1891-1916",1880s,,,goods; numerous; preserved,1,no,no,batch-120.csv
+RS-120-002,SJ grain wagon type I of 1863 (spannmålsvagn),SJ I 301; I1; Im; havrevagn; spannmålsvagn; oat wagon,120,freight car,Sweden,Statens Järnvägar (SJ),1860s,,1435 mm,goods; standard-gauge; numerous; preserved,1,no,no,batch-120.csv
+RS-120-003,SJ lime wagon type R1 (kalkvagn),R1 8275; kalkvagn,120,freight car,Sweden,Statens Järnvägar (SJ),1870s,,1435 mm,goods; standard-gauge; numerous; preserved,1,no,no,batch-120.csv
+RS-120-004,SJ pivot timber wagon K1 / Kä (svängelvagn),KN 3004; K1 3004; Kä 3004; svängelvagn,120,freight car,Sweden,Statens Järnvägar (SJ),1860s,,,goods; numerous; preserved,1,no,no,batch-120.csv
+RS-120-005,SJ timber wagon Lp 402,Lp 402 9 754-2; 44 74 4029 754 0; Om 362; Os-w 370; timmervagn,120,freight car,Sweden,Statens Järnvägar (SJ),1970s,,,goods; numerous; preserved,1,no,no,batch-120.csv
+RS-120-006,Malmö-Trelleborg Railway covered goods wagon of 1885 (No. G 125),MTJ G 125; SJ BGV 624; bangårdsvagn,120,freight car,Sweden,Malmö-Trelleborgs Järnväg (MTJ),1880s,,1435 mm,goods; standard-gauge; preserved,0,no,no,batch-120.csv
+RS-120-007,"Swedish covered goods wagon G3, 1898 model",SSnJ G3 100; SSnJ Gsh 100,120,freight car,Sweden,"Statens Järnvägar (SJ) and private railways, including Stockholm-Saltsjön",1890s,,,goods; numerous; preserved,1,no,no,batch-120.csv
+RS-120-008,SJ container wagon Oubhl / Lbs 411,Oubhl 85938; Lbs 411 0 039-3; behållarvagn; storbehållare; pa-behållare,120,freight car,Sweden,Statens Järnvägar (SJ),1950s,,1435 mm,goods; standard-gauge; numerous; preserved,1,no,no,batch-120.csv
+RS-120-009,"Swedish petroleum tank wagon Q12 No. 502086 (Bothmann, Gotha, 1916)",Q12 502086; 43 74 7202 086-0; tankvagn,120,freight car,Sweden,private owner: Svenska Petroleum AB Standard,1910s,,,goods; preserved,1,no,no,batch-120.csv
+RS-120-010,Thamshavn line bogie wagon QPf / Qn (1908),QPf 45; No. 59; Qn; boggi stakevogn; magnetittvogn; stakevogn,120,freight car,Norway,Thamshavnbanen,1900s,,,goods,0,no,no,batch-120.csv
+RS-120-011,NSB sliding-wall wagon Hbikks,Hbikks 21 76 237 6061-8; Hbikks 237; skyvevegger,120,freight car,Norway,Norges Statsbaner (NSB),1980s,,,goods; numerous; preserved,0,no,no,batch-120.csv
+RS-120-012,Rana Gruber bottom-dumping ore wagon (Kiruna Wagon),Bottom Dumper; BD,120,freight car,Norway,"Rana Gruber AS, on the Dunderland Line",,,,goods; industrial,0,no,yes,batch-120.csv
+RS-120-013,"Bane NOR six-axle heavy transport wagon (VR FleetCare, ordered 2024)",heavy-duty military wagon,120,freight car,Norway,"Bane NOR, for the Norwegian and Swedish armed forces",,,1435 mm (could also be made for Finland's 1524 mm),goods; standard-gauge,0,no,no,batch-120.csv
+RS-120-014,VR Finnowagon modular wagon (Innofreight),FinnoWagon; Finnowaggon,120,freight car,Finland,VR Transpoint (VR Group),,,,goods,0,no,yes,batch-120.csv
+RS-120-015,UPM Snps timber wagon (VR FleetCare),Snps,120,freight car,Finland,UPM Forest (private owner),,,,goods,0,no,no,batch-120.csv
+RS-120-016,"Jutland-Funen Railways covered goods wagon, class F (1862-1865)",F 4; F 2804; JFJ F,120,freight car,Denmark,Jutland-Funen Railways (de jysk-fynske baner),1860s,,,goods; preserved,2,no,no,batch-120.csv
+RS-120-017,"Schweizerische Lokalbahnen E 30, later K 30",E 30; K 30; K 47; K 147,120,freight car,Switzerland,Schweizerische Lokalbahnen (line between Herisau and Winkeln),1870s,,,preserved,0,no,no,batch-120.csv
+RS-120-018,MOB type K wagon No. 101,K 101,120,freight car,Switzerland,Montreux Oberland Bernois railway (MOB),1900s,,,preserved,0,no,no,batch-120.csv
+RS-120-019,MOB type L4 wagon No. 153,L 153; X 153; Xa 9,120,freight car,Switzerland,Montreux Oberland Bernois railway (MOB),1900s,,,preserved,0,no,no,batch-120.csv
+RS-120-020,MOB type M wagon No. 706,M 706,120,freight car,Switzerland,Montreux Oberland Bernois railway (MOB),1900s,,,preserved,1,no,no,batch-120.csv
+RS-120-021,MOB type O wagon No. 810,O 810,120,freight car,Switzerland,Montreux Oberland Bernois railway (MOB),1900s,,,preserved,0,no,no,batch-120.csv
+RS-120-022,Fribourg railways type K wagon No. 610,K 610,120,freight car,Switzerland,Fribourg railways (Chemins de fer Fribourgeois; the museum's provenance),1900s,,,preserved,0,no,no,batch-120.csv
+RS-120-023,Sernftalbahn type K wagon No. 31,K 31,120,freight car,Switzerland,Sernftalbahn,1900s,,,preserved,0,no,no,batch-120.csv
+RS-120-024,Aigle-Leysin type K wagon No. 87,K 87,120,freight car,Switzerland,Aigle-Leysin railway,1910s,,,preserved,0,no,no,batch-120.csv
+RS-120-025,Lausanne tramways type K bogie wagon No. 510,K 510,120,freight car,Switzerland,Tramways Lausannois,1910s,,,preserved,0,no,no,batch-120.csv
+RS-120-026,RhB Sl 7751 series ACTS container wagon,SI7751 (as printed); Sl 7751,120,freight car,Switzerland,Rhaetian Railway (RhB),2000s,,metre gauge,narrow-gauge,1,no,no,batch-120.csv
+RS-120-027,SBB Cargo Habbins and Habbillns sliding-wall wagons (2005 order),Habbins; Habbillns,120,freight car,Switzerland,SBB Cargo,2000s,four axles,,,0,no,yes,batch-120.csv
+RS-120-028,Hupac Mega II twin-section wagon,Mega II,120,freight car,Switzerland,"Hupac (intermodal operator, wagon owner)",2000s,,,,1,no,no,batch-120.csv
+RS-120-029,"HSM closed goods wagon, series of No. 33208",HSM 33208; NS 9807,120,freight car,Netherlands,"Hollandsche IJzeren Spoorweg-Maatschappij (HSM), later NS",1910s,,,preserved; numerous,0,no,no,batch-120.csv
+RS-120-030,"NS type Dg freight-train van, series of No. 2696",Dg; NS Dg 2696; goederentreinbagagewagen,120,freight car,Netherlands,Nederlandsche Spoorwegen (NS),1950s,,,preserved; numerous,1,no,no,batch-120.csv
+RS-120-031,NTM Dk2 single-axle goods trailer,Dk2,120,freight car,Netherlands,Nederlandsche Tramweg Maatschappij (NTM),1880s,one axle,,preserved,0,no,no,batch-120.csv
+RS-120-032,Infrabel Open Box ballast wagon (Millet AFR),Open Box,120,freight car,Belgium,Infrabel (Belgian rail infrastructure manager),2020s,,,,0,no,no,batch-120.csv

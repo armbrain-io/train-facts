@@ -1,0 +1,173 @@
+
+## Checking (2026-12-26 19:35 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-120-check.csv. No record was removed.
+- 13 records have a usable picture.
+- Order figures are labelled as orders. RS-120-032 has no count of wagons built.
+- One picture removed: the type could not be confirmed (032).
+- For several Blonay-Chamby wagons only the picture itself was opened, not its page.
+- No usable source turned up for Iceland.
+
+## Calls and gaps by record
+
+- RS-120-001: Build year: the museum's own vehicle list says 1888, older cataloguing 1880; both are kept.
+- RS-120-001: Track gauge is not stated for the wagon, so it is left blank.
+- RS-120-001 (pictures): Only the picture shown on the museum page was looked at.
+- RS-120-001 (pictures): image_link is the museum's own image address without its query; it was read from the page and not opened.
+- RS-120-001 (pictures): A grouped Commons search for Swedish ore wagons found other types by title (M0, M2, M5 and others), none named as this one.
+- RS-120-002: The number is printed as '(306) 160 st'; read as 306 in all, 160 of them with iron solebars and brake, but the page does not explain it.
+- RS-120-002 (pictures): Only the picture shown on the museum page was looked at.
+- RS-120-002 (pictures): image_link is the museum's own image address without its query; it was read from the page and not opened.
+- RS-120-002 (pictures): A grouped Commons search with the Swedish word for grain wagon found nothing named as this type.
+- RS-120-003: The quote spelling 'Kalvagnar' is the page's own, as returned by the fetch.
+- RS-120-003 (pictures): Only the picture shown on the museum page was looked at.
+- RS-120-003 (pictures): image_link is the museum's own image address without its query; it was read from the page and not opened.
+- RS-120-003 (pictures): A grouped Commons search found one lime wagon, HSJ I 94, which is another railway's; not listed.
+- RS-120-004: Track gauge is not stated on the page, so it is left blank.
+- RS-120-004 (pictures): Only the picture shown on the museum page was looked at.
+- RS-120-004 (pictures): image_link is the museum's own image address without its query; it was read from the page and not opened.
+- RS-120-004 (pictures): A grouped Commons search with the Swedish word for this wagon found nothing named as this type.
+- RS-120-005: The page says the wagon was rebuilt from another type and also that it belongs to the first large series built as timber wagons from the start; the two statements are not reconciled there.
+- RS-120-005 (pictures): Only the picture shown on the museum page was looked at.
+- RS-120-005 (pictures): image_link is the museum's own image address without its query; it was read from the page and not opened.
+- RS-120-005 (pictures): A grouped Commons search for timber wagons showed one 2020 picture from Ystad; its title does not name this type and it was not opened.
+- RS-120-006: The production field gives 1885 for No. 125; the text ties the 30 wagons to the 1886 opening. Both are kept.
+- RS-120-006: searched, none found: any view
+- RS-120-006 (pictures): The museum page has an empty picture slide.
+- RS-120-006 (pictures): A grouped Commons search showed two station pictures and one titled Malmö-Trälleborgs-Järnväg-(MTJ), none named as this wagon; they were not opened.
+- RS-120-007: Track gauge is not stated on the page, so it is left blank.
+- RS-120-007 (pictures): Only the picture shown on the museum page was looked at.
+- RS-120-007 (pictures): image_link is the museum's own image address without its query; it was read from the page and not opened.
+- RS-120-007 (pictures): A grouped Commons search for covered goods wagons in Swedish found nothing named as this type.
+- RS-120-008 (pictures): Only the picture shown on the museum page was looked at.
+- RS-120-008 (pictures): image_link is the museum's own image address without its query; it was read from the page and not opened.
+- RS-120-008 (pictures): A grouped Commons search for container wagons in Swedish found nothing named as this type.
+- RS-120-009: The page names the maker both as Gothaer Waggonfabrik AG and as Fritz Bothmann of Gotha (also misspelt 'Bohtmann'); both are kept.
+- RS-120-009: The page's 'about 4,000' is for the general type at SJ in the 1950s, so it is not used as number_built.
+- RS-120-009 (pictures): Only the picture shown on the museum page was looked at.
+- RS-120-009 (pictures): image_link is the museum's own image address without its query; it was read from the page and not opened.
+- RS-120-009 (pictures): Commons has a copy taken from this same museum page, dated 31 October 2019 and marked CC BY-SA 4.0 there; the museum page itself says CC BY, so only the museum page is listed.
+- RS-120-010: Track gauge and number built are not stated on the page, so they are blank.
+- RS-120-010: The wagon is listed in the museum's object catalogue; the page gives no separate sentence on where it stands.
+- RS-120-010 (pictures): Only the picture shown on the museum page was looked at.
+- RS-120-010 (pictures): A grouped Commons search for the Thamshavn line found stations, engines and coaches by title, none named as this wagon.
+- RS-120-011: 'ble bygger' is the page's own misprint.
+- RS-120-011 (pictures): Only the picture shown on the museum page was looked at.
+- RS-120-011 (pictures): A Commons search for Hbikks found nothing.
+- RS-120-012: first_built is blank: the article, posted 3 February 2014, only says 'recently delivered'.
+- RS-120-012: 'etween' is the article's own misprint.
+- RS-120-012: Different from the LKAB F050 bottom dumper (RS-073-032): other customer and order.
+- RS-120-012: searched, none found: any view
+- RS-120-012 (pictures): The cited news page has a picture, but it did not load, so it is not listed.
+- RS-120-012 (pictures): A grouped Commons search found only Rana Gruber files from 2007 or of buildings and roads by their titles, none named as this wagon.
+- RS-120-013: first_built is blank: the sources only give a plan for first delivery by the end of 2025; whether it was met was not checked.
+- RS-120-013: Country is Norway because Bane NOR placed the order; Sweden shares the project.
+- RS-120-013: searched, none found: any view
+- RS-120-013 (pictures): The maker's news page shows only a workshop building.
+- RS-120-013 (pictures): The other cited page is on a site that blocked the browser, so it was not opened. No Commons search was made for this wagon by name.
+- RS-120-014: first_built is blank: the 2016 news item gives only an estimate for 2017; a March 2021 article says commercial traffic began in January, so no build year is stated.
+- RS-120-014 (pictures): The page gives no photo licence or photographer.
+- RS-120-014 (pictures): A grouped Commons search found no picture named as this type; a 2022 picture of VR Transpoint wagons at Tampere does not name the type, so it is not listed.
+- RS-120-015: first_built is blank: only a plan is given.
+- RS-120-015: Number is an order, not wagons built, so the 'numerous' tag is not used.
+- RS-120-015: searched, none found: any view
+- RS-120-015 (pictures): The maker's news page shows a train of green timber wagons, but it does not say they are UPM's; UPM's were not yet built then. Not listed.
+- RS-120-015 (pictures): A Commons search for Snps gave only unrelated files in its first 30 results.
+- RS-120-016: The article calls the preserved 1862 wagon F 4 and the museum's list names an F 2804 of 1862; they are probably the same wagon, but no opened page says so.
+- RS-120-016: The article's total of 187,000 rigsdaler covers all the Funen wagons, passenger cars included, so it is not used as this type's price.
+- RS-120-016 (pictures): Found in one grouped Commons search; seen on its file page.
+- RS-120-016 (pictures): The Commons page for P02 dates the wagon 1865; the record's museum list says 1862. The record was not changed.
+- RS-120-017: Museum data table: type K, provenance Schweizerische Lokalbahnen, brakes: A main, came to the museum 1972. Table cells quoted exactly as shown.
+- RS-120-017: The page gives one wagon, not a series size, so number_built is blank; first_built is this wagon's year.
+- RS-120-017: The page as read gives no gauge, length or body description; body shape has to come from pictures.
+- RS-120-017: The museum says it is one of the oldest preserved in Europe; not repeated as a claim.
+- RS-120-017: Reactivation in 1941 cost Fr. 877.80 (a repair cost, not a new price), so price_new is blank.
+- RS-120-017: The page came from a stored copy with no retrieval date.
+- RS-120-017: Construction, for the build notes: "A l'exception de ses organes mécaniques, il est entièrement construit en bois, y compris son châssis." (entirely of wood except mechanical parts, underframe included).
+- RS-120-017 (pictures): Only the picture shown on the museum page was looked at.
+- RS-120-017 (pictures): The page also shows a diagram drawing with no stated licence; seen only as a small preview.
+- RS-120-017 (pictures): One grouped Commons search of Blonay-Chamby goods wagon titles found nothing named as this wagon.
+- RS-120-018: Museum data table: type K, provenance Montreux Oberland Bernois, brakes: A main. A vide automatique., came to the museum 2014. Table cells quoted exactly as shown.
+- RS-120-018: The page gives one wagon, not a series size, so number_built is blank; first_built is this wagon's year.
+- RS-120-018: The page as read gives no gauge, length or body description; body shape has to come from pictures.
+- RS-120-018 (pictures): Only the picture shown on the museum page was looked at.
+- RS-120-018 (pictures): The page also shows a diagram drawing with no stated licence; seen only as a small preview.
+- RS-120-018 (pictures): One grouped Commons search of Blonay-Chamby goods wagon titles found nothing named as this wagon.
+- RS-120-019: Museum data table: type L4, provenance Montreux Oberland Bernois, brakes: A main. A vide automatique., came to the museum 2006. Table cells quoted exactly as shown.
+- RS-120-019: The page gives one wagon, not a series size, so number_built is blank; first_built is this wagon's year.
+- RS-120-019: The page as read gives no gauge, length or body description; body shape has to come from pictures.
+- RS-120-019: Later history on the page: renumbered Xa 9 in 1979, given to Blonay-Chamby 2006, back in service as L 153 on 30 May 2009.
+- RS-120-019 (pictures): Only the picture shown on the museum page was looked at.
+- RS-120-019 (pictures): The page also shows a diagram drawing with no stated licence; seen only as a small preview.
+- RS-120-019 (pictures): One grouped Commons search of Blonay-Chamby goods wagon titles found nothing named as this wagon.
+- RS-120-020: Museum data table: type M, provenance Montreux Oberland Bernois, brakes: A main. A vide automatique., came to the museum Juin 2005. Table cells quoted exactly as shown.
+- RS-120-020: The page gives one wagon, not a series size, so number_built is blank; first_built is this wagon's year.
+- RS-120-020: The page as read gives no gauge, length or body description; body shape has to come from pictures.
+- RS-120-020 (pictures): The page also shows a diagram drawing with no stated licence; seen only as a small preview.
+- RS-120-020 (pictures): P02 found in one grouped Commons search for Blonay-Chamby goods wagons; seen on its file page.
+- RS-120-021: Museum data table: type O, provenance Montreux Oberland Bernois, brakes: A main. A vide automatique., came to the museum 1989. Table cells quoted exactly as shown.
+- RS-120-021: The page gives one wagon, not a series size, so number_built is blank; first_built is this wagon's year.
+- RS-120-021: The page as read gives no gauge, length or body description; body shape has to come from pictures.
+- RS-120-021 (pictures): Only the picture shown on the museum page was looked at.
+- RS-120-021 (pictures): The page also shows a diagram drawing with no stated licence; seen only as a small preview.
+- RS-120-021 (pictures): One grouped Commons search of Blonay-Chamby goods wagon titles found nothing named as this wagon.
+- RS-120-022: Museum data table: type K, provenance Chemins de fer Fribourgeois, brakes: A main. A vide automatique., came to the museum not noted. Table cells quoted exactly as shown.
+- RS-120-022: The page gives one wagon, not a series size, so number_built is blank; first_built is this wagon's year.
+- RS-120-022: The page as read gives no gauge, length or body description; body shape has to come from pictures.
+- RS-120-022: The museum names the later company; the railway that ordered it in 1904 is not stated on the page.
+- RS-120-022 (pictures): Only the picture shown on the museum page was looked at.
+- RS-120-022 (pictures): The page also shows a diagram drawing with no stated licence; seen only as a small preview.
+- RS-120-022 (pictures): One grouped Commons search of Blonay-Chamby goods wagon titles found nothing named as this wagon.
+- RS-120-023: Museum data table: type K, provenance Sernftalbahn, brakes: A main. A air comprimé automatique., came to the museum 1969. Table cells quoted exactly as shown.
+- RS-120-023: The page gives one wagon, not a series size, so number_built is blank; first_built is this wagon's year.
+- RS-120-023: The page as read gives no gauge, length or body description; body shape has to come from pictures.
+- RS-120-023 (pictures): Only the picture shown on the museum page was looked at.
+- RS-120-023 (pictures): The page also shows a diagram drawing with no stated licence; seen only as a small preview.
+- RS-120-023 (pictures): One grouped Commons search of Blonay-Chamby goods wagon titles found nothing named as this wagon.
+- RS-120-024: Museum data table: type K, provenance Aigle-Leysin, brakes: A main. A air comprimé Automatique., came to the museum 1977. Table cells quoted exactly as shown.
+- RS-120-024: The page gives one wagon, not a series size, so number_built is blank; first_built is this wagon's year.
+- RS-120-024: The page as read gives no gauge, length or body description; body shape has to come from pictures.
+- RS-120-024: The provenance quote is the page title 'K 87 Aigle-Leysin'.
+- RS-120-024 (pictures): Only the picture shown on the museum page was looked at.
+- RS-120-024 (pictures): The page also shows a diagram drawing with no stated licence; seen only as a small preview.
+- RS-120-024 (pictures): One grouped Commons search of Blonay-Chamby goods wagon titles found nothing named as this wagon.
+- RS-120-025: Museum data table: type K, provenance Tramways Lausannois, brakes: A main. A air comprimé automatique., came to the museum 1993. Table cells quoted exactly as shown.
+- RS-120-025: The page gives one wagon, not a series size, so number_built is blank; first_built is this wagon's year.
+- RS-120-025: The page as read gives no gauge, length or body description; body shape has to come from pictures.
+- RS-120-025: The page calls it one of the first bogie wagons put in service: "De grande capacité – c’est l’un des premier wagon à bogie mis en service".
+- RS-120-025 (pictures): Only the picture shown on the museum page was looked at.
+- RS-120-025 (pictures): The page also shows a diagram drawing with no stated licence; seen only as a small preview.
+- RS-120-025 (pictures): One grouped Commons search of Blonay-Chamby goods wagon titles found nothing named as this wagon.
+- RS-120-026: The article is dated 1 November 2000, which gives the year for 'this autumn'.
+- RS-120-026: The magazine prints the series as 'SI7751'; written here as Sl 7751, with the printed form kept in other_names.
+- RS-120-026: Loading height is given as 860 mm above rail ('Loading height is 860 mm above rail,').
+- RS-120-026 (pictures): Found in one grouped Commons search; seen on its file page.
+- RS-120-026 (pictures): The magazine page cited in the record blocked the browser and was left.
+- RS-120-027: Figures are from the order announcement; actual deliveries were not confirmed.
+- RS-120-027: The article mentions low-noise synthetic brake blocks.
+- RS-120-027: searched, none found: any view
+- RS-120-027 (pictures): The cited news page did not open (connection timeout).
+- RS-120-027 (pictures): A Commons search found only a Serbian Habbins, not an SBB one.
+- RS-120-028: Only the free part of the article was read; maker, weight and dimensions are not in it.
+- RS-120-028: Dated 1 September 2004, when 30 of the 120 were available.
+- RS-120-028 (pictures): Found in one Commons search for the type; licence and author read from the search answer, picture opened at full size.
+- RS-120-029: The museum says HSM had thousands of closed wagons built up to 1919; the 424 is the series size given for this wagon.
+- RS-120-029: Whether the weight is empty weight is not stated.
+- RS-120-029 (pictures): Only the picture shown on the museum page was looked at.
+- RS-120-029 (pictures): Read at the English page that the record's address leads to; the page gives no photo licence, photographer or separate picture address.
+- RS-120-029 (pictures): A grouped Commons search for HSM 33208 and NS 9807 found nothing.
+- RS-120-030: The museum's date 1958 sits beside 'heyday in the 1950s' and names only the underframe maker, so 1958 may be a rebuilding or late-series date. Kept as printed.
+- RS-120-030: Interior, for the build notes: "Inside are a leather three-seater bench, a table and a stove."; "The crew compartment has a side extension with windows."
+- RS-120-030: The survivor quote only identifies the type; the page itself is the museum's collection entry for Dg 2696.
+- RS-120-030 (pictures): Read at the English page that the record's address leads to; the page gives no photo licence, photographer or separate picture address.
+- RS-120-030 (pictures): P02 shows another van of the type, No. 2682 at the Museum Buurtspoorweg, not No. 2696.
+- RS-120-030 (pictures): A Commons file of NS Dg 2161 was in the search results but not opened.
+- RS-120-031: The same page covers the NTM G1 of 1880 but does not say what it was, so it is not recorded.
+- RS-120-031 (pictures): Only the picture shown on the museum page was looked at; no Commons search was made for this type.
+- RS-120-031 (pictures): Read at the English page that the record's address leads to; the page gives no photo licence, photographer or separate picture address.
+- RS-120-032: Article dated 4 October 2024. No source found shows whether any had been delivered by December 26, 2026, so first_built gives only the planned year and number_built says ordered.
+- RS-120-032: The site shows this article under several addresses with the same number 24628; the one cited is the one that opened. The plain address (…/24628-infrabel-signs-contract-with-millet-afr-for-up-to-600-open-box-wagons) gave a server error.
+- RS-120-032: Few usable Belgian freight wagon sources: belgiantrain.be's history page has no type data and stoomtrein.be's wagon page lists only years.
+- RS-120-032 (pictures): The picture was published in September 2024, before the planned deliveries, so it may show a sample wagon or a similar one.
+- RS-120-032 (pictures): No Commons file was found with the words Infrabel ballast or Millet AFR.
+- RS-120-032 (pictures): P01 removed at the check: the press picture of 2024 shows a finished wagon before the planned 2026 deliveries, and no lettering naming Infrabel could be read.
