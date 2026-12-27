@@ -40,3 +40,11 @@
 ## Gaps
 
 - Nothing new was found in usable form for railway pay before 1880, nor for fares, rates or pay in the 1930s, 1940s and 1970 to 2017. The pre-1880 rows are yearly income only.
+
+## After the check
+- 102 records kept, 3 removed: the 2026 suburban fares. The official gazette site's legal notice allows copying only without profit; commercial reuse needs written consent. No new rows from that site.
+- The totals of five 2021 pay rows were our own sums; they now show the printed totals, which differ by 1 peso from the two parts.
+- The treasury sites (pef.hacienda.gob.mx, cuentapublica.hacienda.gob.mx) show no reuse terms on the pages opened. Rows kept.
+- `tools/build.py` must not be rerun for this batch from the old data file.
+
+- 102 records kept, 3 removed.
