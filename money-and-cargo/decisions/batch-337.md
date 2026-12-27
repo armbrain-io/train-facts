@@ -13,7 +13,7 @@
 
 ## Figures that do not add up (kept as printed, explained in the summaries)
 - Net result differs from income minus costs: Antioquia 1913, Nus 1919 (total income misprinted), Caldas 1919, Cartagena 1918, La Dorada 1916, Girardot 1911, Pacífico 1919, Sabana 1920, Sur 1920 (cost looks misprinted), Santa Marta 1916 (loss printed without a minus sign). Differences of 1 to 4 also occur in some rows.
-- Income parts do not match the total: Nus 1914, 1915, 1916 and 1918, La Dorada 1914, 1916 and 1917, Santa Marta 1916 and 1917, Sur 1910, 1917 and 1918.
+- Income parts do not match the total: Nus 1914, 1915, 1916 and 1918, Porce 1915, Cartagena 1915 and 1917, La Dorada 1914, 1916 and 1917, Santa Marta 1916 and 1917, Sur 1910, 1917 and 1918.
 - The Southern and Tolima railways print the same passenger number for 1917 (172,389). Both are kept.
 
 ## Left out
@@ -26,3 +26,6 @@
 - repositorio.cepal.org: its terms say that reproducing content needs permission. The study of the Nordeste and Norte railways was not opened.
 - repositorio.banrep.gov.co: skipped, as in batch 324. A machine text of the same book taken from HathiTrust was not opened.
 - One slip: the archive.org search address was asked for twice through the page fetcher. Earlier batches had been told not to use it; that was seen only afterwards. It led to a 1918 United States government report on Colombia, whose pages were read, but no row uses it. It is in the leads file.
+
+## After the check
+- 97 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
