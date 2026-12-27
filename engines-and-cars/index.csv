@@ -3676,3 +3676,34 @@ RS-117-028,Texas & Pacific class I-A1 2-10-4 (No. 610),Texas & Pacific 610; T&P 
 RS-117-029,Southern Pacific class P-8 Pacific (No. 2467),Southern Pacific 2467; SP P-8,117,steam,United States,Southern Pacific,,4-6-2,,preserved,2,no,no,batch-117.csv
 RS-117-030,Southern Pacific class P-10 Pacific (No. 2479),Southern Pacific 2479; SP P-10,117,steam,United States,Southern Pacific,1920s,4-6-2,,passenger; preserved,2,yes,no,batch-117.csv
 RS-117-031,Nevada-California-Oregon 4-6-0 (Southern Pacific narrow gauge No. 18),Southern Pacific 18; SP No. 18,117,steam,United States,Nevada-California-Oregon; later Southern Pacific,1910s,4-6-0,narrow gauge (figure not given),narrow-gauge; preserved,2,no,no,batch-117.csv
+RS-118-001,Reinhart Vinegars wooden-tank vinegar car (RVLX 101),RVLX 101; Reinhart Vinegars car,118,freight car,Canada,Reinhart Vinegars (private owner; first owner disputed),1930s,,,preserved,1,no,no,batch-118.csv
+RS-118-002,"Toronto, Hamilton & Buffalo caboose No. 70",TH&B caboose 70,118,freight car,Canada,"Toronto, Hamilton & Buffalo Railway",1920s,,,preserved,2,no,no,batch-118.csv
+RS-118-003,Grand Trunk outside-braced box car No. 26169 (later CNR stock car 172755),CNR 346349; CNR 172755; CNR 172855,118,freight car,Canada,Grand Trunk Railway; later Canadian National Railways,1910s,,,preserved,0,no,no,batch-118.csv
+RS-118-004,"Canadian General 6,768-gallon tank car No. 1102 (APRA 400)",APRA 400; Canadian General 1102,118,freight car,Canada,,1910s,,,preserved,0,no,no,batch-118.csv
+RS-118-005,Canadian Northern flat car No. 28251,CN 650090; CN 57383,118,freight car,Canada,Canadian Northern Railway; later Canadian National,1900s,,,preserved,0,no,no,batch-118.csv
+RS-118-006,Northern Alberta Railways light-duty flat car No. 15015,NAR 15015,118,freight car,Canada,Northern Alberta Railways (later owner; first owner not stated),1910s,,,preserved,0,no,no,batch-118.csv
+RS-118-007,"Canadian Pacific machinery and automobile box car (195200 series, No. 422914, later 156032)",CPR 422914; CPR 156032; NAR 179913,118,freight car,Canada,Canadian Pacific Railway; later Northern Alberta Railways,1910s,,,preserved,0,no,no,batch-118.csv
+RS-118-008,"Quebec Central 30-ton box car (Rhodes, Curry)",QCR 30-ton box car,118,freight car,Canada,Quebec Central Railway,,,,,0,no,no,batch-118.csv
+RS-118-009,"Inverness & Richmond 30-ton coal hopper (Rhodes, Curry)",Inverness and Richmond coal hopper,118,freight car,Canada,Inverness & Richmond Railway,,,,,0,no,no,batch-118.csv
+RS-118-010,"CNR cupola caboose, Transcona-built (No. 78185)",CNR 78185,118,freight car,Canada,Canadian National Railways (CNR),1920s,,,preserved,0,no,no,batch-118.csv
+RS-118-011,"Algoma Central steel-frame Hart convertible ballast car, 50-ton",Hart convertible ballast car,118,freight car,Canada,Algoma Central & Hudson Bay Railway,1920s,,,,0,no,no,batch-118.csv
+RS-118-012,"CN ballast car, 1940 (98475 to 98624)",CN 98475 series,118,freight car,Canada,Canadian National (CN),1940s,,,,0,no,no,batch-118.csv
+RS-118-013,"CN ore car, National Steel Car, series 114100 to 114349 (No. 114263)",CN 114100 to 114349 series; CN 114185,118,freight car,Canada,Canadian National (CN),,,,,0,no,no,batch-118.csv
+RS-118-014,"CN 50-ton flat car, series 662000 to 662199 (No. 662096)",CN 662000 to 662199 series,118,freight car,Canada,Canadian National (CN),,,,,0,no,no,batch-118.csv
+RS-118-016,"Newfoundland Railway narrow-gauge refrigerator car, 1945",,118,freight car,Canada,Newfoundland Railway,1940s,,3 ft 6 in,narrow-gauge,0,no,no,batch-118.csv
+RS-118-017,"Bunker C fuel oil tank car, 1953 (389130)",,118,freight car,Canada,,1950s,,,goods; preserved,0,no,no,batch-118.csv
+RS-118-018,"Steel coal hopper car, 1969 (353119)",,118,freight car,Canada,,1960s,,,goods; preserved,0,no,no,batch-118.csv
+RS-118-019,"Canadian Pacific centre-cupola caboose, 1954 (437477)",CPR van 437477,118,freight car,Canada,Canadian Pacific Railway,1950s,,,goods; preserved,2,no,no,batch-118.csv
+RS-118-020,"Canadian Pacific ballast hopper, 1953 (360724)",,118,freight car,Canada,Canadian Pacific Railway,1950s,,,goods; preserved,0,no,no,batch-118.csv
+RS-118-021,"Canadian Pacific insulated and heated boxcar, 1966 (166031)",,118,freight car,Canada,Canadian Pacific Railway,1960s,,,goods; preserved,0,no,no,batch-118.csv
+RS-118-022,"Canadian Pacific newsprint boxcar, 1965 (80903)",,118,freight car,Canada,Canadian Pacific Railway,1960s,,,goods; preserved,0,no,no,batch-118.csv
+RS-118-023,Canadian Pacific Expressway trailer platform car,Expressway platform,118,freight car,Canada,Canadian Pacific Railway,,,,goods; numerous,0,no,no,batch-118.csv
+RS-118-024,Procor aluminum round-bottom coal gondola,,118,freight car,Canada,,,,,goods,0,no,no,batch-118.csv
+RS-118-025,"Canadian Pacific coil steel gondola, 1999 (346875)",,118,freight car,Canada,Canadian Pacific Railway,,,,goods,0,no,no,batch-118.csv
+RS-118-026,"K+S Potash Canada short potash hopper (National Steel Car, 2017)",Legacy Project potash wagon,118,freight car,Canada,,,,,goods; numerous,0,no,no,batch-118.csv
+RS-118-027,"Canpotex potash railcar, 700-car order of 2015 (National Steel Car)",,118,freight car,Canada,,,,,goods,0,no,yes,batch-118.csv
+RS-118-028,Canadian Pacific 73-foot riserless centerbeam car (order of 2003),,118,freight car,Canada,Canadian Pacific Railway,,,,goods,0,no,no,batch-118.csv
+RS-118-029,Canadian National 50-foot high-cube paper boxcar (order of 2002),,118,freight car,Canada,Canadian National,,,,goods,0,no,no,batch-118.csv
+RS-118-030,Canadian National 52 ft 8 in forest products boxcar (order of 1972),,118,freight car,Canada,Canadian National,,,,goods,0,no,no,batch-118.csv
+RS-118-031,"Canadian National container flat car (Marine Industries, order of 1972)",,118,freight car,Canada,Canadian National,,,,goods,0,no,no,batch-118.csv
+RS-118-032,"C-I-L sulphuric acid unit train car (Procor, 1967)",,118,freight car,Canada,run by Canadian Pacific (cars leased to C-I-L),,,,goods,0,no,no,batch-118.csv

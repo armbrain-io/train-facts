@@ -1,0 +1,134 @@
+
+## Checking (2026-12-26 18:22 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-118-check.csv.
+- RS-118-015 was dropped: a winch car that carried no load. Its number is not reused.
+- 3 records have a usable picture. Most others are only on museum pages and marked DO NOT USE.
+- RS-118-027 was re-sourced to Railway Gazette after its first page stopped loading.
+- RS-118-027 to 031 show orders, not proof of delivery.
+- RS-118-003: the museum page tab gives car 172855 and the picture file says 172755; the painted number is blurred.
+- RS-118-007 may share a body design with RS-022-002; no source says so.
+
+## Calls and gaps by record
+
+- RS-118-001: The museum's two pages disagree: one says the car was constructed for Reinhart in 1938; the other says maker and first owner are unknown and that Reinhart bought it in 1964 and had a wooden tank fitted. Only the 1938 date is common to both.
+- RS-118-001: Destination also differs: southwestern Ontario on one page, Dallas, Texas on the other.
+- RS-118-001: searched, none found: side, interior, drawing
+- RS-118-001 (pictures): P02: the Commons page gives no name for the author, so a proper credit cannot be made; DO NOT USE.
+- RS-118-002: Two papers from the same museum give different makers and dates; both kept.
+- RS-118-002: searched, none found: side, interior, drawing
+- RS-118-003: Page heading prints 172855, body text 172755; body text used.
+- RS-118-003: The museum names the maker Pullman Standard, a company name later than 1912; recorded as printed.
+- RS-118-003: Batch 22 holds the Grand Trunk 1913 steel-framed car (No. 105000 order); this is a separate car and builder.
+- RS-118-003: searched, none found: front, interior, drawing
+- RS-118-003 (pictures): The picture shows the car after its 1935 change to a stock car, not as the 1912 box car.
+- RS-118-004: Page does not say whether 44,400 lb is empty weight; recorded as printed.
+- RS-118-004: Later PROCOR ownership is stated on the page.
+- RS-118-004: searched, none found: front, drawing
+- RS-118-005: searched, none found: front, drawing
+- RS-118-005 (pictures): The page says the car is lettered for the Canadian Northern, but the picture shows N.A.R. and Northern Alberta on the side.
+- RS-118-006: First owner and maker are not given. Country rests on its Canadian owner.
+- RS-118-006: The quote 'NAR Flat Car 15015' is the section heading.
+- RS-118-006: searched, none found: front, drawing
+- RS-118-007: The page does not make clear whether the car was built for machinery and automobiles or put to that use later.
+- RS-118-007: It may share its basic body with the Fowler box car (RS-022-002), but the page does not say so; kept as a separate automobile-car type.
+- RS-118-007: searched, none found: front, interior, drawing
+- RS-118-008: The article dates these orders only to a period of railway expansion in the early 1900s, so first_built is left empty.
+- RS-118-008: The journal counts cars ordered; delivery is not stated.
+- RS-118-008: searched, none found: all views
+- RS-118-008 (pictures): Commons "Boxcar, QC" is a 1980s car and does not fit this early order; it was not opened. The Canadian Rail PDF cited in the record was not opened for pictures.
+- RS-118-009: No date is printed for these orders; the article places them in a period of general railway expansion, so first_built is empty.
+- RS-118-009: The country rests on the maker's town, Amherst, Nova Scotia.
+- RS-118-009: searched, none found: all views
+- RS-118-009 (pictures): Commons search for Rhodes Curry found nothing. The Canadian Rail PDF cited in the record was not opened for pictures.
+- RS-118-010: 1929 is this car's date, not a date for the whole type.
+- RS-118-010: searched, none found: front, interior, drawing
+- RS-118-011: The source is a museum record of the builder's own 1924 instruction pamphlet; the pamphlet itself was not opened.
+- RS-118-011: Hart ballast cars for other owners may be earlier; 1924 is for this Algoma Central order.
+- RS-118-011: searched, none found: front, interior
+- RS-118-011 (pictures): The museum page says the bulletin holds drawings, but shows only its cover.
+- RS-118-012: The number range spans 150 numbers, but the source prints no count, so number_built is empty.
+- RS-118-012: searched, none found: side, front, drawing
+- RS-118-012 (pictures): The page marks the picture public domain for Canada only and gives the creator as unknown, so DO NOT USE.
+- RS-118-012 (pictures): The same archive lists 42248 and 42250 beside it, with cut-off titles that begin "Equipment - B"; they were not opened.
+- RS-118-013: October 1944 is the date in the photograph's title, not a stated build date.
+- RS-118-013: The number range spans 250 numbers, but no count is printed, so number_built is empty.
+- RS-118-013: searched, none found: front, interior, drawing
+- RS-118-013 (pictures): The page marks the picture public domain for Canada only and gives the creator as unknown, so DO NOT USE.
+- RS-118-014: August 1944 is the date in the photograph's title, not a stated build date.
+- RS-118-014: The number range spans 200 numbers, but no count is printed, so number_built is empty.
+- RS-118-014: searched, none found: front, drawing
+- RS-118-014 (pictures): The page marks the picture public domain for Canada only and gives the creator as unknown, so DO NOT USE.
+- RS-118-015: dropped. work car: a steam winch car used to unload ballast from other cars; the record shows it carried no load, so not a freight car
+- RS-118-016: Newfoundland joined Canada in 1949; filed under Canada because the car was built in Montreal and the line later became Canadian.
+- RS-118-016: searched, none found: all views
+- RS-118-016 (pictures): Commons search for Newfoundland Railway cars failed (query returned nothing, probably badly formed). The record says Canadian Rail 388 describes a photograph of the new car; that PDF was not opened, so it is a lead.
+- RS-118-017: Railroad left empty: the museum's entry for this car does not name the owner.
+- RS-118-017: searched, none found: all views
+- RS-118-017 (pictures): The museum page shows a 1956 train with a different tank car beside the text on No. 389130; not listed because it is not this car.
+- RS-118-018: Railroad left empty: the museum's entry for this car does not name the owner.
+- RS-118-018: The museum says of coal cars in general that they 'are delivered with fresh red paint, but quickly turn black from coal dust'; not entered as a fact about 353119.
+- RS-118-018: Canadian Rail 217 (1970) says CP Rail's mid-train-diesel coal trains used 'specially-built hoppers' each carrying 105 tons; not tied to this car, so not used.
+- RS-118-018: searched, none found: front, interior, drawing
+- RS-118-018 (pictures): The large picture in the same section is a 1979 coal train and was not listed.
+- RS-118-019: Canadian Pacific steel caboose 434145 (built 1953, builder given as CP-Angus, at the Halton County Radial Railway) was not merged in: no source ties the two number series together.
+- RS-118-019: searched, none found: side, interior, drawing
+- RS-118-019 (pictures): A caboose has no fixed front; "front" here means one end.
+- RS-118-020: The museum page lists the cars as short fields, so the quotes for builder, year and retirement are the field text alone.
+- RS-118-020: The page adds 'Regauged by National Steel Car.'; it gives no gauge figure, so track_gauge is empty.
+- RS-118-020: 'Used for ballasting track' may describe the museum's own use as well as Canadian Pacific's.
+- RS-118-020: searched, none found: side, drawing
+- RS-118-021: The museum page lists the cars as short fields, so the quotes for builder, year and retirement are the field text alone.
+- RS-118-021: Now used by the museum for storage.
+- RS-118-021: searched, none found: side, interior, drawing
+- RS-118-022: The museum page lists the cars as short fields, so the quotes for builder, year and retirement are the field text alone.
+- RS-118-022: Now used by the museum for parts storage.
+- RS-118-022: searched, none found: interior, drawing
+- RS-118-023: first_built left empty: the July 2000 article describes the new Montreal-Toronto-Detroit service but gives no building date.
+- RS-118-023: Canadian Pacific's 'some $50 million' is the investment in the whole service, not a car price, so price_new is empty.
+- RS-118-023: CP's earlier leased Iron Highway trains (in service from 15 November 1996) were owned by CSX Intermodal and are not counted as first built for Canada.
+- RS-118-023: searched, none found: all views
+- RS-118-023 (pictures): Commons search for the Expressway train found nothing.
+- RS-118-024: The abstract is of an article in Railway Locomotives and Cars, vol. 146 no. 1, January 1972; it says 'completed recently' without a date, so first_built is empty.
+- RS-118-024: searched, none found: all views
+- RS-118-024 (pictures): No Commons search named this car; only general gondola searches were made.
+- RS-118-025: number_built left empty: the report mentions 'all 400 cars in this pool service', which is the pool and not a build count.
+- RS-118-025: The 286,000 lb is the maximum total of car and load; the empty weight is not given for this car.
+- RS-118-025: The report does not name the car builder.
+- RS-118-025: searched, none found: all views
+- RS-118-025 (pictures): Commons gondola picture dates from 1987, before this car was built; not opened.
+- RS-118-026: The buyer, K+S Potash Canada, is a mining company; no railway owner is stated, so railroad is empty.
+- RS-118-026: A single top opening lets the cars be loaded while moving, says the same page.
+- RS-118-026: first_built left empty: the page dates the delivery (March 2017), not the start of building.
+- RS-118-026: searched, none found: all views
+- RS-118-026 (pictures): The Railway Gazette page cited in the record blocked the browser; not retried.
+- RS-118-027: Order date from the company's news release (dateline 'SASKATOON, June 18, 2015') at https://newswire.ca/news-releases/canpotex-selects-national-steel-car-to-manufacture-700-railcars-for-potash-shipments-517960611.html
+- RS-118-027: Currency: the release prints '$'; Railway Gazette (23 June 2015, railwaygazette.com article 41033) reports the contract as C$70m.
+- RS-118-027: Sources do not say whether all 7,000 earlier cars were of one design; both counts are kept with labels.
+- RS-118-027: The cars belong to the exporter, so railroad is empty.
+- RS-118-027: canpotex.com/node/741 shows "Page Not Found" in a browser (December 2026); every fact that rested on it now rests on Railway Gazette, and the designer was removed.
+- RS-118-027: searched, none found: all views
+- RS-118-027 (pictures): Commons has a Canpotex train picture from 2010 (CC BY-SA 3.0), before this 2015 order, so it cannot show it; not opened. The canpotex.com page cited in the record now answers "Page Not Found".
+- RS-118-028: Order news, not a delivery record: building in 2003 was planned, so first_built is empty.
+- RS-118-028: Canadian National also ordered 200 73-foot centerbeams from TrentonWorks (announced December 2002), each with a gross rail load of 286,000 lb; no source says they were the same design. See https://ble-t.org/news/cn-to-acquire-550-high-capacity-freight-cars-for-forest-products-customers
+- RS-118-028: RS-022-024 is an earlier 1994 Trenton centrebeam car, a different order.
+- RS-118-028: searched, none found: all views
+- RS-118-028 (pictures): A Commons centerbeam picture was opened: the car is numbered TTZX, not Canadian Pacific, so it was not listed.
+- RS-118-029: Order news, not a delivery record; the cars were due 'next year' (2003), so first_built is empty.
+- RS-118-029: searched, none found: all views
+- RS-118-029 (pictures): Commons has many CN boxcar pictures, but the record gives no number series to tie one to this order; none opened.
+- RS-118-030: The magazine is a scan with poor text recognition; the capacity quote keeps its errors.
+- RS-118-030: Delivery was 'scheduled to commence in November, 1972', so first_built is empty.
+- RS-118-030: $13.9 million was the total for this order and 115 container flats together, so price_new is empty.
+- RS-118-030: searched, none found: all views
+- RS-118-030 (pictures): Commons has many CN boxcar pictures, but the record gives no number series to tie one to this order; none opened.
+- RS-118-031: The length is garbled in the scanned magazine and was left out.
+- RS-118-031: Delivery was 'scheduled for October, 1972', so first_built is empty.
+- RS-118-031: $13.9 million was the total for this order and 600 boxcars together, so price_new is empty.
+- RS-118-031: searched, none found: all views
+- RS-118-031 (pictures): Commons CN container pictures cannot be tied to this order; none opened.
+- RS-118-032: first_built left empty: 11 July 1967 is the train's first run, not a building date.
+- RS-118-032: The page gives 3,700 tons for a 37-car train; the load per car is not printed, so none was worked out.
+- RS-118-032: The article does not name the car type, so the record does not call it a tank car.
+- RS-118-032: searched, none found: all views
+- RS-118-032 (pictures): No Commons search named this car.
