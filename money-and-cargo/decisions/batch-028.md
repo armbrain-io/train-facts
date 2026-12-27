@@ -8,7 +8,7 @@
 - General tariff rates come from the figures printed on a chart. The 400 km figures and the 6th series at 800 km agree with the rate per kilometre printed along each line. The pages read do not list which goods belong to which series, so the series is given and no goods are named. The chart prints "francs" only; "tonne" comes from the heading of that chapter section.
 - Fares and tariff rates that the 1908 book describes as in force have no year (FARE-028-001 to 003 and 007 to 013, RATE-028-009 to 015). The source does not date them; 1908 is only the year on its title page.
 - Distances are in kilometres. The build script labels every distance "miles", so the unit was set to "kilometers" in the facts file after the build. Rebuilding would undo this.
-- Pay rows are for Paris trades and coal miners, not railway staff.
+- Pay rows are for Paris trades and coal miners, not railway staff. They now stand in the costs file as everyday prices (COST-028-007 to 016).
 - The row lines in the pay table are slightly out of step with the years. Only years that line up clearly were used.
 
 ## Total checks
@@ -30,3 +30,4 @@
 - Every cited page was reopened. All amounts, years and route lengths match the scans. The two 1906 total mismatches are in the source as printed. Changes are in batch-028-check.csv.
 
 `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
+- A second check is described in batch-329.md.
