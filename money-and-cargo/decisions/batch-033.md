@@ -11,8 +11,8 @@
 - Tyrrhenian line tables have no year on them. The 1865 date comes from the report's text, whose operating cost (1,179,318.18) is the same as the table's total.
 - In the Tyrrhenian goods table the dot is a thousands mark (0. 172 means 172): the same total appears as 366,053 quintals in the receipts table.
 - 1895 wages are averages for each branch of service, salaries only. They are not pay by job. 1865 and 1895 costs are year totals, not unit prices.
-- The three big networks carry a (*) in the 1895 table; no note with that mark was seen on pp. 301-303. The general note on p. 301 is summarised in the rows.
-- The 1905 half-title page says table 14, while the table itself says table 23. Same title, so its year (1905) is used.
+- The three big networks carry a (*) in the 1895 table. Page 304 explains it: see the notice on p. 301, which is summarised in the rows.
+- The 1905 half-title page says table 14, while the table itself and the book's contents page say table 23. Same title, so its year (1905) is used.
 
 ## Total checks
 - Match: Adriatic goods 1867 (2,855,266 quintals), Tyrrhenian goods 1865 (366,053), Tyrrhenian passenger receipts and rolling stock costs, 1895 fuel cost of the three networks. Receipts less costs equal the printed result in every account that prints one.
