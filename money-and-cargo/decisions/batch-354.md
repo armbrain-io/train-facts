@@ -23,3 +23,6 @@
 
 ## Gaps
 - No open source was found for pay by job in the 1950s to 2020s, nor for fares by class in the 1860s to 1880s and the 1960s.
+
+## After the check
+- 103 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
