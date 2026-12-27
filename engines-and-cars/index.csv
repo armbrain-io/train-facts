@@ -3957,3 +3957,34 @@ RS-126-029,SNCB/NMBS Class 73,SNCB Type 273; NMBS reeks 73; 7304 Cubitus,126,die
 RS-126-030,SNCB/NMBS Class 77,SNCB Class 77; HLD 77; HLR 77; NMBS reeks 77; NMBS reeks 78; 7701-7870,126,diesel,Belgium,SNCB/NMBS,1990s,B'B',"1,435 mm",shunting; goods; mixed-traffic; numerous; standard-gauge,1,no,no,batch-126.csv
 RS-126-031,SNCB/NMBS Class 80 (Type 260),SNCB Type 260; NMBS reeks 80; 260.001-260.069,126,diesel,Belgium,SNCB/NMBS,1960s,,,shunting; preserved,2,no,no,batch-126.csv
 RS-126-032,SNCB/NMBS Class 85 (Type 252),SNCB Type 252; NMBS reeks 85; HLR 8509 Chicago; 252.001-252.025,126,diesel,Belgium,SNCB/NMBS,1950s,C,,shunting; preserved,1,no,no,batch-126.csv
+RS-127-001,King's carriage of the MÁV royal train (1896),King's carriage; royal saloon car; királyi szalonkocsi,127,passenger car,Hungary,MÁV,1890s,6 axles,,passenger; one-off,0,no,no,batch-127.csv
+RS-127-002,Dining car of the MÁV royal train (1896),udvari étkezőkocsi; royal dining car,127,passenger car,Hungary,MÁV,1890s,4 axles,,passenger; one-off,0,no,no,batch-127.csv
+RS-127-003,MÁV couchette car Bcmz (CAF),Bcmz (CAF); CAF couchette car; fekvőhelyes kocsi,127,passenger car,Hungary,MÁV,1990s,,,passenger,2,no,no,batch-127.csv
+RS-127-004,MÁV dining car WRmz 88-91 (CAF),WRmz 88-91; retró CAF,127,passenger car,Hungary,MÁV,1990s,,,passenger,0,no,no,batch-127.csv
+RS-127-005,MÁV-START IC+ coach (first series of 20),IC+; IC plusz,127,passenger car,Hungary,MÁV-START,,,,express; passenger,0,no,yes,batch-127.csv
+RS-127-006,MÁV-START bistro car ARmz (IC+),ARmz 85-91; IC+ bistro car,127,passenger car,Hungary,MÁV-START,2020s,,,express; passenger,2,no,no,batch-127.csv
+RS-127-007,MÁV relic-carrying state car (Gold Train),Aranyvonat; Gold Train; ereklyeszállító díszkocsi; Holy Right relic car,127,passenger car,Hungary,MÁV,,,,one-off; replica,1,yes,no,batch-127.csv
+RS-127-008,PKP second-class coach type 150A,150A; typ 150A,127,passenger car,Poland,PKP,1990s,,,passenger,0,no,no,batch-127.csv
+RS-127-009,PKP sleeping car type 305A,305A; typ 305A,127,passenger car,Poland,PKP,,,,passenger,0,no,no,batch-127.csv
+RS-127-010,Polish passenger coach type 127A,127A; typ 127A,127,passenger car,Poland,,1970s,,,passenger,0,no,no,batch-127.csv
+RS-127-011,PKP double-deck four-part coach set Bipa,Bipa; DC13,127,passenger car,Poland,PKP,1950s,13 axles under a four-part set,,passenger; numerous,0,no,no,batch-127.csv
+RS-127-012,PKP double-deck coach Bdhpumn,Bdhpumn,127,passenger car,Poland,PKP,1980s,,,passenger; numerous,2,no,no,batch-127.csv
+RS-127-013,PKP Intercity coaches of the 2018 order (H. Cegielski - FPS),wagony FPS 2018 order,127,passenger car,Poland,PKP Intercity,,,,express; passenger,0,no,yes,batch-127.csv
+RS-127-015,Koleje Mazowieckie double-deck coach (Pesa Sundeck),Pesa Sundeck; Sundeck,127,passenger car,Poland,Koleje Mazowieckie,,,,passenger,1,no,yes,batch-127.csv
+RS-127-016,Koleje Mazowieckie double-deck coach (Bombardier Twindexx Vario),Twindexx Vario; Bombardier double-deck coach,127,passenger car,Poland,Koleje Mazowieckie,,,,passenger; suburban,2,no,yes,batch-127.csv
+RS-127-017,ČSD narrow-gauge coach Balm/ú,Balm/ú 656; Btu 590; Balm/ú,127,passenger car,Czech Republic,five narrow-gauge railways,1960s,4 axles,,passenger; narrow-gauge,1,no,no,batch-127.csv
+RS-127-018,ČSD trailer car Blm for railcar class M 152.0,Btax780; Blm 70 54 24-29,127,passenger car,Czech Republic,ČSD,1970s,2 axles,,passenger,2,no,no,batch-127.csv
+RS-127-019,ČSD trailer car Balm-k for railcar class M 240.0,Balm 5-0619; Btx 761,127,passenger car,Czech Republic,ČSD,1950s,4 axles,,passenger; numerous,0,no,no,batch-127.csv
+RS-127-020,ČSD second-class coach Bte (1990-1992 series),"Bte; Bp (first series, later); Bdt (second series, later)",127,passenger car,Czech Republic,ČSD,1990s,,1435 mm,passenger; standard-gauge; numerous,0,no,no,batch-127.csv
+RS-127-021,ČSD trailer car Balm-d for railcar class M 286.0,Balm 5263; Bmx 765,127,passenger car,Czech Republic,ČSD,1960s,4 axles,,passenger; numerous,2,yes,no,batch-127.csv
+RS-127-022,ČSD dining car BRam for motor express trains,BRam 71 54 85-09,127,passenger car,Czech Republic,ČSD,1960s,4 axles,,express; passenger,0,no,no,batch-127.csv
+RS-127-023,ČSD third-class express car with service compartments CDa,CDa 4-9383,127,passenger car,Czech Republic,ČSD,1930s,4 axles,,express; passenger,0,no,no,batch-127.csv
+RS-127-024,"ČSD open coach Bai (Tatra Smíchov, 1952-1958)",Bai 4-3220; Bt,127,passenger car,Czech Republic,ČSD,1950s,4 axles,,passenger; numerous,0,no,no,batch-127.csv
+RS-127-025,ČSD express compartment coach Ba (Bautzen),Ba 51 54 20-80; B 250,127,passenger car,Czech Republic,ČSD,1960s,4 axles,,express; passenger; numerous,0,no,no,batch-127.csv
+RS-127-026,ČSD two-axle mail car F (Tatra Smíchov),F 5-0761; F,127,passenger car,Czech Republic,ČSD,1940s,2 axles,,passenger,0,no,no,batch-127.csv
+RS-127-027,Czechoslovak Post four-axle mail car Fa 5-2023,Fa 5-2023,127,passenger car,Czech Republic,Czechoslovak Post (mail cars on the railway),1910s,4 axles,,passenger,0,no,no,batch-127.csv
+RS-127-028,Observation saloon car Az 1-0045 of the Ústí-Teplice railway,Az 1-0045; ATE Nr. 1,127,passenger car,Czech Republic,Ústí-Teplice railway (Ústecko-teplická dráha),1900s,originally 3 axles; described as two-axle on the museum's website,,passenger; preserved,0,no,no,batch-127.csv
+RS-127-029,Saloon coach of President T. G. Masaryk,Masarykův salonní vůz; T. G. Masaryk Saloon Coach,127,passenger car,Czech Republic,ordered by the ministry in 1928 for the President of Czechoslovakia,1930s,,,passenger; preserved,0,no,no,batch-127.csv
+RS-127-030,"ČSD open coach Bai (Vagónka Studénka, 1969-1975)",Bai 55 54 21-24; Btm (from 1983); Bt (from 1990),127,passenger car,Czech Republic,ČSD,1960s,4 axles,,passenger; numerous,0,no,no,batch-127.csv
+RS-127-031,"ZSSK first-class long-distance coach Ampz (ŽOS Vrútky, 2020 order)",Ampz ZSSK; ŽOS Vrútky Ampz,127,passenger car,Slovakia,ZSSK,,,,express; passenger,0,no,yes,batch-127.csv
+RS-127-032,ČD ComfortJet coach,ComfortJet Afmpz; Ampz; BRmpz; Bbmpz; Bmpz; Bdmpz,127,passenger car,Czech Republic,České dráhy (ČD),2020s,,,express; passenger,2,no,yes,batch-127.csv

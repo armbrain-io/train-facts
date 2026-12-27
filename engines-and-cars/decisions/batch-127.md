@@ -1,0 +1,161 @@
+
+## Checking (2026-12-27 08:55 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-127-check.csv.
+- RS-127-014 was removed: ordered by CIWL, and nothing opened says it was built for Poland.
+- RS-127-017 to 019 and 021 to 027 rest on one museum paper.
+- Few types have a picture. Both pictures of RS-127-024 were removed because the type was not proven.
+
+## Calls and gaps by record
+
+- RS-127-001: The article is in Rubicon, a Hungarian history magazine, English edition.
+- RS-127-001: The article says carriages of the train were taken for use by the Romanian King Ferdinand and his wife after the First World War; which cars is not clear in the passage read, so no fate is entered.
+- RS-127-001: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-127-001 (pictures): One grouped Commons search returned only pictures of the Gold Train in its first 16 results; no build note was written.
+- RS-127-001 (pictures): The museum photograph FLT 4404 cited in the record shows a car of the train with two three-axle bogies, but its page does not say which car it is, so it is not listed as the King's carriage; the page says all rights reserved.
+- RS-127-002: The article is in Rubicon, a Hungarian history magazine, English edition.
+- RS-127-002: The article says carriages of the train were taken for use by the Romanian King Ferdinand and his wife after the First World War; which cars is not clear in the passage read, so no fate is entered.
+- RS-127-002: The article gives room lengths only (dining room about nine meters, smoking room about eight meters), so length is empty.
+- RS-127-002: A museum photograph of 1896 shows the interior; its title names a ceiling painting of Bacchus by Károly Lotz.
+- RS-127-002: searched, none found: left side, right side, front, rear, three-quarter, drawing
+- RS-127-002 (pictures): Link and details only: the museum page says all rights reserved.
+- RS-127-002 (pictures): One grouped Commons search returned only pictures of the Gold Train in its first 16 results.
+- RS-127-003: Diplomacy & Trade magazine (25 November 2019, talk with CAF's country manager for Hungary) says MÁV ordered 76 cars from CAF in 1992. It does not list the car types; the filing under Hungary rests on that order and the 1994 building year. Present-day statements were read 27 December 2026.
+- RS-127-003: Nine is the present number, not the number built, so number_built is empty.
+- RS-127-003: searched, none found: left side, right side, front, rear, interior, drawing
+- RS-127-003 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-127-004: Diplomacy & Trade magazine (25 November 2019, talk with CAF's country manager for Hungary) says MÁV ordered 76 cars from CAF in 1992. It does not list the car types; the filing under Hungary rests on that order and the 1994 building year. Present-day statements were read 27 December 2026.
+- RS-127-004: The page says refurbishment at Dunakeszi began in 2016, so today's look is not the 1994 look.
+- RS-127-004: Nine is the present number, not the number built.
+- RS-127-004: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-127-004 (pictures): Two grouped Commons searches found no picture of a MÁV WRmz; no build note was written.
+- RS-127-005: Operator's news item of 30 July 2019.
+- RS-127-005: Two prototypes were in trial service from 2014 (https://www.mavcsoport.hu/node/6729); first_built is empty because no page read gives their building year.
+- RS-127-005: Later cars for home service are a separate order; no total is given.
+- RS-127-005: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-127-005 (pictures): Two grouped Commons searches found only the ARmz bistro car of this family, shown under RS-127-006; no build note was written.
+- RS-127-006: The 35 cars happen to equal the 35 seats, but the operator's IC+ brochure (2021) and its news item of 30 December 2021 (https://www.mavcsoport.hu/printpdf/96361) also give 35 cars, so the count stands.
+- RS-127-006: searched, none found: left side, right side, front, rear, drawing
+- RS-127-006 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-127-007: Special car for a relic, not for fare-paying passengers; kept as passenger-train stock.
+- RS-127-007: The page ties 1938 to the tour, not to the building date, so first_built is empty.
+- RS-127-007: The 2020 rebuild took its interior from car Da 6404, the 'Dreher' car in the Budapest railway park, so the rebuilt interior is not proof of the 1938 interior.
+- RS-127-007: searched, none found: right side, front, rear, three-quarter, interior, drawing
+- RS-127-007 (pictures): The side seen is called left only for the list; the page does not say which side it is.
+- RS-127-007 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-127-008: Czesław Borys, article on new 200 km/h passenger coaches designed at OBRPS, in the Silesian University of Technology papers, 1998. The library file is scanned text; dot leaders between label and number in the data table are left out of the quotes.
+- RS-127-008: The same table gives width 2 825 mm and height above rail 4 050 mm.
+- RS-127-008: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-127-008 (pictures): One grouped Commons search on the type numbers found no picture of this type in its first 16 results; no build note was written.
+- RS-127-009: Czesław Borys, article on new 200 km/h passenger coaches designed at OBRPS, in the Silesian University of Technology papers, 1998. The library file is scanned text; dot leaders between label and number in the data table are left out of the quotes.
+- RS-127-009: The article says series building was to be at H. Cegielski and that body size matches the 150A; no literal line gives a length or the maker of finished cars, so both fields are empty.
+- RS-127-009: The article is from 1998 and gives no first building date.
+- RS-127-009: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-127-009 (pictures): One grouped Commons search on the type numbers found no picture of this type in its first 16 results; no build note was written.
+- RS-127-010: Czesław Borys, article on new 200 km/h passenger coaches designed at OBRPS, in the Silesian University of Technology papers, 1998. The library file is scanned text; dot leaders between label and number in the data table are left out of the quotes.
+- RS-127-010: The article blames the economic crisis: 'kryzys gospodarczy produkcja tych wagonów nie została rozwinięta'. The type was not replaced, so why_replaced stays empty.
+- RS-127-010: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-127-010 (pictures): One grouped Commons search on the type numbers found no picture of this type in its first 16 results; no build note was written.
+- RS-127-011: Ryszard Rusak, article on the development of Bombardier double-deck coaches, Technika 3/2003.
+- RS-127-011: The DC13 design was made in East Germany; this record is for the sets delivered to PKP. Length, weight, speed and places are those the article gives for the DC13 set.
+- RS-127-011: No withdrawal dates in the article.
+- RS-127-011: The article names LOWA (later VEB Waggonbau Görlitz) only for earlier cars, not in so many words for the PKP sets, so maker is empty.
+- RS-127-011: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-127-011 (pictures): One grouped Commons search found no picture of this type; no build note was written.
+- RS-127-012: Ryszard Rusak, article on the development of Bombardier double-deck coaches, Technika 3/2003.
+- RS-127-012: The article gives a VEB Waggonbau Görlitz prototype of 1971 (length 26 800 mm, height 4630 mm, 42,2 t) for the single double-deck coach, but does not tie those figures or the maker to the PKP cars in so many words, so maker, length and weight are empty.
+- RS-127-012: searched, none found: left side, right side, front, rear, drawing
+- RS-127-012 (pictures): File Pkp-5051-bdhpumn-raciborz.jpg not used: the CC0 tag does not show that the tagger held the rights.
+- RS-127-012 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-127-013: One order with five layouts, kept as one record. The operator lists 7 first-class compartment, 27 second-class open, 27 second-class compartment, 10 open with bicycle places and 10 accessible compartment coaches.
+- RS-127-013: No type numbers, length or seat counts on the pages read.
+- RS-127-013: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-127-013 (pictures): One Commons search (PKP Intercity Cegielski FPS wagon) found no picture; no build note was written.
+- RS-127-014: dropped. Not first built for Poland: the car was ordered by CIWL (Wagons-Lits), and https://dzieje.pl/node/159928 says the order was meant for trains such as the Orient Express. No source says it was built for Poland.
+- RS-127-015: News item dated 14 January 2016. Railway Gazette, 24 February 2014, gives Pesa's bid as 61.7 million euros for the same coaches and locomotives.
+- RS-127-015: searched, none found: left side, right side, front, rear, interior, drawing
+- RS-127-015 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-127-016: The three sources agree on 37 cars: Railway Gazette splits them into 26 middle and 11 driving coaches and names Bombardier as supplier in the same passage.
+- RS-127-016: The Engineer's page as read gives completion of delivery in 2008 but no order date, so the price has no year.
+- RS-127-016: Alstom is the later owner of Bombardier's rail business and published the 2023 page.
+- RS-127-016: searched, none found: left side, right side, rear, interior, drawing
+- RS-127-016 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-127-017: Main source is the National Technical Museum's justification paper of 6 January 2021 (author Jan Müller, museum documentalist), hosted by the trade news site zdopravy.cz; its statements on survivors are as of that date. Its 2021 purchase or scrap values are not new prices and were left out.
+- RS-127-017: Country is given as Czech Republic, by present name of the maker's and museum's land; the type was built for the Czechoslovak railways, so it also ran in Slovakia only where a source says so.
+- RS-127-017: The paper does not name the five lines or the gauge in the passages read, so track_gauge is empty.
+- RS-127-017: searched, none found: left side, right side, front, rear, interior, drawing
+- RS-127-017 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-127-018: Main source is the National Technical Museum's justification paper of 6 January 2021 (author Jan Müller, museum documentalist), hosted by the trade news site zdopravy.cz; its statements on survivors are as of that date. Its 2021 purchase or scrap values are not new prices and were left out.
+- RS-127-018: Country is given as Czech Republic, by present name of the maker's and museum's land; the type was built for the Czechoslovak railways, so it also ran in Slovakia only where a source says so.
+- RS-127-018: The paper's entry gives 911 units delivered 1976-1983, but the sentence says 'motorové vozy' (railcars), so it is unclear whether 911 counts trailers or both; number_built and last_built left empty.
+- RS-127-018: Unpowered trailer, so treated as a passenger car, not a railcar.
+- RS-127-018: searched, none found: left side, right side, front, rear, interior, drawing
+- RS-127-018 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-127-019: Main source is the National Technical Museum's justification paper of 6 January 2021 (author Jan Müller, museum documentalist), hosted by the trade news site zdopravy.cz; its statements on survivors are as of that date. Its 2021 purchase or scrap values are not new prices and were left out.
+- RS-127-019: Country is given as Czech Republic, by present name of the maker's and museum's land; the type was built for the Czechoslovak railways, so it also ran in Slovakia only where a source says so.
+- RS-127-019: Related car with a mail compartment (BFalm, one series of 30 in 1961) is left as a lead.
+- RS-127-019: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-127-019 (pictures): Two grouped Commons searches: no picture could be tied to this type. Files of Balm 28-05 676 and Btx 763 look alike but their class was not proved, so they were left out.
+- RS-127-020: Country is given as Czech Republic, by present name of the maker's and museum's land; the type was built for the Czechoslovak railways, so it also ran in Slovakia only where a source says so.
+- RS-127-020: The maker's sheet prints the length without a unit and misspells the word; kept as printed.
+- RS-127-020: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-127-020 (pictures): Grouped Commons searches on the class letters and numbers found no picture that could be tied to this type; no build note was written.
+- RS-127-021: Main source is the National Technical Museum's justification paper of 6 January 2021 (author Jan Müller, museum documentalist), hosted by the trade news site zdopravy.cz; its statements on survivors are as of that date. Its 2021 purchase or scrap values are not new prices and were left out.
+- RS-127-021: Country is given as Czech Republic, by present name of the maker's and museum's land; the type was built for the Czechoslovak railways, so it also ran in Slovakia only where a source says so.
+- RS-127-021: searched, none found: right side, front, rear, three-quarter, interior, drawing
+- RS-127-021 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-127-022: Main source is the National Technical Museum's justification paper of 6 January 2021 (author Jan Müller, museum documentalist), hosted by the trade news site zdopravy.cz; its statements on survivors are as of that date. Its 2021 purchase or scrap values are not new prices and were left out.
+- RS-127-022: Country is given as Czech Republic, by present name of the maker's and museum's land; the type was built for the Czechoslovak railways, so it also ran in Slovakia only where a source says so.
+- RS-127-022: The paper says car 009 had a bent frame after an accident and later served as a staff canteen; no literal quote was obtained for the full story, so it is not a fact entry.
+- RS-127-022: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-127-022 (pictures): Grouped Commons searches on the class letters and the car number found no picture of this type; no build note was written.
+- RS-127-023: Main source is the National Technical Museum's justification paper of 6 January 2021 (author Jan Müller, museum documentalist), hosted by the trade news site zdopravy.cz; its statements on survivors are as of that date. Its 2021 purchase or scrap values are not new prices and were left out.
+- RS-127-023: Country is given as Czech Republic, by present name of the maker's and museum's land; the type was built for the Czechoslovak railways, so it also ran in Slovakia only where a source says so.
+- RS-127-023: The heading calls it an express car, while the text says it was meant for domestic passenger trains; both kept.
+- RS-127-023: The same car was later a mobile training centre and a bridge crew's living car, so its present interior is not original.
+- RS-127-023: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-127-023 (pictures): Grouped Commons searches on the class letters and the car number found no picture of this type; no build note was written.
+- RS-127-024: Main source is the National Technical Museum's justification paper of 6 January 2021 (author Jan Müller, museum documentalist), hosted by the trade news site zdopravy.cz; its statements on survivors are as of that date. Its 2021 purchase or scrap values are not new prices and were left out.
+- RS-127-024: Country is given as Czech Republic, by present name of the maker's and museum's land; the type was built for the Czechoslovak railways, so it also ran in Slovakia only where a source says so.
+- RS-127-024: Frameless welded body: 'Neměl pevný rám a byl celý svařen z plechů a plechových výlisků' (same paper, item 28).
+- RS-127-024: The later Studénka Bai of 1969-1975 is a different type, see RS-127-030.
+- RS-127-024: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-127-024 (pictures): Two Commons pictures captioned Bai were removed at the check: neither could be proved to show the 1952-1958 Tatra Smíchov type.
+- RS-127-025: Main source is the National Technical Museum's justification paper of 6 January 2021 (author Jan Müller, museum documentalist), hosted by the trade news site zdopravy.cz; its statements on survivors are as of that date. Its 2021 purchase or scrap values are not new prices and were left out.
+- RS-127-025: Country is given as Czech Republic, by present name of the maker's and museum's land; the type was built for the Czechoslovak railways, so it also ran in Slovakia only where a source says so.
+- RS-127-025: Checked against RS-091-023 (Bautzen type Y coach ABme for the East German DR): different railway and class, so a separate record.
+- RS-127-025: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-127-025 (pictures): Grouped Commons searches on the class letters and numbers found no picture that could be tied to this type; no build note was written.
+- RS-127-026: Main source is the National Technical Museum's justification paper of 6 January 2021 (author Jan Müller, museum documentalist), hosted by the trade news site zdopravy.cz; its statements on survivors are as of that date. Its 2021 purchase or scrap values are not new prices and were left out.
+- RS-127-026: Country is given as Czech Republic, by present name of the maker's and museum's land; the type was built for the Czechoslovak railways, so it also ran in Slovakia only where a source says so.
+- RS-127-026: Mail cars count as passenger-train cars under the batch guide.
+- RS-127-026: Not tagged 'numerous', since the count covers all versions, not the mail car alone.
+- RS-127-026: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-127-026 (pictures): One grouped Commons search found no picture of this type in its first 16 results; no build note was written.
+- RS-127-027: Main source is the National Technical Museum's justification paper of 6 January 2021 (author Jan Müller, museum documentalist), hosted by the trade news site zdopravy.cz; its statements on survivors are as of that date. Its 2021 purchase or scrap values are not new prices and were left out.
+- RS-127-027: Purpose: 'Byl určen k třídění poštovních zásilek během jízdy i k jejich přepravě na velké vzdálenosti.'
+- RS-127-027: The paper calls it a car of Austrian type; number built not given.
+- RS-127-027: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-127-027 (pictures): One grouped Commons search found no picture of this type in its first 16 results; no build note was written.
+- RS-127-028: Axles: the museum press release says originally three-axle, its English website says two-axle; both kept.
+- RS-127-028: Later use: 'Po zestátnění Ústecko-teplické dráhy v roce 1921 byl vůz zařazen do soupravy vládních salonních vozů'.
+- RS-127-028: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-127-028 (pictures): One grouped Commons search found no picture of this type in its first 16 results; no build note was written.
+- RS-127-029: The museum text's English is machine-like ('Ringhoffer races' for Ringhoffer works) and is quoted as printed.
+- RS-127-029: The museum text also says the coach was restored and put into operation in 1991. No page giving its place after 2016 was opened.
+- RS-127-029: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-127-029 (pictures): One Commons search found no picture of this coach; no build note was written.
+- RS-127-030: Country is given as Czech Republic, by present name of the maker's and museum's land; the type was built for the Czechoslovak railways, so it also ran in Slovakia only where a source says so.
+- RS-127-030: Bogies: 'Vozy mají podvozky VÚKV pro rychlost 160 km/h,'. Renumbering: 'V roce 1983 bylo řadové označení vozů změněno na Btm, v roce 1990 na Bt.'
+- RS-127-030: A second car, 55 54 21-24 311-7, is also listed by the museum.
+- RS-127-030: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-127-030 (pictures): Grouped Commons searches found no picture that could be tied to the Studénka series of 1969-1975; pictures captioned Bai do not show which Bai type they are. No build note was written.
+- RS-127-031: Both articles date from June 2020. SITA says the maker was to finish delivery by March of the next year ('postupne do marca budúceho roka'); no source opened confirms a build or delivery year, so first_built is empty.
+- RS-127-031: An earlier ZSSK order of ten long-distance cars from ŽOS Vrútky (2010) is a different batch.
+- RS-127-031: searched, none found: left side, right side, front, rear, three-quarter, interior, drawing
+- RS-127-031 (pictures): One grouped Commons search found no picture of this type in its first 16 results; no build note was written.
+- RS-127-032: Prefixed names in other_names are the car types in ČD's April 2024 presentation; the whole fleet is one record.
+- RS-127-032: number_built is the number ordered; delivery was planned for 2024-2026 ('Dodání 2024 – 2026') and completion was not checked.
+- RS-127-032: Separate from RS-027-031 (ÖBB railjet, same Siemens platform) by operator, order and final assembly.
+- RS-127-032: searched, none found: left side, right side, front, rear, drawing
+- RS-127-032 (pictures): License and author taken from the Commons data service, not from the full file page.

@@ -1,1 +1,24 @@
 id,field,old value,new value,reason
+RS-128-001,dropped,,true,"No opened page shows who built it or for whom it was first built; the sheet and the operator's wagon pages name only the present operator, Rail Cargo Hungaria."
+RS-128-002,dropped,,true,"No opened page shows who built it or for whom it was first built; the sheet and the operator's wagon pages name only the present operator, Rail Cargo Hungaria."
+RS-128-003,dropped,,true,"No opened page shows who built it or for whom it was first built; the sheet and the operator's wagon pages name only the present operator, Rail Cargo Hungaria."
+RS-128-004,dropped,,true,"No opened page shows who built it or for whom it was first built; the sheet and the operator's wagon pages name only the present operator, Rail Cargo Hungaria."
+RS-128-005,dropped,,true,"No opened page shows who built it or for whom it was first built; the sheet and the operator's wagon pages name only the present operator, Rail Cargo Hungaria."
+RS-128-006,dropped,,true,"No opened page shows who built it or for whom it was first built; the sheet and the operator's wagon pages name only the present operator, Rail Cargo Hungaria."
+RS-128-007,dropped,,true,"No opened page shows who built it or for whom it was first built; the sheet and the operator's wagon pages name only the present operator, Rail Cargo Hungaria."
+RS-128-008,dropped,,true,"No opened page shows who built it or for whom it was first built; the sheet and the operator's wagon pages name only the present operator, Rail Cargo Hungaria."
+RS-128-009,dropped,,true,"No opened page shows who built it or for whom it was first built; the sheet and the operator's wagon pages name only the present operator, Rail Cargo Hungaria."
+RS-128-010,dropped,,true,"No opened page shows who built it or for whom it was first built; the sheet and the operator's wagon pages name only the present operator, Rail Cargo Hungaria."
+RS-128-011,tags,numerous,,Only 44 of 220 are shown as delivered; 100 or more built is not proved
+RS-128-013,length,40 ft,,40 ft is the container size class in the trade reports; no source states a measured length over buffers
+RS-128-013,wheel_arrangement,,4 axles,"Added from Railway Gazette, 3 June 2021"
+RS-128-013,name,,(second source added),Supports the 40-foot part of the name
+RS-128-020,railroad,ČSD; design of the Austrian State Railways,"ČSD (ordered by the Austrian railways, or possibly by ČSD itself)",source leaves the order history open
+RS-128-020,railroad (quote),vůz objednaný ještě Rakouskými drahami a dodaný až ČSD,vůz objednaný ještě Rakouskými drahami a dodaný až ČSD nebo možná o vůz z prvních dodávek přímo objednaných,show both possibilities
+RS-128-024,survivors_today,"as of 6 January 2021 (paper opened 27 December 2026): some wagons exist, but no other in original condition","as of 6 January 2021 (paper opened 27 December 2026): dozens, but no other in original condition","paper gives ""desítky"" (dozens), more exact than ""some"""
+RS-128-025,name,ČSD Nsk long low-sided wagon (1963-1965 series),Nsk long low-sided wagon (1963-1965 series),the entry never names ČSD
+RS-128-025,tags,preserved,,source says none is yet in a museum collection
+RS-128-027,name (quote),Nas 31 54 390 3362-,Nas 31 54 390 3362-4,quote was cut short
+RS-128-031,record,Tatravagónka Zans 56 m³ Infra water tank wagon,,dropped: catalogue type; maker sheet and 2024 annual report name no Slovak customer or build year
+RS-128-032,record,Tatravagónka Tamns opening-roof gypsum wagon,,dropped: catalogue type; maker sheet and 2024 annual report name no Slovak customer or build year (annual report does not mention Tamns)
+RS-128-026,maker (fact),Vagónka Studénka (series),Vagónka Studénka (series); Vagónka Česká Lípa (1957 prototype),fact value aligned with row
