@@ -1,0 +1,5 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Ireland,1840s,,,,A building crew costs 9 shillings a week for each labourer.,WAGE-348-001,medium
+Ireland,1870s,"Class of travel: Dublin to Belfast cost 20s in first class, 15s in second and 9s 6d in third. The first-class Limited Mail cost 22s 6d single.",,,"Three ticket classes on each route, with a dearer first-class mail train.",FARE-348-001 FARE-348-002 FARE-348-003 FARE-348-016 FARE-348-017,high
+Ireland,1890s,"Competition: a member of Parliament said rates from Limerick to Tuam fell from 12s to 6s a ton, and to Thurles from 12s to 5s, once competing lines opened.",,,A second railway into a town halves the freight rate there.,RATE-348-002 RATE-348-003 RATE-348-004 RATE-348-005,medium
+Northern Ireland,1970s,,,"The yearly operating loss of NIR went from 88,433 in 1970-71 to 770,649 in 1974-75.",A small network whose yearly loss keeps growing.,ACCT-348-007 ACCT-348-008 ACCT-348-009 ACCT-348-010 ACCT-348-011,high
