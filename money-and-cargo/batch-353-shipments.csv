@@ -1,0 +1,2 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-353-001,Italy,Strada da Napoli a Nocera ed a Castellamare (Naples-Nocera-Castellammare railway),1844,,"goods, with passengers' baggage and small parcels (mercanzie)",344813,cantaie,,,100000,lire,"All goods moved by the Naples-Nocera-Castellammare railway in 1844. The income of 100,000 lire includes baggage and small parcels; the page does not say whether the weight does too."
