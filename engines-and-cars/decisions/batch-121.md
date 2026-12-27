@@ -1,0 +1,146 @@
+
+## Checking (2026-12-26 20:10 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-121-check.csv. No record was removed.
+- 27 records have a usable picture. Several pictures are confirmed by caption and visible features only.
+- RS-121-009, 010 and 016 rest on Wikipedia; 018 and 032 mostly.
+- RS-121-005: the page does not say what the 33,000 Mark covered and prints two speeds.
+
+## Calls and gaps by record
+
+- RS-121-001: The museum page address says ice-4-mock-up-2 but the page itself is ET 165/475 049.
+- RS-121-001: DR 275 and DB 475 as later class numbers are listed for the duplicate search only.
+- RS-121-001: Top speed printed without saying whether it is design or service speed.
+- RS-121-001: searched, none found: cab, interior, drawing
+- RS-121-002: The two museums give different weights and speeds for their own cars; both kept, each tied to its car.
+- RS-121-002: The society's collection page is undated; its statements about the present carry the date checked.
+- RS-121-002: searched, none found: front, cab, interior, drawing
+- RS-121-002 (pictures): Which side is left is not marked; the car looks the same from both ends.
+- RS-121-003: elT 1998 and elT 1999 are listed only as search names.
+- RS-121-003: The page opened is on the museum's dev address and was a stored copy with no date.
+- RS-121-003: Top speed printed without saying whether it is design or service speed.
+- RS-121-003: searched, none found: cab, interior, drawing
+- RS-121-004: All figures are for the museum car.
+- RS-121-004: Top speed printed without saying whether it is design or service speed.
+- RS-121-004: searched, none found: cab, interior, drawing
+- RS-121-004 (pictures): The file page dates the picture 4 June 2011 but its caption says 6/10, so year_taken is blank.
+- RS-121-005: The data table's weight, 40 km/h speed, tractive effort, coal and water cells could not be tied to one column with certainty, so they were left out.
+- RS-121-005: The article also quotes harsh staff complaints about running a car; which car and who said it was not clear, so crew_opinion is empty.
+- RS-121-005: The price line stands in the Bleckede box, after the delivery dates; the page does not say what the price covered.
+- RS-121-005: The table also prints a 40 km/h maximum without a clear column; the article says the narrow-gauge car could barely do 25 km/h.
+- RS-121-005: searched, none found: three-quarter, front, cab, interior, drawing
+- RS-121-005 (pictures): Grouped Commons searches (titles and text) found no picture of this type; they were broad, so one may still exist under another name.
+- RS-121-006: The nickname Silberpfeil is listed only as a search name.
+- RS-121-006: The page also describes KBE double railcars from 1936 onwards; this record covers ET 57 of 1956 only.
+- RS-121-006: The page says the car went to Wesseling in summer 2006 for an anniversary; its home is the museum in Cologne.
+- RS-121-006: searched, none found: cab, interior, drawing
+- RS-121-007: The society's collection page is undated; its statements about the present carry the date checked.
+- RS-121-007: Figures for size, power and price are for VT 2.09.
+- RS-121-007: Top speed printed without saying whether it is design or service speed.
+- RS-121-007: searched, none found: cab, interior, drawing
+- RS-121-008: Separate from the 1932 Fliegender Hamburger already in the dataset (RS-074-019).
+- RS-121-008: number_built gives the running numbers the source prints; no total was printed.
+- RS-121-008: The class-wide speed range on Wikipedia could not be tied to this type, so top_speed is empty.
+- RS-121-008: VT 04.1 is a search name only.
+- RS-121-008: Wikipedia used because no better open page with these figures was found.
+- RS-121-008: searched, none found: cab, interior, drawing
+- RS-121-009: Wikipedia used because no better open page with these figures was found.
+- RS-121-009: All facts rest on one Wikipedia page (stored copy of 14 September 2026).
+- RS-121-009: 'World speed record' is the page's wording; the source does not say for which kind of train.
+- RS-121-009: searched, none found: cab, interior, drawing
+- RS-121-010: Wikipedia used because no better open page with these figures was found.
+- RS-121-010: Length and weight are for the three-part formation in the infobox.
+- RS-121-010: Top speed printed without saying whether it is design or service speed.
+- RS-121-010: searched, none found: cab, interior, drawing
+- RS-121-011: Length and weight differ slightly between the VVM society page and Wikipedia; both kept.
+- RS-121-011: The Historische S-Bahn Hamburg programme says its oldest vehicle, ET/EM 171 082, was built in 1958 and ran as a museum train from 2007 to 2015.
+- RS-121-011: The society's collection page is undated; its statements about the present carry the date checked.
+- RS-121-011: Top speed printed without saying whether it is design or service speed.
+- RS-121-011: searched, none found: cab, interior, drawing
+- RS-121-012: 1624a/b's own length is printed with a question mark, so the length printed for 1638a/b is used.
+- RS-121-012: The society's collection page is undated; its statements about the present carry the date checked.
+- RS-121-012: Top speed printed without saying whether it is design or service speed.
+- RS-121-012: searched, none found: three-quarter, front, cab, interior, drawing
+- RS-121-012 (pictures): Grouped Commons searches (titles and text) found no picture of this type; they were broad, so one may still exist under another name.
+- RS-121-013: The present engine dates from a conversion on 16 February 1937; the car had a benzol engine before, so its power as delivered in 1925 is not known.
+- RS-121-013: The society's collection page is undated; its statements about the present carry the date checked.
+- RS-121-013: Top speed printed without saying whether it is design or service speed.
+- RS-121-013: searched, none found: three-quarter, front, cab, interior, drawing
+- RS-121-013 (pictures): Grouped Commons searches (titles and text) found no picture of this type; they were broad, so one may still exist under another name.
+- RS-121-014: DB number printed with an open last digit (VT 63 90x).
+- RS-121-014: The society's collection page is undated; its statements about the present carry the date checked.
+- RS-121-014: Top speed printed without saying whether it is design or service speed.
+- RS-121-014: searched, none found: three-quarter, front, cab, interior, drawing
+- RS-121-014 (pictures): Grouped Commons searches (titles and text) found no picture of this type; they were broad, so one may still exist under another name.
+- RS-121-015: The page's 1899 date belongs to its 'created' field, while the text says 'from 1900'; the text is used.
+- RS-121-015: The museum holds a 1:5 model, not a full-size car, so survivors_today is empty.
+- RS-121-015: The page says the cars were adapted from ordinary compartment coaches.
+- RS-121-015: searched, none found: front, cab, interior, drawing
+- RS-121-015 (pictures): The archive picture is a copy of a printed page; nothing shows that the tagger held the rights to the original photograph, so it is DO NOT USE.
+- RS-121-016: Wikipedia used because no better open page with these figures was found.
+- RS-121-016: A road-rail bus rather than a pure railcar; included because it ran as a rail passenger vehicle.
+- RS-121-016: The winter traction sentence follows directly after the one on the Bavarian Forest service, so it is tied to that service.
+- RS-121-016: searched, none found: front, cab, interior, drawing
+- RS-121-016 (pictures): The file page gives only its upload date (2004), so year_taken is blank.
+- RS-121-017: ingenieur.de article refused the fetch (client error); skipped.
+- RS-121-017: The 145 m length is for the restored train as reported; other formations may differ.
+- RS-121-017: Restoration cost (about 7 million euros) is not a new price and is not in price_new.
+- RS-121-017: searched, none found: cab, interior, drawing
+- RS-121-018: Wikipedia used for the technical data: no museum or maker page with figures was found. The museum page describes a 1:10 model of class 172.0 and backs the role and years.
+- RS-121-018: The two sources differ slightly on the end of service; both kept.
+- RS-121-018: Weight left empty: Wikipedia gives a range (15.6 t to 19.3 t) without a clear split.
+- RS-121-018: searched, none found: cab, interior, drawing
+- RS-121-019: Berlin fleet page is undated and came as a stored copy with no retrieval date; checked 27 December 2026.
+- RS-121-019: The page does not name the maker; left empty.
+- RS-121-019: searched, none found: cab, interior, drawing
+- RS-121-020: Berlin fleet page is undated and came as a stored copy with no retrieval date; checked 27 December 2026.
+- RS-121-020: 85 is the sum of the two production batches on the page (45 + 40); prototypes are not counted.
+- RS-121-020: A photo caption on the page says 250 standing places, the table 200; the table figure is used.
+- RS-121-020: The maker is not named on the page; left empty.
+- RS-121-020: searched, none found: cab, interior, drawing
+- RS-121-021: Berlin fleet page is undated and came as a stored copy with no retrieval date; checked 27 December 2026.
+- RS-121-021: searched, none found: cab, interior, drawing
+- RS-121-022: The sheet names the two-car set EMU2/BR 483 and the four-car set EMU4/BR 484.
+- RS-121-022: The data sheet planned first trains from December 2020 ("Erste Züge ab Dezember 2020"); first_built is left empty because it is not a build date.
+- RS-121-022: 106 is the ordered number in the maker's sheet.
+- RS-121-022: searched, none found: cab, interior, drawing
+- RS-121-023: Power is not on the opened pages; left empty.
+- RS-121-023: Sources were read through a fetch tool on 27 December 2026; several pages came as stored copies.
+- RS-121-023: searched, none found: cab, interior, drawing
+- RS-121-023 (pictures): The end shown has passenger windows right behind the cab, so it is not a power car.
+- RS-121-024: 71 is the sum of the orders in the Siemens paper. The operator page lists 31 first-series class 411 trains, one fewer than ordered; both kept.
+- RS-121-024: Class 415 (five-car) dimensions were not on the opened pages.
+- RS-121-024: Several quotes are single table cells from the operator page.
+- RS-121-024: searched, none found: cab, interior, drawing
+- RS-121-025: The fleet figures are those the Siemens paper calls current; the paper itself carries no quoted date, and they are not a total built. A second class 403 series came in 2005, so last_built is left empty.
+- RS-121-025: The unrelated 1973 class 403 (Donald Duck) is already RS-074-029.
+- RS-121-025: Class 407 (Velaro D) has its own record.
+- RS-121-025: searched, none found: cab, interior, drawing
+- RS-121-026: Maker gives 200 m and 460 seats, the operator 201 m and 444 seats; both lengths kept.
+- RS-121-026: The Velaro family in China, Russia and Egypt has other records; this is the German class.
+- RS-121-026: searched, none found: cab, interior, drawing
+- RS-121-027: The 2016 maker's sheet gives planned start dates of 12/2017 (12-car) and 12/2020 (7-car), while the operator says passengers since 2016; no build date, so first_built is empty.
+- RS-121-027: Number built left empty: the sheet gives only a first call-off of 130 trains from the framework order.
+- RS-121-027: Later speed changes after 2016 were not checked.
+- RS-121-027: searched, none found: cab, interior, drawing
+- RS-121-027 (pictures): GFDL is not on the list of allowed licenses, so P01 is DO NOT USE.
+- RS-121-028: The SBB FLIRT (RS-074-011) and other countries' FLIRTs are separate records; this is the DB Regio five-car version only.
+- RS-121-028: The sheet gives entry into service as December 2014, not a build date; first_built is empty.
+- RS-121-028: The maker is taken from the address block of the sheet.
+- RS-121-028: searched, none found: cab, interior, drawing
+- RS-121-028 (pictures): The class number 429 is from the picture, not from the record.
+- RS-121-029: The 93 million euro figure is the maker's project volume; what else it covers is not stated in the quoted sentence.
+- RS-121-029: Length and seats are not on the opened maker pages; left empty.
+- RS-121-029: The 1,175 km run: "covered 1,175 kilometres without refuelling the hydrogen tank" (Alstom, 16 September 2022), same page as the speed facts.
+- RS-121-029: Range is stated as up to 1,000 km on one filling in the 2017 and 2022 releases.
+- RS-121-029: searched, none found: front, cab, interior, drawing
+- RS-121-030: Covers the Rhine Valley order only; other Mireo fleets differ.
+- RS-121-030: Siemens planned service from June 2020; that is a plan, so first_built is empty.
+- RS-121-030: searched, none found: cab, interior, drawing
+- RS-121-030 (pictures): The class number 463 is from the picture and file page, not from the record.
+- RS-121-031: Not tagged numerous: 64 of the 146 were only ordered in the opened sources.
+- RS-121-031: searched, none found: cab, interior, drawing
+- RS-121-031 (pictures): The Flickr license was reviewed on Commons (category: Flickr images reviewed by FlickreviewR 2), and the photographer named is the Flickr account holder.
+- RS-121-032: Wikipedia used for most facts: DB, Munich city wiki and DB emergency sheet pages opened gave no technical data. The infobox weight (1,398 t) cannot be right for one set and is left out.
+- RS-121-032: The infobox says 16 vehicles preserved, the text five units and one end car; the text is used.
+- RS-121-032: searched, none found: cab, interior, drawing
