@@ -1,4 +1,33 @@
 id,field,old value,new value,reason
+RS-127-001,weight (quote),The carriage weighs forty-one and a half tons and is naturally equipped with all the latest technology,The carriage weighs forty-one and a half tons,trimmed to the words seen on the page
+RS-127-003,country (added fact),,Hungary,present ownership does not show who the cars were built for; this article states that MÁV ordered CAF cars in 1992
+RS-127-004,country (added fact),,Hungary,present ownership does not show who the cars were built for; this article states that MÁV ordered CAF cars in 1992
+RS-127-004,capacity (quote),"A WRmz 88-91 psz. étkezőkocsi összesen 42 fő megvendégelésére alkalmas, a maximális sebessége 200 km/h.",összesen 42 fő megvendégelésére alkalmas,trimmed to the words seen on the page
+RS-127-004,top_speed (quote),"A WRmz 88-91 psz. étkezőkocsi összesen 42 fő megvendégelésére alkalmas, a maximális sebessége 200 km/h.",a maximális sebessége 200 km/h,trimmed to the words seen on the page
+RS-127-006,country (quote),"gyártották Szolnokon, összesen 35 db kocsival rendelkezik",Az ARmz 85-91 psz. bisztrókocsikat 2021 és 2023 között gyártották Szolnokon,replaced by the sentence seen on the page
+RS-127-006,maker (quote),"gyártották Szolnokon, összesen 35 db kocsival rendelkezik",Az ARmz 85-91 psz. bisztrókocsikat 2021 és 2023 között gyártották Szolnokon,replaced by the sentence seen on the page
+RS-127-006,number_built,,35 (first-class bistro cars ordered),"a second operator document confirms 35 cars, so the count is no slip"
+RS-127-006,number_built (added fact),,35 (first-class bistro cars ordered),second source for the count
+RS-127-006,railroad,,MÁV-START,sourced from the operator brochure
+RS-127-006,railroad (added fact),,MÁV-START,sourced from the operator brochure
+RS-127-007,name,MÁV relic-carrying state car of the Gold Train (1938),MÁV relic-carrying state car (Gold Train),name kept free of a building date: 1938 is the tour year
+RS-127-007,name (added fact),,MÁV relic-carrying state car (Gold Train),supports the Gold Train name
+RS-127-007,name (added fact),,MÁV relic-carrying state car (Gold Train),supports the 1938 tour in the summary
+RS-127-008,top_speed,,design: 200 km/h,literal line found in the article
+RS-127-008,top_speed (added fact),,design: 200 km/h,literal line found in the article
+RS-127-008,name (added fact),,PKP second-class coach type 150A,supports second class
+RS-127-008,tags,express,,no fact says express
+RS-127-009,tags,express,,no fact says express
+RS-127-010,summary,"The 127A was a passenger coach with better comfort for speeds up to 160 km/h. Pafawag built two prototypes in 1979-80, and an economic crisis kept it from series production.",The 127A was a passenger coach with better comfort for speeds up to 160 km/h. Pafawag built two prototypes in 1979-80.,the reason for no series had no fact entry
+RS-127-011,maker,"LOWA, later VEB Waggonbau Görlitz",,quote says LOWA supplied earlier cars for the LBE railway that DR developed further; it does not name the maker of the PKP sets; no better source found
+RS-127-013,country (quote),wyprodukowała poznańska Spółka H. Cegielski Fabryka Pojazdów Szynowych,poznańska Spółka H. Cegielski Fabryka Pojazdów Szynowych,trimmed to the words seen on the page
+RS-127-013,maker (quote),wyprodukowała poznańska Spółka H. Cegielski Fabryka Pojazdów Szynowych,poznańska Spółka H. Cegielski Fabryka Pojazdów Szynowych,trimmed to the words seen on the page
+RS-127-014,record,PKP state saloon car Ashx 01 (type 26W),,not first built for Poland: ordered by the sleeping-car company CIWL; a press text (dzieje.pl) says the cars were meant for use such as the Orient Express
+RS-127-015,name (added fact),,Koleje Mazowieckie double-deck coach (Pesa Sundeck),confirms the Sundeck name
+RS-127-015,summary,"Pesa of Bydgoszcz built 22 double-deck coaches for the regional operator Koleje Mazowieckie, and the last were received by January 2016. They run at up to 160 km/h and seat 130 in a middle coach and 85 in a driving coach.","Pesa of Bydgoszcz built 22 double-deck coaches, called Sundeck, for the operator Koleje Mazowieckie. They run at up to 160 km/h and seat 130 in a middle coach and 85 in a driving coach.","date and ""regional"" had no fact entry"
+RS-127-015,tags,suburban,,no fact says suburban
+RS-127-016,maker (quote),26 double-deck intermediate coaches and 11 double-deck driving cars,11 double-deck driving cars supplied to KM by Bombardier,the old quote did not name the maker
+RS-127-016,summary,"Koleje Mazowieckie ordered 37 double-deck coaches from Bombardier for about 55 million euros, and has had them in its fleet since 2008. In July 2023 all 37 were still in the fleet, with a major overhaul agreed with Alstom.","Koleje Mazowieckie ordered 37 double-deck coaches from Bombardier for about 55 million euros, and has had them in its fleet since 2008. In July 2023 all 37 were still in the fleet.",the Alstom overhaul had no fact entry
 RS-127-018,summary,"The Blm was a light two-axle trailer car for the M 152.0 railcar, and the museum's example was built by Vagónka Studénka in 1976. It is 13.97 m long and weighs 14 t, and the last cars in original form with seats only left service at the end of 2019.","The Blm was a two-axle trailer car for the M 152.0 railcar, and the museum's example was built by Vagónka Studénka in 1976. It is 13.97 m long and weighs 14 t, and the last cars in original form with seats only left service at the end of 2019.",summary claim had no fact entry
 RS-127-019,summary,"The Balm-k was a four-axle trailer car for the M 240.0 railcar, with a frameless welded body, and 711 were delivered to ČSD between 1958 and 1969. It is 18.5 m long and weighs 22.26 t, and regular service ended in 2008.","The Balm-k was a four-axle trailer car for the M 240.0 railcar, and 711 were delivered to ČSD between 1958 and 1969. It is 18.5 m long and weighs 22.26 t, and regular service ended in 2008.",summary claim had no fact entry
 RS-127-020,summary,"The refurbished-design Bte was a second-class coach delivered to ČSD from 1990 to 1992, with 284 built. It had 88 seats and a top speed of 140 km/h, and the maker calls it the last passenger car produced in Studénka.","The Bte was a second-class coach delivered to ČSD from 1990 to 1992, with 284 built. It had 88 seats and a top speed of 140 km/h, and the maker calls it the last passenger car produced in Studénka.",summary claim had no fact entry

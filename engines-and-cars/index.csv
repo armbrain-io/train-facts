@@ -3929,3 +3929,31 @@ RS-125-029,ÖBB Class 1014,ÖBB 1114; Reihe 1014,125,electric,Austria,Österreic
 RS-125-030,ÖBB Class 1016 (Taurus 1),Taurus; ES64U2; Europalok; Reihe 1016,125,electric,Austria,Österreichische Bundesbahnen (ÖBB),2000s,Bo'Bo',,mixed-traffic; passenger,1,no,yes,batch-125.csv
 RS-125-031,ÖBB Class 1116 (Taurus 2),Taurus II; ES64U2; Reihe 1116,125,electric,Austria,Österreichische Bundesbahnen (ÖBB),1990s,Bo'Bo',,mixed-traffic; numerous,1,no,no,batch-125.csv
 RS-125-032,ÖBB Class 1216 (Taurus 3),Taurus III; ES64U4; Reihe 1216,125,electric,Austria,Österreichische Bundesbahnen (ÖBB),2000s,Bo'Bo',,mixed-traffic,1,no,no,batch-125.csv
+RS-126-001,NS 200/300 series (Sik),Sik; Goatee; locomotor; NS 200; NS 300; NS 201-369; Kraansik (crane version),126,diesel,Netherlands,Nederlandsche Spoorwegen (NS),1930s,,"1,435 mm (4 ft 8+1⁄2 in)",shunting; goods; standard-gauge; preserved; numerous,2,no,no,batch-126.csv
+RS-126-002,NS Class 400 (Grote Sik),Grote Sik; NS 400,126,diesel,Netherlands,Nederlandse Spoorwegen (NS),1940s,B (UIC),"1,435 mm (4 ft 8+1⁄2 in)",shunting; standard-gauge; unsuccessful,0,no,no,batch-126.csv
+RS-126-003,NS 500 series,Bakkie; Hippel; NS 501-545,126,diesel,Netherlands,Nederlandsche Spoorwegen (NS); first ten built for the British War Department,1940s,C,,shunting; preserved,1,no,no,batch-126.csv
+RS-126-004,NS Class 600,NS 601-665; NS 671-693 (radio-controlled); EE 400 hp shunter,126,diesel,Netherlands,Nederlandse Spoorwegen (NS),1950s,C,"1,435 mm (4 ft 8+1⁄2 in)",shunting; standard-gauge; preserved,2,yes,no,batch-126.csv
+RS-126-006,NS 2200 series,NS 2201-2350; NS 2300,126,diesel,Netherlands,Nederlandsche Spoorwegen (NS),1950s,Bo'Bo',,goods; mixed-traffic; preserved; numerous,1,no,no,batch-126.csv
+RS-126-007,NS 2400 series,NS 2401-2530; NS 2500; De Bisschop (No. 2530),126,diesel,Netherlands,Nederlandsche Spoorwegen (NS),1950s,Bo'Bo',,goods; preserved; numerous,2,yes,no,batch-126.csv
+RS-126-008,Staatsmijnen 151-155 (NS 2900 series),Staatsmijnen 151-155; NS 2901-2905; FEVE 1421-1425; EMD G12 (Henschel licence),126,diesel,Netherlands,Staatsmijnen in Limburg (Dutch State Mines); later NS and FEVE,1950s,Bo'Bo',"1,435 mm (4 ft 8+1⁄2 in)",goods; industrial; standard-gauge,0,no,no,batch-126.csv
+RS-126-009,NS Class 6400,MaK DE 6400; NS 6401-6520,126,diesel,Netherlands,Nederlandse Spoorwegen (NS),1980s,Bo′Bo′,"1,435 mm (4 ft 8+1⁄2 in)",goods; standard-gauge; numerous,2,no,no,batch-126.csv
+RS-126-010,RTM M 67 (ex Maas-Buurtspoorweg EL 103),M 68 (post-war RTM number); MBS EL 103; M67,126,diesel,Netherlands,"Maas-Buurtspoorweg (MBS), Gennep; after the war Rotterdamsche Tramweg Maatschappij (RTM)",1930s,,,preserved,1,no,no,batch-126.csv
+RS-126-011,RTM M 1651 'Puttershoek',Puttershoek; Steenbergen; M1651,126,diesel,Netherlands,,1950s,,,dock; preserved,0,no,no,batch-126.csv
+RS-126-012,RTM MD 1805 'Meeuw',Meeuw; MD1805,126,diesel,Netherlands,Rotterdamsche Tramweg Maatschappij (RTM),1950s,,,preserved,0,no,no,batch-126.csv
+RS-126-013,Hoogovens (Tata Steel) 900 series,Tata Steel 900 series; Hoogovens GE Bo-Bo; General Electric 900 series,126,diesel,Netherlands,"Hoogovens steelworks, IJmuiden (one named there in 1977); Tata Steel, Velsen-Noord (2024)",1960s,Bo-Bo,,industrial; shunting,1,no,no,batch-126.csv
+RS-126-017,CFL Class 450,CFL 451-455; CFL 450 class,126,diesel,Luxembourg,CFL (Luxembourg national railways),1950s,,,preserved,2,no,no,batch-126.csv
+RS-126-018,CFL Class 800,CFL 801-806; CFL 800 class,126,diesel,Luxembourg,CFL (Luxembourg national railways),1950s,,,preserved,2,no,no,batch-126.csv
+RS-126-019,CFL Class 850,CFL 851-858; CFL 850 class,126,diesel,Luxembourg,CFL (Luxembourg national railways),1950s,,,preserved,2,no,no,batch-126.csv
+RS-126-020,CFL Class 1600,CFL 1601-1604; CFL-Baureihe 16,126,diesel,Luxembourg,CFL (Luxembourg national railways),1950s,Co Co,,express; preserved,2,no,no,batch-126.csv
+RS-126-021,SNCB/NMBS Class 52 and 53 (Types 202 and 203),SNCB Type 202; SNCB Type 203; NMBS reeks 52; NMBS reeks 53; 5201-5217,126,diesel,Belgium,SNCB/NMBS,1950s,Co Co (Class 52),,mixed-traffic; preserved,2,no,no,batch-126.csv
+RS-126-022,SNCB/NMBS Class 54 (Type 204),SNCB Type 204; NMBS reeks 54; 204.001-204.008; 5404,126,diesel,Belgium,SNCB/NMBS,1950s,Co′Co′,standard gauge,express; passenger; preserved,2,no,no,batch-126.csv
+RS-126-023,SNCB/NMBS Class 55,NMBS reeks 55; 5501-5542,126,diesel,Belgium,SNCB/NMBS,1960s,Co′Co′,"1,435 mm",standard-gauge,2,yes,no,batch-126.csv
+RS-126-024,CFL Class 1800,CFL 18,126,diesel,Luxembourg,CFL (Luxembourg national railways),1960s,Co-Co,,mixed-traffic; preserved,2,yes,no,batch-126.csv
+RS-126-025,SNCB/NMBS Class 51 (Type 200),SNCB Type 200; NMBS reeks 51; 5120,126,diesel,Belgium,SNCB/NMBS,1960s,Co Co,"1,435 mm",goods; preserved; standard-gauge,2,no,no,batch-126.csv
+RS-126-026,SNCB/NMBS Class 59 (Type 201),SNCB Type 201; NMBS reeks 59; HLD 5922; 201.022,126,diesel,Belgium,SNCB/NMBS,1950s,Bo'Bo',"1,435 mm",goods; mixed-traffic; preserved; standard-gauge,2,no,no,batch-126.csv
+RS-126-027,SNCB/NMBS Class 62 (Type 212),SNCB Type 212; NMBS reeks 62; 6201-6333; 6391-6393,126,diesel,Belgium,SNCB/NMBS,1960s,BoBo,"1,435 mm",numerous; standard-gauge; preserved,2,no,no,batch-126.csv
+RS-126-028,SNCB/NMBS Class 60 and 61 (Type 210),SNCB Type 210; NMBS reeks 60; NMBS reeks 61; 6086,126,diesel,Belgium,SNCB/NMBS,1960s,Bo Bo,,numerous; preserved,2,no,no,batch-126.csv
+RS-126-029,SNCB/NMBS Class 73,SNCB Type 273; NMBS reeks 73; 7304 Cubitus,126,diesel,Belgium,SNCB/NMBS,1960s,C,,shunting; preserved,2,no,no,batch-126.csv
+RS-126-030,SNCB/NMBS Class 77,SNCB Class 77; HLD 77; HLR 77; NMBS reeks 77; NMBS reeks 78; 7701-7870,126,diesel,Belgium,SNCB/NMBS,1990s,B'B',"1,435 mm",shunting; goods; mixed-traffic; numerous; standard-gauge,1,no,no,batch-126.csv
+RS-126-031,SNCB/NMBS Class 80 (Type 260),SNCB Type 260; NMBS reeks 80; 260.001-260.069,126,diesel,Belgium,SNCB/NMBS,1960s,,,shunting; preserved,2,no,no,batch-126.csv
+RS-126-032,SNCB/NMBS Class 85 (Type 252),SNCB Type 252; NMBS reeks 85; HLR 8509 Chicago; 252.001-252.025,126,diesel,Belgium,SNCB/NMBS,1950s,C,,shunting; preserved,1,no,no,batch-126.csv

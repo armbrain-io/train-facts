@@ -1,0 +1,143 @@
+
+## Checking (2026-12-27 08:31 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-126-check.csv. A first round of helpers was stopped by a usage limit and a second round finished the check.
+- RS-126-005 was removed: built for the US Army, not a Dutch type.
+- No picture for RS-126-002, 008, 011 and 012. RS-126-003, 020-P02 and 028-P02 rest on captions; most licences were read from file listings, not full file pages.
+- Class 55 rests almost entirely on Wikipedia. Counts, dates and power figures that disagree are both stated.
+
+## Calls and gaps by record
+
+- RS-126-001: VSM table gives 168 in the series, its text and the museum give 169; 169 used.
+- RS-126-001: NS 100 series (Oersik) left out: the museum says it had a petrol engine.
+- RS-126-001: First-built and last-built years rest on Wikipedia; museum engines date from 1940, 1945 and 1951.
+- RS-126-001: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-126-001 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-126-002: Wikipedia only (stored copy of 2026-12-21): no museum, maker or period page was found.
+- RS-126-002: The page gives the Commonwealth arrangement as Bo, which does not match UIC B for a coupled drive; only the UIC cell is used.
+- RS-126-002: searched, none found: three-quarter, left side, right side, front, rear, cab, interior, drawing
+- RS-126-002 (pictures): One Commons category search found no picture of this type; no build note was written.
+- RS-126-003: The VSM text and the museum give 45; the VSM table gives 35, which may leave out the ten War Department engines.
+- RS-126-003: First ten were built for the British War Department; kept as a Netherlands class because the rest were ordered by NS. The LMS version (Nos. 7069-7119) is already RS-003-006.
+- RS-126-003: VSM table prints 400 pk and 30 km/h for the 500 and 600 series together; 350 hp (Wikipedia) and 32 km/h (museum) used here.
+- RS-126-003: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-126-003 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-126-004: The museum page says NS bought another 100 engines in 1949 including the 600 series; the 500 series is recorded separately because its engine and brakes differ.
+- RS-126-004: searched, none found: right side, front, rear, cab, interior, drawing
+- RS-126-004 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-126-005: dropped. Filing check: the VSM page says the type 65DE19 was built in 1944 for the US Army (169 engines); the NS only took over 20 of them after the war. Not first built for the Netherlands and not a Dutch type. Facts were confirmed and could move to a United States batch.
+- RS-126-006: The museum page says "boiler" and "chimney" for a diesel; read as engine and exhaust.
+- RS-126-006: Last-built year left empty: the VSM dates its 2299 to 1958, but no source gives the end of the whole series.
+- RS-126-006: 25 engines were sold to Belgium for high-speed line building (museum).
+- RS-126-006: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-126-006 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-126-007: Build years left empty: the museum dates only its own 2498 (1956), and no page gave a quotable range for the series.
+- RS-126-007: The museum says the first 20 engines were sky-blue, then russet, then yellow and grey.
+- RS-126-007: searched, none found: right side, front, rear, cab, interior, drawing
+- RS-126-007 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-126-008: Maker, years, count and purpose now rest on the publisher's extract of Schut, Diesellocomotieven (2024); dimensions and later history rest on Wikipedia (stored copy of 2026-12-21).
+- RS-126-008: The page says the Spanish line was "converted to 1000 mm gauge" in 1982.
+- RS-126-008: searched, none found: three-quarter, left side, right side, front, rear, cab, interior, drawing
+- RS-126-008 (pictures): Two grouped Commons searches found no picture of this type; no build note was written.
+- RS-126-009: Figures rest on Wikipedia (stored copy of 2026-12-21); the museum page covers only the design story.
+- RS-126-009: The parent type MaK DE 1002 is already RS-025-024; this class was built separately for the NS.
+- RS-126-009: Checker: no better source for dimensions, power or count was found in three searches; Wikipedia kept for those.
+- RS-126-009: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-126-009 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-126-010: number_built left empty: the page shows one vehicle but gives no count.
+- RS-126-010: The museum calls it M67 but says it ran as M68 after the war.
+- RS-126-010: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-126-010 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-126-010 (pictures): The file page was opened: it says own work, 1965, and "I, the copyright holder of this work"; the picture is a scan of an old print.
+- RS-126-011: Railroad left empty: the page does not state who ordered it.
+- RS-126-011: One vehicle is shown; the page gives no number built, so that field is empty.
+- RS-126-011: searched, none found: three-quarter, left side, right side, front, rear, cab, interior, drawing
+- RS-126-011 (pictures): Two grouped Commons searches found no picture of this type; no build note was written.
+- RS-126-012: The RTM museum calls it the strongest diesel locomotive in its own collection; no power figure is given.
+- RS-126-012: Gauge left empty: the RTM history paper gives 1067 mm for the island lines but does not name this engine.
+- RS-126-012: searched, none found: three-quarter, left side, right side, front, rear, cab, interior, drawing
+- RS-126-012 (pictures): Two grouped Commons searches found no picture of this type; no build note was written.
+- RS-126-013: Number built left empty: ten are being rebuilt, but no source says how many were supplied.
+- RS-126-013: No citable source says outright that Hoogovens ordered them new. Kept: an American builder's roster on an enthusiast site (thedieselshop.us, lead only) lists 20 GE 90-ton centre-cab engines built 1963-1970 for Koninklijke Hoogovens, and a 1977 journal places the type there.
+- RS-126-013: The rebuild cost of €20m covers the ten hybrid rebuilds, not new engines, so it is not in price_new.
+- RS-126-013: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-126-013 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-126-017: The document prints the maker as 'Klöckner Humbold Deutzl'; read as Klöckner-Humboldt-Deutz.
+- RS-126-017: Stored copies used by the fetch tool: https://en.wikipedia.org/wiki/List_of_CFL_classes (stored copy of 14 Sep 2026); https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf (date of copy not given; read 27 Dec 2026)
+- RS-126-017: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-126-017 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-126-018: number_built read from the number range 801-806.
+- RS-126-018: Stored copies used by the fetch tool: https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf (date of copy not given; read 27 Dec 2026)
+- RS-126-018: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-126-018 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-126-019: number_built read from the number range 851-858.
+- RS-126-019: Stored copies used by the fetch tool: https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf (date of copy not given; read 27 Dec 2026)
+- RS-126-019: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-126-019 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-126-020: Related to SNCB Type 202 (RS-126-021), kept apart because CFL numbered and ran them as its own class.
+- RS-126-020: Stored copies used by the fetch tool: https://de.wikipedia.org/wiki/CFL-Baureihe_16 (stored copy of 9 Apr 2025); https://en.wikipedia.org/wiki/List_of_CFL_classes (stored copy of 14 Sep 2026); https://gouvernement.lu/dam-assets/fr/actualites/communiques/2013/02-fevrier/20-voyage/materiel.pdf (date of copy not given; read 27 Dec 2026)
+- RS-126-020: Checker: data sheets of the PFT preservation society (pfttsp.be) and other owning societies used where they give a figure; printed page dates not given, read 27 Dec 2026.
+- RS-126-020: searched, none found: left side, right side, front, rear, interior, drawing
+- RS-126-020 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-126-021: Withdrawal line speaks of all the Belgian locomotives, Type 204 included.
+- RS-126-021: Stored copies used by the fetch tool: https://de.wikipedia.org/wiki/CFL-Baureihe_16 (stored copy of 9 Apr 2025); https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes (stored copy of 4 Sep 2026); https://www.belgiantrain.be/fr/about-sncb/100years/evolution-trains (date of copy not given; read 27 Dec 2026)
+- RS-126-021: Checker: data sheets of the PFT preservation society (pfttsp.be) and other owning societies used where they give a figure; printed page dates not given, read 27 Dec 2026.
+- RS-126-021: Counts disagree between the PFT page and the English list; both kept.
+- RS-126-021: searched, none found: left side, right side, rear, cab, interior, drawing
+- RS-126-021 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-126-022: The Class 54 article's text gives 1265 kW where both class lists give 1350 kW; both kept.
+- RS-126-022: Train World's own catalogue page for 5404 (nmbs-asp.adlibhosting.com) could not be fetched (robots file unreadable); left alone.
+- RS-126-022: Stored copies used by the fetch tool: https://de.wikipedia.org/wiki/CFL-Baureihe_16 (stored copy of 9 Apr 2025); https://en.wikipedia.org/wiki/Belgian_Railways_Class_54 (stored copy of 21 Dec 2026); https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes (stored copy of 4 Sep 2026); https://www.belgiantrain.be/fr/about-sncb/100years/evolution-trains (date of copy not given; read 27 Dec 2026)
+- RS-126-022: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-126-022 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-126-023: Power figures disagree (1,435 kW and 1360 kW); both kept.
+- RS-126-023: The article's 'In service' note is undated, so no present-day claim is made.
+- RS-126-023: Stored copies used by the fetch tool: https://en.wikipedia.org/wiki/Belgian_Railways_Class_55 (stored copy of 21 Dec 2026); https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes (stored copy of 4 Sep 2026); https://www.belgiantrain.be/fr/about-sncb/100years/evolution-trains (date of copy not given; read 27 Dec 2026)
+- RS-126-023: searched, none found: left side, front, rear, cab, interior, drawing
+- RS-126-023 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-126-024: Build years disagree: 1963-1964 (Railway Magazine) and 1961-1962 (Wikipedia list).
+- RS-126-024: The magazine page shows no date; its picture path points to March 2017, so it does not show the position in 2026.
+- RS-126-024: Stored copies used by the fetch tool: https://en.wikipedia.org/wiki/List_of_CFL_classes (stored copy of 14 Sep 2026); https://www.railwaymagazine.co.uk/1782/luxembourgs-last-gm-in-regular-service/ (date of copy not given; read 27 Dec 2026)
+- RS-126-024: searched, none found: right side, front, rear, cab, interior, drawing
+- RS-126-024 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-126-025: Stored copies used by the fetch tool: http://site.cfv3v.eu/site/portfolio-category/diesels/ (date of copy not given; read 27 Dec 2026); https://en.wikipedia.org/wiki/Belgian_Railways_Class_51 (stored copy of 21 Dec 2026)
+- RS-126-025: Checker: data sheets of the PFT preservation society (pfttsp.be) and other owning societies used where they give a figure; printed page dates not given, read 27 Dec 2026.
+- RS-126-025: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-126-025 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-126-026: Power disagrees: 1280, 1275 and 1050 kW; all kept. Axle layout Bo'Bo' from the society; Wikipedia prints B'B.
+- RS-126-026: The society says 5922 left SNCB service in 1988.
+- RS-126-026: Stored copies used by the fetch tool: https://en.wikipedia.org/wiki/Belgian_Railways_Class_59 (stored copy of 21 Dec 2026); https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes (stored copy of 4 Sep 2026); https://www.belgiantrain.be/fr/about-sncb/100years/evolution-trains (date of copy not given; read 27 Dec 2026); https://www.stoomtrein.be/en/?p=16569 (date of copy not given; read 27 Dec 2026)
+- RS-126-026: Checker: data sheets of the PFT preservation society (pfttsp.be) and other owning societies used where they give a figure; printed page dates not given, read 27 Dec 2026.
+- RS-126-026: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-126-026 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-126-027: Stored copies used by the fetch tool: https://en.wikipedia.org/wiki/Belgian_Railways_Class_62 (stored copy of 21 Dec 2026)
+- RS-126-027: Checker: data sheets of the PFT preservation society (pfttsp.be) and other owning societies used where they give a figure; printed page dates not given, read 27 Dec 2026.
+- RS-126-027: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-126-027 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-126-028: The society's newer page for 6086 (cfv3v.eu) says only that it is under construction.
+- RS-126-028: Stored copies used by the fetch tool: http://site.cfv3v.eu/site/portfolio-category/diesels/ (date of copy not given; read 27 Dec 2026); https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes (stored copy of 4 Sep 2026); https://www.belgiantrain.be/fr/about-sncb/100years/evolution-trains (date of copy not given; read 27 Dec 2026)
+- RS-126-028: Checker: data sheets of the PFT preservation society (pfttsp.be) and other owning societies used where they give a figure; printed page dates not given, read 27 Dec 2026.
+- RS-126-028: searched, none found: left side, right side, front, rear, interior, drawing
+- RS-126-028 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-126-029: Class 74 (ten slightly longer engines) shares the French Wikipedia article and is not counted here.
+- RS-126-029: Stored copies used by the fetch tool: http://site.cfv3v.eu/site/portfolio-category/diesels/ (date of copy not given; read 27 Dec 2026); https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes (stored copy of 4 Sep 2026); https://fr.wikipedia.org/wiki/S%C3%A9rie_73_SNCB (stored copy of 9 Apr 2025)
+- RS-126-029: Checker: data sheets of the PFT preservation society (pfttsp.be) and other owning societies used where they give a figure; printed page dates not given, read 27 Dec 2026.
+- RS-126-029: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-126-029 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-126-030: A single price was not found.
+- RS-126-030: Railway Gazette (May 2000) confirms the maker and the first order; dimensions come from Wikipedia.
+- RS-126-030: Stored copies used by the fetch tool: https://en.wikipedia.org/wiki/Belgian_Railways_Class_77 (stored copy of 21 Dec 2026); https://www.railwaygazette.com/news/2000/05/01/vsft-aims-to-corner-europes-diesel-market/ (date of copy not given; read 27 Dec 2026)
+- RS-126-030: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-126-030 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-126-031: The English list says 'BN (1969)' and withdrawn 2003; the French article says ABR, first delivered 1960, laid aside 2002. The French article is followed.
+- RS-126-031: Stored copies used by the fetch tool: https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes (stored copy of 4 Sep 2026); https://fr.wikipedia.org/wiki/S%C3%A9rie_80_SNCB (stored copy of 9 Apr 2025)
+- RS-126-031: Checker: data sheets of the PFT preservation society (pfttsp.be) and other owning societies used where they give a figure; printed page dates not given, read 27 Dec 2026.
+- RS-126-031: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-126-031 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-126-031 (pictures): A picture titled Roco 52535 was left out: it is a model.
+- RS-126-032: Stored copies used by the fetch tool: https://en.wikipedia.org/wiki/List_of_SNCB/NMBS_classes (stored copy of 4 Sep 2026); https://fr.wikipedia.org/wiki/S%C3%A9rie_85_SNCB (stored copy of 9 Apr 2025)
+- RS-126-032: Build years 1956-1957 from the PFT data sheet; the class list prints 1965. Weight differs widely between two preservation societies (57.3 t and 35 t); both kept.
+- RS-126-032: Checker: data sheets of the PFT preservation society (pfttsp.be) and other owning societies used where they give a figure; printed page dates not given, read 27 Dec 2026.
+- RS-126-032: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-126-032 (pictures): License and author taken from the Commons data service, not from the full file page.
+- RS-126-032 (pictures): A picture titled HLD 8524 was left out: the engine in it carries the number 806.
