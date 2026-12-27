@@ -1,6 +1,6 @@
 # Batch 348 - Ireland and Northern Ireland, 1849 to 1975: fares, freight rates, pay and yearly results
 
-- Fares come from one monthly guide of June 1877 (archive.org item bradshawsgeneral1877unse), read on the page image and enlarged. No title page was opened; the month and year come from an advertisement on page 311 (scan page n340).
+- Fares come from one monthly guide of June 1877 (archive.org item bradshawsgeneral1877unse), read on the page image and enlarged. The scanned copy has no title page (the library's own note says so); the month and year come from the guide's key page xxv (scan page n8), which also lists pages 299 to 310 as the Irish railways. That page does not say if fares are single or return.
 - Fare columns are headed only "Fares". They do not say single or return, so per_unit is empty and the summaries say so. The Bangor line prints separate return columns. The Limited Mail note prints "Single Fare" and "Return", but not the places, so those are left empty.
 - The Dublin page prints no "s. d." over its fares; the currency quote is the same company's Belfast page (n336). On the Cork page the currency quote is from the West Cork table beside it.
 - Distances with a fraction are left out of the distance field; where readable they are in the summary.
@@ -23,3 +23,6 @@
 - No railway pay by job after 1891 and no rail pay or fares for 1976 to 2026 were found in sources whose terms allow reuse.
 - No costs or shipments.
 - No table used has totals to add up.
+
+## After the check
+- 90 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
