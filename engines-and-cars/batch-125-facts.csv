@@ -1,0 +1,684 @@
+id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
+RS-125-001,name,Mariazellerbahn class E (ÖBB 1099),,,https://austria-forum.org/af/AEIOU/Mariazellerbahn,other site,"Die Lokomotiven der Baureihe E, nunmehr Reihe 1099","The locomotives of class E, now class 1099"
+RS-125-001,kind,electric,,,https://www.noe.gv.at/noe/pressAnnouncement/getPdf/71608,other site,Elektrolokomotiven der Reihe 1099,Electric locomotives of class 1099
+RS-125-001,country,Austria,,,https://austria-forum.org/af/AEIOU/Mariazellerbahn,other site,Sie wurde als erste österreichische Bahnlinie nachträglich elektrifiziert.,It was the first Austrian railway line to be electrified after opening.
+RS-125-001,railroad,"Mariazell Railway (Mariazellerbahn), St. Pölten to Mariazell and Gusswerk",,,https://en.wikipedia.org/wiki/Mariazell_Railway,Wikipedia,16 E series locomotives (still used today as ÖBB 1099) were delivered between 1909 and 1914.,
+RS-125-001,maker,"Krauss, Linz (locomotive works) and Österreichische Siemens-Schuckert-Werke",,,https://ekeving.se/ext/Organ/1926/06.pdf,engineering journal,Österreichischen Siemens-Schuckert-Werken und der Lokomotivfabrik,Austrian Siemens-Schuckert works and the locomotive factory [Krauss in Linz]
+RS-125-001,maker,"Krauss, Linz (locomotive works) and Österreichische Siemens-Schuckert-Werke",,,https://austria-forum.org/af/AEIOU/Mariazellerbahn,other site,Die in Linz ansässige Firma Krauss & Comp. baute in den Jahren 1911 bis 1914 geeignete Elektromotiven.,The Linz firm Krauss & Comp. built suitable electric locomotives in the years 1911 to 1914.
+RS-125-001,first_built,"1910 (the engine the journal describes, No. 2)",,1910,https://ekeving.se/ext/Organ/1926/06.pdf,engineering journal,im Jahr 1910 erbaut,built in 1910
+RS-125-001,first_built,1909,,1909,https://en.wikipedia.org/wiki/Mariazell_Railway,Wikipedia,16 E series locomotives (still used today as ÖBB 1099) were delivered between 1909 and 1914.,
+RS-125-001,first_built,1911,,1911,https://austria-forum.org/af/AEIOU/Mariazellerbahn,other site,Die in Linz ansässige Firma Krauss & Comp. baute in den Jahren 1911 bis 1914 geeignete Elektromotiven.,The Linz firm Krauss & Comp. built suitable electric locomotives in the years 1911 to 1914.
+RS-125-001,last_built,1914,,1914,https://en.wikipedia.org/wiki/Mariazell_Railway,Wikipedia,16 E series locomotives (still used today as ÖBB 1099) were delivered between 1909 and 1914.,
+RS-125-001,number_built,16 (whole class),,,https://en.wikipedia.org/wiki/Mariazell_Railway,Wikipedia,16 E series locomotives (still used today as ÖBB 1099) were delivered between 1909 and 1914.,
+RS-125-001,wheel_arrangement,C + C (two three-axle driven bogies),,,https://ekeving.se/ext/Organ/1926/06.pdf,engineering journal,als C + C mit zwei dreiachsigen Treibdrehgestellen,as C + C with two three-axle driving bogies
+RS-125-001,track_gauge,760 mm,mm,,https://ekeving.se/ext/Organ/1926/06.pdf,engineering journal,der 760 mm-spurigen,of the 760 mm gauge [railway]
+RS-125-001,weight,47 t (weight on driven wheels; all axles driven),t,,https://ekeving.se/ext/Organ/1926/06.pdf,engineering journal,47 t Reihungsgewicht ausgeführt,built with 47 t adhesion weight (printed or scanned as 'Reihungsgewicht')
+RS-125-001,power,"two motors of 300 PS each, rated at 35 km/h",PS,,https://ekeving.se/ext/Organ/1926/06.pdf,engineering journal,zwei Rahmenvorgelegemotoren von je 300 PS Regelleistung,two frame-mounted geared motors of 300 PS rated output each
+RS-125-001,fuel_or_current,"electric, 6,500 V, 25 Hz single-phase AC",V,,https://ekeving.se/ext/Organ/1926/06.pdf,engineering journal,25 Per/See und 6500 V Fahrdrahtspannung,25 cycles per second and 6500 V contact-wire voltage (scan reads 'Per/See' for 'Per/Sec')
+RS-125-001,fuel_or_current,"electric, 6,500 V, 25 Hz single-phase AC",kV,,https://austria-forum.org/af/AEIOU/Mariazellerbahn,other site,"Für den elektrischen Betrieb wird nach wie vor eine Einphasenwechselspannung von 6,5kV bei 25 Hz Frequenz verwendet.",Electric operation still uses a single-phase AC voltage of 6.5 kV at 25 Hz.
+RS-125-001,retired,end of October 2013 (from regular timetable work),,2013,https://www.tips.at/nachrichten/st-poelten/land-leute/317199-neue-heimat-fuer-alte-haudegen,magazine,Ende Oktober 2013 wurden sie aus dem Planbetrieb genommen.,At the end of October 2013 they were taken out of scheduled service.
+RS-125-001,survivors_today,"one given to the Vienna Technical Museum (page copy of 2026-12-21); others kept, count not stated",,2026,https://en.wikipedia.org/wiki/Mariazell_Railway,Wikipedia,one class 1099 has been donated to the Vienna Technical Museum,
+RS-125-002,name,kkStB 1060,,,https://de.wikipedia.org/wiki/KkStB_1060,Wikipedia,Die kkStB-Reihe 1060 waren elektrische Lokomotiven der k.k. österreichischen Staatsbahnen,The kkStB class 1060 were electric locomotives of the Imperial-Royal Austrian State Railways
+RS-125-002,kind,electric,,,https://de.wikipedia.org/wiki/KkStB_1060,Wikipedia,Die kkStB-Reihe 1060 waren elektrische Lokomotiven der k.k. österreichischen Staatsbahnen,The kkStB class 1060 were electric locomotives of the Imperial-Royal Austrian State Railways
+RS-125-002,country,Austria,,,https://austria-forum.org/af/AustriaWiki/Mittenwaldbahn,Wikipedia,die erste österreichische Vollbahn-Elektrolokomotive,the first Austrian main-line electric locomotive
+RS-125-002,railroad,"Imperial-Royal Austrian State Railways (kkStB), Mittenwald Railway; later BBÖ",,,https://austria-forum.org/af/AustriaWiki/KkStB_1060,Wikipedia,Die kkStB beschaffte 1912 neun Stück dieser Reihe eigens für die neu eröffnete Mittenwaldbahn,The kkStB bought nine of this class in 1912 specially for the newly opened Mittenwald Railway
+RS-125-002,maker,AEG-Union and Lokomotivfabrik Floridsdorf,,,https://austria-forum.org/af/AustriaWiki/Mittenwaldbahn,Wikipedia,die AEG-Union und die Lokomotivfabrik Floridsdorf,the AEG-Union and the Floridsdorf locomotive works
+RS-125-002,maker,Wiener Locomotiv-Fabriks-Actien-Gesellschaft (No. 1060.004),,1912,https://digital-dev.deutsches-museum.de/en/digital-catalogue/archive-item/NL%2520061%252FF2949,museum,Wiener Locomotiv-Fabriks-Actien-Gesellschaft,Vienna Locomotive Works Company (Floridsdorf)
+RS-125-002,first_built,1912,,1912,https://digital-dev.deutsches-museum.de/en/digital-catalogue/archive-item/NL%2520061%252FF2949,museum,Construction year: 1912,
+RS-125-002,number_built,9 for the kkStB,,,https://austria-forum.org/af/AustriaWiki/KkStB_1060,Wikipedia,kkStB 1060.001–009,
+RS-125-002,number_built,3 for the Pressburg line,,,https://austria-forum.org/af/AustriaWiki/KkStB_1060,Wikipedia,LWP Ewl 1–3,
+RS-125-002,wheel_arrangement,1'C,,,https://austria-forum.org/af/AustriaWiki/KkStB_1060,Wikipedia,1'C,
+RS-125-002,track_gauge,"1,435 mm",mm,,https://austria-forum.org/af/AustriaWiki/KkStB_1060,Wikipedia,1435 mm,
+RS-125-002,length,"10,300 mm over buffers",mm,,https://austria-forum.org/af/AustriaWiki/KkStB_1060,Wikipedia,10 300 mm,
+RS-125-002,weight,53.05 t in working order (Dienstmasse),t,,https://austria-forum.org/af/AustriaWiki/KkStB_1060,Wikipedia,"53,05 t",
+RS-125-002,power,620 kW at 31 km/h (one-hour),kW,,https://austria-forum.org/af/AustriaWiki/KkStB_1060,Wikipedia,620 kW / 31 km/h,
+RS-125-002,power,370 kW at 36 km/h (continuous),kW,,https://austria-forum.org/af/AustriaWiki/KkStB_1060,Wikipedia,370 kW / 36 km/h,
+RS-125-002,top_speed,maximum: 40 km/h (source does not say design or service),km/h,,https://austria-forum.org/af/AustriaWiki/KkStB_1060,Wikipedia,40 km/h,
+RS-125-002,fuel_or_current,"electric, 15 kV; 15 Hz before 1923, 16 2/3 Hz from 1923",kV,,https://austria-forum.org/af/AustriaWiki/KkStB_1060,Wikipedia,"15 kV, 15 Hz (vor 1923)","15 kV, 15 Hz (before 1923)"
+RS-125-002,fuel_or_current,"electric, 15 kV; 15 Hz before 1923, 16 2/3 Hz from 1923",kV,,https://austria-forum.org/af/AustriaWiki/KkStB_1060,Wikipedia,"15 kV, 16 2⁄3 Hz (ab 1923)","15 kV, 16 2/3 Hz (from 1923)"
+RS-125-002,retired,most in 1934,,1934,https://de.wikipedia.org/wiki/KkStB_1060,Wikipedia,musterte die meisten 1934 aus.,withdrew most of them in 1934.
+RS-125-002,retired,last in 1952,,1952,https://austria-forum.org/af/AustriaWiki/KkStB_1060,Wikipedia,1952,
+RS-125-002,replaced_by,BBÖ 1170,,,https://austria-forum.org/af/AustriaWiki/KkStB_1060,Wikipedia,ab diesem Zeitpunkt wurden sie von Maschinen der stärkeren Reihe 1170 abgelöst,from then on they were replaced by engines of the stronger class 1170
+RS-125-002,why_replaced,the class 1170 was more powerful,,,https://austria-forum.org/af/AustriaWiki/KkStB_1060,Wikipedia,ab diesem Zeitpunkt wurden sie von Maschinen der stärkeren Reihe 1170 abgelöst,from then on they were replaced by engines of the stronger class 1170
+RS-125-002,survivors_today,"1060.001, in the Technisches Museum Wien since 1977 (page checked 2026-12-27)",,2026,https://austria-forum.org/af/AustriaWiki/KkStB_1060,Wikipedia,befindet sich seit 1977 im Technischen Museum Wien,has been in the Technisches Museum Wien since 1977
+RS-125-003,name,BBÖ 1100 and 1100.1 (ÖBB 1089 and 1189),,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,Die BBÖ 1100 und BBÖ 1100.1 waren elektrische Schnellzug-Lokomotiven in Krokodil-Bauform,The BBÖ 1100 and 1100.1 were electric express locomotives of crocodile layout
+RS-125-003,kind,electric,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,Die BBÖ 1100 und BBÖ 1100.1 waren elektrische Schnellzug-Lokomotiven in Krokodil-Bauform,The BBÖ 1100 and 1100.1 were electric express locomotives of crocodile layout
+RS-125-003,country,Austria,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,"Die ersten sieben Maschinen wurden von den Österreichischen Brown, Boveri Werken",The first seven engines were [built] by the Austrian Brown Boveri works
+RS-125-003,railroad,"Austrian Federal Railways (BBÖ, later ÖBB), Arlberg line",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,Für die Rampenstrecken der Arlbergbahn benötigte die BBÖ neue elektrisch angetriebene Lokomotiven,For the ramps of the Arlberg line the BBÖ needed new electric locomotives
+RS-125-003,maker,"Brown Boveri, Vienna (electrical) and Lokomotivfabrik Floridsdorf (mechanical)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,der Lokomotivfabrik Floridsdorf (mechanischer Teil),the Floridsdorf locomotive works (mechanical part)
+RS-125-003,maker,"Brown Boveri, Vienna (electrical) and Lokomotivfabrik Floridsdorf (mechanical)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,"BBC/Wien, Floridsdorf","BBC/Vienna, Floridsdorf"
+RS-125-003,first_built,1923,,1923,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,Die ersten Exemplare wurden 1923/24 in Dienst gestellt.,The first were put in service in 1923/24.
+RS-125-003,last_built,1927,,1927,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,1926/27 folgten weitere neun Lokomotiven,a further nine locomotives followed in 1926/27
+RS-125-003,number_built,7 class 1100,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,BBÖ 1100: 7,
+RS-125-003,number_built,9 class 1100.1,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,BBÖ 1100.1: 9,
+RS-125-003,wheel_arrangement,(1'C)(C1'),,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,(1'C)(C1'),
+RS-125-003,track_gauge,"1,435 mm",mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,1435 mm (Normalspur),1435 mm (standard gauge)
+RS-125-003,length,"20,350 mm (1100)",mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,20.350 mm,
+RS-125-003,length,"20,400 mm (1100.1)",mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,20.400 mm,
+RS-125-003,weight,113.6 t (1100),t,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,"113,6 t",
+RS-125-003,weight,116 t (1100.1),t,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,116 t,
+RS-125-003,power,"one-hour 1,800 kW at 53 km/h (1100)",kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,1800 kW / 53 km/h,
+RS-125-003,power,"one-hour 1,900 kW at 55 km/h (1100.1)",kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,1900 kW / 55 km/h,
+RS-125-003,power,"continuous 1,600 kW at 57 km/h (1100)",kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,1600 kW / 57 km/h,
+RS-125-003,power,"continuous 1,740 kW at 60 km/h (1100.1)",kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,1740 kW / 60 km/h,
+RS-125-003,pulling_force,220 kN (1100),kN,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,220 kN,
+RS-125-003,pulling_force,224 kN (1100.1),kN,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,224 kN,
+RS-125-003,top_speed,65 km/h (1100),km/h,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,65 km/h,
+RS-125-003,top_speed,75 km/h (1100.1),km/h,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,75 km/h,
+RS-125-003,fuel_or_current,"electric, 15 kV, 16 2/3 Hz AC (overhead line)",kV,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,15 kV / 16 2⁄3 Hz,
+RS-125-003,known_faults,electrical flashovers; the number of control notches was later limited because of them,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,Die Anzahl der Fahrstufen wurde später aufgrund von Überschlägen auf 13 bzw. 15 (Reihe 1089) begrenzt.,The number of control steps was later limited to 13 or 15 (class 1089) because of flashovers.
+RS-125-003,retired,by 1979 (last three formally withdrawn 10 December 1979),,1979,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,Die formale Ausmusterung der drei Maschinen erfolgte per 10. Dezember 1979.,The three engines were formally withdrawn on 10 December 1979.
+RS-125-003,replaced_by,"BBÖ 1670, on the valley sections",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,Auf den Talstrecken wurden sie noch in den 1920er Jahren von den Loks der Reihe 1670 verdrängt.,On the valley sections they were displaced by class 1670 as early as the 1920s.
+RS-125-003,survivors_today,1189.02 and 1189.05 (Strasshof) among those kept (page copy of 2026-12-26),,2026,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,Die 1189.02 ist bis heute erhalten geblieben,1189.02 survives to this day
+RS-125-003,survivors_today,1189.02 and 1189.05 (Strasshof) among those kept (page copy of 2026-12-26),,2026,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1100,Wikipedia,Die 1189.05 steht im Eisenbahnmuseum Strasshof.,1189.05 stands in the Strasshof railway museum.
+RS-125-004,name,BBÖ 1029 (ÖBB 1073),,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1029,Wikipedia,Die BBÖ 1029 war eine Elektrolokomotive der Österreichischen Bundesbahnen für den Personenzugverkehr.,The BBÖ 1029 was an electric locomotive of the Austrian Federal Railways for passenger traffic.
+RS-125-004,kind,electric,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1029,Wikipedia,Die BBÖ 1029 war eine Elektrolokomotive der Österreichischen Bundesbahnen für den Personenzugverkehr.,The BBÖ 1029 was an electric locomotive of the Austrian Federal Railways for passenger traffic.
+RS-125-004,country,Austria,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1029,Wikipedia,Die BBÖ 1029 war eine Elektrolokomotive der Österreichischen Bundesbahnen für den Personenzugverkehr.,The BBÖ 1029 was an electric locomotive of the Austrian Federal Railways for passenger traffic.
+RS-125-004,railroad,"Austrian Federal Railways (BBÖ, later ÖBB)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1029,Wikipedia,Die BBÖ 1029 war eine Elektrolokomotive der Österreichischen Bundesbahnen für den Personenzugverkehr.,The BBÖ 1029 was an electric locomotive of the Austrian Federal Railways for passenger traffic.
+RS-125-004,maker,"AEG, Vienna and Lokomotivfabrik der StEG, Vienna",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1029,Wikipedia,"AEG/Wien, StEG/Wien","AEG/Vienna, StEG/Vienna"
+RS-125-004,first_built,1923,,1923,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1029,Wikipedia,Die Maschinen wurden 1923 bis 1925 ausgeliefert,The engines were delivered from 1923 to 1925
+RS-125-004,last_built,1925,,1925,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1029,Wikipedia,Die Maschinen wurden 1923 bis 1925 ausgeliefert,The engines were delivered from 1923 to 1925
+RS-125-004,number_built,"20 (12 ordered in 1920, 8 in 1921)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1029,Wikipedia,bestellte die BBÖ 1920 zwölf und 1921 weitere acht Lokomotiven der Reihe 1029.,the BBÖ ordered twelve in 1920 and a further eight locomotives of class 1029 in 1921.
+RS-125-004,wheel_arrangement,1'C1',,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1029,Wikipedia,1'C1',
+RS-125-004,track_gauge,"1,435 mm",mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1029,Wikipedia,1435 mm (Normalspur),1435 mm (standard gauge)
+RS-125-004,length,"12,810 mm over buffers",mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1029,Wikipedia,12.810 mm,
+RS-125-004,weight,74 t in working order (Dienstmasse),t,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1029,Wikipedia,74 t,
+RS-125-004,power,"1,160 kW at 63 km/h (one-hour)",kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1029,Wikipedia,1.160 kW / 63 km/h,
+RS-125-004,power,940 kW at 74 km/h (continuous),kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1029,Wikipedia,940 kW / 74 km/h,
+RS-125-004,pulling_force,starting: 110 kN,kN,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1029,Wikipedia,110 kN,
+RS-125-004,top_speed,design: 70 km/h originally,km/h,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1029,Wikipedia,waren ursprünglich für 70 km/h ausgelegt.,were originally designed for 70 km/h.
+RS-125-004,top_speed,maximum 75 km/h; 80 km/h for two engines,km/h,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1029,Wikipedia,75 km/h / 80 km/h,
+RS-125-004,fuel_or_current,"electric, 15 kV, 16 2/3 Hz AC (overhead line)",kV,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1029,Wikipedia,15 kV / 16 2⁄3 Hz,
+RS-125-004,what_it_pulled,fast passenger trains,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1029,Wikipedia,Für die schnellen Personenzüge bestellte die BBÖ 1920 zwölf,For the fast passenger trains the BBÖ ordered twelve in 1920
+RS-125-004,known_faults,not very reliable,,1942,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1029,Wikipedia,begann schon 1942 mit der Ausmusterung der nicht sehr zuverlässigen Maschinen.,began withdrawing the not very reliable engines as early as 1942.
+RS-125-004,retired,from 1942,,1942,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1029,Wikipedia,begann schon 1942 mit der Ausmusterung der nicht sehr zuverlässigen Maschinen.,began withdrawing the not very reliable engines as early as 1942.
+RS-125-004,retired,last by 1975,,1975,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1029,Wikipedia,1975 mit dem Abstellen der 1073.03 und 1073.14 abgeschlossen.,completed in 1975 when 1073.03 and 1073.14 were laid up.
+RS-125-004,replaced_by,"BBÖ 1170, on the Salzkammergut line",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1029,Wikipedia,wurden dort aufgrund der engen Bogenradien bald von der Reihe 1170 verdrängt,were soon displaced there by class 1170 because of the tight curves
+RS-125-004,why_replaced,tight curves on the Salzkammergut line,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1029,Wikipedia,wurden dort aufgrund der engen Bogenradien bald von der Reihe 1170 verdrängt,were soon displaced there by class 1170 because of the tight curves
+RS-125-004,survivors_today,"1073.08 and 1073.20, owned by ÖGEG (page copy of 2026-12-07)",,2026,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1029,Wikipedia,"Die einzigen erhalten gebliebenen Lokomotiven, 1073.08 und 20, befinden sich heute im Besitz","The only surviving locomotives, 1073.08 and 20, are today owned by [ÖGEG]"
+RS-125-005,name,BBÖ 1080 and 1080.1 (ÖBB 1080 and 1180),,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1080,Wikipedia,Die BBÖ 1080 und BBÖ 1080.1 waren elektrische Lokomotiven der Österreichischen Bundesbahnen BBÖ.,The BBÖ 1080 and BBÖ 1080.1 were electric locomotives of the Austrian Federal Railways BBÖ.
+RS-125-005,kind,electric,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1080,Wikipedia,Die BBÖ 1080 und BBÖ 1080.1 waren elektrische Lokomotiven der Österreichischen Bundesbahnen BBÖ.,The BBÖ 1080 and BBÖ 1080.1 were electric locomotives of the Austrian Federal Railways BBÖ.
+RS-125-005,country,Austria,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1080,Wikipedia,Die BBÖ 1080 und BBÖ 1080.1 waren elektrische Lokomotiven der Österreichischen Bundesbahnen BBÖ.,The BBÖ 1080 and BBÖ 1080.1 were electric locomotives of the Austrian Federal Railways BBÖ.
+RS-125-005,railroad,"Austrian Federal Railways (BBÖ, later ÖBB)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1080,Wikipedia,Die BBÖ 1080 und BBÖ 1080.1 waren elektrische Lokomotiven der Österreichischen Bundesbahnen BBÖ.,The BBÖ 1080 and BBÖ 1080.1 were electric locomotives of the Austrian Federal Railways BBÖ.
+RS-125-005,maker,"Siemens-Schuckert, Vienna (electrical) and Krauss, Linz (mechanical)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1080,Wikipedia,von Siemens-Schuckert Wien (elektrischer Teil) und Krauss in Linz (mechanischer Teil) gefertigt,made by Siemens-Schuckert Vienna (electrical part) and Krauss in Linz (mechanical part)
+RS-125-005,first_built,1924,,1924,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1080,Wikipedia,in den Jahren 1924 und 1925 geliefert wurde,was delivered in the years 1924 and 1925
+RS-125-005,last_built,1929,,1929,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1080,Wikipedia,Im Jahre 1929 wurde eine zehnte Maschine geliefert.,In 1929 a tenth engine was delivered.
+RS-125-005,number_built,20 class 1080,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1080,Wikipedia,Die BBÖ gab 20 Lokomotiven in Auftrag,The BBÖ ordered 20 locomotives
+RS-125-005,number_built,10 class 1080.1,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1080,Wikipedia,BBÖ 1080.1: 10,
+RS-125-005,wheel_arrangement,E,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1080,Wikipedia,E,
+RS-125-005,track_gauge,"1,435 mm",mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1080,Wikipedia,1435 mm (Normalspur),1435 mm (standard gauge)
+RS-125-005,length,"12,850 mm (1080); 12,750 mm (1080.1), over buffers",mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1080,Wikipedia,12.850 mm / 12.750 mm,
+RS-125-005,weight,"77 t (1080); 81 t (1080.1), in working order (Dienstmasse)",t,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1080,Wikipedia,77 t / 81 t,
+RS-125-005,power,"one-hour 1,020 kW at 32 km/h (1080)",kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1080,Wikipedia,1020 kW / 32 km/h,
+RS-125-005,power,"one-hour 1,300 kW at 36 km/h (1080.1)",kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1080,Wikipedia,1300 kW / 36 km/h,
+RS-125-005,power,continuous 840 kW at 46 km/h (1080),kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1080,Wikipedia,840 kW / 46 km/h,
+RS-125-005,power,"continuous 1,000 kW at 41 km/h (1080.1)",kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1080,Wikipedia,1000 kW / 41 km/h,
+RS-125-005,pulling_force,starting: 193 kN (1080); 200 kN (1080.1),kN,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1080,Wikipedia,193 kN / 200 kN,
+RS-125-005,top_speed,maximum: 50 km/h (source does not say design or service),km/h,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1080,Wikipedia,50 km/h,
+RS-125-005,fuel_or_current,"electric, 15 kV, 16 2/3 Hz AC (overhead line)",kV,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1080,Wikipedia,15 kV / 16 2⁄3 Hz,
+RS-125-005,what_it_pulled,"goods trains, on the Arlberg ramps",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1080,Wikipedia,Die BBÖ benötigte elektrische Güterzuglokomotiven für die Arlbergbahnrampenstrecken,The BBÖ needed electric goods locomotives for the Arlberg line ramps
+RS-125-005,retired,by 1993,,1993,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1080,Wikipedia,Am 1. Juni 1993 wurden die letzten Vertreterinnen der Reihe 1180,On 1 June 1993 the last members of class 1180 were [withdrawn]
+RS-125-005,replaced_by,stronger and faster locomotives (classes not named),,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1080,Wikipedia,von stärkeren und schnelleren Lokomotiven aus dem Streckendienst verdrängt und im Verschub eingesetzt,displaced from line service by stronger and faster locomotives and used in shunting
+RS-125-005,why_replaced,low top speed and outdated technology,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1080,Wikipedia,auf Grund der niedrigen Höchstgeschwindigkeit und der veralteten Technik,because of the low top speed and the outdated technology
+RS-125-005,survivors_today,"yes; the page lists five, among them 1080.01 at Strasshof and 1180.09 at Bludenz (page copy of 2026-12-26)",,2026,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1080,Wikipedia,Folgende Lokomotiven sind bis heute erhalten geblieben:,The following locomotives survive to this day:
+RS-125-005,survivors_today,1080.01 at Strasshof,,2026,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1080,Wikipedia,1080.01,
+RS-125-005,survivors_today,1180.09 at Bludenz,,2026,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1080,Wikipedia,1180.09,
+RS-125-006,name,BBÖ 1570,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1570,Wikipedia,Die BBÖ 1570 waren elektrische Lokomotiven der Österreichischen Bundesbahnen BBÖ,The BBÖ 1570 were electric locomotives of the Austrian Federal Railways BBÖ
+RS-125-006,kind,electric,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1570,Wikipedia,Die BBÖ 1570 waren elektrische Lokomotiven der Österreichischen Bundesbahnen BBÖ,The BBÖ 1570 were electric locomotives of the Austrian Federal Railways BBÖ
+RS-125-006,country,Austria,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1570,Wikipedia,Die BBÖ 1570 waren elektrische Lokomotiven der Österreichischen Bundesbahnen BBÖ,The BBÖ 1570 were electric locomotives of the Austrian Federal Railways BBÖ
+RS-125-006,railroad,"Austrian Federal Railways (BBÖ, later ÖBB)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1570,Wikipedia,Die BBÖ 1570 waren elektrische Lokomotiven der Österreichischen Bundesbahnen BBÖ,The BBÖ 1570 were electric locomotives of the Austrian Federal Railways BBÖ
+RS-125-006,maker,"Siemens-Schuckert, Vienna and Krauss, Linz (mechanical part)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1570,Wikipedia,"Siemens-Schuckert/Wien, Krauss/Linz","Siemens-Schuckert/Vienna, Krauss/Linz"
+RS-125-006,maker,"Siemens-Schuckert, Vienna and Krauss, Linz (mechanical part)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1570,Wikipedia,der mechanische Teil von Krauss in Linz gebaut wurde,the mechanical part was built by Krauss in Linz
+RS-125-006,first_built,1925,,1925,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1570,Wikipedia,Die vier Lokomotiven wurden 1925 geliefert,The four locomotives were delivered in 1925
+RS-125-006,last_built,1925,,1925,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1570,Wikipedia,Die vier Lokomotiven wurden 1925 geliefert,The four locomotives were delivered in 1925
+RS-125-006,number_built,4,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1570,Wikipedia,Die vier Lokomotiven wurden 1925 geliefert,The four locomotives were delivered in 1925
+RS-125-006,wheel_arrangement,(1A)'Bo(A1)',,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1570,Wikipedia,(1A)'Bo(A1)',
+RS-125-006,track_gauge,"1,435 mm",mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1570,Wikipedia,1435 mm (Normalspur),1435 mm (standard gauge)
+RS-125-006,length,"14,100 mm over buffers",mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1570,Wikipedia,14.100 mm,
+RS-125-006,weight,94 t in working order (Dienstmasse),t,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1570,Wikipedia,94 t,
+RS-125-006,power,"1,600 kW at 66 km/h (one-hour)",kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1570,Wikipedia,1600 kW / 66 km/h,
+RS-125-006,power,"1,320 kW at 76 km/h (continuous)",kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1570,Wikipedia,1320 kW / 76 km/h,
+RS-125-006,pulling_force,starting: 165 kN,kN,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1570,Wikipedia,165 kN,
+RS-125-006,top_speed,maximum: 85 km/h (source does not say design or service),km/h,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1570,Wikipedia,85 km/h,
+RS-125-006,fuel_or_current,"electric, 15 kV, 16 2/3 Hz AC (overhead line)",kV,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1570,Wikipedia,15 kV / 16 2⁄3 Hz,
+RS-125-006,known_faults,motor and drive lubrication needed constant watching; oil use said to be high,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1570,Wikipedia,Die Schmierung der Motoren und des unter Öl laufenden Antriebes musste allerdings ständig überwacht werden,"The lubrication of the motors and of the oil-bath drive, however, had to be watched constantly"
+RS-125-006,known_faults,motor and drive lubrication needed constant watching; oil use said to be high,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1570,Wikipedia,Der Ölverbrauch soll beträchtlich gewesen sein.,Oil consumption is said to have been considerable.
+RS-125-006,retired,by 1978,,1978,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1570,Wikipedia,Alle vier Loks wurden bis 1978 ausgemustert,All four locomotives were withdrawn by 1978
+RS-125-006,survivors_today,"1570.01, not in working order, at the Strasshof railway museum (page copy of 2026-12-06)",,2026,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1570,Wikipedia,befindet sich nicht betriebsfähig im Eisenbahnmuseum Strasshof,"is in the Strasshof railway museum, not in working order"
+RS-125-007,name,BBÖ 1670 and 1670.1,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1670,Wikipedia,waren elektrische Lokomotiven der Österreichischen Bundesbahnen BBÖ.,were electric locomotives of the Austrian Federal Railways BBÖ.
+RS-125-007,kind,electric,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1670,Wikipedia,waren elektrische Lokomotiven der Österreichischen Bundesbahnen BBÖ.,were electric locomotives of the Austrian Federal Railways BBÖ.
+RS-125-007,country,Austria,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1670,Wikipedia,waren elektrische Lokomotiven der Österreichischen Bundesbahnen BBÖ.,were electric locomotives of the Austrian Federal Railways BBÖ.
+RS-125-007,railroad,"Austrian Federal Railways (BBÖ, later ÖBB)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1670,Wikipedia,waren elektrische Lokomotiven der Österreichischen Bundesbahnen BBÖ.,were electric locomotives of the Austrian Federal Railways BBÖ.
+RS-125-007,maker,"Siemens-Schuckert, Vienna; mechanical parts by Krauss, Linz and Lokomotivfabrik Floridsdorf (WLF)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1670,Wikipedia,"Siemens-Schuckert/Wien, Krauss/Linz & WLF",
+RS-125-007,maker,"Siemens-Schuckert, Vienna; mechanical parts by Krauss, Linz and Lokomotivfabrik Floridsdorf (WLF)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1670,Wikipedia,der mechanische Teil der ersten 24 Lokomotiven wurde von Krauss in Linz gefertigt,the mechanical part of the first 24 locomotives was made by Krauss in Linz
+RS-125-007,first_built,1928,,1928,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1670,Wikipedia,"1928–29, 1932",
+RS-125-007,last_built,1932 (class 1670.1),,1932,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1670,Wikipedia,"1928–29, 1932",
+RS-125-007,number_built,29 class 1670,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1670,Wikipedia,Die insgesamt 29 Maschinen wurden in Innsbruck stationiert.,The 29 engines in total were stationed in Innsbruck.
+RS-125-007,number_built,5 class 1670.1,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1670,Wikipedia,BBÖ 1670.101–105,
+RS-125-007,wheel_arrangement,(1A)'Bo(A1)',,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1670,Wikipedia,(1A)’Bo(A1)’,
+RS-125-007,track_gauge,"1,435 mm",mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1670,Wikipedia,1435 mm (Normalspur),1435 mm (standard gauge)
+RS-125-007,length,"14,460 mm (1670); 14,684 mm (1670.1), over buffers",mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1670,Wikipedia,14.460 mm / 14.684 mm,
+RS-125-007,weight,107 t (1670),t,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1670,Wikipedia,107 t,
+RS-125-007,weight,112 t (1670.1),t,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1670,Wikipedia,(112 t bei Reihe 1670.1),(112 t for class 1670.1)
+RS-125-007,power,"2,350 kW at 66 km/h (one-hour)",kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1670,Wikipedia,2350 kW / 66 km/h,
+RS-125-007,power,"2,150 kW at 72 km/h (continuous)",kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1670,Wikipedia,2150 kW / 72 km/h,
+RS-125-007,pulling_force,starting: 185 kN (1670); 190 kN (1670.1),kN,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1670,Wikipedia,185 kN / 190 kN,
+RS-125-007,top_speed,maximum: 100 km/h (source does not say design or service),km/h,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1670,Wikipedia,100 km/h,
+RS-125-007,fuel_or_current,"electric, 15 kV, 16 2/3 Hz AC (overhead line)",kV,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1670,Wikipedia,15 kV / 16 2⁄3 Hz,
+RS-125-007,known_faults,very light construction caused much damage to mechanical and electrical parts,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1670,Wikipedia,Der extreme Leichtbau bewirkte allerdings viele Schäden sowohl am mechanischen als auch am elektrischen Teil,"The extremely light construction, however, caused much damage to both the mechanical and the electrical part"
+RS-125-007,retired,last ones in 1983,,1983,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1670,Wikipedia,Die letzten Fahrzeuge wurden 1983 ausgemustert.,The last vehicles were withdrawn in 1983.
+RS-125-007,replaced_by,"ÖBB 1018, 1010 and 1042 (in express service)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1670,Wikipedia,"wurden sie nach und nach von jüngeren Baureihen wie 1018, 1010 und 1042 verdrängt","they were gradually displaced by newer classes such as 1018, 1010 and 1042"
+RS-125-007,survivors_today,1670.09,,2026,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1670,Wikipedia,1670.09 ist im Besitz der ÖGEG in Salzburg,1670.09 is owned by ÖGEG in Salzburg
+RS-125-007,survivors_today,1670.25,,2026,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1670,Wikipedia,1670.25 im Eisenbahnmuseum Strasshof,1670.25 at the Strasshof railway museum
+RS-125-007,survivors_today,1670.104,,2026,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1670,Wikipedia,1670.104 befindet sich im Besitz des Vereins Historische Elektrolokomotiven Bludenz,1670.104 is owned by the Bludenz historic electric locomotive society
+RS-125-008,name,BBÖ 1170 (ÖBB 1045),,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170,Wikipedia,Die Baureihe 1170 waren elektrisch angetriebene Lokomotiven der Österreichischen Bundesbahnen,Class 1170 were electrically driven locomotives of the Austrian Federal Railways
+RS-125-008,kind,electric,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170,Wikipedia,Die Baureihe 1170 waren elektrisch angetriebene Lokomotiven der Österreichischen Bundesbahnen,Class 1170 were electrically driven locomotives of the Austrian Federal Railways
+RS-125-008,country,Austria,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170,Wikipedia,Die Baureihe 1170 waren elektrisch angetriebene Lokomotiven der Österreichischen Bundesbahnen,Class 1170 were electrically driven locomotives of the Austrian Federal Railways
+RS-125-008,railroad,"Austrian Federal Railways (BBÖ, later ÖBB)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170,Wikipedia,Die Baureihe 1170 waren elektrisch angetriebene Lokomotiven der Österreichischen Bundesbahnen,Class 1170 were electrically driven locomotives of the Austrian Federal Railways
+RS-125-008,maker,"ELIN, Vienna (electrical); Wiener Neustadt and Floridsdorf locomotive works (mechanical)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170,Wikipedia,"ELIN/Wien, Wr. Neustadt & Floridsdorf",
+RS-125-008,maker,"ELIN, Vienna (electrical); Wiener Neustadt and Floridsdorf locomotive works (mechanical)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170,Wikipedia,Der elektrische Teil wurde 1927 von ELIN in Wien geliefert.,The electrical part was supplied in 1927 by ELIN in Vienna.
+RS-125-008,first_built,1927,,1927,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170,Wikipedia,1927–29,
+RS-125-008,last_built,1929,,1929,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170,Wikipedia,1927–29,
+RS-125-008,number_built,14,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170,Wikipedia,Von vierzehn Loks sind fünf erhalten.,Of fourteen engines five are preserved.
+RS-125-008,number_built,first 10 for the Salzkammergut line,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170,Wikipedia,Die ersten zehn Lokomotiven waren für die Salzkammergutbahn gedacht,The first ten locomotives were intended for the Salzkammergut line
+RS-125-008,number_built,last 4 for the Mittenwald line,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170,Wikipedia,die restlichen vier für die Mittenwaldbahn,the remaining four for the Mittenwald Railway
+RS-125-008,wheel_arrangement,Bo'Bo',,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170,Wikipedia,Bo'Bo',
+RS-125-008,track_gauge,"1,435 mm",mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170,Wikipedia,1435 mm (Normalspur),1435 mm (standard gauge)
+RS-125-008,length,"10,400 mm over buffers",mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170,Wikipedia,10.400 mm,
+RS-125-008,weight,61 t in working order (Dienstmasse),t,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170,Wikipedia,61 t,
+RS-125-008,power,"1,140 kW at 40 km/h (one-hour)",kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170,Wikipedia,1140 kW bei 40 km/h,
+RS-125-008,power,960 kW at 48 km/h (continuous),kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170,Wikipedia,960 kW bei 48 km/h,
+RS-125-008,pulling_force,starting: 153 kN,kN,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170,Wikipedia,153 kN,
+RS-125-008,top_speed,maximum: 60 km/h (source does not say design or service),km/h,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170,Wikipedia,60 km/h,
+RS-125-008,fuel_or_current,"electric, 15 kV, 16 2/3 Hz AC (overhead line)",kV,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170,Wikipedia,15 kV 16 2⁄3 Hz,
+RS-125-008,retired,last one in 1994,,1994,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170,Wikipedia,Die letzte Maschine wurde bei den ÖBB 1994 ausgemustert.,The last engine was withdrawn by the ÖBB in 1994.
+RS-125-008,survivors_today,5 of 14 (page copy of 2026-11-05),,2026,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170,Wikipedia,Von vierzehn Loks sind fünf erhalten.,Of fourteen engines five are preserved.
+RS-125-009,name,BBÖ 1170.1 (ÖBB 1145),,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170.1,Wikipedia,Die BBÖ 1170.1 war eine elektrisch angetriebene Lokomotivreihe der BBÖ.,The BBÖ 1170.1 was an electrically driven locomotive class of the BBÖ.
+RS-125-009,kind,electric,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170.1,Wikipedia,Die BBÖ 1170.1 war eine elektrisch angetriebene Lokomotivreihe der BBÖ.,The BBÖ 1170.1 was an electrically driven locomotive class of the BBÖ.
+RS-125-009,country,Austria,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170.1,Wikipedia,fast immer in Innsbruck stationiert,almost always stationed in Innsbruck
+RS-125-009,railroad,"Austrian Federal Railways (BBÖ, later ÖBB)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170.1,Wikipedia,Die BBÖ 1170.1 war eine elektrisch angetriebene Lokomotivreihe der BBÖ.,The BBÖ 1170.1 was an electrically driven locomotive class of the BBÖ.
+RS-125-009,maker,"ELIN, Vienna (electrical); Krauss, Linz and Floridsdorf (mechanical)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170.1,Wikipedia,"ELIN/Wien, Krauss/Linz & Floridsdorf",
+RS-125-009,first_built,1929,,1929,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170.1,Wikipedia,"1929–1931, 1966",
+RS-125-009,last_built,1931 (one more put together in 1966),,1931,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170.1,Wikipedia,"1929–1931, 1966",
+RS-125-009,number_built,15 for the BBÖ,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170.1,Wikipedia,Der mechanische Teil der 15 von ELIN in Wien (elektrischer Teil) gelieferten Maschinen,The mechanical part of the 15 engines supplied by ELIN in Vienna (electrical part)
+RS-125-009,number_built,1 later build for the ÖBB,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170.1,Wikipedia,12 (von BBÖ) + 1 (Nachbau),12 (from BBÖ) + 1 (later build)
+RS-125-009,wheel_arrangement,Bo'Bo',,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170.1,Wikipedia,Bo'Bo',
+RS-125-009,track_gauge,"1,435 mm",mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170.1,Wikipedia,1435 mm (Normalspur),1435 mm (standard gauge)
+RS-125-009,length,"11,880 mm over buffers",mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170.1,Wikipedia,11.880 mm,
+RS-125-009,weight,70.6 t in working order (Dienstmasse),t,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170.1,Wikipedia,"70,6 t",
+RS-125-009,power,"1,300 kW at 44 km/h (one-hour)",kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170.1,Wikipedia,1300 kW / 44 km/h,
+RS-125-009,power,"1,100 kW at 48 km/h (continuous)",kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170.1,Wikipedia,1100 kW / 48 km/h,
+RS-125-009,pulling_force,starting: 180 kN,kN,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170.1,Wikipedia,180 kN,
+RS-125-009,top_speed,maximum: 70 km/h (source does not say design or service),km/h,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170.1,Wikipedia,70 km/h,
+RS-125-009,fuel_or_current,"electric, 15 kV, 16 2/3 Hz AC (overhead line)",kV,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170.1,Wikipedia,15 kV / 16 2⁄3 Hz,
+RS-125-009,what_it_pulled,light goods trains and pilot work on the Brenner north ramp,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170.1,Wikipedia,Sie wurden aber auch im leichten Güterzugsdienst und als Vorspann auf der Brennernordrampe eingesetzt.,"They were, however, also used on light goods work and as pilot engines on the Brenner north ramp."
+RS-125-009,what_it_pulled,planned for light passenger trains,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170.1,Wikipedia,für den leichten Personenzugverkehr eingesetzt werden,be used for light passenger traffic
+RS-125-009,retired,last one on 1 November 1990,,1990,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170.1,Wikipedia,wurde am 1. November 1990 ausgemustert,was withdrawn on 1 November 1990
+RS-125-009,survivors_today,1145.02 as a museum engine,,2026,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170.1,Wikipedia,Die 1145.02 blieb als Museumslok erhalten.,1145.02 was kept as a museum locomotive.
+RS-125-009,survivors_today,1145.09 for spare parts,,2026,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1170.1,Wikipedia,1145.09 blieb als Ersatzteilspender erhalten.,1145.09 was kept as a source of spare parts.
+RS-125-010,name,BBÖ 1170.2 (ÖBB 1245),,,https://en.wikipedia.org/wiki/BB%C3%96_1170.2,Wikipedia,"The BBÖ class 1170.2 (later DRB class E 45.2, then ÖBB class 1245)",
+RS-125-010,kind,electric,,,https://en.wikipedia.org/wiki/BB%C3%96_1170.2,Wikipedia,The electrical part was jointly taken over by all major electrical companies,
+RS-125-010,country,Austria,,,https://en.wikipedia.org/wiki/BB%C3%96_1170.2,Wikipedia,"The only remaining Austrian locomotive manufacturer, Lokomotivfabrik Floridsdorf, supplied the mechanical part",
+RS-125-010,railroad,Austrian Federal Railways (BBÖ); later DRB and ÖBB,,,https://en.wikipedia.org/wiki/BB%C3%96_1170.2,Wikipedia,"The BBÖ class 1170.2 (later DRB class E 45.2, then ÖBB class 1245)",
+RS-125-010,maker,"ABES group (AEG, Brown Boveri, ELIN, Siemens-Schuckert) and Lokomotivfabrik Floridsdorf",,,https://en.wikipedia.org/wiki/BB%C3%96_1170.2,Wikipedia,"ABES (AEG, Brown Boveri, ELIN, Siemens-Schuckert), Floridsdorf",
+RS-125-010,first_built,1934,,1934,https://en.wikipedia.org/wiki/BB%C3%96_1170.2,Wikipedia,"Initially, eight locomotives of this class were delivered between 1934 and 1936.",
+RS-125-010,last_built,1939,,1939,https://en.wikipedia.org/wiki/BB%C3%96_1170.2,Wikipedia,1934–1939,
+RS-125-010,number_built,41 (all of the class),,,https://en.wikipedia.org/wiki/BB%C3%96_1170.2,Wikipedia,a total of 41 locomotives of this class built,
+RS-125-010,wheel_arrangement,Bo'Bo',,,https://en.wikipedia.org/wiki/BB%C3%96_1170.2,Wikipedia,Bo'Bo',
+RS-125-010,track_gauge,"1,435 mm",mm,,https://en.wikipedia.org/wiki/BB%C3%96_1170.2,Wikipedia,1435 mm,
+RS-125-010,length,"12,920 mm over beams",mm,,https://en.wikipedia.org/wiki/BB%C3%96_1170.2,Wikipedia,12920 mm,
+RS-125-010,weight,83 t (service weight),t,,https://en.wikipedia.org/wiki/BB%C3%96_1170.2,Wikipedia,83 t,
+RS-125-010,power,"1,840 kW at 56 km/h (one-hour)",kW,,https://en.wikipedia.org/wiki/BB%C3%96_1170.2,Wikipedia,1840 kW at 56 km/h,
+RS-125-010,power,"1,700 kW at 58 km/h (continuous)",kW,,https://en.wikipedia.org/wiki/BB%C3%96_1170.2,Wikipedia,1700 kW at 58 km/h,
+RS-125-010,pulling_force,starting: 200 kN,kN,,https://en.wikipedia.org/wiki/BB%C3%96_1170.2,Wikipedia,200 kN,
+RS-125-010,top_speed,maximum: 80 km/h (source does not say design or service),km/h,,https://en.wikipedia.org/wiki/BB%C3%96_1170.2,Wikipedia,80 km/h,
+RS-125-010,fuel_or_current,"electric, 15 kV, 16 2/3 Hz AC (pantograph)",kV,,https://en.wikipedia.org/wiki/BB%C3%96_1170.2,Wikipedia,15 kV / 16+2⁄3 Hz,
+RS-125-010,what_it_pulled,"general traffic, mainly on the Tauern line",,,https://en.wikipedia.org/wiki/BB%C3%96_1170.2,Wikipedia,general purpose engines for a hilly route,
+RS-125-010,what_it_pulled,"general traffic, mainly on the Tauern line",,,https://en.wikipedia.org/wiki/BB%C3%96_1170.2,Wikipedia,Their primary area of operation was the Tauern Railway.,
+RS-125-010,retired,by 1995,,1995,https://en.wikipedia.org/wiki/BB%C3%96_1170.2,Wikipedia,The locomotives were taken out of service by 1995.,
+RS-125-010,survivors_today,"several, kept by private clubs (page copy of 2026-12-21)",,2026,https://en.wikipedia.org/wiki/BB%C3%96_1170.2,Wikipedia,Several examples of the class 1245 have been purchased by private clubs and are preserved by volunteers.,
+RS-125-011,name,BBÖ 1070 and 1070.1 (ÖBB 1061 and 1161),,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,Die BBÖ 1070 und BBÖ 1070.1 waren elektrisch angetriebene Verschub-Lokomotivreihen der BBÖ.,The BBÖ 1070 and BBÖ 1070.1 were electrically driven shunting locomotive classes of the BBÖ.
+RS-125-011,kind,electric,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,Die BBÖ 1070 und BBÖ 1070.1 waren elektrisch angetriebene Verschub-Lokomotivreihen der BBÖ.,The BBÖ 1070 and BBÖ 1070.1 were electrically driven shunting locomotive classes of the BBÖ.
+RS-125-011,country,Austria,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,Die BBÖ bestellten im Jahre 1925 drei derartige Lokomotiven bei AEG in Wien (elektrischer Teil),In 1925 the BBÖ ordered three such locomotives from AEG in Vienna (electrical part)
+RS-125-011,railroad,"Austrian Federal Railways (BBÖ, later ÖBB)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,Die BBÖ 1070 und BBÖ 1070.1 waren elektrisch angetriebene Verschub-Lokomotivreihen der BBÖ.,The BBÖ 1070 and BBÖ 1070.1 were electrically driven shunting locomotive classes of the BBÖ.
+RS-125-011,maker,"Lokomotivfabrik Floridsdorf (mechanical); electrical parts by AEG or ELIN, Vienna (the page names both)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,"ELIN/Wien, Floridsdorf",
+RS-125-011,maker,"Lokomotivfabrik Floridsdorf (mechanical); electrical parts by AEG or ELIN, Vienna (the page names both)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,Die BBÖ bestellten im Jahre 1925 drei derartige Lokomotiven bei AEG in Wien (elektrischer Teil),In 1925 the BBÖ ordered three such locomotives from AEG in Vienna (electrical part)
+RS-125-011,first_built,1926,,1926,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,Die Ablieferung der Maschinen an die BBÖ erfolgte im Jahre 1926.,The engines were delivered to the BBÖ in 1926.
+RS-125-011,last_built,1941,,1941,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,In den Jahren 1940 und 1941 wurden sechs weitere Lokomotiven der Reihe E 61.1 beschafft.,In 1940 and 1941 six more locomotives of class E 61.1 were bought.
+RS-125-011,number_built,5 class 1070,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,BBÖ 1070.01–05,
+RS-125-011,number_built,16 class 1070.1,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,BBÖ 1070.101–116,
+RS-125-011,number_built,6 more in 1940/41,,1941,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,In den Jahren 1940 und 1941 wurden sechs weitere Lokomotiven der Reihe E 61.1 beschafft.,In 1940 and 1941 six more locomotives of class E 61.1 were bought.
+RS-125-011,wheel_arrangement,D,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,D,
+RS-125-011,track_gauge,"1,435 mm",mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,1435 mm (Normalspur),1435 mm (standard gauge)
+RS-125-011,length,"9,990 mm (1070)",mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,9.990 mm,
+RS-125-011,length,"10,500 mm (1070.1)",mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,10.500 mm,
+RS-125-011,weight,55 t (1070),t,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,55 t,
+RS-125-011,weight,56 t (1070.1),t,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,56 t,
+RS-125-011,power,one-hour 720 kW at 31 km/h (1070),kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,720 kW/31 km/h,
+RS-125-011,power,one-hour 750 kW at 31 km/h (1070.1),kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,750 kW/31 km/h,
+RS-125-011,power,continuous 540 kW at 37 km/h (1070),kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,540 kW/37 km/h,
+RS-125-011,power,continuous 560 kW at 36 km/h (1070.1),kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,560 kW/36 km/h,
+RS-125-011,pulling_force,137 kN (1070),kN,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,137 kN,
+RS-125-011,pulling_force,140 kN (1070.1),kN,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,140 kN,
+RS-125-011,top_speed,maximum: 40 km/h (source does not say design or service),km/h,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,40 km/h,
+RS-125-011,fuel_or_current,"electric, 15 kV, 16 2/3 Hz AC (overhead line)",kV,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,15 kV / 16 2⁄3 Hz,
+RS-125-011,what_it_pulled,shunting work,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,Die BBÖ 1070 und BBÖ 1070.1 waren elektrisch angetriebene Verschub-Lokomotivreihen der BBÖ.,The BBÖ 1070 and BBÖ 1070.1 were electrically driven shunting locomotive classes of the BBÖ.
+RS-125-011,retired,class 1061 on 1 April 1993; class 1161 by 1994,,1994,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,wurde am 1. April 1993 ausgemustert; die Ausmusterung der Reihe 1161 erfolgte bis 1994.,was withdrawn on 1 April 1993; class 1161 was withdrawn by 1994.
+RS-125-011,survivors_today,"yes; the page lists five, among them 1061.002 and 1161.012 (page checked 2026-12-27)",,2026,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1070,Wikipedia,Folgende Lokomotiven sind bis heute erhalten geblieben:,The following locomotives survive to this day:
+RS-125-012,name,BBÖ 1082.01 (DR E 88 301),,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1082,Wikipedia,Die 1082.01 war eine Elektrolokomotive für den Betrieb mit 15 kV Fahrleitungsspannung bei 16 2⁄3 Hertz,1082.01 was an electric locomotive for running on 15 kV contact-wire voltage at 16 2/3 Hertz
+RS-125-012,name,BBÖ 1082.01 (DR E 88 301),,1938,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1082,Wikipedia,Die Deutsche Reichsbahn ordnete die Lokomotive 1938 als E 88 301 ein,The Deutsche Reichsbahn classed the locomotive as E 88 301 in 1938
+RS-125-012,kind,electric,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1082,Wikipedia,Die 1082.01 war eine Elektrolokomotive für den Betrieb mit 15 kV Fahrleitungsspannung bei 16 2⁄3 Hertz,1082.01 was an electric locomotive for running on 15 kV contact-wire voltage at 16 2/3 Hertz
+RS-125-012,country,Austria,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1082,Wikipedia,"wurde zunächst in Salzburg, später in Bludenz stationiert","was stationed first in Salzburg, later in Bludenz"
+RS-125-012,railroad,tried on the BBÖ but not taken over by it; Deutsche Reichsbahn from 1938,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1082,Wikipedia,Deshalb wurde die Lok nicht von den BBÖ übernommen.,For that reason the engine was not taken over by the BBÖ.
+RS-125-012,railroad,tried on the BBÖ but not taken over by it; Deutsche Reichsbahn from 1938,,1938,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1082,Wikipedia,Die Deutsche Reichsbahn ordnete die Lokomotive 1938 als E 88 301 ein,The Deutsche Reichsbahn classed the locomotive as E 88 301 in 1938
+RS-125-012,maker,Österreichische Siemens-Schuckert-Werke (electrical) and Lokomotivfabrik Floridsdorf (mechanical),,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1082,Wikipedia,Während die elektrische Ausrüstung von den ÖSSW geliefert wurde,While the electrical equipment was supplied by the ÖSSW
+RS-125-012,maker,Österreichische Siemens-Schuckert-Werke (electrical) and Lokomotivfabrik Floridsdorf (mechanical),,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1082,Wikipedia,kam der mechanische Teil von der Lokomotivfabrik Floridsdorf.,the mechanical part came from the Floridsdorf locomotive works.
+RS-125-012,first_built,1931,,1931,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1082,Wikipedia,1931,
+RS-125-012,last_built,1931,,1931,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1082,Wikipedia,1931,
+RS-125-012,number_built,1,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1082,Wikipedia,1082.01,
+RS-125-012,wheel_arrangement,1'E1',,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1082,Wikipedia,1'E1',
+RS-125-012,track_gauge,"1,435 mm",mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1082,Wikipedia,1435 mm (Normalspur),1435 mm (standard gauge)
+RS-125-012,length,"15,654 mm over buffers",mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1082,Wikipedia,15.654 mm,
+RS-125-012,weight,118.5 t in working order (Dienstmasse),t,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1082,Wikipedia,"118,5 t",
+RS-125-012,power,"1,325 kW at 36.5 km/h (one-hour)",kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1082,Wikipedia,"1325 kW (bei 36,5 km/h)",
+RS-125-012,power,"1,178 kW at 37.5 km/h (continuous)",kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1082,Wikipedia,"1178 kW (bei 37,5 km/h)",
+RS-125-012,pulling_force,starting: 215 kN,kN,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1082,Wikipedia,215 kN,
+RS-125-012,top_speed,maximum: 60 km/h (source does not say design or service),km/h,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1082,Wikipedia,60 km/h,
+RS-125-012,fuel_or_current,"electric, 15 kV, 16 2/3 Hz AC overhead line, changed on board by a rotary converter",kV,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1082,Wikipedia,Die 1082.01 war eine Elektrolokomotive für den Betrieb mit 15 kV Fahrleitungsspannung bei 16 2⁄3 Hertz,1082.01 was an electric locomotive for running on 15 kV contact-wire voltage at 16 2/3 Hertz
+RS-125-012,fuel_or_current,"electric, 15 kV, 16 2/3 Hz AC overhead line, changed on board by a rotary converter",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1082,Wikipedia,"Ursprünglich war geplant, die letzte Maschine der Reihe 1080.1 mit diesem rotierenden Umformer auszustatten.",It was first planned to fit this rotary converter to the last engine of class 1080.1.
+RS-125-012,known_faults,complicated converter equipment that needed constant attention,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1082,Wikipedia,Der komplizierte Aufbau der Umformeranlage und deren Regelung bedingte allerdings eine ständige Betreuung,"The complicated converter plant and its control, however, required constant attention"
+RS-125-012,retired,March 1941,,1941,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1082,Wikipedia,musterte sie aber bereits im März 1941 aus.,but withdrew it as early as March 1941.
+RS-125-012,retired,then rebuilt as a snow plough,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1082,Wikipedia,Sie wurde anschließend in einen Klima-Schneepflug umgebaut.,It was afterwards rebuilt as a Klima snow plough.
+RS-125-013,name,BBÖ 1470.001,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1470,Wikipedia,Die BBÖ 1470.001 war eine elektrische Lokomotive der Österreichischen Bundesbahnen BBÖ,The BBÖ 1470.001 was an electric locomotive of the Austrian Federal Railways BBÖ
+RS-125-013,kind,electric,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1470,Wikipedia,Die BBÖ 1470.001 war eine elektrische Lokomotive der Österreichischen Bundesbahnen BBÖ,The BBÖ 1470.001 was an electric locomotive of the Austrian Federal Railways BBÖ
+RS-125-013,country,Austria,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1470,Wikipedia,Die BBÖ 1470.001 war eine elektrische Lokomotive der Österreichischen Bundesbahnen BBÖ,The BBÖ 1470.001 was an electric locomotive of the Austrian Federal Railways BBÖ
+RS-125-013,railroad,"Austrian Federal Railways (BBÖ), on trial only",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1470,Wikipedia,Die BBÖ 1470.001 war eine elektrische Lokomotive der Österreichischen Bundesbahnen BBÖ,The BBÖ 1470.001 was an electric locomotive of the Austrian Federal Railways BBÖ
+RS-125-013,maker,"Lokomotivfabrik Floridsdorf (mechanical) and Ganz & Co., Budapest (electrical)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1470,Wikipedia,Der mechanische Teil wurde von der Lokomotivfabrik Floridsdorf gefertigt,The mechanical part was made by the Floridsdorf locomotive works
+RS-125-013,maker,"Lokomotivfabrik Floridsdorf (mechanical) and Ganz & Co., Budapest (electrical)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1470,Wikipedia,Ganz & Co. in Budapest baute unter der Leitung von Kandó im Jahre 1923 eine Versuchslokomotive,Under Kandó's direction Ganz & Co. in Budapest built a test locomotive in 1923
+RS-125-013,designer,"Kálmán Kandó (converter system, at Ganz)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1470,Wikipedia,Ganz & Co. in Budapest baute unter der Leitung von Kandó im Jahre 1923 eine Versuchslokomotive,Under Kandó's direction Ganz & Co. in Budapest built a test locomotive in 1923
+RS-125-013,first_built,1925,,1925,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1470,Wikipedia,Die 1180.001 und die 1470.001 wurden 1925 geliefert,1180.001 and 1470.001 were delivered in 1925
+RS-125-013,last_built,1925,,1925,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1470,Wikipedia,Die 1180.001 und die 1470.001 wurden 1925 geliefert,1180.001 and 1470.001 were delivered in 1925
+RS-125-013,number_built,1,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1470,Wikipedia,BBÖ 1470.001,
+RS-125-013,fuel_or_current,"electric, 15 kV, 16 2/3 Hz AC, turned into three-phase current on board",kV,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1470,Wikipedia,15 kV / 16⅔ Hz,
+RS-125-013,fuel_or_current,"electric, 15 kV, 16 2/3 Hz AC, turned into three-phase current on board",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1470,Wikipedia,der Einphasen-Wechselstrom aus der Fahrleitung auf der Lokomotive mit Hilfe eines rotierenden Umformers,"the single-phase current from the contact wire, on the locomotive, by means of a rotary converter"
+RS-125-013,wheel_arrangement,1'D1',,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1470,Wikipedia,1'D1',
+RS-125-013,track_gauge,"1,435 mm",mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1470,Wikipedia,1435 mm (Normalspur),1435 mm (standard gauge)
+RS-125-013,length,"13,190 mm over buffers",mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1470,Wikipedia,13.190 mm,
+RS-125-013,weight,90.2 t in working order (Dienstmasse),t,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1470,Wikipedia,"90,2 t",
+RS-125-013,power,"1,470 kW at 50 km/h (one-hour)",kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1470,Wikipedia,1470 kW / 50 km/h,
+RS-125-013,pulling_force,starting: 155 kN,kN,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1470,Wikipedia,155 kN,
+RS-125-013,pulling_force,one-hour: 106 kN at 50 km/h,kN,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1470,Wikipedia,106 kN bei 50 km/h,106 kN at 50 km/h
+RS-125-013,top_speed,maximum: 100 km/h (source does not say design or service),km/h,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1470,Wikipedia,100 km/h,
+RS-125-013,what_it_pulled,meant for express trains,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1470,Wikipedia,"eine Schnellzug-Lokomotive, eben die 1470.001","an express locomotive, namely 1470.001"
+RS-125-013,known_faults,"only five running speeds, which proved very unsuitable for the planned lines; complicated mechanical part",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1470,Wikipedia,"Die 1470.001 hatte nur fünf unterschiedliche Geschwindigkeitsstufen,","1470.001 had only five different speed steps,"
+RS-125-013,known_faults,"only five running speeds, which proved very unsuitable for the planned lines; complicated mechanical part",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1470,Wikipedia,die sich für die vorgesehenen Strecken als extrem ungünstig herausstellten,which proved extremely unfavourable for the planned lines
+RS-125-013,known_faults,"only five running speeds, which proved very unsuitable for the planned lines; complicated mechanical part",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1470,Wikipedia,Nachteile waren der komplizierte Aufbau des maschinellen Teils,Disadvantages were the complicated construction of the mechanical part
+RS-125-013,retired,"1925, returned to the makers",,1925,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1470,Wikipedia,1925 an Hersteller retourniert,returned to maker in 1925
+RS-125-013,retired,"1925, returned to the makers",,1925,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1470,Wikipedia,"Die Probefahrten verliefen also nicht erfolgreich,","So the trial runs were not successful,"
+RS-125-014,name,BBÖ 1180.001,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1180,Wikipedia,Die BBÖ 1180.001 war eine elektrische Lokomotive der Österreichischen Bundesbahnen BBÖ,The BBÖ 1180.001 was an electric locomotive of the Austrian Federal Railways BBÖ
+RS-125-014,kind,electric,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1180,Wikipedia,Die BBÖ 1180.001 war eine elektrische Lokomotive der Österreichischen Bundesbahnen BBÖ,The BBÖ 1180.001 was an electric locomotive of the Austrian Federal Railways BBÖ
+RS-125-014,country,Austria,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1180,Wikipedia,Die BBÖ 1180.001 war eine elektrische Lokomotive der Österreichischen Bundesbahnen BBÖ,The BBÖ 1180.001 was an electric locomotive of the Austrian Federal Railways BBÖ
+RS-125-014,railroad,Austrian Federal Railways (BBÖ); returned unused,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1180,Wikipedia,Die BBÖ 1180.001 war eine elektrische Lokomotive der Österreichischen Bundesbahnen BBÖ,The BBÖ 1180.001 was an electric locomotive of the Austrian Federal Railways BBÖ
+RS-125-014,maker,"Lokomotivfabrik Floridsdorf (mechanical) and Ganz & Co., Budapest (electrical)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1180,Wikipedia,Der mechanische Teil wurde von der Lokomotivfabrik Floridsdorf gefertigt,The mechanical part was made by the Floridsdorf locomotive works
+RS-125-014,maker,"Lokomotivfabrik Floridsdorf (mechanical) and Ganz & Co., Budapest (electrical)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1180,Wikipedia,Ganz & Co. in Budapest baute unter der Leitung von Kálmán Kandó im Jahre 1923 eine Versuchslokomotive,Under Kandó's direction Ganz & Co. in Budapest built a test locomotive in 1923
+RS-125-014,designer,"Kálmán Kandó (converter system, at Ganz)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1180,Wikipedia,Ganz & Co. in Budapest baute unter der Leitung von Kálmán Kandó im Jahre 1923 eine Versuchslokomotive,Under Kandó's direction Ganz & Co. in Budapest built a test locomotive in 1923
+RS-125-014,first_built,1925,,1925,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1180,Wikipedia,Die 1180.001 und die 1470.001 wurden 1925 geliefert,1180.001 and 1470.001 were delivered in 1925
+RS-125-014,last_built,1925,,1925,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1180,Wikipedia,Die 1180.001 und die 1470.001 wurden 1925 geliefert,1180.001 and 1470.001 were delivered in 1925
+RS-125-014,number_built,1,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1180,Wikipedia,BBÖ 1180.001,
+RS-125-014,fuel_or_current,"electric, 15 kV, 16 2/3 Hz AC, turned into three-phase current on board",kV,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1180,Wikipedia,15 kV / 16⅔ Hz,
+RS-125-014,fuel_or_current,"electric, 15 kV, 16 2/3 Hz AC, turned into three-phase current on board",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1180,Wikipedia,in Dreiphasenwechselstrom zur Versorgung der Fahrmotoren umgewandelt wurde.,was converted into three-phase current to feed the traction motors.
+RS-125-014,wheel_arrangement,E,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1180,Wikipedia,E,
+RS-125-014,track_gauge,"1,435 mm",mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1180,Wikipedia,1435 mm (Normalspur),1435 mm (standard gauge)
+RS-125-014,length,"10,800 mm over buffers",mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1180,Wikipedia,10.800 mm,
+RS-125-014,weight,73.5 t in working order (Dienstmasse),t,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1180,Wikipedia,"73,5 t",
+RS-125-014,power,"1,470 kW at 33 km/h (one-hour)",kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1180,Wikipedia,1470 kW bei 33 km/h,1470 kW at 33 km/h
+RS-125-014,pulling_force,starting: 184 kN,kN,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1180,Wikipedia,184 kN,
+RS-125-014,pulling_force,one-hour: 147 kN at 33 km/h,kN,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1180,Wikipedia,147 kN bei 33 km/h,147 kN at 33 km/h
+RS-125-014,top_speed,maximum: 67 km/h (never run in service) (source does not say design or service),km/h,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1180,Wikipedia,67 km/h,
+RS-125-014,what_it_pulled,meant for goods trains,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1180,Wikipedia,"eine Güterzug-Lokomotive, eben die 1180.001","a goods locomotive, namely 1180.001"
+RS-125-014,what_it_pulled,never ran,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1180,Wikipedia,die ohne je gelaufen zu sein an die Hersteller retourniert wurde.,which was returned to the makers without ever having run.
+RS-125-014,retired,"1925, returned to the makers",,1925,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1180,Wikipedia,1925 an Hersteller retourniert,returned to maker in 1925
+RS-125-015,name,BBÖ 1280,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1280,Wikipedia,Die BBÖ 1280 waren elektrische Lokomotiven der Österreichischen Bundesbahnen BBÖ.,The BBÖ 1280 were electric locomotives of the Austrian Federal Railways BBÖ.
+RS-125-015,kind,electric,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1280,Wikipedia,Die BBÖ 1280 waren elektrische Lokomotiven der Österreichischen Bundesbahnen BBÖ.,The BBÖ 1280 were electric locomotives of the Austrian Federal Railways BBÖ.
+RS-125-015,country,Austria,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1280,Wikipedia,Die BBÖ 1280 waren elektrische Lokomotiven der Österreichischen Bundesbahnen BBÖ.,The BBÖ 1280 were electric locomotives of the Austrian Federal Railways BBÖ.
+RS-125-015,railroad,"Austrian Federal Railways (BBÖ, later ÖBB)",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1280,Wikipedia,Die BBÖ 1280 waren elektrische Lokomotiven der Österreichischen Bundesbahnen BBÖ.,The BBÖ 1280 were electric locomotives of the Austrian Federal Railways BBÖ.
+RS-125-015,maker,"AEG, Vienna; StEG, Vienna; Lokomotivfabrik Floridsdorf",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1280,Wikipedia,"AEG/Wien, StEG/Wien & Floridsdorf",
+RS-125-015,first_built,1927,,1927,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1280,Wikipedia,1927–1930,
+RS-125-015,last_built,1930,,1930,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1280,Wikipedia,1927–1930,
+RS-125-015,number_built,22,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1280,Wikipedia,insgesamt 22 Lokomotiven,22 locomotives in total
+RS-125-015,wheel_arrangement,E,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1280,Wikipedia,E,
+RS-125-015,track_gauge,"1,435 mm",mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1280,Wikipedia,1435 mm (Normalspur),1435 mm (standard gauge)
+RS-125-015,length,"12,100 mm over buffers",mm,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1280,Wikipedia,12.100 mm,
+RS-125-015,weight,82 t in working order (Dienstmasse),t,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1280,Wikipedia,82 t,
+RS-125-015,power,"1,500 kW at 38 km/h (one-hour)",kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1280,Wikipedia,1500 kW / 38 km/h,
+RS-125-015,power,"1,240 kW at 43 km/h (continuous)",kW,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1280,Wikipedia,1240 kW / 43 km/h,
+RS-125-015,pulling_force,starting: 205 kN,kN,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1280,Wikipedia,205 kN,
+RS-125-015,top_speed,maximum: 50 km/h (source does not say design or service),km/h,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1280,Wikipedia,50 km/h,
+RS-125-015,fuel_or_current,"electric, 15 kV, 16 2/3 Hz AC (overhead line)",kV,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1280,Wikipedia,15 kV / 16 2⁄3 Hz,
+RS-125-015,what_it_pulled,goods trains,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1280,Wikipedia,bestand neuerlich Bedarf an Güterzug-Lokomotiven,there was again a need for goods locomotives
+RS-125-015,what_it_pulled,later shunting and transfer goods,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1280,Wikipedia,Sie wurden fortan mehr im Verschub und für Verschubgüterzüge verwendet,From then on they were used more in shunting and for transfer goods trains
+RS-125-015,what_it_pulled,some passenger trains in Carinthia in the 1950s,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1280,Wikipedia,leisteten aber zumindest in den 1950er Jahren noch Personenzugsleistungen in Kärnten,but still worked passenger trains in Carinthia at least in the 1950s
+RS-125-015,known_faults,a drive that needed much maintenance and often led to damage,,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1280,Wikipedia,er war sehr wartungsaufwändig und führte oft zu Schäden,it needed a great deal of maintenance and often led to damage
+RS-125-015,retired,by 1976,,1976,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1280,Wikipedia,Die Maschinen wurden bis 1976 ausgemustert,The engines were withdrawn by 1976
+RS-125-015,replaced_by,"BBÖ 1170.2, in line service from the mid-1930s",,,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1280,Wikipedia,Mit Auslieferung der Reihe 1170.2 Mitte der 1930er-Jahre,With the delivery of class 1170.2 in the mid-1930s
+RS-125-015,survivors_today,"1280.14, complete but in poor condition, at Ampflwang (page copy of 2026-12-25)",,2026,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1280,Wikipedia,1280.14 war für das Österreichische Eisenbahnmuseum vorgesehen,1280.14 was intended for the Austrian Railway Museum
+RS-125-015,survivors_today,"1280.14, complete but in poor condition, at Ampflwang (page copy of 2026-12-25)",,2026,https://austria-forum.org/af/AustriaWiki/BB%C3%96_1280,Wikipedia,"Sie befindet sich heute im schlechten, aber kompletten Zustand im Eisenbahnmuseum Ampflwang",It is today in poor but complete condition in the Ampflwang railway museum
+RS-125-016,name,DRG E 18.2 (ÖBB 1018),,,https://en.wikipedia.org/wiki/DRG_Class_E_18,Wikipedia,and the locomotives were delivered to DRG as Class E 18.2 (numbers E 18 201-208).,
+RS-125-016,name,DRG E 18.2 (ÖBB 1018),,,https://en.wikipedia.org/wiki/DRG_Class_E_18,Wikipedia,"renumbered the seven remaining usable Class E 18.2 to ÖBB Class 1018 (1018.01-05, 07 and 08).",
+RS-125-016,kind,electric,,,https://en.wikipedia.org/wiki/DRG_Class_E_18,Wikipedia,for the electrification of the Salzburg to Linz line.,
+RS-125-016,country,Austria,,,https://en.wikipedia.org/wiki/DRG_Class_E_18,Wikipedia,These were built in Austria (by Lokomotivfabrik Floridsdorf) to a modified specification.,
+RS-125-016,railroad,ordered by the Austrian Federal Railways (BBÖ); delivered to the Deutsche Reichsbahn; later ÖBB,,,https://en.wikipedia.org/wiki/DRG_Class_E_18,Wikipedia,Eight locomotives based on the E 18 series were ordered by Bundesbahn Österreich (BBÖ) in 1937,
+RS-125-016,railroad,ordered by the Austrian Federal Railways (BBÖ); delivered to the Deutsche Reichsbahn; later ÖBB,,,https://en.wikipedia.org/wiki/DRG_Class_E_18,Wikipedia,and the locomotives were delivered to DRG as Class E 18.2 (numbers E 18 201-208).,
+RS-125-016,maker,"Lokomotivfabrik Floridsdorf; Siemens (electrical, on 1018.05)",,,https://en.wikipedia.org/wiki/DRG_Class_E_18,Wikipedia,These were built in Austria (by Lokomotivfabrik Floridsdorf) to a modified specification.,
+RS-125-016,maker,SGP Floridsdorf / Siemens (1018.05),,1940,https://austria-forum.org/af/AustriaWiki/Club_1018,Wikipedia,Baujahr 1940 von SGP Floridsdorf / Siemens,Built 1940 by SGP Floridsdorf / Siemens
+RS-125-016,last_built,1939,,1939,https://en.wikipedia.org/wiki/DRG_Class_E_18,Wikipedia,"By 1939 when the units were delivered, Austria was occupied by Germany",
+RS-125-016,last_built,1940 (1018.05),,1940,https://austria-forum.org/af/AustriaWiki/Club_1018,Wikipedia,Baujahr 1940 von SGP Floridsdorf / Siemens,Built 1940 by SGP Floridsdorf / Siemens
+RS-125-016,number_built,8 (the Austrian version only),,,https://en.wikipedia.org/wiki/DRG_Class_E_18,Wikipedia,Eight locomotives based on the E 18 series were ordered by Bundesbahn Österreich (BBÖ) in 1937,
+RS-125-016,top_speed,design: 130 km/h (81 mph),km/h,,https://en.wikipedia.org/wiki/DRG_Class_E_18,Wikipedia,"and their top speed was reduced to 130 km/h (81 mph) by a different gear transmission ratio,",
+RS-125-016,what_it_pulled,express trains,,,https://austria-forum.org/af/AustriaWiki/Club_1018,Wikipedia,die namensgebende Schnellzuglokomotive 1018.05.,the express locomotive 1018.05 that gives the club its name.
+RS-125-016,retired,early 1990s,,,https://en.wikipedia.org/wiki/DRG_Class_E_18,Wikipedia,and the last examples remained in service until the early 1990s.,
+RS-125-016,survivors_today,"1018.05, not in running order, owned by Club 1018 (page copy of 2026-11-02)",,2026,https://austria-forum.org/af/AustriaWiki/Club_1018,Wikipedia,"die derzeit nicht fahrbereite, historische Lokomotive","the historic locomotive, at present not in running order"
+RS-125-017,name,ÖBB Class 1040,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1040-01,museum,ÖBB 1040.01,
+RS-125-017,country,Austria,,,https://www.bahnindustrie.at/download/35/VBI-2012.20.01.01_Tfz_historisch_Stand_17.11.2012.pdf,history society,"ÖBB Elektrolokomotive 1170.307 (Baujahr 1951, spätere Baureihe 1040)","ÖBB (Austrian Federal Railways) electric locomotive 1170.307 (built 1951, later class 1040)"
+RS-125-017,railroad,ÖBB,,,https://www.bahnindustrie.at/download/35/VBI-2012.20.01.01_Tfz_historisch_Stand_17.11.2012.pdf,history society,"ÖBB Elektrolokomotive 1170.307 (Baujahr 1951, spätere Baureihe 1040)","ÖBB (Austrian Federal Railways) electric locomotive 1170.307 (built 1951, later class 1040)"
+RS-125-017,maker,Lokomotivfabrik Wien-Floridsdorf / Elin,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1040-01,museum,Lokomotivfabrik Wien-Floridsdorf / Elin,
+RS-125-017,first_built,1950,,1950,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1040-01,museum,1950 - 1953,
+RS-125-017,last_built,1953,,1953,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1040-01,museum,1950 - 1953,
+RS-125-017,number_built,"16 (whole class, as given by the museum)",,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1040-01,museum,16 Stück,16 units
+RS-125-017,wheel_arrangement,Bo'Bo',,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1040-01,museum,Bo´Bo´,
+RS-125-017,length,12 920 mm over buffers,mm,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1040-01,museum,12 920 mm,
+RS-125-017,weight,80.2 t in working order,t,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1040-01,museum,"80,2 t",
+RS-125-017,power,"2,360 kW / 3,200 PS (rating basis not stated)",kW,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1040-01,museum,2.360 kW / 3.200 PS,
+RS-125-017,top_speed,80 km/h (museum figure; kind of speed not stated),km/h,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1040-01,museum,80 km/h,
+RS-125-017,retired,"until 2002 (end of class service, museum figure)",,2002,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1040-01,museum,bis 2002,until 2002
+RS-125-017,survivors_today,At least ÖBB 1040.01 is listed in the collection of the Strasshof railway museum (page as of 2026-12-27),,2026,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1040-01,museum,ÖBB 1040.01,
+RS-125-017,kind,electric,,,https://www.bahnindustrie.at/download/35/VBI-2012.20.01.01_Tfz_historisch_Stand_17.11.2012.pdf,history society,"ÖBB Elektrolokomotive 1170.307 (Baujahr 1951, spätere Baureihe 1040)","ÖBB electric locomotive 1170.307 (built 1951, later class 1040)"
+RS-125-017,what_it_pulled,"used on the Westbahn, Südbahn and Ennstal line",,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1040-01,museum,Westbahn / Südbahn / Ennstalstrecke,
+RS-125-017,what_it_pulled,helper engine over the Semmering from 1967 (1040.01),,1967,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1040-01,museum,"1967 fand sie als Vorspannlokomotive über den Semmering ihr neues Betätigungsfeld, dazu wurde sie in Mürzzuschlag beheimatet.","In 1967 it found its new field of work as a pilot engine over the Semmering, for which it was based at Mürzzuschlag."
+RS-125-017,what_it_pulled,heavy shunting and local goods trains from 1981 (1040.01),,1981,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1040-01,museum,Ab 1981 wurde sie vorzugsweise im schweren Verschubdienst und vor Nahgüterzügen eingesetzt.,From 1981 it was used mainly in heavy shunting and on local goods trains.
+RS-125-017,survivors_today,1040.01 restored and put back in service in 2010,,2010,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1040-01,museum,2010 wurde die Lok umfassend renoviert und wieder in Betrieb genommen.,In 2010 the loco was fully renovated and put back into service.
+RS-125-017,survivors_today,1040.013 kept by Club 1018 since 2010,,2010,https://austria-forum.org/af/AustriaWiki/Club_1018,Wikipedia,1040.013-3 – seit 2010 im Bestand,1040.013-3 - in the collection since 2010
+RS-125-018,name,ÖBB Class 1041,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1041-001,museum,ÖBB 1041 001-7,
+RS-125-018,kind,electric,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1041-001,museum,E-Lok der ÖBB,Electric loco of the ÖBB
+RS-125-018,country,Austria,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1041-001,museum,E-Lok der ÖBB,Electric loco of the ÖBB (ÖBB = Austrian Federal Railways)
+RS-125-018,railroad,ÖBB,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1041-001,museum,E-Lok der ÖBB,Electric loco of the ÖBB
+RS-125-018,maker,SGP-Graz / AEG,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1041-001,museum,SGP-Graz / AEG,
+RS-125-018,first_built,1952,,1952,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1041-001,museum,1952 - 1954,
+RS-125-018,last_built,1954,,1954,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1041-001,museum,1952 - 1954,
+RS-125-018,number_built,"25 (whole class, as given by the museum)",,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1041-001,museum,25 Stück,25 units
+RS-125-018,wheel_arrangement,Bo'Bo',,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1041-001,museum,Bo´Bo´,
+RS-125-018,length,15 320 mm over buffers,mm,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1041-001,museum,15 320 mm,
+RS-125-018,weight,83 t in working order,t,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1041-001,museum,83 t,
+RS-125-018,power,"2360 kW / 3,200 PS (rating basis not stated)",kW,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1041-001,museum,2360 kW / 3.200 PS,
+RS-125-018,top_speed,90 km/h (museum figure; kind of speed not stated),km/h,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1041-001,museum,90 km/h,
+RS-125-018,survivors_today,At least ÖBB 1041 001-7 is listed in the collection of the Strasshof railway museum (page as of 2026-10-15),,2026,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1041-001,museum,ÖBB 1041 001-7,
+RS-125-018,kind,electric,,,https://www.bahnindustrie.at/download/35/VBI-2012.20.01.01_Tfz_historisch_Stand_17.11.2012.pdf,history society,"ÖBB vierachsige Elektrolokomotive 1041.17, Baujahr 1953","ÖBB four-axle electric locomotive 1041.17, built 1953"
+RS-125-019,name,ÖBB Class 1141,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1141-28,museum,ÖBB 1141.28,
+RS-125-019,kind,electric,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1141-28,museum,E-Lok der ÖBB,Electric loco of the ÖBB
+RS-125-019,country,Austria,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1141-28,museum,E-Lok der ÖBB,Electric loco of the ÖBB (ÖBB = Austrian Federal Railways)
+RS-125-019,railroad,ÖBB,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1141-28,museum,E-Lok der ÖBB,Electric loco of the ÖBB
+RS-125-019,maker,"SGP-Graz / AEG, BBC, Elin, Siemens",,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1141-28,museum,"SGP-Graz / AEG, BBC, Elin, Siemens",
+RS-125-019,first_built,1955,,1955,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1141-28,museum,1955 - 1957,
+RS-125-019,last_built,1957,,1957,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1141-28,museum,1955 - 1957,
+RS-125-019,number_built,"30 (whole class, as given by the museum)",,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1141-28,museum,30 Stück,30 units
+RS-125-019,wheel_arrangement,Bo'Bo',,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1141-28,museum,Bo´Bo´,
+RS-125-019,length,15 260 mm over buffers,mm,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1141-28,museum,15 260 mm,
+RS-125-019,weight,80 t in working order,t,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1141-28,museum,80 t,
+RS-125-019,power,2480 kW (rating basis not stated),kW,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1141-28,museum,2480 kW,
+RS-125-019,top_speed,110 km/h (museum figure; kind of speed not stated),km/h,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1141-28,museum,110 km/h,
+RS-125-019,what_it_pulled,"Used on the Western, Southern, Tauern, Ennstal and Salzkammergut lines (train types not stated)",,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1141-28,museum,"West- und Südbahn, Tauernbahn, Ennstalbahn, Salzkammergutbahn","Western and Southern lines, Tauern line, Ennstal line, Salzkammergut line"
+RS-125-019,survivors_today,At least ÖBB 1141.28 is listed in the collection of the Strasshof railway museum (page as of 2026-12-27),,2026,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1141-28,museum,ÖBB 1141.28,
+RS-125-020,name,ÖBB Class 1010,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1010-02,museum,ÖBB 1010.02,
+RS-125-020,kind,electric,,,https://www.bahnhof-lette.de/fileadmin/files/Monatsgeschichte_Februar_2026/OEBB_Prospekte_01.pdf,museum,Die Reihe 1010 der Österreichischen Bundesbahnen (ÖBB) waren sechsachsige elektrische Schnellzuglokomotiven,Class 1010 of the Austrian Federal Railways (ÖBB) were six-axle electric express locomotives
+RS-125-020,country,Austria,,,https://www.bahnhof-lette.de/fileadmin/files/Monatsgeschichte_Februar_2026/OEBB_Prospekte_01.pdf,museum,Die Reihe 1010 der Österreichischen Bundesbahnen (ÖBB) waren sechsachsige elektrische Schnellzuglokomotiven,Class 1010 of the Austrian Federal Railways (ÖBB) were six-axle electric express locomotives (ÖBB = Austrian Federal Railways)
+RS-125-020,railroad,ÖBB,,,https://www.bahnhof-lette.de/fileadmin/files/Monatsgeschichte_Februar_2026/OEBB_Prospekte_01.pdf,museum,Die Reihe 1010 der Österreichischen Bundesbahnen (ÖBB) waren sechsachsige elektrische Schnellzuglokomotiven,Class 1010 of the Austrian Federal Railways (ÖBB) were six-axle electric express locomotives
+RS-125-020,maker,SGP-Graz / Siemens-Schuckert (as listed for 1010.02),,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1010-02,museum,SGP-Graz / Siemens-Schuckert,
+RS-125-020,first_built,1955,,1955,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1010-02,museum,1955 - 1958,
+RS-125-020,last_built,1958,,1958,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1010-02,museum,1955 - 1958,
+RS-125-020,number_built,"20 (whole class, as given by the museum)",,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1010-02,museum,20 Stück,20 units
+RS-125-020,wheel_arrangement,Co'Co',,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1010-02,museum,Co´ Co´,
+RS-125-020,length,17 860 mm over buffers,mm,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1010-02,museum,17 860 mm,
+RS-125-020,weight,106 t in working order,t,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1010-02,museum,106 t,
+RS-125-020,power,"4000 kW / 5,440 PS (rating basis not stated)",kW,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1010-02,museum,4000 kW / 5.440 PS,
+RS-125-020,top_speed,130 km/h (museum figure; kind of speed not stated),km/h,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1010-02,museum,130 km/h,
+RS-125-020,retired,"until 2003 (end of class service, museum figure)",,2003,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1010-02,museum,bis 2003,until 2003
+RS-125-020,survivors_today,At least 1010.02 is in the Strasshof railway museum (page as of 2026-10-15); 1010.003 and 1010.010 are listed by Club 1018 (page as of 2026-11-02),,2026,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1010-02,museum,ÖBB 1010.02,
+RS-125-020,first_built,1955,,1955,https://www.bahnindustrie.at/download/35/VBI-2012.20.01.01_Tfz_historisch_Stand_17.11.2012.pdf,history society,"ÖBB sechsachsige Schnellzuglokomotive 1010.01, Baujahr 1955","ÖBB six-axle express locomotive 1010.01, built 1955"
+RS-125-020,retired,in service 1955 to 2003,,2003,https://www.bahnhof-lette.de/fileadmin/files/Monatsgeschichte_Februar_2026/OEBB_Prospekte_01.pdf,museum,die von 1955 bis 2003 im Einsatz waren,which were in service from 1955 to 2003
+RS-125-020,maker,Simmering-Graz-Pauker (SGP),,,https://www.bahnhof-lette.de/fileadmin/files/Monatsgeschichte_Februar_2026/OEBB_Prospekte_01.pdf,museum,Die Maschinen wurden von Simmering-Graz-Pauker gebaut.,The engines were built by Simmering-Graz-Pauker.
+RS-125-020,what_it_pulled,"express trains on the Westbahn (1010.02, from 1955)",,1955,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1010-02,museum,1955 wurde die 1010.02 bei der Zugförderung Wien-West beheimatet und im Schnellzugdienst auf der Westbahn eingesetzt.,In 1955 1010.02 was based at Vienna West and used in express service on the Westbahn.
+RS-125-020,what_it_pulled,heavy goods trains from 1975 (1010.02),,1975,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1010-02,museum,Ab 1975 fand die 1010.02 ihr neues Betätigungsfeld vor schweren Güterzügen auf der Tauernbahn und auf der Westbahn.,From 1975 1010.02 found new work on heavy goods trains on the Tauern line and the Westbahn.
+RS-125-020,survivors_today,1010.02 bought for the state collection,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1010-02,museum,Auf Betreiben des 1.öSEK wurde die Lok für die staatliche Schienenverkehrssammlung angekauft,At the urging of the 1st öSEK the loco was bought for the state rail transport collection
+RS-125-020,survivors_today,1010.003 with Club 1018 since 2012,,2012,https://austria-forum.org/af/AustriaWiki/Club_1018,Wikipedia,1010.003-0 – seit 2012 im Bestand,1010.003-0 - in the collection since 2012
+RS-125-020,survivors_today,1010.010 with Club 1018 since 2015,,2015,https://austria-forum.org/af/AustriaWiki/Club_1018,Wikipedia,1010.010-5 – seit 2015 im Bestand,1010.010-5 - in the collection since 2015
+RS-125-021,name,ÖBB Class 1110,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1110-023,museum,ÖBB 1110 023-7,
+RS-125-021,kind,electric,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1110-023,museum,E-Lok der ÖBB für Güterzüge,Electric loco of the ÖBB for goods trains
+RS-125-021,country,Austria,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1110-023,museum,E-Lok der ÖBB für Güterzüge,Electric loco of the ÖBB for goods trains (ÖBB = Austrian Federal Railways)
+RS-125-021,railroad,ÖBB,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1110-023,museum,E-Lok der ÖBB für Güterzüge,Electric loco of the ÖBB for goods trains
+RS-125-021,maker,SGP-Graz / BBC (as listed for 1110 023),,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1110-023,museum,SGP-Graz / BBC,
+RS-125-021,first_built,1956,,1956,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1110-023,museum,1956 - 1961,
+RS-125-021,last_built,1961,,1961,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1110-023,museum,1956 - 1961,
+RS-125-021,number_built,"30 (whole class, as given by the museum)",,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1110-023,museum,30 Stück,30 units
+RS-125-021,wheel_arrangement,Co'Co',,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1110-023,museum,Co´Co´,
+RS-125-021,length,17 860 mm over buffers,mm,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1110-023,museum,17 860 mm,
+RS-125-021,weight,109.8 t in working order,t,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1110-023,museum,"109,8 t",
+RS-125-021,power,"4,000 kW / 5,440 PS (rating basis not stated)",kW,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1110-023,museum,4.000 kW / 5.440 PS,
+RS-125-021,top_speed,110 km/h (museum figure; kind of speed not stated),km/h,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1110-023,museum,110 km/h,
+RS-125-021,what_it_pulled,"Goods trains, all over Austria",,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1110-023,museum,E-Lok der ÖBB für Güterzüge,Electric loco of the ÖBB for goods trains
+RS-125-021,survivors_today,At least 1110 023-7 is in the Strasshof railway museum (page as of 2026-10-15); 1110.530 is listed by Club 1018 (page as of 2026-11-02),,2026,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1110-023,museum,ÖBB 1110 023-7,
+RS-125-021,what_it_pulled,used all over Austria,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1110-023,museum,Ganz Österreich,All of Austria
+RS-125-021,survivors_today,1110.530 with Club 1018 since 2019,,2019,https://austria-forum.org/af/AustriaWiki/Club_1018,Wikipedia,1110.530-1 – seit 2019 im Bestand,1110.530-1 - in the collection since 2019
+RS-125-022,name,ÖBB Class 1062,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-1062-07,museum,ÖSEK 1062.07,
+RS-125-022,kind,electric,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-1062-07,museum,E-Lok der ÖBB für den Verschubdienst,Electric loco of the ÖBB for shunting service
+RS-125-022,country,Austria,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-1062-07,museum,E-Lok der ÖBB für den Verschubdienst,Electric loco of the ÖBB for shunting service (ÖBB = Austrian Federal Railways)
+RS-125-022,railroad,ÖBB,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-1062-07,museum,E-Lok der ÖBB für den Verschubdienst,Electric loco of the ÖBB for shunting service
+RS-125-022,maker,Lokomotivfabrik Wien-Floridsdorf / Siemens,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-1062-07,museum,Lokomotivfabrik Wien-Floridsdorf / Siemens,
+RS-125-022,first_built,1954,,1954,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-1062-07,museum,1954 - 1955,
+RS-125-022,last_built,1955,,1955,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-1062-07,museum,1954 - 1955,
+RS-125-022,number_built,"12 (whole class, as given by the museum)",,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-1062-07,museum,12,12
+RS-125-022,wheel_arrangement,D (four coupled axles),,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-1062-07,museum,D,
+RS-125-022,length,10 820 mm over buffers,mm,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-1062-07,museum,10 820 mm,
+RS-125-022,weight,68 t in working order,t,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-1062-07,museum,68 t,
+RS-125-022,power,"770 kW / 1,050 PS (rating basis not stated)",kW,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-1062-07,museum,770 kW / 1.050 PS,
+RS-125-022,top_speed,50 km/h (museum figure; kind of speed not stated),km/h,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-1062-07,museum,50 km/h,
+RS-125-022,retired,"until 1995 (end of class service, museum figure)",,1995,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-1062-07,museum,bis 1995,until 1995
+RS-125-022,what_it_pulled,Shunting at stations in the Vienna area,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-1062-07,museum,E-Lok der ÖBB für den Verschubdienst,Electric loco of the ÖBB for shunting service
+RS-125-022,survivors_today,At least ÖSEK 1062.07 is listed in the collection of the Strasshof railway museum (page as of 2026-12-27),,2026,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-1062-07,museum,ÖSEK 1062.07,
+RS-125-022,what_it_pulled,stations in the Vienna area,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-1062-07,museum,Bahnhöfe im Raum Wien,Stations in the Vienna area
+RS-125-023,name,ÖBB Class 1046 (first numbered 4061),,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1046-016,museum,ÖBB 1046 016-0,
+RS-125-023,kind,electric,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1046-016,museum,E-Lok der ÖBB für leichte Eilzüge,Electric loco of the ÖBB for light semi-fast trains
+RS-125-023,country,Austria,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1046-016,museum,E-Lok der ÖBB für leichte Eilzüge,Electric loco of the ÖBB for light semi-fast trains (ÖBB = Austrian Federal Railways)
+RS-125-023,railroad,ÖBB,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1046-016,museum,E-Lok der ÖBB für leichte Eilzüge,Electric loco of the ÖBB for light semi-fast trains
+RS-125-023,maker,SGP-Floridsdorf / AEG,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1046-016,museum,SGP-Floridsdorf / AEG,
+RS-125-023,first_built,1956,,1956,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1046-016,museum,1956 - 1959,
+RS-125-023,last_built,1959,,1959,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1046-016,museum,1956 - 1959,
+RS-125-023,number_built,"25 (whole class, as given by the museum)",,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1046-016,museum,25 Stück,25 units
+RS-125-023,wheel_arrangement,Bo'Bo',,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1046-016,museum,Bo´Bo´,
+RS-125-023,length,16 170 mm over buffers,mm,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1046-016,museum,16 170 mm,
+RS-125-023,weight,67 t in working order,t,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1046-016,museum,67 t,
+RS-125-023,power,"1,600 kW / 2,180 PS (rating basis not stated)",kW,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1046-016,museum,1.600 kW / 2.180 PS,
+RS-125-023,top_speed,125 km/h (museum figure; kind of speed not stated),km/h,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1046-016,museum,125 km/h,
+RS-125-023,retired,"until 2003 (end of class service, museum figure)",,2003,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1046-016,museum,bis 2003,until 2003
+RS-125-023,what_it_pulled,"Light semi-fast passenger trains on the Southern, Western, Northern, Ennstal and Franz-Josefs lines",,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1046-016,museum,E-Lok der ÖBB für leichte Eilzüge,Electric loco of the ÖBB for light semi-fast trains
+RS-125-023,survivors_today,At least 1046 016-0 is in the Strasshof railway museum (page as of 2026-12-27),,2026,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1046-016,museum,ÖBB 1046 016-0,
+RS-125-023,what_it_pulled,lines used,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1046-016,museum,"Süd-, West- und Nordbahn / Ennstalbahn / FJB","Southern, Western and Northern lines / Ennstal line / Franz-Josefs line"
+RS-125-023,name,first numbered 4061 as an electric railcar,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-1046-005-3,museum,Ursprünglich bezeichnete die ÖBB die Lok als Elektrotriebwagen 4061.05,Originally the ÖBB designated the loco as electric railcar 4061.05
+RS-125-023,survivors_today,1046 005-3 in the Strasshof museum; in use until 2003,,2003,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oesek-1046-005-3,museum,Als 1046 005-3 stand sie noch bis 2003 auf der FJB im Einsatz.,As 1046 005-3 it was still in use on the Franz-Josefs line until 2003.
+RS-125-024,name,ÖBB Class 1042,,,https://www.bahnindustrie.at/download/35/VBI-2012.20.01.01_Tfz_historisch_Stand_17.11.2012.pdf,history society,"ÖBB vierachsige Elektrolokomotive 1042.01, Baujahr 1963","ÖBB four-axle electric locomotive 1042.01, built 1963"
+RS-125-024,kind,electric,,,https://www.bahnindustrie.at/download/35/VBI-2012.20.01.01_Tfz_historisch_Stand_17.11.2012.pdf,history society,"ÖBB vierachsige Elektrolokomotive 1042.01, Baujahr 1963","ÖBB four-axle electric locomotive 1042.01, built 1963"
+RS-125-024,railroad,ÖBB,,,https://www.bahnindustrie.at/download/35/VBI-2012.20.01.01_Tfz_historisch_Stand_17.11.2012.pdf,history society,"ÖBB vierachsige Elektrolokomotive 1042.01, Baujahr 1963","ÖBB four-axle electric locomotive 1042.01, built 1963"
+RS-125-024,country,Austria,,,https://www.minimundus.at/en/objekt/electric-locomotive-1042-series/,other site,has been running on all electrified routes in Austria since 1963.,
+RS-125-024,maker,makers of 1042 531-707,,,https://data.oebb.at/dam/jcr:8d8b2ddb-22e8-4d2b-93b9-9ee5242de176/tfz1142.pdf,railway company,"SGP Graz, ELIN Union, Österreichische Brown Boveri Werke, Siemens Wien",
+RS-125-024,first_built,1963,,1963,https://www.bahnindustrie.at/download/35/VBI-2012.20.01.01_Tfz_historisch_Stand_17.11.2012.pdf,history society,"ÖBB vierachsige Elektrolokomotive 1042.01, Baujahr 1963","ÖBB four-axle electric locomotive 1042.01, built 1963"
+RS-125-024,last_built,1977 (1042 531-707 built 1969-1977),,1977,https://data.oebb.at/dam/jcr:8d8b2ddb-22e8-4d2b-93b9-9ee5242de176/tfz1142.pdf,railway company,1969-1977,
+RS-125-024,number_built,257 (whole class),,,https://railwaymagazine.co.uk/?p=4523,magazine,was in production for 15 years with 257 being built by Simmering-Graz-Pauker (SGP),
+RS-125-024,number_built,"177 (1042 531-707, later 1142)",,,https://data.oebb.at/dam/jcr:8d8b2ddb-22e8-4d2b-93b9-9ee5242de176/tfz1142.pdf,railway company,1042 531-707 (177 Stk.),1042 531-707 (177 units)
+RS-125-024,wheel_arrangement,Bo'Bo',,,https://data.oebb.at/dam/jcr:8d8b2ddb-22e8-4d2b-93b9-9ee5242de176/tfz1142.pdf,railway company,Bo’Bo‘,
+RS-125-024,length,"16,220 mm over buffers (1142)",mm,,https://data.oebb.at/dam/jcr:8d8b2ddb-22e8-4d2b-93b9-9ee5242de176/tfz1142.pdf,railway company,16.220,
+RS-125-024,weight,83.50 t in working order (1142),t,,https://data.oebb.at/dam/jcr:8d8b2ddb-22e8-4d2b-93b9-9ee5242de176/tfz1142.pdf,railway company,"83,50",
+RS-125-024,weight,84 t (1042),t,,https://www.minimundus.at/en/objekt/electric-locomotive-1042-series/,other site,"The 16.2 m long locomotive weighs 84 tonnes and reaches a top speed of 130 km/h with 3,560 kW.",
+RS-125-024,power,"3,800 kW nominal (1142)",kW,,https://data.oebb.at/dam/jcr:8d8b2ddb-22e8-4d2b-93b9-9ee5242de176/tfz1142.pdf,railway company,3.800,
+RS-125-024,power,"4,000 kW maximum (1142)",kW,,https://data.oebb.at/dam/jcr:8d8b2ddb-22e8-4d2b-93b9-9ee5242de176/tfz1142.pdf,railway company,4.000,
+RS-125-024,power,"3,560 kW (1042)",kW,,https://www.minimundus.at/en/objekt/electric-locomotive-1042-series/,other site,"The 16.2 m long locomotive weighs 84 tonnes and reaches a top speed of 130 km/h with 3,560 kW.",
+RS-125-024,pulling_force,225 kN starting (1142),kN,,https://data.oebb.at/dam/jcr:8d8b2ddb-22e8-4d2b-93b9-9ee5242de176/tfz1142.pdf,railway company,225,
+RS-125-024,top_speed,permitted: 150 km/h (1142),km/h,,https://data.oebb.at/dam/jcr:8d8b2ddb-22e8-4d2b-93b9-9ee5242de176/tfz1142.pdf,railway company,150,
+RS-125-024,top_speed,130 km/h (1042),km/h,,https://www.minimundus.at/en/objekt/electric-locomotive-1042-series/,other site,"The 16.2 m long locomotive weighs 84 tonnes and reaches a top speed of 130 km/h with 3,560 kW.",
+RS-125-024,fuel_or_current,"15 kV, 16.7 Hz",kV,,https://data.oebb.at/dam/jcr:8d8b2ddb-22e8-4d2b-93b9-9ee5242de176/tfz1142.pdf,railway company,"15 kV, 16,7 Hz",
+RS-125-024,what_it_pulled,all electrified routes in Austria,,,https://www.minimundus.at/en/objekt/electric-locomotive-1042-series/,other site,has been running on all electrified routes in Austria since 1963.,
+RS-125-024,what_it_pulled,push-pull trains (remodelled version),,,https://www.minimundus.at/en/objekt/electric-locomotive-1042-series/,other site,A remodelled version has also been recently used in push-pull running.,
+RS-125-024,replaced_by,Siemens Desiro ML Cityjet EMUs,,,https://railwaymagazine.co.uk/?p=4523,magazine,replacing them with new Siemens Desiro ML 'Cityjet' EMUs.,
+RS-125-024,survivors_today,54 Class 1142 in stock on 1 December 2020,,2020,https://data.oebb.at/dam/jcr:8d8b2ddb-22e8-4d2b-93b9-9ee5242de176/tfz1142.pdf,railway company,54 Stk.,54 units
+RS-125-025,name,ÖBB Class 1044,,,https://www.bahnindustrie.at/download/35/VBI-2012.20.01.01_Tfz_historisch_Stand_17.11.2012.pdf,history society,"ÖBB vierachsige Thyristorlokomotive 1044.01, Baujahr 1974","ÖBB four-axle thyristor locomotive 1044.01, built 1974"
+RS-125-025,railroad,ÖBB,,,https://www.bahnindustrie.at/download/35/VBI-2012.20.01.01_Tfz_historisch_Stand_17.11.2012.pdf,history society,"ÖBB vierachsige Thyristorlokomotive 1044.01, Baujahr 1974","ÖBB four-axle thyristor locomotive 1044.01, built 1974"
+RS-125-025,kind,electric,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1044-501-3,museum,Die 1044.01 ist die erste in Österreich gebaute E-Lok mit einer Thyristor-Steuerung.,1044.01 is the first electric loco built in Austria with thyristor control.
+RS-125-025,country,Austria,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1044-501-3,museum,Die 1044.01 ist die erste in Österreich gebaute E-Lok mit einer Thyristor-Steuerung.,1044.01 is the first electric loco built in Austria with thyristor control.
+RS-125-025,maker,makers of the series,,,https://data.oebb.at/dam/jcr:6592491e-c281-481e-81ef-5ad315928703/tfz1144.pdf,railway company,"SGP Graz, ELIN, ABB, Siemens Wien",
+RS-125-025,maker,1044.01: SGP-Graz / BBC,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1044-501-3,museum,SGP-Graz / BBC,
+RS-125-025,first_built,1974 (1044.01),,1974,https://www.bahnindustrie.at/download/35/VBI-2012.20.01.01_Tfz_historisch_Stand_17.11.2012.pdf,history society,"ÖBB vierachsige Thyristorlokomotive 1044.01, Baujahr 1974","ÖBB four-axle thyristor locomotive 1044.01, built 1974"
+RS-125-025,last_built,1995 (series built 1978-1995),,1995,https://data.oebb.at/dam/jcr:6592491e-c281-481e-81ef-5ad315928703/tfz1144.pdf,railway company,1978-1995,
+RS-125-025,number_built,217 delivered,,,https://data.oebb.at/dam/jcr:6592491e-c281-481e-81ef-5ad315928703/tfz1144.pdf,railway company,1044 001-126 und 200-290 (217 Stk.),1044 001-126 and 200-290 (217 units)
+RS-125-025,wheel_arrangement,Bo'Bo',,,https://data.oebb.at/dam/jcr:6592491e-c281-481e-81ef-5ad315928703/tfz1144.pdf,railway company,Bo’Bo‘,
+RS-125-025,length,"16,100 mm over buffers (1144)",mm,,https://data.oebb.at/dam/jcr:6592491e-c281-481e-81ef-5ad315928703/tfz1144.pdf,railway company,16.100,
+RS-125-025,length,"16,000 mm over buffers (1044 501)",mm,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1044-501-3,museum,16 000 mm,
+RS-125-025,weight,84 t in working order,t,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1044-501-3,museum,84 t,
+RS-125-025,power,"5,000 kW nominal (1144)",kW,,https://data.oebb.at/dam/jcr:6592491e-c281-481e-81ef-5ad315928703/tfz1144.pdf,railway company,5.000,
+RS-125-025,power,"5,280 kW maximum (1144)",kW,,https://data.oebb.at/dam/jcr:6592491e-c281-481e-81ef-5ad315928703/tfz1144.pdf,railway company,5.280,
+RS-125-025,power,"5,400 kW (1044 501, museum figure)",kW,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1044-501-3,museum,5.400 kW / 7.340 PS,
+RS-125-025,pulling_force,300 kN starting (1144),kN,,https://data.oebb.at/dam/jcr:6592491e-c281-481e-81ef-5ad315928703/tfz1144.pdf,railway company,300,
+RS-125-025,top_speed,permitted: 160 km/h (1144),km/h,,https://data.oebb.at/dam/jcr:6592491e-c281-481e-81ef-5ad315928703/tfz1144.pdf,railway company,160,
+RS-125-025,top_speed,"tests: 241.25 km/h (1044 501, rebuilt)",km/h,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1044-501-3,museum,"Sie erreichte bei Tests eine Geschwindigkeit von 241,25 km/h",In tests it reached a speed of 241.25 km/h
+RS-125-025,fuel_or_current,"15 kV, 16.7 Hz",kV,,https://data.oebb.at/dam/jcr:6592491e-c281-481e-81ef-5ad315928703/tfz1144.pdf,railway company,"15 kV, 16,7 Hz",
+RS-125-025,what_it_pulled,express trains (1044.01),,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1044-501-3,museum,Sie wurde in Wien-Süd beheimatet und im Schnellzugverkehr eingesetzt.,It was based at Vienna South and used on express trains.
+RS-125-025,what_it_pulled,used all over Austria,,,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1044-501-3,museum,Ganz Österreich,All of Austria
+RS-125-025,survivors_today,157 Class 1144 in stock on 1 January 2021,,2021,https://data.oebb.at/dam/jcr:6592491e-c281-481e-81ef-5ad315928703/tfz1144.pdf,railway company,157 Stk.,157 units
+RS-125-025,survivors_today,"1044 501-3 in the Strasshof museum since 2006, without traction motors",,2006,https://eisenbahnmuseum-heizhaus.com/de/sammlung/oebb-1044-501-3,museum,Die 1044 501-3 gelangte leider ohne Fahrmotore im Jahr 2006 ins Eisenbahnmuseum Strasshof.,"1044 501-3 came to the Strasshof railway museum in 2006, sadly without traction motors."
+RS-125-026,name,ÖBB Class 1063,,,https://data.oebb.at/dam/jcr:a951c973-d117-40c0-97a9-66fc5d62d5b1/tfz1063.pdf,railway company,Baureihe 1063,Class 1063
+RS-125-026,kind,electric,,,https://data.oebb.at/dam/jcr:a951c973-d117-40c0-97a9-66fc5d62d5b1/tfz1063.pdf,railway company,Elektrische Universallokomotive,Electric general-purpose locomotive
+RS-125-026,country,Austria,,,https://data.oebb.at/dam/jcr:a951c973-d117-40c0-97a9-66fc5d62d5b1/tfz1063.pdf,railway company,"ÖBB-Produktion Gesellschaft mbH, Firmensitz: A-1100 Wien Am Hauptbahnhof 2.","ÖBB-Produktion company, registered office: A-1100 Vienna, Am Hauptbahnhof 2."
+RS-125-026,railroad,ÖBB (data sheet issued by ÖBB-Produktion),,,https://data.oebb.at/dam/jcr:a951c973-d117-40c0-97a9-66fc5d62d5b1/tfz1063.pdf,railway company,"ÖBB-Produktion Gesellschaft mbH, Firmensitz: A-1100 Wien Am Hauptbahnhof 2.","ÖBB-Produktion company, registered office: A-1100 Vienna, Am Hauptbahnhof 2."
+RS-125-026,maker,"SGP Graz, ELIN, BBC, Siemens Wien",,,https://data.oebb.at/dam/jcr:a951c973-d117-40c0-97a9-66fc5d62d5b1/tfz1063.pdf,railway company,"SGP Graz, ELIN, BBC, Siemens Wien",
+RS-125-026,first_built,1983,,1983,https://data.oebb.at/dam/jcr:a951c973-d117-40c0-97a9-66fc5d62d5b1/tfz1063.pdf,railway company,1983-1991,
+RS-125-026,last_built,1991,,1991,https://data.oebb.at/dam/jcr:a951c973-d117-40c0-97a9-66fc5d62d5b1/tfz1063.pdf,railway company,1983-1991,
+RS-125-026,number_built,"48 listed by the operator (1063 001-004, 007-050)",,,https://data.oebb.at/dam/jcr:a951c973-d117-40c0-97a9-66fc5d62d5b1/tfz1063.pdf,railway company,"48 Stk. (1063 001-004, 007-050)","48 units (1063 001-004, 007-050)"
+RS-125-026,wheel_arrangement,Bo'Bo',,,https://data.oebb.at/dam/jcr:a951c973-d117-40c0-97a9-66fc5d62d5b1/tfz1063.pdf,railway company,Bo’Bo‘,
+RS-125-026,length,15.700 m over buffers,mm,,https://data.oebb.at/dam/jcr:a951c973-d117-40c0-97a9-66fc5d62d5b1/tfz1063.pdf,railway company,15.700,
+RS-125-026,weight,82 t in working order (1063 001-004: 78 t),t,,https://data.oebb.at/dam/jcr:a951c973-d117-40c0-97a9-66fc5d62d5b1/tfz1063.pdf,railway company,82 (1063 001-004: 78),
+RS-125-026,top_speed,permitted: 100 km/h,km/h,,https://data.oebb.at/dam/jcr:a951c973-d117-40c0-97a9-66fc5d62d5b1/tfz1063.pdf,railway company,100,
+RS-125-026,pulling_force,260 kN starting,kN,,https://data.oebb.at/dam/jcr:a951c973-d117-40c0-97a9-66fc5d62d5b1/tfz1063.pdf,railway company,260,
+RS-125-026,fuel_or_current,"15 kV, 16.7 Hz AC; 1063 001-004, 007-009, 011-037 and 047 also 25 kV, 50 Hz AC",kV,,https://data.oebb.at/dam/jcr:a951c973-d117-40c0-97a9-66fc5d62d5b1/tfz1063.pdf,railway company,"15 kV, 16,7 Hz, 1063 001-004, 007-009, 011-037,047: zusätzlich 25 kV, 50 Hz",
+RS-125-026,power,"1,600 kW nominal",kW,,https://data.oebb.at/dam/jcr:a951c973-d117-40c0-97a9-66fc5d62d5b1/tfz1063.pdf,railway company,1.600,
+RS-125-026,power,"2,000 kW maximum (1063 001-004: 1,600 kW)",kW,,https://data.oebb.at/dam/jcr:a951c973-d117-40c0-97a9-66fc5d62d5b1/tfz1063.pdf,railway company,2.000 (1063 001-004: 1.600),
+RS-125-027,name,ÖBB Class 1163,,,https://data.oebb.at/dam/jcr:739d6d5b-abb7-4e01-914f-0e38de782434/tfz1163.pdf,railway company,Baureihe 1163,Class 1163
+RS-125-027,kind,electric,,,https://data.oebb.at/dam/jcr:739d6d5b-abb7-4e01-914f-0e38de782434/tfz1163.pdf,railway company,Elektrische Universallokomotive,Electric general-purpose locomotive
+RS-125-027,country,Austria,,,https://data.oebb.at/dam/jcr:739d6d5b-abb7-4e01-914f-0e38de782434/tfz1163.pdf,railway company,"ÖBB-Produktion Gesellschaft mbH, Firmensitz: A-1100 Wien Am Hauptbahnhof 2.","ÖBB-Produktion company, registered office: A-1100 Vienna, Am Hauptbahnhof 2."
+RS-125-027,railroad,ÖBB (data sheet issued by ÖBB-Produktion),,,https://data.oebb.at/dam/jcr:739d6d5b-abb7-4e01-914f-0e38de782434/tfz1163.pdf,railway company,"ÖBB-Produktion Gesellschaft mbH, Firmensitz: A-1100 Wien Am Hauptbahnhof 2.","ÖBB-Produktion company, registered office: A-1100 Vienna, Am Hauptbahnhof 2."
+RS-125-027,maker,"Siemens AG Österreich, ABB-Brown-Boveri-Werke, ELIN Antriebstechnik, Siemens-SGP Verkehrstechnik",,,https://data.oebb.at/dam/jcr:739d6d5b-abb7-4e01-914f-0e38de782434/tfz1163.pdf,railway company,"Siemens Aktiengesellschaft Österreich, ABB-Brown-Boveri-Werke AG, ELIN Antriebstechnik GmbH, Siemens-SGP Verkehrstechnik GmbH",
+RS-125-027,first_built,1994,,1994,https://data.oebb.at/dam/jcr:739d6d5b-abb7-4e01-914f-0e38de782434/tfz1163.pdf,railway company,1994-1995,
+RS-125-027,last_built,1995,,1995,https://data.oebb.at/dam/jcr:739d6d5b-abb7-4e01-914f-0e38de782434/tfz1163.pdf,railway company,1994-1995,
+RS-125-027,number_built,20 (1163 001-020),,,https://data.oebb.at/dam/jcr:739d6d5b-abb7-4e01-914f-0e38de782434/tfz1163.pdf,railway company,20 Stk. (1163 001-020),20 units (1163 001-020)
+RS-125-027,wheel_arrangement,Bo'Bo',,,https://data.oebb.at/dam/jcr:739d6d5b-abb7-4e01-914f-0e38de782434/tfz1163.pdf,railway company,Bo’Bo‘,
+RS-125-027,length,16.400 m over buffers,mm,,https://data.oebb.at/dam/jcr:739d6d5b-abb7-4e01-914f-0e38de782434/tfz1163.pdf,railway company,16.400,
+RS-125-027,weight,80 t in working order,t,,https://data.oebb.at/dam/jcr:739d6d5b-abb7-4e01-914f-0e38de782434/tfz1163.pdf,railway company,80,
+RS-125-027,top_speed,permitted: 100 km/h,km/h,,https://data.oebb.at/dam/jcr:739d6d5b-abb7-4e01-914f-0e38de782434/tfz1163.pdf,railway company,100,
+RS-125-027,pulling_force,260 kN starting,kN,,https://data.oebb.at/dam/jcr:739d6d5b-abb7-4e01-914f-0e38de782434/tfz1163.pdf,railway company,260,
+RS-125-027,fuel_or_current,"15 kV, 16.7 Hz AC overhead",kV,,https://data.oebb.at/dam/jcr:739d6d5b-abb7-4e01-914f-0e38de782434/tfz1163.pdf,railway company,"15 kV, 16,7 Hz",
+RS-125-027,power,"1,600 kW nominal",kW,,https://data.oebb.at/dam/jcr:739d6d5b-abb7-4e01-914f-0e38de782434/tfz1163.pdf,railway company,1.600,
+RS-125-027,power,"2,000 kW maximum",kW,,https://data.oebb.at/dam/jcr:739d6d5b-abb7-4e01-914f-0e38de782434/tfz1163.pdf,railway company,2.000,
+RS-125-028,name,ÖBB Class 1064,,,https://produktion.oebb.at/dam/jcr:d10756f2-0916-4133-9073-b044738bf42c/1064.pdf,railway company,Baureihe 1064,Class 1064
+RS-125-028,kind,electric,,,https://produktion.oebb.at/dam/jcr:d10756f2-0916-4133-9073-b044738bf42c/1064.pdf,railway company,Elektrische Universallokomotive,Electric general-purpose locomotive
+RS-125-028,country,Austria,,,https://produktion.oebb.at/dam/jcr:d10756f2-0916-4133-9073-b044738bf42c/1064.pdf,railway company,"ÖBB-Produktion Gesellschaft mbH, Firmensitz: A-1100 Wien Am Hauptbahnhof 2.","ÖBB-Produktion company, registered office: A-1100 Vienna, Am Hauptbahnhof 2."
+RS-125-028,railroad,ÖBB (data sheet issued by ÖBB-Produktion),,,https://produktion.oebb.at/dam/jcr:d10756f2-0916-4133-9073-b044738bf42c/1064.pdf,railway company,"ÖBB-Produktion Gesellschaft mbH, Firmensitz: A-1100 Wien Am Hauptbahnhof 2.","ÖBB-Produktion company, registered office: A-1100 Vienna, Am Hauptbahnhof 2."
+RS-125-028,maker,"SGP Graz, ELIN, BBC, Siemens Wien",,,https://produktion.oebb.at/dam/jcr:d10756f2-0916-4133-9073-b044738bf42c/1064.pdf,railway company,"SGP Graz, ELIN, BBC, Siemens Wien",
+RS-125-028,first_built,1984,,1984,https://produktion.oebb.at/dam/jcr:d10756f2-0916-4133-9073-b044738bf42c/1064.pdf,railway company,1984-1990,
+RS-125-028,last_built,1990,,1990,https://produktion.oebb.at/dam/jcr:d10756f2-0916-4133-9073-b044738bf42c/1064.pdf,railway company,1984-1990,
+RS-125-028,number_built,10 (1064 001-010),,,https://produktion.oebb.at/dam/jcr:d10756f2-0916-4133-9073-b044738bf42c/1064.pdf,railway company,10 Stk. (1064 001-010),10 units (1064 001-010)
+RS-125-028,wheel_arrangement,Co'Co',,,https://produktion.oebb.at/dam/jcr:d10756f2-0916-4133-9073-b044738bf42c/1064.pdf,railway company,Co’Co‘,
+RS-125-028,length,18.950 m over buffers,mm,,https://produktion.oebb.at/dam/jcr:d10756f2-0916-4133-9073-b044738bf42c/1064.pdf,railway company,18.950,
+RS-125-028,weight,112 t in working order,t,,https://produktion.oebb.at/dam/jcr:d10756f2-0916-4133-9073-b044738bf42c/1064.pdf,railway company,112,
+RS-125-028,top_speed,permitted: 100 km/h,km/h,,https://produktion.oebb.at/dam/jcr:d10756f2-0916-4133-9073-b044738bf42c/1064.pdf,railway company,100,
+RS-125-028,pulling_force,370 kN starting,kN,,https://produktion.oebb.at/dam/jcr:d10756f2-0916-4133-9073-b044738bf42c/1064.pdf,railway company,370,
+RS-125-028,fuel_or_current,"15 kV, 16.7 Hz AC overhead",kV,,https://produktion.oebb.at/dam/jcr:d10756f2-0916-4133-9073-b044738bf42c/1064.pdf,railway company,"15 kV, 16,7 Hz",
+RS-125-028,power,"1,600 kW nominal",kW,,https://produktion.oebb.at/dam/jcr:d10756f2-0916-4133-9073-b044738bf42c/1064.pdf,railway company,1.600,
+RS-125-028,power,"2,000 kW maximum",kW,,https://produktion.oebb.at/dam/jcr:d10756f2-0916-4133-9073-b044738bf42c/1064.pdf,railway company,2.000,
+RS-125-029,name,ÖBB Class 1014,,,https://www.rechnungshof.gv.at/rh/home/home/OEBB_Einsatzplanung_der_Lokreihe_1014.pdf,other site,"alle 18 Triebfahrzeuge der Lokreihe 1014 kosteten 71,46 Mio. EUR",all 18 traction vehicles of loco class 1014 cost EUR 71.46 million
+RS-125-029,kind,electric,,,https://en.wikipedia.org/wiki/%C3%96BB_Class_1014,Wikipedia,"In 1993 and 1994, SGP Graz (mechanical part) and ELIN (electrical part) built 18 locomotives of this series.",
+RS-125-029,country,Austria,,,https://www.rechnungshof.gv.at/rh/home/home/OEBB_Einsatzplanung_der_Lokreihe_1014.pdf,other site,eine eigens für die ÖBB entwickelte und hergestellte Triebfahrzeugflotte,a fleet of traction vehicles developed and made specially for the ÖBB
+RS-125-029,railroad,ÖBB,,,https://www.rechnungshof.gv.at/rh/home/home/OEBB_Einsatzplanung_der_Lokreihe_1014.pdf,other site,eine eigens für die ÖBB entwickelte und hergestellte Triebfahrzeugflotte,a fleet of traction vehicles developed and made specially for the ÖBB
+RS-125-029,maker,"SGP Graz, ELIN",,,https://en.wikipedia.org/wiki/%C3%96BB_Class_1014,Wikipedia,"In 1993 and 1994, SGP Graz (mechanical part) and ELIN (electrical part) built 18 locomotives of this series.",
+RS-125-029,first_built,delivered from June 1993,,1993,https://www.rechnungshof.gv.at/rh/home/home/OEBB_Einsatzplanung_der_Lokreihe_1014.pdf,other site,Die Auslieferung erfolgte von Juni 1993 bis Juli 1994 an die ÖBB.,Delivery to the ÖBB took place from June 1993 to July 1994.
+RS-125-029,last_built,delivered until July 1994,,1994,https://www.rechnungshof.gv.at/rh/home/home/OEBB_Einsatzplanung_der_Lokreihe_1014.pdf,other site,Die Auslieferung erfolgte von Juni 1993 bis Juli 1994 an die ÖBB.,Delivery to the ÖBB took place from June 1993 to July 1994.
+RS-125-029,number_built,18,,,https://www.rechnungshof.gv.at/rh/home/home/OEBB_Einsatzplanung_der_Lokreihe_1014.pdf,other site,eine Kleinserie von 18 Triebfahrzeugen,a small series of 18 traction vehicles
+RS-125-029,price_new,"EUR 3.97 million each, including extra orders and equipment",EUR,,https://www.rechnungshof.gv.at/rh/home/home/OEBB_Einsatzplanung_der_Lokreihe_1014.pdf,other site,"zu einem Stückpreis von 3,97 Mio. EUR",at a unit price of EUR 3.97 million
+RS-125-029,price_new,EUR 71.46 million for all 18,EUR,,https://www.rechnungshof.gv.at/rh/home/home/OEBB_Einsatzplanung_der_Lokreihe_1014.pdf,other site,"alle 18 Triebfahrzeuge der Lokreihe 1014 kosteten 71,46 Mio. EUR",all 18 traction vehicles of loco class 1014 cost EUR 71.46 million
+RS-125-029,wheel_arrangement,Bo'Bo',,,https://en.wikipedia.org/wiki/%C3%96BB_Class_1014,Wikipedia,Bo′Bo′,
+RS-125-029,length,"17,500 mm over beams",mm,,https://en.wikipedia.org/wiki/%C3%96BB_Class_1014,Wikipedia,17 500 mm,
+RS-125-029,weight,74 t including 8 t ballast,t,,https://www.rechnungshof.gv.at/rh/home/home/OEBB_Einsatzplanung_der_Lokreihe_1014.pdf,other site,Gesamtgewicht 74 t (inkl. 8 t Ballast),Total weight 74 t (incl. 8 t ballast)
+RS-125-029,power,"3,000 kW",kW,,https://www.rechnungshof.gv.at/rh/home/home/OEBB_Einsatzplanung_der_Lokreihe_1014.pdf,other site,Antriebsleistung 3.000 kW,"Drive power 3,000 kW"
+RS-125-029,top_speed,160 km/h,km/h,,https://www.rechnungshof.gv.at/rh/home/home/OEBB_Einsatzplanung_der_Lokreihe_1014.pdf,other site,Höchstgeschwindigkeit 160 km/h,Top speed 160 km/h
+RS-125-029,top_speed,175 km/h (Wikipedia figure),km/h,,https://en.wikipedia.org/wiki/%C3%96BB_Class_1014,Wikipedia,175 km/h (109 mph),
+RS-125-029,fuel_or_current,15 kV/16.7 Hz and 25 kV/50 Hz,kV,,https://www.rechnungshof.gv.at/rh/home/home/OEBB_Einsatzplanung_der_Lokreihe_1014.pdf,other site,"konkret 15 kV/16,7 Hz und 25 kV/50 Hz",namely 15 kV/16.7 Hz and 25 kV/50 Hz
+RS-125-029,what_it_pulled,"98% passenger, 2% goods (2005-2009)",,,https://www.rechnungshof.gv.at/rh/home/home/OEBB_Einsatzplanung_der_Lokreihe_1014.pdf,other site,zu 98 % im Personenverkehr und zu 2 % im Güterverkehr,98% in passenger service and 2% in goods service
+RS-125-029,what_it_pulled,meant for Austria-Hungary traffic,,,https://www.rechnungshof.gv.at/rh/home/home/OEBB_Einsatzplanung_der_Lokreihe_1014.pdf,other site,im grenzüberschreitenden Verkehr zwischen Österreich und Ungarn,in cross-border traffic between Austria and Hungary
+RS-125-029,known_faults,more frequent failures than Class 1116,,,https://www.rechnungshof.gv.at/rh/home/home/OEBB_Einsatzplanung_der_Lokreihe_1014.pdf,other site,traten wesentlich häufiger auf als bei der Lokreihe 1116,occurred much more often than on loco class 1116
+RS-125-029,known_faults,spare parts no longer made,,,https://www.rechnungshof.gv.at/rh/home/home/OEBB_Einsatzplanung_der_Lokreihe_1014.pdf,other site,Ersatzteile wurden nicht mehr hergestellt,Spare parts were no longer made
+RS-125-029,known_faults,one burned out in 2001,,2001,https://www.rechnungshof.gv.at/rh/home/home/OEBB_Einsatzplanung_der_Lokreihe_1014.pdf,other site,Das 18. Triebfahrzeug brannte bereits im Jahr 2001 beinahe vollständig aus,The 18th traction vehicle had already burned out almost completely in 2001
+RS-125-029,retired,December 2009,,2009,https://www.rechnungshof.gv.at/rh/home/home/OEBB_Einsatzplanung_der_Lokreihe_1014.pdf,other site,Dezember 2009 Ausscheiden aus dem Planbetrieb,December 2009 withdrawal from scheduled service
+RS-125-029,survivors_today,parked at three sites during the audit,,2014,https://www.rechnungshof.gv.at/rh/home/home/OEBB_Einsatzplanung_der_Lokreihe_1014.pdf,other site,Die Triebfahrzeuge waren zur Zeit der Gebarungsüberprüfung an drei Standorten abgestellt,At the time of the audit the traction vehicles were parked at three sites
+RS-125-029,survivors_today,not in scheduled service since the end of 2009,,,https://en.wikipedia.org/wiki/%C3%96BB_Class_1014,Wikipedia,"Since the end of 2009, the locomotives in this series have no longer been in scheduled service.",
+RS-125-030,name,ÖBB Class 1016 (Taurus 1),,,https://data.oebb.at/dam/jcr:36b28d37-eb95-4502-8130-f0e4e6cb5b6d/tfz1016.pdf,railway company,50 Stk. (1016 001-050),50 units (1016 001-050)
+RS-125-030,kind,electric,,,https://data.oebb.at/dam/jcr:36b28d37-eb95-4502-8130-f0e4e6cb5b6d/tfz1016.pdf,railway company,Elektrische Universallokomotive,Electric general-purpose locomotive
+RS-125-030,country,Austria,,,https://data.oebb.at/dam/jcr:36b28d37-eb95-4502-8130-f0e4e6cb5b6d/tfz1016.pdf,railway company,"ÖBB-Produktion Gesellschaft mbH, Firmensitz: A-1100 Wien Am Hauptbahnhof 2.","ÖBB-Produktion company, registered office: A-1100 Vienna, Am Hauptbahnhof 2."
+RS-125-030,railroad,ÖBB (data sheet issued by ÖBB-Produktion),,,https://data.oebb.at/dam/jcr:36b28d37-eb95-4502-8130-f0e4e6cb5b6d/tfz1016.pdf,railway company,"ÖBB-Produktion Gesellschaft mbH, Firmensitz: A-1100 Wien Am Hauptbahnhof 2.","ÖBB-Produktion company, registered office: A-1100 Vienna, Am Hauptbahnhof 2."
+RS-125-030,maker,Siemens,,,https://data.oebb.at/dam/jcr:36b28d37-eb95-4502-8130-f0e4e6cb5b6d/tfz1016.pdf,railway company,Siemens,
+RS-125-030,first_built,2000,,2000,https://data.oebb.at/dam/jcr:36b28d37-eb95-4502-8130-f0e4e6cb5b6d/tfz1016.pdf,railway company,2000-2001,
+RS-125-030,last_built,2001,,2001,https://data.oebb.at/dam/jcr:36b28d37-eb95-4502-8130-f0e4e6cb5b6d/tfz1016.pdf,railway company,2000-2001,
+RS-125-030,number_built,50 (1016 001-050),,,https://data.oebb.at/dam/jcr:36b28d37-eb95-4502-8130-f0e4e6cb5b6d/tfz1016.pdf,railway company,50 Stk. (1016 001-050),50 units (1016 001-050)
+RS-125-030,wheel_arrangement,Bo'Bo',,,https://data.oebb.at/dam/jcr:36b28d37-eb95-4502-8130-f0e4e6cb5b6d/tfz1016.pdf,railway company,Bo'Bo',
+RS-125-030,length,19.280 m over buffers,mm,,https://data.oebb.at/dam/jcr:36b28d37-eb95-4502-8130-f0e4e6cb5b6d/tfz1016.pdf,railway company,19.280,
+RS-125-030,weight,88 t in working order,t,,https://data.oebb.at/dam/jcr:36b28d37-eb95-4502-8130-f0e4e6cb5b6d/tfz1016.pdf,railway company,88,
+RS-125-030,top_speed,permitted: 230 km/h,km/h,,https://data.oebb.at/dam/jcr:36b28d37-eb95-4502-8130-f0e4e6cb5b6d/tfz1016.pdf,railway company,230,
+RS-125-030,pulling_force,300 kN starting,kN,,https://data.oebb.at/dam/jcr:36b28d37-eb95-4502-8130-f0e4e6cb5b6d/tfz1016.pdf,railway company,300,
+RS-125-030,fuel_or_current,"15 kV, 16.7 Hz AC overhead",kV,,https://data.oebb.at/dam/jcr:36b28d37-eb95-4502-8130-f0e4e6cb5b6d/tfz1016.pdf,railway company,"15 kV, 16,7 Hz",
+RS-125-030,power,"6,400 kW nominal",kW,,https://data.oebb.at/dam/jcr:36b28d37-eb95-4502-8130-f0e4e6cb5b6d/tfz1016.pdf,railway company,6.400,
+RS-125-030,name,maker's name ES64U2 / Taurus 1,,,https://data.oebb.at/dam/jcr:36b28d37-eb95-4502-8130-f0e4e6cb5b6d/tfz1016.pdf,railway company,ES64U2 / „Taurus 1“,
+RS-125-030,country,Austria,,,https://railwaygazette.com/news/austrian-federal-shares-in-taurus-loco-build/30875.article,magazine,first of 75 high performance Taurus electric locomotives to Austrian Federal Railways,
+RS-125-030,price_new,"ASch 2.7 billion (order of 75, 1997)",ASch,1997,https://railwaygazette.com/news/austrian-federal-shares-in-taurus-loco-build/30875.article,magazine,Ordered in 1997 from Siemens Austria at a cost of ASch2·7bn,
+RS-125-030,price_new,"Sch 3 billion (same order, earlier report)",Sch,,https://www.railwaygazette.com/news/öbb-to-renew-electric-fleet/30754.article,magazine,The Sch3bn contract covers supply of 75 locomotives between January 2000 and the end of 2002.,
+RS-125-030,what_it_pulled,passenger trains at 230 km/h,,,https://railwaygazette.com/news/austrian-federal-shares-in-taurus-loco-build/30875.article,magazine,the Taurus can haul passenger trains at 230 km/h,
+RS-125-031,name,ÖBB Class 1116 (Taurus 2),,,https://data.oebb.at/dam/jcr:1e0c5a41-5293-439a-bed9-4f160d8aa1da/tfz1116.pdf,railway company,Baureihe 1116,Class 1116
+RS-125-031,kind,electric,,,https://data.oebb.at/dam/jcr:1e0c5a41-5293-439a-bed9-4f160d8aa1da/tfz1116.pdf,railway company,Elektrische Universallokomotive,Electric general-purpose locomotive
+RS-125-031,country,Austria,,,https://data.oebb.at/dam/jcr:1e0c5a41-5293-439a-bed9-4f160d8aa1da/tfz1116.pdf,railway company,"ÖBB-Produktion Gesellschaft mbH, Firmensitz: A-1100 Wien Am Hauptbahnhof 2.","ÖBB-Produktion company, registered office: A-1100 Vienna, Am Hauptbahnhof 2."
+RS-125-031,railroad,ÖBB (data sheet issued by ÖBB-Produktion),,,https://data.oebb.at/dam/jcr:1e0c5a41-5293-439a-bed9-4f160d8aa1da/tfz1116.pdf,railway company,"ÖBB-Produktion Gesellschaft mbH, Firmensitz: A-1100 Wien Am Hauptbahnhof 2.","ÖBB-Produktion company, registered office: A-1100 Vienna, Am Hauptbahnhof 2."
+RS-125-031,maker,Siemens,,,https://data.oebb.at/dam/jcr:1e0c5a41-5293-439a-bed9-4f160d8aa1da/tfz1116.pdf,railway company,Siemens,
+RS-125-031,first_built,1999,,1999,https://data.oebb.at/dam/jcr:1e0c5a41-5293-439a-bed9-4f160d8aa1da/tfz1116.pdf,railway company,1999-2006,
+RS-125-031,last_built,2006,,2006,https://data.oebb.at/dam/jcr:1e0c5a41-5293-439a-bed9-4f160d8aa1da/tfz1116.pdf,railway company,1999-2006,
+RS-125-031,number_built,282 (1116 001-282),,,https://data.oebb.at/dam/jcr:1e0c5a41-5293-439a-bed9-4f160d8aa1da/tfz1116.pdf,railway company,282 Stk. (1116 001-282),282 units (1116 001-282)
+RS-125-031,wheel_arrangement,Bo'Bo',,,https://data.oebb.at/dam/jcr:1e0c5a41-5293-439a-bed9-4f160d8aa1da/tfz1116.pdf,railway company,Bo’Bo‘,
+RS-125-031,length,19.280 m over buffers,mm,,https://data.oebb.at/dam/jcr:1e0c5a41-5293-439a-bed9-4f160d8aa1da/tfz1116.pdf,railway company,19.280,
+RS-125-031,weight,88 t in working order,t,,https://data.oebb.at/dam/jcr:1e0c5a41-5293-439a-bed9-4f160d8aa1da/tfz1116.pdf,railway company,88,
+RS-125-031,top_speed,permitted: 230 km/h,km/h,,https://data.oebb.at/dam/jcr:1e0c5a41-5293-439a-bed9-4f160d8aa1da/tfz1116.pdf,railway company,230,
+RS-125-031,pulling_force,300 kN starting,kN,,https://data.oebb.at/dam/jcr:1e0c5a41-5293-439a-bed9-4f160d8aa1da/tfz1116.pdf,railway company,300,
+RS-125-031,fuel_or_current,"15 kV, 16.7 Hz and 25 kV, 50 Hz AC overhead",kV,,https://data.oebb.at/dam/jcr:1e0c5a41-5293-439a-bed9-4f160d8aa1da/tfz1116.pdf,railway company,"15 kV, 16,7 Hz; 25 kV, 50 Hz",
+RS-125-031,power,"6,400 kW nominal",kW,,https://data.oebb.at/dam/jcr:1e0c5a41-5293-439a-bed9-4f160d8aa1da/tfz1116.pdf,railway company,6.400,
+RS-125-031,name,maker's name ES64U2 / Taurus 2,,,https://data.oebb.at/dam/jcr:1e0c5a41-5293-439a-bed9-4f160d8aa1da/tfz1116.pdf,railway company,ES64U2 / „Taurus 2“,
+RS-125-031,name,Class 1116 or Taurus II,,,https://railwaygazette.com/news/austrian-federal-shares-in-taurus-loco-build/30875.article,magazine,The dual-voltage units are designated Class 1116 or Taurus II.,
+RS-125-032,name,ÖBB Class 1216 (Taurus 3),,,https://data.oebb.at/dam/jcr:b6965395-847b-4270-8d35-b389cdbcda30/tfz1216.pdf,railway company,Baureihe 1216,Class 1216
+RS-125-032,kind,electric,,,https://data.oebb.at/dam/jcr:b6965395-847b-4270-8d35-b389cdbcda30/tfz1216.pdf,railway company,Elektrische Universallokomotive,Electric general-purpose locomotive
+RS-125-032,country,Austria,,,https://data.oebb.at/dam/jcr:b6965395-847b-4270-8d35-b389cdbcda30/tfz1216.pdf,railway company,"ÖBB-Produktion Gesellschaft mbH, Firmensitz: A-1100 Wien Am Hauptbahnhof 2.","ÖBB-Produktion company, registered office: A-1100 Vienna, Am Hauptbahnhof 2."
+RS-125-032,railroad,ÖBB (data sheet issued by ÖBB-Produktion),,,https://data.oebb.at/dam/jcr:b6965395-847b-4270-8d35-b389cdbcda30/tfz1216.pdf,railway company,"ÖBB-Produktion Gesellschaft mbH, Firmensitz: A-1100 Wien Am Hauptbahnhof 2.","ÖBB-Produktion company, registered office: A-1100 Vienna, Am Hauptbahnhof 2."
+RS-125-032,maker,Siemens,,,https://data.oebb.at/dam/jcr:b6965395-847b-4270-8d35-b389cdbcda30/tfz1216.pdf,railway company,Siemens,
+RS-125-032,first_built,2006,,2006,https://data.oebb.at/dam/jcr:b6965395-847b-4270-8d35-b389cdbcda30/tfz1216.pdf,railway company,2006-2008,
+RS-125-032,last_built,2008,,2008,https://data.oebb.at/dam/jcr:b6965395-847b-4270-8d35-b389cdbcda30/tfz1216.pdf,railway company,2006-2008,
+RS-125-032,number_built,50,,,https://data.oebb.at/dam/jcr:b6965395-847b-4270-8d35-b389cdbcda30/tfz1216.pdf,railway company,50 Stk.,50 units
+RS-125-032,wheel_arrangement,Bo'Bo',,,https://data.oebb.at/dam/jcr:b6965395-847b-4270-8d35-b389cdbcda30/tfz1216.pdf,railway company,Bo’Bo‘,
+RS-125-032,length,19.580 m over buffers,mm,,https://data.oebb.at/dam/jcr:b6965395-847b-4270-8d35-b389cdbcda30/tfz1216.pdf,railway company,19.580,
+RS-125-032,weight,87 t in working order,t,,https://data.oebb.at/dam/jcr:b6965395-847b-4270-8d35-b389cdbcda30/tfz1216.pdf,railway company,87,
+RS-125-032,top_speed,"permitted: 230 km/h (Italy: 160 km/h); record: 357 km/h (1216 050, 2 September 2006)",km/h,,https://data.oebb.at/dam/jcr:b6965395-847b-4270-8d35-b389cdbcda30/tfz1216.pdf,railway company,230 (Italien: 160),
+RS-125-032,pulling_force,300 kN starting,kN,,https://data.oebb.at/dam/jcr:b6965395-847b-4270-8d35-b389cdbcda30/tfz1216.pdf,railway company,300,
+RS-125-032,fuel_or_current,"15 kV, 16.7 Hz AC; 25 kV, 50 Hz AC; 3 kV DC overhead",kV,,https://data.oebb.at/dam/jcr:b6965395-847b-4270-8d35-b389cdbcda30/tfz1216.pdf,railway company,"15 kV, 16,7 Hz; 25 kV, 50 Hz, 3 kV DC",
+RS-125-032,power,"6,000 kW nominal",kW,,https://data.oebb.at/dam/jcr:b6965395-847b-4270-8d35-b389cdbcda30/tfz1216.pdf,railway company,6.000,
+RS-125-032,power,"6,400 kW maximum (booster for 5 minutes)",kW,,https://data.oebb.at/dam/jcr:b6965395-847b-4270-8d35-b389cdbcda30/tfz1216.pdf,railway company,6.400,
+RS-125-032,name,maker's name ES64U4 / Taurus 3,,,https://data.oebb.at/dam/jcr:b6965395-847b-4270-8d35-b389cdbcda30/tfz1216.pdf,railway company,ES64U4 / „Taurus 3“,
+RS-125-032,railroad,ÖBB owned 1216 050,,,https://www.railwaygazette.com/in-depth/taurus-puts-1955-french-speed-record-holders-in-the-shade/32016.article,magazine,the locomotive is owned by Austrian Federal Railways.,
+RS-125-032,top_speed,record: set on 2 September 2006 in Germany,km/h,2006,https://www.railwaygazette.com/in-depth/taurus-puts-1955-french-speed-record-holders-in-the-shade/32016.article,magazine,A NEW world record speed for locomotives was set in Germany on September 2.,
+RS-125-032,top_speed,record: 357 km/h (1216 050),km/h,2006,https://www.railwaygazette.com/in-depth/taurus-puts-1955-french-speed-record-holders-in-the-shade/32016.article,magazine,"The second trip secured the new record of 357 km/h, this speed being sustained for about 4 min.",

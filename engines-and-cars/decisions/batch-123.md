@@ -1,0 +1,141 @@
+
+## Checking (2026-12-26 21:25 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-123-check.csv. No record was removed.
+- 29 records have a usable picture. None for RS-123-004, 008 and 027. Several are confirmed by caption and shape, with no readable number.
+- RS-123-009, 010 and 012 give the present owner as railroad, because no opened page named the first operator.
+- RS-123-011 and 031: the sources give two different counts, and both are stated.
+
+## Calls and gaps by record
+
+- RS-123-001: Y6 and Y7 are one record: the museum gives the same length, weight, power and maker for both and calls the 300 'the same type'; only the seating differs.
+- RS-123-001: first_built left empty: the pages date only the two museum cars (1957).
+- RS-123-001: The '300' counts railbuses and trailers together.
+- RS-123-001: No top speed on either page.
+- RS-123-001: searched, none found: cab, interior, drawing
+- RS-123-002: The page adds that Y1s still run on the Inland Line in summer; survivors_today covers only the original-condition car.
+- RS-123-002: searched, none found: front, cab, interior, drawing
+- RS-123-002 (pictures): A picture of YF1 1364 was not used: its page says it is shown by permission of another website, and the uploader is not the photographer.
+- RS-123-003: The page's 'Produktion: 1968' and 'Användning: 1968 - 2011' describe No. 3019, so first_built and retired are left empty.
+- RS-123-003: searched, none found: cab, interior, drawing
+- RS-123-004: Figures are for No. 626; the page's 1949 date is that car's, so first_built is left empty.
+- RS-123-004: No count of the class on the page.
+- RS-123-004: searched, none found: left side, front, three-quarter, cab, interior, drawing
+- RS-123-004 (pictures): A Commons picture of a Hilding Carlsson railbus at the Gävle museum was looked at but left out: no number can be read, its page does not name class Yo1, and it was loaded with permission from another website by someone other than the photographer.
+- RS-123-005: The later X60B trains (ordered 2012) are not counted.
+- RS-123-005: The maker claims 'the longest articulated EMU in the world'; kept only inside the quote.
+- RS-123-005: searched, none found: front, cab, drawing
+- RS-123-006: bombardier.com returned a bot check for the 2008 order release (EUR 221 million in the headline seen in search); skipped, so no price is given.
+- RS-123-006: 'Bombardier/Alstom' in the 2026 release reflects Alstom's later ownership.
+- RS-123-006: searched, none found: cab, interior, drawing
+- RS-123-007: Order date differs: Alstom's 2006 release says 2000, its 2004 release says January 2001.
+- RS-123-007: The 2004 release says a test train ran from January 2004; first_built is the first handover.
+- RS-123-007: None of the three pages says 'electric', so fuel_or_current is empty.
+- RS-123-007: searched, none found: cab, interior, drawing
+- RS-123-008: The source was written for the Norwegian Railway Club's site and the group that keeps BFM 66.01, so it is treated as an owning-society page.
+- RS-123-008: The page says the motor sets had three cars painted cream yellow, blue and orange.
+- RS-123-008: The diesel sister type 88 (six sets, Strømmen, withdrawn from 1970) is only in this source and is left as a lead.
+- RS-123-008: The page names NSB only as buyer of the diesel sister sets; it calls both kinds the Norwegian lyntog.
+- RS-123-008: searched, none found: cab, interior, drawing
+- RS-123-008 (pictures): The licence section claims public domain in Norway only (PD-Norway50) and leaves the United States open, so DO NOT USE. The page asks for the credit Anders Beer Wilse/Norwegian Museum of Cultural History.
+- RS-123-009: Page copy date unknown; the page describes the train as the owner Norske tog listed it.
+- RS-123-009: The fleet pages do not name NSB, the first operator, so railroad gives the present owner.
+- RS-123-009: The page's 'five carriages' was not used in the summary: it should be checked against another source.
+- RS-123-009: searched, none found: interior, drawing
+- RS-123-010: Page copy date unknown; the page describes the train as the owner Norske tog listed it.
+- RS-123-010: The fleet page does not name NSB, so railroad gives the present owner.
+- RS-123-010: The page writes 'heeling' for tilting: 'The train sets are built with active heeling and secured pressure.'
+- RS-123-010: The page's maximum speed field is empty.
+- RS-123-010: searched, none found: cab, interior, drawing
+- RS-123-011: Page copy date unknown; the page describes the train as the owner Norske tog listed it.
+- RS-123-011: Each page gives two counts: 53 motor coaches but 36 sets for type 74, and 63 motor coaches but 51 sets for type 75. The sentence and the headline figure do not agree; last_built is left empty because deliveries may have gone on after 2017.
+- RS-123-011: Types 74 and 75 are one record: same maker, speed and first year, different seating.
+- RS-123-011: The press release says two thirds of the FLIRT deliveries were made by 2018 and that the family also has classes 75-2 and 76, which are not counted here.
+- RS-123-011: searched, none found: cab, interior, drawing
+- RS-123-012: Page copy date unknown; the page describes the train as the owner Norske tog listed it.
+- RS-123-012: The fleet page does not name NSB, so railroad gives the present owner.
+- RS-123-012: Tilting: 'The trainsets have low floors and active heeling.'
+- RS-123-012: searched, none found: cab, interior, drawing
+- RS-123-013: The article says seven more sets followed, then 10 four-car sets in 1937 and 1939; the size of the first order was not captured, so number_built is empty.
+- RS-123-013: The class letters MS come from the museum list, which gives 1935 and Frichs / Scandia for both cars.
+- RS-123-013: searched, none found: cab, interior, drawing
+- RS-123-013 (pictures): Two pictures of models were left out, and a 1935 picture tagged public domain with an unknown author was not used.
+- RS-123-014: The auditors' report gives no speed, length, weight or power; those fields are empty.
+- RS-123-014: The 144-seat figure for IC3 in this report differs from the 151 in RS-074-032.
+- RS-123-014: The breakdown rate covers 2009-2011.
+- RS-123-014: The report was reached through the auditors' own redirect to their cdn address.
+- RS-123-014: searched, none found: cab, interior, drawing
+- RS-123-014 (pictures): P01: the set number in the file name (5629) differs from the number painted on the end in view (5829).
+- RS-123-015: The 63-seat phrase does not name the class directly; the article is about the Dm12.
+- RS-123-015: VR's page says the trains are Dm12 railbuses from ČKD Vagonka.
+- RS-123-015: searched, none found: cab, interior, drawing
+- RS-123-016: Vehicle width is printed as 3200 mm.
+- RS-123-016: The brochure is undated; the fleet count is as printed there.
+- RS-123-016: searched, none found: cab, interior, drawing
+- RS-123-017: The date row '1927, 1928 en 1931' appears to belong to the museum's own coaches, so first_built is left empty.
+- RS-123-017: The page lists 176 seats without saying for which vehicle or set, so it is not used.
+- RS-123-017: Coach Cecr 8553 never was a restaurant car in service; the museum page says these trains had none.
+- RS-123-017: Later use as postal trains is stated on the page: "many of these trains were refurbished for use as postal trains".
+- RS-123-017: searched, none found: cab, interior, drawing
+- RS-123-018: The museum's spec row gives series size 53 and its text gives 217 carriages; both kept, probably different counting units.
+- RS-123-018: The date row 1938 is for set 252, so first_built is left empty.
+- RS-123-018: For the look notes: "For starters, the train has the modern streamlined shape." and "It was also assembled entirely using (electric) arc welding, making it relatively lightweight."
+- RS-123-018: 'Electric train' rests on general wording; the page has no traction row, so fuel_or_current is empty.
+- RS-123-018: The page says set 252 was extended with a middle coach during World War II.
+- RS-123-018: searched, none found: cab, interior, drawing
+- RS-123-019: For the look notes: the museum set was repainted in its original factory colours, "dark green with a red pinstripe".
+- RS-123-019: The page has no traction row, so fuel_or_current is empty.
+- RS-123-019: The date row 1952 is for the museum's set; first_built 1948 comes from the page text.
+- RS-123-019: searched, none found: cab, interior, drawing
+- RS-123-020: Set 876 is dated 1972 by the museum.
+- RS-123-020: 'Workspoor' is the page's own spelling of Werkspoor.
+- RS-123-020: The page says these were the first trains with swing plug doors: "These were the first trains to feature the swing plug doors that are so well-known today."
+- RS-123-020: searched, none found: cab, interior, drawing
+- RS-123-020 (pictures): No picture of the four-car Plan T was used.
+- RS-123-021: The museum dates set 2133 to 1978. The two number_built figures are partial, not a total for all SGM sets.
+- RS-123-021: For the look notes: "The rolling stock was originally entirely yellow in colour"; later repainted yellow, white and blue.
+- RS-123-021: searched, none found: cab, interior, drawing
+- RS-123-022: For the look notes: "the front of the train set is robust and somewhat reminiscent of the shape of a buffalo’s head".
+- RS-123-022: 1996-1998 is the museum's date row, taken as the building years.
+- RS-123-022: searched, none found: cab, interior, drawing
+- RS-123-023: For the look notes: "Vehicle width 2820 mm 2820 mm" and "Vehicle height 4120 mm 4120 mm".
+- RS-123-023: The sheet's text says up to 158 or 214 passengers seated; its table gives 146 and 202 fixed seats plus 12 fold-up seats, which adds up. A first run-in at Maastricht is dated 13 April 2016.
+- RS-123-023: searched, none found: cab, interior, drawing
+- RS-123-024: The unsigned, undated fact sheet hosted by L'Avenir was judged unsound; everything resting only on it was removed (79.9 m, 146.8 t, 2,200 kW, the 210/95 voltage split, the name MR08).
+- RS-123-024: number_built is the order; a final delivery count was not found.
+- RS-123-024: railway-technology.com gives EUR 1.42bn and says the extra 210 trains were suspended in early 2013, which conflicts with Railway Gazette's 305 in 2023; not used.
+- RS-123-024: searched, none found: cab, drawing
+- RS-123-024 (pictures): P01: the file name says 19 May 2024 and the date on the page is 19 April 2024; only the year is given here.
+- RS-123-025: The article is dated Dec 12, 2024 and announces the withdrawal for the end of that week; a report after the event was not found.
+- RS-123-025: Maker and number built not stated.
+- RS-123-025: SNCB's own history page confirms the series names AM 62 to 66, 73, 74, 75, 78 and 79: https://www.belgiantrain.be/fr/about-sncb/100years/evolution-trains
+- RS-123-025: searched, none found: cab, interior, drawing
+- RS-123-026: No length, weight, power, speed or series size in the museum sheet; left empty.
+- RS-123-026: For the look notes: original trains were two end motor cars and two centre trailers; the most usual form was motor car plus trailer, as displayed.
+- RS-123-026: searched, none found: cab, interior, drawing
+- RS-123-027: The rebuild figures (10,900 mm, 115 CV, 50 km/h) apply to the surviving car, not to the whole type.
+- RS-123-027: Reason for the type: "con el objetivo de reducir gastos de explotación en líneas de débil tráfico".
+- RS-123-027: In 1968 the surviving car became an inspection saloon ('break').
+- RS-123-027: first_built left empty: only this car's works date (March 13, 1934) is given.
+- RS-123-027: searched, none found: left side, front, three-quarter, cab, interior, drawing
+- RS-123-027 (pictures): Two grouped Commons searches (Renfe 590, 9021, 9121; automotor Zaragoza, WMG, Wismar) gave no picture of this railcar.
+- RS-123-028: The sheet gives two export totals (64: 48 to Brazil and 16 to Chile; and 66: 48 to Brazil and 18 to Chile); neither entered as a fact.
+- RS-123-028: From 1993 to 2002, 160 units were rebuilt: 104 for suburban lines and 56 for regional lines as series 470; the rebuilds are heavier and seat differently.
+- RS-123-028: A 2025 yearbook table still lists rebuilt 440 and 470 units in Renfe's 2023 medium-distance fleet: https://vialibre-ffe.com/vldigital/Anuario2025/files/basic-html/page162.html
+- RS-123-028: The axle quote is OCR text ('BóBó').
+- RS-123-028: searched, none found: cab, interior, drawing
+- RS-123-029: 269 is the yearbook's planned total after the last order, not a confirmed final count.
+- RS-123-029: The 40/40 split between makers is for the Civia III lot only.
+- RS-123-029: The 463 (105.8 t, 1,400 kW) and 464 (131.5 t, 2,100 kW) figures are on the same page.
+- RS-123-029: searched, none found: cab, drawing
+- RS-123-030: The maker's page is a stored copy of Dec 24, 2026.
+- RS-123-030: The sheet's 'currently the world's fastest' claim has no date, so it is used only to show the kind.
+- RS-123-030: Everyday service speed not stated.
+- RS-123-030: Vía Libre confirms that the Velaro in the Renfe fleet is series 103. It also gives a train weight of 465 t, but not clearly for the Spanish version, so it is not used.
+- RS-123-030: searched, none found: cab, interior, drawing
+- RS-123-031: No dimensions, power or speed on the page.
+- RS-123-031: CP's page says 24 units in all (21 broad, 3 narrow), but its counts by version add to 23 (15 + 5 + 3), while it numbers the short cars 051 to 056 (six numbers, which would give 24); all printed counts kept.
+- RS-123-031: searched, none found: cab, interior, drawing
+- RS-123-032: Length, weight and power are not on CP's pages; left empty.
+- RS-123-032: The Alfa Pendular service began on July 1, 1999 according to CP.
+- RS-123-032: searched, none found: cab, drawing

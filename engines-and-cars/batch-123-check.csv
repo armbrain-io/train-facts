@@ -138,3 +138,8 @@ RS-123-032,maker (fact),,"assembled at the former Sorefame works, Amadora (all b
 RS-123-028,weight (exact_quote),"Masa unidad vacía M-R-Rc / M-Rc 150,4 / 110","150,4 t / 110 t",label and value are not on one line
 RS-123-028,weight (fact),,the weights are for the empty unit,row label shows the condition
 RS-123-032,maker (exact_quote),,"longer quote with ""nove""",shows nine units
+RS-123-032-P01,view,front,three-quarter,front and one whole side are in view
+RS-123-002-P01,how_confirmed,The file page names Y1 1270; the record gives numbers 1267 to 1366. Västtågen and Kinnekulletåg are on the side.,The file page names Y1 1270 and 1270 is painted at the top of the end; the record gives numbers 1267 to 1366. Västtågen and Kinnekulletåg are on the side.,number is readable in the picture
+RS-123-002,looks[0].moving_parts,Folding or sliding double side doors with tall narrow panes; end wipers.,Double side doors with tall narrow panes; end wipers.,how the doors move cannot be seen
+RS-123-007,looks[0].lights_and_couplers,Slanted lamp units on both sides and round lamps in a row at the top of the front; coupler box with the SJ mark in a large open mouth.,Slanted lamp units on both sides and three dark round openings in a row at the top of the front; coupler box with the SJ mark in a large open mouth.,the three round openings show no lamps; purpose not visible
+RS-123-028,looks[0].body_shape,"Three joined cars with a flat, slightly angled front.","Boxy cars with a flat, slightly angled front; a set has three cars, by the record.",the train in view is longer than three cars
