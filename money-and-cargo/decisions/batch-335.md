@@ -15,7 +15,7 @@
 - Maine: Sandy River and Wiscasset and Quebec are known as two-foot lines, but these pages do not print a gauge, so the summaries do not state one.
 
 ## Totals checked
-- For all five Maine roads the passenger revenue parts add up to the printed total, and earnings less operating expenses match the printed net income. Sandy River passenger revenue divided by passenger miles gives 3.88 cents and Washington County 2.57 cents, as printed for local tickets.
+- For all five Maine roads the passenger revenue parts add up to the printed total, and earnings less operating expenses match the printed net income. One mismatch: the Rumford Falls and Rangeley Lakes parts (89,900.58 passenger and freight plus 1,191.30 other earnings) make 91,091.88, but the page prints 91,191.88; the printed total is kept and agrees with the printed net income. Sandy River revenue from passengers divided by passenger miles gives 3.88 cents and Washington County 2.57 cents, as printed for local tickets.
 
 ## Sites skipped or not reached
 - No site refused.
@@ -25,3 +25,6 @@
 
 ## Do not rebuild
 - The two amount_conflicting facts were added after the build. `tools/build.py` must not be rerun for this batch without adding them again.
+
+## After the check
+- 91 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
