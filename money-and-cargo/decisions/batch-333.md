@@ -9,7 +9,7 @@
 - Money is "£ (as printed)", "$ (as printed)", "U. S. currency" for the United Railways fare list and "American currency" for the Havana Electric chart.
 - Ticket prices come from railroad advertisements. The year is the issue's year; the advertisement does not say when a price began.
 - Fares to six of 22 towns were taken from the 1918 and 1920 United Railways lists, with miles from the time table on the same page. Two of the sleeping car prices were taken.
-- Havana Electric Railway 1902 to 1911 is the railway alone. The stage lines have their own takings on the page and are left out.
+- Havana Electric Railway 1905 to 1911 is the railway alone. The stage lines have their own takings on the page and are left out. For 1902 to 1904 the page does not say whether stage lines are counted.
 - Pay of plantation and mine laborers and of lumber handlers is not railway pay, so it is under costs as an everyday price.
 - Weekly receipts were not made into rows. Camaguey Company earnings for 1906 to 1910 were left out: it held both a tram and a light concession and the page does not say if the figures are gross or net.
 - The consul's costs of a model sugar estate (June 1912) are estimates and were left out.
@@ -29,3 +29,6 @@
 
 ## Gaps
 - No pay by named railway job was found: the reports speak only of percentage raises. No freight tariff by cargo was read. Nothing after 1921.
+
+## After the check
+- 90 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
