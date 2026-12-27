@@ -34,3 +34,6 @@ Both pages were read on December 27, 2026, on the government's own legislation s
 
 - The 1901 Act and the changes between 1897 and 1908 were not opened, so pay between the two dates may differ.
 - No hours of work are printed in the parts read.
+
+## After the check
+- 81 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
