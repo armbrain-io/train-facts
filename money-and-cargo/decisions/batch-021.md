@@ -2,7 +2,7 @@
 
 - Every number was read from page images on the Internet Archive. Six books were used: one on railway economics (1887), one on railway rates by a railway general manager (1886), two scans of one 1889 book by another general manager, one on English railways (1889) and one on Scottish railways (1890). Machine text was used only to find pages.
 - The year is left empty where the page does not date the figure. That covers the food, fish, export and local rates (1886 book), the fish, flower, milk and coal passages (1889 book) and the seaside fares and cattle (1890 book). The summaries say so.
-- `published` is used for rates that the books state as the companies' charges. One 1889 page calls the railway charges "fixed and published"; the 1886 book does not use the word.
+- (Changed by batch 328: `rate_kind` is now empty for rates 001 to 022 and 025.) `published` was used for rates that the books state as the companies' charges. One 1889 page calls the railway charges "fixed and published"; the 1886 book does not use the word.
 - Fares per mile for the North-Western in 1871 and 1888 were removed at checking: the book calls them assumed averages, so they are not fares anyone was charged.
 - National figures cover the United Kingdom, so they include Ireland, except where a row says England and Wales. They are printed in thousands of pounds and kept that way.
 - "Last year" and "last spring" in the 1889 book are not turned into a year.

@@ -15,8 +15,8 @@ COST-021-013,Britain,Caledonian Railway,1874,taxes,"rates, taxes, &c.",1.52,Brit
 COST-021-014,Britain,Caledonian Railway,1884,taxes,"rates, taxes, &c.",1.65,British pence,other: train mile,Rates and taxes paid for each mile run by a train.
 COST-021-015,Britain,Midland Railway,1874,taxes,"rates, taxes, &c.",1.65,British pence,other: train mile,Rates and taxes paid for each mile run by a train.
 COST-021-016,Britain,Midland Railway,1884,taxes,"rates, taxes, &c.",1.50,British pence,other: train mile,Rates and taxes paid for each mile run by a train.
-COST-021-017,Britain,London and North-Western Railway,1885,water,water for engines,"8,485",British pounds,year,"Printed as 1.0 per cent of the company's spending on engine power (wages, fuel, water, oil and stores)."
-COST-021-018,Britain,Great Western Railway,1885,water,water for engines,"26,426",British pounds,year,"Printed as 4.6 per cent of the company's spending on engine power (wages, fuel, water, oil and stores)."
+COST-021-017,Britain,London and North-Western Railway,1885,water,water for engines,"8,485",British pounds,year,"Printed as 1.0 per cent of the company's spending on engine power (wages, fuel, water, oil and stores). The account is for the year ending 31 December 1885."
+COST-021-018,Britain,Great Western Railway,1885,water,water for engines,"26,426",British pounds,year,"Printed as 4.6 per cent of the company's spending on engine power (wages, fuel, water, oil and stores). The account is for the year ending 31 December 1885."
 COST-021-019,Britain,Great Western Railway,1876,repairs,wages for maintenance of way,"254,208",British pounds,year,"Wages only, for 2,004 miles maintained. The printed average of £122 a mile does not match: total divided by miles gives about £127."
 COST-021-020,Britain,Great Western Railway,1885,repairs,wages for maintenance of way,"237,455",British pounds,year,"Wages only, for 2,327 miles maintained."
 COST-021-021,Britain,,1884,taxes,government passenger duty,"398,577",British pounds,year,Raised from the railways of Great Britain together; Ireland was exempt. Cheap Government fares were not taxed.
