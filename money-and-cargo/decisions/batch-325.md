@@ -14,3 +14,6 @@
 - Gaps: nothing for Hungary and nothing after 1884 in this batch; reading stopped at the record goal.
 - Sites: archive.org page search returned cut-off answers, so pages were found from the printed index. No site refused the browser. The barred sites in the brief were not opened. phaidra.univie.ac.at, fraser.stlouisfed.org, HathiTrust and admin.ch came up in searches and were not opened.
 - zenodo.org copy of the International Labour Office study on Swiss working hours (1923): the page finder saw no pay tables, not used.
+
+## After the check
+- 100 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
