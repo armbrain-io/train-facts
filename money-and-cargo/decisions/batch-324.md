@@ -2,7 +2,7 @@
 
 ## Choices
 - Records come from three reports of the German Federal Statistical Office: Bolivia 1974, Bolivia 1976 and Uruguay 1966. All numbers were read on the scanned pages. The tables are second-hand; the Uruguay page says its pay figures rest on a statistic of the International Labour Office.
-- The two Bolivia reports allow reprinting if the source is named (their page 2). The terms page of the Uruguay report was not opened.
+- All three reports allow reprinting, in part too, if the source is named (Bolivia 1974 and 1976: page 2; Uruguay 1966: pages 3 and 4).
 - Railway jobs in these tables are loaders and track workers only. The tables name no company, so the railroad field says so. The Bolivian yearly figure is for all workers of the state railway company together.
 - Bolivia prints both wage rates and earnings for 1973, and earnings only for 1974. They are separate rows and say which is which. The 1978 report (page 25) prints the same figures under the same headings.
 - Bolivia hourly pay: a footnote says 1973 is for La Paz; 1974 has no place note. Uruguay: 1956 and 1963 are for Montevideo; 1954 and 1962 have no place note.
@@ -25,3 +25,12 @@
 
 ## Gaps
 - No railway pay for Colombia, Venezuela or Peru. Nothing before 1954. No driver, fireman, conductor or station pay on any main-line railway. No fares.
+
+## Check
+- Every number, year, unit and quote was compared again with the cited pages, and all six stored links open on the right page. No number changed and no row was removed. Changes are in batch-324-check.csv.
+- Uruguay pay is now called agreed hourly wages, as in the report's own English contents page (page 4).
+- Bolivia: page 10 of the 1974 report says a monthly supplement of 400 $b on all wages was ordered after the latest price rise. In the 1976 table each of the three jobs used here earned 2.08 $b an hour more in 1974 than in 1973. The report does not link the two, so no row does.
+- The 1977 and 1978 Bolivia reports were not opened in this check.
+
+## After the check
+- 83 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
