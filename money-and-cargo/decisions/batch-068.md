@@ -42,3 +42,6 @@ If the checker makes fixes, do not rebuild this batch from the old data file.
 
 ## After the check
 - 94 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
+
+## Second recheck (batch 342)
+- 83 records now stand. The 11 pay rows for 1858 and the 1850s game note were removed over the reuse terms of museodelferrocarril.org, so there is now no pay by job. See decisions/batch-342.md.
