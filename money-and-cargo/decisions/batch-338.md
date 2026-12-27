@@ -30,3 +30,6 @@
 ## Gaps
 - Nothing before 1913, nothing from French or Portuguese colonies, no fares and no everyday prices.
 - Short of the 80 aimed for: most sources tried held no railway pay by job.
+
+## After the check
+- 48 records kept, none removed. hansards.org.za states no licence; speeches in Parliament carry no copyright under South African law, so the rows are kept. `tools/build.py` must not be rerun for this batch from the old data file.
