@@ -1,1 +1,107 @@
 id,field,old value,new value,reason
+RS-125-001,maker (quote),Österreichischen Siemens-Schuckert-Werken und der Lokomotivfabrik,Kraufs in Linz (Donau) im Jahr 1910 erbaut,OCR text of the scan differs from the quote; cut to the words the scan text shows
+RS-125-001,maker (fact added),,"Österreichische Siemens-Schuckert-Werke, with Krauss, Linz",second half of the old maker quote
+RS-125-001,power (quote),zwei Rahmenvorgelegemotoren von je 300 PS Regelleistung,von je 300 PS Regelleistung,OCR text of the scan differs from the quote; cut to the words the scan text shows
+RS-125-001,fuel_or_current (quote),25 Per/See und 6500 V Fahrdrahtspannung,25 Per/See und 6500 V,OCR text of the scan differs from the quote; cut to the words the scan text shows
+RS-125-001,railroad (quote),16 E series locomotives (still used today as ÖBB 1099) were delivered between 1909 and 1914.,connects the Lower Austrian capital of Sankt Pölten with the Styrian pilgrimage centre of Mariazell,old quote did not show the route
+RS-125-001,railroad (fact added),,line ran on to Gusswerk,route to Gusswerk had no fact
+RS-125-002,wheel_arrangement (fact added),,1D (title of a museum archive item on No. 1060.004),source disagreement was only in the notes
+RS-125-002,summary,"Twelve of these 1'C electric locomotives were built by AEG-Union and Floridsdorf, nine of them for the Mittenwald Railway in 1912. The stronger class 1170 replaced them, and 1060.001 has been in the Technisches Museum Wien since 1977.","Twelve of these electric locomotives were built by AEG-Union and Floridsdorf, nine of them for the Mittenwald Railway in 1912; Wikipedia gives the wheel arrangement 1'C, but a Deutsches Museum archive title calls No. 1060.004 a 1D. The stronger class 1170 replaced them, and 1060.001 has been in the Technisches Museum Wien since 1977.",disagreement between sources now mentioned
+RS-125-003,known_faults (quote),Die Anzahl der Fahrstufen wurde später aufgrund von Überschlägen auf 13 bzw. 15 (Reihe 1089) begrenzt.,die Anzahl der Fahrstufen wurde später aufgrund von Überschlägen auf 13 bzw. 15 (Reihe 1089) begrenzt.,sentence start is lower case on the page
+RS-125-003,country (quote),"Die ersten sieben Maschinen wurden von den Österreichischen Brown, Boveri Werken","wurden von den Österreichischen Brown, Boveri Werken",quote trimmed or corrected to the words confirmed on the page
+RS-125-003,maker (quote),der Lokomotivfabrik Floridsdorf (mechanischer Teil),der Lokomotivfabrik Floridsdorf,quote trimmed or corrected to the words confirmed on the page
+RS-125-004,summary,"Twenty of these rod-coupled 1'C1' passenger locomotives were delivered to the Austrian Federal Railways from 1923 to 1925 by AEG and StEG of Vienna. The source calls them not very reliable; the last ran until 1975, and 1073.08 and 1073.20 are kept.","Twenty of these 1'C1' passenger locomotives were delivered to the Austrian Federal Railways from 1923 to 1925 by AEG and StEG of Vienna. The source calls them not very reliable; the last were withdrawn by 1975, and 1073.08 and 1073.20 are kept.","""rod-coupled"" had no fact; ""ran until 1975"" was not what the source says"
+RS-125-008,what_it_pulled (fact added),,goods trains up to one kilometre long,goods tag had no fact
+RS-125-008,what_it_pulled,,goods trains up to one kilometre long,field was empty; quote confirmed
+RS-125-008,maker (fact added),,"ELIN, Vienna and Wiener Neustadt (1045.01 and 1045.03)",owning society's page added as better source
+RS-125-008,first_built (fact added),,1927 (1045.01 and 1045.03),owning society's page added as better source
+RS-125-008,survivors_today (fact added),,"1045.01 and 1045.03, exhibits of the ÖGEG society (page checked 2026-12-27)",owning society's page added as better source
+RS-125-008,survivors_today,5 of 14 (page copy of 2026-11-05),"5 of 14 (page copy of 2026-11-05), among them 1045.01 and 1045.03 of the ÖGEG society (page checked 2026-12-27)",owning society's page added
+RS-125-009,what_it_pulled,light goods trains and pilot work on the Brenner north ramp; planned for light passenger trains,mainly passenger trains; also light goods trains and pilot work on the Brenner north ramp,source says they mainly hauled passenger trains
+RS-125-009,what_it_pulled (fact added),,mainly passenger trains,main use was missing
+RS-125-009,number_built,"15 for the BBÖ, plus 1 later ÖBB rebuild","15 for the BBÖ, plus 1 later build for the ÖBB","source says a later build from spare parts, not a rebuild"
+RS-125-010,survivors_today (fact added),,1245.522 at the Lienz railway museum (museum article of 2020),museum article found
+RS-125-010,what_it_pulled (fact added),,goods trains,museum article found
+RS-125-010,kind (quote),The electrical part was jointly taken over by all major electrical companies,jointly taken over by all major electrical companies,quote trimmed or corrected to the words confirmed on the page
+RS-125-011,last_built (fact added),,1942 (No. 1161.020-1),museum article gives a later year than Wikipedia
+RS-125-011,last_built,1941,1941 or 1942 (sources differ),museum article gives 1942 for 1161.020-1
+RS-125-011,survivors_today (fact added),,1161.020-1 at the Lienz railway museum (museum article of 2020),museum article found
+RS-125-011,retired (quote),wurde am 1. April 1993 ausgemustert; die Ausmusterung der Reihe 1161 erfolgte bis 1994.,die Ausmusterung der Reihe 1161 erfolgte bis 1994.,quote trimmed or corrected to the words confirmed on the page
+RS-125-011,retired (fact value),class 1061 on 1 April 1993; class 1161 by 1994,class 1161 by 1994,split into two facts
+RS-125-011,retired (fact added),,class 1061 on 1 April 1993,split into two facts
+RS-125-011,summary,"These four-axle, rod-driven shunting locomotives came in three lots: five of class 1070 from 1926, sixteen of class 1070.1, and six more in 1940 and 1941. The last class 1061 engine was withdrawn in April 1993 and class 1161 by 1994.","These four-axle shunting locomotives came in three lots: five of class 1070 from 1926, sixteen of class 1070.1, and six more that Wikipedia dates to 1940 and 1941, though a museum article gives 1942 for 1161.020-1. The last class 1061 engine was withdrawn in April 1993 and class 1161 by 1994.","""rod-driven"" had no fact; disagreement on the last year added"
+RS-125-012,fuel_or_current (quote),"Ursprünglich war geplant, die letzte Maschine der Reihe 1080.1 mit diesem rotierenden Umformer auszustatten.",aus dem zwei Frequenzumformer Gleichstrom erzeugten,"old quote was about an earlier plan, not about this engine"
+RS-125-012,fuel_or_current (fact value),"electric, 15 kV, 16 2/3 Hz AC overhead line, changed on board by a rotary converter",converted on board to direct current,matches the new quote
+RS-125-012,fuel_or_current,"electric, 15 kV, 16 2/3 Hz AC overhead line, changed on board by a rotary converter","electric, 15 kV, 16 2/3 Hz AC overhead line, converted on board to direct current",matches the confirmed quote
+RS-125-013,fuel_or_current (quote),der Einphasen-Wechselstrom aus der Fahrleitung auf der Lokomotive mit Hilfe eines rotierenden Umformers,mit Hilfe eines rotierenden Umformers in ein Dreiphasenwechselstrom,old quote did not show the three-phase output
+RS-125-014,retired (fact added),,served as a source of parts for 1470.001,summary statement had no fact
+RS-125-013,designer,"Kálmán Kandó (converter system, at Ganz)",Kálmán Kandó (led the work at Ganz on the 1923 test locomotive with this converter system),quote is about the 1923 test locomotive only
+RS-125-013,designer (fact value),"Kálmán Kandó (converter system, at Ganz)",Kálmán Kandó (led the work at Ganz on the 1923 test locomotive with this converter system),matches the quote
+RS-125-014,designer,"Kálmán Kandó (converter system, at Ganz)",Kálmán Kandó (led the work at Ganz on the 1923 test locomotive with this converter system),quote is about the 1923 test locomotive only
+RS-125-014,designer (fact value),"Kálmán Kandó (converter system, at Ganz)",Kálmán Kandó (led the work at Ganz on the 1923 test locomotive with this converter system),matches the quote
+RS-125-014,summary,This one-off five-axle goods locomotive of 1925 used the same Kandó converter system from Ganz of Budapest as its express sister 1470.001. It never ran: it served as a source of parts for 1470.001 and was returned to its makers.,"This one-off five-axle goods locomotive of 1925, by Floridsdorf and Ganz of Budapest, turned the single-phase line current into three-phase current on board. It never ran: it served as a source of parts for 1470.001 and was returned to its makers.","""sister"" and ""same system"" wording had no fact"
+RS-125-013,summary,"This one-off 1'D1' express locomotive of 1925 turned single-phase current into three-phase current on board, a system developed under Kandó at Ganz in Budapest. Its trials failed, partly because it had only five running speeds, and it was returned to its makers.","This one-off 1'D1' express locomotive of 1925, by Floridsdorf and Ganz of Budapest, turned single-phase current into three-phase current on board. Its trials failed, it had only five running speeds that did not suit the planned lines, and it was returned to its makers.",causal and design wording kept to the facts
+RS-125-015,replaced_by (quote),Mit Auslieferung der Reihe 1170.2 Mitte der 1930er-Jahre,Mit Auslieferung der Reihe 1170.2 Mitte der 1930er-Jahre verloren die Maschinen zunehmend ihre Bedeutung im Güterverkehr.,fuller quote that shows the statement
+RS-125-015,replaced_by,"BBÖ 1170.2, in line service from the mid-1930s","BBÖ 1170.2, in goods traffic from the mid-1930s",source says goods traffic
+RS-125-015,replaced_by (fact value),"BBÖ 1170.2, in line service from the mid-1930s","BBÖ 1170.2, in goods traffic from the mid-1930s",source says goods traffic
+RS-125-016,power (fact added),,stronger motors than the German E 18 (no figure given),summary statement had no fact
+RS-125-016,power,,stronger motors than the German E 18 (no figure given),summary statement had no fact
+RS-125-016,summary,Eight locomotives based on the German class E 18 were ordered by the Austrian railway in 1937 and built at Floridsdorf with stronger motors and a lower top speed of 130 km/h for steep lines. The seven usable after the war became ÖBB class 1018 and ran until the early 1990s; Club 1018 keeps 1018.05.,"Eight locomotives based on the German class E 18 were ordered by the Austrian railway in 1937 and built at Floridsdorf with stronger motors and a lower top speed of 130 km/h; delivery is given as 1939, but the club that keeps 1018.05 dates it to 1940. The seven usable after the war became ÖBB class 1018, and the last ran until the early 1990s.","""for steep lines"" had no fact; year disagreement added"
+RS-125-016,last_built (fact added),,built in 1939,"quote states building, not only delivery"
+RS-125-016,tags,mountain,,no remaining fact supports it
+RS-125-001,maker (value),"Krauss, Linz (locomotive works) and Österreichische Siemens-Schuckert-Werke","Krauss, Linz (No. 2, 1910)",cut to the words confirmed on the page / matches the quote
+RS-125-003,maker (exact_quote),der Lokomotivfabrik Floridsdorf,der Lokomotivfabrik Floridsdorf,cut to the words confirmed on the page / matches the quote
+RS-125-003,country (exact_quote),"wurden von den Österreichischen Brown, Boveri Werken","wurden von den Österreichischen Brown, Boveri Werken",cut to the words confirmed on the page / matches the quote
+RS-125-013,first_built (exact_quote),Die 1180.001 und die 1470.001 wurden 1925 geliefert,wurden 1925 geliefert und in Bludenz stationiert,cut to the words confirmed on the page / matches the quote
+RS-125-013,last_built (exact_quote),Die 1180.001 und die 1470.001 wurden 1925 geliefert,wurden 1925 geliefert und in Bludenz stationiert,cut to the words confirmed on the page / matches the quote
+RS-125-013,known_faults (exact_quote),"Die 1470.001 hatte nur fünf unterschiedliche Geschwindigkeitsstufen,",nur fünf unterschiedliche Geschwindigkeitsstufen,cut to the words confirmed on the page / matches the quote
+RS-125-016,top_speed (exact_quote),"and their top speed was reduced to 130 km/h (81 mph) by a different gear transmission ratio,",their top speed was reduced to 130 km/h (81 mph),cut to the words confirmed on the page / matches the quote
+RS-125-001,power (exact_quote),von je 300 PS Regelleistung,"von je 300 PS Regelleistung hei 35 km,Std.",cut to the words confirmed on the page / matches the quote
+RS-125-024,length,16.220 m over buffers (1142),"16,220 mm over buffers (1142)",sheet prints this row in mm
+RS-125-025,length,16.100 m over buffers (1144),"16,100 mm over buffers (1144)",sheet prints this row in mm
+RS-125-026,length,15.700 m over buffers,"15,700 mm over buffers",sheet prints this row in mm
+RS-125-026,length fact 9 value,15.700 m over buffers,"15,700 mm over buffers",sheet prints this row in mm
+RS-125-027,length,16.400 m over buffers,"16,400 mm over buffers",sheet prints this row in mm
+RS-125-027,length fact 9 value,16.400 m over buffers,"16,400 mm over buffers",sheet prints this row in mm
+RS-125-028,length,18.950 m over buffers,"18,950 mm over buffers",sheet prints this row in mm
+RS-125-028,length fact 9 value,18.950 m over buffers,"18,950 mm over buffers",sheet prints this row in mm
+RS-125-030,length,19.280 m over buffers,"19,280 mm over buffers",sheet prints this row in mm
+RS-125-030,length fact 9 value,19.280 m over buffers,"19,280 mm over buffers",sheet prints this row in mm
+RS-125-031,length,19.280 m over buffers,"19,280 mm over buffers",sheet prints this row in mm
+RS-125-031,length fact 9 value,19.280 m over buffers,"19,280 mm over buffers",sheet prints this row in mm
+RS-125-032,length,19.580 m over buffers,"19,580 mm over buffers",sheet prints this row in mm
+RS-125-032,length fact 9 value,19.580 m over buffers,"19,580 mm over buffers",sheet prints this row in mm
+RS-125-020,last_built fact added,,20 delivered between 1955 and 1956 (Lette museum paper),conflicting date had no fact
+RS-125-020,last_built,1958,1958 (Strasshof museum); another museum paper has all 20 delivered by 1956,"sources disagree, both stated"
+RS-125-020,summary,"Twenty of these six-axle express engines were built from 1955, and the class was in use until 2003. 1010.02 went from Westbahn expresses to heavy goods trains in 1975 and is kept at Strasshof.","Twenty of these six-axle express engines were built from 1955 and ran until 2003; the Strasshof museum gives 1958 as the last year built, while a paper from the Lette station museum has all twenty delivered by 1956. 1010.02 went from Westbahn expresses to heavy goods trains in 1975 and is now at Strasshof.",disagreement now stated
+RS-125-023,summary,"Twenty-five were built from 1956 to 1959 for light semi-fast trains, and the class ran until 2003. The museum's engine dates from 1959 and was rebuilt in 1990.","Twenty-five were built from 1956 to 1959 for light semi-fast trains, and the class ran until 2003. Numbers 1046 005-3 and 1046 016-0 are in the Strasshof museum.",build and rebuild year of the museum engine had no fact
+RS-125-023,survivors_today,At least 1046 005-3 and 1046 016-0 are in the Strasshof railway museum (pages as of 2026-12-27),At least 1046 005-3 (page as of 2026-10-15) and 1046 016-0 (page as of 2026-12-27) are in the Strasshof railway museum,page for 1046 005-3 is a stored copy of 2026-10-15
+RS-125-024,replaced_by fact 22 exact_quote,replacing them with new Siemens Desiro ML 'Cityjet' EMUs.,replacing them with new Siemens Desiro ML ‘Cityjet’ EMUs.,quotation marks as printed
+RS-125-024,name fact added,,177 of the later engines were rebuilt (and renumbered as Class 1142),rebuilding in name and summary had no fact
+RS-125-024,maker fact added,,"Simmering-Graz-Pauker (SGP) built the engines, the first 100 at Floridsdorf",added from the opened page
+RS-125-024,summary,"A total of 257 were built from 1963 and used on all electrified routes in Austria. The 177 later engines became Class 1142, of which 54 were still in stock on 1 December 2020.","A total of 257 were built from 1963 and used on all electrified routes in Austria. Of the later engines 177 were rebuilt and became Class 1142, of which 54 were still in stock on 1 December 2020.",closer to source
+RS-125-025,kind fact 2 value,electric; first in Austria with thyristor control,electric,"kind must be exactly ""electric"""
+RS-125-025,number_built fact added,,126 (museum figure; matches the first number series only),conflicting figure had no fact
+RS-125-025,last_built fact added,,1987 (museum figure),conflicting figure had no fact
+RS-125-025,summary,"The first engine came out in 1974 and 217 had been delivered by 1995. One, rebuilt for high speed in 1986, reached 241.25 km/h in tests and is now in the Strasshof museum.","The first engine came out in 1974 and the operator counts 217 delivered by 1995, while the Strasshof museum gives 126 built up to 1987. One, rebuilt for high speed, reached 241.25 km/h in tests and is now in that museum.",disagreement stated; rebuild year had no fact
+RS-125-029,price_new,"EUR 3.97 million per locomotive including extra orders; EUR 71.46 million for all 18 (converted from the 1992 order, as printed in the 2014 audit)","EUR 3.97 million per locomotive including extra orders (contract price about EUR 3.55 million, 48.8 million schillings, 1992); EUR 71.46 million for all 18 (2014 audit report)",contract price in schillings is printed in the report
+RS-125-029,price_new fact added,,about EUR 3.55 million (48.8 million schillings) per locomotive under the 1992 contracts,added from the opened page
+RS-125-029,retired,December 2009 (end of scheduled service),"December 2009 (end of scheduled service, audit office); last 17 taken out of service on 1 October 2016 (Wikipedia)",later withdrawal added
+RS-125-029,retired fact added,,last 17 taken out of service on 1 October 2016,added from the opened page
+RS-125-029,survivors_today fact added,,all sent to Romania in November 2016,added from the opened page
+RS-125-029,survivors_today fact added,,16 taken over in 2018 by Zeller Transporttechnik and brought back to Austria,added from the opened page
+RS-125-029,survivors_today fact added,,four shipped to Tanzania in September 2021,added from the opened page
+RS-125-029,survivors_today,"Not in scheduled service since the end of 2009; at the time of the audit office's check they stood parked at three sites (report 2014/14, checked 2026-12-27)","No longer in ÖBB service; 16 were taken over by Zeller Transporttechnik in 2018 and four of those went to Tanzania in September 2021 (Wikipedia, page as of 2026-12-21); where the rest are now was not confirmed",old text described the audit time only
+RS-125-029,top_speed,160 km/h (audit office figure; kind of speed not stated),160 km/h (audit office figure; kind of speed not stated); 175 km/h according to Wikipedia,"sources disagree, both stated"
+RS-125-029,summary,"Eighteen of these two-voltage engines were delivered in 1993 and 1994 for traffic between Austria and Hungary, at 3.97 million euros each. They broke down far more often than Class 1116 and left scheduled service in December 2009.","Eighteen of these two-voltage engines were delivered in 1993 and 1994 for traffic between Austria and Hungary, at 3.97 million euros each; the audit office gives a top speed of 160 km/h, Wikipedia 175 km/h. They broke down far more often than Class 1116 and left scheduled service in December 2009.",disagreement now stated
+RS-125-029,decisions,Later history,"Later history (withdrawal 2016, Romania, return in 2018, Tanzania 2021) rests on Wikipedia; its sentence that all engines went to Romania does not fit its own note that 001 stayed at Linz.",note brought in line with sources
+RS-125-030,power,"6,400 kW nominal","6,400 kW nominal, 7,000 kW for 5 minutes",booster row of the sheet was missing
+RS-125-030,power fact added,,"7,000 kW maximum (booster for 5 minutes)",added from the opened page
+RS-125-031,power,"6,400 kW nominal","6,400 kW nominal, 7,000 kW for 5 minutes",booster row of the sheet was missing
+RS-125-031,power fact added,,"7,000 kW maximum (booster for 5 minutes)",added from the opened page
+RS-125-030,tags,express,mixed-traffic;passenger,"""express"" not in any fact; sheet says Universallokomotive, journal says passenger trains"
+RS-125-032,tags,express,mixed-traffic,"""express"" not in any fact; sheet says Universallokomotive"
+RS-125-030,summary,"Fifty of these Siemens engines were built in 2000 and 2001 for the 15 kV network. They are rated at 6,400 kW and may run at 230 km/h.",Fifty of these Siemens engines were built in 2000 and 2001 for the 15 kV network and may run at 230 km/h. The 1997 order for 75 Taurus engines was reported first at 3 billion and later at 2.7 billion schillings.,price disagreement now stated
+RS-125-032,top_speed fact 11 value,"permitted: 230 km/h (Italy: 160 km/h); record: 357 km/h (1216 050, 2 September 2006)",permitted: 230 km/h (Italy: 160 km/h),record is not on this sheet; it has its own facts
+RS-125-032,decisions,,"The journal prints the record date as September 2; the year comes from its issue date, October 1 2006.",note brought in line with sources
+RS-125-029,survivors_today fact,16 taken over in 2018 by Zeller Transporttechnik and brought back to Austria,16 taken over in 2018 by Zeller Transporttechnik (ZTT),quote does not show the return

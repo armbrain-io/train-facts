@@ -1,0 +1,128 @@
+
+## Checking (2026-12-26 21:59 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-124-check.csv. No record was removed.
+- 12 records have a usable picture. Several other links are marked DO NOT USE.
+- RS-124-004, 005, 006, 009 and 010 each rest on one museum index card.
+- One picture of RS-124-019 was removed because no number was visible.
+
+## Calls and gaps by record
+
+- RS-124-001: The 60 mph wording comes from an account of the 1925 run; it is not a design or service maximum.
+- RS-124-001: Sister articulated car No. 15818 has no record: only a photo caption was found.
+- RS-124-001: paperspast.natlib.govt.nz returned only a bot-protection page; skipped.
+- RS-124-001: searched, none found: left side, right side, front, rear, three-quarter, cab, interior, drawing
+- RS-124-002: Nos. 15824, 15827 and 15829 are grouped because Canadian Rail 322 calls 15824 a sister car of the other two.
+- RS-124-002: The tons in the 1930 test are not defined as short or long, so no metric conversion is given.
+- RS-124-002: Builder not stated in the pages opened; left empty.
+- RS-124-002: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-124-003: The quoted 25 m.p.h. is a route average, not a top speed, so it is left out of top_speed.
+- RS-124-003: The article dates No. 15837 to 1930; the caption dates similar No. 15834 to September 1929. Both are kept in the summary.
+- RS-124-003: The seats were laid out 3-2 across, but no seat count is given.
+- RS-124-003: searched, none found: left side, right side, front, rear, three-quarter, cab, interior, drawing
+- RS-124-004: The researcher noted that another Ingenium card (STR16909) calls the car Coach; that card could not be reopened, so nothing rests on it.
+- RS-124-004: searched, none found: left side, right side, front, rear, three-quarter, cab, interior, drawing
+- RS-124-004 (pictures): The archive address in the record, on collections.ingeniumcanada.org, could not be reached in the browser (connection failed); not opened another way.
+- RS-124-005: The Ingenium index card gives the disposition as 'SC' with a date and does not explain the code, so no meaning is given to it.
+- RS-124-005: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-124-005 (pictures): The archive page gives rights for Canada only or as unknown, so the picture is listed as a link and not for use.
+- RS-124-006: The Ingenium index card gives the disposition as 'SC' with a date and does not explain the code, so no meaning is given to it.
+- RS-124-006: The card's title says 'Gasoline locomotive' but also 'Passenger', and CN's neighbouring numbers are self-propelled cars; treated as a railcar.
+- RS-124-006: searched, none found: left side, right side, front, rear, three-quarter, cab, interior, drawing
+- RS-124-006 (pictures): The archive address in the record, on collections.ingeniumcanada.org, could not be reached in the browser (connection failed); not opened another way.
+- RS-124-007: The archive's alternate title calls the car oil-electric, while its caption says gas operated and another card says gas-electric; the caption is followed.
+- RS-124-007: searched, none found: left side, right side, rear, three-quarter, cab, interior, drawing
+- RS-124-007 (pictures): The archive page gives rights for Canada only or as unknown, so the picture is listed as a link and not for use.
+- RS-124-008: Ingenium titles gas car 501 as Ledoux Jennings 1921, scrapped 1935. Its link to No. 15813 is not proven, so that scrapping date is not used here.
+- RS-124-008: The newspaper says the car was launched in what was called the Ottawa Subdivision; the Victoria to Sooke Lake work came in the 1920s.
+- RS-124-008: searched, none found: left side, right side, front, rear, three-quarter, cab, interior, drawing
+- RS-124-009: The card's title says 'Gas-electric locomotive' but also 'Baggage/Mail'; treated as a self-propelled baggage-mail car.
+- RS-124-009: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-124-009 (pictures): The archive page gives rights for Canada only or as unknown, so the picture is listed as a link and not for use.
+- RS-124-010: Known only from one Ingenium index card.
+- RS-124-010: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-124-010 (pictures): The archive page gives rights for Canada only or as unknown, so the picture is listed as a link and not for use.
+- RS-124-011: Quotes keep the scan's errors (for example 'outs hopped', 'M-l', '95 to J 00').
+- RS-124-011: The maker gives one works number; no sister car is mentioned.
+- RS-124-011: The two McKeen cars in the same article were built for a United States line, so they get no record here.
+- RS-124-011: The article says the Edmonton Interurban Railway ordered the car but the maker's later records name the Lacombe & Blindman Valley as purchaser.
+- RS-124-011: searched, none found: left side, right side, front, rear, three-quarter, cab, interior, drawing
+- RS-124-012: First built is empty: sources give the first service year (2001), not the build year.
+- RS-124-012: The same page says the trains would soon be taken apart; no page confirming it was opened, so survivors_today is empty.
+- RS-124-012: searched, none found: right side, front, rear, cab, interior, drawing
+- RS-124-013: First built is empty: the maker gives only the service date, 2 March 2015.
+- RS-124-013: Capacity of 260 passengers is in the length quote; the capacity field is kept for fuel.
+- RS-124-013: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-124-014: Up to 420 passengers with nearly 200 seats (OC Transpo page); the capacity field is kept for fuel.
+- RS-124-014: The dataset already holds the similar TEXRail FLIRT (RS-015-014); this is a separate Canadian order.
+- RS-124-014: searched, none found: left side, right side, front, rear, cab, drawing
+- RS-124-017: Survivor list is dated 2010, not checked car by car for December 2026.
+- RS-124-017: Number built left empty: no opened source counts the class.
+- RS-124-017: Source PDF is a scan read by machine; quotes keep the text as the fetch tool returned it.
+- RS-124-017: searched, none found: left side, right side, rear, cab, interior, drawing
+- RS-124-018: Record is for car 1207; no opened source defines the size of its class.
+- RS-124-018: Where the car is in December 2026 was not confirmed.
+- RS-124-018: Source PDF is a scan read by machine; quotes keep the text as the fetch tool returned it.
+- RS-124-018: searched, none found: right side, rear, three-quarter, cab, interior, drawing
+- RS-124-019: The society page says 1303-1305 followed an existing set, 1300-1302, and that 1306-1308 came from G.C. Kuhlman; those are outside this record.
+- RS-124-019: Fire year not given: the returned quotes do not state it.
+- RS-124-019: Source PDF is a scan read by machine; quotes keep the text as the fetch tool returned it.
+- RS-124-019: searched, none found: left side, right side, front, rear, three-quarter, cab, drawing, interior
+- RS-124-019 (pictures): A Vancouver archives picture of 1910 shows older cars on this line, not the 1911 cars; not listed.
+- RS-124-019 (pictures): One interior picture was removed: no number in view, only its title linked it to the type.
+- RS-124-020: The roster line is garbled by the scan ('Charlesl925' = Charles 1925).
+- RS-124-020: Source PDF is a scan read by machine; quotes keep the text as the fetch tool returned it.
+- RS-124-020: searched, none found: left side, right side, front, rear, three-quarter, cab, interior, drawing
+- RS-124-021: Museum pages give different retirement years for sister cars: 1961 for car 4 (hcry.org/?p=1014), 1963 for car 8.
+- RS-124-021: A 2007 article says No. 10 is at Exporail; the museum page seen 2026-12-27 says it has moved, so the newer page is used.
+- RS-124-021: Source PDF is a scan read by machine; quotes keep the text as the fetch tool returned it.
+- RS-124-021: searched, none found: left side, right side, rear, three-quarter, cab, drawing
+- RS-124-021 (pictures): A blurred museum picture of about 1976 (File:Rock Wood - Canadian tram cars museum) is captioned only as possibly L&PS 8; not used.
+- RS-124-021 (pictures): The museum page reserves all rights, so its pictures are links only.
+- RS-124-022: The 1996 roster runs 600-611 with the last Ottawa cars dated 1922, but it includes rebuilds and renumberings, so number_built and last_built are left empty.
+- RS-124-022: The railway's name is shown by its initials in the quoted text; the article's subject is the Montreal & Southern Counties.
+- RS-124-022: The roster notes 610 as then at Seashore and 611 as then at Delson (1996); not rechecked for today, so survivors_today is empty.
+- RS-124-022: Source PDF is a scan read by machine; quotes keep the text as the fetch tool returned it.
+- RS-124-022: searched, none found: left side, right side, front, rear, three-quarter, cab, interior, drawing
+- RS-124-023: Suburban cars, included because the owning museum lists them under interurbans and they are multiple-unit cars on a railway line.
+- RS-124-023: Car 104's retirement is 1956 in the 1996 roster and 1955 on the museum page.
+- RS-124-023: Source PDF is a scan read by machine; quotes keep the text as the fetch tool returned it.
+- RS-124-023: searched, none found: right side, front, rear, cab, interior, drawing
+- RS-124-024: The 1996 journal says 623 went to Seashore; Seashore's own page says 621, and 623 is recorded on the 1959 last run, so 621 is used.
+- RS-124-024: Purchase by the M&SC: Seashore gives 1938, the journal says they arrived in 1939.
+- RS-124-024: Source PDF is a scan read by machine; quotes keep the text as the fetch tool returned it.
+- RS-124-024: searched, none found: left side, right side, front, rear, three-quarter, cab, interior, drawing
+- RS-124-024 (pictures): The Seashore Trolley Museum page of car 621 showed Your request was blocked; left alone.
+- RS-124-025: The 1915 trade notice calls them semi-steel with steel underframes; Canadian Rail 532 (2009) calls them wooden; the 1971 article calls them wood-sheathed.
+- RS-124-025: '55t foot' is a scan error for 55 and a half; the table's 55 feet 6 inches is used.
+- RS-124-025: Source PDF is a scan read by machine; quotes keep the text as the fetch tool returned it.
+- RS-124-025: searched, none found: left side, right side, front, rear, three-quarter, cab, interior, drawing
+- RS-124-025 (pictures): Commons holds NS&T pictures of 1927 and 1948 that do not name the 130 series and are free in Canada only or have no author; not opened, not used.
+- RS-124-026: That No. 797 belongs to the 1915 eight-car fleet follows from the same maker, year and railway on both pages.
+- RS-124-026: Source PDF is a scan read by machine; quotes keep the text as the fetch tool returned it.
+- RS-124-026: searched, none found: left side, right side, front, rear, three-quarter, cab, interior, drawing
+- RS-124-026 (pictures): File:Lake Erie & Northern Railway (9115044459) shows locomotive 335, not a passenger car; not used.
+- RS-124-027: The page gives 30 September 1961 for the last passenger run of the CP Electric Lines, while a caption calls a 1 May 1955 trip the last excursion before interurban passenger service ended; neither is used as a retirement date.
+- RS-124-027: Source PDF is a scan read by machine; quotes keep the text as the fetch tool returned it.
+- RS-124-027: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-124-027 (pictures): Two more Commons pictures of Grand River trains of the 1920s name no car number and no author; not used.
+- RS-124-028: 'Quirlp' in the article is its nickname for the railway's initials, QRL&P.
+- RS-124-028: The same table also gives 53 feet 0 7/16 inches over body corner posts, 10 feet width over sheathing and 33 inch wheels.
+- RS-124-028: Source PDF is a scan read by machine; quotes keep the text as the fetch tool returned it.
+- RS-124-028: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-124-029: The article's roster gives lengths, seats, motors and weights car by car, but the fetch tool would not return those rows word for word, so they are left out.
+- RS-124-029: Source PDF is a scan read by machine; quotes keep the text as the fetch tool returned it.
+- RS-124-029: searched, none found: right side, front, rear, three-quarter, cab, interior, drawing
+- RS-124-029 (pictures): Commons also holds a side picture of car 78 with the same rights note; not opened.
+- RS-124-030: Borderline case: these cars also worked city routes later. Kept because they were built for the Park & Island's own right-of-way line and the article treats them as interurban cars. Drop if the batch wants a stricter line.
+- RS-124-030: Survival of 1046 not rechecked for December 2026.
+- RS-124-030: Source PDF is a scan read by machine; quotes keep the text as the fetch tool returned it.
+- RS-124-030: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-124-031: Wikipedia used for weight, seats, dates and survivors because no better page opened with them; the count and makeup come from Canadian Rail.
+- RS-124-031: Wikipedia's box says entered service 1953, its text says September 23, 1952.
+- RS-124-031: Source PDF is a scan read by machine; quotes keep the text as the fetch tool returned it.
+- RS-124-031: searched, none found: left side, right side, front, rear, cab, interior, drawing
+- RS-124-032: Radio-Canada gives only 1995 as the build year; Wikipedia gives 1994-1995.
+- RS-124-032: That the power and pulling force are per two-car set is read from the same passage of the report ('5 éléments motorisés (chacun composé de 2 caisses)').
+- RS-124-032: Wikipedia used for size, weight and speed because no maker or operator page with them was found.
+- RS-124-032: searched, none found: left side, right side, rear, cab, interior, drawing
