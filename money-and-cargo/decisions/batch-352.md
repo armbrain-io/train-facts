@@ -18,7 +18,7 @@ All records are fares. Pages were read on the page image on December 27, 2026.
 - The mark sign and the thaler sign are written ℳ and Thlr. in quotes.
 - Hamburg-Bergedorf: the page prints only the sign ß, so the currency is "ß (as printed)". Middle prices, and the winter Sunday price of 1 mark, were left out.
 - 2019 fares: the page does not say one way or return, and the summaries repeat that.
-- The 2011 prices come from a party's motion, not from the railway itself; source type and summaries say so.
+- The 2003 and 2011 prices come from a parliamentary group's motion, not from the railway itself; source type and summaries say so.
 - Budweis-Linz-Gmunden is in the German chapter of the 1843 book but lies in Austria, so it was left out.
 
 ## Sites and sources skipped
@@ -34,3 +34,6 @@ All records are fares. Pages were read on the page image on December 27, 2026.
 
 - No new railway pay by job: 1835-1895 apart from 1884, and 1961-2026, stay thin.
 - No fares found here for 1845-1870, 1880-1895, East Germany or the years 1990-2002.
+
+## After the check
+- 98 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
