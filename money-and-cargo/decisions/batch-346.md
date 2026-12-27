@@ -33,3 +33,6 @@ All numbers were read on page images.
 
 ## Gaps
 - No railway pay by job was found. Nothing before 1871, no freight rate after 1886, and no fares for 1892 to 1949.
+
+## After the check
+- 101 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
