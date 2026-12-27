@@ -7,7 +7,7 @@
 - 1860 Brockville and Ottawa rates: the lumber and live stock columns use a decimal point under a heading that says cents, with no dollar sign. Currency is empty for them. The figure for distance to Franktown is damaged, and salt to Smiths Falls is a fraction. Both were left out.
 - 1854 Great Western pay: the evidence gives no period for the 70 dollars of engine drivers, so per_unit is empty.
 - 1899 and 1900 pay: each schedule prints its own start date, which is the year used. The Canadian Pacific Eastern Division table for passenger trains shows no date on the page read, so it was not used. The title page of the book was not found among the leaves opened. "About 1900" in the source type comes from the dates of the schedules and the archive.org catalogue.
-- 1977 pay: hourly figures are total pay divided by paid hours. Every row was recalculated from the printed pay, hours and staff. All agree within the last digit. The yearly figure for section foremen at Canadian National is faint and is not used.
+- 1977 pay: the hourly figures are printed in the table and recorded as printed. Every row was also recalculated from the printed pay, hours and staff as a test. All agree within the last digit. The yearly figure for section foremen at Canadian National is faint and is not used.
 - 2020 to 2024 pay: the table opens with all jobs together, and only that view was read. Dividing its rounded totals gives the printed hourly figures cut off, not rounded up (43.58 against 43.5 for 2020).
 
 ## Totals checked
@@ -25,3 +25,12 @@
 - Nothing before 1854. No freight rates after 1872 were added.
 
 - Canadiana.org: its terms page returned a client error, so nothing was opened on that site. Four public-domain scans (1854 to 1872) were read on archive.org, where Canadiana.org is listed as contributor.
+
+## Independent check
+- All 105 records were compared with the cited page images or live table. No amount was wrong and no record was removed. Changes are in batch-357-check.csv.
+- The names of the Brockville and Ottawa Railway and of the Grand Trunk Railway (1863 sheet) run across two page images, so the railroad quotes show only the part on the cited image.
+- The 1977 report links show a notice page about archived content first; after Continue the PDF opens, and the page number may have to be typed again.
+- Terms: the archive.org records print no reuse restriction; the 1977 report asks only for credit to Statistics Canada.
+
+## After the check
+- 105 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
