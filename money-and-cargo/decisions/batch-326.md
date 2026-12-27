@@ -23,6 +23,8 @@ Every bill used was added up with the other lines of its section, and the sectio
 - Connecticut River, motive power: lines add to $18,957.06, printed $18,957.14.
 - Boston and Worcester, miscellaneous: lines add to $368,457.63, printed $368,477.63.
 - Taunton Branch, net earnings: printed $22,376.45; income less expenses is $23,376.35. Dividend and surplus add to $23,376.45. The net field is empty.
+- New London Northern: the total for motive power and cars is left blank. The line for gravel and other cars prints $15,635.09, which equals locomotives plus passenger cars ($7,439.93 + $8,195.16), so it looks like the section total printed one line too high. The company total agrees when it is read that way.
+- Rockport: income less net earnings is $1,860.53, but the printed costs add to $2,605.00. The return does not explain it.
 - Rockport: no total of expenses is printed. Its pay lines and road repairs add up to the printed $1,280.
 
 ## Skipped
@@ -35,3 +37,6 @@ Every bill used was added up with the other lines of its section, and the sectio
 
 - No pay for engine drivers, firemen or conductors. Nothing dated 1861 or 1863 to 1866.
 - The returns do not say whether money was paper or gold.
+
+## After the check
+- 84 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
