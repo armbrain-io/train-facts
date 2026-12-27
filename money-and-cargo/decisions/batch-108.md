@@ -32,3 +32,6 @@
 
 ## After the check
 - 90 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
+
+## After the second check (batch 341)
+- 90 records compared again, none removed. Footnotes and one missing page link were added; see decisions/batch-341.md, which also holds an open question on the reuse terms of publications.gc.ca.
