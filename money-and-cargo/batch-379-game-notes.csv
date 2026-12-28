@@ -1,0 +1,6 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Canada,1980s,,,,"Three pay levels: in 1986 an average paid hour cost 22.7 dollars for managers, 18.1 for professional and technical staff and 14.7 for working foremen.",WAGE-379-001 WAGE-379-006 WAGE-379-026,high
+Canada,1990s,,,,"Fewer foremen, each costing more: from 1990 to 1998 their number fell from 2,344 to 1,310 while the average paid hour rose from 17.1 to 21.6 dollars.",WAGE-379-028 WAGE-379-032,high
+Canada,2000s,,,,Professional and technical staff cost more per hour than working foremen: 29.5 against 23.0 dollars in 2000.,WAGE-379-013 WAGE-379-033,high
+Canada,2010s,,,,"Long hours: working foremen averaged 2,706 paid hours in 2018, against 2,127 for professional and technical staff.",WAGE-379-022 WAGE-379-042,high
+Canada,2020s,,,,"Foremen catch up a little: an average paid hour cost 40.4 dollars for working foremen and 45.6 for professional and technical staff in 2020, then 46.2 and 50.7 in 2024.",WAGE-379-023 WAGE-379-025 WAGE-379-043 WAGE-379-045,high
