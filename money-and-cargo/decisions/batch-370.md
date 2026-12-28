@@ -21,7 +21,7 @@
 - Gold Coast passengers 1935-36: printed 3,105,425, but the printed increases of 1935-36 and of 1936-37 both give 3,101,425. Kept as printed and said in the summary.
 - Kenya 1978: revenue items add up to the total. Cost items add up to 384,031,199 against a printed 484,031,199, exactly 100 million less. The total fits the printed surplus, so one item has probably lost a digit. No single running-cost item is used.
 - Kenya cargo: the row for crop protection chemicals is misprinted ("226 204" under 1977 and 73 under 1978). The totals fit only if 226, 204 and 73 belong to 1977, 1978 and 1979. The row is left out. With it read that way, all other cargo lines add up to the printed totals in all three years.
-- Nigeria 1934-35: working ratio is 52.01 percent in the 1935 report and 51.84 percent in the 1936 report. Not used.
+- Nigeria 1934-35: working ratio is 52.01 percent in the 1935 report and 51.84 percent in the 1936 report. Not used. The printed ratios for 1933-34 (57.59) and 1934-35 also do not equal the printed cost divided by the printed earnings (57.32 and 51.74).
 
 ## Sites and sources skipped
 - No site refused a page. The archive.org word search hit the fetch tool's own rate cap twice; one search was repeated once and one was dropped.
@@ -31,4 +31,7 @@
 - No freight rates. Nothing for 1914 to 1930, 1939 to 1976 or after 1978, and nothing new for Tanganyika or Uganda after 1912. The 1937-38 Gold Coast report has no goods table that a word search could find.
 
 ## Tool note
-- Built with a small wrapper outside the repo that adds 27 background facts after the build. Do not rerun `tools/build.py` alone for this batch.
+- Built with a small wrapper outside the repo that adds 27 background facts after the build; the check added 3 more. Do not rerun `tools/build.py` alone for this batch.
+
+## After the check
+- 101 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

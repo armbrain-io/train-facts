@@ -1,13 +1,13 @@
 id,country,railroad,year,kind,item,amount,currency,per_unit,summary
-COST-370-001,Gold Coast,,1936-37,everyday price,"labourers' wages, Agriculture department",1s. 2d.,"shillings and pence (s. d., as printed)",day,Average for a 45-hour week.
-COST-370-002,Gold Coast,,1936-37,everyday price,"labourers' wages, Public Works",7d. to 1s. 6d.,"shillings and pence (s. d., as printed)",day,For a 48-hour week.
-COST-370-003,Gold Coast,,1936-37,everyday price,"artisans' wages, Public Works",3s. to 5s.,"shillings and pence (s. d., as printed)",day,For a 48-hour week.
-COST-370-004,Gold Coast,,1936-37,everyday price,"unskilled farm labour, commercial",11d.,"shillings and pence (s. d., as printed)",day,Average for a 49-hour week.
-COST-370-005,Gold Coast,,1936-37,everyday price,"unskilled labourers' wages, mines",1s. to 1s. 9d.,"shillings and pence (s. d., as printed)",day,For a 48-hour week.
-COST-370-006,Gold Coast,,1936-37,everyday price,"apprentices and skilled tradesmen's wages, mines",1s. 9d. to 10s.,"shillings and pence (s. d., as printed)",day,The table puts apprentices and skilled men on one line.
-COST-370-007,Gold Coast,,1936-37,everyday price,"a cook's wages, domestic service",£3,£ (as printed),month,Approximate average.
-COST-370-008,Gold Coast,,1936-37,everyday price,"a steward's wages, domestic service",£2 10s.,£ (as printed),month,Approximate average.
-COST-370-009,Gold Coast,,1936-37,everyday price,"a washerman's wages, domestic service",£1,£ (as printed),month,Approximate average.
+COST-370-001,Gold Coast,,1936-37,everyday price,"labourers' wages, Agriculture department",1s. 2d.,"shillings and pence (s. d., as printed)",day,Average for a 45-hour week. The table prints no date of its own; the year is the report's.
+COST-370-002,Gold Coast,,1936-37,everyday price,"labourers' wages, Public Works",7d. to 1s. 6d.,"shillings and pence (s. d., as printed)",day,For a 48-hour week. The table prints no date of its own; the year is the report's.
+COST-370-003,Gold Coast,,1936-37,everyday price,"artisans' wages, Public Works",3s. to 5s.,"shillings and pence (s. d., as printed)",day,For a 48-hour week. The table prints no date of its own; the year is the report's.
+COST-370-004,Gold Coast,,1936-37,everyday price,"unskilled farm labour, commercial",11d.,"shillings and pence (s. d., as printed)",day,Average for a 49-hour week. The table prints no date of its own; the year is the report's.
+COST-370-005,Gold Coast,,1936-37,everyday price,"unskilled labourers' wages, mines",1s. to 1s. 9d.,"shillings and pence (s. d., as printed)",day,For a 48-hour week. The table prints no date of its own; the year is the report's.
+COST-370-006,Gold Coast,,1936-37,everyday price,"apprentices and skilled tradesmen's wages, mines",1s. 9d. to 10s.,"shillings and pence (s. d., as printed)",day,The table puts apprentices and skilled men on one line. The table prints no date of its own; the year is the report's.
+COST-370-007,Gold Coast,,1936-37,everyday price,"a cook's wages, domestic service",£3,£ (as printed),month,Approximate average. The table prints no date of its own; the year is the report's.
+COST-370-008,Gold Coast,,1936-37,everyday price,"a steward's wages, domestic service",£2 10s.,£ (as printed),month,Approximate average. The table prints no date of its own; the year is the report's.
+COST-370-009,Gold Coast,,1936-37,everyday price,"a washerman's wages, domestic service",£1,£ (as printed),month,Approximate average. The table prints no date of its own; the year is the report's.
 COST-370-010,Gold Coast,,1931-32,repairs,upkeep of a mile of Public Works Department road,£63 5s.,£ (as printed),other: mile of road in the year,"A road cost, not a railway cost: it shows what the railway's rival cost to keep up. The report links the drop partly to lower pay for labour."
 COST-370-011,Nigeria,,1933,everyday price,"a labourer's daily wage in Lagos, housing provided",8,pence (as printed),day,"The report says the standard wage had been a shilling until lately, before job cuts."
 COST-370-012,Nigeria,,1933,everyday price,"a labourer's daily wage in Lagos, no housing",9,pence (as printed),day,A penny a day more than with free housing.
