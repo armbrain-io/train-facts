@@ -2,7 +2,7 @@
 
 ## Sources used
 - Koloniaal Verslag van 1881 (Leiden University scan on archive.org, marked public domain): Java and Sumatra railways 1876 to 1880, tariffs, cargo. The scan has no machine text; everything was read on the page pictures.
-- German federal statistical office country reports: Indonesia 1970, South Korea 1973, South Korea 1985. The first two allow reprint with the source named (page 2). The 1985 one also asks for a voucher copy; it was kept because it is still an attribution rule, not a ban. The terms were read through the page fetcher, not on the page picture.
+- German federal statistical office country reports: Indonesia 1970, South Korea 1973, South Korea 1985. The first two allow reprint with the source named (page 2). The 1985 one also asks for a voucher copy; it was kept because it is still an attribution rule, not a ban. The checker read all three notices on the page pictures: 1970 and 1973 on page 2, 1985 on PDF page 3 ("Nachdruck - auch auszugsweise - nur mit Quellenangabe unter Einsendung eines Belegexemplares gestattet.").
 
 ## Choices
 - The Java tariff table has no date of its own, so the year is empty for its fares and rates; the summary says it is printed in the 1881 report.
@@ -33,3 +33,6 @@
 
 ## Build
 - The build script does not know "f" or "Rp./" as money, nor English cargo names beside Dutch and German quotes. It was run through a small wrapper outside the repo that adds those and checks every number, and every English name against the translation.
+
+## After the check
+- 110 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
