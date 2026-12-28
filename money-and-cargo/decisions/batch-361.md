@@ -38,3 +38,6 @@
 
 - No price or quantity was found for silk trains, ostriches, elephants, bees, ice, flowers, newspapers, coffins or circus trains beyond what earlier batches hold.
 - Nothing after 1925.
+
+## After the check
+- 60 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
