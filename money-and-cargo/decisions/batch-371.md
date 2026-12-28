@@ -21,3 +21,6 @@
 
 ## Gaps
 - Nothing found for freight rates or shipments, for Sudan, for 1854 to 1877, for 1919 to 1929 or for 1945 to 1963.
+
+## After the check
+- 94 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
