@@ -47,3 +47,6 @@ All planned batches through 230 are finished apart from 075, which waits for 3 J
 
 ## Batches 363 to 377 (added 28 December 2026)
 - Best unused leads (India pay scales, Britain 1877 fares, China 1916 tariff), thin countries and decades, a second recheck of early Britain records and a fourth pass on country quotes.
+
+## Batches 378 to 395 (added 28 December 2026)
+- Leads left from batches 357 to 377, thin countries and decades, and second rechecks of early France and India records.

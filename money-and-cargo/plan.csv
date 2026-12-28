@@ -73,7 +73,7 @@ batch,country_or_region,from_year,to_year,scope,run_order
 072,Canada,1900,1969,thin decades,72
 073,United States,1900,1939,missing wages and fares,73
 074,Unusual cargo worldwide,1830,2026,,74
-075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",377
+075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",395
 076,United States,2000,2026,thin decades,75
 077,Britain,1990,2026,thin decades,76
 078,France,1950,2001,thin decades,77
@@ -376,3 +376,21 @@ batch,country_or_region,from_year,to_year,scope,run_order
 375,Belgium and Switzerland,1990,2026,thin decades,374
 376,Older batches,1830,2026,second recheck of early Britain records,375
 377,Older batches,1830,2026,fourth pass on country quotes,376
+378,Britain,1877,1877,"June 1877 fares, the large companies still missing",377
+379,Canada,1986,2024,pay by job group from Statistics Canada,378
+380,Korea,1917,1961,thin decades,379
+381,Indonesia,1881,1963,thin decades,380
+382,Brazil,1850,2026,thin decades,381
+383,Argentina and Uruguay,1857,2026,thin decades,382
+384,Chile and Peru,1851,2026,thin decades,383
+385,South Africa,1860,2026,thin decades,384
+386,Portugal,1856,2026,thin decades,385
+387,Sweden and Norway,1980,2026,thin decades,386
+388,Poland,1970,2026,thin decades,387
+389,United States,2000,2026,fares and pay by job,388
+390,China,1932,1949,fares and freight rates,389
+391,Iran and Afghanistan,1880,1964,thin decades,390
+392,"Thailand, Vietnam and the Philippines",1881,2026,thin decades,391
+393,Central America and the Caribbean,1855,2026,thin decades,392
+394,Older batches,1830,2026,second recheck of early France records,393
+395,Older batches,1830,2026,second recheck of early India records,394
