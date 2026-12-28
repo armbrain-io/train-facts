@@ -22,3 +22,6 @@
 
 ## Skipped sources
 - None. No other source was opened.
+
+## After the check
+- 95 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
