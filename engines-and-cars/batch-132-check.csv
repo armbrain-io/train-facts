@@ -1,0 +1,40 @@
+id,field,old value,new value,reason
+RS-132-001,summary,"Transnet Engineering delivered 30 coal wagons to Botswana Railways, reported in November 2013. They ran between the Morupule coal mine and the Selebi Phikwe power station.",Transnet Engineering was delivering 30 coal wagons to Botswana Railways in November 2013. They ran between the Morupule coal mine and the Selebi Phikwe power station.,"source says ""is delivering"""
+RS-132-002,capacity,axle load 20 tons per axle,,"20 tons per axle is an axle load, not a load capacity"
+RS-132-002,weight,,axle load: 20 tons per axle (stated requirement),"20 tons per axle is an axle load, not a load capacity"
+RS-132-002,number_built,260 (one order for Botswana Railways),260 ordered for Botswana Railways; 100 in the December 2012 delivery,"one source says 260 on order, first delivery 100"
+RS-132-002,number_built,"quote: South Africa's Transnet Engineering is delivering 30 coal wagons, 260 salt wagons and 272 general purpose wagons",quote: an initial 260-wagon order for specialised wagons,"one source says 260 on order, first delivery 100"
+RS-132-002,maker,,added speech quote,first quote does not name the maker
+RS-132-002,summary,"Transnet built 260 salt wagons for Botswana Railways at Uitenhage, with a prototype made in 2012. They carry bulk salt from Sua Pan to Sasol in South Africa.","Botswana Railways ordered 260 salt wagons from Transnet, which built them at Uitenhage after a prototype in 2012. They were made to carry bulk salt from Sua Pan in Botswana to Sasol in South Africa.",matches the checked order and delivery facts
+RS-132-005,maker,"Transnet Engineering, Bloemfontein, South Africa","Transnet Engineering, Bloemfontein, South Africa (contracted)",order only
+RS-132-005,tags,goods; numerous,goods,numerous needs 100 or more built; only ordered
+RS-132-006,capacity,"80 tonnes each, as carried in CFM's train example",,"42 x 80 t is about the 3,400 t train load, so 80 t looks like loaded weight, not payload; source does not say"
+RS-132-007,price_new,quote: $US 10.1m contract,quote: signed a $US 10.1m contract with China Railway Materials Commercial Corporation for 90 tank wagons,fuller literal quote names contractor
+RS-132-008,summary,"DCD Rolling Stock of Boksburg makes this 60 t hopper wagon to take platinum ore from shafts to processing plants in South Africa. It had sold 33 in five years by July 2014, and Rustenburg Platinum Mines ordered 20 in 2013.","DCD Rolling Stock of Boksburg made this 60 t hopper wagon to take platinum ore from shafts to processing plants in South Africa. It had sold 33 in five years by July 2014, and Rustenburg Platinum Mines ordered 20 in 2013.","source is from 2014, not the present"
+RS-132-009,first_built,1925,,museum date 1925 belongs to the photograph; the wagon is not dated
+RS-132-009,summary,"WUMAG of Görlitz, Germany, built this eight-axle open goods wagon in 1925 for a customer in South West Africa. It ran on 600 mm gauge.","WUMAG of Görlitz, Germany, made this eight-axle open goods wagon for a customer in South West Africa. It was for 600 mm gauge, and a museum holds a works photograph of its bogie yokes dated 1925.",1925 dates the photograph
+RS-132-012,name,Natal Government Railways American-built bogie high-sided steel wagon (later SAR type B-7),Natal Government Railways American bogie high-sided steel wagon (later SAR type B-7),"title only says ""(American)"""
+RS-132-015,name,Natal Government Railways 25 ft six-wheeled low-sided timber wagon,Natal Government Railways 25 ft six-wheeled low-sided wagon (No 483),"meaning of ""timber"" in the title is unclear"
+RS-132-020,what_it_pulled,a Mallet locomotive boiler (as photographed),a Mallet locomotive boiler (as named in the archive title),page never says photograph
+RS-132-020,summary,This bogie well wagon was joint stock of the NGR and CSAR and was photographed carrying a Mallet engine's boiler. It later became South African Railways type U-1.,"This bogie well wagon was joint stock of the NGR and CSAR, and an archive title records it with a Mallet engine's boiler. It later became South African Railways type U-1.",page never says photograph
+RS-132-024,maker,"Galison Engineering, Welkom, South Africa",,page says Galison took the design brief; it does not say who made the trial wagon
+RS-132-024,designer,,"Galison Engineering, Welkom, South Africa",page says Galison took the design brief; it does not say who made the trial wagon
+RS-132-024,railroad,"Grindrod Pembani Remgro Leasing (GPRL), for the North South rail corridor","Grindrod Pembani Remgro Leasing (GPRL), planning orders for the North South and Nacala rail corridors",matches the page
+RS-132-024,railroad,quote: GPRL is looking to order up several hundred units for deployment on the North South Rail,quote: GPRL is looking to order up several hundred units for deployment on the North South Rail and Nacala Corridors,matches the page
+RS-132-024,weight,12 tonnes (tare); 60 tonnes total gross,12 tonnes (design tare); 60 tonnes total gross,design figures
+RS-132-024,what_it_pulled,sea freight containers of copper or cobalt,meant for sea freight containers of copper or cobalt,page describes intended use
+RS-132-024,summary,"Grindrod's rail arm had a trial lightweight container wagon made in 2016. By November 2018 it was being load tested between Beitbridge and Ndola, and its design weighs 12 tonnes empty.","A trial of this lightweight container wagon, designed by Galison Engineering of Welkom, was produced in 2016. In November 2018 it was being load tested between Beitbridge and Ndola, and its design weighs 12 tonnes empty.",maker not stated
+RS-132-009-P01,description,Works photograph of parts of the wagon's bogies laid out in a factory hall; the wagon itself is not shown,"Works photograph of bogie frames for the wagon standing in a row on track in a factory hall, with wheels and inner gear showing in the nearest one; the whole wagon is not shown",seen at full view
+RS-132-009,wheel_sizes_and_spacing,"Eight axles on bogies, from the museum text; no wheels can be made out in the picture.","Eight axles on bogies, from the museum text; the nearest frame shows wheels sitting inside the side frames.",seen at full view; wheels can be made out
+RS-132-009,body_shape,Not shown.,"Wagon body not shown; the bogie frames are low riveted boxes, open on top.",seen at full view; wheels can be made out
+RS-132-009,lights_and_couplers,,A middle plate or buffer on the near end with a heavy chain and hook on each side.,seen at full view; wheels can be made out
+RS-132-019-P01,how_confirmed,"archive title gives No 1816, later SAR type U-2; well shape matches; the number cannot be read in the thumbnail","No 1816 on the frame; archive title gives No 1816, later SAR type U-2",seen on the archive page at reading size
+RS-132-016-P01,credit_line,"DRISA, THL Image Collection","DRISA, THL Image Collection, N05588",seen on the archive page at reading size
+RS-132-020-P01,credit_line,"DRISA, THL Image Collection","DRISA, THL Image Collection, N05681",seen on the archive page at reading size
+RS-132-021-P01,credit_line,"DRISA, THL Image Collection","DRISA, THL Image Collection, N05608",seen on the archive page at reading size
+RS-132-023-P01,credit_line,"DRISA, THL Image Collection","DRISA, THL Image Collection, N05651",seen on the archive page at reading size
+RS-132-016,confidence,low,medium,picture now seen at reading size
+RS-132-019,confidence,low,medium,picture now seen at reading size
+RS-132-020,confidence,low,medium,picture now seen at reading size
+RS-132-021,confidence,low,medium,picture now seen at reading size
+RS-132-023,confidence,low,medium,picture now seen at reading size

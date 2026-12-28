@@ -1,0 +1,98 @@
+id,field,old value,new value,reason
+RS-130-001,railroad,,"later Tasmanian Government Railways | Following the takeover of the TMLR by the Tasmanian Government Railways (TGR) in 1890,",added from the page while checking
+RS-130-004,survivors_today,,"DB3's body is a 1947 replacement of similar design | The original body was replaced by a new body in 1947,",added from the page while checking
+RS-130-004,survivors_today,DB3 at the Tasmanian Transport Museum (checked 28 December 2026),"DB3 at the Tasmanian Transport Museum, with a 1947 replacement body of similar design (checked 28 December 2026)",1947 body added
+RS-130-004,summary,"A bogie guard's van that also had two compartments for 16 passengers. DB3 was built in 1885, ran until 1986 and is at the Tasmanian Transport Museum; a sister, DB5, was built in Manchester in 1886.","A bogie guard's van that also had two compartments for 16 passengers; DB3 was built in 1885 and a sister, DB5, in Manchester in 1886. DB3 was given a new body of similar design in 1947, ran until 1986 and is at the Tasmanian Transport Museum.",summary corrected to match the facts
+RS-130-005,first_built,SS7 entered service 10 May 1963 (start of class not quoted),November 1956 (class entered service); SS7 on 10 May 1963,page gives the class dates
+RS-130-005,first_built (value),SS7 entered service 10 May 1963 (start of class not quoted),SS7 on 10 May 1963,page gives the class dates
+RS-130-005,first_built,,"November 1956 (class entered service) | The SS cars entered service between November 1956 and April 1964,",added from the page while checking
+RS-130-005,last_built,,April 1964 (last of class entered service),page gives the class dates
+RS-130-005,last_built,,"April 1964 (last of class entered service) | The SS cars entered service between November 1956 and April 1964,",added from the page while checking
+RS-130-005,summary,"Nine bogie saloon cars built at Launceston workshops, mainly for Hobart suburban trains, and all written off in October 1978. SS7, in service from May 1963, is leased to the Tasmanian Transport Museum.","Nine bogie saloon cars built at Launceston workshops, mainly for Hobart suburban trains, that entered service between November 1956 and April 1964. All were written off in October 1978, and SS7, in service from May 1963, is leased to the Tasmanian Transport Museum.",summary corrected to match the facts
+RS-130-006,summary,"A bogie brake van built at Islington Workshops in 1938 that carried nine passengers as well as the guard on narrow gauge goods trains. No. 7553 worked until 1987 and is at the National Railway Museum, Port Adelaide.","A bogie brake van built at Islington Workshops that carried nine passengers as well as the guard on narrow gauge goods trains. No. 7553 entered service in September 1938, is listed as withdrawn in December 1987 and is at the National Railway Museum, Port Adelaide.","page says the van was laid aside before 1987, so 'worked until 1987' was wrong"
+RS-130-008,retired,12 December 1954 (No. 24 body scrapped from the register) | 12/12/1954 - Scrapped Body to Eng. Spcl Works,,"the page also says the body was traced and put back on the register on 17/8/1957, so this is not a retirement date"
+RS-130-008,retired,12 December 1954 (No. 24 body scrapped from the register),,same
+RS-130-008,other_names,NAC,,page says the car kept the NB code
+RS-130-009,summary,Seven small cars built between 1898 and 1910 that combined a guard's van with room for seven second class passengers and four tons of goods. No. 1 ran on the first official Wangaratta to Whitfield train in 1899 and awaits restoration.,Seven cars built between 1898 and 1910 that combined a guard's van with room for seven second class passengers and four tons of goods. No. 1 ran on the first official Wangaratta to Whitfield train in 1899 and awaits restoration.,summary corrected to match the facts
+RS-130-015,kind (exact_quote),is a first-class carriage,Car 5 was the only first-class carriage of the group.,literal text seen on the page
+RS-130-016,survivors_today,"with the Pichi Richi Railway, in regular use on the Pichi Richi Explorer (checked 28 December 2026)","with the Pichi Richi Railway, available for private hire (checked 28 December 2026)",'regular use on the Explorer' was not seen on the cited page
+RS-130-016,survivors_today (value),"with the Pichi Richi Railway, in regular use on the Pichi Richi Explorer (checked 28 December 2026)","with the Pichi Richi Railway, available for private hire (checked 28 December 2026)",quote not seen on the page; replaced by one that was
+RS-130-016,survivors_today (exact_quote),Sturt and Flinders see regular use on the Pichi Richi Explorer service.,is still in that configuration and is available for private hire.,quote not seen on the page; replaced by one that was
+RS-130-016,summary,A second class Short Tom built at Islington in 1909 and converted for the South Australian Railways Commissioner's train in 1929-1930. As Flinders it still runs on the Pichi Richi Railway.,"A second class Short Tom built at Islington in 1909 and converted for the South Australian Railways Commissioner's train in 1929-1930. Named Flinders, it is with the Pichi Richi Railway and available for private hire.",summary corrected to match the facts
+RS-130-019,capacity,,"two berths in each first class compartment, four in each second class | The first class compartments each had two berths, while the second class compartments had four.",added from the page while checking
+RS-130-019,name (exact_quote),"In 1966, NRC36 was substantially altered","In 1966, NRC36 was substantially altered to convert it to an officer's inspection carriage.",fuller literal quote
+RS-130-019,what_it_pulled (exact_quote),"carried United States General Douglas MacArthur from Alice Springs to Terowie, via Quorn.","In March 1942, NRC36 carried United States General Douglas MacArthur from Alice Springs to Terowie, via Quorn.",fuller literal quote
+RS-130-019,track_gauge,,narrow gauge (figure not given) | the narrow gauge line to Alice Springs,added from the page while checking
+RS-130-019,track_gauge,,narrow gauge (figure not given),page says narrow gauge
+RS-130-020,first_built,1909-1910 as ordinary cars; rebuilt as Grandstand cars in 1936,1909-1910 as ordinary cars (506 and 507); rebuilt as Grandstand cars in 1936,the page gives the 1909-1910 Ipswich origin only for 506 and 507
+RS-130-020,first_built (value),1909-1910 as ordinary cars; rebuilt as Grandstand cars in 1936,rebuilt as Grandstand cars in 1936,the page gives the 1909-1910 Ipswich origin only for 506 and 507
+RS-130-020,first_built (exact_quote),"In 1936 Nos 506, 507 and 533 were completely rebuilt","In 1936 Nos 506, 507 and 533 were completely rebuilt at the Ipswich Workshops.",the page gives the 1909-1910 Ipswich origin only for 506 and 507
+RS-130-020,first_built,,1909-1910 as ordinary cars (506 and 507) | Nos 506 and 507 had originally been built at Ipswich in 1909 to 1910.,added from the page while checking
+RS-130-020,maker,built at Ipswich,"Ipswich (506 and 507 built there; 506, 507 and 533 rebuilt at Ipswich Workshops)",the page gives the 1909-1910 Ipswich origin only for 506 and 507
+RS-130-020,maker (value),built at Ipswich,506 and 507 built at Ipswich,the page gives the 1909-1910 Ipswich origin only for 506 and 507
+RS-130-020,maker,,"506, 507 and 533 rebuilt at Ipswich Workshops | In 1936 Nos 506, 507 and 533 were completely rebuilt at the Ipswich Workshops.",added from the page while checking
+RS-130-020,tags,mountain,,no quote supports it
+RS-130-020,railroad,,Queensland Railways (the name in use) | 1965: Queensland Railways centenary celebrations at Grandchester.,added from the page while checking
+RS-130-020,railroad,,"Cairns to Kuranda line, on the state railway's own timeline | 1891: Barron Gorge Railway (Cairns to Kuranda) opened.",added from the page while checking
+RS-130-020,summary,"Four first class tourist cars for the Cairns to Kuranda train, rebuilt from Ipswich-built carriages of 1909-1910, three in 1936 and one in 1938. They seated 42, served in ambulance trains during the war and were then turned back into ordinary carriages.","Four first class tourist cars for the Cairns to Kuranda train, three of them rebuilt at Ipswich in 1936 and one added in 1938; two of the four dated from 1909-1910. They seated 42 and were turned into ordinary carriages after the Second World War.",summary corrected to match the facts
+RS-130-021,railroad (value),Queensland Railways (later Queensland Rail),Queensland Rail,page names Queensland Rail
+RS-130-021,railroad (exact_quote),Sunlander – Brisbane to Cairns,Queensland Rail Second Class Sitting Car,page names Queensland Rail
+RS-130-021,railroad,,Queensland Railways | Queensland Railways set out to modernise its long-distance services.,added from the page while checking
+RS-130-021,tags,express,,no quote supports it
+RS-130-022,tags,express,,no quote supports it
+RS-130-022,tags,preserved,,no quote supports it
+RS-130-021,summary,"An air-conditioned steel sitting car with 52 seats, built at Rocklea and delivered in November 1954 for the Sunlander between Brisbane and Cairns. MBL 1513 ran until 2014 and is in the Queensland Museum collection.","An air-conditioned steel-bodied sitting car with 52 seats, built at Rocklea and delivered in November 1954 for the Sunlander between Brisbane and Cairns. MBL 1513 ran until 2014 and was stored at Ipswich Railway Workshops in May 2015.",the page does not say who holds the car
+RS-130-022,railroad (value),Queensland Railways (later Queensland Rail),Queensland Rail,page names Queensland Rail
+RS-130-022,railroad (exact_quote),used on the Sunlander service (Brisbane to Cairns),Queensland Rail Dining Car,page names Queensland Rail
+RS-130-022,railroad,,Queensland Railways | Queensland Railways set out to modernise its long-distance services.,added from the page while checking
+RS-130-022,capacity (value),"36 lounge chairs, later 17 lounge chairs and four tables of four","36 lounge chairs, later 17 lounge chairs",split to match its quote
+RS-130-022,capacity,,and four tables of four | four tables with each having four chairs as a dining area,added from the page while checking
+RS-130-022,what_it_pulled (exact_quote),This car demonstrated the luxurious nature of the Queenslander service.,named The Canecutters Bar in April 1994 for use on the Queenslander service,quote gives the service and date
+RS-130-022,what_it_pulled (year),,1994,quote gives the service and date
+RS-130-023,railroad,Queensland Railways,Queensland Railways (Queensland Rail),page names Queensland Rail
+RS-130-023,railroad (value),Queensland Railways,Queensland Rail,page names Queensland Rail
+RS-130-023,railroad (exact_quote),they remained locomotive-hauled suburban stock for their entire Queensland careers,Queensland Rail’s first stainless steel suburban carriages,page names Queensland Rail
+RS-130-023,railroad,,Queensland Railways (the name in use in 1965) | 1965: Queensland Railways centenary celebrations at Grandchester.,added from the page while checking
+RS-130-023,maker (exact_quote),built by Commonwealth Engineering (body shells at Granville and fitted out at Rocklea),112 SX carriages were built by Commonwealth Engineering (ComEng),literal text seen
+RS-130-023,maker (value),"Commonwealth Engineering (shells at Granville, fitted out at Rocklea)",Commonwealth Engineering,literal text seen
+RS-130-023,maker,,shells at Granville | Bodies were fabricated at Granville (Sydney),added from the page while checking
+RS-130-023,maker,,fitted out at Rocklea | Final fitting out took place at Rocklea (Brisbane).,added from the page while checking
+RS-130-024,railroad (exact_quote),Carriage BLV 1076,"As with all QR heritage rollingstock (wooden), wheelchair access is difficult",page wording on the railway
+RS-130-024,retired,,"1988 (BLV 1076) | Composite and Guards Van BLV 1076 built in 1920, was retired from service in 1988",added from the page while checking
+RS-130-024,retired,,1988 (BLV 1076),printed on the page
+RS-130-025,railroad (exact_quote),Carriage TCW 23 (originally BL 1040),It was retired by QR in 1999,page wording on the railway
+RS-130-025,retired,,1999 (as TCW 23) | It was retired by QR in 1999,added from the page while checking
+RS-130-025,retired,,1999 (as TCW 23),printed on the page
+RS-130-026,railroad (exact_quote),Carriage CW 93 (originally BX 489),placed in railway sidings for Queensland Railway employees to camp in,page wording on the railway
+RS-130-026,retired,,April 1999 (as CW 93) | It was retired from service in April 1999,added from the page while checking
+RS-130-026,retired,,April 1999 (as CW 93),printed on the page
+RS-130-025,what_it_pulled,,"mail trains and other services to Wallangarra, until the 1970s | remained in service on the mail train and other services to Wallangarra until the 1970s.",added from the page while checking
+RS-130-025,what_it_pulled,,"mail trains and other services to Wallangarra, until the 1970s",printed on the page
+RS-130-026,what_it_pulled,,Brisbane suburban network | This carriage was built in 1909 as BX 489 for use on the Brisbane suburban network.,added from the page while checking
+RS-130-026,what_it_pulled,,Brisbane suburban network,printed on the page
+RS-130-026,tags,,suburban,built for the Brisbane suburban network
+RS-130-027,name,"Queensland Rail BLH class Kuranda carriage (BLH 749, 574, 522)","Queensland Rail BLH class Kuranda carriage (BLH 749, 522)",BLH 574 was not on either page opened
+RS-130-027,name (value),"Queensland Rail BLH class Kuranda carriage (BLH 749, 574, 522)","Queensland Rail BLH class Kuranda carriage (BLH 749, 522)",BLH 574 was not on either page opened
+RS-130-027,other_names,BLH574,,BLH 574 was not on either page opened
+RS-130-027,survivors_today,"BLH 749, 574 and 522 operational with the Downs Explorer operator, on lease (checked 28 December 2026)","BLH 749 and 522 operational with the Downs Explorer operator, on lease (checked 28 December 2026)",BLH 574 was not on either page opened
+RS-130-027,survivors_today (value),"BLH 749, 574 and 522 operational with the Downs Explorer operator, on lease (checked 28 December 2026)","BLH 749 operational with the Downs Explorer operator, on lease (checked 28 December 2026)",BLH 574 was not on either page opened
+RS-130-027,survivors_today,,"BLH 522 operational, owned by Qld Rail Heritage (checked 28 December 2026) | This carriage is a current operational carriage owned by Qld Rail Heritage.",added from the page while checking
+RS-130-027,what_it_pulled (value),Cairns to Kuranda scenic trains; later Southern Downs heritage trains,Cairns to Kuranda scenic trains,split to match its quote
+RS-130-027,what_it_pulled,,later Southern Downs heritage trains | heritage services since 2009.,added from the page while checking
+RS-130-027,tags,mountain,,no quote supports it
+RS-130-027,summary,"Second class cars with end platforms, a lavatory, a hostess room and 30 seats, once in the Cairns to Kuranda scenic train fleet. They are 16.200 m long and run on heritage trains on the Southern Downs.","Second class cars with a lavatory and 30 seats, once in the Cairns to Kuranda scenic train fleet; BLH 749 has a hostess room. They are 16.200 m long and run on heritage trains on the Southern Downs.",summary corrected to match the facts
+RS-130-028,retired,,1990,printed on the page
+RS-130-028,retired,,1990 | introduced 1955 withdrawn 1990,added from the page while checking
+RS-130-028,survivors_today (exact_quote),Vice Regal Coach introduced 1955.,Bassendean Museum Exhibits,quote shows the place
+RS-130-028,summary,"The vice-regal carriage of the Western Australian Government Railways, numbered AN 413 and introduced in 1955. It is listed as an exhibit of Rail Heritage WA's Railway Museum.","The vice-regal carriage of the Western Australian Government Railways, numbered AN 413, introduced in 1955 and withdrawn in 1990. It is listed among the exhibits of Rail Heritage WA's museum at Bassendean.",summary corrected to match the facts
+RS-130-020,first_built,,1909 as ordinary cars (533 and 534) | Nos 533 and 534 were built at Ipswich in 1909.,added from the page while checking
+RS-130-020,maker,,Ipswich (533 and 534 built there) | Nos 533 and 534 were built at Ipswich in 1909.,added from the page while checking
+RS-130-020,first_built,1909-1910 as ordinary cars (506 and 507); rebuilt as Grandstand cars in 1936,1909-1910 as ordinary cars; rebuilt as Grandstand cars in 1936,"page dates all four cars: 506 and 507 to 1909-1910, 533 and 534 to 1909"
+RS-130-020,maker,"Ipswich (506 and 507 built there; 506, 507 and 533 rebuilt at Ipswich Workshops)","Ipswich (all four built there; 506, 507 and 533 rebuilt at Ipswich Workshops)",page says all four were built at Ipswich
+RS-130-020,last_built,1938 (No. 534 added),1938 (No. 534 provided as a Grandstand car),534 was built in 1909; 1938 is when it joined the Grandstand cars
+RS-130-020,summary,"Four first class tourist cars for the Cairns to Kuranda train, three of them rebuilt at Ipswich in 1936 and one added in 1938; two of the four dated from 1909-1910. They seated 42 and were turned into ordinary carriages after the Second World War.","Four first class tourist cars for the Cairns to Kuranda train, three of them rebuilt at Ipswich in 1936 and one added in 1938; all four dated from 1909-1910 as ordinary cars. They seated 42 and were turned into ordinary carriages after the Second World War.",summary corrected to match the facts
+RS-130-014,country (exact_quote),"They carried the title ""South Australian Railways"" on the letterboard.",They carried the title “South Australian Railways” on the letterboard.,quote marks as on the page
+RS-130-014,railroad (exact_quote),"They carried the title ""South Australian Railways"" on the letterboard.",They carried the title “South Australian Railways” on the letterboard.,quote marks as on the page
+RS-130-006,record,kept,removed,Quotes could not be confirmed word for word; the site refused the browser (403)
+RS-130-013-P02,credit_line,"JarrahTree, CC BY 2.5 AU, via Wikimedia Commons","Photographs by JarrahTree...commons.wikimedia.org, CC BY 2.5 AU",credit wording the page requires
+RS-130-023,look,"withdrawn car in a workshop, and a set on a steam tour","car in a workshop, and a set on a steam tour",the picture page does not say the car is withdrawn

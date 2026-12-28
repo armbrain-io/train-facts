@@ -1,0 +1,20 @@
+id,field,old value,new value,reason
+RS-131-002,maker,,refurbished and manufactured by Transnet Engineering (how many coaches were rebuilds is not stated),fact added from the opened page
+RS-131-002,railroad,,orders shared with Central East African Railways (CEAR) of Malawi; split of coaches not stated,fact added from the opened page
+RS-131-002,summary,"Transnet Engineering supplied 21 passenger coaches to the CDN railway of northern Mozambique, with the last units of the order shipped in June 2013. They were ordered together with ten Class 33 locomotives.","Transnet Engineering supplied 21 passenger coaches and ten Class 33 locomotives on orders from the CDN railway of northern Mozambique and Central East African Railways of Malawi. One 2013 report says the stock was manufactured, while another says it was refurbished and manufactured.","two reports disagree on new or rebuilt; coaches were not stated to be all for CDN; ""last units"" had no fact"
+RS-131-003,summary,"TransNamib's Windhoek workshops were rebuilding coaches for the Desert Express in late 1997. The plan had four sleeping cars with six three-berth compartments each, plus a 29-seat restaurant and a 35-seat coach.","TransNamib's Windhoek workshops were rebuilding coaches for the Desert Express in late 1997. The plan had four sleeping cars with six three-berth compartments each, plus a 29-seat restaurant and a coach with 35 reclining seats.",clearer; same facts
+RS-131-012,number_built,1 (type),"1 (type; bracketed figure in the source, read as the count of cars)",source does not define the bracketed figure
+RS-131-012,first_built,1933 (earliest car listed),1933,"one car only, so ""earliest"" is wrong"
+RS-131-013,number_built,12 (type),"12 (type; bracketed figure in the source, read as the count of cars)",source does not define the bracketed figure
+RS-131-014,number_built,2 (type),"2 (type; bracketed figure in the source, read as the count of cars)",source does not define the bracketed figure
+RS-131-019,name (quote),5 South Africa – renamed in 1971 to Tafelberg.,South Africa – renamed in 1971 to Tafelberg.,quote cut to one table cell
+RS-131-020,name (quote),"35 Rusthof, later Tarka 1908, Pretoria","Rusthof, later Tarka",one cell
+RS-131-020,first_built (quote),"35 Rusthof, later Tarka 1908, Pretoria","1908, Pretoria",one cell
+RS-131-020,maker (quote),"35 Rusthof, later Tarka 1908, Pretoria","1908, Pretoria",one cell
+RS-131-021,name (quote),"43 Libertas 1947,Imported",Libertas,one cell
+RS-131-021,first_built (quote),"43 Libertas 1947,Imported","1947,Imported",one cell
+RS-131-022,first_built (quote),"56  1908,Pretoria","1908,Pretoria",one cell
+RS-131-022,maker (quote),"56  1908,Pretoria","1908,Pretoria",one cell
+RS-131-024,first_built,1949 (all listed cars),1949 (all listed L-44 cars),list also holds other types
+RS-131-024,summary,Type L-44 is a first class suburban coach; every car on an undated Transnet list is dated 1949. Those cars were on loan to Classic Rail and Friends of the Rail or held for a project at Waterval Boven.,Type L-44 is a first class suburban coach; every L-44 car on an undated Transnet list is dated 1949. Cars of the type were listed on loan to Classic Rail and Friends of the Rail or held for a project at Waterval Boven.,list also holds other types
+RS-131-002,what_it_pulled (source_link),https://www.miningweekly.com/article/transnet-engineering-ships-final-units-of-20m-cdn-contract-2013-06-21,https://www.engineeringnews.co.za/article/transnet-engineering-ships-final-units-of-20m-cdn-contract-2013-06-21,full quote seen on this copy of the article only
