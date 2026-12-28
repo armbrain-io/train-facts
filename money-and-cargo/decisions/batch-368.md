@@ -25,3 +25,8 @@
 
 ## Gaps
 - No freight rates, no railway pay and no fares between places were found. 1860 to 1920, 1940 to 1974 and 1984 to 2019 stay as thin as before.
+
+## After the check
+- 94 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
+- p.bdz.bg gave the page fetcher an error on its home page, but every cited report opened normally in the browser. Rows kept; no new use of the site.
+- Mannheim University Library marks its yearbook scans Public Domain, so they are not listed in reuse-terms.csv.
