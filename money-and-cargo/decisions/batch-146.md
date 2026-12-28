@@ -51,3 +51,6 @@
 
 ## After the check
 - 76 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
+
+## Reuse terms (28 December 2026)
+- The Korean railway statistics site (kric.go.kr) forbids commercial use without prior consent. Its 11 cargo rows of 2008 to 2014 were removed. Do not use the site.
