@@ -1,0 +1,148 @@
+
+## Checking (2026-12-28 08:00 CST)
+
+- Other helpers reopened the sources and pictures. Changes are in batch-131-check.csv. No record was removed.
+- All 18 picture links are DO NOT USE: no page states rights.
+- RS-131-006 to 024 rest on undated Transnet papers and are thin.
+
+## Calls and gaps by record
+
+- RS-131-001: 'Native carriage' is the printed term of the period, kept only as the source's name for the type.
+- RS-131-001: Build dates are delivery dates; the article gives no separate completion dates.
+- RS-131-001: Country set to Zimbabwe, but Rhodesia Railways also served what is now Zambia.
+- RS-131-001: Layout for build notes, same article: three saloons; bench seats beneath the windows on both sides and a central lengthwise bench for two rows.
+- RS-131-001: searched, none found: all views
+- RS-131-002: One report says Transnet Engineering 'refurbished and manufactured' the locomotives and coaches, so some or all coaches may be rebuilds; first_built is left empty.
+- RS-131-002: The $20 million contract covers locomotives and coaches together, so price_new is left empty.
+- RS-131-002: A co-customer, Central East African Railways of Malawi, is named in the same reports; how the coaches were split is not stated.
+- RS-131-002: searched, none found: all views
+- RS-131-003: These are rebuilt older coaches; the article does not say when or by whom they were first built, so first_built is empty.
+- RS-131-003: The article is dated 1 October 1997 and describes plans, not the finished train.
+- RS-131-003: searched, none found: all views
+- RS-131-004: The contract was signed with a contractor (CCECC); the coach builder is not named, so maker is empty.
+- RS-131-004: first_built is empty: only the delivery (reported 11 November 2015) is stated.
+- RS-131-004: searched, none found: all views
+- RS-131-005: Contract report only: type letters, running numbers and the firm's name are not given. May be the same coaches as SAR first class type C-22 (listed with 1928 dates elsewhere), but no source says so.
+- RS-131-005: Checker: kept. A list of type C-22 coaches (21 cars, imported 1928) names no maker, so the link to this order stays unproved.
+- RS-131-005: searched, none found: all views
+- RS-131-006: The Transnet paper is undated and WebFetch served a stored copy; survivor notes carry the date read, 28 Dec 2026, not the date of the listing.
+- RS-131-006: Dates come from the list of surviving cars only; how many of this type were built is not stated.
+- RS-131-006: searched, none found: all views
+- RS-131-007: The Transnet paper is undated and WebFetch served a stored copy; survivor notes carry the date read, 28 Dec 2026, not the date of the listing.
+- RS-131-007: Dates come from the list of surviving cars only; how many of this type were built is not stated.
+- RS-131-007: searched, none found: all views
+- RS-131-008: The Transnet paper is undated and WebFetch served a stored copy; survivor notes carry the date read, 28 Dec 2026, not the date of the listing.
+- RS-131-008: Dates come from the list of surviving cars only; how many of this type were built is not stated.
+- RS-131-008: The list prints '(2)' after Palala's type without explaining it.
+- RS-131-008: searched, none found: right side, front, rear, three-quarter, drawing
+- RS-131-008 (pictures): Rights are not stated on the archive pages, so DO NOT USE.
+- RS-131-008 (pictures): Searched the DRISA archive in groups and one Wikimedia Commons results page; not an exhaustive search. At most two pictures kept.
+- RS-131-009: The Transnet paper is undated and WebFetch served a stored copy; survivor notes carry the date read, 28 Dec 2026, not the date of the listing.
+- RS-131-009: Dates come from the list of surviving cars only; how many of this type were built is not stated.
+- RS-131-009: searched, none found: right side, front, rear, three-quarter, drawing
+- RS-131-009 (pictures): Rights are not stated on the archive pages, so DO NOT USE.
+- RS-131-009 (pictures): Searched the DRISA archive in groups and one Wikimedia Commons results page; not an exhaustive search. At most two pictures kept.
+- RS-131-010: The Transnet paper is undated and WebFetch served a stored copy; survivor notes carry the date read, 28 Dec 2026, not the date of the listing.
+- RS-131-010: Dates come from the list of surviving cars only; how many of this type were built is not stated.
+- RS-131-010: The same paper says the 93 dining cars were built during 1897 to 1938, which does not fit the later dates in its own list; the car-list dates are used here.
+- RS-131-010: searched, none found: left side, right side, front, rear, three-quarter, drawing
+- RS-131-010 (pictures): Rights are not stated on the archive pages, so DO NOT USE.
+- RS-131-010 (pictures): Searched the DRISA archive in groups and one Wikimedia Commons results page; not an exhaustive search. At most two pictures kept.
+- RS-131-010 (pictures): Both pictures are interiors; no outside view of the type was found.
+- RS-131-011: The Transnet paper is undated and WebFetch served a stored copy; survivor notes carry the date read, 28 Dec 2026, not the date of the listing.
+- RS-131-011: Dates come from the list of surviving cars only; how many of this type were built is not stated.
+- RS-131-011: The same paper says the 93 dining cars were built during 1897 to 1938, which does not fit the later dates in its own list; the car-list dates are used here.
+- RS-131-011: searched, none found: left side, right side, front, rear, drawing
+- RS-131-011 (pictures): Rights are not stated on the archive pages, so DO NOT USE.
+- RS-131-011 (pictures): Searched the DRISA archive in groups and one Wikimedia Commons results page; not an exhaustive search. At most two pictures kept.
+- RS-131-011 (pictures): Built by Metropolitan-Cammell Carriage & Wagon Co. Ltd., England, 1940, contract 2/1/2730. Measures and maker are printed on the builder's photograph P4753_09, read at full size. The record has no maker, length or weight yet.
+- RS-131-011 (pictures): The archive title says 1938, its date field and the photograph say 1940.
+- RS-131-012: The Transnet paper is undated and WebFetch served a stored copy; survivor notes carry the date read, 28 Dec 2026, not the date of the listing.
+- RS-131-012: The number in brackets after each type in the paper is read as the count of cars; the five bracketed figures add up to its total of 50.
+- RS-131-012: The paper says a few AA cars were converted from type A cars, without saying which.
+- RS-131-012: Country and railway are cited to the companion dining-car paper, which names the S.A.R. type books.
+- RS-131-012: searched, none found: left side, right side, front, rear, three-quarter, drawing
+- RS-131-012 (pictures): Rights are not stated on the archive pages, so DO NOT USE.
+- RS-131-012 (pictures): Searched the DRISA archive in groups and one Wikimedia Commons results page; not an exhaustive search. At most two pictures kept.
+- RS-131-012 (pictures): The page gives a file name but no address for the full picture, so image_link is blank.
+- RS-131-013: The Transnet paper is undated and WebFetch served a stored copy; survivor notes carry the date read, 28 Dec 2026, not the date of the listing.
+- RS-131-013: The number in brackets after each type in the paper is read as the count of cars; the five bracketed figures add up to its total of 50.
+- RS-131-013: The paper says a few AA cars were converted from type A cars, without saying which.
+- RS-131-013: Country and railway are cited to the companion dining-car paper, which names the S.A.R. type books.
+- RS-131-013: searched, none found: right side, front, rear, three-quarter, interior, drawing
+- RS-131-013 (pictures): Rights are not stated on the archive pages, so DO NOT USE.
+- RS-131-013 (pictures): Searched the DRISA archive in groups and one Wikimedia Commons results page; not an exhaustive search. At most two pictures kept.
+- RS-131-013 (pictures): Archive item P3537_01 calls No 280 a dining car named Pretoria; not opened and not used.
+- RS-131-014: The Transnet paper is undated and WebFetch served a stored copy; survivor notes carry the date read, 28 Dec 2026, not the date of the listing.
+- RS-131-014: The number in brackets after each type in the paper is read as the count of cars; the five bracketed figures add up to its total of 50.
+- RS-131-014: The paper says a few AA cars were converted from type A cars, without saying which.
+- RS-131-014: Country and railway are cited to the companion dining-car paper, which names the S.A.R. type books.
+- RS-131-014: The two consecutive numbers carry dates three years apart; both are given as printed.
+- RS-131-014: searched, none found: left side, right side, front, rear, interior, drawing
+- RS-131-014 (pictures): Rights are not stated on the archive pages, so DO NOT USE.
+- RS-131-014 (pictures): Searched the DRISA archive in groups and one Wikimedia Commons results page; not an exhaustive search. At most two pictures kept.
+- RS-131-014 (pictures): Built by Metropolitan-Cammell Carriage & Wagon Co. Ltd., England, 1940, contract 2/1/2730. Measures and maker are printed on the builder's photograph P4753_04, read at full size. The record has no maker, length or weight yet.
+- RS-131-014 (pictures): The archive title says 1938, its date field and the photograph say 1940.
+- RS-131-015: The Transnet paper is undated and WebFetch served a stored copy; survivor notes carry the date read, 28 Dec 2026, not the date of the listing.
+- RS-131-015: Count is worked out from the running numbers in the paper's official list.
+- RS-131-015: Country and railway are cited to the companion dining-car paper, which names the S.A.R. type books.
+- RS-131-015: The preserved No. 795 is called B-2 in the survivors' table but is outside the B-2 number range in the official list, perhaps through renumbering; the paper does not explain it. The maker abroad is not named.
+- RS-131-015: searched, none found: left side, right side, front, rear, three-quarter, drawing
+- RS-131-015 (pictures): Rights are not stated on the archive pages, so DO NOT USE.
+- RS-131-015 (pictures): Searched the DRISA archive in groups and one Wikimedia Commons results page; not an exhaustive search. At most two pictures kept.
+- RS-131-015 (pictures): The record lists Nos 587 to 590 as type B-2 and gives No 795 as the same type.
+- RS-131-016: The Transnet paper is undated and WebFetch served a stored copy; survivor notes carry the date read, 28 Dec 2026, not the date of the listing.
+- RS-131-016: Count is worked out from the running numbers in the paper's official list.
+- RS-131-016: Country and railway are cited to the companion dining-car paper, which names the S.A.R. type books.
+- RS-131-016: The maker abroad is not named.
+- RS-131-016: searched, none found: right side, front, rear, three-quarter, drawing
+- RS-131-016 (pictures): Rights are not stated on the archive pages, so DO NOT USE.
+- RS-131-016 (pictures): Searched the DRISA archive in groups and one Wikimedia Commons results page; not an exhaustive search. At most two pictures kept.
+- RS-131-016 (pictures): Built by Metropolitan-Cammell Carriage & Wagon Co. Ltd., England, 1939, contract 2/1/2730. Measures and maker are printed on the builder's photograph P4753_07, read at full size. The record has no maker, length, weight or capacity yet.
+- RS-131-017: The Transnet paper is undated and WebFetch served a stored copy; survivor notes carry the date read, 28 Dec 2026, not the date of the listing.
+- RS-131-017: Count is worked out from the running numbers in the paper's official list.
+- RS-131-017: Country and railway are cited to the companion dining-car paper, which names the S.A.R. type books.
+- RS-131-017: searched, none found: left side, right side, front, rear, drawing
+- RS-131-017 (pictures): Rights are not stated on the archive pages, so DO NOT USE.
+- RS-131-017 (pictures): Searched the DRISA archive in groups and one Wikimedia Commons results page; not an exhaustive search. At most two pictures kept.
+- RS-131-018: The Transnet paper is undated and WebFetch served a stored copy; survivor notes carry the date read, 28 Dec 2026, not the date of the listing.
+- RS-131-018: Count is worked out from the running numbers in the paper's official list.
+- RS-131-018: Country and railway are cited to the companion dining-car paper, which names the S.A.R. type books.
+- RS-131-018: Types B-8 (Nos. 807-808) and B-9 (Nos. 809-810) carry the same maker and year; not given their own records because nothing else is known about them.
+- RS-131-018: searched, none found: left side, right side, front, rear, interior, drawing
+- RS-131-018 (pictures): Rights are not stated on the archive pages, so DO NOT USE.
+- RS-131-018 (pictures): Searched the DRISA archive in groups and one Wikimedia Commons results page; not an exhaustive search. At most two pictures kept.
+- RS-131-018 (pictures): Archive interiors P3550_02 to P3550_04 do not name the type in their titles, so they were not used.
+- RS-131-019: The Transnet paper is undated and WebFetch served a stored copy; survivor notes carry the date read, 28 Dec 2026, not the date of the listing.
+- RS-131-019: what_it_pulled is used here for who used the saloon.
+- RS-131-019: The same paper says 98 private saloons were built during 1920 to 1928, which does not fit the dates in its own list; the list dates are used.
+- RS-131-019: It also carried the name Sandveld. The maker is not named.
+- RS-131-019: searched, none found: all views
+- RS-131-020: The Transnet paper is undated and WebFetch served a stored copy; survivor notes carry the date read, 28 Dec 2026, not the date of the listing.
+- RS-131-020: what_it_pulled is used here for who used the saloon.
+- RS-131-020: The same paper says 98 private saloons were built during 1920 to 1928, which does not fit the dates in its own list; the list dates are used.
+- RS-131-020: searched, none found: all views
+- RS-131-021: The Transnet paper is undated and WebFetch served a stored copy; survivor notes carry the date read, 28 Dec 2026, not the date of the listing.
+- RS-131-021: what_it_pulled is used here for who used the saloon.
+- RS-131-021: The same paper says 98 private saloons were built during 1920 to 1928, which does not fit the dates in its own list; the list dates are used.
+- RS-131-021: The maker is not named. Whether it came with the 1947 Royal Train cars is not stated.
+- RS-131-021: searched, none found: all views
+- RS-131-022: The Transnet paper is undated and WebFetch served a stored copy; survivor notes carry the date read, 28 Dec 2026, not the date of the listing.
+- RS-131-022: what_it_pulled is used here for who used the saloon.
+- RS-131-022: The same paper says 98 private saloons were built during 1920 to 1928, which does not fit the dates in its own list; the list dates are used.
+- RS-131-022: The source prints 'Train de Lux' and 'Culembourgh'.
+- RS-131-022: searched, none found: all views
+- RS-131-023: The Transnet paper is undated and WebFetch served a stored copy; survivor notes carry the date read, 28 Dec 2026, not the date of the listing.
+- RS-131-023: One record for the whole series because the paper gives no count by type.
+- RS-131-023: Country and railway are cited to the companion dining-car paper, which names the S.A.R. type books.
+- RS-131-023: The paper is a case for disposing of No. 2754; whether it still exists is not known.
+- RS-131-023: searched, none found: left side, right side, front, rear, interior, drawing
+- RS-131-023 (pictures): Rights are not stated on the archive pages, so DO NOT USE.
+- RS-131-023 (pictures): Searched the DRISA archive in groups and one Wikimedia Commons results page; not an exhaustive search. At most two pictures kept.
+- RS-131-023 (pictures): The picture shows one of the three types in this record, GC-25-C.
+- RS-131-024: The Transnet paper is undated and WebFetch served a stored copy; survivor notes carry the date read, 28 Dec 2026, not the date of the listing.
+- RS-131-024: How many were built, and the maker, are not stated.
+- RS-131-024: Hauled coach or motor-train trailer is not stated in the paper; a checker should confirm it is not part of a multiple-unit set.
+- RS-131-024: Country and railway are cited to the companion dining-car paper, which names the S.A.R. type books.
+- RS-131-024: Checker: kept. The paper calls it a passenger coach and never mentions electric sets; electric trailers seem to carry a T suffix (for example L-19-T), which L-44 lacks. Hauled use is likely but not stated.
+- RS-131-024: searched, none found: all views
