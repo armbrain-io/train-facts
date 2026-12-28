@@ -25,3 +25,6 @@ One source: Bradshaw's railway guide, June 1877, on archive.org (item bradshawsg
 
 - No fares found yet for the Furness, the Manchester, Sheffield and Lincolnshire, the London, Brighton and South Coast, the London, Chatham and Dover or the Taff Vale. Only some of their pages were opened; the last two companies' pages were not.
 - No rates, wages, costs, accounts or shipments: the pages used hold only times and fares.
+
+## After the check
+- 98 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
