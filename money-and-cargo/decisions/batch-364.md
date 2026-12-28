@@ -11,8 +11,8 @@ One source: Bradshaw's railway guide, June 1877, on archive.org (item bradshawsg
 - The Oystermouth line prints two fares with no class names, so the rows say higher and lower of two.
 - Three tables print no "s. d." over the fares (Whitland and Taf Vale, Monmouthshire, Weymouth and Portland). The money heading is cited from another table in the same guide. The Great North of Scotland heading comes from the Elgin fares on the same page.
 - Distances are filled only where the printed miles were sharp. Those with a fraction stay as printed ("28½") and have no kilometer version.
-- The scan cuts off the first letter of "Whitland" in one heading (it shows "HITLAND & TAF VALE."); the quote keeps what is visible and the Fares heading prints the full name.
-- The Dublin and Kingstown fares equal those batch 025 holds for 1878 from a Board of Trade inquiry; both years are kept.
+- The scan cuts off the first letter of "Whitland" in one heading (it shows "HITLAND & TAF VALE."); the company name is quoted from the running head of the same page, which prints it in full.
+- The Dublin and Kingstown fares equal those batch 025 holds for 1878 from a Board of Trade inquiry; both years are kept. The notice continues on printed page 295 (scan page n324) with separate fares for the steamer express, 1s. 6d. and 1s.; these are mentioned in the summaries, not recorded as rows.
 
 ## Not used
 
@@ -24,3 +24,6 @@ One source: Bradshaw's railway guide, June 1877, on archive.org (item bradshawsg
 
 - No fares found yet for the Midland, Great Northern, Great Eastern, Caledonian, North British, Cambrian, Furness, Lancashire and Yorkshire, or the Manchester, Sheffield and Lincolnshire. See the leads file.
 - No rates, wages, costs, accounts or shipments: the pages used hold only times and fares.
+
+## After the check
+- 87 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
