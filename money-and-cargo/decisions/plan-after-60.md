@@ -51,3 +51,4 @@ All planned batches through 230 are finished apart from 075, which waits for 3 J
 ## Batches 378 to 395 (added 28 December 2026)
 - Leads left from batches 357 to 377, thin countries and decades, and second rechecks of early France and India records.
 - 28 December 2026: added batches 396-400 (Vietnam, Thailand, China passenger fares, Brazil gaps, Chile gaps) from leads and empty decades.
+- 28 December 2026: added batch 401 (general, non-railway pay sitting in wage files moves to everyday prices, under new IDs).

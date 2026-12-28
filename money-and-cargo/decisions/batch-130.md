@@ -17,7 +17,7 @@
 
 ## Checks
 - Receipts, expenses and net earnings for 1874 and 1866 add up to the printed totals, and receipts minus expenses equals net earnings on every line.
-- Passengers for 1874 and 1866 and tons for 1866 add up. Tons for 1874 add to 4,696,594; the page prints 4,696,624, 30 tons more. The rows were read again and kept.
+- Passengers for 1874 and 1866 and tons for 1866 add up. Tons for 1874 now add up too (4,696,624): a second recheck found the Rajpootana figure is 116,942, not 116,912.
 - All four columns for private lines in 1960-61 add up to the printed totals on page 323.
 - Maund rates were checked against the pence per ton printed beside them for salt, lamp oil and grain.
 

@@ -405,6 +405,7 @@ EXTRA += [
     ("China", "1932", "1949", "passenger fares follow-up"),
     ("Brazil", "1850", "2026", "remaining empty decades"),
     ("Chile", "1851", "1959", "remaining empty decades"),
+    ("Older batches", "1830", "2026", "move general pay from wages to everyday prices"),
 ]
 
 for r, a, b, sc in EXTRA:
