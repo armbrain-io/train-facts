@@ -1,0 +1,32 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-373-001,Dutch East Indies,State railway Soerabaija-Pasoeroean with branch to Malang,1878,,Coffee,784600,kg,,,,,"The line opened on May 17, 1878, so this is part of a year. Freight carried over the whole line; the table gives no stations."
+SHIP-373-002,Dutch East Indies,State railway Soerabaija-Pasoeroean with branch to Malang,1879,,Coffee,16002300,kg,,,,,Freight carried over the whole line; the table gives no stations.
+SHIP-373-003,Dutch East Indies,State railway Soerabaija-Pasoeroean with branch to Malang,1878,,Sugar,352200,kg,,,,,"The line opened on May 17, 1878, so this is part of a year. Freight carried over the whole line; the table gives no stations."
+SHIP-373-004,Dutch East Indies,State railway Soerabaija-Pasoeroean with branch to Malang,1879,,Sugar,4101050,kg,,,,,Freight carried over the whole line; the table gives no stations.
+SHIP-373-005,Dutch East Indies,State railway Soerabaija-Pasoeroean with branch to Malang,1879,,Gravel,6550700,kg,,,,,Freight carried over the whole line; the table gives no stations.
+SHIP-373-006,Dutch East Indies,State railway Soerabaija-Pasoeroean with branch to Malang,1879,,Unworked timber,4828800,kg,,,,,Freight carried over the whole line; the table gives no stations.
+SHIP-373-007,Dutch East Indies,State railway Soerabaija-Pasoeroean with branch to Malang,1879,,Tobacco,219600,kg,,,,,Freight carried over the whole line; the table gives no stations.
+SHIP-373-008,Dutch East Indies,State railway Soerabaija-Pasoeroean with branch to Malang,1879,,Salt,1253650,kg,,,,,Freight carried over the whole line; the table gives no stations.
+SHIP-373-009,Dutch East Indies,State railway Soerabaija-Pasoeroean with branch to Malang,1879,,Petroleum,1293200,kg,,,,,Freight carried over the whole line; the table gives no stations.
+SHIP-373-010,Dutch East Indies,State railway Soerabaija-Pasoeroean with branch to Malang,1879,,Rice,1758450,kg,,,,,Freight carried over the whole line; the table gives no stations.
+SHIP-373-011,Dutch East Indies,Samarang-Vorstenlanden line,1880,,Sugar,38232,ton,,,,,"Carried down the line (afvoer) in 1880. The four staples add up to the printed 49,294 tons. The line belonged to the Nederlandsch-Indische Spoorwegmaatschappij."
+SHIP-373-012,Dutch East Indies,Samarang-Vorstenlanden line,1880,,Coffee,9773,ton,,,,,"Carried down the line (afvoer) in 1880. The four staples add up to the printed 49,294 tons. The line belonged to the Nederlandsch-Indische Spoorwegmaatschappij."
+SHIP-373-013,Dutch East Indies,Samarang-Vorstenlanden line,1880,,Tobacco,664,ton,,,,,"Carried down the line (afvoer) in 1880. The four staples add up to the printed 49,294 tons. The line belonged to the Nederlandsch-Indische Spoorwegmaatschappij."
+SHIP-373-014,Dutch East Indies,Samarang-Vorstenlanden line,1880,,Indigo,625,ton,,,,,"Carried down the line (afvoer) in 1880. The four staples add up to the printed 49,294 tons. The line belonged to the Nederlandsch-Indische Spoorwegmaatschappij."
+SHIP-373-015,Dutch East Indies,Samarang-Vorstenlanden line,1880,,Wood (mostly firewood),20730,ton,,,,,Carried down the line (afvoer) in 1880. The report calls these figures the highest after sugar and coffee. The line belonged to the Nederlandsch-Indische Spoorwegmaatschappij.
+SHIP-373-016,Dutch East Indies,Samarang-Vorstenlanden line,1880,,"Rice, including unhusked rice",19293,ton,,,,,Carried up the line (opvoer) in 1880. The line belonged to the Nederlandsch-Indische Spoorwegmaatschappij.
+SHIP-373-017,Dutch East Indies,Samarang-Vorstenlanden line,1880,,Fish,5494,ton,,,,,Carried up the line (opvoer) in 1880. The line belonged to the Nederlandsch-Indische Spoorwegmaatschappij.
+SHIP-373-018,Dutch East Indies,Samarang-Vorstenlanden line,1880,,Petroleum,2974,ton,,,,,Carried up the line (opvoer) in 1880. The line belonged to the Nederlandsch-Indische Spoorwegmaatschappij.
+SHIP-373-019,Dutch East Indies,Batavia-Buitenzorg line,1880,,Fish,4741,ton,,,,,Carried up the line (opvoer) in 1880. The line belonged to the Nederlandsch-Indische Spoorwegmaatschappij.
+SHIP-373-020,Dutch East Indies,Batavia-Buitenzorg line,1880,,Coal,2523,ton,,,,,Carried up the line (opvoer) in 1880. The line belonged to the Nederlandsch-Indische Spoorwegmaatschappij.
+SHIP-373-021,Dutch East Indies,Batavia-Buitenzorg line,1880,,Vegetables,3347,ton,,,,,Carried down the line (afvoer) in 1880. The line belonged to the Nederlandsch-Indische Spoorwegmaatschappij.
+SHIP-373-022,Dutch East Indies,Batavia-Buitenzorg line,1880,,Tea,1695,ton,,,,,Carried down the line (afvoer) in 1880. The line belonged to the Nederlandsch-Indische Spoorwegmaatschappij.
+SHIP-373-023,Indonesia,,1964,,All rail freight,1066,million net ton-km,,,,,"Freight moved, in tons times kilometers. The same table gives 6,329 million passenger-km. The table names no railway."
+SHIP-373-024,Indonesia,,1965,,All rail freight,967,million net ton-km,,,,,"Freight moved, in tons times kilometers. The same table gives 7,322 million passenger-km. The table names no railway."
+SHIP-373-025,Indonesia,,1966,,All rail freight,897,million net ton-km,,,,,"Freight moved, in tons times kilometers. The same table gives 6,028 million passenger-km. The table names no railway."
+SHIP-373-026,Indonesia,,1967,,All rail freight,659,million net ton-km,,,,,"Freight moved, in tons times kilometers. The same table gives 4,947 million passenger-km. The table names no railway."
+SHIP-373-027,South Korea,,1968,,All rail freight,6865,million net ton-km,,,,,"Freight moved, in tons times kilometers. The same table gives 10,590 million passenger-km. The table names no railway."
+SHIP-373-028,South Korea,,1969,,All rail freight,7328,million net ton-km,,,,,"Freight moved, in tons times kilometers. The same table gives 11,077 million passenger-km. The table names no railway."
+SHIP-373-029,South Korea,,1970,,All rail freight,7709,million net ton-km,,,,,"Freight moved, in tons times kilometers. The same table gives 9,819 million passenger-km. The table names no railway."
+SHIP-373-030,South Korea,,1971,,All rail freight,7841,million net ton-km,,,,,"Freight moved, in tons times kilometers. The same table gives 8,750 million passenger-km. The table names no railway."
+SHIP-373-031,South Korea,,1972,,All rail freight,7241,million net ton-km,,,,,"Freight moved, in tons times kilometers. The same table gives 10,062 million passenger-km. The table names no railway. Both 1972 figures come from footnotes."
