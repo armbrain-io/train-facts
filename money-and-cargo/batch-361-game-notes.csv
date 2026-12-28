@@ -1,0 +1,7 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Norway,1880s,,,,"Milk as a growing cargo: all lines together went from 20,161 tons in one year to 22,968 the next. Small lines can live with tiny loads, such as 77 tons on Merakerbanen.",SHIP-361-014 SHIP-361-015 SHIP-361-022 SHIP-361-023,high
+Britain,1890s,Changing companies on the way cost more: milk paid 1d a gallon on one company's line and 1 3/8d over three companies' lines.,,,"A fee each time cargo changes to another company's track, and empty milk cans that ride home free.",RATE-361-009 RATE-361-010 RATE-361-011 RATE-361-012,medium
+Britain,1910s,,,,"A mail contract that pays a fixed sum every year (55,526 pounds).",SHIP-361-041,high
+Ireland,1880s,The Post Office offered a small line more money in return for a better mail service.,,,A small mail contract (650 pounds a year) that pays more once the player runs a better service.,SHIP-361-040,high
+United States,1880s,Railroads moved some government fish cars free and charged 20 cents a mile for the rest.,,,A special car of live young fish: pull it free or charge 20 cents a mile.,RATE-361-013 SHIP-361-042 SHIP-361-043 SHIP-361-044,high
+Poland,1920s,Wild animals sent loose cost more by the wagon than farm animals: 60 gr a kilometer against 50 gr.,,,"Live animal wagons with a fixed station fee plus a price for each kilometer, and a higher price for wild animals.",RATE-361-003 RATE-361-004 RATE-361-005 RATE-361-006,high
