@@ -367,6 +367,21 @@ EXTRA += [
     ("Britain", "1830", "2026", "missing fares and pay by job"),
     ("Worldwide", "1830", "2026", "unusual cargo: ice, milk, fish, mail, circus, animals, fruit"),
     ("Older batches", "1830", "2026", "third pass on country quotes"),
+    ("India", "1920", "1931", "pay scales from the labour commission's railway evidence"),
+    ("Britain", "1877", "1877", "fares from the June 1877 guide, other lines"),
+    ("China", "1916", "1916", "the rest of the Peking-Hankow tariff book"),
+    ("Denmark", "1847", "2026", "thin decades"),
+    ("Hungary and Czechoslovakia", "1846", "2026", "thin decades"),
+    ("Romania and Bulgaria", "1860", "2026", "thin decades"),
+    ("Iran, Iraq and Afghanistan", "1880", "2026", "thin decades"),
+    ("Nigeria, Ghana and Kenya", "1895", "2026", "thin decades"),
+    ("Egypt and Sudan", "1854", "2026", "thin decades"),
+    ("Russia and the Soviet Union", "1837", "2026", "thin decades"),
+    ("Korea and Indonesia", "1867", "2026", "thin decades"),
+    ("Turkey and the Ottoman Empire", "1856", "2026", "thin decades"),
+    ("Belgium and Switzerland", "1990", "2026", "thin decades"),
+    ("Older batches", "1830", "2026", "second recheck of early Britain records"),
+    ("Older batches", "1830", "2026", "fourth pass on country quotes"),
 ]
 
 for r, a, b, sc in EXTRA:

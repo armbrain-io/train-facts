@@ -73,7 +73,7 @@ batch,country_or_region,from_year,to_year,scope,run_order
 072,Canada,1900,1969,thin decades,72
 073,United States,1900,1939,missing wages and fares,73
 074,Unusual cargo worldwide,1830,2026,,74
-075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",362
+075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",377
 076,United States,2000,2026,thin decades,75
 077,Britain,1990,2026,thin decades,76
 078,France,1950,2001,thin decades,77
@@ -361,3 +361,18 @@ batch,country_or_region,from_year,to_year,scope,run_order
 360,Britain,1830,2026,missing fares and pay by job,359
 361,Worldwide,1830,2026,"unusual cargo: ice, milk, fish, mail, circus, animals, fruit",360
 362,Older batches,1830,2026,third pass on country quotes,361
+363,India,1920,1931,pay scales from the labour commission's railway evidence,362
+364,Britain,1877,1877,"fares from the June 1877 guide, other lines",363
+365,China,1916,1916,the rest of the Peking-Hankow tariff book,364
+366,Denmark,1847,2026,thin decades,365
+367,Hungary and Czechoslovakia,1846,2026,thin decades,366
+368,Romania and Bulgaria,1860,2026,thin decades,367
+369,"Iran, Iraq and Afghanistan",1880,2026,thin decades,368
+370,"Nigeria, Ghana and Kenya",1895,2026,thin decades,369
+371,Egypt and Sudan,1854,2026,thin decades,370
+372,Russia and the Soviet Union,1837,2026,thin decades,371
+373,Korea and Indonesia,1867,2026,thin decades,372
+374,Turkey and the Ottoman Empire,1856,2026,thin decades,373
+375,Belgium and Switzerland,1990,2026,thin decades,374
+376,Older batches,1830,2026,second recheck of early Britain records,375
+377,Older batches,1830,2026,fourth pass on country quotes,376
