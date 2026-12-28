@@ -22,8 +22,20 @@
 - njt.jog.gov.hu (Hungarian law site): its terms of use forbid commercial use, any other publishing and building a database from its texts. A full table of 1996 rail fares was opened there before the terms were read; none of it is used. Batch 249 holds 1991 fares from the same site and should be looked at again.
 - zsr.sk (Slovak infrastructure manager): the file gave a "not found" page. The same measure was read on the official Slovak law site.
 - worldbank.org, real.mtak.hu, e-rara.ch, HathiTrust and archive.org search were not opened.
-- No reuse terms were found for the Mannheim scans, the Czech Ministry of Finance bulletin or the Slovak law site.
+- Reuse terms: see the check section.
 
 ## Gaps
 - Fewer records than the target of 80: the Hungarian fare tables had to be dropped.
 - Nothing new for the 1850s to 1900s, the 1960s or the 1990s. No fares, pay, freight rates or shipments were added.
+
+## Check
+- All 56 records were compared with the cited pages. No amount changed and no record was removed. Changes are in batch-367-check.csv.
+- Czech Ministry of Finance: the site footer says "© Všechna práva vyhrazena. Ministerstvo financí České republiky 2024" (all rights reserved). No terms page, no ban on commercial use and no rule on reproduction was found. The price order is an official act. Kept, as in batches 274, 321 and 353.
+- Slovak law site: no copyright notice or reuse terms on its start page, its static start page or the cited page, which says only that the text is for information. Its questions page did not load and was not read.
+- Mannheim University Library: the library's start page prints no licence, but it links to the university's site notice, which says pages may be copied only for private use unless stated otherwise ("Die Seiten dürfen ausschließlich zum privaten Gebrauch vervielfältigt werden"). Kept, as batch 300 decided for the same yearbooks: only single figures and short quotes from old official yearbooks are used, no scans.
+- Hungary 1938/39: the differing figures of the 1939 volume are now also kept as facts.
+- No other batch holds the same railway, year and item, apart from the 1937 line length noted above.
+- `tools/build.py` must not be rerun for this batch from the old data file.
+
+## After the check
+- 56 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
