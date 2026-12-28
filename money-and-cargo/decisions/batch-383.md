@@ -3,7 +3,7 @@
 Scope: Argentina 1857-1889, 1930s-1950s and 2000s; Uruguay all years.
 
 - Argentina 1857-1889 comes from the national yearly table in a 1919 Buenos Aires handbook (length and money on printed pages 116-117, traffic on page 118). It covers all lines together, not single companies. The book says "$ gold", so the currency is kept as printed.
-- 1887 was left out because batch 155 already has it (ACCT-155, rounded, in pounds, 7,975,000 passengers). This handbook prints 19,516,585 gold dollars and 8,199,051 passengers for 1887, so the two sources differ on passengers.
+- 1887 was left out because batch 155 already has it (ACCT-155, rounded, in pounds, 7,975,000 passengers). This handbook prints $19,516,585 gold, 8,199,051 passengers and 3,844,045 tons for 1887; batch 155 has 3,434,000 tons, so the two sources differ on passengers and tons.
 - Every year was tested: receipts less expenses equals the printed profit, except 1874, where the printed profit is 20,000 higher. The figures are kept as printed and the summary says so.
 - 1865: the printed capital does not fit the printed interest rate. Capital is not used in any field; it only appears inside the row quotes.
 - 1860 and 1861: the traffic table prints dashes, so traffic is empty.
@@ -17,3 +17,11 @@ Skipped sources:
 - afe.com.uy yearly accounts for 2014 and 2019: the files gave error 404 in the browser, so nothing was used.
 
 Gaps: no freight rates, fares, pay or costs were found in this batch, and nothing for Argentina in the 1930s-1950s or Uruguay before 2010.
+
+Reuse terms (read Dec 28, 2026):
+- argentina.gob.ar: "El Administrador licencia todos sus contenidos bajo la licencia Creative Commons Atribución 4.0 Internacional ... excepto cuando se declare lo contrario." Attribution only.
+- gub.uy, national statistics office: "Salvo indicación en contrario, la información contenida en el Portal será considerada de carácter público." No ban on copying and no licence named. The 2013 yearbook sits on the office's file server; its opening pages that were read (2, 3 and 5) print no reuse limit.
+- archive.org scan of the 1919 handbook: the item record names no rights or licence; the scan is from the University of Toronto.
+
+## After the check
+- 78 records kept, none removed; wording and quotes fixed. `tools/build.py` must not be rerun for this batch from the old data file.
