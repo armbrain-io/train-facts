@@ -14,3 +14,7 @@
 - vbpl.vn (government law database): the page fetcher got a client error on the one document tried (a 1997 price decision, which another search result describes as lorry freight rates). Not opened by any other route.
 - News sites with 2023 company results (vnexpress.net, vneconomy.vn, baodauthau.vn and others) turned up in search. Their terms were not checked, so they were not opened. The statistics office's own site and the railway company's site were not opened either.
 - Two large yearbook PDFs were sent to the page fetcher early on, to look for contents pages. No number was taken from it. A few browser calls at the start were sent together instead of one at a time.
+- Independent check: every cited table was reopened and all figures matched. The front pages of all four books, and the colophons of the 1980, 1992 and 2024 books, show no copying ban and no secret or internal marking; the 2014 file has no colophon. Changes are in batch-396-check.csv.
+
+## After the check
+- 33 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
