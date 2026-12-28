@@ -406,6 +406,7 @@ EXTRA += [
     ("Brazil", "1850", "2026", "remaining empty decades"),
     ("Chile", "1851", "1959", "remaining empty decades"),
     ("Older batches", "1830", "2026", "move general pay from wages to everyday prices"),
+    ("Older batches", "1830", "2026", "check reuse notices on German country reports"),
 ]
 
 for r, a, b, sc in EXTRA:

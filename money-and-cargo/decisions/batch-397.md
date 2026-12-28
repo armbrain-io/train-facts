@@ -34,3 +34,4 @@
 
 ## After the check
 - 40 records kept, 29 removed (the 1985 German country report makes a voucher copy a condition; a 1939/40 yearbook is marked for official use only). `tools/build.py` must not be rerun for this batch from the old data file.
+- Correction: ACCT-397-010 and 011 restored (42 kept, 27 removed). A wartime "official use only" marking is not a ban on reuse; batch 312 decided the same.
