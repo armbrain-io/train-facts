@@ -34,3 +34,6 @@
 
 ## Build
 - Run through a small wrapper outside the repo that adds f, cent and gld. as money marks and checks every number. Do not rebuild after the check.
+
+## After the check
+- 97 records kept, none removed; the year was emptied on two contract rates. seadelt.net shows only a copyright footer and no ban on reuse, so its rows were kept. `tools/build.py` must not be rerun for this batch from the old data file.
