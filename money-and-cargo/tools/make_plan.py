@@ -400,6 +400,11 @@ EXTRA += [
     ("Central America and the Caribbean", "1855", "2026", "thin decades"),
     ("Older batches", "1830", "2026", "second recheck of early France records"),
     ("Older batches", "1830", "2026", "second recheck of early India records"),
+    ("Vietnam", "1960", "2026", "yearbook leads"),
+    ("Thailand", "1893", "2026", "thin decades follow-up"),
+    ("China", "1932", "1949", "passenger fares follow-up"),
+    ("Brazil", "1850", "2026", "remaining empty decades"),
+    ("Chile", "1851", "1959", "remaining empty decades"),
 ]
 
 for r, a, b, sc in EXTRA:
