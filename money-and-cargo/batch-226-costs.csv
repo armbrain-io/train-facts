@@ -1,7 +1,4 @@
 id,country,railroad,year,kind,item,amount,currency,per_unit,summary
-COST-226-001,Angola,Companhia Através d'Africa,1904-1905,fuel,carvão (coal),30:193$818,réis,,"Coal charged to working costs. Whole-year total from the company's 1904-1905 report, not a unit price. The page prints Loanda (Luanda), not the word Angola."
-COST-226-002,Angola,Companhia Através d'Africa,1904-1905,repairs,via e obras (track and works),163:709$609,réis,,"Wages, expenses and materials used on the track. Whole-year total from the company's 1904-1905 report, not a unit price. The page prints Loanda (Luanda), not the word Angola."
-COST-226-003,Angola,Companhia Através d'Africa,1904-1905,repairs,tracção e officinas (engines and workshops),62:338$948,réis,,"Small materials, staff pay and expenses of the engine and workshop service. Whole-year total from the company's 1904-1905 report, not a unit price. The page prints Loanda (Luanda), not the word Angola."
 COST-226-004,Madagascar,,1965,everyday price,Brot (bread),54,FMG,kg,"Shop price in the capital, Tananarive, printed for the whole year 1965."
 COST-226-005,Madagascar,,1971,everyday price,Brot (bread),54,FMG,kg,"Shop price in the capital, Tananarive, printed for the whole year 1971."
 COST-226-006,Madagascar,,1965,everyday price,"Reis, einfach (rice, plain)",33,FMG,kg,"Shop price in the capital, Tananarive, printed for the whole year 1965."

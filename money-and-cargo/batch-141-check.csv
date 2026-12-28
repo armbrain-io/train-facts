@@ -39,7 +39,7 @@ COST-141-019,currency,Deutsche Mark,RM bzw. DM (as printed),"the table (printed 
 COST-141-019,summary,"Average shop price of two-piece work suit in 1949: 20.70 Deutsche Mark per piece. The columns are 1938, 1949, 1950 and 1951, headed RM or DM; a footnote says the survey basis changed in September 1952, after this year.","Average shop price of two-piece work suit in 1949: 20.70 per piece. The columns are 1938, 1949, 1950 and 1951, with the money headed only ""RM bzw. DM"" (Reichsmark or Deutsche Mark); a footnote says the survey basis changed in September 1952, after this year.","the table (printed pp. 472-473) heads all years ""RM bzw. DM je Mengeneinheit"" and no page found says which year uses which"
 COST-141-020,currency,Deutsche Mark,RM bzw. DM (as printed),"the table (printed pp. 472-473) heads all years ""RM bzw. DM je Mengeneinheit"" and no page found says which year uses which"
 COST-141-020,summary,"Average shop price of two-piece work suit in 1951: 19.64 Deutsche Mark per piece. The columns are 1938, 1949, 1950 and 1951, headed RM or DM; a footnote says the survey basis changed in September 1952, after this year.","Average shop price of two-piece work suit in 1951: 19.64 per piece. The columns are 1938, 1949, 1950 and 1951, with the money headed only ""RM bzw. DM"" (Reichsmark or Deutsche Mark); a footnote says the survey basis changed in September 1952, after this year.","the table (printed pp. 472-473) heads all years ""RM bzw. DM je Mengeneinheit"" and no page found says which year uses which"
-COST-141-026,summary,Cork-oak charcoal cost $40 per kilogram in June 1932 in the food stores (Armazens de Víveres) whose prices the Portuguese railway's staff magazine printed. The page says prices could move with the market.,Cork-oak charcoal cost $40 per kilogram in June 1932 in the food stores (Armazens de Víveres) whose prices the Portuguese railway's staff magazine printed. The page says prices could move with the market. The list prints a separate price of $46 for this charcoal at Gaia and Campanhã.,separate line for two places is printed in the same table
+COST-141-026,summary,,,separate line for two places is printed in the same table
 WAGE-141-001,extras,"includes social allowances for wife and 2 children, where granted","mostly average earnings, not agreed rates",footnote 15 labels the 1913 rows; Reichsbahn is not among its four exceptions
 WAGE-141-001,summary,"Hourly pay of skilled workers in the table's Reichsbahn column for 1913: 62.6 Reichspfennig. A footnote says most 1913 figures in the table are average earnings, so they cannot simply be compared with the agreed wages of 1924 to 1928.","Hourly pay of skilled workers in the table's Reichsbahn column for 1913, mostly average earnings: 62.6 Reichspfennig. The footnote says that, outside four other trades, the 1913 figures are mostly average earnings and cannot simply be compared with the agreed wages of 1924 to 1928. A column footnote says social allowances for a wife and 2 children are included where granted.","average-earnings label made plain, as in footnote 15 (p. 371)"
 WAGE-141-007,extras,"includes social allowances for wife and 2 children, where granted","mostly average earnings, not agreed rates",footnote 15 labels the 1913 rows; Reichsbahn is not among its four exceptions
@@ -127,3 +127,30 @@ COST-141-017,country quote,STATISTISCHES JAHRBUCH FÜR DIE BUNDESREPUBLIK DEUTSC
 COST-141-018,country quote,STATISTISCHES JAHRBUCH FÜR DIE BUNDESREPUBLIK DEUTSCHLAND,STATISTISCHES JAHRBUCH FÜR DIE BUNDESREPUBLIK DEUTSCHLAND,the old quote did not name the country; new quote is from the same document
 COST-141-019,country quote,STATISTISCHES JAHRBUCH FÜR DIE BUNDESREPUBLIK DEUTSCHLAND,STATISTISCHES JAHRBUCH FÜR DIE BUNDESREPUBLIK DEUTSCHLAND,the old quote did not name the country; new quote is from the same document
 COST-141-020,country quote,STATISTISCHES JAHRBUCH FÜR DIE BUNDESREPUBLIK DEUTSCHLAND,STATISTISCHES JAHRBUCH FÜR DIE BUNDESREPUBLIK DEUTSCHLAND,the old quote did not name the country; new quote is from the same document
+game-notes Portugal 1930s,whole note,,removed,rested on removed rows
+game-notes Portugal 1940s,whole note,,removed,rested on removed rows
+COST-141-021,whole record,,removed,the site bans reproduction and storage without written permission; row removed
+COST-141-022,whole record,,removed,the site bans reproduction and storage without written permission; row removed
+COST-141-023,whole record,,removed,the site bans reproduction and storage without written permission; row removed
+COST-141-024,whole record,,removed,the site bans reproduction and storage without written permission; row removed
+COST-141-025,whole record,,removed,the site bans reproduction and storage without written permission; row removed
+COST-141-026,whole record,,removed,the site bans reproduction and storage without written permission; row removed
+COST-141-027,whole record,,removed,the site bans reproduction and storage without written permission; row removed
+COST-141-028,whole record,,removed,the site bans reproduction and storage without written permission; row removed
+COST-141-029,whole record,,removed,the site bans reproduction and storage without written permission; row removed
+COST-141-030,whole record,,removed,the site bans reproduction and storage without written permission; row removed
+COST-141-031,whole record,,removed,the site bans reproduction and storage without written permission; row removed
+COST-141-032,whole record,,removed,the site bans reproduction and storage without written permission; row removed
+COST-141-033,whole record,,removed,the site bans reproduction and storage without written permission; row removed
+COST-141-034,whole record,,removed,the site bans reproduction and storage without written permission; row removed
+COST-141-035,whole record,,removed,the site bans reproduction and storage without written permission; row removed
+COST-141-036,whole record,,removed,the site bans reproduction and storage without written permission; row removed
+COST-141-037,whole record,,removed,the site bans reproduction and storage without written permission; row removed
+COST-141-038,whole record,,removed,the site bans reproduction and storage without written permission; row removed
+COST-141-039,whole record,,removed,the site bans reproduction and storage without written permission; row removed
+COST-141-040,whole record,,removed,the site bans reproduction and storage without written permission; row removed
+COST-141-041,whole record,,removed,the site bans reproduction and storage without written permission; row removed
+COST-141-042,whole record,,removed,the site bans reproduction and storage without written permission; row removed
+COST-141-043,whole record,,removed,the site bans reproduction and storage without written permission; row removed
+COST-141-044,whole record,,removed,the site bans reproduction and storage without written permission; row removed
+COST-141-045,whole record,,removed,the site bans reproduction and storage without written permission; row removed

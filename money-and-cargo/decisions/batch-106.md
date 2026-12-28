@@ -33,3 +33,6 @@
 
 ## After the check
 - 66 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
+
+## Reuse terms (28 December 2026)
+- The Portuguese railway company's site (cp.pt) bans reproducing or storing its contents without written permission. The 14 rows citing it were removed, with the game notes that rested on them. They remain in the repository's history (commit b446d6e) if permission is obtained. Do not use the site.
