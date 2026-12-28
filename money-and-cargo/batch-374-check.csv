@@ -1,0 +1,28 @@
+id,field,old value,new value,reason
+COST-374-061,year,,1891,scan page n225 (book page 213) dates the agreement 1 July 1891
+COST-374-061,summary,"The holder of the Beirut-Damascus steam tramway concession had to pay the government a flat 1,200 Turkish pounds a year from the start of operation. This page does not date the agreement itself; the building conditions printed after it are dated 1 July 1891, so the year is left empty.","The agreement of 1 July 1891 for the Beirut-Damascus steam tramway made the concession holder pay the government a flat 1,200 Turkish pounds a year, from the start of operation until the concession ran out.",scan page n225 (book page 213) dates the agreement 1 July 1891; page n227 also gives the end point
+RATE-374-001,year,,1892,scan page n122 (book page 108) dates these conditions 8 October 1892
+RATE-374-001,cargo,"excess weight (excédent), tariff II","excess baggage (excédent), tariff II",scan page n147 (book page 135) heads tariff II Bagages (baggage)
+RATE-374-001,summary,"Charge for excess weight in the concession tariff of the Salonica-Constantinople line: 1 para for each 10 kilograms, or part of it, per kilometer. Trips were charged for at least 8 kilometers. The page gives no date, so the year is left empty. The other tariffs on the page point to another line's text, so they are not entered.","Charge for excess baggage in the concession conditions of the Salonica-Constantinople line, dated 8 October 1892: 1 para for each 10 kilograms, or part of it, per kilometer. At least 8 kilometers were charged for. The conditions take their other tariffs from the Anatolian lines text, where tariff II is baggage and the tariffs are called maximum tariffs, so this is a legal limit, not proof of the price charged.",scan page n122 (book page 108) dates these conditions 8 October 1892; page n147 heads tariff II baggage and page n146 calls the tariffs maximum
+game-notes Turkey 1950s,what_drove_prices,"Export fibers moved far more than bread. Mohair in Istanbul went from 443.45 to 598.61 piastres a kg between 1950 and 1951, while wheat bread in Ankara was 35.3 in 1950 and 33.3 in 1953.","Mohair moved far more than bread. Mohair in Istanbul went from 443.45 to 598.61 piastres a kg between 1950 and 1951, while wheat bread in Ankara was 35.3 in 1950 and 33.3 in 1953.",the pages used do not call mohair an export good
+game-notes Turkey 1950s,what_in_a_game_this_could_become,"Fiber cargoes whose price jumps and falls within three years, steady food prices, and a slack month for freight in February.","Fiber cargoes whose price jumps and falls within three years, a bread price that moves little, and a slack month for freight in February.","only bread is in ids_used, and mutton in this batch rose from 196.3 to 255.4"
+COST-374-061,country (year),,1891,scan page n225 (book page 213) dates the agreement 1 July 1891
+COST-374-061,railroad (year),,1891,scan page n225 (book page 213) dates the agreement 1 July 1891
+COST-374-061,year (new fact),,1891,added: scan page n225
+COST-374-061,kind (year),,1891,scan page n225 (book page 213) dates the agreement 1 July 1891
+COST-374-061,item (year),,1891,scan page n225 (book page 213) dates the agreement 1 July 1891
+COST-374-061,amount (year),,1891,scan page n225 (book page 213) dates the agreement 1 July 1891
+COST-374-061,currency (year),,1891,scan page n225 (book page 213) dates the agreement 1 July 1891
+COST-374-061,per_unit (year),,1891,scan page n225 (book page 213) dates the agreement 1 July 1891
+RATE-374-001,country (year),,1892,scan page n122 (book page 108) dates these conditions 8 October 1892
+RATE-374-001,railroad (year),,1892,scan page n122 (book page 108) dates these conditions 8 October 1892
+RATE-374-001,year (new fact),,1892,added: scan page n122
+RATE-374-001,cargo (year),,1892,scan page n122 (book page 108) dates these conditions 8 October 1892
+RATE-374-001,cargo (value),"excess weight (excédent), tariff II","excess baggage (excédent), tariff II",scan page n147 (book page 135) heads tariff II Bagages (baggage)
+RATE-374-001,amount (year),,1892,scan page n122 (book page 108) dates these conditions 8 October 1892
+RATE-374-001,currency (year),,1892,scan page n122 (book page 108) dates these conditions 8 October 1892
+RATE-374-001,per_unit (year),,1892,scan page n122 (book page 108) dates these conditions 8 October 1892
+RATE-374-001,rate_kind (year),,1892,scan page n122 (book page 108) dates these conditions 8 October 1892
+RATE-374-001,summary_note (new fact),,tariff II is baggage,added: scan page n147
+RATE-374-001,summary_note (new fact),,legal maximum tariff,added: scan page n146
+RATE-374-001,summary_note (new fact),,tariffs taken from text D3,added: scan page n123

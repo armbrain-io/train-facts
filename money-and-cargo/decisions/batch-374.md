@@ -1,6 +1,6 @@
 # Batch 374 - Turkey and the Ottoman Empire: 1948-1954 prices and rail traffic, two concession charges
 ## Sources used (page images read in the browser)
-- German federal statistical office country report on Turkey, 1955 (statistischebibliothek.de): rail traffic by year and month, wholesale prices in Istanbul, shop prices in Ankara. An earlier batch read its terms: it asks only that the source be named.
+- German federal statistical office country report on Turkey, 1955 (statistischebibliothek.de): rail traffic by year and month, wholesale prices in Istanbul, shop prices in Ankara. Its contents page allows reprinting, also in part, only if the source is named.
 - Corps de droit ottoman, vol. IV, Oxford 1906 (archive.org item corpsdedroitott04youngoog): Salonica-Constantinople and Beirut-Damascus texts.
 ## Choices
 - "JD" in the price tables is entered as the yearly average (Jahresdurchschnitt). Currency is kept as printed: Piaster.
@@ -9,7 +9,7 @@
 - The 1951 business year began on 1 March 1951 (footnote).
 - Not entered: 1938 values (that year is covered by batch 166), raisins 1951 and figs 1953 (they carry a footnote mark, a, that was not followed up), and the sea trade with German ports (not rail).
 - Quotes leave out the other columns of each row with "...".
-- The two Ottoman rows have no year: the pages used do not date those texts themselves.
+- The two Ottoman rows are dated by the headings of their texts: 1 July 1891 (Beirut-Damascus agreement) and 8 October 1892 (Salonica-Constantinople conditions). The check added these.
 - The other Salonica-Constantinople and Beirut-Damascus tariffs only point to texts already entered in batch 264.
 - Built with a small wrapper outside the repo that adds the money words piaster, para and livres turques and one note on the raisin rows.
 ## Totals that do not match
@@ -24,3 +24,9 @@
 - 1926 US trade handbook on Turkey: no text search; its pages were not opened, so whether it has the "Original from" mark is unknown.
 ## Gaps
 - Nothing new for the 1850s-1880s, 1900s-1920s or 1990s-2020s. No railway pay and no passenger fares were found.
+
+## After the check
+- 87 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
+
+## After the check
+- 87 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
