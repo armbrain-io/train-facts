@@ -28,3 +28,6 @@
 ## Gaps
 - Only wages; no rates, fares, costs, accounts or shipments.
 - Scan pages 235 to 238 were not reopened (see leads).
+
+## After the check
+- 115 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
