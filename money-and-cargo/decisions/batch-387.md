@@ -8,7 +8,7 @@
 - Swedish ordinance 1998:1827 on track charges (riksdagen.se). Terms page https://www.riksdagen.se/sv/dokument-och-lagar/riksdagens-oppna-data/anvandarstod/anvandningsvillkor/: free to use and pass on with credit to Sveriges riksdag.
 
 ## Choices
-- Norway 1980 to 1982 uses the working results table in thousand kroner. Its receipts include road services. Norway 1984 to 1994 uses the yearly rows of the monthly table in million kroner. The two are not the same basis: the monthly table in the 1982 book prints lower receipts for 1980 to 1982 (1,711, 1,927 and 2,093 million). 1983 was not found.
+- Norway 1980 to 1982 uses the working results table in thousand kroner. Its receipts include road services. Norway 1984 to 1994 uses the yearly rows of the monthly table in million kroner. The two are not the same basis: the monthly table in the 1982 book prints lower receipts for 1980 to 1982 (1,711, 1,927 and 2,093 million). It is marked "Railway service only", and the gap equals the road receipts. The monthly table jumps from 2,659 million in 1989 to 3,813 million in 1990 without saying why, and its 1994 totals equal the operating account, which covers road services and a travel agency too. Do not read the years as one even series. 1983 was not found.
 - Operating cost is "Driftsutgifter i alt" for 1980 to 1982 (without depreciation and interest) and the printed total expenditure for 1984 to 1994. No net result is given because the tables print none.
 - The 1994 book disagrees with itself on some income figures for 1990 to 1994. The other figures are kept as extra facts ending in "_conflicting" and named in the summaries.
 - The 1994 book marks some 1993 figures with "r" without explaining it on the page. The Swedish table marks some 2009 figures with "k". The marks are kept in the quotes.
@@ -28,3 +28,12 @@
 
 ## Gaps
 - No fares, freight rates or railway pay were found in the sources read. Nothing for Norway after 1994, and nothing for Swedish company results.
+
+## Independent check
+- Terms reread on December 28, 2026: all three sources allow reuse with credit to the source. Trafikanalys asks not to be named as the source of figures that others have reworked.
+- All numbers match the printed pages. Totals of the 1982 cargo table, the 1980 to 1982 working results and the 1993 and 1994 operating account add up.
+- The goods receipts table for 1990 to 1993 does not add up to its printed totals: the lines give 1,260,647, 1,229,113, 1,333,014 and 1,162,504 against 1,255,552, 1,129,799, 1,314,019 and 1,215,367. The 1992 gap equals the line for transport on own account.
+- Changes are in batch-387-check.csv: summaries, quotes, the cargo name on the Swedish Ore Railway and four added facts.
+
+## After the check
+- 89 records kept, none removed; summaries and quotes fixed. `tools/build.py` must not be rerun for this batch from the old data file.
