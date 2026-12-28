@@ -5,7 +5,7 @@
 - Money is written as the page prints it, 元 (yuan). Charges printed in Chinese numerals as jiao, fen and li are typed as decimals of a yuan (10 li = 1 fen, 10 fen = 1 jiao, 10 jiao = 1 yuan). The pages do not say which paper or silver money, so no record says so.
 - Basic rates (PDF page 19): the later bands are 75, 37.5 and 18.75 percent of the first band in all six classes, which matches the reductions printed on PDF page 20.
 - Table charges at 400 kilometers (PDF pages 36 and 52): worked out again from the basic rates, and all 12 agree after rounding to fen.
-- A note under the distance tables adds a 20 percent surcharge on top. The records keep the table figure and say so. The special-rate page read here does not say whether the flat coal and coke rates carry the surcharge.
+- A note under the distance tables adds a 20 percent surcharge on top. It is blurred on PDF page 36, where it can be misread as 30 percent, but clear on pages 35 and 52. Page 2 dates the 20 percent surcharge from 1 May 1931 and the worked example on page 271 adds 20 percent. The records keep the table figure and say so. The special-rate page read here does not say whether the flat coal and coke rates carry the surcharge. The book's worked example for inland coal (PDF pages 272 and 273) adds none.
 - Coal to the harbor has two rows: the flat 2.52 yuan and the temporary cut price of 2.016, printed as actually collected until the end of September 1936. Both are tariff prices, so rate_kind is published.
 - Loading charges are handling fees, not carriage. They are kept in rates with "loading charge" in the cargo field. Unloading has the same price in every row and gets no row of its own.
 - Every row is marked as an exception to the script's quote check, because quotes are in Chinese; each amount was compared with its quote by hand.
@@ -22,3 +22,6 @@
 - Tsingtao harbor bureau charges for loading wagons at the wharf (PDF page 78 of the tariff): charged by the port, not the railway.
 - The page fetcher answered "url not found" for every Commons address; the browser opened them.
 - English and Japanese sources were searched for on the web only; none was opened.
+
+## After the check
+- 73 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
