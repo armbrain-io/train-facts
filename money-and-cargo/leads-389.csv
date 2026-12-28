@@ -1,0 +1,5 @@
+link,place,what it may hold,why it matters
+https://www.bts.gov/archive/publications/national_transportation_statistics/table_03_18,United States,"Average passenger fares in current dollars, commuter rail and Amtrak, 1960-2014 (seen only through a page summary)","Yearly average fares; its Amtrak figures differ from the per-trip averages already stored in batch 013, so compare the definitions first"
+https://www.stb.gov/wp-content/uploads/econdata/WS/Composite/2008/WS-Composite-2008.pdf,United States,"Class I railroad pay by job group for 2008; the same series exists for 2004, 2006, 2007, 2010 and 2011",Fills the years between the ones used here
+https://www.bls.gov/oes/2020/may/naics3_482000.htm,United States,Pay by job in rail transportation in May 2020,Same table as the 2018 and 2023 ones already used
+https://www.soundtransit.org/sites/default/files/2016-fare-revenue-report.pdf,"Seattle area, United States","Sounder fares by station and average fare per boarding, 2014-2016 (pages 9 and 24-25)",Fills the gap between the 2007 and 2024 Sounder fares
