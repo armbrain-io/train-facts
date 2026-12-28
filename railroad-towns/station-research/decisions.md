@@ -139,3 +139,15 @@ Kept 40 stations and 31 routes; none removed. Checker: about 117 facts corrected
 
 ## Dec 26 2026, 4:32 PM CT - Batch 28 (Argentina, Uruguay, Paraguay) done; batches 26-28 finished today
 Kept 40 stations and 16 routes; none removed. Checker: 150 facts corrected, 43 added, 19 removed (506 now). 20 stations have an empty status. Photo B28-S08-P01 set to DO NOT USE (card says reproduction is forbidden). PDFs from several stations were read by web fetch only; one Uruguayan museum page timed out; 16 DO NOT USE article pictures were not compared again. Blocked sites were not retried.
+
+## Dec 27 2026, 10:34 AM CT - Batch 29 (Andes) done
+Kept 40 stations and 19 routes; none removed. Checker: 67 facts added, 17 removed, 156 cells corrected (473 facts now). Town-level coordinates were emptied. 3 DO NOT USE photos removed (their site refused the browser); 10 stations have no photo. A few sources (Chilean monument PDFs, a thesis, a Senate text) were read only by web fetch, often as stored copies. The batch check's one superlative warning (S24, "first used") is supported by its quote. New source_type value "Wikimedia Commons" for coordinates taken from a Commons page.
+
+## Dec 27 2026, 12:08 PM CT - Batch 30 photo research: two things that broke the run rules
+The photo helper tried once to fetch a Wikipedia copy on a mirror site (franco.wiki), which the job forbids; a safety check blocked the fetch, nothing was read and it was not retried. It also opened up to five Flickr search pages before learning that Flickr's robots file disallows them, then stopped. From here on: no mirrors or copies of Wikimedia pages, and no Flickr search pages (single photo pages found by web search are fine). Wikimedia refused four times this afternoon.
+
+## Dec 27 2026, 1:26 PM CT - Batch 30 (France - North) done
+Kept 40 stations and 23 routes; none removed. Checker: 148 fact rows corrected, 28 added, 2 removed (655 facts now). 18 Wikipedia pages were not reopened live (Wikimedia limits); those facts and coordinates stand as researched, as do PDF quotes read by web fetch. Photos: 16 OK, 12 OK share-alike, 32 DO NOT USE.
+
+## Dec 27 2026, 2:42 PM CT - Batch 31 (France - South) done except Wikimedia; batches 29-31 finished today
+Kept 38 stations and 43 routes; none removed (539 facts, 43 photos). The checker opened no Wikimedia page, because Wikimedia had refused many pages today: 213 facts and 11 Commons photos are logged "not reopened, to be checked another day", including 7 stations and 23 routes that rest only on Wikipedia. To do before the next new batch, at 180-second spacing. 6 photos removed (no station named, or era guessed). Also still to retry: batch 30's 18 Wikipedia pages.

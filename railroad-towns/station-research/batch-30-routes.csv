@@ -1,0 +1,24 @@
+route_id,route,railroad,station_ids,towns,opened,closed,status_today
+B30-R01,Paris to Strasbourg,,B30-S02; B30-S11,Strasbourg; Meaux,1852-07,,
+B30-R02,Strasbourg to Basel,,B30-S02; B30-S03,Strasbourg; Colmar,1841-09-19,,
+B30-R03,Paris to Mulhouse railway,,B30-S06,Culmont and Chalindrey,,,
+B30-R04,Aillevillers to Lure,Compagnie des Chemins de Fer de l'Est,B30-S07,Luxeuil-les-Bains,1878,,
+B30-R05,Auxerre to Clamecy,,B30-S08,Châtel-Censoir,1870-07-04,,
+B30-R06,LGV Est (East European high-speed line),,B30-S09,Les Trois-Domaines,,,
+B30-R07,Paris to Marseille railway,PLM (Paris-Lyon-Méditerranée),B30-S10,Melun,,,
+B30-R08,Paris to Corbeil,Paris-Orléans company,B30-S12,Athis-Mons,1840-09-17,,
+B30-R09,Paris to Rouen,,B30-S13,Mantes-la-Jolie,1843,,
+B30-R10,Pontoise to Poissy (grande banlieue railway),chemins de fer de grande banlieue,B30-S14,Andrésy,1912,1933; 1930 (passengers),
+B30-R11,Chantilly to Senlis,,B30-S19,Senlis,1862,1938 (passengers); 1971,
+B30-R12,Paris and Lisieux to Trouville-Deauville,,B30-S20,Deauville,1863 (to Trouville-Deauville); 1858 (Lisieux to Pont-l'Evêque),,
+B30-R13,Longueau to Boulogne railway,,B30-S24,Abbeville,,,
+B30-R14,Noyelles to Le Crotoy,Réseau des Bains de Mer,B30-S25,Le Crotoy,1887-07-01 (Le Crotoy station),1969-12-31,open (heritage railway) (checked 2026-12-27)
+B30-R15,Saint-Valery to Cayeux,,B30-S26; B30-S27,Cayeux-sur-Mer; Saint-Valery-sur-Somme,1887-09-06,1972-12-31,open (heritage railway) (checked 2026-12-27)
+B30-R16,Paris to Brest railway,,B30-S28; B30-S33; B30-S34,Brest; Vitré; Laval,1855-08 (to Laval); 1857 (at Vitré); 1865 (to Brest),,open (checked 2026-12-27)
+B30-R17,Morlaix to Roscoff,,B30-S29,Roscoff,1883,2018 (abandoned),
+B30-R18,Carhaix to Paimpol via Guingamp,Réseau Breton,B30-S30,Paimpol,1893-09-24 (Carhaix to Guingamp); 1894-08-14 (to Paimpol),,open between Guingamp and Paimpol (checked 2026-12-27)
+B30-R19,"Réseau Breton line 7, Châteaulin and Crozon to Camaret",Réseau Breton,B30-S31,Camaret-sur-Mer,1925-06-14 (Camaret station),1967-04-09,
+B30-R20,Sens to Pleine-Fougères tramway,Tramways d'Ille-et-Vilaine,B30-S32,Pleine-Fougères,1905,1937,
+B30-R21,Nantes to Châteaubriant,Compagnie d'Orléans,B30-S35; B30-S36; B30-S37,Nantes; Châteaubriant; Nort-sur-Erdre,1877-12-23; 2014-02-28 (reopened),2008 (goods); 1939 (passengers); 1980-05-31,"open (tram-train, 2023) (checked 2026-12-27)"
+B30-R22,Sablé to Châteaubriant,Compagnie de l'Ouest,B30-S36,Châteaubriant,,,
+B30-R23,Mamers to Saint-Calais,,B30-S38; B30-S39,Bonnétable; Jauzé,1872,1965 (passengers); 1977,open between Beillé and Bonnétable (tourist railway) (checked 2026-12-27)

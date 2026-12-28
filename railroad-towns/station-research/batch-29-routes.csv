@@ -1,0 +1,20 @@
+route_id,route,railroad,station_ids,towns,opened,closed,status_today
+B29-R01,"Arica-La Paz railway, Arica to El Alto de La Paz",Arica-La Paz railway,B29-S01,Arica,1913-05-13,1982 (passenger transport); 1996 (public passenger transport suspended),
+B29-R02,Caldera to Copiapó railway,Compañía del Camino Ferro-Carril de Copiapó,B29-S02; B29-S03,Caldera; Copiapó,1851-07 (first section),,
+B29-R03,Santiago to Valparaíso railway,Empresa de los Ferrocarriles del Estado (EFE),B29-S06,Santiago,1863,1986 (passenger service),open (checked 2026-12-27)
+B29-R04,San Fernando to Pichilemu branch,,B29-S07,Pichilemu,1926-01-05 (through to Pichilemu),"1986-03-09; 1995 (freight, per Wikipedia)",
+B29-R05,Púa to Lonquimay branch,,B29-S12,"Selva Oscura, Victoria",1913 (railway reached Selva Oscura),,
+B29-R06,"Ancud to Castro railway, Chiloé",Empresa de los Ferrocarriles del Estado,B29-S13,"Ancud, Chiloé",1909-1912 (stations and tracks built),1960,
+B29-R07,Antofagasta to Uyuni and Oruro railway,Ferrocarril Antofagasta Bolivia,B29-S04; B29-S25; B29-S28,Antofagasta; Uyuni; Machacamarca,"1889 (Uyuni-Antofagasta, one year after 1888); 1892 (extended to Oruro)",,
+B29-R08,Tacna to Arica railway,Arica & Tacna Railway Co.,B29-S14,Tacna,1855-01-01 (per Andina); 1856 (per El Peruano),,open (checked 2026-12-27)
+B29-R09,"Peruvian Central Railway, Callao and Lima to La Oroya and Huancayo",Ferrocarril Central,B29-S15; B29-S16; B29-S17; B29-S18,Lima; Chicla; Ticlio; La Oroya,1878 (to Chicla); 1893 (to La Oroya); 1908 (to Huancayo),1995 (regular passenger service),
+B29-R10,Huancayo to Huancavelica railway (Tren Macho),,B29-S19,"Chilca, Huancayo",1926,,open between Chilca and Cuenca (2026-10) (checked 2026-12-27)
+B29-R11,Mollendo to Arequipa railway,,B29-S20; B29-S21,Arequipa; Mollendo,1870-12-24 (finished),,
+B29-R12,"Puerto Eten to Ferreñafe, Chiclayo and Lambayeque railway",,B29-S22,Puerto Eten,1871 (built),,
+B29-R13,Guaqui to La Paz railway,,B29-S23; B29-S27,La Paz; Guaqui,,,
+B29-R14,Machacamarca to Uncía railway,FCMU (private),B29-S28,Machacamarca,,,
+B29-R15,Uyuni to Pulacayo and Huanchaca railway,,B29-S25; B29-S29,"Uyuni; Pulacayo, Uyuni","1888 (built, per Correo del Sur 2019); 1889 (Pulacayo-Uyuni, per Correo del Sur 2021); 1890 (Pulacayo-Uyuni, per the Senate declaration)",1959,
+B29-R16,Vila Vila to Aiquile rail bus,Ferroviaria Andina,B29-S30,"Vila Vila, Cochabamba",2026-04-12 (service brought back),,open (checked 2026-12-27)
+B29-R17,Durán (Guayaquil) to Quito railway,Guayaquil and Quito Railway,B29-S31; B29-S32; B29-S33; B29-S34; B29-S35; B29-S36; B29-S37; B29-S38,"Quito; Alausí, Chimborazo; Sibambe, Chimborazo; Huigra, Chimborazo; Riobamba; Urbina; Milagro; Yaguachi, Guayas",1908-06-25 (to Quito),,open between Alausí and Sibambe (2025) (checked 2026-12-27)
+B29-R18,Quito to Ibarra railway,,B29-S39,Ibarra,1929-07,,open between Ibarra and Antonio Ante (2025) (checked 2026-12-27)
+B29-R19,Sibambe to Cuenca branch,,B29-S33; B29-S40,"Sibambe, Chimborazo; Cuenca",1965 (to Cuenca),1990s,

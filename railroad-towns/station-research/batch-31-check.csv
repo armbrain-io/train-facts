@@ -1,0 +1,575 @@
+id,field,old value,new value,reason
+B31-S02,country,,France,empty; the register page itself states that its records are of property in France
+B31-S02,facts: country,(new row),France,sentence on the opened register page places the record in France
+B31-S07,country,,France,empty; the register page itself states that its records are of property in France
+B31-S07,facts: country,(new row),France,sentence on the opened register page places the record in France
+B31-S08,country,,France,empty; the register page itself states that its records are of property in France
+B31-S08,facts: country,(new row),France,sentence on the opened register page places the record in France
+B31-S09,country,,France,empty; the register page itself states that its records are of property in France
+B31-S09,facts: country,(new row),France,sentence on the opened register page places the record in France
+B31-S11,country,,France,empty; the register page itself states that its records are of property in France
+B31-S11,facts: country,(new row),France,sentence on the opened register page places the record in France
+B31-S12,country,,France,empty; the register page itself states that its records are of property in France
+B31-S12,facts: country,(new row),France,sentence on the opened register page places the record in France
+B31-S13,country,,France,empty; the register page itself states that its records are of property in France
+B31-S13,facts: country,(new row),France,sentence on the opened register page places the record in France
+B31-S16,country,,France,empty; the register page itself states that its records are of property in France
+B31-S16,facts: country,(new row),France,sentence on the opened register page places the record in France
+B31-S32,country,,France,empty; the register page itself states that its records are of property in France
+B31-S32,facts: country,(new row),France,sentence on the opened register page places the record in France
+B31-S06,country,,France,empty; picture caption on the register page names France
+B31-S06,facts: country,(new row),France,picture caption read on the opened page
+B31-S01,facts: rebuilt (exact_quote),"Au début du 20ème siècle, la gare connut une extension: doublement des voies,","Au début du 20ème siècle, la gare connut une extension: doublement des voies, création d'un passage souterrain, construction de pavillons et abris en ferronnerie sur les quais.",quote did not cover the underground passage or the platform shelters
+B31-S01,facts: rebuilt (english_translation),"At the start of the 20th century the station was extended: doubling of the tracks,","At the start of the 20th century the station was extended: doubling of the tracks, making of an underground passage, building of pavilions and iron shelters on the platforms.",quote did not cover the underground passage or the platform shelters
+B31-S05,facts: rebuilt,(new row),1910-1922 (new station),the summary says inaugurated; no row supported it
+B31-S07,facts: exterior_materials,(new row),"limestone rubble, rendered",the existing quote did not mention the render
+B31-S08,status_today,abandoned (undated) (checked 2026-12-27),abandoned (2007) (checked 2026-12-27),the register notice was written in 2007
+B31-S08,facts: status_today (value),abandoned (undated) (checked 2026-12-27),abandoned (2007) (checked 2026-12-27),the register notice was written in 2007
+B31-S08,facts: status_today (year),,2007,the register notice was written in 2007
+B31-S09,status_today,reused (undated) (checked 2026-12-27),reused (2015) (checked 2026-12-27),the inventory record was written in 2015
+B31-S09,facts: status_today (value),reused (undated) (checked 2026-12-27),reused (2015) (checked 2026-12-27),record written in 2015
+B31-S09,facts: status_today (year),,2015,record written in 2015
+B31-S09,use_today,shops (undated),shops (2015 record),the inventory record was written in 2015
+B31-S09,facts: use_today (value),shops (undated),shops (2015 record),record written in 2015
+B31-S09,facts: use_today (year),,2015,record written in 2015
+B31-S11,railroad,Compagnie du Midi,,the source only says that the Midi company preferred the coastal route in 1853; it does not say who built or ran this station
+B31-S11,facts: railroad,Compagnie du Midi | https://pop.culture.gouv.fr/notice/merimee/IA34000566,(row removed),quote does not support the value
+B31-R14,facts: railroad (exact_quote),"C'est pourquoi, en 1895, est réalisé le réseau de la Compagnie des Chemins de Fer à Traction Electrique","en 1895, est réalisé le réseau de la Compagnie des Chemins de Fer à Traction Electrique de Pierrefitte-Cauterets et Luz-Saint-Sauveur",quote was cut before the company name it supports
+B31-R14,facts: railroad (english_translation),"That is why, in 1895, the network of the electric traction railway company was built",in 1895 the network of the electric traction railway company of Pierrefitte-Cauterets and Luz-Saint-Sauveur was built,quote was cut before the company name it supports
+B31-S12,facts: railroad (exact_quote),"C'est pourquoi, en 1895, est réalisé le réseau de la Compagnie des Chemins de Fer à Traction Electrique","en 1895, est réalisé le réseau de la Compagnie des Chemins de Fer à Traction Electrique de Pierrefitte-Cauterets et Luz-Saint-Sauveur",quote was cut before the company name it supports
+B31-S12,facts: railroad (english_translation),"That is why, in 1895, the network of the electric traction railway company was built",in 1895 the network of the electric traction railway company of Pierrefitte-Cauterets and Luz-Saint-Sauveur was built,quote was cut before the company name it supports
+B31-S12,status_today,reused (undated) (checked 2026-12-27),reused (1992) (checked 2026-12-27),the register notice is dated 1992
+B31-S12,facts: status_today (value),reused (undated) (checked 2026-12-27),reused (1992) (checked 2026-12-27),notice dated 1992
+B31-S12,facts: status_today (year),,1992,notice dated 1992
+B31-S12,use_today,bus station (undated),bus station (1992 notice),the register notice is dated 1992
+B31-S12,facts: use_today (value),bus station (undated),bus station (1992 notice),notice dated 1992
+B31-S12,facts: use_today (year),,1992,notice dated 1992
+B31-S13,closed,1969 (demolished),,"the source dates the demolition (1969), not the closing; kept in status_today"
+B31-S13,facts: closed,1969 (demolished) | https://pop.culture.gouv.fr/notice/merimee/IA34000341,(row removed),"quote gives the demolition, not a closing date"
+B31-S14,opened,last quarter of the 19th century,1878-07-01,"the cited page gives the exact day; ""last quarter of the 19th century"" was only its period field"
+B31-S14,facts: opened,last quarter of the 19th century | https://pop.culture.gouv.fr/notice/merimee/IA11010106,(row removed),replaced by the exact date on the same page
+B31-S14,facts: opened,(new row),1878-07-01,missed on the cited page
+B31-S14,railroad,,Compagnie des chemins de fer du Midi,missed on the cited page
+B31-S14,facts: railroad,(new row),Compagnie des chemins de fer du Midi,missed on the cited page
+B31-S14,rebuilt,,"1881 (passenger building, lamp room, goods hall, engine shed)",missed on the cited page
+B31-S14,facts: rebuilt,(new row),"1881 (passenger building, lamp room, goods hall, engine shed)",missed on the cited page
+B31-S14,closed,,2015 (passenger building closed to the public),missed on the cited page
+B31-S14,facts: closed,(new row),2015 (passenger building closed to the public),missed on the cited page
+B31-S14,use_today,served by regional buses,served by regional buses; goods hall made into a public hall (about 2000),missed on the cited page
+B31-S14,facts: use_today,(new row),goods hall made into a public hall (about 2000),missed on the cited page
+B31-S14,facts: country,(new row),France,second source that could be opened
+B31-S14,summary,"Quillan station is a rendered stone building of the last quarter of the 19th century on the Carcassonne to Rivesaltes line. The section on to Axat closed in 1939, and regional buses now serve the station.","Quillan station came into use on 1 July 1878, and the Midi company built its passenger building in 1881. Sources disagree on when the section on to Axat closed, 1939 or 1956; the passenger building was closed to the public in 2015 and regional buses serve the station.",dates added from the cited page; disagreement on the Axat section stated
+B31-R17,closed,1939 (Quillan to Axat),"1939 or 1956 (Quillan to Axat, sources differ)",the inventory page gives 1956 for the same section; both kept
+B31-R17,facts: closed (value),1939 (Quillan to Axat),"1939 or 1956 (Quillan to Axat, sources differ)",cell now holds both dates
+B31-R17,facts: closed,(new row),"1939 or 1956 (Quillan to Axat, sources differ)","disagreeing date, missed on the cited page"
+B31-R17,opened,,1878-07-01 (Limoux to Quillan),missed on the cited page
+B31-R17,facts: opened,(new row),1878-07-01 (Limoux to Quillan),missed on the cited page
+B31-S17,facts: railroad (exact_quote),la Compagnie des Dombes et des Chemins de Fer du Sud-Est le 7 mai 1872,Compagnie des Dombes et des Chemins de Fer du Sud-Est le 7 mai 1872,"the document has no ""la"" at the start"
+B31-S17,facts: railroad (english_translation),the Dombes and South-East Railways company on 7 May 1872,Dombes and South-East Railways company on 7 May 1872,"the document has no ""la"" at the start"
+B31-S17,status_today,reused (undated) (checked 2026-12-27),reused (2006) (checked 2026-12-27),the inventory file was written in 2004 and revised in 2006
+B31-S17,facts: status_today (value),reused (undated) (checked 2026-12-27),reused (2006) (checked 2026-12-27),file revised in 2006
+B31-S17,facts: status_today (year),,2006,file revised in 2006
+B31-S17,use_today,trading company warehouse; pub (undated survey),trading company warehouse; pub (file of 2006),the inventory file was revised in 2006
+B31-S17,facts: use_today (value),trading company warehouse; pub (undated survey),trading company warehouse; pub (file of 2006),file revised in 2006
+B31-S17,facts: use_today (year),,2006,file revised in 2006
+B31-S17,facts: use_today (value),trading company warehouse; pub (undated survey),trading company warehouse; pub (file of 2006),file revised in 2006
+B31-S17,facts: use_today (year),,2006,file revised in 2006
+B31-S19,status_today,reused (undated) (checked 2026-12-27),reused (2006) (checked 2026-12-27),sold in 1992; the inventory file was revised in 2006
+B31-S19,facts: status_today (value),reused (undated) (checked 2026-12-27),reused (2006) (checked 2026-12-27),quote now holds the year of the sale
+B31-S19,facts: status_today (year),,2006,quote now holds the year of the sale
+B31-S19,facts: status_today (exact_quote),vendue à un particulier auquel elle tient lieu d'habitation.,"en 1992, a été vendue à un particulier auquel elle tient lieu d'habitation",quote now holds the year of the sale
+B31-S19,facts: status_today (english_translation),sold to a private owner who lives in it.,in 1992 was sold to a private owner who lives in it,quote now holds the year of the sale
+B31-S19,use_today,private house (undated survey),private house (since the sale of 1992),the file gives the year of the sale
+B31-S19,facts: use_today (value),private house (undated survey),private house (since the sale of 1992),quote now holds the year of the sale
+B31-S19,facts: use_today (year),,1992,quote now holds the year of the sale
+B31-S19,facts: use_today (exact_quote),vendue à un particulier auquel elle tient lieu d'habitation.,"en 1992, a été vendue à un particulier auquel elle tient lieu d'habitation",quote now holds the year of the sale
+B31-S19,facts: use_today (english_translation),sold to a private owner who lives in it.,in 1992 was sold to a private owner who lives in it,quote now holds the year of the sale
+B31-S19,summary,Martignat station was built between March 1883 and May 1885 on the Andelot to La Cluse line to a third-class PLM pattern. It fell out of use in the later 20th century and is now a private house.,Martignat station was built between March 1883 and May 1885 on the Andelot to La Cluse line to a third-class PLM pattern. It fell out of use in the later 20th century and was sold in 1992 as a private house.,year of the sale added
+B31-S18,facts: opened,(new row),1885-05-17,better source than Wikipedia for the same date
+B31-S18,architect,Claude Bergeron (contractor); PLM standard plan,Claude Bergeron and Jean-Pierre Crépel (contractors); PLM standard plan,the same file also credits Jean-Pierre Crépel
+B31-S18,facts: architect (value),Claude Bergeron (contractor); PLM standard plan,Claude Bergeron and Jean-Pierre Crépel (contractors); PLM standard plan,second contractor added to the cell
+B31-S18,facts: architect,(new row),Claude Bergeron and Jean-Pierre Crépel (contractors); PLM standard plan,missed on the cited file
+B31-S18,main_industries,,"local plastics industry (goods shed enlarged for it, undated)",missed on the cited file
+B31-S18,facts: main_industries,(new row),"local plastics industry (goods shed enlarged for it, undated)",missed on the cited file
+B31-S18,summary,Oyonnax station was built to a standard PLM plan by the contractor Claude Bergeron and opened on 17 May 1885. Regional trains still use it.,Oyonnax station was built to a standard PLM plan by the contractors Claude Bergeron and Jean-Pierre Crépel and opened on 17 May 1885. Regional trains still use it.,second contractor added
+B31-S20,facts: opened,(new row),1856-06-16 (first wooden station),register confirms the year of the first station
+B31-S21,architect,,"Marius Toudoire (1888-98, photo caption)",named on the opened photo page
+B31-S21,facts: architect,(new row),"Marius Toudoire (1888-98, photo caption)",named on the opened photo page
+B31-S29,architect,Eugène Senès (grand staircase),"Joseph-Antoine Bouvard (final building, 1893-96, photo caption); Eugène Senès (grand staircase)",named on the opened photo page
+B31-S29,facts: architect (value),Eugène Senès (grand staircase),"Joseph-Antoine Bouvard (final building, 1893-96, photo caption); Eugène Senès (grand staircase)",cell now holds two names
+B31-S29,facts: architect,(new row),"Joseph-Antoine Bouvard (final building, 1893-96, photo caption); Eugène Senès (grand staircase)",named on the opened photo page
+B31-S24,facts: status_today,(new row),open (checked 2026-12-27),operator source for the open status
+B31-S26,facts: town,Veynes | https://provence-alpes-cotedazur.com/que-faire/culture-et-patrimoine/lieux/ecomusee-du-cheminot-veynois-veynes-fr-2854991/,(row removed),site refuses the browser; town re-sourced
+B31-S26,facts: local_customs,railway workers' museum on the town's rail history from 1850 to today | https://provence-alpes-cotedazur.com/que-faire/culture-et-patrimoine/lieux/ecomusee-du-cheminot-veynois-veynes-fr-2854991/,(row removed),site refuses the browser; museum re-sourced
+B31-S26,facts: town,(new row),Veynes,"provence-alpes-cotedazur.com answers ""Your request was blocked""; re-sourced on the railway museum's own page"
+B31-S26,local_customs,railway workers' museum on the town's rail history from 1850 to today,railway workers' museum in the town (opened 1999),"provence-alpes-cotedazur.com answers ""Your request was blocked""; re-sourced on the railway museum's own page"
+B31-S26,facts: local_customs,(new row),railway workers' museum in the town (opened 1999),"provence-alpes-cotedazur.com answers ""Your request was blocked""; re-sourced on the railway museum's own page"
+B31-S26,facts: opened,(new row),1875,museum source for the year
+B31-S26,railroad,,Compagnie du PLM,given on the opened museum page
+B31-S26,facts: railroad,(new row),Compagnie du PLM,given on the opened museum page
+B31-S26,rebuilt,1885 (roundhouse),1885 (depot and roundhouse); 1944 (depot bombed); 1971 (roundhouse blown up),given on the opened museum page
+B31-S26,facts: rebuilt (value),1885 (roundhouse),1885 (depot and roundhouse),cell extended
+B31-S26,facts: rebuilt,(new row),1885 (depot and roundhouse),museum source
+B31-S26,facts: rebuilt,(new row),1944 (depot bombed),museum source
+B31-S26,facts: rebuilt,(new row),1971 (roundhouse blown up),museum source
+B31-S26,summary,"Veynes station opened in 1875 and had a large locomotive depot, with a roundhouse set up in 1885. A museum in the town tells its railway history from 1850 to today.","Veynes station opened in 1875 on a line of the PLM company, and its depot of 1885 had a roundhouse with 36 tracks and room for 54 locomotives. The roundhouse was blown up in November 1971, and a railway workers' museum opened in the town in 1999.",rewritten from the museum page; the old text rested on a blocked site
+B31-R05,opened,,"1884 (last section, to Briançon)",given on the opened museum page
+B31-R05,facts: opened,(new row),"1884 (last section, to Briançon)",given on the opened museum page
+B31-S27,facts: station (exact_quote),"Gare de Briançon, histoire","Station of Briançon, history","provence-alpes-cotedazur.com answers ""Your request was blocked""; re-sourced on the county council's heritage site"
+B31-S27,facts: station (source_link),https://provence-alpes-cotedazur.com/que-faire/culture-et-patrimoine/lieux/gare-de-briancon-histoire-briancon-fr-2854251/,https://patrimoine.hautes-alpes.fr/poi/341282-gare-de-briancon,"provence-alpes-cotedazur.com answers ""Your request was blocked""; re-sourced on the county council's heritage site"
+B31-S27,facts: station (source_type),tourism site,council,"provence-alpes-cotedazur.com answers ""Your request was blocked""; re-sourced on the county council's heritage site"
+B31-S27,facts: station (english_translation),"Briançon station, history",,"provence-alpes-cotedazur.com answers ""Your request was blocked""; re-sourced on the county council's heritage site"
+B31-S27,facts: town (exact_quote),"Le 15 septembre 1884, le premier train entre en gare à Briançon.","On 15 September 1884, the first train entered the station in Briançon.","provence-alpes-cotedazur.com answers ""Your request was blocked""; re-sourced on the county council's heritage site"
+B31-S27,facts: town (source_link),https://provence-alpes-cotedazur.com/que-faire/culture-et-patrimoine/lieux/gare-de-briancon-histoire-briancon-fr-2854251/,https://patrimoine.hautes-alpes.fr/poi/341282-gare-de-briancon,"provence-alpes-cotedazur.com answers ""Your request was blocked""; re-sourced on the county council's heritage site"
+B31-S27,facts: town (source_type),tourism site,council,"provence-alpes-cotedazur.com answers ""Your request was blocked""; re-sourced on the county council's heritage site"
+B31-S27,facts: town (english_translation),On 15 September 1884 the first train came into the station at Briançon.,,"provence-alpes-cotedazur.com answers ""Your request was blocked""; re-sourced on the county council's heritage site"
+B31-S27,facts: opened (exact_quote),"Le 15 septembre 1884, le premier train entre en gare à Briançon.","On 15 September 1884, the first train entered the station in Briançon.","provence-alpes-cotedazur.com answers ""Your request was blocked""; re-sourced on the county council's heritage site"
+B31-S27,facts: opened (source_link),https://provence-alpes-cotedazur.com/que-faire/culture-et-patrimoine/lieux/gare-de-briancon-histoire-briancon-fr-2854251/,https://patrimoine.hautes-alpes.fr/poi/341282-gare-de-briancon,"provence-alpes-cotedazur.com answers ""Your request was blocked""; re-sourced on the county council's heritage site"
+B31-S27,facts: opened (source_type),tourism site,council,"provence-alpes-cotedazur.com answers ""Your request was blocked""; re-sourced on the county council's heritage site"
+B31-S27,facts: opened (english_translation),On 15 September 1884 the first train came into the station at Briançon.,,"provence-alpes-cotedazur.com answers ""Your request was blocked""; re-sourced on the county council's heritage site"
+B31-S27,facts: main_industries (exact_quote),"Pour Briançon, on préfère un site distant de la ville de 3 km, près de l'usine de la Schappe","For Briançon, a site 3 km away from the town was preferred, near the Schappe factory, which had a great influence on the local economy","provence-alpes-cotedazur.com answers ""Your request was blocked""; re-sourced on the county council's heritage site"
+B31-S27,facts: main_industries (source_link),https://provence-alpes-cotedazur.com/que-faire/culture-et-patrimoine/lieux/gare-de-briancon-histoire-briancon-fr-2854251/,https://patrimoine.hautes-alpes.fr/poi/341282-gare-de-briancon,"provence-alpes-cotedazur.com answers ""Your request was blocked""; re-sourced on the county council's heritage site"
+B31-S27,facts: main_industries (source_type),tourism site,council,"provence-alpes-cotedazur.com answers ""Your request was blocked""; re-sourced on the county council's heritage site"
+B31-S27,facts: main_industries (english_translation),"For Briançon, a site 3 km from the town was preferred, near the Schappe works",,"provence-alpes-cotedazur.com answers ""Your request was blocked""; re-sourced on the county council's heritage site"
+B31-S36,facts: railroad,(new row),Compagnie de chemins de fer départementaux (CFD),second source that could be opened
+B31-S36,facts: status_today,(new row),open (checked 2026-12-27),second source that could be opened (page of 2014)
+B31-R40,facts: route,(new row),Bastia to Ajaccio (metre gauge),second source that could be opened
+B31-R40,opened,1888-02-01 (Bastia to Corte); 1888-12-01 (Bocognano to Ajaccio); 1894-12-03 (Corte to Vivario),1888-02-01 (Bastia to Corte); 1888-12-01 (Bocognano to Ajaccio); 1889-07-14 (Vizzavona to Bocognano); 1892-10-09 (Vivario to Vizzavona); 1894-12-03 (Corte to Vivario),two of the five sections were missing
+B31-R40,facts: opened,(new row),1889-07-14 (Vizzavona to Bocognano),missed on the cited page
+B31-R40,facts: opened,(new row),1892-10-09 (Vivario to Vizzavona),missed on the cited page
+B31-R43,facts: route (exact_quote),linked Ussel/Tulle,reliait Ussel/Tulle,visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-R43,facts: route (english_translation),,linked Ussel and Tulle,visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-R43,facts: route (source_link),https://www.visit-dordogne-valley.co.uk/offers/gare-du-transcorrezien-de-saint-hilaire-luc-saint-hilaire-luc-en-5445489,https://www.tourisme-hautecorreze.fr/patrimoine-culturel/gare-du-transcorrezien-de-saint-hilaire-luc/,visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-R43,facts: opened (exact_quote),between 1912 and 1959,"le Transcorrézien a circulé en Haute-Corrèze pendant plus de cinquante ans, entre 1912 et 1959",visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-R43,facts: opened (english_translation),,"the Transcorrézien ran in Haute-Corrèze for more than fifty years, between 1912 and 1959",visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-R43,facts: opened (source_link),https://www.visit-dordogne-valley.co.uk/offers/gare-du-transcorrezien-de-saint-hilaire-luc-saint-hilaire-luc-en-5445489,https://www.tourisme-hautecorreze.fr/patrimoine-culturel/gare-du-transcorrezien-de-saint-hilaire-luc/,visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-R43,facts: closed (exact_quote),between 1912 and 1959,"le Transcorrézien a circulé en Haute-Corrèze pendant plus de cinquante ans, entre 1912 et 1959",visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-R43,facts: closed (english_translation),,"the Transcorrézien ran in Haute-Corrèze for more than fifty years, between 1912 and 1959",visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-R43,facts: closed (source_link),https://www.visit-dordogne-valley.co.uk/offers/gare-du-transcorrezien-de-saint-hilaire-luc-saint-hilaire-luc-en-5445489,https://www.tourisme-hautecorreze.fr/patrimoine-culturel/gare-du-transcorrezien-de-saint-hilaire-luc/,visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-R43,facts: status_today (exact_quote),between 1912 and 1959,"le Transcorrézien a circulé en Haute-Corrèze pendant plus de cinquante ans, entre 1912 et 1959",visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-R43,facts: status_today (english_translation),,"the Transcorrézien ran in Haute-Corrèze for more than fifty years, between 1912 and 1959",visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-R43,facts: status_today (source_link),https://www.visit-dordogne-valley.co.uk/offers/gare-du-transcorrezien-de-saint-hilaire-luc-saint-hilaire-luc-en-5445489,https://www.tourisme-hautecorreze.fr/patrimoine-culturel/gare-du-transcorrezien-de-saint-hilaire-luc/,visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-S37,facts: opened (exact_quote),between 1912 and 1959,"le Transcorrézien a circulé en Haute-Corrèze pendant plus de cinquante ans, entre 1912 et 1959",visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-S37,facts: opened (english_translation),,"the Transcorrézien ran in Haute-Corrèze for more than fifty years, between 1912 and 1959",visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-S37,facts: opened (source_link),https://www.visit-dordogne-valley.co.uk/offers/gare-du-transcorrezien-de-saint-hilaire-luc-saint-hilaire-luc-en-5445489,https://www.tourisme-hautecorreze.fr/patrimoine-culturel/gare-du-transcorrezien-de-saint-hilaire-luc/,visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-S37,facts: closed (exact_quote),between 1912 and 1959,"le Transcorrézien a circulé en Haute-Corrèze pendant plus de cinquante ans, entre 1912 et 1959",visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-S37,facts: closed (english_translation),,"the Transcorrézien ran in Haute-Corrèze for more than fifty years, between 1912 and 1959",visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-S37,facts: closed (source_link),https://www.visit-dordogne-valley.co.uk/offers/gare-du-transcorrezien-de-saint-hilaire-luc-saint-hilaire-luc-en-5445489,https://www.tourisme-hautecorreze.fr/patrimoine-culturel/gare-du-transcorrezien-de-saint-hilaire-luc/,visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-S37,facts: station (source_link),https://www.visit-dordogne-valley.co.uk/offers/gare-du-transcorrezien-de-saint-hilaire-luc-saint-hilaire-luc-en-5445489,https://www.tourisme-hautecorreze.fr/patrimoine-culturel/gare-du-transcorrezien-de-saint-hilaire-luc/,visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-S37,facts: town (exact_quote),"Le Bourg, 19160 Saint-Hilaire-Luc",19160 SAINT-HILAIRE-LUC,visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-S37,facts: town (source_link),https://www.visit-dordogne-valley.co.uk/offers/gare-du-transcorrezien-de-saint-hilaire-luc-saint-hilaire-luc-en-5445489,https://www.tourisme-hautecorreze.fr/patrimoine-culturel/gare-du-transcorrezien-de-saint-hilaire-luc/,visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-S37,facts: status_today (exact_quote),This is the only station to have been converted to residential use.,C’est la seule gare transformée en habitation.,visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-S37,facts: status_today (english_translation),,It is the only station turned into a home.,visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-S37,facts: status_today (source_link),https://www.visit-dordogne-valley.co.uk/offers/gare-du-transcorrezien-de-saint-hilaire-luc-saint-hilaire-luc-en-5445489,https://www.tourisme-hautecorreze.fr/patrimoine-culturel/gare-du-transcorrezien-de-saint-hilaire-luc/,visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-S37,facts: use_today (exact_quote),This is the only station to have been converted to residential use.,C’est la seule gare transformée en habitation.,visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-S37,facts: use_today (english_translation),,It is the only station turned into a home.,visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-S37,facts: use_today (source_link),https://www.visit-dordogne-valley.co.uk/offers/gare-du-transcorrezien-de-saint-hilaire-luc-saint-hilaire-luc-en-5445489,https://www.tourisme-hautecorreze.fr/patrimoine-culturel/gare-du-transcorrezien-de-saint-hilaire-luc/,visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-S37,facts: use_today (exact_quote),"Although privately owned, it can be seen from the road.","Bien que privée, elle se voit de la route.",visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-S37,facts: use_today (english_translation),,"Although private, it can be seen from the road.",visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-S37,facts: use_today (source_link),https://www.visit-dordogne-valley.co.uk/offers/gare-du-transcorrezien-de-saint-hilaire-luc-saint-hilaire-luc-en-5445489,https://www.tourisme-hautecorreze.fr/patrimoine-culturel/gare-du-transcorrezien-de-saint-hilaire-luc/,visit-dordogne-valley.co.uk page is gone (404); re-sourced on the Haute-Corrèze tourist office page
+B31-S37,latitude,,45.3619,position given by the page's map link
+B31-S37,longitude,,2.2069,position given by the page's map link
+B31-S37,facts: latitude,(new row),45.3619,position in the page's own map link
+B31-S37,facts: longitude,(new row),2.2069,position in the page's own map link
+B31-R43,opened,1912,1912 (Soursac to Ussel section); 1913 (Tulle to Ussel),the local heritage service dates the section and the whole line separately
+B31-R43,facts: opened (value),1912,1912 (Soursac to Ussel section); 1913 (Tulle to Ussel),cell now gives the section and the whole line
+B31-R43,facts: opened,(new row),1912 (Soursac to Ussel section); 1913 (Tulle to Ussel),clearer source found
+B31-R43,facts: opened,(new row),1912 (Soursac to Ussel section); 1913 (Tulle to Ussel),clearer source found
+B31-S32,use_today,"auction house, offices and restaurant","auction house, offices and restaurant (1992 notice)",the register notice is dated 1992
+B31-S32,facts: use_today (value),"auction house, offices and restaurant","auction house, offices and restaurant (1992 notice)",notice dated 1992
+B31-S32,facts: use_today (year),,1992,notice dated 1992
+B31-S33,facts: architect (exact_quote),"par l'Architecte des Bâtiments Civils et des Palais Nationaux, J. Warnery.","par l’Architecte des Bâtiments Civils et des Palais Nationaux, J. Warnery",page uses a curly apostrophe; first words aligned with the page
+B31-S33,facts: rebuilt (exact_quote),"En 1995, le vestibule et le service clientèle fait l'objet d'une restructuration","En 1995, le vestibule et le service clientèle fait l’objet d’une restructuration",page uses a curly apostrophe
+B31-S33,facts: opened,(new row),1871-09-17,register confirms the year
+B31-S04-P01,photo,https://www.flickr.com/photos/marsupilami92/49748586233,(row removed),"page names only the city of Nice, not the station"
+B31-S29-P04,photo,https://www.flickr.com/photos/marsupilami92/13742252694,(row removed),"page names only a halt at Marseille, not the station"
+B31-S03-P03,photos: description,"Empty iron train hall: long middle nave with a dark curved roof, high side glazing, two rows of dark riveted posts with arched lattice braces, glazed or paneled side aisles and a glazed arched end screen","Long empty iron hall: middle nave with a dark curved roof, high side glazing, two rows of dark riveted posts with arched lattice braces, glazed or paneled side aisles and a glazed arched end screen","caption names only the Raoul Mille library; ""train hall"" was an inference"
+B31-S03-P03,photos: other_details,"bare pale concrete floor with open service pits, no tracks, new building seen through the end glass; caption names only the Raoul Mille library, so the hall is taken to be the old train hall from its form and the station record","bare pale concrete floor with small openings, no tracks, building seen through the end glass; caption names only the Raoul Mille library, Nice, and does not say which part of the old station this is",inference taken out
+B31-S23-P01,photos: view,interior,town,a public tunnel from the station to the beach is not the inside of the station
+B31-S04,build-notes 1980 to today: towers_or_canopies,open platform end without a roof in the one photo,,photo B31-S04-P01 removed
+B31-S04,build-notes 1980 to today: colors,grey paving with a pale edge (2020),,photo B31-S04-P01 removed
+B31-S04,build-notes 1980 to today: signs_and_fittings,signal gantry with letter signs; slim lamp posts,,photo B31-S04-P01 removed
+B31-S04,build-notes 1980 to today: photo_ids_seen,B31-S04-P01,,photo B31-S04-P01 removed
+B31-S29,build-notes 1980 to today: signs_and_fittings,GARE DE MARSEILLE lettering; carved shields; blue direction signs; round clocks,GARE DE MARSEILLE lettering; carved shields; blue direction signs,photo B31-S29-P04 removed
+B31-S29,build-notes 1980 to today: photo_ids_seen,B31-S29-P01; B31-S29-P02; B31-S29-P03; B31-S29-P04,B31-S29-P01; B31-S29-P02; B31-S29-P03,photo B31-S29-P04 removed
+B31-S03,build-notes 1980 to today: roof_shape,stepped gable in the middle; tiled wings; dark curved roof with high side glazing over the train hall,stepped gable in the middle; tiled wings; dark curved roof with high side glazing on the hall photographed under the library name (2017),what is seen in photo B31-S03-P03 is kept apart from the named train hall
+B31-S03,build-notes 1980 to today: towers_or_canopies,iron train hall behind on two rows of riveted posts with arched lattice braces,large metal hall over the platforms at the rear (register text); two rows of riveted posts with arched lattice braces in the hall photographed in 2017,what is seen in photo B31-S03-P03 is kept apart from the named train hall
+B31-S03,build-notes 1980 to today: interior_layout,"long nave with side aisles in the train hall, empty in 2017; children's library with rooflight and plank floor (2017)","empty iron hall with long nave and side aisles, part of the building not named in the caption (2017); children's library with rooflight and plank floor (2017)",what is seen in photo B31-S03-P03 is kept apart from the named train hall
+B31-S02,photos: B31-S02-P02 page_link,https://pop.culture.gouv.fr/notice/merimee/IA05000608,https://pop.culture.gouv.fr/notice/memoire/IVR93_19920501077ZA,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S02,photos: B31-S02-P02 license,Mentions légales: (c) Région Provence-Alpes-Côte d'Azur - Inventaire général,"Mentions légales: (c) Région Provence-Alpes-Côte d'Azur - Inventaire général; communication libre, reproduction soumise à autorisation","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S02,photos: B31-S02-P02 credit_line,"Mentions légales: (c) Région Provence-Alpes-Côte d'Azur - Inventaire général, POP notice IA05000608, second picture","(c) Région Provence-Alpes-Côte d'Azur - Inventaire général, POP picture IVR93_19920501077ZA","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S02,photos: B31-S02-P02 other_details,undated; the regional file lists a 1992 picture number for the general view of the front; seen as a small picture; roof color differs from the third picture,date taken not given on the page; the picture number is of the 1992 series; roof color differs from pictures of 1998,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S02,photos: B31-S02-P03 page_link,https://pop.culture.gouv.fr/notice/merimee/IA05000608,https://pop.culture.gouv.fr/notice/memoire/IVR93_20200500519NUC1A,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S02,photos: B31-S02-P03 license,Mentions légales: (c) Région Provence-Alpes-Côte d'Azur - Inventaire général,"Mentions légales: (c) Région Provence-Alpes-Côte d'Azur - Inventaire général; communication libre, reproduction soumise à autorisation","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S02,photos: B31-S02-P03 credit_line,"Mentions légales: (c) Région Provence-Alpes-Côte d'Azur - Inventaire général, POP notice IA05000608, first picture","(c) Région Provence-Alpes-Côte d'Azur - Inventaire général, POP picture IVR93_20200500519NUC1A","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S02,photos: B31-S02-P03 year_taken,,1998,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S02,photos: B31-S02-P03 other_details,"blue name board L'ARGENTIERE-LES ECRINS; loudspeakers on the wall; undated, record surveyed in 1998",blue name board L'ARGENTIERE-LES ECRINS; loudspeakers on the wall,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S02,photos: B31-S02-P04 page_link,https://pop.culture.gouv.fr/notice/merimee/IA05000608,https://pop.culture.gouv.fr/notice/memoire/IVR93_20200500520NUC1A,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S02,photos: B31-S02-P04 license,Mentions légales: (c) Région Provence-Alpes-Côte d'Azur - Inventaire général,"Mentions légales: (c) Région Provence-Alpes-Côte d'Azur - Inventaire général; communication libre, reproduction soumise à autorisation","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S02,photos: B31-S02-P04 credit_line,"Mentions légales: (c) Région Provence-Alpes-Côte d'Azur - Inventaire général, POP notice IA05000608, fourth and fifth pictures","(c) Région Provence-Alpes-Côte d'Azur - Inventaire général, POP picture IVR93_20200500520NUC1A","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S02,photos: B31-S02-P04 year_taken,,1998,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S02,photos: B31-S02-P04 other_details,"undated, record surveyed in 1998; seen as small pictures",caption calls it the freight building,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S05,photos: B31-S05-P01 page_link,https://pop.culture.gouv.fr/notice/merimee/PA00104885,https://pop.culture.gouv.fr/notice/memoire/AP80L068042,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S05,photos: B31-S05-P01 license,"Mentions légales: © Monuments historiques, 1992","Mentions légales: © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, diffusion GrandPalaisRmn Photo","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S05,photos: B31-S05-P01 rights_holder,"© Monuments historiques, 1992","© Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, diffusion GrandPalaisRmn Photo","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S05,photos: B31-S05-P01 credit_line,"Mentions légales: © Monuments historiques, 1992, POP notice PA00104885, first picture","© Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, diffusion GrandPalaisRmn Photo, POP picture AP80L068042","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S05,photos: B31-S05-P01 year_taken,,2022,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S05,photos: B31-S05-P01 other_details,"French flag on a pole, yellow boxes, young trees in wooden frames; undated; the page notice was last changed in March 2026","French flag on a pole, yellow boxes, young trees in wooden frames","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S05,photos: B31-S05-P02 page_link,https://pop.culture.gouv.fr/notice/merimee/PA00104885,https://pop.culture.gouv.fr/notice/memoire/AP80L068044,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S05,photos: B31-S05-P02 license,"Mentions légales: © Monuments historiques, 1992","Mentions légales: © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, diffusion GrandPalaisRmn Photo","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S05,photos: B31-S05-P02 rights_holder,"© Monuments historiques, 1992","© Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, diffusion GrandPalaisRmn Photo","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S05,photos: B31-S05-P02 credit_line,"Mentions légales: © Monuments historiques, 1992, POP notice PA00104885, fourth and fifth pictures","© Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, diffusion GrandPalaisRmn Photo, POP picture AP80L068044","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S05,photos: B31-S05-P02 year_taken,,2022,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S05,photos: B31-S05-P02 other_details,carved busts and shells on the piers seen as small shapes; undated; seen as small pictures; the carvings are separate artworks,carved busts and shells on the piers seen as small shapes; the carvings are separate artworks,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S06,photos: B31-S06-P01 page_link,https://pop.culture.gouv.fr/notice/merimee/PA00093244,https://pop.culture.gouv.fr/notice/memoire/AP12R043020,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S06,photos: B31-S06-P01 license,"Mentions légales: © Monuments historiques, 1992","Mentions légales: © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, tous droits réservés","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S06,photos: B31-S06-P01 rights_holder,"© Monuments historiques, 1992","© Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, tous droits réservés","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S06,photos: B31-S06-P01 credit_line,"Mentions légales: © Monuments historiques, 1992, POP notice PA00093244, first picture","© Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, tous droits réservés, POP picture AP12R043020","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S06,photos: B31-S06-P01 other_details,"faded color print, undated; the station was protected in October 1975 and the notice was written in 1992; colors not reliable","faded color print, undated; era from the protection file series, the station was protected in October 1975; colors not reliable","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S06,photos: B31-S06-P02 page_link,https://pop.culture.gouv.fr/notice/merimee/PA00093244,https://pop.culture.gouv.fr/notice/memoire/AP12R043019,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S06,photos: B31-S06-P02 license,"Mentions légales: © Monuments historiques, 1992","Mentions légales: © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, tous droits réservés","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S06,photos: B31-S06-P02 rights_holder,"© Monuments historiques, 1992","© Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, tous droits réservés","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S06,photos: B31-S06-P02 credit_line,"Mentions légales: © Monuments historiques, 1992, POP notice PA00093244, second picture","© Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, tous droits réservés, POP picture AP12R043019","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S06,photos: B31-S06-P02 other_details,"faded color print, undated; colors not reliable; seen as a small picture","faded color print, undated (era from the protection file series; the station was protected in October 1975); colors not reliable; seen as a small picture","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S06,photos: B31-S06-P03 page_link,https://pop.culture.gouv.fr/notice/merimee/PA00093244,https://pop.culture.gouv.fr/notice/memoire/AP12R043026,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S06,photos: B31-S06-P03 license,"Mentions légales: © Monuments historiques, 1992","Mentions légales: © Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, tous droits réservés","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S06,photos: B31-S06-P03 rights_holder,"© Monuments historiques, 1992","© Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, tous droits réservés","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S06,photos: B31-S06-P03 credit_line,"Mentions légales: © Monuments historiques, 1992, POP notice PA00093244, third picture","© Ministère de la Culture (France), Médiathèque du patrimoine et de la photographie, tous droits réservés, POP picture AP12R043026","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S06,photos: B31-S06-P03 other_details,"grass on the track bed, round clock on the wall; faded color print, undated; seen as a small picture","grass on the track bed, round clock on the wall; faded color print, undated (era from the protection file series; the station was protected in October 1975); seen as a small picture","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S07,photos: B31-S07-P01 page_link,https://pop.culture.gouv.fr/notice/merimee/IA82110256,https://pop.culture.gouv.fr/notice/memoire/IVD82_20058200426NUCA,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S07,photos: B31-S07-P01 license,Mentions légales: (c) Pays Midi-Quercy ; (c) Conseil départemental de Tarn-et-Garonne ; (c) Inventaire général Région Occitanie,"Mentions légales: (c) Pays Midi-Quercy ; (c) Conseil départemental de Tarn-et-Garonne ; (c) Inventaire général Région Midi-Pyrénées; communication libre, reproduction soumise à autorisation","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S07,photos: B31-S07-P01 rights_holder,(c) Pays Midi-Quercy ; (c) Conseil départemental de Tarn-et-Garonne ; (c) Inventaire général Région Occitanie,(c) Pays Midi-Quercy ; (c) Conseil départemental de Tarn-et-Garonne ; (c) Inventaire général Région Midi-Pyrénées,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S07,photos: B31-S07-P01 credit_line,"Mentions légales: (c) Pays Midi-Quercy ; (c) Conseil départemental de Tarn-et-Garonne ; (c) Inventaire général Région Occitanie, POP notice IA82110256, only picture","(c) Pays Midi-Quercy ; (c) Conseil départemental de Tarn-et-Garonne ; (c) Inventaire général Région Midi-Pyrénées, POP picture IVD82_20058200426NUCA","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S07,photos: B31-S07-P01 year_taken,,2005,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S07,photos: B31-S07-P01 other_details,"two painted shields and a name plate between the doors; undated, survey and record of 2005",two painted shields and a name plate between the doors,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S09,photos: B31-S09-P01 page_link,https://pop.culture.gouv.fr/notice/merimee/IA32001184,https://pop.culture.gouv.fr/notice/memoire/IVC32208_20153200182NUCA,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S09,photos: B31-S09-P01 license,Mentions légales: (c) Ville de Lectoure ; (c) Inventaire général Région Occitanie,"Mentions légales: (c) Ville de Lectoure ; (c) Inventaire général Région Occitanie; communication libre, reproduction soumise à autorisation","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S09,photos: B31-S09-P01 credit_line,"Mentions légales: (c) Ville de Lectoure ; (c) Inventaire général Région Occitanie, POP notice IA32001184, only picture","(c) Ville de Lectoure ; (c) Inventaire général Région Occitanie, POP picture IVC32208_20153200182NUCA","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S09,photos: B31-S09-P01 year_taken,,2015,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S09,photos: B31-S09-P01 other_details,red and white sign A LOUER (to let) over the glass door; undated; the regional file credits its pictures to Gaëlle Prost and was written in 2015,red and white sign A LOUER (to let) over the glass door,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S14,photos: B31-S14-P01 page_link,https://pop.culture.gouv.fr/notice/merimee/IA11010106,https://pop.culture.gouv.fr/notice/memoire/IVR76_20191106039,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S14,photos: B31-S14-P01 license,Mentions légales: (c) Inventaire général Région Occitanie,Mentions légales: (c) Inventaire général Région Occitanie; reproduction soumise à autorisation du titulaire des droits d'exploitation,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S14,photos: B31-S14-P01 credit_line,"Mentions légales: (c) Inventaire général Région Occitanie, POP notice IA11010106, first picture","(c) Inventaire général Région Occitanie, POP picture IVR76_20191106039","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S14,photos: B31-S14-P01 year_taken,,2019,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S14,photos: B31-S14-P01 other_details,"rusty rails in grass, parked cars; undated, survey and record of 2019","rusty rails in grass, parked cars","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S16,photos: B31-S16-P01 page_link,https://pop.culture.gouv.fr/notice/merimee/PA00103097,https://pop.culture.gouv.fr/notice/memoire/MHR91_20103004549,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S16,photos: B31-S16-P01 license,"Mentions légales: © Monuments historiques, 1992",Mentions légales: © Monuments historiques; reproduction soumise à autorisation du titulaire des droits d'exploitation,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S16,photos: B31-S16-P01 rights_holder,"© Monuments historiques, 1992",© Monuments historiques,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S16,photos: B31-S16-P01 credit_line,"Mentions légales: © Monuments historiques, 1992, POP notice PA00103097, first picture","© Monuments historiques, POP picture MHR91_20103004549","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S16,photos: B31-S16-P01 year_taken,,1986,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S16,photos: B31-S16-P01 other_details,parked cars; undated color slide; the notice was written in 1992 and says that only this pavilion is left,parked cars; color slide; the register notice says that only this pavilion is left,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S16,photos: B31-S16-P02 page_link,https://pop.culture.gouv.fr/notice/merimee/PA00103097,https://pop.culture.gouv.fr/notice/memoire/MHR91_20103004547,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S16,photos: B31-S16-P02 license,"Mentions légales: © Monuments historiques, 1992",Mentions légales: © Monuments historiques; reproduction soumise à autorisation du titulaire des droits d'exploitation,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S16,photos: B31-S16-P02 rights_holder,"© Monuments historiques, 1992",© Monuments historiques,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S16,photos: B31-S16-P02 credit_line,"Mentions légales: © Monuments historiques, 1992, POP notice PA00103097, fifth picture","© Monuments historiques, POP picture MHR91_20103004547","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S16,photos: B31-S16-P02 year_taken,,1986,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S16,photos: B31-S16-P02 other_details,parked cars; undated color slide; the notice was written in 1992 and says that only this pavilion is left,car and shop signs at the left; color slide; the register notice says that only this pavilion is left,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S17,photos: B31-S17-P01 page_link,https://pop.culture.gouv.fr/notice/merimee/IA01000439,https://pop.culture.gouv.fr/notice/memoire/IVR43_20050100125X,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S17,photos: B31-S17-P01 license,Mentions légales: © Inventaire général,"Mentions légales: © Région Franche-Comté, Inventaire du patrimoine, ADAGP; reproduction soumise à autorisation du titulaire des droits d'exploitation","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S17,photos: B31-S17-P01 rights_holder,© Inventaire général,"© Région Franche-Comté, Inventaire du patrimoine, ADAGP","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S17,photos: B31-S17-P01 credit_line,"Mentions légales: © Inventaire général, POP notice IA01000439, first picture","© Région Franche-Comté, Inventaire du patrimoine, ADAGP, POP picture IVR43_20050100125X","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S17,photos: B31-S17-P01 year_taken,,2005,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S17,photos: B31-S17-P01 other_details,the regional file dates its pictures of this building to 2005 and credits them to Yves Sancey; it describes the building as the entrepôt,"caption: entrepôt (goods warehouse), rear face on the track side","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S17,photos: B31-S17-P02 page_link,https://pop.culture.gouv.fr/notice/merimee/IA01000439,https://pop.culture.gouv.fr/notice/memoire/IVR43_20050100127X,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S17,photos: B31-S17-P02 license,Mentions légales: © Inventaire général,"Mentions légales: © Région Franche-Comté, Inventaire du patrimoine, ADAGP; reproduction soumise à autorisation du titulaire des droits d'exploitation","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S17,photos: B31-S17-P02 rights_holder,© Inventaire général,"© Région Franche-Comté, Inventaire du patrimoine, ADAGP","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S17,photos: B31-S17-P02 credit_line,"Mentions légales: © Inventaire général, POP notice IA01000439, third picture","© Région Franche-Comté, Inventaire du patrimoine, ADAGP, POP picture IVR43_20050100127X","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S17,photos: B31-S17-P02 year_taken,,2005,"picture's own page opened in the browser; link, rights and date taken from it"
+B31-S17,photos: B31-S17-P02 other_details,"seen as a small picture; named from the regional file, which lists a yard-side picture of the lampisterie - huilerie taken in 2005 by Yves Sancey","caption: lampisterie - huilerie (lamp room and oil store), yard side","picture's own page opened in the browser; link, rights and date taken from it"
+B31-S11,photos: B31-S11-P01,1900-1945 | https://pop.culture.gouv.fr/notice/merimee/IA34000566,(row removed),"old postcard; its own page gives only 1998, the date of the copy, and nothing supports an era"
+B31-S13,photos: B31-S13-P01,1900-1945 | https://pop.culture.gouv.fr/notice/merimee/IA34000341,(row removed),"its own page says only ""after an old photograph"" and gives 1984, the date of the copy; the building stood 1907 to 1969, so the era is a guess"
+B31-S15,photos: B31-S15-P01,1900-1945 | https://pop.culture.gouv.fr/notice/merimee/IA63000560,(row removed),"postcard; its own page gives only 1982, the date of the copy, and nothing supports an era"
+B31-S11,photos: B31-S11-P02,1900-1945 | https://pop.culture.gouv.fr/notice/merimee/IA34000566,(row removed),"old postcard; its own page gives only 1998, the date of the copy, and nothing supports an era"
+B31-S11,build-notes: 1900-1945,B31-S11-P01,(row removed),rested on an undated picture that was removed
+B31-S13,build-notes: 1900-1945,B31-S13-P01,(row removed),rested on an undated picture that was removed
+B31-S15,build-notes: 1900-1945,B31-S15-P01,(row removed),rested on an undated picture that was removed
+B31-S05,build-notes 1980 to today: colors,"pale stone, dark roofs, blue doors (undated photo, page changed 2026)","pale stone, dark roofs, blue doors (2022)",date taken read on the picture's own page
+B31-S09,build-notes 1980 to today: colors,"pale yellow pilasters and frames (undated photo, record of 2015)",pale yellow pilasters and frames (2015),date taken read on the picture's own page
+B31-S16,build-notes 1980 to today: colors,"stained grey-white (undated slide, notice of 1992)",stained grey-white (slides of 1986),date taken read on the picture's own page
+B31-S17,country,,France,empty; national register page of the same station states that its records are of property in France
+B31-S17,facts: country,(new row),France,sentence on the opened register page places the record in France
+B31-S18,country,,France,empty; national register page of the same station states that its records are of property in France
+B31-S18,facts: country,(new row),France,sentence on the opened register page places the record in France
+B31-S19,country,,France,empty; national register page of the same station states that its records are of property in France
+B31-S19,facts: country,(new row),France,sentence on the opened register page places the record in France
+B31-R01,facts: route,Paris-Lyon to Marseille-Saint-Charles,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R01,facts: route,Paris-Lyon to Marseille-Saint-Charles,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R03,facts: route,Marseille to Ventimiglia,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R05,facts: route,Veynes to Briançon,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R05,facts: route,Veynes to Briançon,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R05,facts: route,Veynes to Briançon,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R05,facts: status_today,open (regional trains) (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R06,facts: route,Lyon-Perrache to Marseille-Saint-Charles via Grenoble,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R07,facts: route,Nantes-Orléans to Saintes,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R10,facts: route,Portet-Saint-Simon to Puigcerdà (border),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R10,facts: route,Portet-Saint-Simon to Puigcerdà (border),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R10,facts: opened,1861-10-19 (station at Pamiers),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R11,facts: route,Pamiers to Limoux,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R11,facts: status_today,closed (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R12,facts: route,Latour-de-Carol to Villefranche-de-Conflent (metre gauge),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R12,facts: status_today,open (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R17,facts: route,Carcassonne to Rivesaltes,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R17,facts: closed,"1939 or 1956 (Quillan to Axat, sources differ)",(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R20,facts: route,Andelot-en-Montagne to La Cluse,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R20,facts: opened,1885-05-17 (station at Oyonnax),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R22,facts: route,Orléans to Montauban,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R23,facts: route,Bordeaux to Sète,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R24,facts: route,Paris to Bordeaux,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R25,facts: route,Bordeaux to Irun,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R26,facts: route,Narbonne to Port-Bou (border),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R26,facts: opened,1878 (station at Cerbère),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R27,facts: route,Cahors to Capdenac,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R27,facts: railroad,"Quercyrail (preserved railway, 1993-2003)",(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R28,facts: route,Capdenac to Rodez,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R29,facts: route,LGV Méditerranée high-speed line,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R30,facts: route,Avignon-Centre to Avignon TGV link,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R30,facts: opened,2013-12-15,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R31,facts: route,LGV Rhône-Alpes high-speed line,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R32,facts: route,Lyon to Ambérieu-en-Bugey and Geneva,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R33,facts: route,Culoz to Modane,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R34,facts: route,Figeac to Arvant,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R35,facts: route,Béziers to Neussargues,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R36,facts: route,Bort-les-Orgues to Neussargues,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R37,facts: route,Montluçon to Moulins,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R38,facts: route,Montluçon to Saint-Sulpice-Laurière,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R39,facts: route,Montluçon to Gouttières,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R40,facts: route,Bastia to Ajaccio (metre gauge),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R40,facts: railroad,Compagnie de chemins de fer départementaux (CFD),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R40,facts: status_today,open (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S01,facts: country,France,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S01,facts: status_today,open (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S03,facts: country,France,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S03,facts: railroad,Compagnie des Chemins de fer du Sud de la France,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S03,facts: railroad,Chemins de Fer de Provence (operator in 1991),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S03,facts: closed,1991-12,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S03,facts: status_today,reused (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S03,facts: use_today,food court in the train shed,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S03,facts: use_today,Raoul Mille library in the former waiting room,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S03,facts: exterior_materials,"ceramic tiles, painted designs and picturesque stonework on the facade",(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S03,facts: exterior_materials,pitched roof with terracotta tiles,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S03,facts: interior_features,marble floor,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S04,facts: station,Nice-Ville station,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S04,facts: town,Nice,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S04,facts: country,France,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S04,facts: architect,Louis-Jules Bouchot,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S04,facts: opened,1864 (opened); 1867 (completed),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S04,facts: status_today,open (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S04,facts: exterior_materials,Arles stone sculptures; forged steel rooftop,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S04,facts: interior_features,passenger hall with balconies and a big clock; grand chandeliers lost,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S05,facts: station,La Rochelle-Ville station,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S05,facts: country,France,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S05,facts: railroad,Compagnie du chemin de fer de Paris à Orléans (station of 1857),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S05,facts: opened,1857-09-06 (earlier station),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S05,facts: status_today,open (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S10,facts: latitude,43.1161,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S10,facts: longitude,1.6194,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S10,facts: station,Pamiers station,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S10,facts: country,France,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S10,facts: opened,1861-10-19,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S10,facts: status_today,open (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S14,facts: latitude,42.8725,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S14,facts: longitude,2.1819,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S14,facts: country,France,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S14,facts: use_today,served by regional buses,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S15,facts: station,Le Mont-Dore station,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S15,facts: country,France,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S15,facts: status_today,reused (2018) (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S15,facts: use_today,ski hire firm (since the end of 2018),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S15,facts: closed,closed for good (date missing in the source copy),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S18,facts: latitude,46.2597,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S18,facts: longitude,5.6531,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S18,facts: station,Oyonnax station,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S18,facts: opened,1885-05-17,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S18,facts: status_today,open (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S20,facts: latitude,45.8361,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S20,facts: longitude,1.2675,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S20,facts: opened,1856-06-16 (first wooden station),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S20,facts: rebuilt,1929-07-02 (present station inaugurated),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S20,facts: status_today,open (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S20,facts: exterior_materials,concrete skeleton filled in with limestone,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S20,facts: exterior_materials,copper-covered metal dome,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S20,facts: exterior_materials,"clock tower (61 m or 67 m, sources differ)",(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S20,facts: country,France,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S20,facts: main_industries,porcelain,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S20,facts: main_industries,"leather shoes, gloves and bags",(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S21,facts: latitude,44.8256,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S21,facts: longitude,-0.5556,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S21,facts: station,Bordeaux-Saint-Jean station (1855: Gare du Midi),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S21,facts: town,Bordeaux,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S21,facts: country,France,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S21,facts: opened,1855 (earlier station),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S21,facts: rebuilt,1898 (present building),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S21,facts: status_today,open (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S21,facts: interior_features,"large metal train shed, 56 m wide, covering 17,000 m2",(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S22,facts: station,Latour-de-Carol-Enveitg station,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S22,facts: town,Latour-de-Carol and Enveitg,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S22,facts: country,France,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S22,facts: railroad,SNCF,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S22,facts: status_today,open (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S22,facts: use_today,change point between lines of three gauges,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S22,facts: use_today,standard gauge line to Toulouse,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S22,facts: use_today,terminus of SNCF trains (since 1967),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S23,facts: latitude,42.4431,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S23,facts: longitude,3.1636,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S23,facts: station,Cerbère station,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S23,facts: town,Cerbère,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S23,facts: country,France,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S23,facts: opened,1878,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S23,facts: status_today,open (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S23,facts: use_today,change of gauge for trains and goods to Spain,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S24,facts: country,France,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S24,facts: architect,Marius Toudoire,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S24,facts: status_today,open (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S24,facts: exterior_materials,stone from Saintes,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S24,facts: exterior_materials,26 coats of arms on the front,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S24,facts: interior_features,two main concourses at the front,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S25,facts: latitude,44.5783,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S25,facts: longitude,2.0783,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S25,facts: station,Capdenac station,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S25,facts: town,Capdenac-Gare,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S25,facts: country,France,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S25,facts: opened,1858,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S25,facts: status_today,open (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S26,facts: station,Veynes-Dévoluy station,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S26,facts: country,France,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S26,facts: opened,1875,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S26,facts: rebuilt,1885 (depot and roundhouse),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S26,facts: status_today,open (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S26,facts: main_industries,railway depot,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S27,facts: latitude,44.8900,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S27,facts: longitude,6.6325,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S27,facts: country,France,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S27,facts: status_today,open (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S28,facts: station,Chorges station,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S28,facts: town,Chorges,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S28,facts: opened,1883,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S28,facts: status_today,open (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S29,facts: station,Marseille-Saint-Charles station,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S29,facts: town,Marseille,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S29,facts: country,France,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S29,facts: architect,"Joseph-Antoine Bouvard (final building, 1893-96, photo caption); Eugène Senès (grand staircase)",(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S29,facts: opened,1848-01-08,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S29,facts: rebuilt,after the Second World War (first extension),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S29,facts: status_today,open (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S30,facts: latitude,43.9217,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S30,facts: longitude,4.7858,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S30,facts: station,Avignon TGV station,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S30,facts: town,Avignon,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S30,facts: country,France,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S30,facts: railroad,SNCF,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S30,facts: architect,SNCF architects under Jean-Marie Duthilleul,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S30,facts: opened,2001-06-10,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S30,facts: rebuilt,2013-12-15 (link line to the city station opened),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S30,facts: status_today,open (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S30,facts: exterior_materials,glazed roof,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S30,facts: exterior_materials,roof 340 m long,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S31,facts: latitude,45.7211,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S31,facts: longitude,5.0761,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S31,facts: station,Lyon Saint-Exupéry TGV station (formerly Gare de Satolas TGV),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S31,facts: town,near Lyon,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S31,facts: country,France,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S31,facts: architect,Santiago Calatrava,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S31,facts: opened,1994-07-03,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S31,facts: status_today,open (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S31,facts: exterior_materials,concrete and steel,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S32,facts: latitude,45.7672,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S32,facts: longitude,4.8597,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S32,facts: opened,"1858 (first station, Gare de Genève)",(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S32,facts: rebuilt,1908-03-29 (present station inaugurated),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S32,facts: closed,1983-06-13,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S32,facts: status_today,reused (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S32,facts: exterior_materials,crests and mosaics on the facade,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S33,facts: latitude,45.1931,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S33,facts: longitude,6.6589,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S33,facts: station,Modane station,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S33,facts: country,France,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S33,facts: opened,1871-09-17,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S33,facts: status_today,open (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S34,facts: station,Neussargues station,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S34,facts: town,Neussargues,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S34,facts: country,France,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S34,facts: opened,1866-08-16,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S34,facts: status_today,open (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S35,facts: latitude,46.3378,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S35,facts: longitude,2.5961,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S35,facts: station,Montluçon-Ville station,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S35,facts: opened,1859-11-07,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S35,facts: status_today,open (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S36,facts: railroad,Compagnie de chemins de fer départementaux (CFD),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S36,facts: status_today,open (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S36,facts: use_today,old goods hall used as a shop,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S36,facts: interior_features,"steam-age water towers, disused",(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S38,facts: latitude,45.5303,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S38,facts: longitude,2.1642,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S38,facts: station,Meymac station,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S38,facts: town,Meymac,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S38,facts: country,France,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S38,facts: status_today,open (checked 2026-12-27),(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S01,photos: B31-S01-P01,https://commons.wikimedia.org/wiki/File:Gare_de_l'Estaque.jpg,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S02,photos: B31-S02-P01,https://commons.wikimedia.org/wiki/File:Gare_de_L'Argenti%C3%A8re-les_%C3%89crins.jpg,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S03,photos: B31-S03-P01,https://commons.wikimedia.org/wiki/File:Ancienne-Gare-CP-2014.jpg,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S08,photos: B31-S08-P01,https://commons.wikimedia.org/wiki/File:Gare_de_Lexos_(82)_-_B%C3%A2timent_voyageurs_-_vue_de_face.jpg,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S10,photos: B31-S10-P01,https://commons.wikimedia.org/wiki/File:Pamiers_Gare_1.JPG,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S12,photos: B31-S12-P01,https://commons.wikimedia.org/wiki/File:Ancienne_gare_ferroviaire_de_Cauterets.JPG,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S18,photos: B31-S18-P01,https://commons.wikimedia.org/wiki/File:Gare_de_Oyonnax_(01).JPG,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S25,photos: B31-S25-P01,https://commons.wikimedia.org/wiki/File:Gare_de_Capdenac_01.JPG,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S33,photos: B31-S33-P01,https://commons.wikimedia.org/wiki/File:Parvis_de_la_gare_de_Modane_enneig%C3%A9_(d%C3%A9cembre_2017).JPG,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S34,photos: B31-S34-P01,https://commons.wikimedia.org/wiki/File:Neussargues_gare_2.jpg,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-S35,photos: B31-S35-P01,https://commons.wikimedia.org/wiki/File:Montlu%C3%A7on_gare_2.jpg,(unchanged),not reopened (Wikimedia pages not opened on 2026-12-27); to be checked another day
+B31-R20,facts: route,Andelot-en-Montagne to La Cluse,(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-R20,facts: route,Andelot-en-Montagne to La Cluse,(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-R21,facts: route,La Cluse to Bellegarde (section),(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-R21,facts: closed,1990-05-26,(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-R41,facts: route,Tulle to Ussel via Meymac,(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-R41,facts: opened,1880-09; 1881-06-05 (inaugurated),(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-R42,facts: route,Limoges to Meymac via Eymoutiers,(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-R42,facts: opened,1883-10-08 (Eymoutiers to Meymac),(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-R42,facts: opened,1881-01 (Limoges to Eymoutiers),(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S17,facts: station,La Cluse station,(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S17,facts: town,Montréal-la-Cluse,(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S17,facts: railroad,Compagnie des Dombes et des Chemins de Fer du Sud-Est (1872 concession),(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S17,facts: railroad,Paris-Lyon-Méditerranée (PLM),(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S17,facts: architect,"Lazare Mangini and Dalanzi (civil engineers, attributed)",(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S17,facts: opened,1876 (dated by a source),(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S17,facts: closed,1996-06-01,(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S17,facts: status_today,reused (2006) (checked 2026-12-27),(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S17,facts: use_today,trading company warehouse; pub (file of 2006),(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S17,facts: exterior_materials,rendered limestone rubble,(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S17,facts: exterior_materials,track-side canopy with metal frame,(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S17,facts: interior_features,former lamp room and oil store in attached blocks,(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S17,facts: architect,"Lazare Mangini and Dalanzi (civil engineers, attributed)",(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S17,facts: use_today,trading company warehouse; pub (file of 2006),(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S18,facts: town,Oyonnax,(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S18,facts: railroad,Paris-Lyon-Méditerranée (PLM),(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S18,facts: architect,Claude Bergeron and Jean-Pierre Crépel (contractors); PLM standard plan,(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S18,facts: exterior_materials,"limestone rubble walls, partly rendered",(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S18,facts: exterior_materials,machine-made tile roofs,(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S18,facts: opened,1885-05-17,(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S18,facts: architect,Claude Bergeron and Jean-Pierre Crépel (contractors); PLM standard plan,(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S18,facts: main_industries,"local plastics industry (goods shed enlarged for it, undated)",(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S19,facts: station,Martignat station,(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S19,facts: town,Martignat,(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S19,facts: railroad,Paris-Lyon-Méditerranée (PLM),(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S19,facts: architect,Claude Bergeron and Jean-Pierre Crépel (contractors),(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S19,facts: opened,1883-1885 (built),(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S19,facts: closed,second half of the 20th century,(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S19,facts: status_today,reused (2006) (checked 2026-12-27),(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S19,facts: use_today,private house (since the sale of 1992),(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S19,facts: exterior_materials,rendered limestone rubble with visible cut stone,(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S19,facts: exterior_materials,machine-made tile roof,(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S19,facts: architect,Claude Bergeron and Jean-Pierre Crépel (contractors),(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S24,facts: rebuilt,"2023 (Hall 1 refitted, glass canopy restored)",(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S24,facts: rebuilt,"2023 (Hall 1 refitted, glass canopy restored)",(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S24,facts: status_today,open (checked 2026-12-27),(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S38,facts: railroad,built by the Clermont-Tulle company and the State; run by the Compagnie d'Orléans (1883-),(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S38,facts: opened,1880-09,(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S38,facts: main_industries,"livestock markets, amid cattle-raising cantons (1870s-1880s)",(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S38,facts: railroad,built by the Clermont-Tulle company and the State; run by the Compagnie d'Orléans (1883-),(unchanged),"quote confirmed in the PDF text by fetch, not seen in the browser"
+B31-S17,use_today,trading company warehouse; pub (file of 2006),food and bazaar goods warehouse; house; sign-making firm; SNCF store (file of 2006),"""Pub"" is part of the name of a sign-making firm (Deji Pub), not a pub"
+B31-S17,facts: use_today,Pub et dépôt de la SNCF dans l'entrepôt.,(row removed),"""Pub"" is part of the name of a sign-making firm (Deji Pub), not a pub"
+B31-S17,facts: use_today (value),trading company warehouse; pub (file of 2006),food and bazaar goods warehouse; house; sign-making firm; SNCF store (file of 2006),"""Pub"" is part of the name of a sign-making firm (Deji Pub), not a pub"
+B31-S17,facts: use_today,(new row),food and bazaar goods warehouse; house; sign-making firm; SNCF store (file of 2006),"""Pub"" is part of the name of a sign-making firm (Deji Pub), not a pub"
+B31-S17,opened,1876 (dated by a source),1877-03-29 (line from Bourg-en-Bresse); 1876 (built),1876 is the building date; the register gives the opening of the line
+B31-S17,facts: opened (value),1876 (dated by a source),1877-03-29 (line from Bourg-en-Bresse); 1876 (built),1876 is the building date
+B31-S17,facts: opened,(new row),1877-03-29 (line from Bourg-en-Bresse); 1876 (built),opening date read on the opened register page
+B31-S17,summary,"La Cluse station is dated 1876 and stands on the line from Andelot-en-Montagne. It closed on 1 June 1996, and the buildings were sold for other uses.","La Cluse station was built in 1876, and the line from Bourg-en-Bresse opened on 29 March 1877. It closed on 1 June 1996, and the buildings were sold for other uses.",matches the corrected opening

@@ -124,3 +124,7 @@ The checker: change the batch files directly, log each change in batch-NN-check.
 - Up to 40 stations. Finish and save each station before starting the next, so a partly done batch is still usable. Never pad. If usage is running short, stop adding stations and send what is saved to the check.
 - Helpers write to work/batch-NN/ (one file set per helper); merge into the batch files, then delete the part CSVs before the check. Keep their decisions notes.
 Claim as in spec.md run notes. Keep your progress.csv row's time fresh at least hourly. After research, a fresh helper that did no research runs the full check in spec.md and writes batch-NN-check.csv; only then set done.
+
+## Added Dec 27
+- No mirrors or copies of Wikipedia or Commons (for example franco.wiki). No Flickr search pages (Flickr's robots file disallows them); a single photo page found by a web search is fine.
+- Wikimedia has refused often: space its pages 150-180 seconds apart and stop using it for the day after a third refusal.

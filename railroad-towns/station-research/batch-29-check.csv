@@ -1,0 +1,398 @@
+id,field,old value,new value,reason
+B29-S12,facts: country: exact_quote,entre Chile y sus países fronterizos,DIARIO OFICIAL DE LA REPUBLICA DE CHILE,quote did not place the station in Chile; the gazette header does
+B29-S12,facts: country: english_translation,between Chile and its neighbouring countries,Official Gazette of the Republic of Chile,quote did not place the station in Chile; the gazette header does
+B29-S12,facts: exterior_materials,,vertical timber boards on the outside walls,added from the reopened page
+B29-S12,facts: exterior_materials,,hipped mansard-type roof covered with metal sheets (2026),added from the reopened page
+B29-S12,exterior_materials,timber frame (roble pellín structure),timber frame (roble pellín structure); vertical timber boards on the outside walls; hipped mansard-type roof covered with metal sheets (2026),two facts added from the decree
+B29-S13,facts: exterior_materials,,original outside cladding of vertical timber boards,added from the reopened page
+B29-S13,exterior_materials,native timber throughout,native timber throughout; original outside cladding of vertical timber boards,fact added from the decree
+B29-S07,facts: country: value,Chile,Chile,quote from a regional notebook did not name the station
+B29-S07,facts: country: source_link,https://www.monumentos.gob.cl/sites/default/files/2024-12/Patrimonio%20Ferroviario%20O_Higgins_Apuntes_0.pdf,https://en.wikipedia.org/wiki/Estaci%C3%B3n_Pichilemu,quote from a regional notebook did not name the station
+B29-S07,facts: country: source_type,heritage register,Wikipedia,quote from a regional notebook did not name the station
+B29-S07,facts: country: exact_quote,La expansión ferroviaria en Chile de fines del siglo XIX,"was a railway station in Pichilemu, Chile",quote from a regional notebook did not name the station
+B29-S07,facts: country: english_translation,The railway expansion in Chile of the end of the 19th century,,quote from a regional notebook did not name the station
+B29-S07,facts: opened,,"about 1925 (building, per Wikipedia)",added from the reopened page
+B29-S07,opened,1926-01-05 (service from San Fernando),"about 1925 (building, per Wikipedia); 1926-01-05 (service from San Fernando)",building date on the cited page had been missed
+B29-S07,facts: closed: value,1986-03-09 (service),1986-03-09 (service),value now says which service
+B29-S07,facts: closed,,"1995 (freight, per Wikipedia)",added from the reopened page
+B29-S07,closed,1986-03-09 (service),"1986-03-09 (service); 1995 (freight, per Wikipedia)",freight end date on the cited page had been missed
+B29-R04,facts: closed,,"1995 (freight, per Wikipedia)",added from the reopened page
+B29-R04,routes: closed,1986-03-09,"1986-03-09; 1995 (freight, per Wikipedia)",freight end date on the cited page had been missed
+B29-S23,facts: country: exact_quote,que comparten Bolivia y Perú,"Unos centenarios rieles, testigos de la terminal boliviana ideada por Eiffel",quote said only that Bolivia and Peru share the lake; the headline calls the terminal Bolivian
+B29-S23,facts: country: english_translation,which Bolivia and Peru share,"Some hundred-year-old rails, witnesses of the Bolivian terminal conceived by Eiffel",quote said only that Bolivia and Peru share the lake; the headline calls the terminal Bolivian
+B29-S24,facts: country: exact_quote,La primera Estación de Trenes funcionó en el antiguo predio de la Estación de Bolivian Railway,la Empresa de Ferrocarriles de Bolivia alquiló los predios,quote named only the Bolivian Railway company
+B29-S24,facts: country: english_translation,The first Railway Station worked on the old site of the Bolivian Railway Station,the Railway Company of Bolivia rented the premises,quote named only the Bolivian Railway company
+B29-S24,facts: opened,,"about 1958 (first used, ten years after 1948)",the cited article says when the building was first used; it had been missed
+B29-S24,facts: opened: value,1964-10-06,1964-10-06 (created by decree),the article calls this the creation of the station by decree
+B29-S25,facts: main_industries: year,1975,1970s,mid 1970s is not the single year 1975
+B29-S27,facts: station: exact_quote,The locked workshops contained the 3 locos in good condition whilst the open shed contained the other 3.,"In the works at Guaqui, both Alco No. 6 and Peckett No. 5 appeared to have been recently steamed",quote did not name Guaqui
+B29-S27,facts: station: value,Guaqui station,Guaqui station (railway terminus and works),quote did not name Guaqui
+B29-S24,facts: rebuilt,,2023-09-11 (restored station handed over),added from a page opened live (article of 12 September 2023)
+B29-S24,rebuilt,,2023-09-11 (restored station handed over),added with a quote from a page opened live
+B29-S24,facts: use_today,being restored for the metropolitan train (2023) | la rehabilitación del edificio,removed,out of date: the restored station was handed over in September 2023
+B29-S24,facts: use_today,,"station of the metropolitan train, with shops and a food court (2023)",replaces the out-of-date restoration note
+B29-S24,use_today,being restored for the metropolitan train (2023),"station of the metropolitan train, with shops and a food court (2023)",out of date: the restored station was handed over in September 2023
+B29-S24,facts: use_today,,shops and food court in the restored station (2023),added from the reopened page
+B29-S24,facts: station,,San Antonio station (name used in 2023),added from the reopened page
+B29-S24,station,Estación Central de Cochabamba,Estación Central de Cochabamba (San Antonio station),the 2023 article uses the San Antonio name
+B29-S24,facts: status_today,,open (checked 2026-12-27),added from the reopened page
+B29-S24,status_today,,open (checked 2026-12-27),the restored station came back into rail use in September 2023
+B29-S24,opened,1964-10-06; 1948 (building finished),"1948 (building finished); about 1958 (first used, ten years after 1948); 1964-10-06 (created by decree)",order and wording follow the article
+B29-S24,summary,"Cochabamba's Estación Central, finished in 1948 and opened in 1964, has a large main hall with stained glass, a balconied front and a tower. Main-line service ended in 1996, and in 2023 the building was being restored for the city's metropolitan train.","Cochabamba's Estación Central, also called San Antonio, was finished in 1948, came into use about ten years later and was formally created in 1964; it has a large main hall with stained glass, a balconied front and a tower. Main-line service ended in 1996, and the restored station was handed over on 11 September 2023 for the city's metropolitan train.",follows the corrected facts
+B29-S06,facts: latitude,,-33.4322,position given on the station article itself
+B29-S06,latitude,,-33.4322,position given on the station article itself
+B29-S06,facts: longitude,,-70.6546,position given on the station article itself
+B29-S06,longitude,,-70.6546,position given on the station article itself
+B29-S06,facts: opened: exact_quote,"May 12, 1912","The official inauguration of the station took place on May 12, 1912",quote now carries the whole statement
+B29-S06,facts: closed: exact_quote,Estación Mapocho was decommissioned,"In 1987, the Empresa de Ferrocarriles del Estado (Chile's State Railroad Company or EFE) stopped the remodeling works and Estación Mapocho was decommissioned.",quote now carries the year
+B29-S06,facts: railroad,,Empresa de los Ferrocarriles del Estado (EFE),railway on the cited page had been missed
+B29-S06,railroad,,Empresa de los Ferrocarriles del Estado (EFE),railway on the cited page had been missed
+B29-S06,facts: architect,,"Haine Saint Pierre, Belgium (built the steel structure)",builder on the cited page had been missed
+B29-S06,architect,Emilio Jéquier,"Emilio Jéquier; Haine Saint Pierre, Belgium (built the steel structure)",builder on the cited page had been missed
+B29-S06,build notes: footprint_and_size,,"280 metres long, 17 metres high (Wikipedia)",figure given on the cited station article
+B29-R09,facts: closed: exact_quote,The transport service of passengers stopped working in the year of 1995.,"The transport service of passengers stopped working in the year of 1995, but nine times a year, tourist trips are developed",full stop was added to a cut sentence; tourist trips continue
+B29-R09,facts: closed: value,1995 (passenger service),1995 (regular passenger service),full stop was added to a cut sentence; tourist trips continue
+B29-R09,routes: closed,1995 (passenger service),1995 (regular passenger service),the source says tourist trips still run
+B29-S26,facts: use_today,,rail bus to Charaña (2026),stronger proof of regular trains than one special train
+B29-S26,facts: status_today,,open (checked 2026-12-27),stronger proof of regular trains than one special train
+B29-S26,use_today,boarding point for the Tren Carnavalero to Oruro (2026),boarding point for the Tren Carnavalero to Oruro (2026); rail bus to Charaña (2026),added from a reopened page
+B29-S30,facts: use_today: exact_quote,es un vehículo Nissan modelo 1960 adaptado a la vía férrea,"Inicialmente, el bus carril operará los domingos de cada mes, con partida desde la estación de Vila Vila, a las 6:00, con destino a Aiquile",quote must support the use
+B29-S30,facts: use_today: english_translation,it is a 1960 model Nissan vehicle adapted to the railway track,"At first the rail bus will run on Sundays each month, leaving Vila Vila station at 6:00 for Aiquile",quote must support the use
+B29-S25,facts: station: exact_quote,Estación de Uyuni durante la Guerra del Chaco.,llegaban a la estación de Uyuni en su trayecto a las desérticas arenas del Chaco,old quote was a slide caption that does not show in the page text
+B29-S25,facts: station: english_translation,Uyuni Station during the Chaco War.,they came to Uyuni station on their way to the desert sands of the Chaco,old quote was a slide caption that does not show in the page text
+B29-S25,facts: local_customs,,"women of the Liga Patriótica de Mujeres gave bread, coffee, coca and cigarettes to soldiers on passing trains (Chaco War, 1932-1935)",station custom on the cited page had been missed
+B29-S25,local_customs,,"women of the Liga Patriótica de Mujeres gave bread, coffee, coca and cigarettes to soldiers on passing trains (Chaco War, 1932-1935)",station custom on the cited page had been missed
+B29-S20,facts: station: source_link,https://elbuho.pe/2023/09/memoria-itinerante-el-ferrocarril-del-sur-y-arequipa/,https://diariocorreo.pe/edicion/arequipa/correo-te-lleva-de-paseo-la-estacion-ferroviaria-de-arequipa-joya-arquitectonica-del-siglo-xix-fotos-y-video-noticia/,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S20,facts: station: exact_quote,se optó por localizarlo en su actual emplazamiento,la Estación ferroviaria de Arequipa se erige como uno de los símbolos más importantes de la ciudad,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S20,facts: station: english_translation,it was decided to place it on its present site,the Railway Station of Arequipa stands as one of the most important symbols of the city,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S20,facts: station: year,,2025,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S20,facts: town: source_link,https://elbuho.pe/2023/09/memoria-itinerante-el-ferrocarril-del-sur-y-arequipa/,https://diariocorreo.pe/edicion/arequipa/correo-te-lleva-de-paseo-la-estacion-ferroviaria-de-arequipa-joya-arquitectonica-del-siglo-xix-fotos-y-video-noticia/,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S20,facts: town: exact_quote,"precisamente a partir de 1871, cuando se inauguró la ruta Arequipa Mollendo","ubicado en la Av. Tacna y Arica Nro. 200, en el Cercado de Arequipa","elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S20,facts: town: english_translation,"precisely from 1871, when the Arequipa-Mollendo route was opened","located at 200 Tacna y Arica avenue, in the Cercado of Arequipa","elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S20,facts: town: year,1871,2025,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S20,facts: country: source_link,https://elbuho.pe/?p=328841,https://cdn.www.gob.pe/uploads/document/file/2519601/Menu_%20Historia%20_%20Municipalidad%20Provincial%20de%20Islay.pdf.pdf#page=1,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S20,facts: country: source_type,newspaper,council,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S20,facts: country: exact_quote,los ferrocarriles del sur del Perú,es una de las ocho que conforman el departamento de Arequipa en el Sur del Perú,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S20,facts: country: english_translation,the railways of the south of Peru,is one of the eight that make up the department of Arequipa in the south of Peru,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S20,facts: railroad: value,Ferrocarril del Sur (Arequipa-Mollendo),Ferrocarril Trasandino (2025),"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S20,facts: railroad: source_link,https://elbuho.pe/2023/09/memoria-itinerante-el-ferrocarril-del-sur-y-arequipa/,https://diariocorreo.pe/edicion/arequipa/correo-te-lleva-de-paseo-la-estacion-ferroviaria-de-arequipa-joya-arquitectonica-del-siglo-xix-fotos-y-video-noticia/,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S20,facts: railroad: exact_quote,"precisamente a partir de 1871, cuando se inauguró la ruta Arequipa Mollendo",llegó hasta la estación del Ferrocarril Trasandino,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S20,facts: railroad: english_translation,"precisely from 1871, when the Arequipa-Mollendo route was opened",went to the station of the Ferrocarril Trasandino,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S20,facts: railroad: year,1871,2025,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S20,railroad,Ferrocarril del Sur (Arequipa-Mollendo),Ferrocarril Trasandino (2025),"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S20,facts: main_industries,"wool processing and export | la producción, procesamiento y exportación de la lana",removed,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S20,main_industries,wool processing and export,,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S20,facts: shipped_out,"sheep wool and later alpaca wool | la lana, inicialmente de oveja, y más tarde de alpaca",removed,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S20,shipped_out,sheep wool and later alpaca wool,,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S20,facts: interior_features,,turntable (rotonda) that one person could turn with a locomotive on it (beside the offices),added from the reopened page
+B29-S20,interior_features,,turntable (rotonda) that one person could turn with a locomotive on it (beside the offices),added from the reopened page
+B29-S20,summary,"Arequipa station was built around 1871 for the railway from the coast at Mollendo, with a system that mixed metal parts and timber. The city became a centre of wool processing and export.","Arequipa station was built around 1871 in the balloon-frame style, with a system that mixed metal parts and timber. It stands on Tacna y Arica avenue and has a turntable that one person could use to turn a locomotive.",follows the facts that could be reopened
+B29-S21,facts: station: value,Mollendo station,Mollendo station (end of the railway from Arequipa),"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: station: source_link,https://elbuho.pe/?p=328841,https://cdn.www.gob.pe/uploads/document/file/2519601/Menu_%20Historia%20_%20Municipalidad%20Provincial%20de%20Islay.pdf.pdf#page=2,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: station: source_type,newspaper,council,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: station: exact_quote,el puerto inicial de los ferrocarriles del sur del Perú,"se declara el puerto de Mollendo, como término provisional del ferrocarril","elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: station: english_translation,the starting port of the railways of the south of Peru,the port of Mollendo is declared the provisional end of the railway,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: station: year,,1871,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: town: source_link,https://elbuho.pe/2023/09/memoria-itinerante-el-ferrocarril-del-sur-y-arequipa/,https://cdn.www.gob.pe/uploads/document/file/2519601/Menu_%20Historia%20_%20Municipalidad%20Provincial%20de%20Islay.pdf.pdf#page=1,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: town: source_type,newspaper,council,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: town: exact_quote,"precisamente a partir de 1871, cuando se inauguró la ruta Arequipa Mollendo",Su capital es la ciudad de Mollendo,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: town: english_translation,"precisely from 1871, when the Arequipa-Mollendo route was opened",Its capital is the city of Mollendo,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: town: year,1871,,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: country: source_link,https://elbuho.pe/?p=328841,https://cdn.www.gob.pe/uploads/document/file/2519601/Menu_%20Historia%20_%20Municipalidad%20Provincial%20de%20Islay.pdf.pdf#page=1,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: country: source_type,newspaper,council,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: country: exact_quote,los ferrocarriles del sur del Perú,es una de las ocho que conforman el departamento de Arequipa en el Sur del Perú,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: country: english_translation,the railways of the south of Peru,is one of the eight that make up the department of Arequipa in the south of Peru,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: railroad: value,Ferrocarril de Arequipa (Ferrocarril del Sur),Arequipa-Mollendo railway,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: railroad: source_link,https://elbuho.pe/?p=328841,https://cdn.www.gob.pe/uploads/document/file/2519601/Menu_%20Historia%20_%20Municipalidad%20Provincial%20de%20Islay.pdf.pdf#page=2,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: railroad: source_type,newspaper,council,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: railroad: exact_quote,Inaugurado el Ferrocarril de Arequipa el último día del año de 1870,"La vía férrea de Arequipa a Mollendo de 172 km., de longitud","elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: railroad: english_translation,The Arequipa Railway opened on the last day of the year 1870,"The railway from Arequipa to Mollendo, 172 km long","elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,railroad,Ferrocarril de Arequipa (Ferrocarril del Sur),Arequipa-Mollendo railway,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: opened: value,1870-12-31 (railway),1870-12-24 (railway finished),"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: opened: source_link,https://elbuho.pe/?p=328841,https://cdn.www.gob.pe/uploads/document/file/2519601/Menu_%20Historia%20_%20Municipalidad%20Provincial%20de%20Islay.pdf.pdf#page=2,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: opened: source_type,newspaper,council,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: opened: exact_quote,Inaugurado el Ferrocarril de Arequipa el último día del año de 1870,quedó terminada el 24 de diciembre de 1870,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: opened: english_translation,The Arequipa Railway opened on the last day of the year 1870,was finished on 24 December 1870,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,opened,1870-12-31 (railway),1870-12-24 (railway finished),"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: main_industries: value,seaport for exports and imports,seaport (goods landed here instead of Islay from January 1871),"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: main_industries: year,,1871,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: main_industries: source_link,https://elbuho.pe/?p=328841,https://cdn.www.gob.pe/uploads/document/file/2519601/Menu_%20Historia%20_%20Municipalidad%20Provincial%20de%20Islay.pdf.pdf#page=2,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: main_industries: source_type,newspaper,council,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: main_industries: exact_quote,"Puerta de entrada, llave maestra del comercio de exportación e importación","clausurando el puerto de Islay para el arribo de mercaderías, debiendo por consiguiente arribar al puerto de Mollendo","elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: main_industries: english_translation,"Entrance door, master key of the export and import trade","closing the port of Islay to the arrival of goods, which therefore had to come in at the port of Mollendo","elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,main_industries,seaport for exports and imports,seaport (goods landed here instead of Islay from January 1871),"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: exterior_materials,"timber (early stores and camp) | varias construcciones de madera: almacenes, campamento y la línea",removed,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,exterior_materials,timber (early stores and camp),,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S21,facts: local_customs,,"town anniversary on 6 January, the date of the 1871 decrees that made it the end of the railway",added from the reopened page
+B29-S21,local_customs,,"town anniversary on 6 January, the date of the 1871 decrees that made it the end of the railway",added from the page used to re-source this station
+B29-S21,summary,"Mollendo was the seaport end of the railway to Arequipa, opened on the last day of 1870. It began with wooden stores and a camp, and grew into a main port for exports and imports.","Mollendo was the port at the end of the 172 km railway to Arequipa, whose track was finished on 24 December 1870. Decrees of 6 January 1871 made it the provisional end of the line and moved the landing of goods there from Islay.",follows the facts that could be opened
+B29-R11,facts: route: source_link,https://elbuho.pe/2023/09/memoria-itinerante-el-ferrocarril-del-sur-y-arequipa/,https://cdn.www.gob.pe/uploads/document/file/2519601/Menu_%20Historia%20_%20Municipalidad%20Provincial%20de%20Islay.pdf.pdf#page=2,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-R11,facts: route: source_type,newspaper,council,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-R11,facts: route: year,1871,,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-R11,facts: route: exact_quote,"precisamente a partir de 1871, cuando se inauguró la ruta Arequipa Mollendo","La vía férrea de Arequipa a Mollendo de 172 km., de longitud","elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-R11,facts: route: english_translation,"precisely from 1871, when the Arequipa-Mollendo route was opened","The railway from Arequipa to Mollendo, 172 km long","elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-R11,facts: railroad,Ferrocarril de Arequipa | Inaugurado el Ferrocarril de Arequipa el último día del año de 1870,removed,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-R11,routes: railroad,Ferrocarril de Arequipa,,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-R11,facts: opened,"1871 (per El Búho, 2023) | precisamente a partir de 1871, cuando se inauguró la ruta Arequipa Mollendo",removed,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-R11,facts: opened: value,1870-12-31,1870-12-24 (finished),"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-R11,facts: opened: source_link,https://elbuho.pe/?p=328841,https://cdn.www.gob.pe/uploads/document/file/2519601/Menu_%20Historia%20_%20Municipalidad%20Provincial%20de%20Islay.pdf.pdf#page=2,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-R11,facts: opened: source_type,newspaper,council,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-R11,facts: opened: exact_quote,Inaugurado el Ferrocarril de Arequipa el último día del año de 1870,quedó terminada el 24 de diciembre de 1870,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-R11,facts: opened: english_translation,The Arequipa Railway opened on the last day of the year 1870,was finished on 24 December 1870,"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-R11,routes: opened,"1870-12-31; 1871 (per El Búho, 2023)",1870-12-24 (finished),"elbuho.pe refused the browser (""Your request was blocked""), so its facts were re-sourced or removed"
+B29-S32,facts: latitude,,-2.2014,position given on the station article itself
+B29-S32,latitude,,-2.2014,position given on the station article itself
+B29-S32,facts: longitude,,-78.8478,position given on the station article itself
+B29-S32,longitude,,-78.8478,position given on the station article itself
+B29-S32,facts: railroad: exact_quote,operated by the Empresa de Ferrocarriles Ecuatorianos.,"Between 2013 and 2020, it was also on the route between Quito and Guayaquil, operated by the Empresa de Ferrocarriles Ecuatorianos.",quote now carries the years
+B29-S14,facts: opened: exact_quote,fueron puestos en servicio para transporte de público el 1 de enero de 1855,La estación y el ferrocarril Tacna-Arica fueron puestos en servicio para transporte de público el 1 de enero de 1855,quote now names the station
+B29-S14,facts: opened: english_translation,they were put in service for public transport on 1 January 1855,The Tacna-Arica station and railway were put in service for public transport on 1 January 1855,quote now names the station
+B29-R08,facts: opened: exact_quote,fueron puestos en servicio para transporte de público el 1 de enero de 1855,La estación y el ferrocarril Tacna-Arica fueron puestos en servicio para transporte de público el 1 de enero de 1855,quote now names the railway
+B29-R08,facts: opened: english_translation,they were put in service for public transport on 1 January 1855,The Tacna-Arica station and railway were put in service for public transport on 1 January 1855,quote now names the railway
+B29-S14,facts: status_today: year,2026,2025,1978 opening does not prove present use; opening hours in the 2025 article do
+B29-S14,facts: status_today: exact_quote,El Museo Ferroviario de Tacna fue inaugurado el 27 de agosto de 1978,"El horario de atención al Museo Ferroviario Nacional de Tacna es de martes a sábado, de 08:30 a.m. a 04:00 p.m.",1978 opening does not prove present use; opening hours in the 2025 article do
+B29-S14,facts: status_today: english_translation,The Tacna Railway Museum was opened on 27 August 1978,"The Tacna National Railway Museum is open Tuesday to Saturday, 08:30 to 16:00.",1978 opening does not prove present use; opening hours in the 2025 article do
+B29-S14,facts: interior_features,,"foundry room with two furnaces for casting iron and bronze parts (museum, 2025)",added from the reopened page
+B29-S14,interior_features,"three locomotives, three coaches, three railcars and the clock tower (restored)","three locomotives, three coaches, three railcars and the clock tower (restored); foundry room with two furnaces for casting iron and bronze parts (museum, 2025)",added from the reopened page
+B29-S14-P01,photos: license,not stated,© 2025 Agencia Peruana de Noticias. Todos los derechos reservados.,the page footer states the rights
+B29-S14-P01,photos: year_taken,2025,,"page gives only the article date (31 July 2025), not the photo year"
+B29-S20-P01,photos: year_taken,2025,,"page gives only the article date (26 April 2025), not the photo year"
+B29-S20-P02,photos: year_taken,2025,,"page gives only the article date (26 April 2025), not the photo year"
+B29-S20-P03,photos: year_taken,2025,,"page gives only the article date (26 April 2025), not the photo year"
+B29-S20-P01,photos: other_details,hanging black sign PERURAIL; blue ticket or notice sign by the iron gate; year is that of the article,"hanging black sign PERURAIL; blue ticket or notice sign by the iron gate; undated picture, article of 26 April 2025",wording follows the emptied year
+B29-S20-P02,photos: other_details,grey block paving; brown base boards; year is that of the article,"grey block paving; brown base boards; undated picture, article of 26 April 2025",wording follows the emptied year
+B29-S20-P03,photos: other_details,flatbed truck in front; not the passenger building; year is that of the article,"flatbed truck in front; not the passenger building; undated picture, article of 26 April 2025",wording follows the emptied year
+B29-S14-P01,photos: other_details,"Peruvian flag on a tall pole, oval garden bed with brick edge, trees in red tubs, paved platform with bollards at right; year is that of the article","Peruvian flag on a tall pole, oval garden bed with brick edge, trees in red tubs, paved platform with bollards at right; undated picture, article of 31 July 2025",wording follows the emptied year
+B29-S15,facts: architect,,Rafael Marquina,architect on the cited page had been missed
+B29-S15,architect,,Rafael Marquina,architect on the cited page had been missed
+B29-S15,facts: opened,,1912-10-12 (opened),exact date on the cited page had been missed
+B29-S15,opened,1912 (present building finished),1912 (present building finished); 1912-10-12 (opened),exact date on the cited page had been missed
+B29-S15,facts: exterior_materials,,Ionic and Doric columns,added from the reopened page
+B29-S15,exterior_materials,reinforced concrete,reinforced concrete; Ionic and Doric columns,added from the reopened page
+B29-S15,facts: use_today,,"tourist trains to Huancayo, some days from April to November (2018)",added from the reopened page
+B29-S15,use_today,Casa de la Literatura Peruana (2026),"Casa de la Literatura Peruana (2026); tourist trains to Huancayo, some days from April to November (2018)",added from the reopened page
+B29-S15,summary,"Desamparados, beside the Government Palace in Lima, was the station of the Ferrocarril Central, and its present building was finished in 1912. It now houses the Casa de la Literatura Peruana, with fine stained glass and wooden benches.","Desamparados, behind the Government Palace in Lima, was designed by Rafael Marquina for the Ferrocarril Central and opened on 12 October 1912. It now houses the Casa de la Literatura Peruana, with fine stained glass and wooden benches.",follows the added facts
+B29-R09,facts: opened: english_translation,and in 1908 the station in Huancayo,and in 1908 at the station in Huancayo,translation corrected
+B29-S18,facts: shipped_in: year,,1940s,the page dates the refining complex to the 1940s
+B29-S18,facts: shipped_in: value,ore from the mining centres of the central highlands (for refining),"ore from the mining centres of the central highlands (for refining, from the 1940s)",the page dates the refining complex to the 1940s
+B29-S18,shipped_in,ore from the mining centres of the central highlands (for refining),"ore from the mining centres of the central highlands (for refining, from the 1940s)",the page dates the refining complex to the 1940s
+B29-S14,facts: use_today,,ticket office and starting point of the train to Arica (2022),added from the reopened page
+B29-S14,use_today,railway museum (since 1978),railway museum (since 1978); ticket office and starting point of the train to Arica (2022),added from the reopened page
+B29-R08,facts: status_today: year,,2025,year of the article added
+B29-R08,facts: status_today: exact_quote,el segundo más antiguo del Perú que está aún en servicio,el segundo más antiguo del Perú que está aún en servicio,year of the article added
+B29-S19,"facts: source_link (7 rows, with B29-R10)",https://andina.pe/agencia/noticia-presidenta-fujimori-dio-reinicio-a-operaciones-del-tren-macho-1097213.aspx,https://andina.pe/agencia/noticia-presidenta-reinicia-operaciones-del-tren-macho-y-anuncia-rehabilitacion-tramo-de-via-1097213.aspx,page moved; final address after the redirect
+B29-S19,facts: use_today: value,"passenger trains to Cuenca, restarted after a one-year stoppage (2026-10)","passenger trains to Cuenca on Mondays, restarted after a one-year stoppage (2026-10)",service pattern on the page
+B29-S19,use_today,"passenger trains to Cuenca, restarted after a one-year stoppage (2026-10)","passenger trains to Cuenca on Mondays, restarted after a one-year stoppage (2026-10)",service pattern on the page
+B29-S19,facts: use_today,,Monday departures on the Chilca-Cuenca section (2026-10),added from the reopened page
+B29-S19,facts: shipped_out,,produce the villagers along the line take to market (2026),added from the reopened page
+B29-S19,facts: shipped_out,produce the villagers along the line take to market (2026) | Su retorno permitirá a los pobladores trasladarse por motivos laborales y llevar sus productos a los mercados para comercializarlos.,removed,"the page speaks of villages along the line, not of goods loaded at this station"
+B29-S15,facts: exterior_materials: exact_quote,reinforced concrete,In the process of its construction modern materials and techniques were used such as reinforced concrete and expanded metal.,two words alone do not support the value
+B29-S15,facts: interior_features,,stained-glass skylight in the Art Nouveau style,added from the reopened page
+B29-S15,interior_features,stained glass (2026); wooden benches (2026); Mario Vargas Llosa library (2026),stained glass (2026); stained-glass skylight in the Art Nouveau style; wooden benches (2026); Mario Vargas Llosa library (2026),added from the reopened page
+B29-S15,build notes: floors,2,3 (Wikipedia); 2 seen in the picture,the station article says three-storey
+B29-S28,facts: interior_features: exact_quote,Swiss-made 'diesel crocodiles',from vintage passenger carriages that offer a glimpse into the lives of ordinary miners and railway workers,quote covers both items now
+B29-S28,facts: latitude,-18.1667 | 18°10′S 67°1′W,removed,"position of the town, not of the station"
+B29-S28,latitude,-18.1667,,"position of the town, not of the station"
+B29-S28,facts: longitude,-67.0167 | 18°10′S 67°1′W,removed,"position of the town, not of the station"
+B29-S28,longitude,-67.0167,,"position of the town, not of the station"
+B29-S28,facts: interior_features,,Swiss-made diesel locomotives in the museum (2024),added from the reopened page
+B29-S28,facts: interior_features: value,museum with vintage passenger carriages and diesel locomotives (2024),vintage passenger carriages in the museum (2024),split into two facts
+B29-S28-P01,photos: year_taken,2024,,only the article date (11 May 2024) is known
+B29-S28-P02,photos: year_taken,2024,,only the article date (11 May 2024) is known
+B29-S31,facts: interior_features,,bronze departure bell kept in the boarding area (2011),added from the reopened page
+B29-S31,build notes: footprint_and_size,,"17,856 square metres in all, five blocks round a central yard (El Comercio, 2011)",stated on the reopened page
+B29-S37,facts: closed: value,1998 (trains stopped until the rebuilding),1998 (no trains until 2018-03-03),trains did not come back with the 2014 rebuilding but on 3 March 2018
+B29-S37,facts: closed: exact_quote,Desde 1998 el tren no llegaba a la estación de Milagro,"Desde 1998 el tren no llegaba a la estación de Milagro, ubicada en la calle García Moreno, entre 9 de Octubre y Pedro Carbo.",trains did not come back with the 2014 rebuilding but on 3 March 2018
+B29-S37,facts: closed: english_translation,Since 1998 the train had not come to Milagro station,"Since 1998 the train had not reached Milagro station, in García Moreno street between 9 de Octubre and Pedro Carbo.",trains did not come back with the 2014 rebuilding but on 3 March 2018
+B29-S37,facts: closed,,1998 (no trains until 2018-03-03),added from the reopened page
+B29-S37,closed,1998 (trains stopped until the rebuilding),1998 (no trains until 2018-03-03),trains did not come back with the 2014 rebuilding but on 3 March 2018
+B29-S37,facts: status_today,,abandoned (checked 2026-12-27),added from the reopened page
+B29-S37,status_today,,abandoned (checked 2026-12-27),reported in April 2022; no later report found by the research
+B29-S37,facts: use_today,,"none, building stripped (April 2022)",added from the reopened page
+B29-S37,use_today,,"none, building stripped (April 2022)",added from the reopened page
+B29-S37,summary,"Milagro station, in Guayas province, worked from 1920, and trains stopped coming in 1998. It was rebuilt in 2014 for the tourist route called Tren de la Dulzura.","Milagro station, in Guayas province, worked from 1920; trains stopped coming in 1998 and returned on 3 March 2018, after the station had been rebuilt in 2014. By April 2022 a newspaper found it abandoned and stripped.",rewritten from the corrected facts
+B29-S37-P01,photos: year_taken,2022,,only the article date (25 April 2022) is known
+B29-S37-P02,photos: year_taken,2022,,only the article date (25 April 2022) is known
+B29-S31,facts: use_today,historic complex with signs of neglect (2026) | complejo ferroviario de Chimbacalle comenzó a mostrar signos de abandono,removed,"the sentence refers to the years after 2020, not to the present use"
+B29-S31,facts: use_today,,occasional fairs inside the station (2026),added from the reopened page
+B29-S31,facts: status_today,,reused (checked 2026-12-27),added from the reopened page
+B29-S31,facts: closed,,2020 (state railway company put into liquidation),added from the reopened page
+B29-S31,facts: opened,,1908 (opened by President Eloy Alfaro),added from the reopened page
+B29-S31,use_today,historic complex with signs of neglect (2026),occasional fairs inside the station (2026),added from the reopened page
+B29-S31,status_today,,reused (checked 2026-12-27),added from the reopened page
+B29-S31,closed,,2020 (state railway company put into liquidation),added from the reopened page
+B29-S31,opened,1908-06-25 (first locomotive),1908-06-25 (first locomotive); 1908 (opened by President Eloy Alfaro),added from the reopened page
+B29-S31,interior_features,five blocks around a central yard with the platforms (2011); colourful period ceramic at the main entrance (2011); former stores for potatoes and other railway goods,five blocks around a central yard with the platforms (2011); colourful period ceramic at the main entrance (2011); former stores for potatoes and other railway goods; bronze departure bell kept in the boarding area (2011),added from the reopened page
+B29-S31,summary,"Chimbacalle is Quito's station on the railway from Durán on the coast, reached by the first locomotive on 25 June 1908. Its adobe and timber blocks with tiled roofs stand around a central yard, and it was restored in 2011 but showed signs of neglect by March 2026.","Chimbacalle is Quito's station on the railway from Durán on the coast, reached by the first locomotive on 25 June 1908. Its adobe and timber blocks were restored by April 2011, the railway company was put into liquidation in 2020, and occasional fairs were held there in 2026.",rewritten from the corrected facts
+B29-S31-P01,photos: year_taken,2026,,only the article date (8 March 2026) is known
+B29-S40,facts: railroad,,Empresa Nacional de Ferrocarriles (Sibambe-Cuenca branch),added from the reopened page
+B29-S40,railroad,,Empresa Nacional de Ferrocarriles (Sibambe-Cuenca branch),added from the reopened page
+B29-S40,facts: local_customs,,"railway workers formed their own district beside it, the ciudadela Ferroviaria, of about 60 families",added from the reopened page
+B29-S40,local_customs,,"railway workers formed their own district beside it, the ciudadela Ferroviaria, of about 60 families",added from the reopened page
+B29-S40,facts: use_today: value,Parque del Ferrocarril (2026),"Parque del Ferrocarril, with steam locomotive 14 on show (2026)",added from the reopened page
+B29-S40,facts: use_today: exact_quote,Parque del Ferrocarril,"La pieza fue emplazada en el Parque del Ferrocarril, donde décadas atrás funcionó la Estación Miguel Ángel Estrella",added from the reopened page
+B29-S40,facts: use_today: english_translation,Railway Park,"The piece was placed in the Parque del Ferrocarril, where the Miguel Ángel Estrella station worked decades ago",added from the reopened page
+B29-S40,use_today,Parque del Ferrocarril (2026),"Parque del Ferrocarril, with steam locomotive 14 on show (2026)",added from the reopened page
+B29-S33,facts: latitude,-2.2000 | 2°12′0″S 78°53′0″W / 2.20000°S 78.88333°W,removed,"position of the town, not of the station"
+B29-S33,latitude,-2.2000,,"position of the town, not of the station"
+B29-S33,facts: longitude,-78.8833 | 2°12′0″S 78°53′0″W / 2.20000°S 78.88333°W,removed,"position of the town, not of the station"
+B29-S33,longitude,-78.8833,,"position of the town, not of the station"
+B29-S40,facts: town: source_link,https://elmercurio.com.ec/?p=1032709,https://elmercurio.com.ec/cuenca/2023/07/01/ferroviaria-cuenca-trenes-turismo-barrio/,short link redirects here
+B29-S40,facts: closed,,1993 (last station master lost his work after the Josefina disaster),added from the reopened page
+B29-S40,closed,1990s,1990s; 1993 (last station master lost his work after the Josefina disaster),added from the reopened page
+B29-S40,facts: status_today,,reused (checked 2026-12-27),added from the reopened page
+B29-S40,status_today,,reused (checked 2026-12-27),added from the reopened page
+B29-S40,facts: use_today,,railway museum in the park (2025),added from the reopened page
+B29-S40,use_today,"Parque del Ferrocarril, with steam locomotive 14 on show (2026)","Parque del Ferrocarril, with steam locomotive 14 on show (2026); railway museum in the park (2025)",added from the reopened page
+B29-S40,facts: rebuilt,,2025-09-27 (station ground opened as a park),added from the reopened page
+B29-S40,rebuilt,,2025-09-27 (station ground opened as a park),added from the reopened page
+B29-S40,summary,"Cuenca's Miguel Ángel Estrella station was a new terminal when the train reached the city in 1965, linking Azuay with Cañar and Chimborazo. The train ran until the 1990s, and the site is now the Parque del Ferrocarril.","Cuenca's Miguel Ángel Estrella station was a new terminal when the train reached the city in 1965, linking Azuay with Cañar and Chimborazo. The train ran until the 1990s, and the station ground opened as the Parque del Ferrocarril on 27 September 2025.",rewritten from the corrected facts
+B29-S40-P01,photos: license,not stated,© 2026 - Todos los derechos reservados,as printed at the foot of the page
+B29-S40-P01,photos: year_taken,2025,,"the page gives the opening date and the article date, not the date of the picture"
+B29-S39,facts: station: source_link,https://kchcomunicacion.com/?p=198696,https://kchcomunicacion.com/2025/04/28/reinauguran-ruta-del-tren-en-ibarra-y-anuncian-ampliacion-hacia-salinas/,short link redirects here
+B29-S39,facts: town: source_link,https://kchcomunicacion.com/?p=198696,https://kchcomunicacion.com/2025/04/28/reinauguran-ruta-del-tren-en-ibarra-y-anuncian-ampliacion-hacia-salinas/,short link redirects here
+B29-S39,facts: country: source_link,https://kchcomunicacion.com/?p=198696,https://kchcomunicacion.com/2025/04/28/reinauguran-ruta-del-tren-en-ibarra-y-anuncian-ampliacion-hacia-salinas/,short link redirects here
+B29-S39,facts: status_today: source_link,https://kchcomunicacion.com/?p=198696,https://kchcomunicacion.com/2025/04/28/reinauguran-ruta-del-tren-en-ibarra-y-anuncian-ampliacion-hacia-salinas/,short link redirects here
+B29-S39,facts: use_today: source_link,https://kchcomunicacion.com/?p=198696,https://kchcomunicacion.com/2025/04/28/reinauguran-ruta-del-tren-en-ibarra-y-anuncian-ampliacion-hacia-salinas/,short link redirects here
+B29-R18,facts: status_today: source_link,https://kchcomunicacion.com/?p=198696,https://kchcomunicacion.com/2025/04/28/reinauguran-ruta-del-tren-en-ibarra-y-anuncian-ampliacion-hacia-salinas/,short link redirects here
+B29-S39,facts: local_customs,,"crafts, sweets, native clothing and food sold at the station and train stops (2025)",added from the reopened page
+B29-S39,local_customs,,"crafts, sweets, native clothing and food sold at the station and train stops (2025)",added from the reopened page
+B29-S02-P01,photos: other_details,"flagpole on a stepped pedestal, trees, palm, white post fence, telegraph pole at left; bottom of the picture not seen; date is the page's own and may be loose","flagpole on a stepped pedestal, trees, palm, white post fence, telegraph pole at left; date is the page's own and may be loose",whole picture seen on the reopened page
+B29-S05-P02,photos: other_details,"separate three-storey house with a mansard roof at the left; rows of closed horse carriages, people walking; bottom of the picture not seen","separate three-storey house with a mansard roof at the left; rows of closed horse carriages, people walking",whole picture seen on the reopened page
+B29-S05-P03,photos: other_details,"globe street lamps, tram poles, people waiting; lettering on the block not readable; bottom of the picture not seen","globe street lamps, tram poles, people waiting; lettering on the block not readable",whole picture seen on the reopened page
+B29-S38,facts: rebuilt,"2011 (new station in the original design) | The building retains its original design and the work cost USD 180,000.",removed,2011 was not in the quote; the newspaper of July 2010 says the restored station and line were already in use
+B29-S38,facts: rebuilt,,"2010-06 (new station in the original design, with the line from Durán)",added from the reopened page
+B29-S38,facts: rebuilt,,"2010-06 (new station in the original design, with the line from Durán)",added from the reopened page
+B29-S38,rebuilt,2011 (new station in the original design),"2010-06 (new station in the original design, with the line from Durán)",2011 was not in the quote; the newspaper of July 2010 says the restored station and line were already in use
+B29-S38,facts: exterior_materials,,timber structure and stone-type floor in the rebuilt station (2010),added from the reopened page
+B29-S38,exterior_materials,timber (given for the early station),timber (given for the early station); timber structure and stone-type floor in the rebuilt station (2010),added from the reopened page
+B29-S38,summary,"Yaguachi, in Guayas province, had an early station beside the river, with goods stores, given timber by local donors. A new station of 350 square metres in the original design was built for the tourist trains from Durán in 2011.","Yaguachi, in Guayas province, had an early station beside the river, with goods stores, given timber by local donors. Its station of 350 square metres was rebuilt in the original design, mainly of timber, for the tourist trains from Durán in 2010.",rewritten from the corrected facts
+B29-S34,facts: rebuilt: value,2013-01 (restored station opened),2013-01 (restored; opening events announced),the page says the opening was announced and that officials did not attend
+B29-S34,facts: rebuilt: exact_quote,"inauguraría las rehabilitadas estaciones de Alausí, Huigra, Bucay, Milagro","se anunció que el presidente encargado, Lenin Moreno, inauguraría las rehabilitadas estaciones de Alausí, Huigra, Bucay, Milagro",the page says the opening was announced and that officials did not attend
+B29-S34,facts: rebuilt: english_translation,"would open the restored stations of Alausí, Huigra, Bucay, Milagro","it was announced that the acting president, Lenin Moreno, would open the restored stations of Alausí, Huigra, Bucay, Milagro",the page says the opening was announced and that officials did not attend
+B29-S34,rebuilt,2013-01 (restored station opened),2013-01 (restored; opening events announced),the page says the opening was announced and that officials did not attend
+B29-S34,summary,"Huigra is a railway town founded by the Americans who built the Guayaquil-Quito line, whose old headquarters stood there. Its restored station reopened in January 2013, and the town once gathered and distributed tools, cattle and food for the region.","Huigra is a railway town founded by the Americans who built the Guayaquil-Quito line, whose old headquarters stood there. Its station had been restored by January 2013, and the town once gathered and distributed tools, cattle and food for the region.",rewritten from the corrected facts
+B29-R17,facts: railroad: exact_quote,el ferrocarril Guayaquil-Quito a inicios del siglo XX,la Guayaquil & Quito Railway Co.,the quote now names the company
+B29-R17,facts: railroad: english_translation,the Guayaquil-Quito railway at the start of the 20th century,the Guayaquil & Quito Railway Co.,the quote now names the company
+B29-S37,facts: rebuilt,,2013-01 (restored; opening events announced),the newspapers disagree on the year
+B29-S37,rebuilt,2014,"2014 (El Comercio); 2013-01 (restored; opening events announced, El Universo)",the newspapers disagree on the year
+B29-S37,facts: rebuilt: value,2014,2014 (El Comercio),value names its source now
+B29-S15,facts: use_today,,occasional passenger trains to Huancayo (2025),added from the reopened page
+B29-S15,use_today,"Casa de la Literatura Peruana (2026); tourist trains to Huancayo, some days from April to November (2018)","Casa de la Literatura Peruana (2026); tourist trains to Huancayo, some days from April to November (2018); occasional passenger trains to Huancayo (2025)",added from the reopened page
+B29-S01,facts: country,Chile | Fue el 13 de mayo de 1913 que el tren comenzó a operar bajo una gestión chilena,removed,"the quote speaks of Chilean management of the train, not of the country of the station"
+B29-S01,facts: country,,Chile,page of the Chilean culture ministry on this station; footer
+B29-S01,facts: opened,,1913 (passenger station opened),added from the reopened page
+B29-S01,opened,1913-05-13 (trains began operating),1913 (passenger station opened); 1913-05-13 (trains began operating),added from the reopened page
+B29-S01,facts: use_today,,handed to the culture ministry for a planned regional library (January 2024),added from the reopened page
+B29-S01,use_today,,handed to the culture ministry for a planned regional library (January 2024),added from the reopened page
+B29-S01,summary,"The Arica terminal of the Arica-La Paz railway is a two-storey stone building covered in ornamental stucco, built by Sir John Jackson (Chile) Ltda. Trains began running under Chilean management on 13 May 1913, and a railway museum opened inside in 1987.","The Arica terminal of the Arica-La Paz railway, opened in 1913, is a two-storey stone building covered in ornamental stucco, built by Sir John Jackson (Chile) Ltda. A railway museum opened inside in 1987, and in January 2024 the building was handed to the culture ministry for a planned regional library.",rewritten with the added facts
+B29-S26,facts: station: exact_quote,Los pasajeros llegaron hasta Viacha para abordar el tren,El tren partió al mediodía de este viernes de la estación del municipio de Viacha,quote names the station now
+B29-S26,facts: station: english_translation,The passengers came to Viacha to board the train,The train left at midday this Friday from the station of the municipality of Viacha,quote names the station now
+B29-S26,facts: status_today: exact_quote,Los pasajeros llegaron hasta Viacha para abordar el tren,El tren partió al mediodía de este viernes de la estación del municipio de Viacha,quote names the station now
+B29-S26,facts: status_today: english_translation,The passengers came to Viacha to board the train,The train left at midday this Friday from the station of the municipality of Viacha,quote names the station now
+B29-S26,facts: use_today: exact_quote,"El viaje de seis horas debe concluir en la ciudad de Oruro, a las 18:00.",El tren partió al mediodía de este viernes de la estación del municipio de Viacha,quote names the station now
+B29-S26,facts: use_today: english_translation,"The six-hour trip should end in the city of Oruro, at 18:00.",The train left at midday this Friday from the station of the municipality of Viacha,quote names the station now
+B29-S04-P01,photos: description,"Close view upward of the weathered timber front of the closed station: boarded gable with heavy moulded eaves over a large round-arched window with radiating bars, and a lower projecting bracketed eave to the right","View upward of the weathered timber front of the closed station: boarded gable with heavy moulded eaves over a large round-arched window, a remnant of a railing on the ledge below it, round timber columns on both sides of the porch with broken windows and doors behind, and boarded walls at the right",the larger picture on the reopened page shows columns and porch
+B29-S04-P01,photos: year_taken,2022,,only the article date (13 September 2022) is known
+B29-S04-P01,photos: scene_location,"upper part of the front, seen from the ground","entrance porch and gable, seen from the ground",the larger picture shows the entrance
+B29-S04,build notes: footprint_and_size,,912 square metres built (2022 decree),read on the decree page earlier in this check
+B29-S04,build notes: towers_or_canopies,,timber platform canopy (2022 decree); entrance porch on round timber columns under the gable,decree and reopened picture
+B29-S04,build notes: window_and_door_layout,large round-arched window with radiating bars in the gable,large round-arched window in the gable; tall windows and doors with small panes behind the porch columns,reopened picture
+B29-S11-P02,photos: description,"Small low white station building seen at an angle, with round-arched openings and a low roof with a red-brown edge; shrubs and a tall lattice mast beside it, track in front","One-storey white plastered station seen at an angle: tall round-headed windows and a double timber door with a round-headed top light under small flat canopies, stone or concrete steps, a brown base, a wide low arch with ESTACION PERQUILAUQUEN lettered above it at the far end, and a low roof of corrugated sheet with projecting eaves",looked again at the full picture on the file page
+B29-S11-P02,photos: scene_location,track side,"long side with the name lettering and one end wall, seen across dry ground; no track in the picture",looked again at the full picture on the file page
+B29-S11-P02,photos: other_details,described from the small view on the category page because the large picture did not load; look again before use,"flag on a pole, metal post with electric boxes in front of the wall, lattice mast and trees behind, flowering bushes behind a low plank fence; weathered lettering on the end wall starts AÑO 19 (rest not read)",looked again at the full picture on the file page
+B29-S11-P02,photos: image_link,,https://upload.wikimedia.org/wikipedia/commons/2/20/Edificio_de_Estaci%C3%B3n_Perquilauqu%C3%A9n.jpg,given on the page
+B29-S11-P02,photos: id_basis,caption; seen in picture,caption; number or sign visible; seen in picture,looked again at the full picture on the file page
+B29-S11,build notes: roof_shape,"low, shallow roof","low pitched roof of corrugated sheet behind the wall top, with projecting eaves",looked again at the full picture on the file page
+B29-S11,build notes: towers_or_canopies,,small flat canopies on brackets over the doors,looked again at the full picture on the file page
+B29-S11,build notes: window_and_door_layout,row of round-arched openings and one wide low arch on the track side; tall arched window in one inside picture,"tall round-headed windows and double doors with round-headed top lights along the long side, one wide low arch near the end; tall arched window in one inside picture",looked again at the full picture on the file page
+B29-S11,build notes: colors,"white walls, reddish roof edge, brown woodwork inside, light floor tiles with small dark diamonds, black and tan Greek-key border (2022)","white walls, ochre-brown doors, base and canopies, brown woodwork inside, light floor tiles with small dark diamonds, black and tan Greek-key border (2022)",looked again at the full picture on the file page
+B29-S11,build notes: signs_and_fittings,small ticket-type window; old low platform trolley or scale; green bench,ESTACION PERQUILAUQUEN lettering above the wide arch; small ticket-type window; old low platform trolley or scale,looked again at the full picture on the file page
+B29-S18-P02,photos: use_status,DO NOT USE,OK,"rule for all batches: the page shows public-domain marks for Peru (home country) and for the United States, so it stays OK though the author is unknown"
+B29-S38,facts: interior_features,,separate building for locomotives and a repair workshop (early station),added from the reopened page
+B29-S38,interior_features,goods stores (early station),goods stores (early station); separate building for locomotives and a repair workshop (early station),added from the reopened page
+B29-S27,facts: use_today: value,railway museum created by law (2003),railway museum ordered by law (2003),the law orders the museum to be created; it does not say it was opened
+B29-S27,use_today,railway museum created by law (2003),railway museum ordered by law (2003),matches the corrected fact
+B29-S27,summary,"Guaqui is the port at the end of the railway to La Paz, declared cultural heritage of the nation in 2003 by a law that also created a railway museum. In 2008 a visitor found six locomotives in its locked workshops and open shed.","Guaqui is the port at the end of the railway to La Paz, declared cultural heritage of the nation in 2003 by a law that also ordered a railway museum. In 2008 a visitor found six locomotives in its locked workshops and open shed.",the law orders the museum; nothing shows it was opened
+B29-S29-P02,photos: locomotive,"No. 66 (number plate), carries Rogers 5644 worksplates (page text)","No. 66 (number plate), a Rogers 2-8-0 of 1900; the page gives two works numbers, 5644 in one place and 5544 ""as per plate"" in its table",the page conflicts on the works number
+B29-S09,facts: use_today,,none stated; badly damaged and roof lost in the fire of 20 December 2022,"event found on the photo page, opened live"
+B29-S09,use_today,,none stated; badly damaged and roof lost in the fire of 20 December 2022,matches the added fact
+B29-S09,facts: interior_features,,timber floor (survived the 2022 fire),from the article opened live
+B29-S09,facts: exterior_materials,,"oak (roble) roof beams, all burnt in 2022",from the article opened live
+B29-S09,interior_features,perimeter corridors; separate station master's house,perimeter corridors; separate station master's house; timber floor (survived the 2022 fire),matches the added fact
+B29-S09,exterior_materials,"adobe walls, timber posts and timber hipped roof structure; confined masonry (goods store); brick base (signal cabin)","adobe walls, timber posts and timber hipped roof structure; confined masonry (goods store); brick base (signal cabin); oak (roble) roof beams, all burnt in 2022",matches the added fact
+B29-S09,summary,"Teno station is an adobe passenger building with timber posts and a hipped roof. It keeps a goods store, a signal cabin on a brick base, the station master's house and an island platform.","Teno station is an adobe passenger building with timber posts and a hipped roof. The site includes a goods store, a signal cabin on a brick base, the station master's house and an island platform. A fire on 20 December 2022 destroyed the roof and left the building badly damaged.",fire added
+B29-S16-P01,photos: whole row,kept,removed,"railpictures.net refuses the browser (""Your request was blocked""), so the picture cannot be checked; removed under the refusal rule"
+B29-S17-P01,photos: whole row,kept,removed,"railpictures.net refuses the browser (""Your request was blocked""), so the picture cannot be checked; removed under the refusal rule"
+B29-S18-P01,photos: whole row,kept,removed,"railpictures.net refuses the browser (""Your request was blocked""), so the picture cannot be checked; removed under the refusal rule"
+B29-S34,facts: main_industries,"gathering and distribution of tools, cattle, food and other goods | herramientas, ganado, víveres y demás artículos imprescindibles",removed,"source core.ac.uk stops the browser with a human check; not worked and no copy used, so the fact is removed"
+B29-S34,facts: local_customs,"hotels, inns, cafés and shops for travellers (early railway town) | hoteles, posadas, cafés, comercio de toda clase",removed,"source core.ac.uk stops the browser with a human check; not worked and no copy used, so the fact is removed"
+B29-S34,facts: exterior_materials,timber (early houses beside the track) | rústicas casas con madera del sub trópico a uno y a otro costado de la enrieladura,removed,"source core.ac.uk stops the browser with a human check; not worked and no copy used, so the fact is removed; it also described houses in the town, not the station"
+B29-S34,main_industries,"gathering and distribution of tools, cattle, food and other goods",,"source core.ac.uk stops the browser with a human check; not worked and no copy used, so the fact is removed"
+B29-S34,local_customs,"hotels, inns, cafés and shops for travellers (early railway town)",,"source core.ac.uk stops the browser with a human check; not worked and no copy used, so the fact is removed"
+B29-S34,exterior_materials,timber (early houses beside the track),,"source core.ac.uk stops the browser with a human check; not worked and no copy used, so the fact is removed"
+B29-S34,summary,"Huigra is a railway town founded by the Americans who built the Guayaquil-Quito line, whose old headquarters stood there. Its station had been restored by January 2013, and the town once gathered and distributed tools, cattle and food for the region.","Huigra is a railway town founded by the Americans who built the Guayaquil-Quito line, whose old headquarters stood there. Its station had been restored by January 2013.",sentence resting on the removed source taken out
+B29-S29,facts: station: source_link,https://web.senado.gob.bo/sites/default/files/declaraciones/D.C.%20N%C2%B0%20054-2021-2022.PDF,https://elpotosi.net/cultura/20180923_ferrocarriles-y-locomotoras-en-la-compania-huanchaca.html,"old quote named the line section, not a station; new page opened live"
+B29-S29,facts: station: source_type,government report,newspaper,"old quote named the line section, not a station; new page opened live"
+B29-S29,facts: station: exact_quote,construyó el tramo Pulacayo-Uyuni en 1890,Las locomotoras que existen actualmente en la estación de Pulacayo fueron diseñadas y fabricadas exclusivamente para el tramo Uyuni-Pulacayo,"old quote named the line section, not a station; new page opened live"
+B29-S29,facts: station: source_link,https://web.senado.gob.bo/sites/default/files/declaraciones/D.C.%20N%C2%B0%20054-2021-2022.PDF,https://elpotosi.net/cultura/20180923_ferrocarriles-y-locomotoras-en-la-compania-huanchaca.html,"old quote named the line section, not a station; new page opened live"
+B29-S29,facts: station: source_type,government report,newspaper,"old quote named the line section, not a station; new page opened live"
+B29-S29,facts: station: exact_quote,construyó el tramo Pulacayo-Uyuni en 1890,Las locomotoras que existen actualmente en la estación de Pulacayo fueron diseñadas y fabricadas exclusivamente para el tramo Uyuni-Pulacayo,"old quote named the line section, not a station; new page opened live"
+B29-S29,facts: station: english_translation,built the Pulacayo-Uyuni section in 1890,The locomotives now at Pulacayo station were designed and built only for the Uyuni-Pulacayo section,"old quote named the line section, not a station; new page opened live"
+B29-S29,facts: country,,Bolivia,"clearer support for the country, opened live"
+B29-S29,facts: shipped_out,,"minerals (from Pulacayo to depots in Uyuni, on to Antofagasta)",found on the newly opened page
+B29-S29,shipped_out,,"minerals (from Pulacayo to depots in Uyuni, on to Antofagasta)",matches the added fact
+B29-S27-P01,photos: description,"Inside a railway shed with a dark metal trussed roof on posts: two dark steam locomotives with red buffer beams on parallel tracks, and a corrugated partition with a row of yellow-framed multi-pane windows at the right","Inside a railway shed with a dark metal trussed roof on posts: two dark steam locomotives with red buffer beams on parallel tracks, another in shadow behind, and a corrugated partition with a row of yellow-framed multi-pane windows at the right",looked at again live
+B29-S27,facts: station: value,Guaqui station (railway terminus and works),Guaqui station,"old quote named the works, not a station; newly found page that names the station, opened live"
+B29-S27,facts: station: source_link,https://internationalsteam.co.uk/trains/bolivia01.htm,https://www.laregion.bo/cultura-historia-ferroviaria-y-nautica-son-las-ofertas-de-guaqui/,"old quote named the works, not a station; newly found page that names the station, opened live"
+B29-S27,facts: station: source_type,enthusiast site,newspaper,"old quote named the works, not a station; newly found page that names the station, opened live"
+B29-S27,facts: station: exact_quote,"In the works at Guaqui, both Alco No. 6 and Peckett No. 5 appeared to have been recently steamed",cuatro salas de exhibición que fueron instaladas en los ambientes de la antigua estación de trenes del municipio,"old quote named the works, not a station; newly found page that names the station, opened live"
+B29-S27,facts: station: english_translation,,four exhibition rooms installed in the rooms of the town's former railway station,"old quote named the works, not a station; newly found page that names the station, opened live"
+B29-S27,facts: country: source_link,https://internationalsteam.co.uk/trains/bolivia01.htm,https://www.laregion.bo/cultura-historia-ferroviaria-y-nautica-son-las-ofertas-de-guaqui/,"stronger country quote; newly found page that names the station, opened live"
+B29-S27,facts: country: source_type,enthusiast site,newspaper,"stronger country quote; newly found page that names the station, opened live"
+B29-S27,facts: country: year,2008,2015,"stronger country quote; newly found page that names the station, opened live"
+B29-S27,facts: country: exact_quote,"The Railways of Bolivia 2008/9, Part 1",este municipio tuvo el primero puerto lacustre internacional de Bolivia,"stronger country quote; newly found page that names the station, opened live"
+B29-S27,facts: country: english_translation,,this municipality had the first international lake port of Bolivia,"stronger country quote; newly found page that names the station, opened live"
+B29-S27,facts: railroad: source_link,https://www.lostiempos.com/doble-click/cultura/20210206/centenarios-rieles-testigos-terminal-boliviana-ideada-eiffel,https://www.laregion.bo/cultura-historia-ferroviaria-y-nautica-son-las-ofertas-de-guaqui/,"the old quote was about the La Paz end of the line; newly found page that names the station, opened live"
+B29-S27,facts: railroad: source_type,newspaper,newspaper,"the old quote was about the La Paz end of the line; newly found page that names the station, opened live"
+B29-S27,facts: railroad: exact_quote,la Estación del Ferrocarril Guaqui-La Paz,locomotoras a vapor que fueron habilitados para cubrir la ruta Guaqui – La Paz,"the old quote was about the La Paz end of the line; newly found page that names the station, opened live"
+B29-S27,facts: railroad: english_translation,the Station of the Guaqui-La Paz Railway,steam locomotives fitted out to work the Guaqui - La Paz route,"the old quote was about the La Paz end of the line; newly found page that names the station, opened live"
+B29-S27,facts: use_today,,"tourist complex with four exhibition rooms (from November 2014, per January 2015)","newly found page that names the station, opened live"
+B29-S27,facts: use_today,,"locomotive museum (open to the public since mid-2011, per January 2015)","newly found page that names the station, opened live"
+B29-S27,facts: status_today,,reused (checked 2026-12-27),"newly found page that names the station, opened live; latest report found is January 2015"
+B29-S27,facts: shipped_out,,mining exports,"newly found page that names the station, opened live"
+B29-S27,facts: local_customs,,"Morenada dance at the feast of the Apostle Santiago, 25 July","newly found page that names the station, opened live"
+B29-S27,use_today,railway museum ordered by law (2003),"railway museum ordered by law (2003); locomotive museum (open to the public since mid-2011, per January 2015); tourist complex with four exhibition rooms (from November 2014, per January 2015)",matches the changed facts
+B29-S27,status_today,,reused (checked 2026-12-27),matches the changed facts
+B29-S27,shipped_out,,mining exports,matches the changed facts
+B29-S27,local_customs,,"Morenada dance at the feast of the Apostle Santiago, 25 July",matches the changed facts
+B29-S27,summary,"Guaqui is the port at the end of the railway to La Paz, declared cultural heritage of the nation in 2003 by a law that also ordered a railway museum. In 2008 a visitor found six locomotives in its locked workshops and open shed.","Guaqui is the port at the end of the railway to La Paz, declared cultural heritage of the nation in 2003 by a law that also ordered a railway museum. A locomotive museum opened in 2011, and by January 2015 the old station held a tourist complex of four exhibition rooms.",matches the changed facts
+B29-S07,facts: latitude: value,-34.3857,-34.3856,Commons page states the object location of the station building itself (linked to its map outline); the Wikipedia longitude is about 200 m to the west
+B29-S07,facts: latitude: source_link,https://en.wikipedia.org/wiki/Estaci%C3%B3n_Pichilemu,"https://commons.wikimedia.org/wiki/File:Ex_Estaci%C3%B3n_de_Ferrocarriles_de_Pichilemu,_Monumento_Nacional,_9-12-2013_(11295123956).jpg",Commons page states the object location of the station building itself (linked to its map outline); the Wikipedia longitude is about 200 m to the west
+B29-S07,facts: latitude: source_type,Wikipedia,photo page,Commons page states the object location of the station building itself (linked to its map outline); the Wikipedia longitude is about 200 m to the west
+B29-S07,facts: latitude: exact_quote,34°23′08.42″S 72°00′09.30″W,"34° 23′ 08.24″ S, 72° 00′ 01.46″ W",Commons page states the object location of the station building itself (linked to its map outline); the Wikipedia longitude is about 200 m to the west
+B29-S07,latitude,-34.3857,-34.3856,matches the corrected fact
+B29-S07,facts: longitude: value,-72.0026,-72.0004,Commons page states the object location of the station building itself (linked to its map outline); the Wikipedia longitude is about 200 m to the west
+B29-S07,facts: longitude: source_link,https://en.wikipedia.org/wiki/Estaci%C3%B3n_Pichilemu,"https://commons.wikimedia.org/wiki/File:Ex_Estaci%C3%B3n_de_Ferrocarriles_de_Pichilemu,_Monumento_Nacional,_9-12-2013_(11295123956).jpg",Commons page states the object location of the station building itself (linked to its map outline); the Wikipedia longitude is about 200 m to the west
+B29-S07,facts: longitude: source_type,Wikipedia,photo page,Commons page states the object location of the station building itself (linked to its map outline); the Wikipedia longitude is about 200 m to the west
+B29-S07,facts: longitude: exact_quote,34°23′08.42″S 72°00′09.30″W,"34° 23′ 08.24″ S, 72° 00′ 01.46″ W",Commons page states the object location of the station building itself (linked to its map outline); the Wikipedia longitude is about 200 m to the west
+B29-S07,longitude,-72.0026,-72.0004,matches the corrected fact
+B29-S07,facts: latitude: source_type,photo page,Wikimedia Commons,source type named
+B29-S07,facts: longitude: source_type,photo page,Wikimedia Commons,source type named
+B29-S28,interior_features,museum with vintage passenger carriages and diesel locomotives (2024),vintage passenger carriages in the museum (2024); Swiss-made diesel locomotives in the museum (2024),worded as in the two facts
+B29-S37,rebuilt,"2014 (El Comercio); 2013-01 (restored; opening events announced, El Universo)",2014 (El Comercio); 2013-01 (restored; opening events announced),worded as in the facts
+B29-S01,source not reopened live,monumentos.gob.cl Arica notebook PDF,unchanged,timed out in the browser; kept (plain timeout); facts not re-read
+B29-R01,source not reopened live,monumentos.gob.cl Arica notebook PDF,unchanged,timed out in the browser; kept
+B29-S02,source not reopened live,monumentos.gob.cl Apuntes 2024 PDF,unchanged,timed out in the browser; phrases found only in a stored copy; kept
+B29-S03,source not reopened live,monumentos.gob.cl Apuntes 2024 PDF,unchanged,timed out in the browser; phrases found only in a stored copy; kept
+B29-S05,source not reopened live,monumentos.gob.cl Apuntes 2024 and O'Higgins PDFs,unchanged,timed out in the browser; phrases found only in stored copies; kept
+B29-S07,source not reopened live,monumentos.gob.cl O'Higgins PDF,unchanged,timed out in the browser twice; phrases found only in a stored copy; kept
+B29-R04,source not reopened live,monumentos.gob.cl O'Higgins PDF,unchanged,timed out in the browser twice; phrases found only in a stored copy; kept
+B29-S22,source not reopened live,tesis.usat.edu.pe,unchanged,browser could not connect; quotes found in a stored copy; kept
+B29-R12,source not reopened live,tesis.usat.edu.pe,unchanged,browser could not connect; quotes found in a stored copy; kept
+B29-S29,source not reopened live,web.senado.gob.bo declaration,unchanged,browser could not connect; read in a stored copy; kept
+B29-S34,source not reopened live,dialnet 8765365.pdf,unchanged,browser downloads the file instead of showing it; quote found in a stored copy; kept
+B29-S27,source not reopened live,bolivia.justia.com law 2620,unchanged,"page opened live but the law text is in a frame the browser did not read; title seen, articles read in a stored copy; kept"
+B29-S08,source not reopened live,Diario Oficial decree page 1,unchanged,"page 1 not read live, later page read; kept"
+B29-S09,source not reopened live,Diario Oficial decree page 1,unchanged,"page 1 not read live, later page read; kept"
+B29-S10,source not reopened live,Diario Oficial decree page 1,unchanged,"page 1 not read live, later page read; kept"
