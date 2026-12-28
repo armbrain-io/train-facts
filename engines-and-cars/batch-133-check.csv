@@ -1,1 +1,52 @@
 id,field,old value,new value,reason
+RS-133-012,retired,Late 1960s,Late 1960s (the two engines left),"page: No. 702 was derailed by a washaway in 1944 and scrapped, so only two lasted to the 1960s"
+RS-133-012,summary,"Three metre-gauge 4-8-2+2-8-4 Garratts built by Beyer, Peacock in 1930 for the Tanganyika Railway, normally working between Dar-es-Salaam and Morogoro. They were withdrawn and scrapped in the late 1960s.","Three metre-gauge 4-8-2+2-8-4 Garratts built by Beyer, Peacock in 1930 for the Tanganyika Railway, normally working between Dar-es-Salaam and Morogoro. The last two were withdrawn and scrapped in the late 1960s.",not all three lasted to the 1960s
+RS-133-017,other_names,EAR 56 class; EC6 class; KUR EC6 class,EAR 56 class; EC6 class,"page: EC6 was first used by the EAR, not the KUR"
+RS-133-020,maker,"Beyer, Peacock (Beyer-Garratt)",,page does not state it (name Beyer-Garratt is a type name)
+RS-133-020,country,Malawi,,page does not state a country for this engine; the line lay outside Nyasaland
+RS-133-020,railroad,Trans-Zambesia Railway,Trans-Zambesia Railway (worked there; owner not stated),page only places the engine on this line
+RS-133-020,what_it_pulled,Service between Beira and Murraca (Trans-Zambesia line),Service between Beira and Murraga (as printed; also printed Murraca),match the quoted spelling
+RS-133-020,name,Trans-Zambesia Railway E class Garratt,E class Garratt (Trans-Zambesia Railway line),owner is not stated; name must not claim it
+RS-133-020,other_names,Trans-Zambesia Railway Garratt; E class Garratt,Trans-Zambesia Railway Garratt,follows the new name
+RS-133-020,summary,"A coal-burning 3 ft 6 in gauge 2-6-2+2-6-2 Beyer-Garratt delivered for the line between Beira and Murraca on the Trans-Zambesia Railway. It weighed 99½ tons in working order and was rated at 35,430 lb tractive effort.","A coal-burning 3 ft 6 in gauge 2-6-2+2-6-2 Garratt delivered for service between Beira and Murraga on the Trans-Zambesia Railway. It weighed 99½ tons in working order and was rated at 35,430 lb tractive effort.",type name kept neutral; spelling as printed in the quote
+RS-133-021,other_names,202 series; Eritrean Railway 202 class; R202,,"""202"" seen only in photo captions in search results, which is not a source"
+RS-133-022,name,Eritrean Railway 440 series (Ansaldo Mallet of 1915),Eritrean Railway Ansaldo Mallet of 1915,page does not say the 1915 engine is a 440
+RS-133-022,other_names,440 series; Eritrean Railway 440 class; R440,,"440 rests on inference and photo captions, not on the cited page"
+RS-133-022,replaced_by,Ansaldo compound Mallets of 1938 (442 series),Ansaldo Mallets of 1938,page does not mention a 442 series
+RS-133-022,summary,"A compound 0-4-4-0 Mallet of 950 mm gauge built by Ansaldo of Genoa for line service in Eritrea, with one engine of 1915 surviving. The type was largely replaced by newer Ansaldo Mallets of 1938.","A compound 0-4-4-0 Mallet of 950 mm gauge built by Ansaldo of Genoa for line service in Eritrea, with one engine of 1915 in storage. Ansaldo Mallets of 1938 were built to largely replace the earlier types.","page speaks of earlier types, not of this one by name"
+RS-133-005,exact_quote,,,quote-only rewording to match the page: maker
+RS-133-009,exact_quote,,,quote-only rewording to match the page: name
+RS-133-012,exact_quote,,,quote-only rewording to match the page: name
+RS-133-013,exact_quote,,,quote-only rewording to match the page: maker
+RS-133-016,exact_quote,,,"quote-only rewording to match the page: country, survivors_today"
+RS-133-018,exact_quote,,,quote-only rewording to match the page: designer
+RS-133-019,exact_quote,,,"quote-only rewording to match the page: country, railroad"
+RS-133-021,other_names,,202 series,"page has a section headed ""202 Series"" that describes this engine; seen in the browser"
+RS-133-022,other_names,,440 series,"page has a section headed ""440 Series"" that describes this engine; seen in the browser"
+RS-133-005-P01,,,,"no change: licence, author, date, ticket and class confirmed on the file page; image looked at"
+RS-133-005-P02,how_confirmed,file page not opened,file page opened,"licence, author, date, ticket and class confirmed on the file page; image looked at"
+RS-133-005-P02,rights_holder,,Uploader (slide purchased with copyright),stated on the file page
+RS-133-006-P01,how_confirmed,file page not opened,file page opened,"licence, author, date, ticket and class confirmed on the file page; image looked at"
+RS-133-006-P01,rights_holder,,Uploader (slide purchased with copyright),stated on the file page
+RS-133-010-P01,how_confirmed,file page not opened,file page opened,"licence, author, date, ticket and class confirmed on the file page; image looked at"
+RS-133-010-P01,rights_holder,,Uploader (slide purchased with copyright),stated on the file page
+RS-133-010-P02,how_confirmed,file page not opened,file page opened,"licence, author and date confirmed on the file page; caption (2301) and Wikipedia list (2302) disagree on the later number"
+RS-133-011-P01,,,,"NOT CONFIRMED: Commons answered ""Too many requests"" and checking stopped; licence rests on the researcher's reading. running number and class caption seen on the Wikipedia class page picture; nothing changed"
+RS-133-013-P01,,,,"NOT CONFIRMED: Commons answered ""Too many requests"" and checking stopped; licence rests on the researcher's reading. running number and class caption seen on the Wikipedia class page picture; nothing changed"
+RS-133-015-P01,,,,"NOT CONFIRMED: Commons answered ""Too many requests"" and checking stopped; licence rests on the researcher's reading. class caption seen on Wikipedia, image not looked at; nothing changed"
+RS-133-015-P02,,,,"NOT CONFIRMED: Commons answered ""Too many requests"" and checking stopped; licence rests on the researcher's reading. image not looked at; nothing changed"
+RS-133-016-P01,,,,"NOT CONFIRMED: Commons answered ""Too many requests"" and checking stopped; licence rests on the researcher's reading. class caption seen on Wikipedia, image not looked at; nothing changed"
+RS-133-017-P01,,,,"NOT CONFIRMED: Commons answered ""Too many requests"" and checking stopped; licence rests on the researcher's reading. running number and class caption seen on the Wikipedia class page picture; nothing changed"
+RS-133-001-P01,,,,already DO NOT USE; file page not opened; nothing changed
+RS-133-009-P01,,,,already DO NOT USE; file page not opened; nothing changed
+RS-133-014-P01,,,,already DO NOT USE; file page not opened; nothing changed
+RS-133-018-P01,,,,already DO NOT USE; file page not opened; nothing changed
+RS-133-005,build notes,,,looks/ compared with the pictures; no change needed
+RS-133-006,build notes,,,looks/ compared with the pictures; no change needed
+RS-133-010,build notes,,,looks/ compared with the pictures; no change needed
+RS-133-011,use_status,"OK, SHARE-ALIKE",DO NOT USE,Licence could not be confirmed on the file page (Wikimedia: too many requests)
+RS-133-013,use_status,"OK, SHARE-ALIKE",DO NOT USE,Licence could not be confirmed on the file page (Wikimedia: too many requests)
+RS-133-015,use_status,"OK, SHARE-ALIKE",DO NOT USE,Licence could not be confirmed on the file page (Wikimedia: too many requests)
+RS-133-015,use_status,"OK, SHARE-ALIKE",DO NOT USE,Licence could not be confirmed on the file page (Wikimedia: too many requests)
+RS-133-016,use_status,"OK, SHARE-ALIKE",DO NOT USE,Licence could not be confirmed on the file page (Wikimedia: too many requests)
+RS-133-017,use_status,"OK, SHARE-ALIKE",DO NOT USE,Licence could not be confirmed on the file page (Wikimedia: too many requests)
