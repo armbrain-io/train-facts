@@ -9,13 +9,16 @@
 - Fares of 1946 to 1953: the column heads say 2nd and 3rd class, but the note for Denmark says 1st class and common class. The note is followed. The page names no railway, so that field is empty.
 - Fares of 1958 and 1964 are in Deutsche Mark, because the book converted them.
 - The 1871 guide does not date its prices, so the year is empty and the summaries give the date of the title page. Skilling, marks, dollars and rigsdaler are kept as printed. Mail-coach, cab, steamer and telegram prices are in costs as everyday prices.
-- Bridge and track charges of 2011, 2012 and 2026 are in costs as tolls. The order that changed the 2011 charges was read: it did not touch these charges. It did end the goods subsidy sections, so the subsidy is left out.
+- Bridge and track charges of 2011, 2012 and 2026 are in costs as tolls. The order that changed the 2011 charges was read: it did not touch these charges. It took out the goods subsidy sections (5 to 8); the next order brought them back with effect from 1 January 2011. The subsidy is not a cost, so it is left out.
 - Fines, bonuses and the 2026 monthly cancelling fee are left out.
 
 ## Checks
 - Income less costs matches the printed surplus or loss in all eleven years where it could be read.
 - Passenger and goods income never add up to total income. The tables do not say what fills the gap.
 - Links to page scans were loaded in the browser. Most Mannheim pages were read with a view setting added to the end of the link.
+
+- Checker: the order of 23 November 2012 (no. 1108) starts on 1 January 2013, so the 2012 charges stand for all of 2012. The order of 3 December 2026 (no. 1366) starts on 1 January 2027.
+- Checker: no reuse terms were found on the Mannheim start page or on the Danish law site's about page.
 
 ## Skipped
 - dst.dk (Danish statistics): the browser timed out again. The page fetcher could read it, but its figures are not used.
@@ -25,3 +28,6 @@
 ## Gaps
 - No Danish railway pay, freight rates or shipments were found in this pass. No figures for the 1850s, 1860s, or 1965 to 2010.
 - The book of 1857 on Jutland railways was not read. It seems to be about planned lines.
+
+## After the check
+- 85 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
