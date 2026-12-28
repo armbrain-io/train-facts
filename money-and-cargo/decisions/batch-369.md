@@ -2,7 +2,7 @@
 
 - Area: Iran (Persia), Iraq and Afghanistan, 1880 to 2026, thin decades.
 - Sources: West German country reports on Iran (1976, 1980, 1984, 1988) and Iraq (1978, 1988), and the railway section of a British government report on 'Iraq for 1923-24, bound in a volume of mandate reports.
-- The German reports used here allow reprinting if the source is named; the 1984 and 1988 ones also ask for a copy of the publication to be sent to the office. This was read in the page text by a fetch tool, not on the page image.
+- The German reports used here allow reprinting if the source is named; the 1984 and 1988 ones also ask for a copy of the publication to be sent to the office. The checker confirmed this on the imprint page image of all six reports.
 - The volume of mandate reports is a direct Google Books scan of a Stanford copy, openly hosted on archive.org. Its pages say "Digitized by Google" and carry no "Original from" mark, so it was used. The title page of the 'Iraq report itself was not opened; the source is described by the period its railway section covers.
 - Years are written as each table heads them. The Iraq rows for 1972 to 1974 end on 20 March of the year shown (footnote). The 1988 Iraq report does not say so for its own table, so the field is empty for 1975 to 1985. The Iran reports date only the route length (20 March).
 - Reports that disagree on Iran: 1971 traffic (1976 and 1980 reports), 1975 passenger-kilometers (2,833 in the 1980 report, 2,333 in the 1984 report), 1975 route length (4,525 km against 4,700 km) and 1976 net tonne-kilometers (4,877 in the 1984 and 1988 reports, 4,627 in the 1980 report). The other figure is kept as a fact named "..._conflicting".
@@ -24,3 +24,6 @@
 
 ## Gaps
 - Nothing new for Persia before 1965, for Afghanistan, or for any year after 1987. No railway pay was found; the 'Iraq report gives only the total staff cost.
+
+## After the check
+- 73 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
