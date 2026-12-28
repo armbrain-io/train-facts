@@ -26,3 +26,7 @@
 - The 1936 yearbook contents list only railway lengths, so it was not used.
 - Tereza Cristina railway accounts for 2014: the file did not finish loading.
 - Several times early on, two browser calls were sent in one step, against the working rules. No site refused anything.
+
+## After the check
+- 86 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
+- Reuse terms: the transport regulator ANTT publishes under CC BY-ND 3.0 (credit, no adapted versions, commercial use not barred). Kept, on the same ground as the earlier no-derivatives source: only figures and short quotes were taken.
