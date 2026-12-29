@@ -7,7 +7,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (public domain)
   - Credit line: Richmond Reporter, 12 July 1856, The Portal to Texas History, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:BBB%26C_1856_complete.png>
-  - Saved as: files/01-001-P1 (stories 01-001, 01-024, 01-025)
+  - Saved as: files/01-001-P1 (stories 01-001, 01-024, 01-025, 01-026)
 - **Young-DeSilver Map of the State of Texas from the Latest Authorities 1856 (1859) UTA.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -194,6 +194,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: 25or6to4, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Southern_Pacific_Railroad_Passenger_Depot_Brownsville_Texas.jpg>
   - Saved as: files/06-026-P2 (stories 06-026)
+- **Houston station and car from the Galveston-Houston Interurban Railroad.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: University of Houston Digital Library, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Houston_station_and_car_from_the_Galveston-Houston_Interurban_Railroad.jpg>
+  - Saved as: files/06-031-P1 (stories 06-031)
 - **Truman with wife and daughter.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -470,6 +476,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, from mexicomaxico.org, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Una_vista_de_la_Plaza_Mayor_en_1885.jpg>
   - Saved as: files/108-005-P1 (stories 108-005)
+- **Estación Buenavista CDMX.jpg**
+  - License: CC0
+  - Rights holder: None (public domain)
+  - Credit line: Drkgk, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_Buenavista_CDMX.jpg>
+  - Saved as: files/108-008-P1 (stories 108-008)
 - **Antigua estación Bahía Blanca Sud.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1178,6 +1190,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Dquai, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Steam_locomotive_No.353_in_Ciaotou_Sugar_Factory.jpg>
   - Saved as: files/150-016-P1 (stories 150-016)
+- **GreatBarringtonStation tracks.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Djflem
+  - Credit line: Djflem, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:GreatBarringtonStation_tracks.JPG>
+  - Saved as: files/157-001-P1 (stories 157-001)
 - **1882 Spuyten Duyvil train wreck contemporary illustration.png**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1843,7 +1861,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Oliver B. Buell
   - Credit line: Oliver B. Buell, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:First_CPR_station_in_Port_Moody.jpg>
-  - Saved as: files/191-006-P1 (stories 191-006)
+  - Saved as: files/191-006-P1 (stories 191-006, 67-042)
 - **North Toronto station, July 7 2025 (01).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Dillan Payne
@@ -8468,6 +8486,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Magicpiano, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:HarbourGraceNL_RailwayStation.jpg>
   - Saved as: files/67-035-P1 (stories 67-035)
+- **Locomotive at Windsor Station circa 1890.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Wm. Notman and Son, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Locomotive_at_Windsor_Station_circa_1890.jpg>
+  - Saved as: files/67-040-P1 (stories 67-040)
 - **LastSpike Craigellachie BC Canada.jpg**
   - License: Public domain
   - Rights holder: Alexander Ross, Best & Co., Winnipeg
@@ -8492,12 +8516,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: The Dominion Illustrated, Library and Archives Canada, C-007127, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Johnamacdonaldfuneraltrain.jpg>
   - Saved as: files/68-010-P1 (stories 68-010)
+- **PPJ rail trail.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: P199
+  - Credit line: P199, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:PPJ_rail_trail.jpg>
+  - Saved as: files/68-021-P1 (stories 68-021)
 - **Ottawa Electric Railway Car Britannia on the Bay 1900.JPG**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Andrew Merrilees, Library and Archives Canada, PA-136683, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Ottawa_Electric_Railway_Car_Britannia_on_the_Bay_1900.JPG>
   - Saved as: files/68-024-P1 (stories 68-024)
+- **Smiths Falls CPR station 3802729176.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Bruce Fingerhood
+  - Credit line: Bruce Fingerhood, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Smiths_Falls_CPR_station_3802729176.jpg>
+  - Saved as: files/69-012-P1 (stories 69-012)
 - **Ottawa's old Union Station (20131969953).jpg**
   - License: CC BY 2.0
   - Rights holder: shankar s.
@@ -8612,6 +8648,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Michael Myers Shoemaker, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Icebreaker_Baikal_1911.jpg>
   - Saved as: files/72-007-P1 (stories 72-007)
+- **Expédition arctique russe. Transport d'une locomotive sur la glace du lac Baïkal - (photographie prise par le prince Hilkoff et transmise à Edouard) Blanc ; (photogr. reprod. par) Molteni - btv1b53258993j.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Prince Khilkov (presumed), reproduced by Molteni, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Exp%C3%A9dition_arctique_russe._Transport_d'une_locomotive_sur_la_glace_du_lac_Ba%C3%AFkal_-_(photographie_prise_par_le_prince_Hilkoff_et_transmise_%C3%A0_Edouard)_Blanc_;_(photogr._reprod._par)_Molteni_-_btv1b53258993j.jpg>
+  - Saved as: files/72-008-P1 (stories 72-008)
 - **Дом начальника станции Астапово.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Glukovarenik
@@ -8653,7 +8695,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Unknown photographer
   - Credit line: Unknown photographer, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Tank_Road_Station,_Singapore,_approx_1903.jpg>
-  - Saved as: files/74-004-P1 (stories 74-004)
+  - Saved as: files/74-004-P1 (stories 74-004, 74-010)
 - **Tank Road Station, Singapore, with a Hunslet 4-4-0T steam locomotive.jpg**
   - License: Public domain
   - Rights holder: Unknown photographer
@@ -8828,6 +8870,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: J. Stuart, ETH Zurich, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Manila_Dagupan_Railway_Borrecon.jpg>
   - Saved as: files/75-025-P2 (stories 75-025)
+- **PNR Bicutan.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Joshua Lim (Sky Harbor)
+  - Credit line: Joshua Lim (Sky Harbor), CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:PNR_Bicutan.jpg>
+  - Saved as: files/75-031-P1 (stories 75-031)
+- **PNR Naga Station platform, train (Tabuco, Naga, Camarines Sur; 04-15-2023).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Patrickroque01
+  - Credit line: Patrickroque01, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:PNR_Naga_Station_platform,_train_(Tabuco,_Naga,_Camarines_Sur;_04-15-2023).jpg>
+  - Saved as: files/75-034-P1 (stories 75-034)
 - **Opening van Halte Tanggoeng bij Semarang, KITLV 3224.tiff**
   - License: CC BY 4.0
   - Rights holder: Woodbury & Page, Leiden University Libraries (KITLV)
@@ -8894,6 +8948,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Sri Wahyuni Nur Indah Sari, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:B2503_Steam_Locomotive_at_Ambarawa_Railway_Museum.jpg>
   - Saved as: files/76-022-P2 (stories 76-022)
+- **Argo Bromo Anggrek Siang.JPG**
+  - License: CC BY 3.0
+  - Rights holder: Sakurai Midori
+  - Credit line: Sakurai Midori, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Argo_Bromo_Anggrek_Siang.JPG>
+  - Saved as: files/76-024-P1 (stories 76-024)
 - **Museum Kereta Api Sawahlunto 2018.jpg**
   - License: Public domain
   - Rights holder: Indonesian Ministry of Education and Culture
@@ -8930,6 +8990,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: American Colony Jerusalem, Library of Congress, restored by Michel Vuijlsteke, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Jerusalem_Railway_Station2.jpg>
   - Saved as: files/77-004-P2 (stories 77-004)
+- **Jerusalem - 20190205-DSC 0991.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Ilya Varlamov
+  - Credit line: Ilya Varlamov, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Jerusalem_-_20190205-DSC_0991.jpg>
+  - Saved as: files/77-005-P1 (stories 77-005)
+- **Yitzhak Navon train station in Jerusalem - entrance area.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Sima shimony
+  - Credit line: Sima shimony, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Yitzhak_Navon_train_station_in_Jerusalem_-_entrance_area.jpg>
+  - Saved as: files/77-005-P2 (stories 77-005)
 - **Tel Aviv Light Rail Red line passangers 01.jpg**
   - License: CC BY 4.0
   - Rights holder: Nizzan Cohen
@@ -9074,6 +9146,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown photographer, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Die_7_km_lange_Eisenbahn_zwischen_Kabul_und_Darul-Aman_war_stark_überfüllt_CR.jpg>
   - Saved as: files/77-029-P2 (stories 77-029)
+- **TCDD Toros Express approaching Eregli Station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Berkaysnklf
+  - Credit line: Berkaysnklf, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:TCDD_Toros_Express_approaching_Eregli_Station.jpg>
+  - Saved as: files/77-030-P1 (stories 77-030)
 - **HızlıtrenEsk.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Aycan
@@ -9170,6 +9248,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Zacharie Grossen, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Gottardo_2016.jpg>
   - Saved as: files/78-022-P2 (stories 78-022)
+- **RhB-Longest Passenger-Train-World record-2022-10-29.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Stefan Dringenberg
+  - Credit line: Stefan Dringenberg, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:RhB-Longest_Passenger-Train-World_record-2022-10-29.jpg>
+  - Saved as: files/78-024-P1 (stories 78-024)
+- **Bahnhof Bern 1900.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, Gebr. Wehrli postcard, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bahnhof_Bern_1900.jpg>
+  - Saved as: files/78-029-P1 (stories 78-029)
 - **Roskilde Station 2015-03-30-4761.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Slaunger
@@ -9236,6 +9326,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Røske & Røstad A/S, Trondheim, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Dovrebanen_km549p5_Trondheim_Marienborg_1935_FA-0006-RR-II-00063_(cropped).jpg>
   - Saved as: files/79-012-P2 (stories 79-012)
+- **SJ nya X 2000 01.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Officialworks
+  - Credit line: Officialworks, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:SJ_nya_X_2000_01.jpg>
+  - Saved as: files/79-014-P1 (stories 79-014)
 - **Bergensbanen 1909 km000 Oslo Østbanenomu.y8882 (cropped).jpg**
   - License: CC0
   - Rights holder: Narve Skarpmoen, Oslo Museum
@@ -9650,6 +9746,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Jorge Gobbi, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:FCAF_locomotora_2.jpg>
   - Saved as: files/82-032-P2 (stories 82-032)
+- **AR-MCR.FOWM VX0168.tif**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, Museo de la Ciudad de Rosario, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:AR-MCR.FOWM_VX0168.tif>
+  - Saved as: files/82-033-P1 (stories 82-033)
+- **Archivo General de la Nación Argentina 1951 Servicio de té en el tren de lujo a Mar del Plata "El Marplatense".jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, Archivo General de la Nación Argentina, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Archivo_General_de_la_Naci%C3%B3n_Argentina_1951_Servicio_de_t%C3%A9_en_el_tren_de_lujo_a_Mar_del_Plata_%22El_Marplatense%22.jpg>
+  - Saved as: files/83-009-P1 (stories 83-009)
 - **Estación Mar del Plata - tren saliendo.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Juan Enrique Gilardi
@@ -9674,6 +9782,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Fernando Martello, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Tren_nubes_map.jpg>
   - Saved as: files/83-022-P1 (stories 83-022)
+- **Tren a las nubes cruzando Viaducto la Polvorilla.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Gavieiro Juan M
+  - Credit line: Gavieiro Juan M, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tren_a_las_nubes_cruzando_Viaducto_la_Polvorilla.jpg>
+  - Saved as: files/83-023-P1 (stories 83-023)
+- **Gran Hall.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, Central Argentine Railway opening booklet, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gran_Hall.jpg>
+  - Saved as: files/83-028-P1 (stories 83-028)
 - **LaTrochita20EnEstacionEsquel1.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: PatagoniaArgentina
@@ -9686,6 +9806,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: PatagoniaArgentina, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:LaTrochita01EnEstacionEsquelRetrocediendo.jpg>
   - Saved as: files/83-029-P2 (stories 83-029)
+- **LaTrochitaDeFrenteEnEstacionNahuelPan.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: PatagoniaArgentina
+  - Credit line: PatagoniaArgentina, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:LaTrochitaDeFrenteEnEstacionNahuelPan.jpg>
+  - Saved as: files/83-031-P1 (stories 83-031)
+- **Tren Chino en Mar del Plata-Chinese Train in Mar del Plata (15719416559).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Juan Enrique Gilardi
+  - Credit line: Juan Enrique Gilardi, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tren_Chino_en_Mar_del_Plata-Chinese_Train_in_Mar_del_Plata_(15719416559).jpg>
+  - Saved as: files/83-037-P1 (stories 83-037)
 - **Locomotiva mauá 1856.jpg**
   - License: Public domain
   - Rights holder: Revert Henrique Klumb
@@ -9782,6 +9914,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Marc Ferrez, Instituto Moreira Salles, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Viaduto_do_Silvestre,_Estrada_de_Ferro_do_Corcovado,_Km_1_(aproximadamente)_-_1.jpg>
   - Saved as: files/84-014-P2 (stories 84-014)
+- **Estrada de Ferro do Corcovado (014AM003016).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Instituto Moreira Salles collection, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estrada_de_Ferro_do_Corcovado_(014AM003016).jpg>
+  - Saved as: files/84-015-P1 (stories 84-015)
 - **Militão Augusto de Azevedo - Rua da Estação, c. 1887 (MIS-SP).jpg**
   - License: Public domain
   - Rights holder: Militão Augusto de Azevedo
@@ -9830,6 +9968,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Guilhermepantanal, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Complexo_Ferroviário_da_Rede_Noroeste_do_Brasil_-_Corumbá_-_20111011170037.jpeg>
   - Saved as: files/84-020-P2 (stories 84-020)
+- **Trem de prata abandonado 1 by fotografiaferroviari.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Carlos Latuff
+  - Credit line: Carlos Latuff, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Trem_de_prata_abandonado_1_by_fotografiaferroviari.jpg>
+  - Saved as: files/85-005-P1 (stories 85-005)
 - **JUPIÁ - TRÊS LAGOAS-MS 1.jpg**
   - License: CC BY 4.0
   - Rights holder: Rafael Deminicis
@@ -9896,6 +10040,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: FF MM, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Estación_Central_del_Ferrocarril_en_Asunción_by_Felipe_Méndez.jpg>
   - Saved as: files/86-012-P2 (stories 86-012)
+- **Estación de Tren de Chimbacalle, Quito.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Anidaat
+  - Credit line: Anidaat, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_de_Tren_de_Chimbacalle,_Quito.jpg>
+  - Saved as: files/86-014-P1 (stories 86-014)
+- **Estación de Tren de Chimbacalle, Quito Locomotora de vapor número 17.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Anidaat
+  - Credit line: Anidaat, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_de_Tren_de_Chimbacalle,_Quito_Locomotora_de_vapor_n%C3%BAmero_17.jpg>
+  - Saved as: files/86-014-P2 (stories 86-014)
 - **Kingston Railway Station 2007.jpg**
   - License: CC BY 3.0
   - Rights holder: Christopher Davis
@@ -9920,6 +10076,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown photographer, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Inaugural_run_or_a_trial_run_prior_to_the_official_opening_of_the_Barbados_Railway.jpg>
   - Saved as: files/87-013-P1 (stories 87-013)
+- **Panama RR opens JAN 28 1855.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Panama_RR_opens_JAN_28_1855.jpg>
+  - Saved as: files/87-017-P1 (stories 87-017)
 - **'Rapid Transit', steam-hauled tramway in Port-au-Prince, Haiti 01.jpg**
   - License: Public domain
   - Rights holder: Unknown author
@@ -9950,6 +10112,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, SAR&H archives, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:NRC_Natal_b.jpg>
   - Saved as: files/88-001-P3 (stories 88-001)
+- **Station Kimberley.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Col André Kritzinger
+  - Credit line: Col André Kritzinger, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Station_Kimberley.JPG>
+  - Saved as: files/88-002-P1 (stories 88-002)
 - **ChurchillCapture Graves.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Martinvl
@@ -10112,6 +10280,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Caligula, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Kenya_Railways_Nairobi_to_Kisumu.jpg>
   - Saved as: files/90-029-P2 (stories 90-029)
+- **TAZARA train from Lusaka to Dar es Salaam.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Davidktorza
+  - Credit line: Davidktorza, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:TAZARA_train_from_Lusaka_to_Dar_es_Salaam.jpg>
+  - Saved as: files/90-033-P1 (stories 90-033)
 - **Passengers Alighting from the Madaraka Express Train ,Standard Gauge Railway SGR KENYA when it was first Launch.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Kemuntobear
@@ -10172,6 +10346,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Hansueli Krapf, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:2012-08-16_13-47-47_Switzerland_Canton_de_Vaud_Les_Avants.JPG>
   - Saved as: files/95-005-P2 (stories 95-005)
+- **Embarquement de la micheline pour essais en Algérie et en Tunisie.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Studio Mougins (photographer unknown), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Embarquement_de_la_micheline_pour_essais_en_Alg%C3%A9rie_et_en_Tunisie.png>
+  - Saved as: files/96-003-P1 (stories 96-003)
+- **Gare de Touggourt, Algérie 1938.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gare_de_Touggourt,_Alg%C3%A9rie_1938.jpg>
+  - Saved as: files/96-004-P1 (stories 96-004)
 - **Trumelet - La Gare (1921).jpg**
   - License: Public domain
   - Rights holder: Unknown author
@@ -10244,6 +10430,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Global Fish, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:JenbachAchenseebahnAlterLokschuppenS.jpg>
   - Saved as: files/98-008-P2 (stories 98-008)
+- **SBB Historic - F 111 00001 008 - Dampftriebwagen der Pilatusbahn auf dem Wolfortviadukt.tiff** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Giorgio Sommer
+  - Credit line: Giorgio Sommer, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:SBB_Historic_-_F_111_00001_008_-_Dampftriebwagen_der_Pilatusbahn_auf_dem_Wolfortviadukt.tiff>
+  - Saved as: files/99-006-P1 (stories 99-006)
 - **Wengernalpbahn, Bernese Oberland, Switzerland-LCCN2001701274.jpg**
   - License: Public domain
   - Rights holder: Photochrom Print Collection, Library of Congress
