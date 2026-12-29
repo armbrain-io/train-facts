@@ -365,3 +365,7 @@ WAGE-039-012,whole record,"Agricultural labourer (male), a day's pay, 0.314 Japa
 COST-039-023,whole record,moved from WAGE-039-012,"Agricultural labourer (male), a day's pay, 0.314 Japanese yen","pay in a job that is not railway work is an everyday price, not railway pay"
 WAGE-039-013,whole record,"Agricultural labourer (female), a day's pay, 0.202 Japanese yen",moved to COST-039-024,"pay in a job that is not railway work is an everyday price, not railway pay"
 COST-039-024,whole record,moved from WAGE-039-013,"Agricultural labourer (female), a day's pay, 0.202 Japanese yen","pay in a job that is not railway work is an everyday price, not railway pay"
+COST-039-008,per_unit quote,Soy .. per 1 Koku.,Rice .. per 1 Koku. ... Soy .. „,second check 424: the unit on the soy line is a ditto mark; first line and mark now quoted
+COST-039-008,item quote,Soy .. per 1 Koku.,Soy .. „,"second check 424: the page prints a ditto mark, not the unit, on this line"
+COST-039-011,kind,repairs,,"second check 424: the page lists snow clearing apart from ""Repairs to line and buildings""; emptied in the record and the kind fact row removed"
+COST-039-011,summary,"Snow clearing on the Hokkaido coal line, year to June 1883. The report says winter trains had so far not run beyond Sapporo.","Snow clearing on the Hokkaido coal line, year to June 1883. The report says winter trains had so far not run beyond Sapporo. The report lists this apart from repairs, so the kind is left empty.",second check 424: follows the emptied kind
