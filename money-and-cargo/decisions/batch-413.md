@@ -2,7 +2,7 @@
 
 ## Sources used (read on the scanned page in the browser)
 - Country reports of the German Federal Statistical Office on statistischebibliothek.de: Uganda 1974 (printed March 1975) and 1979, Liberia 1968, Guinea 1967. Each imprint was read on the scan and allows reprinting if the source is named: "Nachdruck - auch auszugsweise - nur mit Quellenangabe gestattet".
-- Cameroon 1977: its imprint was read on the scan for batch 410 and was not opened again here.
+- Cameroon 1977: the imprint was read on the scan during the check and carries the same wording.
 
 ## Choices
 - Years follow the footnotes where these differ from the column heads: Uganda 1971 stands in the 1965 column of the 1979 report. No route length is entered for it.
@@ -28,3 +28,12 @@
 
 ## Method note
 - Up to the last few pages, browser calls were sent several in one step instead of one at a time. No page was refused.
+
+## After the check
+- 94 records kept, 1 removed. ACCT-413-005 (East African Railways 1965) repeated the railroad and year of ACCT-224-012. The one new figure it held, 3,308 million net tonne-kilometres without live animals, stands on page 23 of the 1974 Uganda report.
+- All 17 stored page links opened at the right page. Changes are listed in batch-413-check.csv.
+- Liberia: the report prints two minimum wages for industry, 15 cents an hour for 1967 and 20 to 35 cents for June 1965. Both are kept.
+- `tools/build.py` must not be rerun for this batch from the old data file.
+
+## After the check
+- 94 records kept, 1 removed (a repeat). `tools/build.py` must not be rerun for this batch from the old data file.
