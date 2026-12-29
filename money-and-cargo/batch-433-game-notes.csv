@@ -1,0 +1,9 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+United States,1870s,,,,"A commuter pass that grows with distance from town: in 1874 a 54-ride month to Philadelphia cost $2.50 from Mantua, $5.10 from Bryn Mawr and $12.00 from Downingtown. A 46-ride school pass from Bryn Mawr cost $3.40.",FARE-433-001 FARE-433-009 FARE-433-025 FARE-433-030,medium
+Britain,1930s,,,,"Passes that get cheaper per mile: in August 1939 a third class month cost 17s 6d for 5 miles and £3 14s 3d for 50 miles, ten times the distance for just over four times the price.",FARE-433-039 FARE-433-059,medium
+Britain,1940s,,,,A pass price that jumps between two dates: a 10-mile third class month went from £1 7s 3d in August 1939 to £2 2s 3d in January 1948.,FARE-433-044 FARE-433-045,medium
+Britain,1950s,,,,Fares that stand still: the 10-mile third class month cost £2 2s 3d in both January 1948 and October 1951.,FARE-433-045 FARE-433-046,medium
+Britain,1960s,,,,A fare rise event: a 20-mile second class month went from £6 3s 0d in October 1964 to £6 18s 0d in July 1966.,FARE-433-052 FARE-433-053,medium
+Australia,1960s,,,,"Discounts for paying ahead: in 1965 a 10-mile ticket in Western Australia cost 16s 0d for a week, £3 0s 0d for a second class month and £29 11s 0d for a year. A second class month on all lines cost £20 0s 0d.",FARE-433-065 FARE-433-068 FARE-433-071 FARE-433-080,medium
+Australia,1970s,,,,Long commutes that cost little extra: in 1973 an economy month cost $8.50 for 16 to 20 kilometers and $22.35 for 91 to 100.,FARE-433-088 FARE-433-092,medium
+Australia,1980s,,,,A quarterly pass slightly cheaper than three monthly ones: $218.50 against $76.30 a month for 91 to 100 kilometers in the 1981 fare book.,FARE-433-098 FARE-433-099,medium
