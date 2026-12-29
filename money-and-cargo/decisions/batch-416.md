@@ -4,7 +4,7 @@
 
 ## Sources
 - Hourly pay reports of Statistics Finland on otos.stat.fi: PA 1981:18 (July and November 1980), PA 1983:1 (November 1982), PA 1984:7 (November 1983, and a run of months from September 1981), PA 1984:32 (March 1984). Monthly pay of state contract staff in November 1968: PA 1969:33.
-- Licence: the item pages of the 1980, 1982 and 1983 reports show CC BY 4.0. The item pages of the March 1984 and 1969 reports were not opened; the cover of the March 1984 report asks that the office be named as source. Credit: Statistics Finland.
+- Licence: the item pages of all five reports show CC BY 4.0 (the check opened each one). The covers of the 1981-1984 reports ask that the office be named as source. Credit: Statistics Finland. The item page of PA 1984:32 is titled March 1983 in Finnish by mistake; the report's cover and tables say March 1984.
 - Every figure was read on the page image.
 
 ## Choices
@@ -15,7 +15,7 @@
 - Women on piece work in November 1982 and March 1984 are a tiny share of hours (1.2 and 0.1 percent), so those rates rest on very little work. In November 1983 no piece rate is printed for women.
 - The November 1968 pay total for VR is for 753 people together, not per person. Its cover says that railway construction and track workers doing earthwork and similar jobs are left out, and that only full-time staff paid for the whole month are counted. VR, Tieto and Muu add up to the printed transport line in the columns checked (number, basic pay, total earnings).
 - The locomotive cleaner of November 1968 is in a table of all state jobs, so the railroad is empty. The other jobs taken from that table are general state pay and sit in costs as everyday price.
-- Currency is written "Finnish markka (mk)" as in batch 405. That these are new marks (from 1963) follows the instructions for this batch; the reports themselves do not say it.
+- Currency is written "Finnish markka (mk)" as in batch 405. The reports do not say that these are new marks (from 1963), so the check took that sentence out of the summaries.
 - The table title for November 1980 (men) misprints the month as "marrraskuussa"; the quote keeps it.
 
 ## Skipped
@@ -24,3 +24,10 @@
 
 ## Gaps
 - Nothing before 1968 or after 1984. No engine drivers or conductors. No fares or freight rates: none were on the pages read.
+
+## Check
+- All 51 records were compared with the page images; every figure matched. Changes are in batch-416-check.csv.
+- From September to November 1981 the VR count fell by 2,972 while the industry count in the same table rose by 2,620. The pages read (cover, page 2 and the tables used) give no reason, so rows before and after may not count the same group.
+
+## After the check
+- 51 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
