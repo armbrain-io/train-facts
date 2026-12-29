@@ -1,0 +1,73 @@
+id,field,old value,new value,reason
+RS-140-001,survivors_today (new fact),,Urskog given to the Railway Museum; put back in running order June 2010 (page checked 2026-12-29),supports the preserved tag
+RS-140-001,survivors_today,,Urskog given to the Railway Museum; put back in running order June 2010 (page checked 2026-12-29),supports the preserved tag
+RS-140-002,railroad (new fact),,Vossebanen (2) and Vestfoldbanen (8),page states where all ten went
+RS-140-002,railroad,"Vossebanen (later NSB, Norwegian State Railways)",Vossebanen (2) and Vestfoldbanen (8); later NSB,page states where all ten went
+RS-140-002,summary,Motala built ten of these 2-4-0 engines for Norwegian lines in 1881-1882. The last one was withdrawn in 1949 and is now at the Norwegian Railway Museum.,"Motala built ten of these 2-4-0 engines in 1881-1882, two for the Voss line and eight for the Vestfold line in Norway. The last one was withdrawn in 1949 and is now at the Norwegian Railway Museum.",matches facts
+RS-140-003,railroad (new fact),,Rørosbanen (No. 21 Alf),Rørosbanen had no supporting quote
+RS-140-003,railroad,Randsfjordbanen (first two); Rørosbanen (No. 21 Alf),Randsfjordbanen (first two),split into two facts
+RS-140-005,first_built (quote),1913,Produktion: 1913,bare number given its label
+RS-140-005,capacity (new fact),,coal 200 kg,printed on the page
+RS-140-005,capacity (new fact),,water 400 litres,printed on the page
+RS-140-005,capacity,,"water 400 litres, coal 200 kg",printed on the page
+RS-140-006,track_gauge (new fact),,891 mm (its state railway class S9p; the p means 891 mm gauge),gauge shown by the table note
+RS-140-006,track_gauge,,891 mm (its state railway class S9p; the p means 891 mm gauge),gauge shown by the table note
+RS-140-007,track_gauge (new fact),,891 mm (its state railway class Kp; the p means 891 mm gauge),gauge shown by the table note
+RS-140-007,track_gauge,,891 mm (its state railway class Kp; the p means 891 mm gauge),gauge shown by the table note
+RS-140-012,track_gauge (new fact),,891 mm (its state railway class B2p; the p means 891 mm gauge),gauge shown by the table note
+RS-140-012,track_gauge,,891 mm (its state railway class B2p; the p means 891 mm gauge),gauge shown by the table note
+RS-140-013,track_gauge (new fact),,891 mm (its state railway class B4p; the p means 891 mm gauge),gauge shown by the table note
+RS-140-013,track_gauge,,891 mm (its state railway class B4p; the p means 891 mm gauge),gauge shown by the table note
+RS-140-007,wheel_arrangement (quote),C,SJ Kp 3048 – HvSJ 4 C Motala 1900,bare table cell replaced by the page's table row
+RS-140-008,wheel_arrangement (quote),1'C1',SJ S2p 3039 – ÖSmJ 5 – ROJ 5 1'C1' Henschel 1920,bare table cell replaced by the page's table row
+RS-140-011,wheel_arrangement (quote),B,Göta Bruk II B Orenstein 1906,bare table cell replaced by the page's table row
+RS-140-013,wheel_arrangement (quote),2'C-3,SJ B4p 3110 – VGJ 31 2'C-3 Henschel 1941,bare table cell replaced by the page's table row
+RS-140-014,wheel_arrangement (quote),2’B,SRJ 35 – MÅJ 5 – KBJ 5 2'B NOHAB 1897,bare table cell replaced by the page's table row
+RS-140-012,survivors_today (quote),Revision,"SJ B2p 3105 – VGJ 24 2'C-2 NOHAB 1911 12,0 47,0 60 Revision",bare table cell replaced by the page's table row
+RS-140-009,top_speed (new fact),,table: 40 km/h (NKlJ 24),page's table and text disagree
+RS-140-009,top_speed,maximum permitted: 40 km/h (BLJ 6); maximum permitted: 46 km/h (NKlJ 24),"maximum permitted: 40 km/h (BLJ 6); maximum permitted: 46 km/h in the text, 40 km/h in the table (NKlJ 24)",page's table and text disagree
+RS-140-009,summary,"Motala built these eight-coupled tank engines for Swedish narrow-gauge lines, among them BLJ 6 of 1915 and NKlJ 23-25 of 1918. Both BLJ 6 and NKlJ 24 are at the Anten-Gräfsnäs museum railway.","Motala built these eight-coupled tank engines for Swedish narrow-gauge lines, among them BLJ 6 of 1915 and NKlJ 23-25 of 1918. Both BLJ 6 and NKlJ 24 are at the Anten-Gräfsnäs museum railway, whose page gives both 46 and 40 km/h for NKlJ 24.",mentions the disagreement
+RS-140-011,number_built,3 identical engines for this mill,"5 steam engines for the mill, 3 of them identical","page counts five engines, three identical, and does not say which three"
+RS-140-011,number_built,3 identical engines for this mill,"5 steam engines for the mill, 3 of them identical","page counts five engines, three identical, and does not say which three"
+RS-140-011,name,Göta Bruk 0-4-0 (Göta I and Göta II),Göta Bruk Göta II (Orenstein & Koppel 0-4-0),"page names Göta I, II and III"
+RS-140-011,name (quote),Inom Göta Bruks Cellulosafabrik,"Loken fick namnen Göta I, II och III.","page names Göta I, II and III"
+RS-140-011,name,Göta Bruk 0-4-0 (Göta I and Göta II),Göta Bruk Göta II (Orenstein & Koppel 0-4-0),wheel arrangement is given for Göta II only
+RS-140-011,summary,Orenstein & Koppel delivered three identical four-coupled engines in 1906 for the 891 mm railway of the Göta pulp mill. Göta II is in store at the Anten-Gräfsnäs museum railway.,"Orenstein & Koppel supplied the 891 mm railway of the Göta pulp mill with steam engines in 1906, three of them identical. Göta II is in store at the Anten-Gräfsnäs museum railway.",matches facts
+RS-140-014,what_it_pulled,the Kalmar-Berga opening train; later suburban traffic near Stockholm,first duties: suburban traffic near Stockholm,"value covered two things, quote only one"
+RS-140-014,top_speed (new fact),,table: 75 km/h,page's table and text disagree
+RS-140-014,top_speed,maximum permitted: 60 km/h,maximum permitted: 60 km/h in the text; 75 km/h in the table,page's table and text disagree
+RS-140-014,what_it_pulled,the Kalmar-Berga opening train; later suburban traffic near Stockholm,the Kalmar-Berga opening train; suburban traffic near Stockholm,matches quotes
+RS-140-014,summary,"NOHAB delivered three of these 25-ton 4-4-0 tank engines to the 891 mm Kalmar-Berga Railway in 1897, and Nanna pulled its opening train. Nanna is normally shown in summer at the Anten-Gräfsnäs museum railway.","NOHAB delivered three of these 25-ton 4-4-0 tank engines to the 891 mm Kalmar-Berga Railway in 1897, and Nanna pulled its opening train. Nanna is normally shown in summer at the Anten-Gräfsnäs museum railway, whose page gives both 60 and 75 km/h.",mentions the disagreement
+RS-140-016,survivors_today (new fact),,listed as in-service stock at Hedelands Veteranbane,listing had no quote
+RS-140-017,name,Krauss 0-6-2T Sukkergris (Maribo beet railways),Krauss 0-6-2T Sukkergris (Danish beet railways),page never ties 6801 itself to Maribo
+RS-140-017,name,Krauss 0-6-2T Sukkergris (Maribo beet railways),Krauss 0-6-2T Sukkergris (Danish beet railways),page never ties 6801 itself to Maribo
+RS-140-017,railroad,beet railways of Maribo Sukkerfabrik,Danish beet railways (which one is not stated),page never ties 6801 itself to Maribo
+RS-140-017,railroad (quote),den selvstændige Maribo Sukkerfabrik,Efter udrangering fra roebanerne købtes 6801,page never ties 6801 itself to Maribo
+RS-140-017,railroad,beet railways of Maribo Sukkerfabrik,Danish beet railways (which one is not stated),page never ties 6801 itself to Maribo
+RS-140-017,number_built,2 acquired in 1912 and 1913,,page does not say 6801 is one of the two
+RS-140-017,number_built,2 acquired in 1912 and 1913,,page does not say 6801 is one of the two
+RS-140-017,summary,"Krauss of Munich built this 700 mm gauge beet railway engine in 1913, with three coupled axles and a trailing axle. It weighed 13,150 kg in service, and a long restoration began in summer 2020.","Krauss of Munich built this 700 mm gauge beet railway engine in 1913, with three coupled axles and a carrying axle at the rear. It weighed 13,150 kg in service, and an extensive restoration began in summer 2020.","page says extensive, not long"
+RS-140-018,wheel_arrangement (quote),0-6-0T,Pyörästö: 0-6-0T,number given its printed label
+RS-140-018,weight (quote),"13,7 t","Paino työkunnossa: 13,7 t",number given its printed label
+RS-140-018,track_gauge (new fact),,750 mm,shows narrow gauge; no better page found
+RS-140-018,track_gauge,,750 mm,shows narrow gauge; no better page found
+RS-140-019,first_built (quote),vuonna 1917,Tampellan konepajassa vuonna 1917,number given its printed label
+RS-140-019,weight (quote),noin 35 000 kg,Paino työkunnossa: noin 35 000 kg,number given its printed label
+RS-140-020,weight (quote),54 500 kg,Paino tenderin kanssa: 54 500 kg,number given its printed label
+RS-140-020,capacity (quote),"8,5 m3","Tenderin vesitilavuus: 8,5 m3",number given its printed label
+RS-140-019,track_gauge (new fact),,750 mm (gauge of the museum railway it now runs on),shows narrow gauge; no better page found
+RS-140-019,track_gauge,,750 mm (gauge of the museum railway it now runs on),shows narrow gauge; no better page found
+RS-140-020,track_gauge (new fact),,750 mm (gauge of the museum railway it now runs on),shows narrow gauge; no better page found
+RS-140-020,track_gauge,,750 mm (gauge of the museum railway it now runs on),shows narrow gauge; no better page found
+RS-140-021,track_gauge (new fact),,750 mm,shows narrow gauge; no better page found
+RS-140-021,track_gauge,,750 mm,shows narrow gauge; no better page found
+RS-140-021,kind (quote),Höyrykattilan työpaine:,Höyryveturi numero 4,clearer quote
+RS-140-021,length (quote),"8,9 m","Pituus puskimineen: 8,9 m",number given its printed label
+RS-140-021,weight (quote),36 000 kg,Paino työkunnossa: 36 000 kg,number given its printed label
+RS-140-022,first_built (quote),11970/1929,Orenstein & koppel 40hk 11970/1929 Smedjebackens Valsverk 6 1977 7500kg B,bare table cell replaced by the page's table row
+RS-140-022,wheel_arrangement (quote),B,Orenstein & koppel 40hk 11970/1929 Smedjebackens Valsverk 6 1977 7500kg B,bare table cell replaced by the page's table row
+RS-140-022,weight (quote),7500kg,Orenstein & koppel 40hk 11970/1929 Smedjebackens Valsverk 6 1977 7500kg B,bare table cell replaced by the page's table row
+RS-140-022,power (quote),40hk,Orenstein & koppel 40hk 11970/1929 Smedjebackens Valsverk 6 1977 7500kg B,bare table cell replaced by the page's table row
+RS-140-022,track_gauge (new fact),,"600 mm (gauge of the Ohsabanan museum railway, where it is kept)",shows narrow gauge
+RS-140-022,track_gauge,,"600 mm (gauge of the Ohsabanan museum railway, where it is kept)",shows narrow gauge
+RS-140-023,summary,"This 600 mm gauge engine was built in 1889 for the Eds iron and paper mill near Västervik, Sweden, and was taken out of use in the 1930s. It is with the Östra Södermanlands Järnväg museum railway, out of use since 2000.","This 600 mm gauge engine of 1889 worked for the Eds iron and paper mill near Västervik, Sweden, until the 1930s and is now with a museum railway, out of use since 2000. The railway names Hudswell, Clarke & Co as maker, while a museum record names Geo Thomas & Co of Manchester.",mentions the maker disagreement
