@@ -3,8 +3,8 @@
 ## What was used
 - German Federal Statistical Office, country report Argentina 1958 (published August 1958, 57 PDF pages; PDF page and printed page are the same): rail traffic 1937 to June 1957 (page 40), prices 1938 to 1957 (page 45), town pay 1938 to 1956 (page 48), abbreviations (page 5).
 - German Federal Statistical Office, country report Argentina 1964 (92 PDF pages; the PDF page is the printed page plus four): rail traffic 1957 to 1959 (printed page 60), Buenos Aires shop prices 1938 to 1959 (printed page 71).
-- The 1958 report prints "Nachdruck - auch auszugsweise - nur mit Quellenangabe gestattet" (reprint, also in part, only with source credit), read on page 3. The same notice in the 1964 report was seen through the page fetcher only, not on the scan.
-- fcbap.ca, two pages: a typed copy of a business weekly's article of 30 December 1955 with later footnotes, and an article on how rail tons were counted, with tables taken from official statistics. No copyright or use terms were found on these pages or on the site's contents page. Both are typed pages, not scans.
+- The 1958 report prints "Nachdruck - auch auszugsweise - nur mit Quellenangabe gestattet" (reprint, also in part, only with source credit), read on page 3. The 1964 report prints the same notice; the checker read it on the scan (PDF page 6, printed page 2).
+- fcbap.ca, two pages: a typed copy of a business weekly's article of 30 December 1955 with later footnotes, and an article on how rail tons were counted, with tables taken from official statistics. The two pages carry no terms. The site's home page prints "Copyright © 2017-2026, fcbap." Its order page (sales.htm) sells files by e-mail "under the following conditions", with price lists headed "For personal use" and "For institutions and libraries"; it prints no copying ban, permission rule or non-commercial rule for the free web pages. Both are typed pages, not scans.
 
 ## Choices
 - Money: the 1958 report explains "argent$" as the Argentine peso, "auch m$n" (also m$n), so those rows say Argentine pesos (m$n). The 1964 report prints only "Argentinische Pesos". The weekly prints only "pesos". None is a gold peso or sterling figure.
@@ -15,7 +15,7 @@
 - Losses in 1947, 1954 and 1956 are printed as deficits without a minus sign and entered as negative.
 - The pay bill for 1954 is an extra fact on the 1954 account row, because it is a total and not pay for a job.
 - Shop coal and lamp oil are fuel rows, marked as household prices. Masons' pay is town pay, so it is an everyday price.
-- JD is explained on page 5 of the 1958 report as yearly average. The 1964 report marks rows D; its bread prices for 1950 and 1954 to 1957 match the JD rows, so D is read as yearly average.
+- JD is explained on page 5 of the 1958 report as yearly average. The 1964 report marks rows D, explained on its printed page 6 as an average; its bread prices for 1950 and 1954 to 1957 match the JD rows, so D is read as yearly average.
 
 ## Conflicts kept
 - 1954 loss: 1 139 463 000 pesos in the footnote, 1 700 000 000 as quoted from the treasury minister.
@@ -36,5 +36,9 @@
 - Railway Year Book 1932 rows are already in batch 238.
 - A CIA reading room page on Argentine rail transport showed no document text in the page fetcher.
 - The 1959 German report was not opened in the browser.
-- No table with totals was used, so there were no sums to check.
+- No table with full monthly totals was used. The nine printed months of 1956 (April to December) add up to 29,393 thousand tons of the 37,816 thousand for the year, which leaves 8,423 thousand for January to March.
 - Built with a small wrapper around tools/build.py that knows the peso sign, accepts losses printed without a minus sign, checks German and Spanish names against their English versions and adds the extra facts. Rerunning tools/build.py alone would drop those extras.
+
+## After the check
+- 86 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
+- fcbap.ca: the cited pages print only a copyright line. The order page sells files with price lists headed "For personal use" and "For institutions and libraries"; read as covering the files for sale, not the free pages, so the rows stay.
