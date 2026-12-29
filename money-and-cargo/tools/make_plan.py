@@ -429,6 +429,19 @@ EXTRA += [
     ("United States, Britain, France, Germany and Japan", "1950", "2000", "freight rates by decade"),
     ("Europe and Japan", "1990", "2019", "pay by job"),
     ("Older batches", "1830", "2026", "sample recheck of early planned batches"),
+    ("Older batches", "1830", "2026", "rewrite translations that described table columns"),
+    ("Worldwide", "1840", "1975", "railway costs for rails, ties, water and insurance"),
+    ("Worldwide", "1850", "1975", "rates actually paid after rebates"),
+    ("Worldwide", "1850", "2000", "traffic by month or season"),
+    ("Dutch East Indies and Suriname", "1867", "1945", "railway pay by job and fares"),
+    ("Turkey, Sudan and Iraq", "1870", "1980", "missing railway pay and fares"),
+    ("French Indochina, Thailand, Vietnam and the Philippines", "1885", "1990", "missing railway pay and fares"),
+    ("Pakistan, Iran, Costa Rica, Barbados and Sierra Leone", "1880", "2000", "missing fares, pay and rates"),
+    ("Worldwide", "1850", "2000", "season tickets and commuter fares"),
+    ("Japan and Britain", "1950", "2000", "fare law and debate leads"),
+    ("Europe and Japan", "1990", "2019", "pay by job from Norway, Denmark, Austria and Japan leads"),
+    ("Belgium and the United States", "1830", "1849", "early railway leads"),
+    ("Older batches", "1830", "2026", "second sample recheck of planned batches"),
 ]
 
 for r, a, b, sc in EXTRA:

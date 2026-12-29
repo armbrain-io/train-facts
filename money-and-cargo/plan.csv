@@ -73,7 +73,7 @@ batch,country_or_region,from_year,to_year,scope,run_order
 072,Canada,1900,1969,thin decades,72
 073,United States,1900,1939,missing wages and fares,73
 074,Unusual cargo worldwide,1830,2026,,74
-075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",424
+075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",437
 076,United States,2000,2026,thin decades,75
 077,Britain,1990,2026,thin decades,76
 078,France,1950,2001,thin decades,77
@@ -423,3 +423,16 @@ batch,country_or_region,from_year,to_year,scope,run_order
 422,"United States, Britain, France, Germany and Japan",1950,2000,freight rates by decade,421
 423,Europe and Japan,1990,2019,pay by job,422
 424,Older batches,1830,2026,sample recheck of early planned batches,423
+425,Older batches,1830,2026,rewrite translations that described table columns,424
+426,Worldwide,1840,1975,"railway costs for rails, ties, water and insurance",425
+427,Worldwide,1850,1975,rates actually paid after rebates,426
+428,Worldwide,1850,2000,traffic by month or season,427
+429,Dutch East Indies and Suriname,1867,1945,railway pay by job and fares,428
+430,"Turkey, Sudan and Iraq",1870,1980,missing railway pay and fares,429
+431,"French Indochina, Thailand, Vietnam and the Philippines",1885,1990,missing railway pay and fares,430
+432,"Pakistan, Iran, Costa Rica, Barbados and Sierra Leone",1880,2000,"missing fares, pay and rates",431
+433,Worldwide,1850,2000,season tickets and commuter fares,432
+434,Japan and Britain,1950,2000,fare law and debate leads,433
+435,Europe and Japan,1990,2019,"pay by job from Norway, Denmark, Austria and Japan leads",434
+436,Belgium and the United States,1830,1849,early railway leads,435
+437,Older batches,1830,2026,second sample recheck of planned batches,436
