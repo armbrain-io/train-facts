@@ -54,3 +54,4 @@ All planned batches through 230 are finished apart from 075, which waits for 3 J
 - 28 December 2026: added batch 401 (general, non-railway pay sitting in wage files moves to everyday prices, under new IDs).
 - 28 December 2026: added batch 402 (read the reuse notice in each German country report from 1978 on; a voucher copy or prior permission as a condition means the rows go). Run straight after 398.
 - 29 December 2026: added batches 403-412 (missing freight rates, fares and pay in well-covered countries; thin countries and decades).
+- 29 December 2026: added batches 413-424 from leads files and empty decades.

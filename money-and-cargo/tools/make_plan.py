@@ -417,6 +417,18 @@ EXTRA += [
     ("Fiji, Dahomey, Guinea, Liberia, Angola and Cameroon", "1890", "2026", "thin countries"),
     ("Paraguay, Ecuador, Suriname and British Guiana", "1860", "2026", "thin countries"),
     ("Syria, Lebanon, Saudi Arabia, Cyprus and Iraq", "1880", "2026", "thin countries"),
+    ("Liberia, Uganda and Cameroon", "1960", "1983", "leads in country reports"),
+    ("Suriname, Ecuador and Paraguay", "1905", "1980", "leads from the thin-country pass"),
+    ("Syria, Jordan and Cyprus", "1960", "1983", "leads in country reports"),
+    ("Finland", "1938", "1990", "leads in official pay statistics"),
+    ("Tunisia, Malaysia and South Vietnam", "1960", "1983", "leads in country reports"),
+    ("Thailand", "1955", "1970", "leads in a country report"),
+    ("Argentina", "1930", "1959", "empty decades never searched"),
+    ("Early railways in Europe and the Americas", "1830", "1849", "thin decades"),
+    ("Britain, Germany, Italy, Spain and Japan", "1940", "1989", "passenger fares by decade"),
+    ("United States, Britain, France, Germany and Japan", "1950", "2000", "freight rates by decade"),
+    ("Europe and Japan", "1990", "2019", "pay by job"),
+    ("Older batches", "1830", "2026", "sample recheck of early planned batches"),
 ]
 
 for r, a, b, sc in EXTRA:
