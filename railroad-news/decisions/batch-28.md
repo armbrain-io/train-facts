@@ -91,3 +91,5 @@
 - 28-039: quotes in facts are UtahRails' summary wording
 - 28-040: newspaper text as transcribed or summed up by UtahRails.net; scan not viewed
 - 28-040: printed Monday 21 March 1898 "Friday" = 18 March
+
+- 2026-12-25: all 40 records rechecked against reopened sources (24 fixed, 0 removed). Batch marked done.
