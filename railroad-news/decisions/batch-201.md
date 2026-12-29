@@ -23,3 +23,5 @@
 - Left out: model-railway-only shows, rail-bike routes, most Italian lines that are tourist trains with no museum.
 - SBB Historic and the Wiener Linien blog: the rules file (robots.txt) could not be read, pages not opened. Euskotren museum pages redirect to the operator front page.
 - Many quotes are fragments cut by the page reader; where a fact came only from the reader's summary the record says so.
+
+- 2026-12-29: all 39 records rechecked against reopened sources (20 fixed, 0 more removed). 201-026 "widow" is now confirmed on the page. Batch marked done.
