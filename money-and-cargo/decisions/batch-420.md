@@ -31,3 +31,14 @@ Skipped or not reached
 - The 1843 German fare book (pages 10 to 24 and 58 to 69) was already used by batches 164, 352 and 354.
 - Text search failed on the 1838 Osborne guide and the Prussian handbook. These, both Belgian reports, the Georgia reports and the 1848 Disturnell guide were not read; the still useful ones are in leads-420.csv.
 - No new records for the Netherlands, Canada, Russia or Cuba.
+
+Independent check
+
+- Every cited page was reopened on the scan and compared; changes are in batch-420-check.csv.
+- The 1842 book is a second edition. The title page and the parts of the introduction opened (first page and pages x, xii and xiv) do not date the fares, so undated fares stay without a year and each summary says the book was printed in 1842.
+- The Austro-Hungarian history is dated 1898 on its title page. It prints "Alle Rechte, das gesammte Werk betreffend, behalten sich das Redactions-Comité und die Verlagshandlung vor." (All rights in the whole work are reserved by the editorial committee and the publisher.)
+- The Michigan Central report shows no "United States" in a word search, so its country quote rests on New York and Detroit.
+- Stockton and Darlington: the book also gives 19,123 passengers for the four weeks ending 6 August 1838, well below August 1837.
+
+## After the check
+- 134 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
