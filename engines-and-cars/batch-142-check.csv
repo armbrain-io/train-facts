@@ -41,3 +41,13 @@ RS-142-024,fact:survivors_today:exact_quote,"is usually seen in our Train Story 
 RS-142-009,fact:capacity:value,30 third class in three compartments,30 third class,split
 RS-142-009,fact:first_built:exact_quote,1875,4w Suburban Brake Third (1875) [body only],literal words of the list entry
 RS-142-009,fact:capacity,,three compartments | one lamp illuminated all three passenger compartments,added supporting fact
+RS-142-001-P01,checked,"OK, SHARE-ALIKE","OK, SHARE-ALIKE","reopened 2026-12-29, held: 353 and METROPOLITAN RAILWAY read on the side; CC BY-SA 2.0, Martin Stone, taken 27 May 2013"
+RS-142-001-P02,checked,DO NOT USE,DO NOT USE,"reopened 2026-12-29, held: caption names No.353; Public Domain Mark tag conflicts with non-commercial caption"
+RS-142-002-P01,checked,"OK, SHARE-ALIKE","OK, SHARE-ALIKE","reopened 2026-12-29, held: title and lettering match P02; CC BY-SA 2.0, James Petts, taken 11 March 2012"
+RS-142-002-P02,checked,"OK, SHARE-ALIKE","OK, SHARE-ALIKE","reopened 2026-12-29, held: caption names No.3; CC BY-SA 2.0, Hugh Llewelyn, taken 25 September 2021"
+RS-142-003-P01,checked,DO NOT USE,DO NOT USE,"reopened 2026-12-29, held: 6378 on the side; footer copyright, no free licence"
+RS-142-006-P01,checked,DO NOT USE,DO NOT USE,"reopened 2026-12-29, held: 2947 beside its own text and on the side; footer copyright, no free licence"
+RS-142-007-P01,checked,DO NOT USE,DO NOT USE,"reopened 2026-12-29, held: beside the No. 7913 text; footer copyright, no free licence"
+RS-142-024-P01,checked,DO NOT USE,DO NOT USE,"reopened 2026-12-29, held: 10 in a garter on the First door; footer copyright, no free licence"
+RS-142-024,looks.body_shape,Straight side curving in at the bottom.,Straight side.,curve at the bottom not clear in the picture
+RS-142-002,looks.windows_and_doors,"No windows seen on the side shown; large louvred panels along the side and two tall louvred panels in the end. Sliding side doors, louvred from top to bottom.","No windows seen on the side shown; large louvred panels along the side and two tall louvred panels in the end. Side doors, louvred from top to bottom.",neither the pictures nor the record prove the doors slide

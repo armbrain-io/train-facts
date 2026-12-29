@@ -1,1 +1,27 @@
 id,field,old value,new value,reason
+RS-143-001,name,"GWR 10-ton steel dropside ballast wagon (diagram P.15, 'Starfish')","GWR 10-ton steel dropside ballast wagon (diagram P.15, 'Starfish')",added the quote that supports Starfish
+RS-143-005,capacity,40T (as printed),,40T not shown to be load on the stock list; museum page gives no capacity
+RS-143-007,maker,"Craven Brothers, Manchester","Craven Brothers, Manchester (the museum's maker field says Cravens Railway Carriage & Wagon Company Limited)",page disagrees with itself; both kept
+RS-143-007,summary,Craven Brothers of Manchester delivered this 25-ton steam breakdown crane to the North Eastern Railway in 1907. It was withdrawn in 1971 and is in the national collection.,"This 25-ton steam breakdown crane was ordered from Craven Brothers of Manchester and delivered to the North Eastern Railway in 1907, though the museum's maker field names Cravens Railway Carriage & Wagon Company Limited. It was withdrawn in 1971 and is in the national collection.",mention maker disagreement
+RS-143-010,length,deck 22.5m; extends to take panels up to 26.5m,planned at the 2008 order: deck 22.5m; extends to take panels up to 26.5m,"pre-delivery figure, now said"
+RS-143-010,what_it_pulled,"switch and crossing panels, tilted up to about 60 degrees","switch and crossing panels, tilted up to about 60 degrees (as announced in 2008)","pre-delivery figure, now said"
+RS-143-010,summary,Network Rail ordered 26 of these wagons from Kirow in a £10m deal announced in 2008. The 22.5m deck tilts its load up to about 60 degrees.,Network Rail announced a £10m order with Kirow for 26 of these wagons in 2008. Figures given before delivery were a 22.5m deck and a tilt of up to about 60 degrees.,"pre-delivery figures, now said"
+RS-143-012,(record),GWR 12-ton travelling hand crane (No 205),,dropped: departmental use not shown
+RS-143-017,length exact_quote,of which three are fitted to each 60 ft FEA,"The superstructure elements are based around a 20 ft flat deck weighing 1·8 tonnes, of which three are fitted to each 60 ft FEA.",quote widened to cover the 20 ft decks
+RS-143-018,capacity,20 tonne (20T) load,20T (as printed; another railway prints 20 tonne),sources print different units; metric conversion removed
+RS-143-018,summary,"London Transport used these 20-ton hoppers to drop stone ballast between the rails. HW 410 was built in 1938, and it survives along with HW426 of 1955.","London Transport used these ballast hoppers, printed as 20T by one railway and 20 tonne by another, to drop stone between the rails. HW 410 was built in 1938, and it survives along with HW426 of 1955.",unit disagreement mentioned
+RS-143-019,capacity,50T (as printed),50 tons load,stock-list 50T re-sourced to a page that says load
+RS-143-019,length,,"69 ft 5 in (DB994445, Sturgeon A)",added from owning society page
+RS-143-019,summary,"The Sturgeon was a British Railways bogie wagon for rails, sleepers and ballast. One preserved wagon was built at Lancing.","The Sturgeon was a British Railways bogie wagon for rails, sleepers and ballast that could carry 50 tons. Preserved DB994430 was built at Lancing in 1960, and DB994445, a Sturgeon A, is 69 ft 5 in long.",restated to match facts
+RS-143-020,wheel_arrangement,,six-wheel,"added, stated on the cited page"
+RS-143-021,railroad,,Southern Railway,the cited page does name the railway
+RS-143-021,number_built,,2 ordered by the Southern Railway,"added, stated on the cited page"
+RS-143-021,summary,Ransomes & Rapier of Ipswich built this steam crane in 1926. It can lift 36 tons at 20 ft radius and weighs 79 tons 10 cwt.,"Ransomes & Rapier of Ipswich built this steam crane in 1926, one of a pair ordered by the Southern Railway. It can lift 36 tons at 20 ft radius and weighs 79 tons 10 cwt.",railway added
+RS-143-022,railroad,Southern Railway,British Railways,museum gives Walrus as a British Railways type; SR is unexplained on the stock list
+RS-143-022,country,Britain,Britain,re-sourced
+RS-143-022,maker,,Ashford Works (DS62070),added from owning society page
+RS-143-022,capacity,40T (as printed),,"40T not labelled as load, and another railway calls its Walrus 20T"
+RS-143-022,survivors_today,S62073 on the East Lancashire Railway stock list of September 2019,S62073 on the East Lancashire Railway stock list of September 2019; DS62070 on the Somerset & Dorset Railway page at Midsomer Norton (opened 2026-12-29),second survivor added
+RS-143-022,summary,"The Walrus was a Southern Railway bogie wagon for ballast, listed as 40T. S62073 was on the East Lancashire Railway stock list of September 2019.","The Walrus was a bogie wagon for ballast, a British Railways type according to the Science Museum Group. DS62070 was built at Ashford Works in 1958 and is at Midsomer Norton, and S62073 was on the East Lancashire Railway stock list of September 2019.",rewritten to match facts
+RS-143-023,fuel_or_current,diesel-hydraulic,diesel-hydraulic (as listed in 2019),"list describes present state, not as built"
+RS-143-023,summary,"Cowans Sheldon built this 75-tonne crane for British Railways about 1961. It was on the East Lancashire Railway stock list of September 2019 as a diesel-hydraulic crane, with a runner wagon.",Cowans Sheldon built this 75-tonne crane for British Railways about 1961. The East Lancashire Railway stock list of September 2019 describes it as a diesel-hydraulic crane with a runner wagon.,does not imply built as diesel
