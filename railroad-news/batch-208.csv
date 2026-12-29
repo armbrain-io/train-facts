@@ -1,6 +1,6 @@
 id,event_date,date_precision,place,country,latitude,longitude,railroad,event_type,people_named,killed,injured,money,first_reported,how_it_ended,summary
 208-001,1974-01-12,day,,Austria,,,,business,,,,,,,The Austrian Society for Railway History (ÖGEG) was founded.
-208-002,1985,year,Steyr to Grünburg,Austria,,,Steyrtalbahn,business,,,,,,Weekend steam trains have run on it since.,"The ÖGEG bought 17 km of the Steyr valley narrow-gauge line, closed in 1982, and saved it from being torn up."
+208-002,1985,year,Steyr to Grünburg,Austria,,,Steyrtalbahn,business,,,,,,It was run as a museum railway with scheduled steam trains on weekends from June to September and in Advent.,"The ÖGEG bought 17 km of the Steyr valley narrow-gauge line, closed in 1982, and saved it from being torn up."
 208-003,1992,year,,Austria,,,,business,,,,,,,Twelve steam locomotives bought in the former East Germany were brought to Austria in what the society calls one of the most spectacular transfer trains ever.
 208-004,2006,year,Ampflwang,Austria,,,,opening,,,,,,The society kept it open as a public museum from 2007.,The railway museum at Ampflwang opened as part of the provincial exhibition.
 208-005,1928-03-01,day,Mellerud to Arvika,Sweden,,,Dal-Västra Värmland Railway,opening,,,,,,The museum says it was running at a loss from the start.,Traffic started on the Dal-Västra Värmland Railway between Mellerud and Arvika.
@@ -21,12 +21,12 @@ id,event_date,date_precision,place,country,latitude,longitude,railroad,event_typ
 208-020,1976,year,Ebermannstadt to Behringersmühle,Germany,,,Forchheim-Behringersmühle line,business,,,,,,The museum railway took the line over and saved it from being torn up.,Regular traffic between Ebermannstadt and Behringersmühle ran only until the summer of this year.
 208-021,1980,year,Ebermannstadt,Germany,,,Dampfbahn Fränkische Schweiz,first run,,,,,,,"The museum railway began carrying the public, using a diesel railcar bought from the Regentalbahn the year before."
 208-022,1983,year,Wiesent valley,Germany,,,Dampfbahn Fränkische Schweiz,first run,,,,,,,A steam locomotive brought steam working back to the Wiesent valley in the summer.
-208-023,1944,year,Nördlingen,Germany,,,,daily life,,,,,,The depot was partly rebuilt and modernized by 1949.,"Air war hit the Nördlingen locomotive depot; only two sections of the roundhouse, the workshops beside them and the water tower were spared."
+208-023,1944,year,Nördlingen,Germany,,,,daily life,,,,,,,Air raids in 1944 and 1945 destroyed large parts of the engine shed at the Nördlingen locomotive depot.
 208-024,1966,year,Nördlingen,Germany,,,,business,,,,,,,The Nördlingen depot stopped having steam locomotives of its own for scheduled work.
 208-025,1982,year,Nördlingen,Germany,,,,business,,,,,,A railway museum took over the site in 1985.,The Nördlingen locomotive depot was closed as an office of its own.
 208-026,1985,year,Nördlingen,Germany,,,Bavarian Railway Museum,business,,,,,,,In the autumn the Bavarian Railway Museum took over the partly dismantled depot.
 208-027,1906,year,Berlin,Germany,,,,opening,,,,,,,A transport and building museum opened in the former Hamburg railway station in Berlin.
-208-028,1934,year,Berlin,Germany,,,,business,,,,,,It is now shown in the Berlin technology museum.,A Prussian S 10 express locomotive was taken out of service and cut open along one side to show how a steam engine works.
-208-029,1948,year,,Germany,,,,business,,,,,,It later became one of the East German railway's fast engines.,A Baden express locomotive was swapped for a Bavarian S 3/6 and went to the Soviet occupation zone.
+208-028,1934,year,Berlin,Germany,,,,business,,,,,,It is now shown in the Berlin technology museum.,A Prussian S 10 express locomotive was taken out of service. The one in the Berlin technology museum has been cut open along one side to show how a steam engine works.
+208-029,1948,year,,Germany,,,,business,,,,,,After a rebuild in 1958 to 1960 it was passed for a top speed of 150 km/h.,A Baden express locomotive was swapped for a Bavarian S 3/6 and went to the Soviet occupation zone.
 208-030,1984,year,Sinsheim,Germany,,,,business,,,,,,,The East German express locomotive with Baden roots was sold to West Germany and soon restored at the Sinsheim technology museum.
 208-031,1995,year,,Germany,,,,business,,,,,,,"An innkeeper from the Sauerland bought a wartime locomotive, built in 1944, that he wanted to use for advertising trips."

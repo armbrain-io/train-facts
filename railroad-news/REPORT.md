@@ -1,9 +1,9 @@
 # Railroad news: running totals
 
-Updated 2026-12-29 15:19 UTC. Batches not marked done are unchecked. Counts cover batch-NN.csv files only.
+Updated 2026-12-29 15:21 UTC. Batches not marked done are unchecked. Counts cover batch-NN.csv files only.
 
-- batches done: 120
-- batches not done: 82
+- batches done: 121
+- batches not done: 81
 - records: 4408
 - removed: 117
 - events with a report from the time: 786

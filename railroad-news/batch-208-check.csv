@@ -1,0 +1,61 @@
+id,field,old value,new value,reason
+208-002,record,,added quote for how_it_ended,supporting words found on recheck
+208-002,how_it_ended,Weekend steam trains have run on it since.,It was run as a museum railway with scheduled steam trains on weekends from June to September and in Advent.,"dropped ""since"", match the quoted words"
+208-003,record,,added quote for what came later,supporting words found on recheck
+208-004,record,,added quote for how_it_ended,supporting words found on recheck
+208-004,what_was_known_that_day,A railway museum opens its doors at an old mining town.,A railway museum opens its doors at Ampflwang.,page does not call it a mining town
+208-004,headline_ideas,Ampflwang Opens Its Engine Sheds (new); Old Mining Town Gets a Railway Museum (new); Visitors Flock to the Locomotives (new),Ampflwang Opens Its Engine Sheds (new); Ampflwang Gets a Railway Museum (new); Visitors Flock to the Locomotives (new),page does not call it a mining town
+208-007,what_came_out_later,Falling traffic led to passenger cuts in the 1980s.,Passenger trains stopped running between Arvika and Bengtsfors in 1985.,"page gives falling traffic for the 1960s and 1970s, not as the cause in the 1980s"
+208-013,what_was_known_that_day,A tram has started running out to Moda.,A tram numbered 20 has gone into service on the Kadıköy to Moda route.,"page dates this car, not the opening of the route"
+208-013,headline_ideas,Trams Run Out to Moda (new); Car No. 20 Takes to the Rails (new); Kadıköy Gets a New Ride (new),Car for the Moda Run Arrives (new); Car No. 20 Takes to the Rails (new); Kadıköy Gets a New Ride (new),"page dates this car, not the opening of the route"
+208-017,record,,added quote for summary,supporting words found on recheck
+208-019,record,,added quote for what came later,supporting words found on recheck
+208-021,record,,added quote for summary,supporting words found on recheck
+208-023,summary,"Air war hit the Nördlingen locomotive depot; only two sections of the roundhouse, the workshops beside them and the water tower were spared.",Air raids in 1944 and 1945 destroyed large parts of the engine shed at the Nördlingen locomotive depot.,museum page would not load on recheck; kept only what a second page supports
+208-023,how_it_ended,The depot was partly rebuilt and modernized by 1949.,,museum page would not load on recheck
+208-023,what_came_out_later,It was partly rebuilt by 1949.,"The depot later closed as a separate unit, and a railway museum took over the site.",1949 rebuilding not rechecked
+208-023,headline_ideas,Bombs Hit Nördlingen Engine Sheds (new); Water Tower Still Standing (new); Roundhouse Wrecked From the Air (new),Bombs Hit Nördlingen Engine Sheds (new); Engine Depot Badly Damaged (new); Sheds Hit From the Air (new),spared buildings not rechecked
+208-023,record,,added quote for summary,supporting words found on recheck
+208-024,record,,added quote for summary,supporting words found on recheck
+208-025,record,,added quote for summary,supporting words found on recheck
+208-026,record,,added quote for summary,supporting words found on recheck
+208-028,summary,A Prussian S 10 express locomotive was taken out of service and cut open along one side to show how a steam engine works.,A Prussian S 10 express locomotive was taken out of service. The one in the Berlin technology museum has been cut open along one side to show how a steam engine works.,page does not say when it was cut open
+208-028,what_was_known_that_day,An express engine is being sliced open for the public to see inside.,An express engine is leaving service.,page does not say when it was cut open
+208-028,headline_ideas,Engine Sliced Open for All to See (new); See Inside an Iron Horse (new); Express Engine Goes Under the Knife (new),Express Engine Ends Its Running Days (new); See Inside an Iron Horse (new); Express Engine Goes Under the Knife (new),cutting date unknown
+208-028,headline_ideas,Express Engine Ends Its Running Days (new); See Inside an Iron Horse (new); Express Engine Goes Under the Knife (new),Express Engine Ends Its Running Days (new); An Old Flyer Is Retired (new); Express Engine Goes Under the Knife (new),cutting date unknown
+208-028,headline_ideas,Express Engine Ends Its Running Days (new); An Old Flyer Is Retired (new); Express Engine Goes Under the Knife (new),Express Engine Ends Its Running Days (new); An Old Flyer Is Retired (new); Prussian Express Engine Stands Down (new),cutting date unknown
+208-029,record,,added quote for what came later,supporting words found on recheck
+208-029,record,,added quote for how_it_ended,supporting words found on recheck
+208-029,how_it_ended,It later became one of the East German railway's fast engines.,After a rebuild in 1958 to 1960 it was passed for a top speed of 150 km/h.,page does not call it one of the fast engines
+208-031,record,,added quote for what came later,supporting words found on recheck
+208-001,record,,ok,source checked again 2026-12-29
+208-002,record,,fixed,source checked again 2026-12-29
+208-003,record,,fixed,source checked again 2026-12-29
+208-004,record,,fixed,source checked again 2026-12-29
+208-005,record,,ok,source checked again 2026-12-29
+208-006,record,,ok,source checked again 2026-12-29
+208-007,record,,fixed,source checked again 2026-12-29
+208-008,record,,ok,source checked again 2026-12-29
+208-009,record,,ok,source checked again 2026-12-29
+208-010,record,,ok,source checked again 2026-12-29
+208-011,record,,ok,source checked again 2026-12-29
+208-012,record,,ok,source checked again 2026-12-29
+208-013,record,,fixed,source checked again 2026-12-29
+208-014,record,,ok,source checked again 2026-12-29
+208-015,record,,ok,source checked again 2026-12-29
+208-016,record,,ok,source checked again 2026-12-29
+208-017,record,,fixed,source checked again 2026-12-29
+208-018,record,,ok,source checked again 2026-12-29
+208-019,record,,fixed,source checked again 2026-12-29
+208-020,record,,ok,source checked again 2026-12-29
+208-021,record,,fixed,source checked again 2026-12-29
+208-022,record,,ok,source checked again 2026-12-29
+208-023,record,,fixed,source checked again 2026-12-29
+208-024,record,,fixed,source checked again 2026-12-29
+208-025,record,,fixed,source checked again 2026-12-29
+208-026,record,,fixed,source checked again 2026-12-29
+208-027,record,,ok,source checked again 2026-12-29
+208-028,record,,fixed,source checked again 2026-12-29
+208-029,record,,fixed,source checked again 2026-12-29
+208-030,record,,ok,source checked again 2026-12-29
+208-031,record,,fixed,source checked again 2026-12-29
