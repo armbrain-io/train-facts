@@ -1,7 +1,7 @@
 # Batch 399 - Brazil, empty decades
 
 ## Sources used
-- Statistical yearbook of Brazil 1960 (IBGE): printed pages 114 to 116, for freight rates in 1958 and 1959 and the money and traffic of all railways 1957 to 1959.
+- Statistical yearbook of Brazil 1960 (IBGE): printed pages 113, 115 and 116, for freight rates in 1958 and 1959 and the money and traffic of all railways 1957 to 1959.
 - D. Pedro II railway report for the first half of 1866, archive.org scan from the Finance Ministry library in Rio de Janeiro. No licence limit is stated.
 - Brazilian land transport regulator (ANTT): tariff decision of 25 November 2026 for the Carajás railway, and the Tereza Cristina railway report for 2014. ANTT publishes under CC BY-ND: figures and short quotes only.
 - All numbers were read on the page pictures.
@@ -31,3 +31,6 @@
 - Ten Months in Brazil: the word search showed no fares or railway pay.
 - The Paulista reports, Senate pay decrees and German yearbooks were not opened, for lack of budget.
 - Three times early on, two browser calls were sent in one step, against the working rules. No site refused anything.
+
+## After the check
+- 95 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
