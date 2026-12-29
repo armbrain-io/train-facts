@@ -156,3 +156,19 @@ WAGE-044-005,whole record,,moved to COST-401-047,"general pay is an everyday pri
 WAGE-044-006,whole record,,moved to COST-401-048,"general pay is an everyday price, not railway pay"
 WAGE-044-007,whole record,,moved to COST-401-049,"general pay is an everyday price, not railway pay"
 WAGE-044-008,whole record,,moved to COST-401-050,"general pay is an everyday price, not railway pay"
+RATE-044-007,currency fact: exact_quote,Rates per maund from Jharia Field,Cawnpore ... Reduced Rates Rs. a. p. 7 3 0,second check 437: old quote does not show the money
+RATE-044-008,currency fact: exact_quote,Rates per maund from Jharia Field,Jubbulpore ... Reduced Rates Rs. a. p. 8 5 0,second check 437: old quote does not show the money
+RATE-044-009,currency fact: exact_quote,Rates per maund from Jharia Field,Delhi ... Reduced Rates Rs. a. p. 9 7 0,second check 437: old quote does not show the money
+RATE-044-010,currency fact: exact_quote,Rates per maund from Jharia Field,Lahore ... Reduced Rates Rs. a. p. 12 0 0,second check 437: old quote does not show the money
+RATE-044-011,currency fact: exact_quote,Rates per maund from Jharia Field,Bombay ... Reduced Rates Rs. a. p. 13 12 0,second check 437: old quote does not show the money
+RATE-044-012,currency fact: exact_quote,Rates per maund from Jharia Field,Karachi ... Reduced Rates Rs. a. p. 15 13 0,second check 437: old quote does not show the money
+COST-044-005,currency fact: exact_quote,No. 108.—Wholesale prices of certain staple articles of trade at selected,"Rice, Nagra No. 1 (Calcutta) B. Md. ... Rs. a. p. ... 1939-40— April ... 4 0 0",second check 437: old quote does not show the money
+COST-044-005,per_unit fact: exact_quote,No. 108.—Wholesale prices of certain staple articles of trade at selected,"Rice, Nagra No. 1 (Calcutta) B. Md. ... Rs. a. p. ... 1939-40— April ... 4 0 0",second check 437: old quote does not show the unit
+COST-044-006,currency fact: exact_quote,No. 108.—Wholesale prices of certain staple articles of trade at selected,"Rice, Nagra No. 1 (Calcutta) B. Md. ... Rs. a. p. ... 1940-41— July ... 5 0 0",second check 437: old quote does not show the money
+COST-044-006,per_unit fact: exact_quote,No. 108.—Wholesale prices of certain staple articles of trade at selected,"Rice, Nagra No. 1 (Calcutta) B. Md. ... Rs. a. p. ... 1940-41— July ... 5 0 0",second check 437: old quote does not show the unit
+COST-044-007,currency fact: exact_quote,No. 108.—Wholesale prices of certain staple articles of trade at selected,Wheat ... (Karachi) Candy of 656 lbs. ... Rs. a. p. ... 1939-40— April ... 24 14 0,second check 437: old quote does not show the money
+COST-044-007,per_unit fact: exact_quote,No. 108.—Wholesale prices of certain staple articles of trade at selected,Wheat ... (Karachi) Candy of 656 lbs. ... Rs. a. p. ... 1939-40— April ... 24 14 0,second check 437: old quote does not show the unit
+COST-044-008,currency fact: exact_quote,No. 108.—Wholesale prices of certain staple articles of trade at selected,Wheat ... (Karachi) Candy of 656 lbs. ... Rs. a. p. ... 1940-41— December ... 34 14 0,second check 437: old quote does not show the money
+COST-044-008,per_unit fact: exact_quote,No. 108.—Wholesale prices of certain staple articles of trade at selected,Wheat ... (Karachi) Candy of 656 lbs. ... Rs. a. p. ... 1940-41— December ... 34 14 0,second check 437: old quote does not show the unit
+COST-044-009,currency fact: exact_quote,No. 108.—Wholesale prices of certain staple articles of trade at selected,"Cement, Indian, in full wagon loads of 16½ to 23 tons f. o. r. (Calcutta) ... Rs. a. p. ... 1940-41— September ... 37 0 0",second check 437: old quote does not show the money
+COST-044-009,per_unit fact: exact_quote,No. 108.—Wholesale prices of certain staple articles of trade at selected,"Cement, Indian, in full wagon loads of 16½ to 23 tons f. o. r. (Calcutta) Ton",second check 437: old quote does not show the unit
