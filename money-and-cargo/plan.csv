@@ -73,7 +73,7 @@ batch,country_or_region,from_year,to_year,scope,run_order
 072,Canada,1900,1969,thin decades,72
 073,United States,1900,1939,missing wages and fares,73
 074,Unusual cargo worldwide,1830,2026,,74
-075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",402
+075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",412
 076,United States,2000,2026,thin decades,75
 077,Britain,1990,2026,thin decades,76
 078,France,1950,2001,thin decades,77
@@ -401,3 +401,13 @@ batch,country_or_region,from_year,to_year,scope,run_order
 400,Chile,1851,1959,remaining empty decades,399
 401,Older batches,1830,2026,move general pay from wages to everyday prices,400
 402,Older batches,1830,2026,check reuse notices on German country reports,401
+403,"Turkey, Greece and Indonesia",1860,2000,missing freight rates,402
+404,"Turkey, Iran, Vietnam, Sierra Leone and Ghana",1890,2026,missing fares,403
+405,"Finland, French Indochina, Sudan, Tunisia and Malaya",1880,2000,missing railway pay,404
+406,"Cuba, Jamaica and Trinidad",1930,1970,thin decades follow-up,405
+407,Central America and the Dominican Republic,1880,1939,thin countries follow-up,406
+408,China,1932,1949,Manchuria and war years,407
+409,"Luxembourg, Lithuania, Serbia, Bosnia, Croatia, Albania, Belarus and Ukraine",1860,2026,thin countries,408
+410,"Fiji, Dahomey, Guinea, Liberia, Angola and Cameroon",1890,2026,thin countries,409
+411,"Paraguay, Ecuador, Suriname and British Guiana",1860,2026,thin countries,410
+412,"Syria, Lebanon, Saudi Arabia, Cyprus and Iraq",1880,2026,thin countries,411

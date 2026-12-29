@@ -407,6 +407,16 @@ EXTRA += [
     ("Chile", "1851", "1959", "remaining empty decades"),
     ("Older batches", "1830", "2026", "move general pay from wages to everyday prices"),
     ("Older batches", "1830", "2026", "check reuse notices on German country reports"),
+    ("Turkey, Greece and Indonesia", "1860", "2000", "missing freight rates"),
+    ("Turkey, Iran, Vietnam, Sierra Leone and Ghana", "1890", "2026", "missing fares"),
+    ("Finland, French Indochina, Sudan, Tunisia and Malaya", "1880", "2000", "missing railway pay"),
+    ("Cuba, Jamaica and Trinidad", "1930", "1970", "thin decades follow-up"),
+    ("Central America and the Dominican Republic", "1880", "1939", "thin countries follow-up"),
+    ("China", "1932", "1949", "Manchuria and war years"),
+    ("Luxembourg, Lithuania, Serbia, Bosnia, Croatia, Albania, Belarus and Ukraine", "1860", "2026", "thin countries"),
+    ("Fiji, Dahomey, Guinea, Liberia, Angola and Cameroon", "1890", "2026", "thin countries"),
+    ("Paraguay, Ecuador, Suriname and British Guiana", "1860", "2026", "thin countries"),
+    ("Syria, Lebanon, Saudi Arabia, Cyprus and Iraq", "1880", "2026", "thin countries"),
 ]
 
 for r, a, b, sc in EXTRA:
