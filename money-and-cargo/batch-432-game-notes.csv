@@ -1,0 +1,7 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Pakistan,1950s,,,,A starting fuel price: light diesel oil was 0.62 rupees per 4.5 liters wholesale in Karachi in 1955.,COST-432-001,medium
+Pakistan,1960s,,,,Pay that differs by city: a railway loader averaged 29 paisa an hour in Karachi and 48 in Dhaka in October 1967. Light diesel oil went from 0.91 rupees per 4.5 liters in 1960 to 1.34 in 1966.,WAGE-432-005 WAGE-432-006 COST-432-002 COST-432-005,medium
+Pakistan,1970s,,,,"Wages that climb fast: a track worker in Karachi went from 0.75 rupees an hour in October 1973 to 1.20 a year later, while flour there rose from 0.92 to 1.42 a seer between 1974 and 1975.",WAGE-432-019 WAGE-432-020 COST-432-021 COST-432-022,medium
+Costa Rica,1960s,,,,"A pay ladder between farm and railway: in 1965 the minimum was 1.28 colones an hour on coffee plantations, 1.78 for a track worker and 2.23 for a railway loader.",COST-432-042 WAGE-432-030 WAGE-432-025,medium
+Sierra Leone,1950s,,,,"Low starting pay: track workers and loaders had an agreed minimum of 6.1 cents an hour in 1955, against 12.8 for a bus driver.",WAGE-432-039 WAGE-432-035 COST-432-047,medium
+Sierra Leone,1960s,,,,Pay that stands still: the minimum for track workers was 8.4 cents an hour in 1960 and 10.0 in both 1966 and 1967.,WAGE-432-040 WAGE-432-041 WAGE-432-042,medium
