@@ -1,0 +1,5 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-445-001,Tanganyika (now mainland Tanzania),,1952,everyday price,"bus ride of up to 2 miles, 2nd class",15,cents,other: bus ride,"City bus fare in Dar es Salaam in 1952, up to 2 miles, 2nd class: 15 cents."
+COST-445-002,Tanganyika (now mainland Tanzania),,1952,everyday price,"bus ride of up to 2 miles, 1st class",30,cents,other: bus ride,"City bus fare in Dar es Salaam in 1952, up to 2 miles, 1st class: 30 cents."
+COST-445-003,Tanganyika (now mainland Tanzania),,1952,everyday price,"bus ride of 6 miles, 2nd class",40,cents,other: bus ride,"City bus fare in Dar es Salaam in 1952, 6 miles, 2nd class: 40 cents."
+COST-445-004,Tanganyika (now mainland Tanzania),,1952,everyday price,"bus ride of 6 miles, 1st class",80,cents,other: bus ride,"City bus fare in Dar es Salaam in 1952, 6 miles, 1st class: 80 cents."
