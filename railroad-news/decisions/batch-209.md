@@ -1,0 +1,7 @@
+# Batch 209: museum websites, continental Europe
+
+- Only Nynäshamn (njm.nu) is from a museum's own page. The other German and Dutch records come from English Wikipedia articles on the societies, because a search did not turn up a readable history page of their own.
+- Coordinates and reports from the time: none opened.
+- 209-004: the page calls the founders tramway fans; no town is quoted.
+- 209-010: the page dates the sale 5 November and the journey 7 November 1981.
+- Left out: the 1879 Siemens electric line (already 44-003); the April 2025 lake-shore collapse at Katwijk (one page only, not checked).

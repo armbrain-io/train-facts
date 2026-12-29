@@ -1,0 +1,16 @@
+id,event_date,date_precision,place,country,latitude,longitude,railroad,event_type,people_named,killed,injured,money,first_reported,how_it_ended,summary
+209-001,1856,year,Staßfurt,Germany,,,,opening,,,,,,,A locomotive depot was opened at Staßfurt.
+209-002,1901,year,Stockholm to Nynäshamn,Sweden,,,SNJ,opening,,,,,,,The SNJ railway from Stockholm to Nynäshamn was opened.
+209-003,1959,year,Stockholm to Nynäshamn,Sweden,,,SNJ,business,,,,,,,The SNJ railway company was nationalised and became part of the State Railways.
+209-004,1965-12-08,day,,Germany,,,,business,,,,,,,A group of tramway fans founded a society to preserve rail vehicles (GES).
+209-005,1972,year,Nynäshamn,Sweden,,,NJM,business,,,,,,,A railway society (NJM) was formed as steam engine no. 1 from the MaWJ railway was bought.
+209-006,1973-04-06,day,,Germany,,,,first run,,,,,,,"The newly formed Zollernbahn railway society ran its first special trip, with a steam locomotive and coaches hired from the Deutsche Bundesbahn."
+209-007,1973,year,,Netherlands,,,Stoomtrein Katwijk Leiden,first run,,,,,,,Volunteers began to run a steam train line on tracks a dune water company had used.
+209-008,1978,year,Frankfurt,Germany,,,"Historic Railway, Frankfurt",business,,,,,,,A society to run historic trains was founded in Frankfurt.
+209-009,1979,year,Frankfurt,Germany,,,Frankfurt Harbour Railway,first run,,,,,,,Regular museum trains began running on several weekends a year on the Frankfurt Harbour Railway.
+209-010,1981-11-07,day,,Germany,,,,business,,,,,,"It went to the Historic Railway, Frankfurt.","Express locomotive 01 118, sold by an East German company that dealt in art and antiques, set off for the West with two other historic engines."
+209-011,1985,year,Sulzbach-Laufen,Germany,,,Dampfbahn Kochertal,business,,,,,,,The Kocher Valley Steam Railway society was founded at Sulzbach-Laufen. It later became the DBK Historic Railway.
+209-012,1992,year,,Netherlands,,,Stoomtrein Katwijk Leiden,daily life,,,,,,The next year it made its first ride around a lake.,The museum steam line made its last ride through the dunes.
+209-013,1994-09,month,"Nynäsgård, Nynäshamn",Sweden,,,NJM,opening,,,,,,,The Nynäsgård engine shed was opened as a railway museum project.
+209-014,2007-10,month,Frankfurt,Germany,,,"Historic Railway, Frankfurt",daily life,,,,,,,"A museum steam locomotive, 52 4867, was hired to haul track ballast during a 64-hour continuous shift while a link line in west Frankfurt was rebuilt."
+209-015,2009-07-04,day,Stuttgart,Germany,,,,opening,,,,,,,The Stuttgart tram museum opened under the name Straßenbahnwelt Stuttgart.

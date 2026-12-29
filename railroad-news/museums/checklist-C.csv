@@ -41,7 +41,7 @@ C-039,Het Spoorwegmuseum,Netherlands,Utrecht,https://www.spoorwegmuseum.nl,Wikip
 C-040,Stoom Stichting Nederland,Netherlands,Rotterdam,https://www.stoomstichting.nl,Wikipedia: List of railway museums,searched,3,5,,2026-12-24
 C-041,Stoomtrein Goes-Borsele,Netherlands,Goes,https://www.destoomtrein.nl,Wikipedia: List of railway museums,searched,1,1,About page gives only the founding year,2026-12-24
 C-042,Museumstoomtram Hoorn-Medemblik,Netherlands,Hoorn,https://www.stoomtram.nl,Wikipedia: List of railway museums,searched,1,2,,2026-12-22
-C-043,Stoomtrein Katwijk Leiden (Valkenburgse Meer),Netherlands,Katwijk,,Wikipedia: List of railway museums,not searched,0,0,,
+C-043,Stoomtrein Katwijk Leiden (Valkenburgse Meer),Netherlands,Katwijk,,Wikipedia: List of railway museums,searched,1,2,own site has no history page; records from Wikipedia,2026-12-29
 C-044,Veluwsche Stoomtrein Maatschappij,Netherlands,Beekbergen,https://stoomtrein.org,Wikipedia: List of railway museums,searched,3,5,,2026-12-24
 C-045,Zuid-Limburgse Stoomtrein Maatschappij,Netherlands,Simpelveld,https://miljoenenlijn.nl,Wikipedia: List of railway museums,searched,3,3,,2026-12-24
 C-046,Stichting Stadskanaal Rail,Netherlands,Stadskanaal,https://stadskanaalrail.nl,Wikipedia: List of railway museums,blocked,0,0,"robots.txt could not be read, so not opened",2026-12-24
@@ -94,8 +94,8 @@ C-092,Kristianstad Järnvägsmuseum (Regionmuseet),Sweden,Kristianstad,https://r
 C-093,Landeryds Järnvägsmuseum,Sweden,Landeryd,,Wikipedia: List of railway museums,partly,0,0,search found no history page of its own,2026-12-25
 C-094,Nässjö Järnvägsmuseum,Sweden,Nässjö,,Wikipedia: List of railway museums,partly,0,0,search found no history page of its own,2026-12-25
 C-095,Nora Bergslags Veteran-Jernväg,Sweden,Nora,https://www.nbvj.se,Wikipedia: List of railway museums,searched,1,7,,2026-12-22
-C-096,Norrbottens Järnvägsmuseum,Sweden,Luleå,,Wikipedia: List of railway museums,not searched,0,0,,
-C-097,Nynäshamns Järnvägsmuseum,Sweden,Nynäshamn,,Wikipedia: List of railway museums,not searched,0,0,,
+C-096,Norrbottens Järnvägsmuseum,Sweden,Luleå,,Wikipedia: List of railway museums,partly,0,0,own site not found by search; no dated event on the other page read,2026-12-29
+C-097,Nynäshamns Järnvägsmuseum,Sweden,Nynäshamn,,Wikipedia: List of railway museums,searched,1,4,,2026-12-29
 C-098,Järnvägens Museum,Sweden,Ängelholm,https://jarnvagsmuseum.engelholm.se,Wikipedia: List of railway museums,searched,history; Getå exhibit; school workshop,0,second source for 79-006,2026-12-23
 C-099,Skara-Lundsbrunns Järnvägar,Sweden,Skara,https://sklj.se,Wikipedia: List of railway museums,searched,3,5,,2026-12-25
 C-100,Spårvägsmuseet,Sweden,Stockholm,http://media.sparvagsmuseet.se,Wikipedia: List of railway museums,partly,0,0,site searched through the search engine only; no page opened yet,2026-12-22
@@ -120,14 +120,14 @@ C-118,Eisenbahnmuseum Bochum,Germany,Bochum-Dahlhausen,https://eisenbahnmuseum-b
 C-119,Dampfbahn Fränkische Schweiz,Germany,Ebermannstadt,https://dfs.ebermannstadt.de,Wikipedia: List of railway museums / in Germany,searched,2,9,,2026-12-29
 C-120,Bahnwelt Darmstadt-Kranichstein,Germany,Darmstadt,https://bahnwelt.de,Wikipedia: List of railway museums / in Germany,partly,0,0,site searched through the search engine only; no page opened yet,2026-12-22
 C-121,DB Museum Nürnberg,Germany,Nuremberg,https://dbmuseum.de,Wikipedia: List of railway museums / in Germany,searched,1,0,only year-level facts; 1907 speed record of engine S 2/6 left as a lead,2026-12-22
-C-122,DBK Historische Bahn,Germany,Crailsheim,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
+C-122,DBK Historische Bahn,Germany,Crailsheim,,Wikipedia: List of railway museums / in Germany,partly,0,1,own site not found by search; used Wikipedia,2026-12-29
 C-123,Deutscher Eisenbahn-Verein (Kleinbahn-Museum),Germany,Bruchhausen-Vilsen,https://www.museumseisenbahn.de,Wikipedia: List of railway museums / in Germany,partly,0,0,site searched through the search engine only; no page opened yet,2026-12-22
-C-124,Deutsches Museum / Verkehrszentrum,Germany,Munich,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
+C-124,Deutsches Museum / Verkehrszentrum,Germany,Munich,,Wikipedia: List of railway museums / in Germany,searched,2,0,1879 Siemens line already recorded as 44-003,2026-12-29
 C-125,Eisenbahnmuseum Dieringhausen,Germany,Gummersbach,https://www.eisenbahnmuseum-dieringhausen.de,Wikipedia: List of railway museums / in Germany,partly,0,0,site searched through the search engine only; no page opened yet,2026-12-22
 C-126,Verkehrsmuseum Dresden,Germany,Dresden,https://www.verkehrsmuseum-dresden.de,Wikipedia: List of railway museums / in Germany,searched,1,0,Museum history page read: years only; no record,2026-12-23
-C-127,Eisenbahnfreunde Zollernbahn,Germany,Rottweil,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
+C-127,Eisenbahnfreunde Zollernbahn,Germany,Rottweil,,Wikipedia: List of railway museums / in Germany,partly,0,1,own site pages not opened; used Wikipedia,2026-12-29
 C-128,Fränkische Museums-Eisenbahn,Germany,Nuremberg,https://www.fraenkische-museumseisenbahn.de,Wikipedia: List of railway museums / in Germany,partly,0,0,site searched through the search engine only; no page opened yet,2026-12-22
-C-129,Historische Eisenbahn Frankfurt,Germany,Frankfurt,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
+C-129,Historische Eisenbahn Frankfurt,Germany,Frankfurt,,Wikipedia: List of railway museums / in Germany,partly,0,4,own site not found by search; used Wikipedia,2026-12-29
 C-130,Lokwelt Freilassing,Germany,Freilassing,https://lokwelt.freilassing.de,Wikipedia: List of railway museums / in Germany,partly,0,0,site searched through the search engine only; no page opened yet,2026-12-22
 C-131,Deutsches Technikmuseum,Germany,Berlin,https://technikmuseum.berlin,Wikipedia: List of railway museums / in Germany,searched,4,2,,2026-12-29
 C-132,Deutsches Dampflokomotiv-Museum,Germany,Neuenmarkt,https://www.dampflokmuseum.de,Wikipedia: List of railway museums / in Germany,searched,1,3,,2026-12-22
@@ -135,15 +135,15 @@ C-133,Hannoversches Straßenbahn-Museum,Germany,Sehnde-Wehmingen,,Wikipedia: Lis
 C-134,Rhön-Zügle (Mellrichstadt-Fladungen),Germany,Fladungen,,Wikipedia: List of railway museums / in Germany,partly,0,0,search found no history page of its own,2026-12-29
 C-135,Münchner Dampflokgesellschaft,Germany,Munich,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-136,Eisenbahnmuseum Neustadt (DGEG),Germany,Neustadt an der Weinstraße,https://eisenbahnmuseum-neustadt.de,Wikipedia: List of railway museums / in Germany,partly,0,0,site searched through the search engine only; no page opened yet,2026-12-22
-C-137,Gesellschaft zur Erhaltung von Schienenfahrzeugen,Germany,Stuttgart,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
+C-137,Gesellschaft zur Erhaltung von Schienenfahrzeugen,Germany,Stuttgart,,Wikipedia: List of railway museums / in Germany,partly,0,1,own site not found by search; used Wikipedia,2026-12-29
 C-138,Eisenbahn & Technik Museum Rügen / Oldtimer Museum,Germany,Prora,,Wikipedia: List of railway museums / in Germany,partly,0,0,search found no history page of its own,2026-12-29
 C-139,Sächsisches Eisenbahnmuseum,Germany,Chemnitz-Hilbersdorf,https://www.sem-chemnitz.de,Wikipedia: List of railway museums / in Germany,searched,1,3,,2026-12-22
 C-140,Selfkantbahn,Germany,Gangelt-Schierwaldenrath,https://www.selfkantbahn.de,Wikipedia: List of railway museums / in Germany,searched,1,3,,2026-12-22
 C-141,Technik Museum Sinsheim,Germany,Sinsheim,https://sinsheim.technik-museum.de,Wikipedia: List of railway museums / in Germany,searched,5,3,,2026-12-29
 C-142,Süddeutsches Eisenbahnmuseum,Germany,Heilbronn,https://www.eisenbahnmuseum-heilbronn.de,Wikipedia: List of railway museums / in Germany,searched,1,5,,2026-12-22
-C-143,Straßenbahnmuseum Stuttgart,Germany,Stuttgart,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
+C-143,Straßenbahnmuseum Stuttgart,Germany,Stuttgart,,Wikipedia: List of railway museums / in Germany,partly,0,1,own site not found by search; used Wikipedia,2026-12-29
 C-144,Technik Museum Speyer,Germany,Speyer,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
-C-145,Traditionsbahnbetriebswerk Staßfurt,Germany,Staßfurt,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
+C-145,Traditionsbahnbetriebswerk Staßfurt,Germany,Staßfurt,,Wikipedia: List of railway museums / in Germany,partly,0,1,own site not found by search; used Wikipedia,2026-12-29
 C-146,Ulmer Eisenbahnfreunde,Germany,Ulm / Amstetten,https://www.uef-dampf.de,Wikipedia: List of railway museums / in Germany,partly,0,0,site searched through the search engine only; no page opened yet,2026-12-22
 C-147,Feldbahn- und Industriemuseum Wiesloch,Germany,Wiesloch,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-148,Härtsfeld-Museumsbahn,Germany,Neresheim,https://www.hmb-ev.de,Wikipedia: List of railway museums / in Germany,searched,1,4,,2026-12-22
