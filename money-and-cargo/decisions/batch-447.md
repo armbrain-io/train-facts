@@ -6,7 +6,7 @@
 
 - Statistics Canada, Historical Statistics of Canada, Section T (PDF on www150.statcan.gc.ca): tables T39 to T78, 1946 to 1975. Read on the page images. The tables are typeset, not scanned.
 - Statistics Canada, table 23-10-0057-01, release of 2026-04-28: freight tonnes and passengers, 1986 to 2024. Read from the official web table in the browser.
-- Both are used under the Statistics Canada Open Licence. The licence page was read through the page fetcher only (a summary): it allows use, publishing and selling, and leaves third-party rights with their owners.
+- Both are used under the Statistics Canada Open Licence. The checker read the licence on its own page: it grants a "worldwide, royalty-free, non-exclusive licence to: use, reproduce, publish, freely distribute, or sell the Information" and Value-added Products. It asks for this notice: "Adapted from Statistics Canada, name of product, reference date. This does not constitute an endorsement by Statistics Canada of this product." The main page of the historical statistics prints no copying ban; it says the 1983 edition was jointly produced with the Social Science Federation of Canada, and the licence leaves third-party rights with their owners.
 - Stats NZ copyright page, read in the browser: content is under Creative Commons Attribution 4.0 unless marked otherwise. No New Zealand figures were taken, see below.
 
 ## Choices
@@ -22,15 +22,16 @@
 
 - Operating expense parts add up to the printed total in every year, within rounding of the last digit.
 - Total earnings are 3.7 to 5.1 million dollars more than rail line plus incidental earnings in 1950 to 1956. The footnote says total earnings include water line revenue.
-- Freight loaded in Canada plus freight from United States railways misses the printed total in two years: 361 thousand tons short in 1964 and 681 thousand tons over in 1967. Series T39 agrees with the printed total in 1967. Both summaries say so.
+- Freight loaded in Canada plus freight from United States railways misses the printed total in two years: 361 thousand tons short in 1964 and 681 thousand tons over in 1967. Series T39 agrees with the printed total in 1967. Both summaries give the size.
 - The five cargo groups fall short of the total by 160 to 2,284 thousand tons in 1954 to 1969, except 1967. The table does not say why. From 1970 the groups add up to total carload traffic.
 - From 1967 the printed average rate per ton-mile is about 1 to 2 percent above freight revenue divided by ton-miles. The book does not explain it; the summaries say so.
 - Passenger averages agree with revenue divided by passengers and passenger-miles in every year used.
 
 ## Weak points
 
-- Table 23-10-0057-01 has two footnotes on its title. Their text did not load in the browser or the page fetcher, so any warning in them is not reflected beyond a line in each summary.
-- The page fetcher's summary of the 2026 release says one company was added in 2018, which breaks the series. This was not read on the page itself, so it is not in the rows. Check it before comparing 2018 and later with earlier years.
+- The checker opened both title footnotes of table 23-10-0057-01: companies enter and leave the count, and the set of regional and short-haul carriers changes regularly. Every summary from that table now says so.
+- The release of 2026-04-28 says one company was added in 2018, "a break in the series". The 2018 to 2021 summaries say so.
+- That release prints 330.2 million tonnes for 2019 as total freight volume; the table prints 401,001 thousand tonnes of revenue freight. The 2019 summary says so.
 - The table gives no reason for the fall in passengers between 1989 and 1990 or in 2020, so none is stated.
 
 ## Skipped
@@ -39,3 +40,6 @@
 - The CSV download of table T59 to T73: the browser could not read it, so the PDF of the same tables was used.
 - Pay by job group 1986 to 2024: already held by batch 379 (the brief named 386, which covers Portugal).
 - Money tables for 1976 to 1985 and after were not reached.
+
+## After the check
+- 117 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
