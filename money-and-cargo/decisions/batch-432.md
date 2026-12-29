@@ -4,7 +4,7 @@
 
 ## Sources
 - German Federal Statistical Office country reports, read on the scans: Pakistan 1969 (pages 2, 26, 27, 28), Pakistan 1977 (pages 24, 25), Costa Rica 1971 (pages 2, 23, 24, 25), Sierra Leone 1969 (pages 1, 2, 22).
-- Reprint notice seen on page 2 of the scans of Pakistan 1969, Costa Rica 1971 and Sierra Leone 1969: "Nachdruck - auch auszugsweise - nur mit Quellenangabe gestattet" (reprint, also in part, allowed only with source credit). For Pakistan 1977 the page reader returned the same notice for page 2; that page image was not opened.
+- Reprint notice seen on page 2 of the scans of Pakistan 1969, Costa Rica 1971 and Sierra Leone 1969: "Nachdruck - auch auszugsweise - nur mit Quellenangabe gestattet" (reprint, also in part, allowed only with source credit). The checker read the same notice on the page 2 scan of Pakistan 1977, with the English line "Reproduction of the contents is subject to acknowledgement of the source".
 
 ## Choices
 - The reports name no railway, so the railroad field is empty and the summaries say so.
@@ -23,3 +23,6 @@
 
 ## Gaps
 - Passenger fares and freight rates for all five countries, and railway pay in Iran after 1964, are still missing.
+
+## After the check
+- 91 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
