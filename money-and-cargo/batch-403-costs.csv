@@ -1,0 +1,4 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-403-001,Dutch East Indies,Samarang-Vorstenlanden line,1883,fuel,"Coal, on the quay at Samarang",22.89,Dutch East Indies guilders,ton,"Average price of the locomotive coal, landed at Samarang."
+COST-403-002,Dutch East Indies,Samarang-Vorstenlanden line,1883,fuel,"Coal, on the tender",26.71,Dutch East Indies guilders,ton,"Average price of the same coal once loaded on the locomotive's tender, 3.82 guilders more than on the quay."
+COST-403-003,Dutch East Indies,Batavia-Buitenzorg line,1883,fuel,"Coal, on the quay at Batavia",21.96,Dutch East Indies guilders,ton,"Average price of the locomotive coal, landed at Batavia."
