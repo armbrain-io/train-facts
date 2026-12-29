@@ -26,5 +26,8 @@ Sourced railroad money and cargo figures, 1830 to today, for game designers: fre
 Record IDs are `RATE`, `FARE`, `WAGE`, `COST`, `ACCT` or `SHIP`, then batch and record number (`RATE-007-012` is batch 7, record 12). IDs are never reused or renumbered.
 
 ## Source notices
+- Eurostat rows: source Eurostat, reused under its reuse policy. Figures were selected, relabelled and in places added up for this dataset. Eurostat is not responsible for this dataset or for any change made to its figures.
+- Contains Parliamentary information licensed under the Open Parliament Licence v3.0 (rows cited to UK Parliament debates).
+- Rows cited to Statistics Norway, Statistics Sweden and Statistics Finland use material licensed CC BY 4.0; credit the office named in the source link.
 - Figures cited to gazzettaufficiale.it come from the Gazzetta Ufficiale della Repubblica Italiana. The web text is not the authentic version and is free of charge.
 - Rows listed in `reuse-terms.csv` cite documents on a World Bank site whose terms allow non-commercial use only unless stated otherwise, files on istmat.org, which is share-alike (CC BY-SA 4.0), Philippine government accounts that the law says need the agency's approval before use for profit, German country reports of 1984 to 1989 that allow reproduction only with a voucher copy sent to the publisher, French Senate papers that may be reproduced only if passed on free of charge, or Victorian Railways report scans whose volunteer host asks for permission before a scan is used. Check that list before using those rows in a commercial product.
