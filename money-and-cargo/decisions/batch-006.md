@@ -45,3 +45,6 @@
 - Mineral tonnage for 1888 adds to the printed 1,960,415 when "other minerals" is read as 38,892.
 - The Pacific Tourist's title page is dated 1881 but the book also carries an 1879 copyright, so its undated prices may be older.
 - Game notes now list only the rows that support them.
+
+## Moved to batch 401 (28 December 2026)
+- 5 general (non-railway) pay rows moved from the wage file to everyday prices under COST-401 IDs; the old IDs are not reused. The check file maps each one. `tools/build.py` must not be rerun for this batch from the old data file.

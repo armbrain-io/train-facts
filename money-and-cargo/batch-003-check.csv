@@ -394,3 +394,7 @@ SHIP-003-018,country (exact_quote),"STATEMENT showing the Amount received from W
 SHIP-003-018,cargo (exact_quote),Amount received from other Freight.,"STATEMENT showing the Amount received from Wheat and Flour, and all other Freights",old quote did not show the word all
 SHIP-003-018,currency (exact_quote),"$ 9,214.31","Amount received from other Freight. ... June, $ 74,860.84",old quote was from the wheat and flour column
 ACCT-003-007,summary,Road length is left out: the page prints both 159 and 149.75 miles.,"Road length is left out: the page prints both 159 and 149.75 miles. Operating cost is printed as total expenditures. The page gives through and way passengers as ""about"" 61,685 and 117,895, which add to the total.",labels and warning on pages 18 and 20
+WAGE-003-012,whole record,,moved to COST-401-001,"general pay is an everyday price, not railway pay"
+WAGE-003-013,whole record,,moved to COST-401-002,"general pay is an everyday price, not railway pay"
+WAGE-003-014,whole record,,moved to COST-401-003,"general pay is an everyday price, not railway pay"
+WAGE-003-015,whole record,,moved to COST-401-004,"general pay is an everyday price, not railway pay"

@@ -22,3 +22,6 @@
 
 ## Korea year names (added later)
 - The 23 rows from the 1913 report were relabelled from 1914 to 1913, the name the report gives that year (ended March 31, 1914). Every Korea row in the dataset now uses the report's own year name.
+
+## Moved to batch 401 (28 December 2026)
+- 4 general (non-railway) pay rows moved from the wage file to everyday prices under COST-401 IDs; the old IDs are not reused. The check file maps each one. `tools/build.py` must not be rerun for this batch from the old data file.

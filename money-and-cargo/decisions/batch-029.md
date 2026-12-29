@@ -41,3 +41,6 @@
 
 ## After the check
 - All 99 records kept; 50 changed. The audit office report was read on vie-publique.fr, the government's own public report library; the audit office site had only timed out, not refused, so those rows stay. `tools/build.py` must not be rerun for this batch from the old data file.
+
+## Moved to batch 401 (28 December 2026)
+- 9 general (non-railway) pay rows moved from the wage file to everyday prices under COST-401 IDs; the old IDs are not reused. The check file maps each one. `tools/build.py` must not be rerun for this batch from the old data file.

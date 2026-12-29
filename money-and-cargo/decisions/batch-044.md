@@ -21,3 +21,6 @@
 - Nothing after 1940-41. No pay by railway job. No cargo by type for the 1910s, 1930s or 1940s. No rails, ties, water or tax costs. Bradshaw guides, railway tariffs, and the Acworth (1921) and Wedgwood (1937) reports were not opened.
 
 `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
+
+## Moved to batch 401 (28 December 2026)
+- 8 general (non-railway) pay rows moved from the wage file to everyday prices under COST-401 IDs; the old IDs are not reused. The check file maps each one. `tools/build.py` must not be rerun for this batch from the old data file.

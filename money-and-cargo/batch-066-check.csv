@@ -74,3 +74,5 @@ game note Greece 1900s,ids_used,FARE-066-001 FARE-066-002 FARE-066-003 FARE-066-
 game note Greece 1950s,ids_used,COST-066-004 COST-066-005 COST-066-006 WAGE-066-001 WAGE-066-002 WAGE-066-003 WAGE-066-004 WAGE-066-005 WAGE-066-006,COST-066-004 WAGE-066-003 WAGE-066-004 WAGE-066-005,ids_used now lists only rows that support the words
 game note Yugoslavia 1930s,ids_used,ACCT-066-032 ACCT-066-033 ACCT-066-034 ACCT-066-035 ACCT-066-036,ACCT-066-032 ACCT-066-033 ACCT-066-034 ACCT-066-036,ids_used now lists only rows that support the words
 game note Yugoslavia 1950s,ids_used,ACCT-066-037 ACCT-066-038 COST-066-007 COST-066-008 COST-066-009 COST-066-010 COST-066-011 COST-066-012 WAGE-066-007 WAGE-066-008 WAGE-066-009,ACCT-066-037 ACCT-066-038 COST-066-007 COST-066-008 WAGE-066-007 WAGE-066-008,ids_used now lists only rows that support the words
+WAGE-066-009,whole record,,moved to COST-401-089,"general pay is an everyday price, not railway pay"
+WAGE-066-012,whole record,,moved to COST-401-090,"general pay is an everyday price, not railway pay"

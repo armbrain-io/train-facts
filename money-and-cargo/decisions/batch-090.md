@@ -46,3 +46,6 @@ See the CSV files for the records.
 
 ## After the check
 - 95 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file, because that would overwrite the checker's fixes.
+
+## Moved to batch 401 (28 December 2026)
+- 7 general (non-railway) pay rows moved from the wage file to everyday prices under COST-401 IDs; the old IDs are not reused. The check file maps each one. `tools/build.py` must not be rerun for this batch from the old data file.
