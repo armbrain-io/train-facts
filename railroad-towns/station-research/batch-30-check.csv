@@ -359,3 +359,4 @@ B30-S32; B30-S38; B30-S39,facts: country,region or address only,(kept),no opened
 B30,process,at least 180 seconds between Wikimedia pages,160 seconds once,the pages for B30-S24-P01 and B30-S10-P01 were opened 160 seconds apart by mistake; neither was refused; all later gaps were 190 seconds or more
 B30-S36,facts: status_today,open,(kept),the register file has the word destroyed in one field but its 2010 text and the 2024 press release describe the station in use
 B30-S28,facts: rebuilt,1937,(kept),the inventory gives 1936 and 1937; Wikipedia gives 1932
+B30,the 18 Wikipedia pages listed above as not reopened,,(unchanged),none reached on 2026-12-28; still to be checked another day

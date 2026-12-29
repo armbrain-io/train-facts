@@ -151,3 +151,16 @@ Kept 40 stations and 23 routes; none removed. Checker: 148 fact rows corrected, 
 
 ## Dec 27 2026, 2:42 PM CT - Batch 31 (France - South) done except Wikimedia; batches 29-31 finished today
 Kept 38 stations and 43 routes; none removed (539 facts, 43 photos). The checker opened no Wikimedia page, because Wikimedia had refused many pages today: 213 facts and 11 Commons photos are logged "not reopened, to be checked another day", including 7 stations and 23 routes that rest only on Wikipedia. To do before the next new batch, at 180-second spacing. 6 photos removed (no station named, or era guessed). Also still to retry: batch 30's 18 Wikipedia pages.
+
+## Dec 28 2026, 10:10 AM CT - Recheck of France's Wikipedia items
+208 of 213 facts left over from batch 31 reopened live: 160 confirmed, 48 corrected, none removed, 31 added. Still not reopened: 5 facts on 3 pages, 11 Commons photos (batch 31) and batch 30's 18 Wikipedia pages (about 2 hours at safe spacing). Retry after today's batches if Wikimedia allows, otherwise in the leads phase.
+
+## Dec 28 2026, 10:59 AM CT - Batch 32 (Germany - North and East) done except Wikimedia
+Kept 40 stations and 51 routes; none removed (628 facts, 86 photos). Checker: 55 facts added, 13 removed, about 53 cells corrected; 3 postcards set to DO NOT USE. 74 of 86 photos are DO NOT USE. 24 Wikimedia pages (about 178 facts and 3 photos) not reopened, because Wikimedia refused three times today: recheck another day. 18 stations have no country cell. From batch 33: researchers rely less on Wikipedia.
+
+## Dec 28 2026, 11:53 AM CT - Batch 33 (Germany - South and West) done except Wikimedia
+Kept 39 stations and 33 routes; none removed (697 facts, 70 photos). Checker: 129 facts corrected (about 76 of them only a link change), 35 added, 5 removed; 4 undated photos removed, 4 added. 13 Wikipedia pages (81 facts) not reopened: recheck another day. The one superlative warning (S11 "small first building") is a false alarm. Photos come from sources other than Wikimedia, so only 22 of 70 are reusable; Commons pictures can be added in a later pass.
+
+## Dec 28 2026, 12:39 PM CT - Batch 34 (Low Countries) done; batches 32-34 finished today
+Kept 40 stations and 29 routes; none removed (726 facts, 56 photos: 23 OK, 4 OK share-alike, 29 DO NOT USE). Checker: 24 facts added, 5 removed, 51 changed; 2 photos removed (station not shown). One belgiantrain.be page showed a human check and was left alone; its facts moved to a newspaper page. Dutch heritage image bank and Utrecht archive showed robot checks and were skipped, so the Netherlands has few free photos. A photo helper's test of image links from the command line was refused by network settings and not retried.
+Wikimedia items still to recheck when it allows: batch 30 (18 pages), batch 31 (3 pages, 11 Commons photos), batch 32 (24 pages), batch 33 (13 pages). Commons photo top-up for batches 33-34 also open.

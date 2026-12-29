@@ -1,0 +1,52 @@
+route_id,route,railroad,station_ids,towns,opened,closed,status_today
+B32-R01,Berlin to Görlitz,Berlin-Görlitzer Eisenbahn-Gesellschaft,B32-S12; B32-S16,Weißwasser/Oberlausitz; Görlitz,end of 1867 (through Weißwasser),,
+B32-R02,Görlitz to Dresden,,B32-S16,Görlitz,,,
+B32-R03,Cottbus to Großenhain,Cottbus-Großenhainer Eisenbahngesellschaft,B32-S02,Ortrand,1870-04-20,,
+B32-R04,Berlin Northern Railway,,B32-S03,Fürstenberg/Havel,,,
+B32-R05,Prussian Eastern Railway (Ostbahn),,B32-S05,Hoppegarten,,,
+B32-R06,Berlin to Wrocław,,B32-S06,Hangelsberg,,,
+B32-R07,Britz to Fürstenberg,,B32-S08,Joachimsthal,,,
+B32-R08,Halle to Cottbus,,B32-S09,Finsterwalde,,,
+B32-R09,Zschipkau to Finsterwalde,Zschipkau-Finsterwalder Eisenbahn,B32-S09,Finsterwalde,1887,1966/1967,closed (checked 2026-12-28)
+B32-R10,Lübbenau (Spreewald) to Senftenberg,Berlin-Görlitzer Eisenbahngesellschaft,B32-S10,Großräschen,,,
+B32-R11,Weißwasser to Forst,,B32-S12; B32-S11,Weißwasser/Oberlausitz; Döbern,1891 (traffic at Döbern),1996,closed (checked 2026-12-28)
+B32-R12,"Weißwasser to Muskau, extended towards Sorau (Żary)",Berlin-Görlitzer Eisenbahn-Gesellschaft,B32-S12; B32-S14,Weißwasser/Oberlausitz; Bad Muskau,1872; 1898 (extension),,closed (checked 2026-12-28)
+B32-R13,Görlitz to Seidenberg via Hagenwerder,,B32-S16; B32-S13,Görlitz; Görlitz (Hagenwerder),1875-07,"1945 (branch to Seidenberg cut, later removed)",
+B32-R14,Zittau to Hagenwerder,,B32-S15; B32-S13,Zittau; Görlitz (Hagenwerder),1875-10-15,,
+B32-R15,Zittau to Liberec (Reichenberg),,B32-S15,Zittau,1859,,
+B32-R16,Zittau to Löbau,,B32-S15,Zittau,,,
+B32-R17,Zittau to Kurort Oybin and Kurort Jonsdorf (narrow gauge),Saxon-Upper Lusatian Railway Company (present operator),B32-S15,Zittau,1890,,open (checked 2026-12-28)
+B32-R18,Leipzig to Hof,Sächsisch-Bayerische Eisenbahn-Compagnie,B32-S18; B32-S26,Regis-Breitingen; Altenburg,1842-09-19 (to Altenburg),,
+B32-R19,Zeitz to Altenburg,,B32-S24; B32-S26,Zeitz; Altenburg,,2007,closed (checked 2026-12-28)
+B32-R20,Altenburg to Langenleuba,,B32-S26,Altenburg,,1998,closed (checked 2026-12-28)
+B32-R21,"Leipzig to Chemnitz via Neukieritzsch, Borna and Geithain",,B32-S17,Borna,1872 (extended to Chemnitz and Leipzig),,
+B32-R22,Děčín to Dresden-Neustadt,,B32-S20,Dresden,,,
+B32-R23,Pirna to Coswig,,B32-S20,Dresden,,,
+B32-R24,Dresden to Werdau,,B32-S20,Dresden,,,
+B32-R25,"Halberstadt to Berlin via Köthen, Dessau and Wittenberg",,B32-S21,Köthen (Anhalt),,,
+B32-R26,Magdeburg to Leipzig,Magdeburg-Leipziger Eisenbahn,B32-S22,Köthen (Anhalt),,,
+B32-R27,Halle to Bebra,,B32-S23,Weißenfels,,,
+B32-R28,Franconian Forest Railway,Royal Bavarian State Railways (Ludwigsstadt to Probstzella),B32-S27,Probstzella,1885-10-01 (Ludwigsstadt to Probstzella),,open (checked 2026-12-28)
+B32-R29,Sonneberg to Probstzella,,B32-S27,Probstzella,,,
+B32-R30,Rostock to Stralsund,,B32-S28,Stralsund,,,
+B32-R31,Stralsund to Pasewalk,,B32-S28,Stralsund,,,
+B32-R32,Bad Kleinen to Rostock,,B32-S29,Bützow,1850-05-13,,
+B32-R33,Bützow to Güstrow (now part of Bützow to Szczecin),,B32-S29,Bützow,1850-05-13,,
+B32-R34,Marsh Railway (Elmshorn to Westerland),,B32-S31; B32-S32,Keitum (Sylt); Westerland (Sylt),1927 (Niebüll to Westerland),,open (checked 2026-12-28)
+B32-R35,Tönning to Flensburg via Husum,"Südschleswigsche Eisenbahn; Peto, Brassey & Betts (founding firm)",B32-S30,Mildstedt (Rosendahlfeld),,,
+B32-R36,Neumünster to Flensburg,Rendsburg-Neumünstersche Eisenbahn,B32-S33,Rendsburg,1845-09-18 (at Rendsburg),,open (checked 2026-12-28)
+B32-R37,Rendsburg to Kiel,,B32-S33,Rendsburg,,,
+B32-R38,Lübeck to Hamburg via Bad Oldesloe,,B32-S34,Lübeck,,,
+B32-R39,Hamburg-Altona link line,,B32-S35,Hamburg,,,
+B32-R40,Berlin to Hamburg,,B32-S36,Berlin,1846-12,,
+B32-R41,Berlin to Magdeburg,Prussian State Railway,B32-S37,"Berlin (Steglitz-Zehlendorf, Lichterfelde)",,,
+B32-R42,New Wannsee line (Neue Wannseebahn),,B32-S37,"Berlin (Steglitz-Zehlendorf, Lichterfelde)",1891-10-01,,
+B32-R43,Wanne-Eickel to Hamburg,,B32-S38,Bremen,,,
+B32-R44,Bremen to Hanover,,B32-S38,Bremen,,,
+B32-R45,Oldenburg to Bremen,,B32-S38,Bremen,,,
+B32-R46,Hanover to Hamburg,,B32-S39,Uelzen,,,
+B32-R47,Uelzen to Langwedel,,B32-S39,Uelzen,,,
+B32-R48,Stendal to Uelzen,,B32-S39,Uelzen,,,
+B32-R49,Brunswick to Uelzen,,B32-S39,Uelzen,,,
+B32-R50,Hanoverian Southern Railway,,B32-S40,Kreiensen,,,
+B32-R51,Altenbeken to Kreiensen,,B32-S40,Kreiensen,,,

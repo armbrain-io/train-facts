@@ -1,0 +1,229 @@
+id,field,old value,new value,reason
+B32 (all KuLaDig rows),facts:source_link,https://www.kuladig.de/Objektansicht/Drucken/BKM-...,https://www.kuladig.de/Objektansicht/BKM-...,178 rows: the cited address is a file download; the same record was opened live on its ordinary page and every quote was read there. Coordinate quotes now copy the decimal line exactly (degree marks had been dropped).
+B32-S12,facts:opened,,"end of 1867 (station, with the line) | wurde Ende des Jahres 1867 eröffnet",page says the station opened at the end of 1867; missed
+B32-S12,facts:rebuilt:value,"1890s (present building, replacing one of 1869)","probably 1890s (present building, replacing one of 1869)",the page only concludes this by comparison with Königs Wusterhausen
+B32-S12,facts:rebuilt:exact_quote,das vorliegende Empfangsgebäude aus den 1890er Jahren stammt,"liegt der Schluss nahe, dass auch das vorliegende Empfangsgebäude aus den 1890er Jahren stammt",the page only concludes this by comparison with Königs Wusterhausen
+B32-S12,facts:rebuilt:english_translation,the present station building dates from the 1890s,it seems likely that the present station building also dates from the 1890s,the page only concludes this by comparison with Königs Wusterhausen
+B32-S12,facts:rebuilt:value,"1890s (present building, replacing one of 1869)","probably 1890s (present building, replacing one of 1869)",same
+B32-S12,rebuilt,"1890s (present building, replacing one of 1869)","probably 1890s (present building, replacing one of 1869)","the page gives this as a conclusion, not a fact"
+B32-S12,opened,1869 (original station building),"end of 1867 (station, with the line); 1869 (original station building)",opening date is on the cited page
+B32-S12,facts:interior_features:value,entrance hall in poor condition (undated register text),entrance hall in poor condition (2021),text is signed 2021
+B32-S12,facts:interior_features:year,,2021,text is signed 2021
+B32-S12,interior_features,entrance hall in poor condition (undated register text),entrance hall in poor condition (2021),text is signed 2021
+B32-S14,facts:use_today:value,privately owned (undated register text),privately owned (2021),text is signed 2021
+B32-S14,facts:use_today:year,,2021,text is signed 2021
+B32-S14,use_today,privately owned (undated register text),privately owned (2021),text is signed 2021
+B32-S15,facts:shipped_in:value,fuel for steam engines (transfer point),fuel for steam engines and textile finishing (transfer point),quote was cut in mid-sentence
+B32-S15,facts:shipped_in:exact_quote,"Umschlagpunkt für die Brennstoffe, die die Dampfmaschinen und","Umschlagpunkt für die Brennstoffe, die die Dampfmaschinen und die energieintensiven Appreturverfahren der Textilindustrie benötigten",quote was cut in mid-sentence
+B32-S15,facts:shipped_in:english_translation,transfer point for the fuels which the steam engines and,transfer point for the fuels which the steam engines and the energy-intensive finishing processes of the textile industry needed,quote was cut in mid-sentence
+B32-S15,shipped_in,fuel for steam engines (transfer point),fuel for steam engines and textile finishing (transfer point),full sentence names the textile industry too
+B32-S15,facts:opened:value,1848-06-10,1848,quote gives the year only
+B32-S17,facts:shipped_out,,"raw lignite and briquettes, sent to towns and factories | zu einem zentralen Umschlagplatz für Rohbraunkohle wie für Briketts, die energiehungrigen Städten und Fabriken zugeführt wurde",direction is stated on the cited page; missed
+B32-S17,shipped_out,,"raw lignite and briquettes, sent to towns and factories",stated on the cited page
+B32-S18,facts:rebuilt,,"1919 (waiting hall annex) | 1919 folgte, ebenfalls auf der Nordseite, ein eingeschossiger Wartehallenanbau mit flachem Walmdach",on the cited page; missed
+B32-S18,facts:rebuilt,,1894 (reduced to a stop); 1905 (passenger station again) | 1894 wurde dieser allerdings zunächst wieder auf eine Haltestelle zurückgestuft und erst 1905 erneut zu einem offiziellen Personenbahnhof erklärt,on the cited page; missed
+B32-S18,rebuilt,1907 (building),1894 (reduced to a stop); 1905 (passenger station again); 1907 (building); 1919 (waiting hall annex),facts from the cited page
+B32-S19,facts:shipped_in,,"lignite from the Borna field, about 2,000 tonnes a day (1970s) | in den 1970er Jahren etwa 2000 Tonnen Braunkohle am Tag aus dem Bornaer Revier brachte",on the cited page; missed
+B32-S19,shipped_in,,"lignite from the Borna field, about 2,000 tonnes a day (1970s)",stated on the cited page
+B32-S25,facts:exterior_materials:value,clinker brick walls,clinker brick walls flanking the station forecourt,the clinker walls flank the forecourt; they are not described as the station walls
+B32-S25,facts:exterior_materials:exact_quote,Klinkermauern,der langgestreckte von Klinkermauern (einseitig mit Ladengeschäften versehen) flankierte Bahnhofsvorplatz,the clinker walls flank the forecourt; they are not described as the station walls
+B32-S25,facts:exterior_materials:english_translation,clinker brick walls,the long station forecourt flanked by clinker walls (with shops on one side),the clinker walls flank the forecourt; they are not described as the station walls
+B32-S25,exterior_materials,clinker brick walls; two double-aisled steel platform halls,clinker brick walls flanking the station forecourt; two double-aisled steel platform halls,the walls belong to the forecourt
+B32-R18,facts:opened:value,1842-09-19 (to Altenburg),1842-09-19,"the page says the whole line Leipzig-Hof opened that day; ""to Altenburg"" is not on it (see the other row)"
+B32-S01,facts:rebuilt,,2014-2019 (restored) | Umsetzungszeitraum: 2014–2019,fact box line; missed
+B32-S01,rebuilt,"restored; back in use since 2019; housed officers in the First World War, later a school; decayed from the early 1990s","2014-2019 (restored); back in use since 2019; housed officers in the First World War, later a school; decayed from the early 1990s",fact box gives the years
+B32-S03,facts:rebuilt:value,facade renovated and painted (by 2024),facade renovated and painted (2015-2016),fact box dates the facade works
+B32-S03,facts:rebuilt,,facade renovated and painted (2015-2016) | Umsetzungszeitraum Fassade: 2015–2016,fact box line dates the works
+B32-S03,rebuilt,facade renovated and painted (by 2024),facade renovated and painted (2015-2016),dated by the fact box
+B32-S03,facts:opened:exact_quote,1877,Empfangsgebäude erbaut: 1877,quote copied in full from the fact box
+B32-S03,facts:opened:english_translation,"1877 (year built, station fact box)",Station building built: 1877,quote copied in full from the fact box
+B32-S02,facts:status_today,,"open (checked 2026-12-28) | Linie: RB15, RB18",2024 brochure names the train lines serving the station; supports the status
+B32-S03,facts:status_today,,open (checked 2026-12-28) | Linie: RE5,2024 brochure names the train lines serving the station; supports the status
+B32-S06,facts:status_today,,open (checked 2026-12-28) | Linie: RE1,2024 brochure names the train lines serving the station; supports the status
+B32-S08,facts:status_today,,open (checked 2026-12-28) | Linie: RB63,2024 brochure names the train lines serving the station; supports the status
+B32-S04,facts:status_today,,open (checked 2026-12-28) | Linie: RE7,2024 brochure names the train lines serving the station; supports the status
+B32-S07,facts:status_today,,open (checked 2026-12-28) | Strecke: RE5,2024 brochure names the train line serving the station; supports the status
+B32-S04,facts:status_today,,"open (checked 2026-12-28) | geplant 17 Uhr 26, heute um 17 Uhr 26",live departure board read in the browser on 28 December 2026
+B32-S09,facts:status_today,,"open (checked 2026-12-28) | geplant 17 Uhr 23, heute um 17 Uhr 23",live departure board read in the browser on 28 December 2026
+B32-S17,facts:status_today,,"open (checked 2026-12-28) | geplant 17 Uhr 33, heute um 17 Uhr 33",live departure board read in the browser on 28 December 2026
+B32-S18,facts:status_today,,"open (checked 2026-12-28) | geplant 17 Uhr 58, heute um 17 Uhr 59",live departure board read in the browser on 28 December 2026
+B32-S24,facts:status_today,,"open (checked 2026-12-28) | geplant 17 Uhr 25, heute um 17 Uhr 25",live departure board read in the browser on 28 December 2026
+B32-S27,facts:status_today,,"open (checked 2026-12-28) | geplant 17 Uhr 19, heute um 17 Uhr 19",live departure board read in the browser on 28 December 2026
+B32-S39,facts:status_today,,"open (checked 2026-12-28) | geplant 17 Uhr 8, heute um 17 Uhr 8",live departure board read in the browser on 28 December 2026
+B32-S40,facts:status_today,,"open (checked 2026-12-28) | geplant 17 Uhr 23, heute um 17 Uhr 29",live departure board read in the browser on 28 December 2026
+B32-S13,facts:status_today,,"open (checked 2026-12-28) | geplant 17 Uhr 30, heute um 17 Uhr 30",live departure board read in the browser on 28 December 2026
+B32-S29,facts:status_today,,"open (checked 2026-12-28) | geplant 17 Uhr 27, heute um 17 Uhr 27",live departure board read in the browser on 28 December 2026
+B32-S37,facts:status_today,,"open (checked 2026-12-28) | geplant 16 Uhr 48, heute um 16 Uhr 51",live departure board read in the browser on 28 December 2026
+B32-S32,facts:status_today,,"open (checked 2026-12-28) | geplant 17 Uhr 2, heute um 17 Uhr 2",live departure board read in the browser on 28 December 2026
+B32-S28,facts:status_today,,"open (checked 2026-12-28) | geplant 16 Uhr 55, heute um 16 Uhr 55",live departure board read in the browser on 28 December 2026
+B32-S33,facts:status_today,,"open (checked 2026-12-28) | geplant 16 Uhr 59, heute um 17 Uhr 4",live departure board read in the browser on 28 December 2026
+B32-S34,facts:status_today,,"open (checked 2026-12-28) | geplant 17 Uhr 9, heute um 17 Uhr 9",live departure board read in the browser on 28 December 2026
+B32-S12,facts:status_today,,open (checked 2026-12-28) | Weißwasser (Oberlausitz),named on a live departure board read in the browser on 28 December 2026
+B32-S15,facts:status_today,,open (checked 2026-12-28) | nach Zittau,named on a live departure board read in the browser on 28 December 2026
+B32-S16,facts:status_today,,open (checked 2026-12-28) | nach Dresden Hbf,live departure board read in the browser on 28 December 2026
+B32-S20,facts:status_today,,open (checked 2026-12-28) | nach Dresden Hbf,named on a live departure board read in the browser on 28 December 2026
+B32-S23,facts:status_today,,open (checked 2026-12-28) | nach Weißenfels,named on a live departure board read in the browser on 28 December 2026
+B32-S31,facts:status_today,,open (checked 2026-12-28) | Keitum,named on a live departure board read in the browser on 28 December 2026
+B32-S35,facts:status_today,,open (checked 2026-12-28) | Hamburg Dammtor,named on a live departure board read in the browser on 28 December 2026
+B32-S04,facts:status_today,open (checked 2026-12-28) | Übersicht der nächsten abfahrenden und ankommenden Züge,,only a link text for the departure board; replaced by a departure read on the board itself
+B32-S09,facts:status_today,open (checked 2026-12-28) | Übersicht der nächsten abfahrenden und ankommenden Züge,,only a link text for the departure board; replaced by a departure read on the board itself
+B32-S17,facts:status_today,open (checked 2026-12-28) | Übersicht der nächsten abfahrenden und ankommenden Bahnen,,only a link text for the departure board; replaced by a departure read on the board itself
+B32-S18,facts:status_today,open (checked 2026-12-28) | Übersicht der nächsten abfahrenden und ankommenden Bahnen,,only a link text for the departure board; replaced by a departure read on the board itself
+B32-S24,facts:status_today,open (checked 2026-12-28) | Übersicht der nächsten abfahrenden und ankommenden Züge,,only a link text for the departure board; replaced by a departure read on the board itself
+B32-S27,facts:status_today,open (checked 2026-12-28) | Übersicht der nächsten abfahrenden und ankommenden Züge,,only a link text for the departure board; replaced by a departure read on the board itself
+B32-S39,facts:status_today,open (checked 2026-12-28) | Übersicht der nächsten abfahrenden und ankommenden Züge,,only a link text for the departure board; replaced by a departure read on the board itself
+B32-S40,facts:status_today,open (checked 2026-12-28) | Übersicht der nächsten abfahrenden und ankommenden Züge,,only a link text for the departure board; replaced by a departure read on the board itself
+B32-S12,facts:status_today,open (checked 2026-12-28) | welcher von der DB verwendet wird,,2021 text about one room; not current service; replaced
+B32-S13,facts:status_today,open (checked 2026-12-28) | Heute sind noch Zugkreuzungen möglich,,2023 text; not current service; replaced
+B32-S29,status_today,,open (checked 2026-12-28),live departure board shows trains today
+B32-S37,status_today,,open (checked 2026-12-28),live departure board shows trains today
+B32-S28,facts:exterior_materials:value,modern glass roof over the platforms (1990s renovation),modern glass roof between the platform and the station building (1990s renovation),the page puts the roof over the area between platform and building
+B32-S28,facts:exterior_materials:exact_quote,a modern glass roof,the area between the platform and the station building was also provided with a modern glass roof,the page puts the roof over the area between platform and building
+B32-S28,exterior_materials,brick; modern glass roof over the platforms (1990s renovation),brick; modern glass roof between the platform and the station building (1990s renovation),location as the page says
+B32-S28,facts:rebuilt,,1903-1905 (brick building) | the brick building was not built until 1903 and inaugurated in 1905,on the cited page; missed
+B32-S28,facts:exterior_materials,,brick | the brick building was not built until 1903 and inaugurated in 1905,on the cited page; missed
+B32-S28,rebuilt,1905-03-28 (new building inaugurated; traffic from 29 March),1903-1905 (built); 1905-03-28 (new building inaugurated; traffic from 29 March),building period on the tourism page
+B32-S12,summary,"The Berlin-Görlitz railway company built the line through Weißwasser in 1866-1867, and the town grew into a centre of glass making. The present station building of the 1890s, in red and yellow brick, replaced a smaller one of 1869.","The Berlin-Görlitz railway company built the line through Weißwasser in 1866-1867, the station opened at the end of 1867, and the town grew into a centre of glass making. The state register concludes that the present red and yellow brick building probably dates from the 1890s and replaced a smaller one of 1869.",matches the corrected facts
+B32-S15,summary,"Zittau station opened on 10 June 1848 and was run jointly by three railway administrations until 1896. Goods traffic, including fuel for steam engines, ended in 2002, while main-line trains and the narrow-gauge line into the Zittau Mountains still run.","Zittau station opened on 10 June 1848 and was run jointly by three railway administrations until 1896. It was a transfer point for fuel for steam engines and the textile trade; goods traffic ended in 2002, while main-line trains and the narrow-gauge line into the Zittau Mountains still run.",fuel traffic and the end of goods traffic were wrongly joined
+B32-S25,facts:opened:exact_quote,Als 'Centralbahnhof' wurde er am 8. Oktober 1890 feierlich eröffnet,Als “Centralbahnhof” wurde er am 8. Oktober 1890 feierlich eröffnet,quote marks copied as printed
+B32-S25,facts:interior_features:value,new waiting areas with seats and plants (2023),"new waiting areas with seats and plants, and a food court (since 2021)",page dates them from 2021
+B32-S25,facts:interior_features:year,2023,2021,page dates them from 2021
+B32-S25,facts:interior_features:exact_quote,Neue Aufenthaltsbereiche mit Sitzgelegenheiten und Bepflanzung,Neue Aufenthaltsbereiche mit Sitzgelegenheiten und Bepflanzung sowie ein neuer Foodcourt bereichern seit 2021 den Bahnhof,page dates them from 2021
+B32-S25,facts:interior_features:english_translation,New waiting areas with seating and plants,New waiting areas with seating and plants and a new food court have enriched the station since 2021,page dates them from 2021
+B32-S25,interior_features,new waiting areas with seats and plants (2023),"new waiting areas with seats and plants, and a food court (since 2021)",page dates them from 2021
+B32-S25,facts:status_today:exact_quote,Das Empfangsgebäude wird umrahmt von 13 Gleisen,Täglich halten rund 740 Züge des Fern- und Nahverkehrs sowie der S-Bahn,a track count is not proof of service; same page gives trains a day
+B32-S25,facts:status_today:english_translation,The station building is framed by 13 tracks,"About 740 long-distance, regional and S-Bahn trains stop daily",a track count is not proof of service; same page gives trains a day
+B32-S25,facts:country,,Germany | als auch ein zentraler Umschlagspunkt für den Güterverkehr im Osten Deutschlands,empty; the page places the station in Germany
+B32-S25,country,,Germany,sentence on the opened page names Germany
+B32-S25,summary,"Halle main station was built in 1887-1890 to designs by Paul Thoemer and Friedrich Peltz and opened as the Centralbahnhof on 8 October 1890. The building stands among 13 tracks with steel platform halls, and the junction was rebuilt between 2014 and 2021.","Halle main station was built in 1887-1890 and opened as the Centralbahnhof on 8 October 1890; the state register names Paul Thoemer and Friedrich Peltz as architects, the 2023 fact sheet only Peltz. It has steel platform halls, the junction was rebuilt between 2014 and 2021, and about 740 trains stopped there daily in 2023.",sources differ on the architect; train figure replaces the track count
+B32-S20,facts:architect,,"Lord Norman Foster (redesign, commissioned 2001) | Der britische Architekt Lord Norman Foster erhält den Auftrag zur grundlegenden Umgestaltung des Hauptbahnhofs",on the cited page (2001 entry of the chronology); missed
+B32-S20,architect,Giese and Weidner (Dresden); Roßbach (Leipzig),"Giese and Weidner (Dresden); Roßbach (Leipzig); Lord Norman Foster (redesign, commissioned 2001)",on the cited page
+B32-S20,facts:rebuilt,,early 21st century (renovated under Norman Foster) | Seit seiner Sanierung zu Beginn des 21. Jahrhunderts unter der Leitung des britischen Stararchitekten Lord Norman Forster,on the cited page; missed
+B32-S20,rebuilt,,early 21st century (renovated under Norman Foster),on the cited page
+B32-S38,facts:architect:source_link,https://en.wikipedia.org/wiki/Bremen_Hauptbahnhof,https://www.allianz-pro-schiene.de/wp-content/uploads/2015/09/Faktenblatt-Bremen-Hbf.pdf,re-sourced from Wikipedia (not reopened today) to a page that was opened
+B32-S38,facts:architect:source_type,Wikipedia,rail passenger association,re-sourced from Wikipedia (not reopened today) to a page that was opened
+B32-S38,facts:architect:exact_quote,after plans by Hubert Stier,Hubert Stier übernimmt diese für die weitere Planung,re-sourced from Wikipedia (not reopened today) to a page that was opened
+B32-S38,facts:architect:english_translation,,Hubert Stier takes these over for the further planning,re-sourced from Wikipedia (not reopened today) to a page that was opened
+B32-S38,facts:architect,,Alexander Schröder (earlier station) | basiert auf den Plänen von Alexander Schröder,1847 entry on the cited page; missed
+B32-S38,architect,Hubert Stier; Heinrich Müller (six preliminary designs),Hubert Stier; Heinrich Müller (six preliminary designs); Alexander Schröder (earlier station),on the cited page
+B32-S39,facts:architect,,Hubert Stier | Stier ist auch der Architekt der „Bahnhöfe des Jahres“ in Hannover und Uelzen,stated on an opened page; missed
+B32-S39,architect,"Friedensreich Hundertwasser (conversion, 2000)","Hubert Stier; Friedensreich Hundertwasser (conversion, 2000)",stated in the Bremen fact sheet
+B32-S39,facts:rebuilt:exact_quote,der neue Hannöverscher Bahnhof im Tudorstil errichtet,wurde 1855 der neue Hannöverscher Bahnhof im Tudorstil errichtet,quote now contains the year
+B32-S39,facts:rebuilt:english_translation,the new Hanoverian station built in Tudor style.,in 1855 the new Hanoverian station was built in Tudor style,quote now contains the year
+B32-S27,facts:use_today,,station; border station museum in the old building (opened 2010) | Entstanden ist das DDR-Grenzbahnhof-Museum Probstzella im Herbst 2010,"second, non-Wikipedia source for the museum"
+B32-S34,facts:architect:source_link,https://structurae.net/structures/lubeck-central-station,https://luebeckbuechenereisenbahn.de/bahnhoefe-der-lbe/luebeck-hauptbahnhof.html,"structurae.net answers with a human check, so it cannot be cited; re-sourced"
+B32-S34,facts:architect:source_type,structures database,enthusiast site,"structurae.net answers with a human check, so it cannot be cited; re-sourced"
+B32-S34,facts:architect:exact_quote,Fritz Klingholz (architect),"Der neue Hauptbahnhof, erbaut nach einem Entwurf von Fritz Klingholz , wurde 1908 eröffnet","structurae.net answers with a human check, so it cannot be cited; re-sourced"
+B32-S34,facts:architect:english_translation,,"The new main station, built to a design by Fritz Klingholz, was opened in 1908","structurae.net answers with a human check, so it cannot be cited; re-sourced"
+B32-S34,facts:station:source_link,https://structurae.net/structures/lubeck-central-station,https://luebeckbuechenereisenbahn.de/bahnhoefe-der-lbe/luebeck-hauptbahnhof.html,"structurae.net answers with a human check, so it cannot be cited; re-sourced"
+B32-S34,facts:station:source_type,structures database,enthusiast site,"structurae.net answers with a human check, so it cannot be cited; re-sourced"
+B32-S34,facts:town:source_link,https://structurae.net/structures/lubeck-central-station,https://luebeckbuechenereisenbahn.de/bahnhoefe-der-lbe/luebeck-hauptbahnhof.html,"structurae.net answers with a human check, so it cannot be cited; re-sourced"
+B32-S34,facts:town:source_type,structures database,enthusiast site,"structurae.net answers with a human check, so it cannot be cited; re-sourced"
+B32-S34,facts:town:exact_quote,"Lübeck, Schleswig-Holstein, Germany",Der neue Lübecker Hauptbahnhof,"structurae.net answers with a human check, so it cannot be cited; re-sourced"
+B32-S34,facts:town:english_translation,,The new Lübeck main station,"structurae.net answers with a human check, so it cannot be cited; re-sourced"
+B32-S34,facts:opened,,"1908 | Der neue Hauptbahnhof, erbaut nach einem Entwurf von Fritz Klingholz , wurde 1908 eröffnet",second source for the opening year
+B32-S34,facts:country,"Germany | Lübeck, Schleswig-Holstein, Germany",,"structurae.net answers with a human check, so it cannot be cited; no other opened page gives it"
+B32-S34,country,Germany,,"structurae.net answers with a human check, so it cannot be cited; no other opened page gives it"
+B32-S34,facts:latitude,"53.8672 | 53° 52' 1.92"" N 10° 40' 9.12"" E",,"structurae.net answers with a human check, so it cannot be cited; no other opened page gives it"
+B32-S34,latitude,53.8672,,"structurae.net answers with a human check, so it cannot be cited; no other opened page gives it"
+B32-S34,facts:longitude,"10.6692 | 53° 52' 1.92"" N 10° 40' 9.12"" E",,"structurae.net answers with a human check, so it cannot be cited; no other opened page gives it"
+B32-S34,longitude,10.6692,,"structurae.net answers with a human check, so it cannot be cited; no other opened page gives it"
+B32-S33,facts:architect:value,H. Pahlen (Königliche Eisenbahndirektion Altona),H. Pahlen (rebuilding of 1914; Königliche Eisenbahndirektion Altona),"the register names Pahlen with the 1914 rebuilding, not with the building of 1873"
+B32-S33,facts:architect:year,1873,1914,"the register names Pahlen with the 1914 rebuilding, not with the building of 1873"
+B32-S33,architect,H. Pahlen (Königliche Eisenbahndirektion Altona),H. Pahlen (rebuilding of 1914; Königliche Eisenbahndirektion Altona),"the register names Pahlen with the 1914 rebuilding, not with the building of 1873"
+B32-S33,facts:rebuilt,,1914 (gables and ornament removed) | so schon 1914 am Empfangsgebäude Freigebinde der Giebel und Bauornamentik beseitigt,on the cited sheet; missed
+B32-S33,facts:rebuilt,,"1984 (converted) | 1984 Umbau, dabei Flügel mit Ausnahme des modernen Durchgangs zu den Bahnsteigen",on the cited sheet; missed
+B32-S33,rebuilt,1873 (present building); 2007-2009 (roof renovated),1873 (present building); 1914 (gables and ornament removed); 1984 (converted); 2007-2009 (roof renovated),facts from the cited sheet
+B32-S33,facts:exterior_materials:exact_quote,weitgehend erhalten,in der Hülle weitgehend erhalten,quote now says what is preserved
+B32-S33,facts:exterior_materials:english_translation,largely preserved,largely preserved in its shell,quote now says what is preserved
+B32-S36,facts:rebuilt,,"1906 (in use as a museum, other date) | 1884 als Bahnhof geschlossenen und ab 1906 als Museum genutzten Empfangsgebäudes des Hamburger Bahnhofs",sources disagree on the start of museum use; both kept
+B32-S36,facts:rebuilt,,"1909 and 1914-1916 (side wings) | The east wing of the cour d’honneur was built in 1909, and construction of the west wing began in 1914",on the cited page; missed
+B32-S36,rebuilt,1904 (made an exhibition hall and transport museum); 1943 (severe war damage); 1996-11-03 (reopened as art museum),"1904 (made an exhibition hall and transport museum); 1906 (in use as a museum, other date); 1909 and 1914-1916 (side wings); 1943 (severe war damage); 1996-11-03 (reopened as art museum)",both dates kept; wings added
+B32-S37,facts:exterior_colors,,"red double band around the ground floor | optisch durch ein rotes, horizontales Doppelband im Erdgeschoss",on the cited page; missed
+B32-S37,exterior_colors,yellow (brick walls),yellow (brick walls); red double band around the ground floor,on the cited page
+B32-S37,facts:rebuilt,,damaged in an air raid (1944-04-30) | Am 30. April 1944 wurde die Bahnhofsanlage bei einem Luftangriff beschädigt,on the cited page; missed
+B32-S37,rebuilt,by 1891-10-01 (complete rebuilding for the Wannsee line),by 1891-10-01 (complete rebuilding for the Wannsee line); damaged in an air raid (1944-04-30),on the cited page
+B32-S37,summary,"Lichterfelde station opened on 15 December 1872, paid for by the developer Johann Anton Wilhelm von Carstenn, who founded the villa district there. The yellow brick building with a tower was used as a United States military station from 1 December 1947 until 1994.","Lichterfelde station opened on 15 December 1872, paid for by the developer Johann Anton Wilhelm von Carstenn, who founded the villa district there, and was thoroughly rebuilt by 1891. Beside the yellow brick building with its tower, United States military trains used the station from 1 December 1947 until 1994.","the military trains used part of the goods station, not the station building"
+B32-S35,facts:rebuilt,,"1903 (present station hall) | The striking glass-and-steel station hall, opened in 1903, is a remarkable example of Jugendstil architecture",non-Wikipedia source for the year
+B32-S01,facts:interior_features,,"vaulted ceilings 6 metres high | Die 6 Meter hohen, gewölbten Decken und die Segmentbogenfenster",on the cited page; missed
+B32-S01,interior_features,"vaulted ceilings, wall and ceiling paintings, columns, capitals and stucco (restored); 21-light gilded chandelier from Florence, made for the restored building","vaulted ceilings 6 metres high; wall and ceiling paintings, columns, capitals and stucco (restored); 21-light gilded chandelier from Florence, made for the restored building",on the cited page
+B32-S40,facts:rebuilt,,2010 (electronic signal box; the old one closed) | 2010 erhielt Kreiensen ein elektronisches Stellwerk,on the cited page; missed
+B32-S40,rebuilt,"1886-1890 (present building); 1956-11 (push-button signal box, described as the first of its kind in the world)","1886-1890 (present building); 1956-11 (push-button signal box, described as the first of its kind in the world); 2010 (electronic signal box; the old one closed)",on the cited page
+B32-S36-P04,use_status,OK,DO NOT USE,"the archive states CC BY, but it only owns a bought postcard by an unnamed photographer; it is unclear that it can license the picture"
+B32-S36-P05,use_status,OK,DO NOT USE,"the archive states CC BY, but it only owns a bought postcard by an unnamed photographer; it is unclear that it can license the picture"
+B32-S37-P03,use_status,OK,DO NOT USE,"the archive states CC BY, but it only owns a bought postcard by an unnamed photographer; it is unclear that it can license the picture"
+B32-S33,summary,"Rendsburg station opened on 18 September 1845 with the Rendsburg-Neumünster railway, and the present three-storey building was planned by H. Pahlen and built in 1873 on the site of a razed bastion. Its platform hall is a riveted steel structure that largely survives.","Rendsburg station opened on 18 September 1845 with the Rendsburg-Neumünster railway, and the present three-storey building was built in 1873 on the site of a razed bastion. A rebuilding of 1914, planned by H. Pahlen, removed its gables and ornament, while the platform hall is a riveted steel structure that largely survives.","the source ties H. Pahlen to the 1914 rebuilding, not to 1873"
+B32-S36,summary,"The Hamburger Bahnhof opened in December 1846 as the Berlin terminus of the line from Hamburg, in a late Neoclassical design by Friedrich Neuhaus. It closed in 1884, became an exhibition hall and transport museum in 1904, was badly damaged in 1943 and reopened in 1996 as a museum of contemporary art.","The Hamburger Bahnhof opened in December 1846 as the Berlin terminus of the line from Hamburg, in a late Neoclassical design by Friedrich Neuhaus. It closed in 1884, became an exhibition hall and transport museum in 1904 (another source says 1906), was badly damaged in 1943 and reopened in 1996 as a museum of contemporary art.",sources disagree; both kept
+B32-S01,summary,"The Kaiserbahnhof at Halbe was built in 1865 for the Hohenzollern family, and Wikipedia names August Orth as architect. It fell into decay from the early 1990s, has been restored and is used for concerts, private parties and weddings; Wikipedia gives both 1912 and 1920 as the end of its royal use.","The Kaiserbahnhof at Halbe was built in 1865 for the Hohenzollern family, and Wikipedia names August Orth as architect. It fell into decay from the early 1990s, was restored between 2014 and 2019 and is used for concerts, private parties and weddings; Wikipedia gives both 1912 and 1920 as the end of its royal use.",years are in the facts rows
+B32-S06,facts:station:exact_quote,Eigentümer: Historischer Bahnhof Hangelsberg e.V,Historischer Bahnhof Hangelsberg e.V.,quote cut to text that stands unbroken on the page (label and value are on separate lines)
+B32-S06,facts:station:english_translation,Owner: Historischer Bahnhof Hangelsberg e.V. (association),Historic Hangelsberg station (registered association),quote cut to text that stands unbroken on the page (label and value are on separate lines)
+B32-S06,facts:town:exact_quote,Eigentümer: Historischer Bahnhof Hangelsberg e.V,Historischer Bahnhof Hangelsberg e.V.,quote cut to text that stands unbroken on the page (label and value are on separate lines)
+B32-S06,facts:town:english_translation,Owner: Historischer Bahnhof Hangelsberg e.V. (association),Historic Hangelsberg station (registered association),quote cut to text that stands unbroken on the page (label and value are on separate lines)
+B32-S19,facts:country,,Germany | Germany’s oldest preserved railway station. It is now an underground railway station.,photo caption read live; names the country of this station (its superlative is not used as a fact)
+B32-S19,country,,Germany,now supported by the photo caption
+B32-S37,facts:rebuilt,,1871/72 (station building erected) | des 1871/72 errichteten Empfangsgebäudes,on an opened museum page; missed
+B32-S37,rebuilt,by 1891-10-01 (complete rebuilding for the Wannsee line); damaged in an air raid (1944-04-30),1871/72 (station building erected); by 1891-10-01 (complete rebuilding for the Wannsee line); damaged in an air raid (1944-04-30),on an opened museum page
+B32-S36,build-notes:confidence,medium,"medium; the wings are seen partly from a photo of a model (S36-P05), and that model includes gates that were never built","S36-P05 shows a model, not the building"
+B32-S32,NOT REOPENED,https://commons.wikimedia.org/wiki/File:Bahnhof_Westerland_(Sylt).jpg,left as it was,"Wikimedia pages not opened on 2026-12-28; 0 facts rows, photo B32-S32-P01 to be checked another day"
+B32-S38,NOT REOPENED,https://commons.wikimedia.org/wiki/File:Bremen_Hbf_Frontansicht.jpg,left as it was,"Wikimedia pages not opened on 2026-12-28; 0 facts rows, photo B32-S38-P02 to be checked another day"
+B32-S30,NOT REOPENED,https://commons.wikimedia.org/wiki/File:Schwesing-Bahnhof.jpg,left as it was,"Wikimedia pages not opened on 2026-12-28; 0 facts rows, photo B32-S30-P01 to be checked another day"
+B32-R18; B32-R19; B32-R20; B32-S26,NOT REOPENED,https://en.wikipedia.org/wiki/Altenburg_station,left as it was,Wikimedia pages not opened on 2026-12-28; 13 facts rows to be checked another day
+B32-R32; B32-R33; B32-S29,NOT REOPENED,https://en.wikipedia.org/wiki/B%C3%BCtzow_station,left as it was,Wikimedia pages not opened on 2026-12-28; 7 facts rows to be checked another day
+B32-R43; B32-R44; B32-R45; B32-S38,NOT REOPENED,https://en.wikipedia.org/wiki/Bremen_Hauptbahnhof,left as it was,Wikimedia pages not opened on 2026-12-28; 8 facts rows to be checked another day
+B32-R22; B32-R23; B32-R24; B32-S20,NOT REOPENED,https://en.wikipedia.org/wiki/Dresden_Hauptbahnhof,left as it was,Wikimedia pages not opened on 2026-12-28; 10 facts rows to be checked another day
+B32-R04; B32-S03,NOT REOPENED,https://en.wikipedia.org/wiki/F%C3%BCrstenberg_(Havel)_station,left as it was,Wikimedia pages not opened on 2026-12-28; 4 facts rows to be checked another day
+B32-R01; B32-R02; B32-S16,NOT REOPENED,https://en.wikipedia.org/wiki/G%C3%B6rlitz_station,left as it was,Wikimedia pages not opened on 2026-12-28; 14 facts rows to be checked another day
+B32-R39; B32-S35,NOT REOPENED,https://en.wikipedia.org/wiki/Hamburg_Dammtor_station,left as it was,Wikimedia pages not opened on 2026-12-28; 8 facts rows to be checked another day
+B32-R40; B32-S36,NOT REOPENED,https://en.wikipedia.org/wiki/Hamburger_Bahnhof,left as it was,Wikimedia pages not opened on 2026-12-28; 6 facts rows to be checked another day
+B32-R06; B32-S06,NOT REOPENED,https://en.wikipedia.org/wiki/Hangelsberg_station,left as it was,Wikimedia pages not opened on 2026-12-28; 5 facts rows to be checked another day
+B32-R05; B32-S05,NOT REOPENED,https://en.wikipedia.org/wiki/Hoppegarten_(Mark)_station,left as it was,Wikimedia pages not opened on 2026-12-28; 7 facts rows to be checked another day
+B32-R07; B32-S08,NOT REOPENED,https://en.wikipedia.org/wiki/Joachimsthal_Kaiserbahnhof,left as it was,Wikimedia pages not opened on 2026-12-28; 6 facts rows to be checked another day
+B32-S01,NOT REOPENED,https://en.wikipedia.org/wiki/Kaiserbahnhof_Halbe,left as it was,Wikimedia pages not opened on 2026-12-28; 8 facts rows to be checked another day
+B32-R50; B32-R51; B32-S40,NOT REOPENED,https://en.wikipedia.org/wiki/Kreiensen_station,left as it was,Wikimedia pages not opened on 2026-12-28; 11 facts rows to be checked another day
+B32-R38; B32-S34,NOT REOPENED,https://en.wikipedia.org/wiki/L%C3%BCbeck_Hauptbahnhof,left as it was,Wikimedia pages not opened on 2026-12-28; 6 facts rows to be checked another day
+B32-R28; B32-R29; B32-S27,NOT REOPENED,https://en.wikipedia.org/wiki/Probstzella_station,left as it was,Wikimedia pages not opened on 2026-12-28; 13 facts rows to be checked another day
+B32-R36; B32-R37; B32-S33,NOT REOPENED,https://en.wikipedia.org/wiki/Rendsburg_station,left as it was,Wikimedia pages not opened on 2026-12-28; 13 facts rows to be checked another day
+B32-R30; B32-R31; B32-S28,NOT REOPENED,https://en.wikipedia.org/wiki/Stralsund_Hauptbahnhof,left as it was,Wikimedia pages not opened on 2026-12-28; 11 facts rows to be checked another day
+B32-R46; B32-R47; B32-R48; B32-R49; B32-S39,NOT REOPENED,https://en.wikipedia.org/wiki/Uelzen_station,left as it was,Wikimedia pages not opened on 2026-12-28; 10 facts rows to be checked another day
+B32-R27; B32-S23,NOT REOPENED,https://en.wikipedia.org/wiki/Wei%C3%9Fenfels_station,left as it was,Wikimedia pages not opened on 2026-12-28; 6 facts rows to be checked another day
+B32-R34; B32-S32,NOT REOPENED,https://en.wikipedia.org/wiki/Westerland_station,left as it was,Wikimedia pages not opened on 2026-12-28; 6 facts rows to be checked another day
+B32-R15; B32-R16; B32-R17; B32-S15,NOT REOPENED,https://en.wikipedia.org/wiki/Zittau_station,left as it was,Wikimedia pages not opened on 2026-12-28; 6 facts rows to be checked another day
+B32-R34,NOT REOPENED LIVE,https://efi2.schleswig-holstein.de/dish/dish_pdf/dish_pdfgenerate.php?id=22808,left as it was,timed out in the browser; quotes confirmed only on the text the fetch tool returned
+B32-R34; B32-S31,NOT REOPENED LIVE,https://efi2.schleswig-holstein.de/dish/dish_pdf/dish_pdfgenerate.php?id=22810,left as it was,timed out in the browser; quotes confirmed only on the text the fetch tool returned
+B32-S33,NOT REOPENED LIVE,https://efi2.schleswig-holstein.de/dish/dish_pdf/dish_pdfgenerate.php?id=24030,left as it was,timed out in the browser; quotes confirmed only on the text the fetch tool returned
+B32-R34; B32-S32,NOT REOPENED LIVE,https://efi2.schleswig-holstein.de/dish/dish_pdf/dish_pdfgenerate.php?id=3119,left as it was,timed out in the browser; quotes confirmed only on the text the fetch tool returned
+B32-R35; B32-S30,NOT REOPENED LIVE,https://efi2.schleswig-holstein.de/dish/dish_pdf/dish_pdfgenerate.php?id=494,left as it was,timed out in the browser; quotes confirmed only on the text the fetch tool returned
+B32-R05; B32-S01; B32-S02; B32-S03; B32-S04; B32-S05; B32-S06; B32-S07; B32-S08,READ BY FETCH TOOL,https://unternehmen.vbb.de/fileadmin/user_upload/VBB/Bilder/Inhaltsbilder/Kompetenzstelle_Bahnhof/Broschueren/2024_ksb_brosch_online.pdf,left as it was,PDF does not open in the browser; quotes confirmed in the text the fetch tool returned
+B32-S38; B32-S39,READ BY FETCH TOOL,https://www.allianz-pro-schiene.de/wp-content/uploads/2015/09/Faktenblatt-Bremen-Hbf.pdf,left as it was,PDF does not open in the browser; quotes confirmed in the text the fetch tool returned
+B32-S20,READ BY FETCH TOOL,https://www.allianz-pro-schiene.de/wp-content/uploads/2015/09/allianz-pro-schiene-faktenblatt-dresden-hbf.pdf,left as it was,PDF does not open in the browser; quotes confirmed in the text the fetch tool returned
+B32-S39,READ BY FETCH TOOL,https://www.allianz-pro-schiene.de/wp-content/uploads/2015/09/bahnhof-des-jahres-2009-daten-und-zahlen-uelzen.pdf,left as it was,PDF does not open in the browser; quotes confirmed in the text the fetch tool returned
+B32-S25,READ BY FETCH TOOL,https://www.allianz-pro-schiene.de/wp-content/uploads/2023/08/BdJ23_Halle_Saale_Hintergrund.pdf,left as it was,PDF does not open in the browser; quotes confirmed in the text the fetch tool returned
+B32-S27,READ BY FETCH TOOL,https://www.grenzbahnhof-museum.de/grenzbahnhofmuseum.pdf,left as it was,PDF does not open in the browser; quotes confirmed in the text the fetch tool returned
+B32-S02; B32-S03; B32-S06; B32-S07; B32-S08; B32-S10; B32-S15,READ BY FETCH TOOL,https://www.vbb.de/fileadmin/user_upload/VBB/Dokumente/Liniennetze/bahn-regionalverkehr-brandenburg-und-berlin20261213temp.pdf,left as it was,PDF does not open in the browser; quotes confirmed in the text the fetch tool returned
+B32-S02,country,,left empty,no opened page names the country
+B32-S04,country,,left empty,no opened page names the country
+B32-S07,country,,left empty,no opened page names the country
+B32-S09,country,,left empty,no opened page names the country
+B32-S10,country,,left empty,no opened page names the country
+B32-S11,country,,left empty,no opened page names the country
+B32-S12,country,,left empty,no opened page names the country
+B32-S13,country,,left empty,no opened page names the country
+B32-S14,country,,left empty,no opened page names the country
+B32-S17,country,,left empty,no opened page names the country
+B32-S18,country,,left empty,no opened page names the country
+B32-S21,country,,left empty,no opened page names the country
+B32-S22,country,,left empty,no opened page names the country
+B32-S24,country,,left empty,no opened page names the country
+B32-S30,country,,left empty,no opened page names the country
+B32-S31,country,,left empty,no opened page names the country
+B32-S34,country,,left empty,no opened page names the country
+B32-S37,country,,left empty,no opened page names the country
+B32-S19,facts:country:source_type,other,enthusiast site,type label brought in line with the others
+B32-S19,facts:country:source_type,enthusiast site,photo caption,label used in method.md
+B32-S25,summary,"Halle main station was built in 1887-1890 and opened as the Centralbahnhof on 8 October 1890; the state register names Paul Thoemer and Friedrich Peltz as architects, the 2023 fact sheet only Peltz. It has steel platform halls, the junction was rebuilt between 2014 and 2021, and about 740 trains stopped there daily in 2023.","Halle main station was built in 1887-1890 and opened as the Centralbahnhof on 8 October 1890; the state register names Paul Thoemer and Friedrich Peltz as architects, the 2023 fact sheet names Peltz alone. It has steel platform halls, the junction was rebuilt between 2014 and 2021, and about 740 trains stopped there daily in 2023.","reworded to avoid an unquoted ""only"""
+B32-S16,facts:station:value,Görlitz station (Bahnhof Görlitz),Görlitz station,the address quote did not name the station; the German form is not on the page
+B32-S16,facts:station:exact_quote,"Bahnhofstr. 76, Görlitz, Saxony Germany",Görlitz station is the central station of the city of Görlitz in the German state of Saxony,the address quote did not name the station; the German form is not on the page
+B32-S16,station,Görlitz station (Bahnhof Görlitz),Görlitz station,as its facts row
+B32-S16; B32-R01; B32-R02,REOPENED LIVE,https://en.wikipedia.org/wiki/G%C3%B6rlitz_station,confirmed,"reopened live on 2026-12-29; 14 facts checked: 13 confirmed, 1 corrected"
+B32-R17,facts:railroad:exact_quote,Saxon-Upper Lusatian Railway Company,narrow gauge parts by Saxon-Upper Lusatian Railway Company,quote now shows what the company runs
+B32-S15; B32-R15; B32-R16; B32-R17,REOPENED LIVE,https://en.wikipedia.org/wiki/Zittau_station,confirmed,"reopened live on 2026-12-29; 6 facts checked: 5 confirmed, 1 quote corrected"

@@ -1,0 +1,30 @@
+route_id,route,railroad,station_ids,towns,opened,closed,status_today
+B34-R01,Maastricht - Aachen (Aken),,B34-S09,Simpelveld,1853,1992,
+B34-R02,(Antwerp -) Roosendaal - Moerdijk (- Rotterdam),,B34-S04,Roosendaal,"1854-06-26 (Antwerp-Roosendaal-Moerdijk inaugurated, per the Flemish register); 1854-07-03 (Roosendaal station)",,
+B34-R03,Roosendaal - Vlissingen,,B34-S04; B34-S07,Roosendaal; Vlissingen (Flushing),"1863 (Roosendaal end, per Stationsweb); 1873-09-01 (Vlissingen)",,open (checked 2026-12-28)
+B34-R04,Breda - Eindhoven,,B34-S02,Eindhoven,1866-07-01 (Eindhoven),,open (checked 2026-12-28)
+B34-R05,Hasselt - Eindhoven,,B34-S02,Eindhoven,1866,1945,
+B34-R06,Eindhoven - Weert,,B34-S02; B34-S05,Eindhoven; Weert,October 1913,,open (checked 2026-12-28)
+B34-R07,Harlingen - Leeuwarden - Groningen - Nieuweschans,,B34-S11,Groningen,1866-06-01 (Groningen),,open (checked 2026-12-28)
+B34-R08,Zuidbroek - Stadskanaal,Noordoosterlocaalspoorweg Mij. (NOLS),B34-S03,Veendam,1910,"1953 (passengers, Veendam; since resumed)",open (to Veendam) (checked 2026-12-28)
+B34-R09,Arnhem - Leeuwarden,,B34-S15,Zutphen,1865-02-02 (Zutphen),,
+B34-R10,Ruurlo - Hengelo (GOLS),Geldersche Overijsselsche Lokaal Spoorwegmaatschappij (G.O.L.S.),B34-S12,Haaksbergen,1884-10-15 (Haaksbergen),1937-10-03 (Haaksbergen),
+B34-R11,Venlo - Nijmegen,,B34-S13,Tienray,1883-06-01 (Meerlo-Tienray),,
+B34-R12,Stiens - Harlingen,Noord-Friesche Locaal-Spoorwegmaatschappij,B34-S14,Tzummarum,1902-12-02 (Tzummarum),"1940-12-01 (passengers, Tzummarum); 1961-10-02 (goods, Tzummarum)",
+B34-R13,Mechelen - Dendermonde - Ghent,,B34-S23,Wetteren,1837-09-28,,
+B34-R14,Ghent - Kortrijk,,B34-S16,Harelbeke,1839,,
+B34-R15,Ghent - Saint-Ghislain,,B34-S17,Oudenaarde,1857-1861 (built),,
+B34-R16,Brussels - Kortrijk,,B34-S17,Oudenaarde,1868-1871 (built),,
+B34-R17,Winterslag - Zwartberg - Waterschei - As,,B34-S19,Genk (Waterschei),1925 (laid),,"abandoned (at Waterschei, 2018 text) (checked 2026-12-28)"
+B34-R18,Overijse - Groenendaal local tramway,Nationale Maatschappij van Buurtspoorwegen (N.M.V.B.),B34-S21,Hoeilaart,1894-07-15,1949 (passengers); June 1958 (goods),
+B34-R19,Mechelen - Antwerp,,B34-S24,Antwerp (Antwerpen),1836-05-03,,
+B34-R20,"Line 73, Bruxelles-Midi - Braine-le-Comte - Baume - Erquelinnes",,B34-S26,Binche,,,
+B34-R21,"Line 132, Mariembourg - Treignes (- Vireux, France)",,B34-S30,Treignes,1854-06-15 (Mariembourg-Vireux),"1963-09-29 (public trains); 1977-10-12 (goods, Mariembourg-Nismes)",open (heritage railway) (checked 2026-12-28)
+B34-R22,"Line 38 (last section, to Plombières)",,B34-S31,Hombourg,October 1895 (last section),,
+B34-R23,"Line 24 (freight, Antwerp - Germany)",,B34-S32,Montzen,1915,,"open (freight, 2021) (checked 2026-12-28)"
+B34-R24,Luxembourg - Mersch - Ettelbruck,,B34-S33; B34-S34,Luxembourg City; Mersch,about 1862,,open (checked 2026-12-28)
+B34-R25,"Luxembourg northern line (ligne du Nord), Luxembourg - Troisvierges",,B34-S40; B34-S36,Luxembourg City (Pfaffenthal); Troisvierges,,,open (checked 2026-12-28)
+B34-R26,Ettelbruck - Diekirch,,B34-S35,Diekirch,1862-11-16,,open (checked 2026-12-28)
+B34-R27,Diekirch - Vianden (narrow gauge),,B34-S35; B34-S37,Diekirch; Vianden,1889,1948,reused (partly as a cycle path) (checked 2026-12-28)
+B34-R28,"Attert line, Pétange - Ettelbruck",Prince Henri line,B34-S38,Noerdange,,1969,
+B34-R29,Pétange - Fond-de-Gras - Bois-Châtier (- French border),Prince-Henri railway company,B34-S39,Fond-de-Gras (Niederkorn),1875-12-20 (Pétange - Fond-de-Gras); 1879-04-19 (to Bois-Châtier),1970 (official),"open (heritage railway, Pétange - Fond-de-Gras) (checked 2026-12-28)"
