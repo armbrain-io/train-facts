@@ -1,7 +1,7 @@
 # Batch 443: prices and pay around strikes, wars and droughts
 
 ## Choices
-- United States 1918: the commodity increases come from Supplement No. 1 of June 12, 1918, which replaced the first version of May 25 before freight rates changed on June 25. Increases are labelled as increases, not full rates. Pages after the metals section of the supplement (sugar and later) were not read, nor were later amendments.
+- United States 1918: the commodity increases come from Supplement No. 1 of June 12, 1918, which replaced the first version of May 25 before freight rates changed on June 25. Increases are labelled as increases, not full rates. The checker read the rest of the supplement: it does not change these rows. The book, which covers orders to December 31, 1918, lists no other supplement to this order. The sleeping and parlor car charge was abolished on December 1, 1918 (pages n132 and n133). Changes made after 1918 were not traced.
 - United States 1894: strike losses are in costs with the kind "other: strike loss". They are estimates, mostly from the companies' own statements; summaries say so.
 - Britain: only figures stated by the minister are used. Yields and cost forecasts are not records. The dates of the 100 percent goods level and the 75 percent fare level are not given exactly, so their year is empty.
 - Britain 1972: the award was turned down, so the pay is an offer. The leading railmen's "over £20.50" is a lower limit and was left out.
@@ -21,3 +21,6 @@
 
 ## Process note
 - Browser calls were meant to go one at a time. Once, three page loads of the 1918 orders were sent in one step. No site refused.
+
+## After the check
+- 74 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
