@@ -19,6 +19,7 @@
 
 ## Checks
 - Cement plus bricks equals building materials in 1960, 1962 and 1963.
+- The cargo lines printed add up to 2 543.5 (1960), 2 930.7 (1962), 2 952.9 (1963) and 3 000.9 (1964) thousand t, below the printed totals of 3 684.3, 4 230.9, 4 106.6 and 4 216.2. The table says "darunter" (of which), so this is no mismatch.
 - Passenger and goods income together are below total income in all four years. The rest is not broken down.
 - The build script was run through a small wrapper that knows the baht sign and checks German names against their English versions. tools/build.py was not changed. Extra facts (staff, distance totals, conflicts, price month) are added by that wrapper, so rerunning tools/build.py alone would drop them.
 
@@ -38,3 +39,9 @@
 
 ## Process note
 - On two early steps, two browser calls were sent together instead of one at a time. No site refused or showed a check.
+
+## Independent check
+- Every cited page was reopened and every record compared. No record and no figure changed; wording, quote and translation fixes are in batch-418-check.csv.
+
+## After the check
+- 81 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
