@@ -4148,3 +4148,18 @@ RS-134-020,Uruguay ports locomotive Linke-Hofmann-Lauchhammer No. 2669,LHL 2669;
 RS-134-021,Criollo (No. 11),Criollo; Locomotora Número 11; North Western of Uruguay Railway No. 11,134,steam,Uruguay,North Western Uruguay Railway,,,standard gauge,standard-gauge; one-off; preserved,0,no,no,batch-134.csv
 RS-134-022,La Sortija (No. 85),La Sortija; Locomotora 85,134,steam,Argentina,later Ferrocarriles Argentinos,1910s,,,preserved; mixed-traffic,0,no,no,batch-134.csv
 RS-134-023,Paraguay locomotive No. 60 type (El Inglés),El Inglés; Locomotora 60,134,steam,Paraguay,,1910s,,,preserved,0,no,no,batch-134.csv
+RS-136-001,RVPSC mixed first- and second-class car PS-4,Carro de passageiros PS-4; Carro misto PS-4,136,passenger car,Brazil,Rede de Viação Paraná-Santa Catarina (RVPSC),,,,passenger; preserved,0,no,no,batch-136.csv
+RS-136-002,RVPSC pay car Z-100,Carro pagador Z-100; Vagão pagador Z-100,136,passenger car,Brazil,Rede de Viação Paraná-Santa Catarina (RVPSC),,,,preserved,0,no,no,batch-136.csv
+RS-136-003,Noroeste do Brasil passenger car S-51 (ABPF CA-35),Carro NOB CA-35; S-51,136,passenger car,Brazil,Estrada de Ferro Noroeste do Brasil (NOB),,,,passenger; preserved,0,no,no,batch-136.csv
+RS-136-004,Noroeste do Brasil second-class car (ABPF CB-30),Carro NOB CB-30,136,passenger car,Brazil,Estrada de Ferro Noroeste do Brasil (NOB),,,,passenger; preserved,0,no,no,batch-136.csv
+RS-136-005,São Paulo-Paraná Railway Gregg steel car (ABPF CA-44),Carro CA-44; Carro Gregg São Paulo-Paraná,136,passenger car,Brazil,São Paulo-Paraná railway (SPP),,,,passenger; preserved,0,no,no,batch-136.csv
+RS-136-006,Viação Férrea do Rio Grande do Sul steel passenger car (ABPF CA-45),Carro VFRGS CA-45,136,passenger car,Brazil,Viação Férrea do Rio Grande do Sul (VFRGS),,8 wheels,,passenger; preserved,0,no,no,batch-136.csv
+RS-136-007,Companhia Paulista administration car No. 601,Carro administração 601; CPEF 601,136,passenger car,Brazil,Companhia Paulista de Estradas de Ferro,,,meter gauge,narrow-gauge; preserved,0,no,no,batch-136.csv
+RS-136-008,Mogiana restaurant car R-1,Carro restaurante R-1; Carro R-1,136,passenger car,Brazil,Companhia Mogiana de Estradas de Ferro,,,,passenger; preserved,0,no,no,batch-136.csv
+RS-136-009,RFFSA carbon steel passenger car PC-6390,PC-926390-0F; Carro PC-6390; Trem Xangai car,136,passenger car,Brazil,Rede Ferroviária Federal (RFFSA),,,broad gauge,passenger; broad-gauge; preserved,0,no,no,batch-136.csv
+RS-136-010,Rede Mineira de Viação restaurant car CR-41,Carro restaurante CR-41,136,passenger car,Brazil,Rede Mineira de Viação (RMV),,,,passenger; preserved,0,no,no,batch-136.csv
+RS-136-013,Imperial car of Dom Pedro II (Carro Imperial),Carro Imperial; Vagão de Dom Pedro II,136,passenger car,Brazil,,1880s,,,preserved,0,no,no,batch-136.csv
+RS-136-014,Argentine sleeping car O4 (1919),Coche O4,136,passenger car,Argentina,,1910s,,,passenger; preserved,0,no,no,batch-136.csv
+RS-136-015,Argentine Official Coach 1417,Coche Oficial 1417,136,passenger car,Argentina,,,,,preserved,0,no,no,batch-136.csv
+RS-136-016,Central Uruguay Railway official car No. 509,Vagón No. 509; Coche oficial 509,136,passenger car,Uruguay,,1900s,,,preserved,0,no,no,batch-136.csv
+RS-136-017,Chinese-built long-distance coaches for Argentina (220-coach order),Coches chinos de larga distancia,136,passenger car,Argentina,,,,,passenger; numerous,0,no,no,batch-136.csv
