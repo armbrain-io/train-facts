@@ -71,6 +71,21 @@ RS-140-022,power (quote),40hk,Orenstein & koppel 40hk 11970/1929 Smedjebackens V
 RS-140-022,track_gauge (new fact),,"600 mm (gauge of the Ohsabanan museum railway, where it is kept)",shows narrow gauge
 RS-140-022,track_gauge,,"600 mm (gauge of the Ohsabanan museum railway, where it is kept)",shows narrow gauge
 RS-140-023,summary,"This 600 mm gauge engine was built in 1889 for the Eds iron and paper mill near Västervik, Sweden, and was taken out of use in the 1930s. It is with the Östra Södermanlands Järnväg museum railway, out of use since 2000.","This 600 mm gauge engine of 1889 worked for the Eds iron and paper mill near Västervik, Sweden, until the 1930s and is now with a museum railway, out of use since 2000. The railway names Hudswell, Clarke & Co as maker, while a museum record names Geo Thomas & Co of Manchester.",mentions the maker disagreement
+RS-140-001-P01,checked,DO NOT USE,DO NOT USE,"page opened and picture seen: record names type XXVII no. 2 Urskog; name plate readable; licence line ""Contact owner for more information""; credit matches"
+RS-140-002-P01,checked,DO NOT USE,DO NOT USE,page opened and picture seen: 10 and HUGIN readable; record names type V no. 10; contact-owner licence; credit matches
+RS-140-003-P01,checked,DO NOT USE,DO NOT USE,page opened and picture seen: record names type III no. 21 Alf; contact-owner licence; credit matches
+RS-140-004-P01,checked,OK,OK,page opened and picture seen: 3 and RIMBO readable; CC BY 4.0 shown on this picture; photographer and museum credit match
+RS-140-004-P02,checked,OK,OK,second picture seen: 3 readable; CC BY 4.0 shown on this picture; credit is the museum; red front beam seen here
+RS-140-005-P01,checked,OK,OK,"page opened and picture seen: record names BYCF no. 10, OK 6619; CC BY 4.0 on this picture; photographer and museum credit match"
+RS-140-005-P02,checked,OK,OK,third picture seen: cab interior; CC BY 4.0 on this picture; same credit; red wheel rims confirmed in picture 2
+RS-140-019-P01,checked,DO NOT USE,DO NOT USE,page opened and picture seen: record names HKR 5 Sohvi; CC BY-NC-SA 4.0; 1981-1985 estimate matches
+RS-140-020-P01,checked,DO NOT USE,DO NOT USE,"page opened and picture seen: record names engine no. 6; page states both CC BY 4.0 and Public Domain, no photographer named"
+RS-140-021-P01,checked,DO NOT USE,DO NOT USE,page opened and picture seen: 4 readable; record names JR4 Tubize no. 4; CC BY-NC-SA 4.0
+RS-140-023-P01,checked,DO NOT USE,DO NOT USE,"page opened and picture seen: caption names Helgenäs; public domain mark, no photographer named"
+RS-140-024-P01,checked,DO NOT USE,DO NOT USE,page opened and picture seen enlarged: 4 and K.M. NELSSON plate readable; copyright footer only
+RS-140-024,looks.windows_and_doors,Square side window and an open rear side opening.,"Two upright front-part cab windows and one larger side window behind them, all with rounded corners; open side doorway at the rear.","picture seen enlarged shows three glazed windows on this side, not one"
+RS-140-024,looks.confidence,low,medium,picture seen enlarged and engine confirmed by number and plate
+RS-140-024-P01,how_confirmed,"Society page heading Locomotive 4, K.M. Nelson; number 4 on chimney, side and front beam; seen small","Society page heading Locomotive 4, K.M. Nelson; number 4 on chimney, side and front beam; name plate K.M. NELSSON readable",plate read on the enlarged picture
 RS-140-007,wheel_arrangement,SJ Kp 3048 – HvSJ 4 C Motala 1900,SJ Kp 3048 – HvSJ 4 C Motala 1900,"seen in browser: table row holds it (headings Tidigare nr., Axelföljd, Tillverkare, År, Längd, Vikt, Hast., Status); no change"
 RS-140-008,wheel_arrangement,SJ S2p 3039 – ÖSmJ 5 – ROJ 5 1'C1' Henschel 1920,SJ S2p 3039 – ÖSmJ 5 – ROJ 5 1’C1′ Henschel 1920,"seen in browser: table row holds it (headings Tidigare nr., Axelföljd, Tillverkare, År, Längd, Vikt, Hast., Status); only the apostrophe signs changed"
 RS-140-011,wheel_arrangement,Göta Bruk II B Orenstein 1906,Göta Bruk II B Orenstein 1906,"seen in browser: table row holds it (headings Tidigare nr., Axelföljd, Tillverkare, År, Längd, Vikt, Hast., Status); no change"

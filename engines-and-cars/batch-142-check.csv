@@ -1,1 +1,43 @@
 id,field,old value,new value,reason
+RS-142-002,fact:retired:value,ran on the Metropolitan until 1936 (museum description); in-service dates field runs to 1960,ran on the Metropolitan until 1936 (museum description),split into two facts
+RS-142-002,fact:retired,,in-service dates field runs to 1960 | 1896 - 1960,added supporting fact seen on opened page
+RS-142-002,summary,The Birmingham Carriage & Wagon Company built milk van No. 3 for the Metropolitan Railway in 1896. It ran on the railway until 1936 and is now in the London Transport Museum collection.,"The Birmingham Carriage & Wagon Company built milk van No. 3 for the Metropolitan Railway in 1896, and such vans were attached to fast passenger trains. The museum's text says it ran on the railway until 1936, while its in-service field runs to 1960.",source disagreement was not mentioned
+RS-142-003,fact:capacity:value,"four compartments, first class as built (No. 6378)",four compartments (No. 6378),split; quote showed compartments only
+RS-142-003,fact:capacity,,first class as built | one of a series of First Class carriages built in 1886 by the London Chatham and Dover Railway,added supporting fact seen on opened page
+RS-142-004,fact:maker:exact_quote,Longhedge carriage works was part of a complex built on the land of Long Hedge Farm,"Longhedge*, 1889",better quote: table Built cell
+RS-142-004,fact:retired:exact_quote,but re-instated for hop-pickers specials until Dec.1925,"1921, but re-instated for hop-pickers specials until Dec.1925.",fuller quote shows 1921 too
+RS-142-004,fact:survivors_today,,No. 3360 (Bluebell Railway) | Returned to service: 26 May 2011,added supporting fact seen on opened page
+RS-142-004,fact:survivors_today,,"No. 114 (Bluebell Railway) | London, Chatham & Dover Railway - No. 114 Brake 3rd (built in 1889)",added supporting fact seen on opened page
+RS-142-007,fact:name:exact_quote,The vehicle was built by the SE&CR at Ashford Works in February 1900.,No. 7913 - Family Saloon,quote now shows the type and number
+RS-142-010,fact:capacity,,"five compartments | replaced by five gas lamps, one per compartment",added supporting fact seen on opened page
+RS-142-014,fact:survivors_today:exact_quote,the first vehicle to be shunted into the new OP4 carriage storage shed at Horsted Keynes,shunted into the new OP4 carriage storage shed at Horsted Keynes,quote trimmed to words seen literally on the page
+RS-142-014,fact:first_built:value,"begun 1914, fitted out from 1918 (the page's table says 1913)",fitted out from 1918,split so each date has its own quote
+RS-142-014,fact:first_built,,begun 1914 | A start was made on the construction of this vehicle at Lancing Works during the first half of 1914.,added supporting fact seen on opened page
+RS-142-014,fact:first_built,,1913 (the page's table) | 1913,added supporting fact seen on opened page
+RS-142-014,fact:maker:value,"LBSCR, Lancing Works; fitted out at Preston Park","LBSCR, Lancing Works",split so each place has its own quote
+RS-142-014,fact:maker,,fitted out at Preston Park | In 1918 work re-commenced on fitting the vehicle out at Preston Park workshops.,added supporting fact seen on opened page
+RS-142-014,summary,"Work on this twelve-wheeled saloon for the railway's directors began at Lancing in 1914 and resumed at Preston Park in 1918. It was 60 ft long over the body, seated 22 and is stored on the Bluebell Railway.","The Bluebell Railway's page says work on this twelve-wheeled directors' saloon began at Lancing in 1914 and resumed at Preston Park in 1918, though its table gives 1913. It was 60 ft long over the body, seated 22 and is stored on the Bluebell Railway.",source disagreement was not mentioned
+RS-142-009,fact:first_built,,"1875 (No. 676, Bluebell stock list) | 1875",added supporting fact seen on opened page
+RS-142-009,first_built,1876 (No. 676); 1881 (No. 949),1876 (No. 676; Bluebell stock list says 1875); 1881 (No. 949),second Bluebell page disagrees; both kept
+RS-142-009,summary,"These four-wheeled brake thirds seated 30 and were designed by William Stroudley. No. 676 was built at Brighton in 1876 and No. 949 by the Midland Carriage & Wagon Co. in 1881, and both are kept by the Bluebell Railway.","These four-wheeled brake thirds seated 30 and were designed by William Stroudley. No. 676 was built at Brighton in 1876 (the Bluebell stock list says 1875) and No. 949 by the Midland Carriage & Wagon Co. in 1881, and both are kept by the Bluebell Railway.",disagreement mentioned
+RS-142-016,fact:first_built:value,1907 (No. 89),1906 (No. 37),page gives the first of the two as 1906
+RS-142-016,fact:first_built:year,1907,1906,page gives the first of the two as 1906
+RS-142-016,fact:first_built:exact_quote,No. 89 in 1907.,No. 37 in 1906 and No. 89 in 1907,page gives the first of the two as 1906
+RS-142-016,fact:last_built,,1907 (No. 89) | No. 37 in 1906 and No. 89 in 1907,added supporting fact seen on opened page
+RS-142-016,first_built,1907 (No. 89),1906 (No. 37),page: No. 37 in 1906 and No. 89 in 1907
+RS-142-016,last_built,,1907 (No. 89),page: No. 37 in 1906 and No. 89 in 1907
+RS-142-016,summary,"Two of these 54 ft brake carriages are listed as built, one of them, No. 89, in 1907. No. 89 was withdrawn in 1940 and only sections of its body survive, stored by the Bluebell Railway.","Two of these 54 ft brake carriages are listed as built, No. 37 in 1906 and No. 89 in 1907. No. 89 was withdrawn in 1940 and only sections of its body survive, stored by the Bluebell Railway.",1906 carriage added
+RS-142-017,fact:survivors_today:value,"1 (No. 172, Bluebell Railway, body only; checked 2026-12-29)","at least 1 (No. 172, Bluebell Railway, body only; checked 2026-12-29)",page does not say what became of the two 1893 saloons
+RS-142-017,survivors_today,"1 (No. 172, Bluebell Railway, body only; checked 2026-12-29)","at least 1 (No. 172, Bluebell Railway, body only; checked 2026-12-29)",page does not say what became of the two 1893 saloons
+RS-142-019,fact:survivors_today:value,"1 (Bluebell Railway, body only; checked 2026-12-29)","at least 1 (Bluebell Railway, body only; checked 2026-12-29)",page does not say the others are gone
+RS-142-019,survivors_today,"1 (Bluebell Railway, body only; checked 2026-12-29)","at least 1 (Bluebell Railway, body only; checked 2026-12-29)",page does not say the others are gone
+RS-142-020,fact:survivors_today:exact_quote,It returned to traffic in 1994 carrying the lined Maunsell olive green that it had carried in the 1930s,It returned to traffic in 1994,quote trimmed to words seen literally on the page
+RS-142-020,fact:capacity:value,100 third class: ten compartments of ten seats,ten compartments of ten seats,split
+RS-142-020,fact:capacity,,100 third class | 100 3rd,added supporting fact seen on opened page
+RS-142-022,fact:survivors_today:exact_quote,In May 2026 the carriage went on a 6-month loan to Hopetown Darlington,went on a 6-month loan to Hopetown Darlington,quote trimmed to words seen literally on the page
+RS-142-024,fact:number_built:value,"24 (all carriages of the 1864 order, of several types)",24 (carriages built in 1864 for the Ryde to Shanklin line),page says only 'one of 24 built in 1864'; wording softened
+RS-142-024,number_built,"24 (all carriages of the 1864 order, of several types)",24 (carriages built in 1864 for the Ryde to Shanklin line),page says only 'one of 24 built in 1864'; wording softened
+RS-142-024,fact:survivors_today:exact_quote,"is usually seen in our Train Story Discovery Centre, but runs on the line during special events.",Our Oldbury coach is usually seen in our Train Story Discovery Centre,quote trimmed to words seen literally on the page
+RS-142-009,fact:capacity:value,30 third class in three compartments,30 third class,split
+RS-142-009,fact:first_built:exact_quote,1875,4w Suburban Brake Third (1875) [body only],literal words of the list entry
+RS-142-009,fact:capacity,,three compartments | one lamp illuminated all three passenger compartments,added supporting fact
