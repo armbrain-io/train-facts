@@ -23,6 +23,8 @@ RS-133-018,exact_quote,,,quote-only rewording to match the page: designer
 RS-133-019,exact_quote,,,"quote-only rewording to match the page: country, railroad"
 RS-133-021,other_names,,202 series,"page has a section headed ""202 Series"" that describes this engine; seen in the browser"
 RS-133-022,other_names,,440 series,"page has a section headed ""440 Series"" that describes this engine; seen in the browser"
+RS-133-014,wheel_arrangement exact_quote,"They were later converted into 4-8-4Ts, because of a tendency to de-rail when operating in reverse,",4-8-2T (later 4-8-4T),page table states both arrangements; old quote gave only the later one
+RS-133-014,all quotes,,,all 10 quotes confirmed word for word on the page in the browser
 RS-133-005-P01,,,,"no change: licence, author, date, ticket and class confirmed on the file page; image looked at"
 RS-133-005-P02,how_confirmed,file page not opened,file page opened,"licence, author, date, ticket and class confirmed on the file page; image looked at"
 RS-133-005-P02,rights_holder,,Uploader (slide purchased with copyright),stated on the file page
@@ -50,3 +52,15 @@ RS-133-015,use_status,"OK, SHARE-ALIKE",DO NOT USE,Licence could not be confirme
 RS-133-015,use_status,"OK, SHARE-ALIKE",DO NOT USE,Licence could not be confirmed on the file page (Wikimedia: too many requests)
 RS-133-016,use_status,"OK, SHARE-ALIKE",DO NOT USE,Licence could not be confirmed on the file page (Wikimedia: too many requests)
 RS-133-017,use_status,"OK, SHARE-ALIKE",DO NOT USE,Licence could not be confirmed on the file page (Wikimedia: too many requests)
+RS-133-011-P01,use_status,DO NOT USE,"OK, SHARE-ALIKE","file page opened: CC BY-SA 4.0, author, 1968 date and permission ticket #2021042510003297 confirmed"
+RS-133-011-P01,rights_holder,,Uploader (slide purchased with copyright),stated on the file page
+RS-133-011-P01,how_confirmed,file page not opened,file page opened,"image looked at, number seen"
+RS-133-013-P01,use_status,DO NOT USE,"OK, SHARE-ALIKE","file page opened: CC BY-SA 4.0, author, 1968 date and permission ticket #2021042510003297 confirmed"
+RS-133-013-P01,rights_holder,,Uploader (slide purchased with copyright),stated on the file page
+RS-133-013-P01,how_confirmed,file page not opened,file page opened,"image did not load on the file page, so it was not looked at in this check; class rests on the page caption and earlier sightings"
+RS-133-015-P01,use_status,DO NOT USE,"OK, SHARE-ALIKE","file page opened: CC BY-SA 4.0, author, 1968 date and permission ticket #2021042410003995 confirmed"
+RS-133-015-P01,rights_holder,,Uploader (slide purchased with copyright),stated on the file page
+RS-133-015-P01,how_confirmed,file page not opened,file page opened,"image did not load on the file page, so it was not looked at in this check; class rests on the page caption and earlier sightings"
+RS-133-015-P02,,,,"NOT CONFIRMED: file page not opened; checking stopped after Commons images failed to load on two pages in a row (cause not shown, rate limit suspected); stays DO NOT USE"
+RS-133-016-P01,,,,"NOT CONFIRMED: file page not opened; checking stopped after Commons images failed to load on two pages in a row (cause not shown, rate limit suspected); stays DO NOT USE"
+RS-133-017-P01,,,,"NOT CONFIRMED: file page not opened; checking stopped after Commons images failed to load on two pages in a row (cause not shown, rate limit suspected); stays DO NOT USE"
