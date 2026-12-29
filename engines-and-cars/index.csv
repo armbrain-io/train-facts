@@ -4257,3 +4257,27 @@ RS-140-021,Jokioinen Railway Tubize 2-6-2T (Nos. 4 and 5),Jokioisten Rautatie No
 RS-140-022,Smedjebacken rolling mill No. 6 (Orenstein & Koppel 40 hp),Smedjebackens Valsverk 6; Ohsabanan Smedjebacken; Orenstein & Koppel 11970; O&K 40 hp,140,steam,Sweden,Smedjebackens Valsverk (rolling mill works railway),1920s,B (0-4-0),"600 mm (gauge of the Ohsabanan museum railway, where it is kept)",narrow-gauge; preserved; industrial,0,no,no,batch-140.csv
 RS-140-023,Eds Bruk Helgenäs,ÖSlJ 7 Helgenäs; Eds Bruk Helgenäs; Hudswell Clarke 346,140,steam,Sweden,Helgenäs-Eds Bruk works railway,1880s,,600 mm,narrow-gauge; preserved; industrial,0,no,no,batch-140.csv
 RS-140-024,K.M. Nelsson (Nättraby-Alnaryd-Älmeboda Railway),K.M. Nelson; K.M. NELSSON; NAÄJ; ÖSlJ 4,140,steam,Sweden,Nättraby-Alnaryd-Älmeboda Järnväg,1910s,,600 mm,narrow-gauge; preserved,0,no,no,batch-140.csv
+RS-141-001,"RhB AB 121 class, first- and second-class corridor coach for the Albula line",AB 121,141,passenger car,Switzerland,Rhaetian Railway (RhB),1900s,,,passenger; preserved,0,no,no,batch-141.csv
+RS-141-002,RhB saloon coach As 2,RhB 2191; Voiture Salon Bar As 2,141,passenger car,Switzerland,Rhaetian Railway (RhB),1900s,,,passenger; preserved,0,no,no,batch-141.csv
+RS-141-003,BOB open summer coach bodies C4 44 (1926),C4 44,141,passenger car,Switzerland,Berner Oberland Bahn (BOB),1920s,,,passenger; preserved,0,no,no,batch-141.csv
+RS-141-004,"BOB B3 6 ""Kaiserwagen""",B3 6; Kaiserwagen,141,passenger car,Switzerland,Berner Oberland Bahn (BOB),1900s,,,passenger; preserved,0,no,no,batch-141.csv
+RS-141-005,MOB second-class coach B4 61,B 61; B4 61,141,passenger car,Switzerland,Montreux-Oberland bernois (MOB),1900s,,,passenger; preserved,0,no,no,batch-141.csv
+RS-141-006,Jura-Bern-Luzern C3 466,C3 466,141,passenger car,Switzerland,Jura-Bern-Luzern railway (as listed by the museum),1880s,,,passenger; preserved,0,no,no,batch-141.csv
+RS-141-007,Glacier Express panoramic coaches (Stadler),Glacier Express Panoramawagen,141,passenger car,Switzerland,Rhaetian Railway (RhB) and Matterhorn Gotthard Bahn (MGB),2000s,,1000 mm,passenger; narrow-gauge; rack,2,no,no,batch-141.csv
+RS-141-008,BOB coach B 182,B 182,141,passenger car,Switzerland,Berner Oberland-Bahnen (BOB),1970s,,,passenger,0,no,no,batch-141.csv
+RS-141-009,BOB coaches B 261 and B 262,B 261; B 262,141,passenger car,Switzerland,Berner Oberland-Bahnen (BOB),1980s,,,passenger,0,no,no,batch-141.csv
+RS-141-010,BOB driving trailers ABt 413-415 (ex RBS),RBS ABt 204; RBS ABt 205; RBS ABt 206,141,passenger car,Switzerland,"RBS, then Berner Oberland-Bahnen (BOB)",1980s,,,passenger,0,no,no,batch-141.csv
+RS-141-011,BOB low-floor articulated driving trailers ABt 421-425,ABt 421-425,141,passenger car,Switzerland,Berner Oberland-Bahnen (BOB),2000s,,,passenger,0,no,no,batch-141.csv
+RS-141-012,BOB low-floor articulated driving trailers ABt 431-433,ABt 431-433,141,passenger car,Switzerland,Berner Oberland-Bahnen (BOB),2010s,,,passenger,0,no,no,batch-141.csv
+RS-141-013,"BLS standard coach I, first class (EW I A)","Einheitswagen I; EWI A; 412-5, 414-1, 416-6, 417-4",141,passenger car,Switzerland,BLS,1950s,two two-axle bogies,,passenger; preserved,0,no,no,batch-141.csv
+RS-141-014,"BLS coaches EW I As (441-6, 442-4)",EW I As,141,passenger car,Switzerland,BLS,1950s,,,passenger; preserved,0,no,no,batch-141.csv
+RS-141-015,BLS EW III push-pull train coaches,EWIII; Einheitswagen III,141,passenger car,Switzerland,BLS,1970s,,,passenger; preserved,1,no,no,batch-141.csv
+RS-141-016,SBB IC 2000 double-deck coaches,IC2000,141,passenger car,Switzerland,Swiss Federal Railways (SBB),,,,passenger; numerous,0,no,no,batch-141.csv
+RS-141-017,SBB standard coach IV (EW IV),Einheitswagen IV; EW IV,141,passenger car,Switzerland,Swiss Federal Railways (SBB),1980s,,,passenger,2,yes,no,batch-141.csv
+RS-141-018,SBB Apm61 Panorama coaches,Apm 61; Panorama coach,141,passenger car,Switzerland,Swiss Federal Railways (SBB),1990s,,,passenger; express,0,no,no,batch-141.csv
+RS-141-019,MOB GoldenPass Express gauge-changing coaches,GPX; GoldenPass Express NMU,141,passenger car,Switzerland,Montreux-Oberland Bernois (MOB),2020s,,"1,000 mm and 1,435 mm (gauge-changing)",passenger; narrow-gauge; standard-gauge,1,yes,no,batch-141.csv
+RS-141-020,Bernina Bahn dining cars of 1927,Bernina-Speisewagen,141,passenger car,Switzerland,Bernina Bahn,,,,passenger,0,no,no,batch-141.csv
+RS-141-021,RhB coach La Bucunada (1910),Bucunada-Wagen,141,passenger car,Switzerland,Rhaetian Railway (RhB),1910s,,,passenger; preserved,0,no,no,batch-141.csv
+RS-141-022,Brienz Rothorn Bahn coach B12 (SIG),B12,141,passenger car,Switzerland,Brienz Rothorn Bahn,1890s,,narrow gauge (size not given),passenger; narrow-gauge; preserved,0,no,no,batch-141.csv
+RS-141-023,"Bi 524 (SIG 1934, rebuilt by EBT)",55 85 2903 524-5,141,passenger car,Switzerland,,1930s,,standard gauge,passenger; standard-gauge; preserved,0,no,no,batch-141.csv
+RS-141-024,AB4ü 3750 (Schlieren 1954),55 85 3833 039-7,141,passenger car,Switzerland,,1950s,,standard gauge,passenger; standard-gauge; preserved,0,no,no,batch-141.csv
