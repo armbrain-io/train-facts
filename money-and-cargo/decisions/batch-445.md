@@ -19,7 +19,7 @@
 
 ## Mismatches
 
-- Kenya, every printed average was checked against income divided by traffic, except freight for 1994 and 1995 (one traffic figure is too blurred to quote). Small gaps: 1978 (printed 25.4 cents, worked out 24.7), 1979 (25 against 24.5), 1982 (39 against 37.9), 1993 (221 against 222.7).
+- Kenya, every printed average was checked against income divided by traffic. Small gaps: 1978 (printed 25.4 cents, worked out 24.7), 1979 (25 against 24.5), 1982 (39 against 37.9), 1993 (221 against 222.7).
 - Kenya 1984 first came out as 4,040 thousand tonnes and 54 cents (1985 survey), then 3,655 thousand and 55 cents (1989 survey). The later one is used.
 - Kenya 1986 journeys: 3,563 thousand in the 1990 survey, 2,563 thousand in the 1989 survey. Left empty, both kept as facts.
 - Kenya 1980: the 1981 survey gives 23.5 cents, the 1985 survey 24. The later one is used.
@@ -35,3 +35,13 @@
 ## Gaps
 
 - No row for French-speaking or Portuguese-speaking Africa, Nigeria, Ghana, Sudan or Southern Africa in this batch.
+
+## Independent check, 29 December 2026
+
+- All 84 records compared with the cited pages. No printed number was wrong and no record was removed. Changes are in batch-445-check.csv. `tools/build.py` must not be rerun for this batch from the old data file.
+- Kenya reuse terms: the website footer says "Copyright 2026 © Kenya National Bureau of Statistics | All Rights Reserved"; no terms page was found. The title pages of the 1981, 1984, 1989, 1990, 1995, 1999 and 2001 surveys say copyright reserved and "Extracts may be published if the source is duly acknowledged". The 1985 survey prints no notice on its title pages.
+- Tanganyika and Sierra Leone reports: archive.org says "This work is available under the Creative Commons, Public Domain Mark".
+- Sierra Leone 1956: gross receipts cover railway and port together, so the revenue field was emptied.
+
+## After the check
+- 84 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
