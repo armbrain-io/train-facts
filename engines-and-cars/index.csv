@@ -4305,3 +4305,26 @@ RS-142-021,London & South Western Railway 34 ft family saloon (diagram DB9),LSWR
 RS-142-022,London & South Western Railway 56 ft lavatory brake third (Drawing 1446),LSWR No. 1520; LSWR Drawing 1446; SR Diagram 124,142,passenger car,Britain,London & South Western Railway,1910s,,,passenger; preserved,0,no,no,batch-142.csv
 RS-142-023,London & South Western Railway 56 ft side-corridor third (Drawing 1872),LSWR No. 494; LSWR Drawing 1872; Southern Railway No. 673,142,passenger car,Britain,London & South Western Railway,1910s,,,passenger; express; preserved,0,no,no,batch-142.csv
 RS-142-024,Isle of Wight Railway Oldbury three-compartment composite No. 10,Isle of Wight Railway No. 10; Oldbury carriages,142,passenger car,Britain,Isle of Wight Railway,1860s,four-wheel,,passenger; preserved,0,no,no,batch-142.csv
+RS-143-001,"GWR 10-ton steel dropside ballast wagon (diagram P.15, 'Starfish')",Starfish; GWR diagram P.15 ballast wagon,143,freight car,Britain,Great Western Railway,1930s,,,preserved,1,no,no,batch-143.csv
+RS-143-002,GWR 20-ton steel dropside ballast wagon (diagram P.17),GWR diagram P.17 ballast wagon; No 80789,143,freight car,Britain,Great Western Railway,1930s,,,preserved,1,no,no,batch-143.csv
+RS-143-003,GWR four-wheel breakdown train tool van (1908),GWR breakdown tool van; No 1; No 135,143,freight car,Britain,Great Western Railway,1900s,four-wheel,,preserved,0,no,no,batch-143.csv
+RS-143-004,GWR breakdown train riding van (1908),GWR breakdown riding van; No 47; No 56,143,freight car,Britain,Great Western Railway,1900s,,,preserved,1,no,no,batch-143.csv
+RS-143-005,BR 'Sealion' and 'Seacow' bogie ballast hopper,Sealion; Seacow; Sea Cow; YGH; YGB; DB982896,143,freight car,Britain,British Rail,1970s,bogie,,preserved; numerous,1,no,no,batch-143.csv
+RS-143-006,North Eastern Railway wooden snow plough,DE900566; NER snowplough,143,freight car,Britain,North Eastern Railway,1880s,,,preserved,1,no,no,batch-143.csv
+RS-143-007,North Eastern Railway 25-ton Craven steam breakdown crane,CME 13; LNER No. 901638; BR No. 331153,143,freight car,Britain,North Eastern Railway,1900s,,,preserved,0,no,no,batch-143.csv
+RS-143-008,"BR independent snow plough (type ZZA, ADB 965232)",ZZA; ADB 965232; independent snowplough,143,freight car,Britain,British Railways,,6 wheels,,preserved,0,no,no,batch-143.csv
+RS-143-009,LMS 50-ton Cowans Sheldon steam breakdown crane (1930),RS 1054; RS1054/50,143,freight car,Britain,London Midland and Scottish Railway,1930s,,,preserved,1,no,no,batch-143.csv
+RS-143-010,Network Rail Kirow tilting wagon for switch and crossing panels,Kirow tilting wagon; modular S&C tilting wagon,143,freight car,Britain,Network Rail,,,,,0,no,yes,batch-143.csv
+RS-143-011,GWR wagon for chaired sleepers (diagram T.12),GWR diagram T.12; No 100682; GWS 91200; The Green Wagon,143,freight car,Britain,Great Western Railway,1930s,,,preserved,0,no,no,batch-143.csv
+RS-143-013,Metropolitan Railway 10-ton three-plank ballast wagon,"BW 214; 10 ton, 3 plank ballast wagon",143,freight car,Britain,Metropolitan Railway,1890s,,,preserved; numerous,0,no,no,batch-143.csv
+RS-143-014,GWR Pooley workshop van,No 82917; Pooley van,143,freight car,Britain,Great Western Railway,1930s,,,preserved,0,no,no,batch-143.csv
+RS-143-015,MRA bogie side-tipping ballast wagon,MRA; 501001-501300,143,freight car,Britain,"Railtrack, later Network Rail",,bogie,,numerous,0,no,no,batch-143.csv
+RS-143-016,MLA 'Falcon' box wagon (Wascosa for Network Rail),MLA; Falcon; Wascosa MLA,143,freight car,Britain,Network Rail (leased from Wascosa),,,,numerous,0,no,no,batch-143.csv
+RS-143-017,FEA-W 'Flex Freight' modular flat wagon (Wascosa for Network Rail),FEA-W; Flex Freight; Wascosa Flex Freight System,143,freight car,Britain,Network Rail (leased from Wascosa),,Y33 bogies,,numerous,0,no,no,batch-143.csv
+RS-143-018,London Transport 'Herring' ballast hopper wagon,Herring; HW 410; HW 411; HW426; HW 436,143,freight car,Britain,London Transport,1930s,,,preserved,0,no,no,batch-143.csv
+RS-143-019,"BR Sturgeon bogie rail, sleeper and ballast wagon",Sturgeon; YBB; diagram 1/647; DB994430; B994750; Sturgeon A; DB994445,143,freight car,Britain,British Railways,,bogie,,preserved,1,no,no,batch-143.csv
+RS-143-020,BR Southern Region 10-ton Taylor & Hubbard steam crane (DS 451),DS 451; Taylor & Hubbard 1603,143,freight car,Britain,"British Railways, Southern Region",1940s,six-wheel,,preserved,0,no,no,batch-143.csv
+RS-143-021,Ransomes & Rapier 36-ton steam crane of 1926 (No. 81S),No. 81S,143,freight car,Britain,Southern Railway,1920s,,,preserved,0,no,no,batch-143.csv
+RS-143-022,SR Walrus bogie ballast wagon,Walrus; S62073; DS62070; diagram 1775,143,freight car,Britain,British Railways,,bogie,,preserved,0,no,no,batch-143.csv
+RS-143-023,BR 75-tonne Cowans Sheldon diesel-hydraulic rail crane (ADRC 96707),ADRC 96707; ADRC96707,143,freight car,Britain,British Railways,,,,preserved,0,no,no,batch-143.csv
+RS-143-024,LMS 50-ton Cravens steam rail crane (RS1013/50),RS1013/50; ADRC 95205; ADRV95205,143,freight car,Britain,London Midland and Scottish Railway,,,,preserved,0,no,no,batch-143.csv
