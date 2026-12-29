@@ -38,3 +38,6 @@
 ## Gaps
 
 - No pay by job and no freight rates were found for these railroads.
+
+## After the check
+- 105 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
