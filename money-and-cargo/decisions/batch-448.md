@@ -22,3 +22,8 @@
 - rbidocs.rbi.org.in: shows a human check. Left alone.
 - Turkey's transport ministry booklet 2003-2020: "cannot be reproduced without permission". Not used.
 - pbs.gov.pk, tcdd.gov.tr, indianrailways.gov.in: not opened; earlier batches found them missing or timing out.
+
+- indiabudget.gov.in (Economic Survey): "may not be reproduced ... without due permission". 173 rows of batches 045, 099, 169 and 180 stay, listed in `reuse-terms.csv`; new work does not use the site.
+
+## After the check
+- 108 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
