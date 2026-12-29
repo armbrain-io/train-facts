@@ -10,7 +10,7 @@ Choices
 - Japan: the law of 8 December 1949, in force 1 January 1950 (read from its closing clause). Five of 11 goods classes at 50, 100, 200 and 500 km are entered.
 - Britain 1950: four London-Birmingham charges quoted in the House of Commons as current. The speaker does not say whether they are published rates, so rate_kind is empty. The figures after the rise are not entered because they were still planned.
 - Britain 1983: the answer is "at 1983 prices", which for 1983 is the money of the year. The 1966 line was inflated to 1983 prices and is left out.
-- Britain 1968-1972: tons and freight income differ from the figures in batch 127 (Annual Abstract of Statistics). Both are kept and each summary says so. The reason is not stated on the page read.
+- Britain 1968-1972: tons and freight income differ from the figures in batch 127 (Annual Abstract of Statistics). Both are kept and each summary says so. The yearbook total includes merchandise and post carried by passenger trains; without them it matches the answer for 1969-1971, is close for 1972 (183 against 184 million pounds) and still differs for 1968 (204 against 188). The answer uses tons, the yearbook tonnes.
 
 Checks
 
@@ -34,3 +34,9 @@ Gaps
 - Japan 1980s-1990s: not researched. Japan 1951-1959: see the leads file.
 - Britain 1984-1999: written answers of 1992 and 1993 opened by the page fetcher only point to printed statistics.
 - United States 1981-1984 and 1986: not in the tables read.
+
+## Reuse terms found while checking batch 422
+- senat.fr/mentions-legales.html (read on the page, 28 December 2026): parliamentary papers have no copyright, but reproduction is free only if distribution is free of charge, unaltered and credited. The 70 rows of batch 219 that cite senat.fr stay (no ban) and are listed in `reuse-terms.csv`. New work does not use senat.fr.
+
+## After the check
+- 77 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
