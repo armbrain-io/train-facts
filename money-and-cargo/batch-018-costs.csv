@@ -1,5 +1,5 @@
 id,country,railroad,year,kind,item,amount,currency,per_unit,summary
-COST-018-001,United States,,1924,everyday price,"Bread, Dallas",8.7,US cents,other: pound,Average shop price in Dallas for 1924. It was 5.4 cents in 1913.
+COST-018-001,United States,,1924,everyday price,"Bread, Dallas",8.7,US cents,pound,Average shop price in Dallas for 1924. It was 5.4 cents in 1913.
 COST-018-002,United States,,1924,everyday price,"Milk, fresh, Dallas",15.0,US cents,other: quart,Average shop price in Dallas for 1924. It was 10.3 cents in 1913.
 COST-018-003,United States,,1924,everyday price,"Eggs, strictly fresh, Dallas",40.8,US cents,other: dozen,Average shop price in Dallas for 1924. It was 28.4 cents in 1913. Prices went from 25.8 cents in April to 64.7 in December.
 COST-018-004,United States,,1928,everyday price,"an hour's pay for a city street laborer, Houston",54.5,US cents,other: hour,"Pay for unskilled street work hired by the city, for a 44-hour week. Not railroad pay; it shows what plain labor cost."

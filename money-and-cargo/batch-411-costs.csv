@@ -1,6 +1,6 @@
 id,country,railroad,year,kind,item,amount,currency,per_unit,summary
-COST-411-001,Suriname,Koloniale Spoorweg (colonial railway),1921,fuel,coal briquettes (briketten),20,f (as printed),other: 1000 kilograms,"Average cost of the coal briquettes burned in the locomotives in 1921. The line used 4,815 kg of them."
-COST-411-002,Suriname,Koloniale Spoorweg (colonial railway),1921,fuel,coke (cokes),20,f (as printed),other: 1000 kilograms,"Average cost of the coke burned in the locomotives in 1921. The line used 203,190 kg of it. Firewood cost f 2.15 to f 2.50 a fathom of about 1000 kg."
+COST-411-001,Suriname,Koloniale Spoorweg (colonial railway),1921,fuel,coal briquettes (briketten),20,f (as printed),"other: 1,000 kilograms","Average cost of the coal briquettes burned in the locomotives in 1921. The line used 4,815 kg of them."
+COST-411-002,Suriname,Koloniale Spoorweg (colonial railway),1921,fuel,coke (cokes),20,f (as printed),"other: 1,000 kilograms","Average cost of the coke burned in the locomotives in 1921. The line used 203,190 kg of it. Firewood cost f 2.15 to f 2.50 a fathom of about 1000 kg."
 COST-411-003,Suriname,Koloniale Spoorweg (colonial railway),1927,fuel,coke (cokes),20,f (as printed),ton,"Average cost of locomotive coke in 1927. The line used 397,269 kg of it."
 COST-411-004,Suriname,Koloniale Spoorweg (colonial railway),1927,fuel,firewood (brandhout),2.50,f (as printed),other: vaam (fathom),"Average cost of locomotive firewood in 1927. The line used 1,199 fathoms of it."
 COST-411-005,Suriname,Koloniale Spoorweg (colonial railway),1927,fuel,briquettes (briketten),32.50,f (as printed),ton,"Average cost of briquettes for the locomotives in 1927. The line used 21,000 kg of them."

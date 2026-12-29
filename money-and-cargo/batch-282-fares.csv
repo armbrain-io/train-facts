@@ -1,2 +1,2 @@
 id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
-FARE-282-001,Mexico,Ferrocarriles Nacionales de Mexico,,,,,,.35,US cents,other: passenger-km,"The average fare paid on the National Railways was 0.35 US cents per passenger-kilometer. The table gives no year for the fare; it sets it beside 1967 income per head, in a report of 1971. The table's row label is 'Mexico (N de M)'."
+FARE-282-001,Mexico,Ferrocarriles Nacionales de Mexico,,,,,,.35,US cents,other: passenger-kilometer,"The average fare paid on the National Railways was 0.35 US cents per passenger-kilometer. The table gives no year for the fare; it sets it beside 1967 income per head, in a report of 1971. The table's row label is 'Mexico (N de M)'."

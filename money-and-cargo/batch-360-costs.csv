@@ -1,4 +1,4 @@
 id,country,railroad,year,kind,item,amount,currency,per_unit,summary
 COST-360-001,Britain,Newcastle and North Shields Railway,,fuel,Wylam coal,10s.,GBP (s d),other: imperial chaldron (53 cwt.),"The engines burned coke from Wylam; this is the price of the coal. The page gives no date for this figure, so the year is left empty."
-COST-360-002,Britain,Paisley and Renfrew Railway,,fuel,"coal for the engines, delivered",9s.,GBP (s d),other: ton,"This line's engines burned coal, about 2 tons a day in summer. The page gives no date for this figure, so the year is left empty."
+COST-360-002,Britain,Paisley and Renfrew Railway,,fuel,"coal for the engines, delivered",9s.,GBP (s d),ton,"This line's engines burned coal, about 2 tons a day in summer. The page gives no date for this figure, so the year is left empty."
 COST-360-003,Britain,Liverpool and Manchester Railway,,water,water for locomotives at Manchester,9d.,British pence,other: 1000 gallons,"Piped from the Manchester water-works to the engine tanks. The page gives no date for this figure, so the year is left empty."

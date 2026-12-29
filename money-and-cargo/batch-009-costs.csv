@@ -1,7 +1,7 @@
 id,country,railroad,year,kind,item,amount,currency,per_unit,summary
-COST-009-001,United States,,1921,everyday price,bread,.099,US dollars,other: pound,Bread: average US shop price in 1921 was $0.099 a pound. Average of prices reported by shops in 51 large cities.
-COST-009-002,United States,,1922,everyday price,bread,.087,US dollars,other: pound,Bread: average US shop price in 1922 was $0.087 a pound. Average of prices reported by shops in 51 large cities.
-COST-009-003,United States,,1928,everyday price,bread,.091,US dollars,other: pound,Bread: average US shop price in 1928 was $0.091 a pound. Average of prices reported by shops in 51 large cities.
+COST-009-001,United States,,1921,everyday price,bread,.099,US dollars,pound,Bread: average US shop price in 1921 was $0.099 a pound. Average of prices reported by shops in 51 large cities.
+COST-009-002,United States,,1922,everyday price,bread,.087,US dollars,pound,Bread: average US shop price in 1922 was $0.087 a pound. Average of prices reported by shops in 51 large cities.
+COST-009-003,United States,,1928,everyday price,bread,.091,US dollars,pound,Bread: average US shop price in 1928 was $0.091 a pound. Average of prices reported by shops in 51 large cities.
 COST-009-004,United States,,1921,everyday price,eggs,.509,US dollars,other: dozen,Eggs: average US shop price in 1921 was $0.509 a dozen. Average of prices reported by shops in 51 large cities.
 COST-009-005,United States,,1926,everyday price,potatoes,.735,US dollars,other: peck,Potatoes: average US shop price in 1926 was $0.735 a peck. Average of prices reported by shops in 51 large cities.
 COST-009-006,United States,,,everyday price,"room for one person, without bath",2.50,US dollars,day,"Hotel room for one person, no bath and no meals, at the National Park Inn near Mount Rainier in summer: $2.50 a day. No year is printed beside the rate, so the year is empty; the website files the circular under 1928."

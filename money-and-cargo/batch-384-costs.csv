@@ -1,6 +1,6 @@
 id,country,railroad,year,kind,item,amount,currency,per_unit,summary
 COST-384-001,Chile,,,everyday price,taxicab in Santiago,6,pesos,hour,"Motor taxi in Santiago, by the hour. The guide was printed in 1922 and gives no date for the price."
-COST-384-002,Chile,,,everyday price,"taxicab in Santiago, by distance",1.20,pesos,other: kilometer,"Motor taxi in Santiago, by distance. The guide was printed in 1922 and gives no date for the price."
+COST-384-002,Chile,,,everyday price,"taxicab in Santiago, by distance",1.20,pesos,kilometer,"Motor taxi in Santiago, by distance. The guide was printed in 1922 and gives no date for the price."
 COST-384-003,Chile,,,everyday price,victoria (horse carriage) in Santiago,3.50,pesos,hour,"Victoria, an open horse carriage, by the hour in Santiago. It cost less than a taxi. The guide was printed in 1922 and gives no date for the price."
 COST-384-004,Chile,,,everyday price,landing by small boat at Iquique,10,paper pesos ($),other: person,"Ships at the nitrate port of Iquique stayed half a mile out, so each passenger paid for a small boat to shore. The guide was printed in 1922 and gives no date for the price."
 COST-384-005,Chile,,,everyday price,railway guide with time-tables and fares,80,centavos,other: copy,"Monthly railway guide sold in Santiago, with train times and fares. The guide was printed in 1922 and gives no date for the price."

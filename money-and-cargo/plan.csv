@@ -73,7 +73,7 @@ batch,country_or_region,from_year,to_year,scope,run_order
 072,Canada,1900,1969,thin decades,72
 073,United States,1900,1939,missing wages and fares,73
 074,Unusual cargo worldwide,1830,2026,,74
-075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",437
+075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",450
 076,United States,2000,2026,thin decades,75
 077,Britain,1990,2026,thin decades,76
 078,France,1950,2001,thin decades,77
@@ -436,3 +436,16 @@ batch,country_or_region,from_year,to_year,scope,run_order
 435,Europe and Japan,1990,2019,"pay by job from Norway, Denmark, Austria and Japan leads",434
 436,Belgium and the United States,1830,1849,early railway leads,435
 437,Older batches,1830,2026,second sample recheck of planned batches,436
+438,Older batches,1830,2026,one spelling for each unit,437
+439,Europe,2004,2025,rail traffic and money by country from open statistics,438
+440,Worldwide,2000,2026,present-day fares with the date checked,439
+441,Latin America,1950,2000,passenger fares and railway pay,440
+442,"China, India and Japan",1950,2000,freight traffic and rates,441
+443,Worldwide,1860,1975,"prices and pay around strikes, wars and droughts",442
+444,United States,1861,1865,"Civil War pay and prices, third search",443
+445,Africa,1950,2000,passenger fares and freight rates,444
+446,Texas,1870,2000,small lines: accounts and cargo,445
+447,Canada and New Zealand,1950,2025,pay and fares from official statistics,446
+448,Middle East and South Asia,1960,2026,accounts from annual reports,447
+449,Older batches,1830,2026,third sample recheck of planned batches,448
+450,Older batches,1830,2026,sample recheck of extra batches,449

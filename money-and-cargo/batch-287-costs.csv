@@ -1,6 +1,6 @@
 id,country,railroad,year,kind,item,amount,currency,per_unit,summary
 COST-287-001,Japan,,1952,everyday price,"polished rice, black market",145.00,Japanese yen,other: sho (升),"Tokyo price in April 1952, from the retail price survey; the table prints a price for each month from April 1952. In July it was 140.00 yen."
-COST-287-002,Japan,,1952,everyday price,polished barley,63.10,Japanese yen,kg,"Tokyo price in April 1952, from the retail price survey; the table prints a price for each month from April 1952. In July it was 51.00 yen."
+COST-287-002,Japan,,1952,everyday price,polished barley,63.10,Japanese yen,kilogram,"Tokyo price in April 1952, from the retail price survey; the table prints a price for each month from April 1952. In July it was 51.00 yen."
 COST-287-003,Japan,,1952,everyday price,wheat flour,193.00,Japanese yen,other: kan (貫),"Tokyo price in April 1952, from the retail price survey; the table prints a price for each month from April 1952. In July it was 193.00 yen."
 COST-287-004,Japan,,1952,everyday price,dried udon noodles,25.40,Japanese yen,other: 100 monme (匁),"Tokyo price in April 1952, from the retail price survey; the table prints a price for each month from April 1952. In July it was 22.90 yen."
 COST-287-005,Japan,,1952,everyday price,bread,22.00,Japanese yen,other: 100 monme (匁),"Tokyo price in April 1952, from the retail price survey; the table prints a price for each month from April 1952. In July it was 21.70 yen."
