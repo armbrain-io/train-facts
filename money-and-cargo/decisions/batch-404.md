@@ -10,7 +10,7 @@
 - The 1933 table puts one bracketed average beside classes 1 to 3 together. It is not used. The row quotes stop before it.
 - 1931 comes from the last column of the 1932 table and covers all lines together.
 - Average takings for all four classes together are printed too and were left out.
-- 1895 guide: the fares have no date of their own, so the year is empty. Fares to Dineir, Aidin, Sokia, Buja and Burnabat are the same as fares already in batch 227 from a 1905 guide and were not repeated. Manisa and Ephesus differ (34 against 31.5, and 36 against 30) and are kept.
+- 1895 guide: the fares have no date of their own, so the year is empty. Fares to Dineir, Aidin, Sokia, Buja and Burnabat are the same as fares already in batch 227 from a 1905 guide and were not repeated. Manisa, Ephesus and Soma differ (34 against 31.5, 36 against 30, and 82 against 76) and are kept.
 - The guide counts the mejidieh coin as 20 piastres (silver) for rail fares and 33 for horse hire. Batch 227 calls its Smyrna fares gold piastres, so the two sets should not be compared without care.
 - Turkey 2020: the old pass prices have no start date, so their year is empty. The article writes some amounts partly in words (bin 687 is 1,687).
 
@@ -30,3 +30,6 @@
 ## Gaps
 - No fares were found for Iran, Sierra Leone or Ghana. A word search for "fares" in the Gold Coast reports of 1934-35 and 1950, the Sierra Leone report of 1958 and a 1916 book on Sierra Leone gave no prices.
 - The Dutch East Indies got no new rows.
+
+## After the check
+- 80 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
