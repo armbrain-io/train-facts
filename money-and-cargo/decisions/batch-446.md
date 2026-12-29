@@ -31,3 +31,6 @@
 - The Wichita Valley's 1898 figures were left out: they come in two half-years because records burned on February 9, 1898, and part of the cost is an estimate.
 - The Portal to Texas History was not opened: earlier batches met its robot check.
 - No rates, fares, wages or costs were filed. The average receipts in the 1899 report are a lead.
+
+## After the check
+- 123 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
