@@ -13,9 +13,12 @@ See the CSV files for the records. The batch is small: 46 records against an aim
 - Everyday prices are Damascus figures, plus Aleppo for wheat. Poultry is left out because its footnote was not read. Shop prices for coffee jump to 3,500 piastres in 1977 in both cities; the table gives no reason.
 - Average pay by industry on printed page 30 of the Syria report is left out because its footnote was not read.
 - Stored links are the exact addresses that were opened and read.
-- The tables print yearly figures without row totals, so there was nothing to add up.
+- Syria route length: standard and narrow gauge add up to the printed total in all five years. The other rows used have no totals to add up.
 
 ## Sites skipped
 - hephaestus.nup.ac.cy (Cyprus Blue Books 1889 to 1924 and later): the user agreement allows personal, non-commercial use only and bars building a database. One file download was started before the agreement had been read; the file was not opened or used.
 - cylaw.org (Cyprus Gazette, railway rates 1937 to 1951): the page fetcher read summaries of several amendment notices, then the site's robots rule refused the 1939 Railway Regulations. That refused address was also opened once in the browser, in the same step, and met a bot check, which was left alone. Nothing from this site is used.
 - libsysdigi.library.illinois.edu (colonial reports): the old server is retired and sends visitors to a notice.
+
+## After the check
+- 46 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
