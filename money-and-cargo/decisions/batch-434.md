@@ -12,13 +12,13 @@ Choices
 - Japan: three goods classes at three distances are entered per law. For 1961 the long distance is 480 km, because the 500 km row was not read.
 - Britain, April 1952: the planned ordinary fare of 1.75d a mile is not entered, because its start had been suspended.
 - Britain, March 1952: return tickets to Billingsgate and fish carriage from Wick and Grimsby are left out, because the speaker does not name a railway. The coal prices by town are entered as everyday prices.
-- Britain, May 1958: the speaker does not say that the pay is per week, so per_unit is empty.
+- Britain, May 1958: the speaker does not say that the pay is per week, so per_unit is empty, except for the £7 7s minimum, which another Member in the same debate calls "a basic weekly wage".
 - The two debates quoted from ordinary Members are statements in a speech, not official answers. Each summary says who spoke.
 
 Checks
 
 - Batches 024, 101, 287, 421, 422 and 433 were searched for the same railroad, year and item. None of these rows was there.
-- The text of the 1950 law on distance steps was confirmed again as a machine quotation; batch 421 had read it on the page.
+- The distance steps were read on the 1950 law page by the checker. The December 1952 and 1957 laws change only the amounts in that clause. That no other law changed the steps in between is assumed, and the summaries say so.
 
 Gaps
 
@@ -27,4 +27,8 @@ Gaps
 
 Sites
 
-- No site refused. Reuse terms are as recorded for batches 421 and 422.
+- No site refused.
+- Reuse terms, read by the checker on 29 December 2026: shugiin.go.jp allows quoting, reprinting and copying with the source named, within what copyright law allows ("出所を明示することにより、引用・転載・複製を行うことができます"), and no alteration without permission. Hansard is under the Open Parliament Licence v3.0, which allows use "commercially and non-commercially" with the credit line: Contains Parliamentary information licensed under the Open Parliament Licence v3.0.
+
+## After the check
+- 112 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
