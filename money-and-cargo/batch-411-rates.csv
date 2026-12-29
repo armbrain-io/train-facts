@@ -1,0 +1,4 @@
+id,country,railroad,year,cargo,from_place,to_place,distance,amount,currency,per_unit,rate_kind,summary
+RATE-411-001,Suriname,Koloniale Spoorweg (colonial railway),1921,all goods (goederenvervoer),,,,16.29,f (as printed),ton,,"Average income from a ton of goods in 1921, all distances. The same sentence gives f 0.137 a ton-kilometre, which does not fit the printed income and ton-kilometres (about f 0.206), so that figure is not entered."
+RATE-411-002,Suriname,Koloniale Spoorweg (colonial railway),1927,all goods (goederenvervoer),,,,6.067,f (as printed),ton,,"Average income from a ton of goods in 1927, all distances. In 1921 it was f 16.29."
+RATE-411-003,Suriname,Koloniale Spoorweg (colonial railway),1927,all goods (goederenvervoer),,,,0.099,f (as printed),other: tonkilometer,,"Average income from one ton carried one kilometre in 1927. It fits the printed goods income of f 34,916.41 and 350,524.2584 ton-kilometres."
