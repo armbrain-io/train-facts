@@ -4163,3 +4163,25 @@ RS-136-014,Argentine sleeping car O4 (1919),Coche O4,136,passenger car,Argentina
 RS-136-015,Argentine Official Coach 1417,Coche Oficial 1417,136,passenger car,Argentina,,,,,preserved,0,no,no,batch-136.csv
 RS-136-016,Central Uruguay Railway official car No. 509,Vagón No. 509; Coche oficial 509,136,passenger car,Uruguay,,1900s,,,preserved,0,no,no,batch-136.csv
 RS-136-017,Chinese-built long-distance coaches for Argentina (220-coach order),Coches chinos de larga distancia,136,passenger car,Argentina,,,,,passenger; numerous,0,no,no,batch-136.csv
+RS-137-001,"Hasang (Bagnall, No. A/885)",Hasang A/885; A/885,137,steam,India,"Ledo coal mines, Assam (most of its life)",1890s,0-4-0 (previously 0-4-2),,industrial; preserved,0,no,no,batch-137.csv
+RS-137-002,CS class 2-4-0 (No. 775),CS-775; Class CS,137,steam,India,East Indian Railway,1920s,2-4-0,2 ft 6 in,narrow-gauge; preserved,0,no,no,batch-137.csv
+RS-137-003,DHR C Class (4-6-2),DHR Pacific; 807; 808; 807C; Darjeeling C Class,137,steam,India,Darjeeling Himalayan Railway,1910s,4-6-2,,narrow-gauge; preserved,0,no,no,batch-137.csv
+RS-137-004,ZB class,72 ZB; ZB 91; Class ZB,137,steam,India,Indian Railways (Western Railway among users),,2-6-2,2 ft 6 in,narrow-gauge; preserved,0,no,no,batch-137.csv
+RS-137-005,W class (Western Railway narrow gauge),577 W; 585 W; Class W,137,steam,India,"Western Railway (India), as preserved",,,2 ft 6 in,narrow-gauge; preserved,0,no,no,batch-137.csv
+RS-137-006,Parlakimidi Light Railway PL class (0-6-4T),PL Class; 695; Kerr Stuart 4408,137,steam,India,Parlakimidi Light Railway,,0-6-4T,2 ft 6 in,narrow-gauge; tank; preserved,0,no,no,batch-137.csv
+RS-137-007,CC class (No. 666),CC class; 666; North British 17111,137,steam,India,Parlakimidi Light Railway,,4-6-0T (as printed by the owner),2 ft 6 in,narrow-gauge; preserved,0,no,no,batch-137.csv
+RS-137-008,Gwalior Light Railway Bagnall 4-6-2,Nos. 34 to 41; Bagnall 2453 to 2460; Gwalior Pacific,137,steam,India,Gwalior Light Railway,1930s,4-6-2,2 ft,narrow-gauge; preserved,0,no,no,batch-137.csv
+RS-137-009,Gwalior Light Railway Kerr Stuart 2-8-2 of 1928,Nos. 26 to 29; Kerr Stuart 4400 to 4403; NH-2750,137,steam,India,Gwalior Light Railway,1920s,2-8-2,2 ft,narrow-gauge; preserved,0,no,no,batch-137.csv
+RS-137-010,Gwalior Light Railway Kerr Stuart 4-6-0 of 1904,Nos. 5 to 12; No. 7,137,steam,India,Gwalior Light Railway,1900s,4-6-0,2 ft,narrow-gauge,0,no,no,batch-137.csv
+RS-137-011,NH/4 class (Baldwin 2-8-2),NH/4; Nos. 42 to 45; Baldwin 74071,137,steam,India,Gwalior Light Railway,1940s,2-8-2,2 ft,narrow-gauge; preserved,0,no,no,batch-137.csv
+RS-137-012,NH/5 class (Nippon Sharyo 2-8-2),NH/5,137,steam,India,Gwalior Light Railway line,1950s,2-8-2,2 ft,narrow-gauge,0,no,no,batch-137.csv
+RS-137-013,Kalka-Shimla Railway 0-4-2T of 1902,Kalka-Shimla 0-4-2T of 1902,137,steam,India,Kalka-Shimla Railway,1900s,0-4-2T,2 ft 6 in,narrow-gauge; mountain; tank,0,no,no,batch-137.csv
+RS-137-014,Kalka-Shimla Railway TD class Kitson-Meyer,TD class; KSR Kitson-Meyer,137,steam,India,Kalka-Shimla Railway,1920s,2-6-2+2-6-2,2 ft 6 in,narrow-gauge; mountain; articulated,0,no,no,batch-137.csv
+RS-137-015,Barsi Light Railway 0-8-4T,Barsi 0-8-4T; Calthrop Barsi engine,137,steam,India,Barsi Light Railway,,0-8-4T,2 ft 6 in,narrow-gauge; tank,0,no,no,batch-137.csv
+RS-137-017,Rishra (Baguley 0-4-0T),Baguley 2007,137,steam,India,Calcutta Corporation water pumping station,1920s,0-4-0T,2 ft,narrow-gauge; tank; industrial; shunting; preserved,2,yes,no,batch-137.csv
+RS-137-019,Davenport 0-4-0 No. 1586 (Ryam Sugar Company No. 1),Davenport 1586; Ryam Sugar Company No. 1,137,steam,India,Ryam Sugar Company,1910s,0-4-0,2 ft,narrow-gauge; industrial; preserved,2,yes,no,batch-137.csv
+RS-137-020,Nepal Government Railway 4-6-0T of 1926 (Pashupati and Guhyeshwari),Pashupati; Guhyeshwari; NGR 4-6-0T,137,steam,Nepal,Nepal Government Railway,1920s,4-6-0T,2 ft 6 in,narrow-gauge; tank,0,no,no,batch-137.csv
+RS-137-021,Nepal Government Railway Garratt (Mahabir),Mahabir; NGR Garratt,137,steam,Nepal,Nepal Government Railway,1930s,2-6-2+2-6-2,2 ft 6 in,narrow-gauge; articulated,0,no,no,batch-137.csv
+RS-137-022,Nepal Jaynagar-Janakpur Railway engines Rama and Seeta,Rama; Seeta,137,steam,Nepal,Nepal Jaynagar-Janakpur Railway,1930s,,2 ft 6 in,narrow-gauge,0,no,no,batch-137.csv
+RS-137-023,Nepal Jaynagar-Janakpur Railway engines Chandra and Surya,Chandra; Surya,137,steam,Nepal,Nepal Jaynagar-Janakpur Railway,,,2 ft 6 in,narrow-gauge,0,no,no,batch-137.csv
+RS-137-024,Hunslet Dolph type 2-8-4T,Hunslet Dolph,137,steam,India,Indian railways (line not stated),,2-8-4T,2 ft 6 in,narrow-gauge; tank,0,no,no,batch-137.csv

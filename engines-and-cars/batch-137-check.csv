@@ -28,3 +28,13 @@ RS-137-016,record,"Avonside double Fairlie, as used on the Nilgiri Mountain Rail
 RS-137-018,record,Hudswell Clarke P class 0-6-0PT (Alpha),,"Alpha was originally ordered in 1915 for a customer in Rhodesia, so not first built for India, Pakistan or Nepal; nothing found on where the other four P class engines went."
 RS-137-020,track_gauge (quote),"The 30 lb narrow-gauge rails, 2' 6"" apart, extended 29 miles from Raxaul","The 30 lb narrow-gauge rails, 2’ 6” apart, extended 29 miles from Raxaul",marks as printed
 RS-137-021,track_gauge (quote),"The 30 lb narrow-gauge rails, 2' 6"" apart, extended 29 miles from Raxaul","The 30 lb narrow-gauge rails, 2’ 6” apart, extended 29 miles from Raxaul",marks as printed
+RS-137-001-P01,checked,,,"Page and picture opened; title and number match; no licence on page, DO NOT USE stands; build notes match what is visible"
+RS-137-002-P01,checked,,,"Page and picture opened; title and number match; no licence on page, DO NOT USE stands; build notes match what is visible"
+RS-137-003-P01,checked,,,"Page and picture opened; title and number match; no licence on page, DO NOT USE stands; build notes match what is visible; creator Bob Francis, 1970, Siliguri Junction match"
+RS-137-008-P01,picture,geograph.org.uk/photo/8183730,,"Page opened, licence and rights holder match, but its engine numbers 762/765 are not tied to 38/41 by any page opened"
+RS-137-008-P02,picture,geograph.org.uk/photo/8183714,,"Page opened, licence and rights holder match, but its engine numbers 762/765 are not tied to 38/41 by any page opened"
+RS-137-008,build note,"as preserved, unrestored (P01;P02)",,Relied only on the two removed pictures; copy kept in check/removed-RS-137-008.json
+RS-137-017-P01,checked,,,"Page and picture opened; title Rishra, taken 13 September 2010, Paul Downey, CC BY 2.0 all match"
+RS-137-017-P02,checked,,,"Page and picture opened; caption, date, CC BY-SA 2.0 wording and rights holder match; view and build notes match what is visible"
+RS-137-019-P01,checked,,,"Page and picture opened; caption, date, CC BY-SA 2.0 wording and rights holder match; view and build notes match what is visible"
+RS-137-019-P02,checked,,,"Page and picture opened; caption, date, CC BY-SA 2.0 wording and rights holder match; view and build notes match what is visible"
