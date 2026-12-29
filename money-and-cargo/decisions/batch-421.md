@@ -22,3 +22,11 @@ Sites
 
 - No site refused. The Mannheim library timed out twice and then loaded.
 - The West German yearbook 1990, page 667, has East German shop prices for 1960 and 1989. No train fare was seen on the part of the page read.
+
+Check
+
+- Distance steps for 1951: Nagoya University's law database lists no law amending the National Railways Fares Act between the March 1950 law and the October 1951 law, so the 1950 steps were still in force. This was read as a machine summary of the list, not on the page itself.
+- Reuse terms: the House of Representatives site allows quoting, reprinting and copying with the source named, and no alteration. Mannheim University Library says its yearbook copies "can be used without asking for permission". Hansard is under the Open Parliament Licence v3.0.
+
+## After the check
+- 78 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
