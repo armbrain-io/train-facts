@@ -35,3 +35,27 @@ RS-144-018,summary,"The Colorado & Southern ordered five postal cars, including 
 RS-144-019,survivors_today,"No. 1100, Steamtown National Historic Site (stored page copy of Nov 1, 2026)","No. 1100, Steamtown National Historic Site (page last updated Feb 26, 2015; stored copy of Nov 1, 2026)",page is dated 2015
 RS-144-019,summary,This Louisville & Nashville railway post office car was built in 1914. Steamtown National Historic Site restored it in 1999 and showed it in its History Museum.,This Louisville & Nashville railway post office car was built in 1914. Steamtown National Historic Site restored it in 1999.,museum display rested on no recorded fact
 RS-144-004,exact_quote,"With the arrival of a newer all-steel mail and baggage car, Second 21 was demoted to standby service.","With the arrival of a newer all-steel mail and baggage car, Second 21 was demoted to standby service",sentence continues on the page; false full stop removed
+RS-144-001-P01,checked,DO NOT USE,DO NOT USE,Picture under the No. 1997 heading; silver work-car look matches the text; all-rights page footer; held
+RS-144-002-P01,checked,DO NOT USE,DO NOT USE,6700 and San Diego and Arizona readable; page footer copyright; held
+RS-144-003-P01,checked,DO NOT USE,DO NOT USE,SP 6719 readable; no licence stated; held
+RS-144-006-P01,checked,DO NOT USE,DO NOT USE,Caption and copyright line read in the picture; held
+RS-144-012-P01,checked,"OK, SHARE-ALIKE","OK, SHARE-ALIKE","Caption, PULLMAN lettering, CC BY-SA 2.0, owner and date (March 12, 2015) confirmed on the page"
+RS-144-013-P01,checked,OK,OK,"Caption, CC0, owner and date (July 17, 2012) confirmed on the page"
+RS-144-013-P02,checked,OK,OK,"Caption, CC0, owner and date (July 17, 2012) confirmed; plaque reads Superb and 1911"
+RS-144-014-P01,checked,DO NOT USE,DO NOT USE,Heading picture of the page; no licence stated; held
+RS-144-014-P02,checked,DO NOT USE,DO NOT USE,"Dining room caption confirmed, seen only as a small gallery picture; no licence stated; held"
+RS-144-015-P01,checked,DO NOT USE,DO NOT USE,Sign on the car names the St. Louis Southwestern (Cotton Belt); footer copyright; held
+RS-144-016-P01,checked,DO NOT USE,DO NOT USE,Page and picture match G50; no licence stated; held
+RS-144-017-P01,checked,DO NOT USE,DO NOT USE,U.S.A. 89601 readable; footer copyright; held
+RS-144-017-P02,checked,DO NOT USE,DO NOT USE,On the 89601 page; seen small; footer copyright; held
+RS-144-018-P01,checked,DO NOT USE,DO NOT USE,Picture directly above the No. 254 text; Colorado and Southern lettering; footer all rights reserved; held
+RS-144-019-P01,checked,OK,OK,"1100 and caption confirmed; credit NPS Photo, Ken Ganz"
+RS-144-019-P02,checked,OK,OK,"Caption and 1100 on the end wall confirmed; credit NPS Photo, Ken Ganz"
+RS-144-013-P02,how_confirmed,"Caption names the 1911 private car Superb at the Southeastern Railway Museum, Duluth, Georgia, as in the record","Plaque on the railing reads Superb and 1911; caption names the 1911 private car Superb at the Southeastern Railway Museum, Duluth, Georgia, as in the record",plaque read in the picture
+RS-144-017-P02,description,Whole car side with the middle door open,"Whole car side with the middle door open; lighter patches on the olive paint, no lettering seen","patchy paint seen; unlettered, unlike P01"
+RS-144-019-P01,license,"NPS Photo, Ken Ganz (public domain as a National Park Service work)","NPS Photo, Ken Ganz (credit on the page; no licence text there; public domain as a National Park Service work)",make clear what the page prints
+RS-144-019-P02,license,"NPS Photo, Ken Ganz (public domain as a National Park Service work)","NPS Photo, Ken Ganz (credit on the page; no licence text there; public domain as a National Park Service work)",make clear what the page prints
+RS-144-014,looks.wheel_sizes_and_spacing,Two trucks of three axles each.,Two trucks; three axles seen on the near one.,far truck axles cannot be counted in the picture
+RS-144-015,looks.moving_parts,Mail catcher arm on the mail room door; truss rods with turnbuckles under the floor (museum).,Mail catcher arm on the mail room door (museum); truss rods with turnbuckles under the floor (museum).,arm not visible in the picture; page text is the source
+RS-144-016,looks.wheel_sizes_and_spacing,Two trucks.,,only the near truck can be seen
+RS-144-017,looks.chimney_domes_or_roof_gear,Pale roof; round slatted stove stack cap on top.,Pale roof; stove stack cap made to keep rain out (museum).,cap shape not visible in P01 or P02
