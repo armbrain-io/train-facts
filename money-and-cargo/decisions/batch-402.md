@@ -1,0 +1,24 @@
+# Batch 402: reuse notices on German country reports
+
+- Read the printed notice in 33 German statistical publications cited by the dataset (29 December 2026).
+- 14 allow reproduction with source credit only (all the 1978-1982 reports, the 1959 retail price report, the 2018 rail report).
+- 19 reports from 1984 to 1989 make a voucher copy a condition: "Nachdruck - auch auszugsweise - nur mit Quellenangabe unter Einsendung eines Belegexemplares gestattet." Their 355 rows were checked before this was noticed. They are kept and listed in reuse-terms.csv, because the user can meet the condition by sending a copy or drop the rows. New work does not use those volumes.
+- LB-Rum%c3%a4nien-1986.pdf: 86 rows
+- LB-Jugoslawien-1985.pdf: 22 rows
+- LB-Suedkorea-1985.pdf: 5 rows
+- LB-Venezuela-1985.pdf: 12 rows
+- LB-Schweiz-1989.pdf: 6 rows
+- LB-Pakistan-1987.pdf: 10 rows
+- LB-Tschechoslowakei-1988.pdf: 13 rows
+- LB-T%C3%BCrkei-1989.pdf: 9 rows
+- LB-Indien-1986.pdf: 6 rows
+- LB-Niederlande-1988.pdf: 3 rows
+- LB-Aegypten-1986.pdf: 37 rows
+- LB-Aegypten-1988.pdf: 16 rows
+- LB-Chile-1984.pdf: 27 rows
+- LB-Chile-1988.pdf: 9 rows
+- LB-Portugal-1985.pdf: 55 rows
+- LB-Iran-1988.pdf: 7 rows
+- LB-Iran-1984.pdf: 7 rows
+- LB-Irak-1988.pdf: 8 rows
+- LB-Israel-1988.pdf: 23 rows

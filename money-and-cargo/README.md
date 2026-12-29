@@ -27,4 +27,4 @@ Record IDs are `RATE`, `FARE`, `WAGE`, `COST`, `ACCT` or `SHIP`, then batch and 
 
 ## Source notices
 - Figures cited to gazzettaufficiale.it come from the Gazzetta Ufficiale della Repubblica Italiana. The web text is not the authentic version and is free of charge.
-- Rows listed in `reuse-terms.csv` cite documents on a World Bank site whose terms allow non-commercial use only unless stated otherwise, files on istmat.org, which is share-alike (CC BY-SA 4.0), or Philippine government accounts that the law says need the agency's approval before use for profit. Check that list before using those rows in a commercial product.
+- Rows listed in `reuse-terms.csv` cite documents on a World Bank site whose terms allow non-commercial use only unless stated otherwise, files on istmat.org, which is share-alike (CC BY-SA 4.0), Philippine government accounts that the law says need the agency's approval before use for profit, or German country reports of 1984 to 1989 that allow reproduction only with a voucher copy sent to the publisher. Check that list before using those rows in a commercial product.
