@@ -22,3 +22,6 @@ See the CSV files for the records. No freight rates, passenger fares, railway mo
 
 ## Gaps
 - Only the traffic, price and pay pages were read, not the whole reports. Unread pages are in leads-417.csv.
+
+## After the check
+- 96 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
