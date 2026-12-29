@@ -1,0 +1,2 @@
+id,country,railroad,year,fiscal_year_end,revenue,freight_revenue,passenger_revenue,operating_cost,net_result,currency,passengers_carried,freight_carried,route_length,summary
+ACCT-440-001,Japan,Wakayama Electric Railway,2024,,316314,,,571258,-254944,thousand Japanese yen,,,,"Actual income and cost for fiscal year 2024 in the fare approval notice, in thousand yen. Income covered 55.4 percent of cost. The page does not print the start or end date of the year."
