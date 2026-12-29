@@ -12,3 +12,21 @@ id,event_date,date_precision,place,country,latitude,longitude,railroad,event_typ
 208-011,1872-09-03,day,"Azapkapı to Ortaköy, Istanbul",Turkey,,,,first run,,,,,,Horse trams had all given way to electric ones by 1914.,"A horse tram made its first trip in Turkey, from Azapkapı to Ortaköy in Istanbul."
 208-012,1875-01-17,day,"Galata to İstiklal Street, Istanbul",Turkey,,,Tünel,opening,,,,,,,"The Tünel, a short and steep underground railway from Galata up to İstiklal Street, was opened."
 208-013,1934-10-29,day,"Kadıköy to Moda, Istanbul",Turkey,,,Kadıköy-Moda tram,first run,,,,,,The route was abandoned in 1966.,Tram number 20 was put into service on the Kadıköy to Moda route.
+208-014,1891-06-01,day,Forchheim to Ebermannstadt,Germany,,,Forchheim-Behringersmühle line,opening,,,,,,,The first train from Forchheim reached Ebermannstadt.
+208-015,1915,year,Ebermannstadt to Heiligenstadt,Germany,,,Ebermannstadt-Heiligenstadt line,opening,,,,,,Passenger trains ran until 1960.,The extension to Heiligenstadt was put into operation.
+208-016,1922,year,Gasseldorf to Muggendorf,Germany,,,Forchheim-Behringersmühle line,opening,,,,,,,The extension from Gasseldorf along the Wiesent river reached Muggendorf.
+208-017,1927,year,Muggendorf toward Güssweinstein,Germany,,,Forchheim-Behringersmühle line,opening,,,,,,,"The stretch toward Güssweinstein, held up because there were no rails or sleepers for it, was finished."
+208-018,1930-10,month,Behringersmühle,Germany,,,Forchheim-Behringersmühle line,opening,,,,,,,"Behringersmühle station could be reached by rail, the last branch line to be completed in Bavaria, according to the museum railway."
+208-019,1974-04,month,Ebermannstadt,Germany,,,Dampfbahn Fränkische Schweiz,business,,,,,,,Railway enthusiasts founded the Dampfbahn Fränkische Schweiz association.
+208-020,1976,year,Ebermannstadt to Behringersmühle,Germany,,,Forchheim-Behringersmühle line,business,,,,,,The museum railway took the line over and saved it from being torn up.,Regular traffic between Ebermannstadt and Behringersmühle ran only until the summer of this year.
+208-021,1980,year,Ebermannstadt,Germany,,,Dampfbahn Fränkische Schweiz,first run,,,,,,,"The museum railway began carrying the public, using a diesel railcar bought from the Regentalbahn the year before."
+208-022,1983,year,Wiesent valley,Germany,,,Dampfbahn Fränkische Schweiz,first run,,,,,,,A steam locomotive brought steam working back to the Wiesent valley in the summer.
+208-023,1944,year,Nördlingen,Germany,,,,daily life,,,,,,The depot was partly rebuilt and modernized by 1949.,"Air war hit the Nördlingen locomotive depot; only two sections of the roundhouse, the workshops beside them and the water tower were spared."
+208-024,1966,year,Nördlingen,Germany,,,,business,,,,,,,The Nördlingen depot stopped having steam locomotives of its own for scheduled work.
+208-025,1982,year,Nördlingen,Germany,,,,business,,,,,,A railway museum took over the site in 1985.,The Nördlingen locomotive depot was closed as an office of its own.
+208-026,1985,year,Nördlingen,Germany,,,Bavarian Railway Museum,business,,,,,,,In the autumn the Bavarian Railway Museum took over the partly dismantled depot.
+208-027,1906,year,Berlin,Germany,,,,opening,,,,,,,A transport and building museum opened in the former Hamburg railway station in Berlin.
+208-028,1934,year,Berlin,Germany,,,,business,,,,,,It is now shown in the Berlin technology museum.,A Prussian S 10 express locomotive was taken out of service and cut open along one side to show how a steam engine works.
+208-029,1948,year,,Germany,,,,business,,,,,,It later became one of the East German railway's fast engines.,A Baden express locomotive was swapped for a Bavarian S 3/6 and went to the Soviet occupation zone.
+208-030,1984,year,Sinsheim,Germany,,,,business,,,,,,,The East German express locomotive with Baden roots was sold to West Germany and soon restored at the Sinsheim technology museum.
+208-031,1995,year,,Germany,,,,business,,,,,,,"An innkeeper from the Sauerland bought a wartime locomotive, built in 1944, that he wanted to use for advertising trips."
