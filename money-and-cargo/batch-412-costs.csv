@@ -1,0 +1,37 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-412-001,Syria,,1970,everyday price,"Wheat, best quality (Weizen, beste Qualität), wholesale price, Damascus",41,Syrian piastres (PS),other: kilogram,Average wholesale price in Damascus in 1970. Not a railway charge.
+COST-412-002,Syria,,1975,everyday price,"Wheat, best quality (Weizen, beste Qualität), wholesale price, Damascus",60,Syrian piastres (PS),other: kilogram,Average wholesale price in Damascus in 1975. Not a railway charge.
+COST-412-003,Syria,,1977,everyday price,"Wheat, best quality (Weizen, beste Qualität), wholesale price, Damascus",70,Syrian piastres (PS),other: kilogram,Average wholesale price in Damascus in 1977. Not a railway charge.
+COST-412-004,Syria,,1970,everyday price,"Wheat, best quality (Weizen, beste Qualität), wholesale price, Aleppo",39,Syrian piastres (PS),other: kilogram,Average wholesale price in Aleppo in 1970. Not a railway charge.
+COST-412-005,Syria,,1975,everyday price,"Wheat, best quality (Weizen, beste Qualität), wholesale price, Aleppo",57,Syrian piastres (PS),other: kilogram,Average wholesale price in Aleppo in 1975. Not a railway charge.
+COST-412-006,Syria,,1977,everyday price,"Wheat, best quality (Weizen, beste Qualität), wholesale price, Aleppo",65,Syrian piastres (PS),other: kilogram,Average wholesale price in Aleppo in 1977. Not a railway charge.
+COST-412-007,Syria,,1970,everyday price,"Barley, white (Gerste, weiß), wholesale price, Damascus",32,Syrian piastres (PS),other: kilogram,Average wholesale price in Damascus in 1970. Not a railway charge.
+COST-412-008,Syria,,1975,everyday price,"Barley, white (Gerste, weiß), wholesale price, Damascus",50,Syrian piastres (PS),other: kilogram,Average wholesale price in Damascus in 1975. Not a railway charge.
+COST-412-009,Syria,,1977,everyday price,"Barley, white (Gerste, weiß), wholesale price, Damascus",65,Syrian piastres (PS),other: kilogram,Average wholesale price in Damascus in 1977. Not a railway charge.
+COST-412-010,Syria,,1970,everyday price,"Dates, pressed (Datteln, gepreßt), wholesale price, Damascus",42,Syrian piastres (PS),other: kilogram,Average wholesale price in Damascus in 1970. Not a railway charge.
+COST-412-011,Syria,,1975,everyday price,"Dates, pressed (Datteln, gepreßt), wholesale price, Damascus",85,Syrian piastres (PS),other: kilogram,Average wholesale price in Damascus in 1975. Not a railway charge.
+COST-412-012,Syria,,1977,everyday price,"Dates, pressed (Datteln, gepreßt), wholesale price, Damascus",120,Syrian piastres (PS),other: kilogram,Average wholesale price in Damascus in 1977. Not a railway charge.
+COST-412-013,Syria,,1970,everyday price,"Lamb (Lammfleisch), shop price, Damascus",501,Syrian piastres (PS),other: kilogram,Average shop price in Damascus in 1970. Not a railway charge.
+COST-412-014,Syria,,1975,everyday price,"Lamb (Lammfleisch), shop price, Damascus",1238,Syrian piastres (PS),other: kilogram,Average shop price in Damascus in 1975. Not a railway charge.
+COST-412-015,Syria,,1977,everyday price,"Lamb (Lammfleisch), shop price, Damascus",1525,Syrian piastres (PS),other: kilogram,Average shop price in Damascus in 1977. Not a railway charge.
+COST-412-016,Syria,,1979,everyday price,"Lamb (Lammfleisch), shop price, Damascus",2608,Syrian piastres (PS),other: kilogram,Average shop price in Damascus in 1979. Not a railway charge.
+COST-412-017,Syria,,1970,everyday price,"Milk, fresh (Milch, frisch), shop price, Damascus",59,Syrian piastres (PS),other: kilogram,Average shop price in Damascus in 1970. Not a railway charge.
+COST-412-018,Syria,,1975,everyday price,"Milk, fresh (Milch, frisch), shop price, Damascus",100,Syrian piastres (PS),other: kilogram,Average shop price in Damascus in 1975. Not a railway charge.
+COST-412-019,Syria,,1977,everyday price,"Milk, fresh (Milch, frisch), shop price, Damascus",130,Syrian piastres (PS),other: kilogram,Average shop price in Damascus in 1977. Not a railway charge.
+COST-412-020,Syria,,1979,everyday price,"Milk, fresh (Milch, frisch), shop price, Damascus",133,Syrian piastres (PS),other: kilogram,Average shop price in Damascus in 1979. Not a railway charge.
+COST-412-021,Syria,,1970,everyday price,"Eggs (Eier), shop price, Damascus",158,Syrian piastres (PS),other: 10 pieces,Average shop price in Damascus in 1970. Not a railway charge.
+COST-412-022,Syria,,1975,everyday price,"Eggs (Eier), shop price, Damascus",260,Syrian piastres (PS),other: 10 pieces,Average shop price in Damascus in 1975. Not a railway charge.
+COST-412-023,Syria,,1977,everyday price,"Eggs (Eier), shop price, Damascus",359,Syrian piastres (PS),other: 10 pieces,Average shop price in Damascus in 1977. Not a railway charge.
+COST-412-024,Syria,,1979,everyday price,"Eggs (Eier), shop price, Damascus",338,Syrian piastres (PS),other: 10 pieces,Average shop price in Damascus in 1979. Not a railway charge.
+COST-412-025,Syria,,1970,everyday price,"Potatoes, home-grown (Kartoffeln, einheimisch), shop price, Damascus",42,Syrian piastres (PS),other: kilogram,Average shop price in Damascus in 1970. Not a railway charge.
+COST-412-026,Syria,,1975,everyday price,"Potatoes, home-grown (Kartoffeln, einheimisch), shop price, Damascus",94,Syrian piastres (PS),other: kilogram,Average shop price in Damascus in 1975. Not a railway charge.
+COST-412-027,Syria,,1977,everyday price,"Potatoes, home-grown (Kartoffeln, einheimisch), shop price, Damascus",136,Syrian piastres (PS),other: kilogram,Average shop price in Damascus in 1977. Not a railway charge.
+COST-412-028,Syria,,1979,everyday price,"Potatoes, home-grown (Kartoffeln, einheimisch), shop price, Damascus",152,Syrian piastres (PS),other: kilogram,Average shop price in Damascus in 1979. Not a railway charge.
+COST-412-029,Syria,,1970,everyday price,"Olive oil, home-produced (Olivenöl, einheimisch), shop price, Damascus",341,Syrian piastres (PS),other: kilogram,Average shop price in Damascus in 1970. Not a railway charge.
+COST-412-030,Syria,,1975,everyday price,"Olive oil, home-produced (Olivenöl, einheimisch), shop price, Damascus",645,Syrian piastres (PS),other: kilogram,Average shop price in Damascus in 1975. Not a railway charge.
+COST-412-031,Syria,,1977,everyday price,"Olive oil, home-produced (Olivenöl, einheimisch), shop price, Damascus",782,Syrian piastres (PS),other: kilogram,Average shop price in Damascus in 1977. Not a railway charge.
+COST-412-032,Syria,,1979,everyday price,"Olive oil, home-produced (Olivenöl, einheimisch), shop price, Damascus",870,Syrian piastres (PS),other: kilogram,Average shop price in Damascus in 1979. Not a railway charge.
+COST-412-033,Syria,,1970,everyday price,"Coffee (Kaffee), shop price, Damascus",550,Syrian piastres (PS),other: kilogram,Average shop price in Damascus in 1970. Not a railway charge.
+COST-412-034,Syria,,1975,everyday price,"Coffee (Kaffee), shop price, Damascus",850,Syrian piastres (PS),other: kilogram,Average shop price in Damascus in 1975. Not a railway charge.
+COST-412-035,Syria,,1977,everyday price,"Coffee (Kaffee), shop price, Damascus",3500,Syrian piastres (PS),other: kilogram,Average shop price in Damascus in 1977. Not a railway charge.
+COST-412-036,Syria,,1979,everyday price,"Coffee (Kaffee), shop price, Damascus",2489,Syrian piastres (PS),other: kilogram,Average shop price in Damascus in 1979. Not a railway charge.
