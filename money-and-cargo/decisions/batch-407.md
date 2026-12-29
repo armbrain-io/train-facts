@@ -19,3 +19,6 @@
 - "Railways of Central America and the West Indies" (1925) was found only on HathiTrust. Not opened.
 - Wisconsin digital collections refused earlier batches. Not opened.
 - No rows for Honduras, the Dominican Republic or Costa Rica.
+
+## After the check
+- 36 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
