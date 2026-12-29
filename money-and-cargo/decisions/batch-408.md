@@ -8,7 +8,7 @@
 - The 1945 tables print no year on their own pages. The year comes from the title page.
 - Chinese-language rows use the build script's exception for its quote check, because it cannot match English names to Chinese words. The data script checks instead that each amount, quantity and income figure stands word for word in its quote.
 - Shipments use tons originating (起運噸數). The yearbook says tons carried are the same.
-- The minerals group may contain the coal rows of batch 119. The yearbook's pages do not say so on the tables read, so do not add the two.
+- The minerals group may contain the coal rows of batch 119. The yearbook's pages do not say so on the tables read, so do not add the two. In the same way, tobacco leaf, raw cotton and cotton piece goods (SHIP-408-019 to 021) may already be inside the farm products and manufactures groups.
 - "ballon" for gasoline is kept as printed.
 
 ## Totals checked
@@ -31,3 +31,6 @@
 ## Gaps
 - No railway pay and no accounts were found for these years in sources that may be used.
 - Nothing for the Manchurian railways after 1936, for lines under Japanese control in China, or for 1946 to 1949.
+
+## After the check
+- 80 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
