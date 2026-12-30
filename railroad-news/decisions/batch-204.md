@@ -13,3 +13,5 @@
 - 204-024: Railroad left blank: not stated in the extract. What exactly happened in June 1853 (finished, tested or shown) needs the full line.
 - 204-026: "Ahead of Stockholm" is general knowledge.
 - 204-029: That the railway owned the ship is implied by its place in the railway's chronology, not stated in the quote. No casualties given.
+
+- 2026-12-30: all 40 records rechecked against reopened sources (24 fixed, 0 removed). The long Delicias PDF was read only to its first 100,000 characters, which held every fact used. Batch marked done.
