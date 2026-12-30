@@ -1,0 +1,22 @@
+route_id,route,railroad,station_ids,towns,opened,closed,status_today
+B35-R01,Albula line: Thusis - St. Moritz,Rhätische Bahn,B35-S10; B35-S11,Bergün/Bravuogn; St. Moritz,"1903-07-01 (as far as Samedan); 1904 (St. Moritz, per the World Heritage page); 1906-07-10 (St. Moritz, per Röll, 1912)",,open (checked 2026-12-29)
+B35-R02,Bernina line: St. Moritz - Tirano,Bernina-Bahngesellschaft (founded 1905); Rhätische Bahn (from 1943),B35-S11; B35-S12; B35-S13; B35-S14,St. Moritz; Pontresina; Ospizio Bernina station (Bernina-Hospiz); Alp Grüm station,1908-07-01 (Pontresina-Morteratsch and Tirano-Poschiavo); 1909-07-01 (Celerina-St. Moritz and Bernina Suot-Ospizio Bernina); 1910-07-05 (Ospizio Bernina-Poschiavo),,open (checked 2026-12-29)
+B35-R03,Gotthard railway (Gotthardbahn),Gotthardbahn,B35-S07; B35-S08; B35-S09,Göschenen; Lugano; Chiasso,1882-06-01,,open (checked 2026-12-29)
+B35-R04,Lugano - Chiasso,,B35-S08; B35-S09,Lugano; Chiasso,1874,,open (checked 2026-12-29)
+B35-R05,Chiasso - Como,,B35-S09,Chiasso,1876,,
+B35-R06,Schöllenen railway (Schöllenenbahn),,B35-S07,Göschenen,1917,,
+B35-R07,Winterthur - Romanshorn,,B35-S04,Winterthur,1854-1855,,
+B35-R08,Jungfrau railway to the Jungfraujoch (Jungfraubahn),,B35-S15; B35-S16,Eigerwand station; Jungfraujoch station,1898-09-19 (open-air section); 1903-06-28 (to Eigerwand); 1905-07-25 (to Eismeer); 1912-08-01 (to Jungfraujoch),,open (checked 2026-12-29)
+B35-R09,Vitznau - Rigi Kulm,Rigibahn-Gesellschaft; Rigi Bahnen AG (from 1992),B35-S17,Vitznau,1871-05-21 (to Staffelhöhe); 1873-06-23 (to Kulm),,open (checked 2026-12-29)
+B35-R10,Feldkirch - Buchs,Vorarlberger Bahn,B35-S18; B35-S19,Schaan; Nendeln,1872-10-24,,open (checked 2026-12-29)
+B35-R11,Vorarlberg railway (Vorarlbergbahn),,B35-S31,Bregenz,1872-07-01,,
+B35-R12,Arlberg railway: Innsbruck - Landeck - Bludenz,,B35-S29; B35-S30,Innsbruck; St. Anton am Arlberg,1883-07-01 (Innsbruck-Landeck); 1884-09-20 (Landeck-Bludenz),,
+B35-R13,Brenner railway (Brennerbahn),,B35-S29,Innsbruck,1867,,
+B35-R14,Mittenwald railway: Innsbruck - Garmisch-Partenkirchen,,B35-S29,Innsbruck,1912,,
+B35-R15,Western Railway: Vienna - Linz - Salzburg,Kaiserin-Elisabeth-Bahn,B35-S20; B35-S28,Vienna; Salzburg,"1860-08-12 (whole line); 1856-12-15 (Vienna-Linz, as printed in the city history wiki; looks like a slip); 1858-12-15 (Vienna-Linz, public service, per ÖBB)",,
+B35-R16,Southern Railway: Vienna (Südbahnhof) - Trieste,,B35-S21; B35-S37,Vienna; Semmering,1842-05-05 (to Gloggnitz); 1848-1854 (Semmering section built); 1857-08-01 (first express Vienna-Trieste),,
+B35-R17,Museum railway Payerbach - Reichenau an der Rax - Hirschwang,,B35-S38,Payerbach,,,
+B35-R18,Northwestern Railway (Nordwestbahn) from Vienna,,B35-S23,Vienna,1872-06-01 (from Vienna),,
+B35-R19,Vienna Stadtbahn,,B35-S26; B35-S27,Vienna,about 1900 (built),,
+B35-R20,Bregenzerwald railway: Bregenz - Bezau,Bregenzerwaldbahn Aktiengesellschaft,B35-S31; B35-S36; B35-S35; B35-S34; B35-S33; B35-S32,Bregenz; Doren; Sulzberg; Lingenau; Hittisau; Egg (Vorarlberg); Schwarzenberg (Vorarlberg); Bezau,1902-09-15,"1980-07-03 (Kennelbach-Egg); 1980-10-20 (Egg-Bezau); 1983-01-09 (last train); 1980-07-14 (rock fall at Kennelbach, per the museum railway)","museum railway Bezau-Schwarzenberg open, rest closed (checked 2026-12-29)"
+B35-R21,Mariazell railway (Mariazellerbahn) to Mariazell,Mariazellerbahn,B35-S40; B35-S39,Frankenfels; near Mariazell (Styria),1907 (line opened through to Mariazell); 1898-07-04 (St. Pölten - Kirchberg - Mank),,open (checked 2026-12-29)

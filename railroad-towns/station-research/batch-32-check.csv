@@ -227,3 +227,106 @@ B32-S16,station,Görlitz station (Bahnhof Görlitz),Görlitz station,as its fact
 B32-S16; B32-R01; B32-R02,REOPENED LIVE,https://en.wikipedia.org/wiki/G%C3%B6rlitz_station,confirmed,"reopened live on 2026-12-29; 14 facts checked: 13 confirmed, 1 corrected"
 B32-R17,facts:railroad:exact_quote,Saxon-Upper Lusatian Railway Company,narrow gauge parts by Saxon-Upper Lusatian Railway Company,quote now shows what the company runs
 B32-S15; B32-R15; B32-R16; B32-R17,REOPENED LIVE,https://en.wikipedia.org/wiki/Zittau_station,confirmed,"reopened live on 2026-12-29; 6 facts checked: 5 confirmed, 1 quote corrected"
+B32-S20,facts:station:exact_quote,"In 1978, the Dresden Hauptbahnhof was heritage-listed","Dresden Hauptbahnhof (""main station"", abbreviated Dresden Hbf)",quote now gives the name and its meaning
+B32-S20,facts:opened:exact_quote,The whole building went into operation on 16 April 1898,the whole building went into operation on 16 April 1898,capital letter not on the page
+B32-S20,facts:opened:exact_quote,23 April 1898,Opened: 23 April 1898,quote now shows what the date is
+B32-S20; B32-R22; B32-R23; B32-R24,REOPENED LIVE,https://en.wikipedia.org/wiki/Dresden_Hauptbahnhof,confirmed,"reopened live on 2026-12-29; 10 facts checked: 7 confirmed, 3 quotes corrected"
+B32-S26; B32-R18; B32-R19; B32-R20,REOPENED LIVE,https://en.wikipedia.org/wiki/Altenburg_station,confirmed,"reopened live on 2026-12-29; 13 facts checked, all confirmed"
+B32-S29,facts:opened:value,1850,1850-05-13,the quote did not hold the year; the page gives the full date
+B32-S29,facts:opened:exact_quote,opened with the (Bad) Kleinen–Rostock line,Bützow station was opened with the (Bad) Kleinen–Rostock line and the branch line to Güstrow on 13 May 1850,the quote did not hold the year; the page gives the full date
+B32-S29,opened,1850,1850-05-13,full date given by the source
+B32-R32,facts:route:exact_quote,opened with the (Bad) Kleinen–Rostock line,Bützow station was opened with the (Bad) Kleinen–Rostock line and the branch line to Güstrow on 13 May 1850,full sentence as on the page
+B32-S29; B32-R32; B32-R33,REOPENED LIVE,https://en.wikipedia.org/wiki/B%C3%BCtzow_station,confirmed,"reopened live on 2026-12-29; 7 facts checked: 5 confirmed, 2 corrected"
+B32-S28,facts:status_today:exact_quote,owned and operated by Deutsche Bahn,In the 2026 timetable the following lines stop at the station:,ownership does not show that trains call; timetable sentence used instead
+B32-S28,facts:status_today:year,,2026,ownership does not show that trains call; timetable sentence used instead
+B32-S28; B32-R30; B32-R31,REOPENED LIVE,https://en.wikipedia.org/wiki/Stralsund_Hauptbahnhof,confirmed,"reopened live on 2026-12-29; 11 facts checked: 10 confirmed, 1 quote replaced"
+B32-S40,facts:architect:value,Hubert Stier; Richard Herzig,"Hubert Stier (plans, 1886-89)",the page names Stier as designer; Herzig rests on the newspaper row
+B32-S40,facts:architect:year,,1886,the page names Stier as designer; Herzig rests on the newspaper row
+B32-S40,facts:architect:exact_quote,to plans by Hubert Stier,The entrance building was built for the Hanoverian Southern Railway to plans by Hubert Stier in 1886-89,the page names Stier as designer; Herzig rests on the newspaper row
+B32-S40,facts:rebuilt,(new),1886-89 (present building) | The entrance building was built for the Hanoverian Southern Railway to plans by Hubert Stier in 1886-89,the page dates the present building a year shorter than the newspaper; both dates kept
+B32-S40,rebuilt,"1886-1890 (present building); 1956-11 (push-button signal box, described as the first of its kind in the world); 2010 (electronic signal box; the old one closed)","1886-1890 or 1886-89 (present building, sources differ); 1956-11 (push-button signal box, described as the first of its kind in the world); 2010 (electronic signal box; the old one closed)","sources disagree, both kept"
+B32-S40,summary,"The first scheduled train stopped at Kreiensen on 1 August 1854, and a half-timbered building served until a new station by Richard Herzig and Hubert Stier was built between 1886 and 1890. The 46-metre building has ochre tiles, sandstone cornices and four Brunswick lions, and stood largely empty in 2014.","The first scheduled train stopped at Kreiensen on 1 August 1854, and a half-timbered building served until a new station by Richard Herzig and Hubert Stier was built between 1886 and 1890 (Wikipedia says 1886-89). The 46-metre building has ochre tiles, sandstone cornices and four Brunswick lions, and stood largely empty in 2014.","sources disagree, both kept"
+B32-S40; B32-R50; B32-R51,REOPENED LIVE,https://en.wikipedia.org/wiki/Kreiensen_station,confirmed,"reopened live on 2026-12-29; 11 facts checked: 10 confirmed, 1 corrected, 1 added"
+B32-S39,facts:architect:exact_quote,following plans by the Austrian artist and architect Friedensreich Hundertwasser,The original station was renovated for Expo 2000 following plans by the Austrian artist and architect Friedensreich Hundertwasser,quote now shows the renovation it belongs to
+B32-S39,facts:local_customs:field,local_customs,use_today,"being a tourist attraction is a present use, not a local custom"
+B32-S39,facts:local_customs:value,the station is a popular tourist sight,popular tourist attraction,"being a tourist attraction is a present use, not a local custom"
+B32-S39,local_customs,the station is a popular tourist sight,,moved to use_today: not a custom
+B32-S39,use_today,station; culture and environment station with a Hundertwasser shop (2009),station; culture and environment station with a Hundertwasser shop (2009); popular tourist attraction,moved from local_customs
+B32-S39; B32-R46; B32-R47; B32-R48; B32-R49,REOPENED LIVE,https://en.wikipedia.org/wiki/Uelzen_station,confirmed,"reopened live on 2026-12-29; 10 facts checked: 8 confirmed, 2 corrected"
+B32-S38,facts:latitude:exact_quote,53.08417°N 8.81167°E,53°05′03″N 8°48′42″E,coordinate wording as shown on the page now
+B32-S38,facts:longitude:exact_quote,53.08417°N 8.81167°E,53°05′03″N 8°48′42″E,coordinate wording as shown on the page now
+B32-S38,facts:opened:exact_quote,12 December 1847,Opened: 12 December 1847,quote now shows what the date is
+B32-S38; B32-R43; B32-R44; B32-R45,REOPENED LIVE,https://en.wikipedia.org/wiki/Bremen_Hauptbahnhof,confirmed,"reopened live on 2026-12-29; 8 facts checked: 5 confirmed, 3 quotes corrected"
+B32-S38-P02,photos:license,CC BY-SA 2.0 Germany,This file is licensed under the Creative Commons Attribution-Share Alike 2.0 Germany license.,full licence sentence as worded on the page
+B32-S38-P02,photos:other_details,"Seated figures on two corner blocks, round key emblem, relief figures beside the clock, curved metal canopies over the doors, bicycles, market stall, yellow van","White letters HAUPTBAHNHOF along the arch; seated figures on two corner blocks, round key emblem, relief figures beside the clock, curved metal canopies over the doors, bicycles, market stall, yellow van",sign readable in the picture added
+B32-S38-P02,REOPENED LIVE,https://commons.wikimedia.org/wiki/File:Bremen_Hbf_Frontansicht.jpg,confirmed,"reopened live on 2026-12-29; photo confirmed: author, date, licence, use_status, view and description match; 2 cells completed"
+B32-S32,facts:town:source_link,https://en.wikipedia.org/wiki/Westerland_station,https://en.wikipedia.org/wiki/Westerland_(Sylt)_station,the old address redirects; final address recorded
+B32-S32,facts:country:source_link,https://en.wikipedia.org/wiki/Westerland_station,https://en.wikipedia.org/wiki/Westerland_(Sylt)_station,the old address redirects; final address recorded
+B32-S32,facts:status_today:source_link,https://en.wikipedia.org/wiki/Westerland_station,https://en.wikipedia.org/wiki/Westerland_(Sylt)_station,the old address redirects; final address recorded
+B32-S32,facts:use_today:source_link,https://en.wikipedia.org/wiki/Westerland_station,https://en.wikipedia.org/wiki/Westerland_(Sylt)_station,capital letter not on the page; final address after redirect
+B32-S32,facts:use_today:exact_quote,To the right is the car shuttle (Autozug Sylt) terminus,to the right is the car shuttle (Autozug Sylt) terminus,capital letter not on the page; final address after redirect
+B32-R34,facts:route:source_link,https://en.wikipedia.org/wiki/Westerland_station,https://en.wikipedia.org/wiki/Westerland_(Sylt)_station,quote now gives the end points; final address after redirect
+B32-R34,facts:route:exact_quote,The station lies on the Marsh Railway,Line: Marsh Railway (Westerland - Elmshorn),quote now gives the end points; final address after redirect
+B32-R34,facts:status_today:source_link,https://en.wikipedia.org/wiki/Westerland_station,https://en.wikipedia.org/wiki/Westerland_(Sylt)_station,the old address redirects; final address recorded
+B32-S32; B32-R34,REOPENED LIVE,https://en.wikipedia.org/wiki/Westerland_(Sylt)_station,confirmed,"reopened live on 2026-12-29; 6 facts checked: 4 confirmed (address updated), 2 quotes corrected"
+B32-S33,facts:status_today:year,,2026,quote now shows trains calling and the year
+B32-S33,facts:status_today:exact_quote,"It is currently operated by Deutsche Bahn, which classifies it as a category 4 station","In the 2026 timetable, the following services stop at the station:",quote now shows trains calling and the year
+B32-R36,facts:railroad:value,Rendsburg-Neumünstersche Eisenbahn,Rendsburg-Neumünstersche Eisenbahn (Neumünster to Rendsburg),the page gives this company only for the Neumünster to Rendsburg section
+B32-R36,facts:railroad:year,,1845,the page gives this company only for the Neumünster to Rendsburg section
+B32-R36,facts:railroad:exact_quote,the Rendsburg-Neumünster Railway Company (Rendsburg-Neumünstersche Eisenbahn),opened by the Rendsburg-Neumünster Railway Company (Rendsburg-Neumünstersche Eisenbahn) between Neumünster and the station then known as Rendsburg-Glacis as part of the Jutland Line (Jütlandlinie) on 18 September 1845,the page gives this company only for the Neumünster to Rendsburg section
+B32-R36,facts:opened:value,1845-09-18 (at Rendsburg),1845-09-18 (Neumünster to Rendsburg),the date is the opening of the Neumünster to Rendsburg section
+B32-R36,facts:opened:exact_quote,Opened: 18 September 1845,opened by the Rendsburg-Neumünster Railway Company (Rendsburg-Neumünstersche Eisenbahn) between Neumünster and the station then known as Rendsburg-Glacis as part of the Jutland Line (Jütlandlinie) on 18 September 1845,the date is the opening of the Neumünster to Rendsburg section
+B32-R36,railroad,Rendsburg-Neumünstersche Eisenbahn,Rendsburg-Neumünstersche Eisenbahn (Neumünster to Rendsburg),as its facts row
+B32-R36,opened,1845-09-18 (at Rendsburg),1845-09-18 (Neumünster to Rendsburg),as its facts row
+B32-S33,facts:rebuilt:exact_quote,The station's roof was renovated from 2007 to 2009,The station’s roof was renovated from 2007 to 2009,apostrophe as on the page
+B32-S33; B32-R36; B32-R37,REOPENED LIVE,https://en.wikipedia.org/wiki/Rendsburg_station,confirmed,"reopened live on 2026-12-29; 13 facts checked: 9 confirmed, 4 corrected"
+B32-S27; B32-R28; B32-R29,REOPENED LIVE,https://en.wikipedia.org/wiki/Probstzella_station,confirmed,"reopened live on 2026-12-29; 13 facts checked, all confirmed"
+B32-S34,facts:railroad:value,LBE (ran most lines around Lübeck),Lübeck-Büchener Eisenbahn (LBE),"name written out, with the sentence that ties the company to this building"
+B32-S34,facts:railroad:year,,1908,"name written out, with the sentence that ties the company to this building"
+B32-S34,facts:railroad:exact_quote,"At that time, the LBE operated most of the railway connections around Lübeck",The present station building was built in 1908 by the Lübeck-Büchener Eisenbahn (LBE),"name written out, with the sentence that ties the company to this building"
+B32-S34,railroad,LBE (ran most lines around Lübeck),Lübeck-Büchener Eisenbahn (LBE),as its facts row
+B32-S34,facts:status_today,open (checked 2026-12-28) | The station was recently modernised and completely electrified,(removed),"undated ""recently modernised"" does not show the status today; the departure board row stays"
+B32-S34,facts:exterior_materials:field,exterior_materials,rebuilt,not a material; belongs to the rebuilding history
+B32-S34,facts:exterior_materials:value,main building and train shed largely intact after the Second World War,after 1942 (station wing rebuilt in simplified form after bombing; main building and train shed largely intact),not a material; belongs to the rebuilding history
+B32-S34,facts:exterior_materials:year,,1942,not a material; belongs to the rebuilding history
+B32-S34,exterior_materials,main building and train shed largely intact after the Second World War,,the text was not a material; moved to rebuilt
+B32-S34,rebuilt,,after 1942 (station wing rebuilt in simplified form after bombing; main building and train shed largely intact),"moved from exterior_materials, with the rebuilding the page gives"
+B32-S34,facts:rebuilt,(new),"after 1942 (station wing rebuilt in simplified form after bombing; main building and train shed largely intact) | in the bombing of 29 March 1942, the passenger bridge took some hits, which partially burned out, and the station wing was rebuilt in simplified form",found on the page while rechecking
+B32-S34,facts:country,(new),"Germany | Location: Lübeck, Schleswig-Holstein Germany",found on the page while rechecking
+B32-S34,facts:latitude,(new),53.8672 | 53°52′02″N 10°40′09″E,found on the page while rechecking
+B32-S34,facts:longitude,(new),10.6692 | 53°52′02″N 10°40′09″E,found on the page while rechecking
+B32-S34,country,,Germany,empty cell filled from the reopened page
+B32-S34,latitude,,53.8672,empty cell filled from the reopened page
+B32-S34,longitude,,10.6692,empty cell filled from the reopened page
+B32-S34; B32-R38,REOPENED LIVE,https://en.wikipedia.org/wiki/L%C3%BCbeck_Hauptbahnhof,confirmed,"reopened live on 2026-12-29; 6 facts checked: 3 confirmed, 2 corrected, 1 removed, 4 added"
+B32-S01,facts:architect:exact_quote,August Orth,"The Royal reception building was designed by the renowned Berlin architect, August Orth",quote now shows his role
+B32-S01,facts:exterior_materials:exact_quote,exposed red bricks,"The Royal reception building is a rectangular, single-storey building of exposed red bricks with four towers",quote now shows which building
+B32-S01,REOPENED LIVE,https://en.wikipedia.org/wiki/Kaiserbahnhof_Halbe,confirmed,"reopened live on 2026-12-29; 8 facts checked: 6 confirmed, 2 quotes corrected"
+B32-S08,facts:latitude:exact_quote,52°57′50″N 13°45′17″E,52.9639°N 13.7548°E,coordinates as written on the page
+B32-S08,facts:longitude:value,13.7547,13.7548,coordinates as written on the page
+B32-S08,facts:longitude:exact_quote,52°57′50″N 13°45′17″E,52.9639°N 13.7548°E,coordinates as written on the page
+B32-S08,longitude,13.7547,13.7548,coordinates as written on the page
+B32-S08,facts:opened:exact_quote,5 December 1898,Opened: 5 December 1898,quote now shows what the date is
+B32-S08; B32-R07,REOPENED LIVE,https://en.wikipedia.org/wiki/Joachimsthal_Kaiserbahnhof,confirmed,"reopened live on 2026-12-29; 6 facts checked: 3 confirmed, 3 corrected"
+B32-S05,facts:station:exact_quote,"Location: Hoppegarten, Brandenburg Germany",Hoppegarten (Mark) (simply known as Hoppegarten) is a railway station located in Hoppegarten,quote now names the station
+B32-S05; B32-R05,REOPENED LIVE,https://en.wikipedia.org/wiki/Hoppegarten_(Mark)_station,confirmed,"reopened live on 2026-12-29; 7 facts checked: 6 confirmed, 1 quote corrected"
+B32-S06,facts:opened:exact_quote,October 1842,Opened: October 1842,quote now shows what the date is
+B32-S06; B32-R06,REOPENED LIVE,https://en.wikipedia.org/wiki/Hangelsberg_station,confirmed,"reopened live on 2026-12-29; 5 facts checked: 4 confirmed, 1 quote corrected"
+B32-S35,facts:opened:exact_quote,Opened: 16 July 1866; 160 years ago,Opened: 16 July 1866,"counted years dropped, they change with the calendar"
+B32-S35,facts:rebuilt,(new),"1903-06-07 (present station, fact box date) | Rebuilt: 7 June 1903",the fact box and the text of the page give different months; both kept
+B32-S35,rebuilt,1903-07-07 (present station),1903-07-07 or 1903-06-07 (present station; the source gives both dates),both dates kept
+B32-S35,summary,"The original Dammtor station opened in 1866 and the present one on 7 July 1903. It is an Art Nouveau building with a glass and steel hall, served by long-distance, regional and S-Bahn trains.","The original Dammtor station opened in 1866 and the present one in 1903; Wikipedia gives both 7 June and 7 July. It is an Art Nouveau building with a glass and steel hall, served by long-distance, regional and S-Bahn trains.",both dates kept
+B32-S35; B32-R39,REOPENED LIVE,https://en.wikipedia.org/wiki/Hamburg_Dammtor_station,confirmed,"reopened live on 2026-12-29; 8 facts checked: 7 confirmed, 1 quote corrected, 1 added"
+B32-S36,facts:station:exact_quote,terminus of the Berlin–Hamburg Railway,"Hamburger Bahnhof – Nationalgalerie der Gegenwart is the former terminus of the Berlin–Hamburg Railway in Berlin, Germany",quote now holds the station name
+B32-S36,facts:latitude,(new),52.5283 | 52°31′42″N 13°22′20″E,found on the page while rechecking
+B32-S36,facts:longitude,(new),13.3722 | 52°31′42″N 13°22′20″E,found on the page while rechecking
+B32-S36,latitude,,52.5283,empty cell filled from the reopened page
+B32-S36,longitude,,13.3722,empty cell filled from the reopened page
+B32-S36,facts:rebuilt,(new),"1944 (museum closed after bombing, other date) | Hit by Allied bombing in 1944, the museum was closed; however, most of the collection survived","the page gives 1944 for the bombing, the museum's own page 1943; both kept"
+B32-S36,rebuilt,"1904 (made an exhibition hall and transport museum); 1906 (in use as a museum, other date); 1909 and 1914-1916 (side wings); 1943 (severe war damage); 1996-11-03 (reopened as art museum)","1904 (made an exhibition hall and transport museum); 1906 (in use as a museum, other date); 1909 and 1914-1916 (side wings); 1943 (severe war damage); 1944 (museum closed after bombing, other date); 1996-11-03 (reopened as art museum)","sources disagree, both kept"
+B32-S36,summary,"The Hamburger Bahnhof opened in December 1846 as the Berlin terminus of the line from Hamburg, in a late Neoclassical design by Friedrich Neuhaus. It closed in 1884, became an exhibition hall and transport museum in 1904 (another source says 1906), was badly damaged in 1943 and reopened in 1996 as a museum of contemporary art.","The Hamburger Bahnhof opened in December 1846 as the Berlin terminus of the line from Hamburg, in a late Neoclassical design by Friedrich Neuhaus. It closed in 1884, became an exhibition hall and transport museum in 1904 (another source says 1906), was badly damaged in 1943 (Wikipedia says 1944) and reopened in 1996 as a museum of contemporary art.","sources disagree, both kept"
+B32-S36; B32-R40,REOPENED LIVE,https://en.wikipedia.org/wiki/Hamburger_Bahnhof,confirmed,"reopened live on 2026-12-29; 6 facts checked: 5 confirmed, 1 quote corrected, 3 added"
+B32-S23; B32-R27,STILL NOT REOPENED,https://en.wikipedia.org/wiki/Wei%C3%9Fenfels_station,left as it was,6 facts rows; Wikimedia refused twice on 2026-12-29 (429) and was left alone; to be checked another day
+B32-S03; B32-R04,STILL NOT REOPENED,https://en.wikipedia.org/wiki/F%C3%BCrstenberg_(Havel)_station,left as it was,4 facts rows; Wikimedia refused twice on 2026-12-29 (429) and was left alone; to be checked another day
+B32-S32-P01,STILL NOT REOPENED,https://commons.wikimedia.org/wiki/File:Bahnhof_Westerland_(Sylt).jpg,left as it was,1 photo; Wikimedia refused twice on 2026-12-29 (429) and was left alone; to be checked another day
+B32-S30-P01,STILL NOT REOPENED,https://commons.wikimedia.org/wiki/File:Schwesing-Bahnhof.jpg,left as it was,1 photo; Wikimedia refused twice on 2026-12-29 (429) and was left alone; to be checked another day

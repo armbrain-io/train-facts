@@ -1,0 +1,266 @@
+id,field,old value,new value,reason
+B36-S01,facts:status_today,open (checked 2026-12-29) | USAD - Uso Stazione ferroviaria,,undated text is not proof of present status
+B36-S01,facts:status_today,,open (checked 2026-12-29) | GENOVA PIAZZA PRINCIPE,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S01,facts:use_today,railway station | USAD - Uso Stazione ferroviaria,,undated text replaced by the live board
+B36-S01,facts:use_today,,railway station | GENOVA PIAZZA PRINCIPE,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S03,facts:status_today,open (checked 2026-12-29) | USAD - Uso stazione,,undated text is not proof of present status
+B36-S03,facts:status_today,,open (checked 2026-12-29) | LA SPEZIA CENTRALE,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S03,facts:use_today,railway station | USAD - Uso stazione,,undated text replaced by the live board
+B36-S03,facts:use_today,,railway station | LA SPEZIA CENTRALE,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S05,facts:status_today,open (checked 2026-12-29) | USAD - Uso stazione ferroviaria,,undated text is not proof of present status
+B36-S05,facts:status_today,,open (checked 2026-12-29) | MILANO CENTRALE,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S05,facts:use_today,railway station | USAD - Uso stazione ferroviaria,,undated text replaced by the live board
+B36-S05,facts:use_today,,railway station | MILANO CENTRALE,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S12,facts:status_today,,open (checked 2026-12-29) | VENEZIA S.LUCIA,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S12,status_today,,open (checked 2026-12-29),"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S12,facts:use_today,,railway station | VENEZIA S.LUCIA,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S12,use_today,,railway station,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S13,facts:status_today,,open (checked 2026-12-29) | BOLZANO,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S13,status_today,,open (checked 2026-12-29),"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S13,facts:use_today,,railway station | BOLZANO,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S13,use_today,,railway station,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S14,facts:status_today,open (checked 2026-12-29) | Uso stazione,,undated text is not proof of present status
+B36-S14,facts:status_today,,"open (checked 2026-12-29) | DAL 27 AL 30 DICEMBRE 2026 PER LAVORI DI MANUTENZIONE PROGRAMMATA NELLA STAZIONE DI TRIESTE CENTRALE, SONO PREVISTE MODIFICHE DI ORARIO","live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S14,facts:use_today,railway station | Uso stazione,,undated text replaced by the live board
+B36-S14,facts:use_today,,"railway station | DAL 27 AL 30 DICEMBRE 2026 PER LAVORI DI MANUTENZIONE PROGRAMMATA NELLA STAZIONE DI TRIESTE CENTRALE, SONO PREVISTE MODIFICHE DI ORARIO","live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S17,facts:status_today,open (checked 2026-12-29) | USAD - Uso stazione ferroviaria,,undated text is not proof of present status
+B36-S17,facts:status_today,,open (checked 2026-12-29) | FORLI',"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S17,facts:use_today,railway station | USAD - Uso stazione ferroviaria,,undated text replaced by the live board
+B36-S17,facts:use_today,,railway station | FORLI',"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S21,facts:status_today,,open (checked 2026-12-29) | LIVORNO CENTRALE,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S21,status_today,,open (checked 2026-12-29),"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S21,facts:use_today,,railway station | LIVORNO CENTRALE,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S21,use_today,,railway station,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S22,facts:status_today,,open (checked 2026-12-29) | FIRENZE SANTA MARIA NOVELLA,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S22,status_today,,open (checked 2026-12-29),"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S22,facts:use_today,,railway station | FIRENZE SANTA MARIA NOVELLA,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S22,use_today,,railway station,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S24,facts:status_today,open (checked 2026-12-29) | USAD - Uso locali di servizio alla stazione ferroviaria,,undated text is not proof of present status
+B36-S24,facts:status_today,,open (checked 2026-12-29) | SIENA,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S24,facts:use_today,railway station | USAD - Uso locali di servizio alla stazione ferroviaria,,undated text replaced by the live board
+B36-S24,facts:use_today,,railway station | SIENA,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S25,facts:status_today,open (checked 2026-12-29) | USAD - Uso stazione,,undated text is not proof of present status
+B36-S25,facts:status_today,,open (checked 2026-12-29) | GROSSETO,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S25,facts:use_today,railway station | USAD - Uso stazione,,undated text replaced by the live board
+B36-S25,facts:use_today,,railway station | GROSSETO,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S26,facts:status_today,open (checked 2026-12-29) | circa 850 treni al giorno,,undated text is not proof of present status
+B36-S26,facts:status_today,,open (checked 2026-12-29) | ROMA TERMINI,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S26,facts:use_today,railway station | circa 850 treni al giorno,,undated text replaced by the live board
+B36-S26,facts:use_today,,railway station | ROMA TERMINI,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S28,facts:status_today,open (checked 2026-12-29) | Uso stazione,,undated text is not proof of present status
+B36-S28,facts:status_today,,open (checked 2026-12-29) | TERAMO,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S28,facts:use_today,railway station | Uso stazione,,undated text replaced by the live board
+B36-S28,facts:use_today,,railway station | TERAMO,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S33,facts:status_today,,open (checked 2026-12-29) | REGGIO DI CALABRIA CENTRALE,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S33,status_today,,open (checked 2026-12-29),"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S33,facts:use_today,,railway station | REGGIO DI CALABRIA CENTRALE,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S33,use_today,,railway station,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S34,facts:status_today,open (checked 2026-12-29) | ha ultimato una importante fase di interventi,,undated text is not proof of present status
+B36-S34,facts:status_today,,open (checked 2026-12-29) | MESSINA CENTRALE,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S34,facts:use_today,railway station | ha ultimato una importante fase di interventi,,undated text replaced by the live board
+B36-S34,facts:use_today,,railway station | MESSINA CENTRALE,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S35,facts:status_today,open (checked 2026-12-29) | un piccolo museo affacciato sui binari,,undated text is not proof of present status
+B36-S35,facts:status_today,,open (checked 2026-12-29) | TAORMINA-GIARDINI,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S35,facts:use_today,railway station | un piccolo museo affacciato sui binari,,undated text replaced by the live board
+B36-S35,facts:use_today,,railway station | TAORMINA-GIARDINI,"live board of the infrastructure owner, opened 2026-12-29, replaces undated text"
+B36-S02,facts:status_today,reused (checked 2026-12-29) | Interno dell'ex sala d'aspetto (ora ristorante),,heritage register gives no date for the present use
+B36-S02,status_today,reused (checked 2026-12-29),,heritage register gives no date for the present use
+B36-S04,facts:status_today,abandoned (checked 2026-12-29) | Il bene è inutilizzato da quando,,heritage register gives no date for the disuse
+B36-S04,status_today,abandoned (checked 2026-12-29),,heritage register gives no date for the disuse
+B36-S06,facts:status_today,reused (checked 2026-12-29) | Uso: albergo,,record compiled in 2011
+B36-S06,status_today,reused (checked 2026-12-29),,record compiled in 2011
+B36-S07,facts:status_today,open (checked 2026-12-29) | Uso: stazione,,record revised in 2012; trains suspended from 7 September 2026
+B36-S07,status_today,open (checked 2026-12-29),,record revised in 2012; trains suspended from 7 September 2026
+B36-S08,facts:status_today,reused (checked 2026-12-29) | Stazione della ferrovia elettrica Voghera-Varzi (ex),,record of 2010
+B36-S08,status_today,reused (checked 2026-12-29),,record of 2010
+B36-S23,facts:status_today,reused (checked 2026-12-29) | USAD - Uso abitazione plurifamiliare,,heritage register gives no date for the present use
+B36-S23,status_today,reused (checked 2026-12-29),,heritage register gives no date for the present use
+B36-S30,facts:status_today,open (checked 2026-12-29) | Uso stazione ferroviaria,,"wrong: no trains have reached the station since 2020 (Avvenire, 2 February 2026)"
+B36-S30,status_today,open (checked 2026-12-29),,"wrong: no trains have reached the station since 2020 (Avvenire, 2 February 2026)"
+B36-S31,facts:status_today,abandoned (checked 2026-12-29) | the commencement of safety works on the complex,,newest source is of April 2024 and reports works starting
+B36-S31,status_today,abandoned (checked 2026-12-29),,newest source is of April 2024 and reports works starting
+B36-S36,facts:status_today,open (checked 2026-12-29) | USAD - Uso stazione ferroviaria,,register undated; only a list that also names stations without trains
+B36-S36,status_today,open (checked 2026-12-29),,register undated; only a list that also names stations without trains
+B36-S39,facts:status_today,"abandoned (checked 2026-12-29) | attualmente è in disuso, versa in condizioni di abbandono e degrado.",,heritage register gives no date for the disuse
+B36-S39,status_today,abandoned (checked 2026-12-29),,heritage register gives no date for the disuse
+B36-S40,facts:status_today,open (checked 2026-12-29) | USAD - Uso stazione,,register undated; no dated evidence found for this narrow-gauge station
+B36-S40,status_today,open (checked 2026-12-29),,register undated; no dated evidence found for this narrow-gauge station
+B36-S02,facts:use_today:value,restaurant,"restaurant (heritage register, undated)",present use dated by what the source shows
+B36-S02,facts:use_today:value,bar,"bar (heritage register, undated)",present use dated by what the source shows
+B36-S02,facts:use_today:value,club,"club (heritage register, undated)",present use dated by what the source shows
+B36-S02,facts:use_today:value,housing,"housing (heritage register, undated)",present use dated by what the source shows
+B36-S02,use_today,restaurant; bar; club; housing,"restaurant (heritage register, undated); bar (heritage register, undated); club (heritage register, undated); housing (heritage register, undated)",present use dated by what the source shows
+B36-S06,facts:use_today:value,hotel (main body),"hotel (main body, 2011)",present use dated by what the source shows
+B36-S06,facts:use_today:value,events hall (ground floor),"events hall (ground floor, 2011)",present use dated by what the source shows
+B36-S06,use_today,hotel (main body); events hall (ground floor); railway offices and housing (after the Second World War),"hotel (main body, 2011); events hall (ground floor, 2011); railway offices and housing (after the Second World War)",present use dated by what the source shows
+B36-S07,facts:use_today:value,railway station,"railway station (register, revised 2012)",present use dated by what the source shows
+B36-S07,use_today,railway station; passenger building lent to the local fair association (2005-2012),"railway station (register, revised 2012); passenger building lent to the local fair association (2005-2012)",present use dated by what the source shows
+B36-S23,facts:use_today:value,housing,"housing (heritage register, undated)",present use dated by what the source shows
+B36-S23,use_today,housing,"housing (heritage register, undated)",present use dated by what the source shows
+B36-S28,facts:use_today:value,goods shed used as a store; former engine shed unused,"goods shed used as a store; former engine shed unused (heritage register, 2018)",present use dated by what the source shows
+B36-S28,facts:use_today:value,goods shed used as a store; former engine shed unused,"goods shed used as a store; former engine shed unused (heritage register, 2018)",present use dated by what the source shows
+B36-S28,use_today,goods shed used as a store; former engine shed unused; railway station,"goods shed used as a store; former engine shed unused (heritage register, 2018); railway station",present use dated by what the source shows
+B36-S36,facts:use_today:value,railway station (ground floor),"railway station (ground floor; heritage register, undated)",present use dated by what the source shows
+B36-S36,facts:use_today:value,dwelling (first floor),"dwelling (floor above; heritage register, undated)",present use dated by what the source shows
+B36-S36,use_today,railway station (ground floor); dwelling (first floor),"railway station (ground floor; heritage register, undated); dwelling (floor above; heritage register, undated)",present use dated by what the source shows
+B36-S39,facts:use_today:value,building unused; passengers use metal shelters,"building unused; passengers use metal shelters (heritage register, undated)",present use dated by what the source shows
+B36-S39,use_today,building unused; passengers use metal shelters,"building unused; passengers use metal shelters (heritage register, undated)",present use dated by what the source shows
+B36-S40,facts:use_today:value,dwelling (first floor),"dwelling (floor above the ground floor; heritage register, undated)",present use dated by what the source shows
+B36-S40,facts:use_today:value,railway station,"railway station (ground floor; heritage register, undated)",present use dated by what the source shows
+B36-S40,use_today,dwelling (first floor); railway station,"dwelling (floor above the ground floor; heritage register, undated); railway station (ground floor; heritage register, undated)",present use dated by what the source shows
+B36-S27,facts:use_today:value,special events; goods traffic almost nil,"special events (2013); goods traffic almost nil (undated page, latest date 2002)",present use dated by what the source shows
+B36-S27,facts:use_today:value,special events; goods traffic almost nil,"special events (2013); goods traffic almost nil (undated page, latest date 2002)",present use dated by what the source shows
+B36-S27,facts:use_today:value,coin and stamp museum on the first floor,"coin and stamp museum on the floor above the ground floor (undated page, latest date 2002)",present use dated by what the source shows
+B36-S27,use_today,special events; goods traffic almost nil; coin and stamp museum on the first floor,"special events (2013); goods traffic almost nil (undated page, latest date 2002); coin and stamp museum on the floor above the ground floor (undated page, latest date 2002)",present use dated by what the source shows
+B36-S07,facts:use_today,,train service suspended for a year from 7 September 2026 | dal 7 settembre 2026 per un anno sarà sospesa la circolazione dei treni fra Triuggio e Villasanta,operator press release of 17 August 2026
+B36-S07,facts:use_today,,"train service suspended for a year from 7 September 2026 | alle fermate intermedie di Buttafava, Biassono Lesmo, Macherio Canonica",operator press release of 17 August 2026
+B36-S07,use_today,"railway station (register, revised 2012); passenger building lent to the local fair association (2005-2012)","train service suspended for a year from 7 September 2026; railway station (register, revised 2012); passenger building lent to the local fair association (2005-2012)",operator press release of 17 August 2026
+B36-S07,facts:country,,Italy | Stato: Italia,country line of the same record
+B36-S07,country,,Italy,country line of the same record
+B36-S08,facts:country,,Italy | Stato: Italia,country line of the same record
+B36-S08,country,,Italy,country line of the same record
+B36-S06,facts:country:exact_quote,E' la seconda ferrovia italiana dopo la Napoli-Castellamare.,Stato: Italia,"plainer quote for the country, same record"
+B36-S06,facts:country:english_translation,It is the second Italian railway after the Naples-Castellammare.,State: Italy,"plainer quote for the country, same record"
+B36-S30,facts:use_today,railway station | Uso stazione ferroviaria,,undated register entry contradicted by a newspaper of 2 February 2026
+B36-S30,facts:use_today,,no trains since 2020 during works on the line (February 2026) | L'ultimo treno è passato nel 2020,newspaper of 2 February 2026: no trains since 2020
+B36-S30,facts:use_today,,"no trains since 2020 during works on the line (February 2026) | La stazione di Campobasso, il capoluogo del Molise, da allora è interdetta al traffico ferroviario",newspaper of 2 February 2026: no trains since 2020
+B36-S30,use_today,railway station,no trains since 2020 during works on the line (February 2026),newspaper of 2 February 2026: no trains since 2020
+B36-S05,facts:opened,1931 (operator's heritage foundation); construction dated 1926 in the register | Designed by architect Ulisse Stacchini in 1931,,the foundation's page dates only the royal pavilion to 1931
+B36-S05,facts:opened:value,1931 (operator's heritage foundation); construction dated 1926 in the register,1931 (inaugurated); construction dated 1926 in the register,value follows the corrected cell
+B36-S05,facts:opened,,"1931 (inaugurated); construction dated 1926 in the register | adattato con ricca dotazione scultorea a opera del regime, venne inaugurata nel 1931",better source for the opening
+B36-S05,opened,1931 (operator's heritage foundation); construction dated 1926 in the register,1931 (inaugurated); construction dated 1926 in the register,foundation's 1931 is for the royal pavilion; regional photo archive gives the inauguration
+B36-S05,facts:exterior_materials,,"Aurisina stone (facing) | Il vasto fabbricato, rivestito di pietra d'Aurusina",found on the page opened for the date
+B36-S05,exterior_materials,reinforced concrete and marble (walls); iron and glass (roof of the sheds),reinforced concrete and marble (walls); iron and glass (roof of the sheds); Aurisina stone (facing),added from the regional photo archive
+B36-S10,facts:interior_features:exact_quote,a special waiting room,it is clearly designed to make waiting for convoys even more comfortable for first-class travellers,"longer quote from the same page, holds the word first"
+B36-S20,facts:interior_features:exact_quote,"red leather seating, mosaic-tiled walls, and curved glass panels","from the red leather seating, mosaic-tiled walls, and curved glass panels in the first-class room","longer quote from the same page, holds the word first"
+B36-S21,facts:interior_features:exact_quote,the marble flooring and wainscoting,"the first-class room is characterized by the fine stucco decorations on the sides and ceiling, the refined wall sconces, and the marble flooring and wainscoting","longer quote from the same page, holds the word first"
+B36-S21,facts:interior_features:exact_quote,the fine stucco decorations on the sides and ceiling,"the first-class room is characterized by the fine stucco decorations on the sides and ceiling, the refined wall sconces, and the marble flooring and wainscoting","longer quote from the same page, holds the word first"
+B36-S12,facts:town,,"Venezia | Stazione di Venezia Santa Lucia, Fondamenta Santa Lucia, 30121 Venezia VE, Italia",address on the cited page
+B36-S12,town,,Venezia,address on the cited page
+B36-S12,facts:country,,"Italy | Stazione di Venezia Santa Lucia, Fondamenta Santa Lucia, 30121 Venezia VE, Italia",address on the cited page
+B36-S12,country,,Italy,address on the cited page
+B36-S12,facts:architect,,"Angiolo Mazzoni (with Vallot; page has Angelo Mazzoni) | la coppia di architetti Mazzoni e Vallot diedero il via alla costruzione, che terminò solo nel 1952",named on the cited page
+B36-S12,architect,Virgilio Vallot (won the competition for the station),Virgilio Vallot (won the competition for the station); Angiolo Mazzoni (with Vallot; page has Angelo Mazzoni),named on the cited page
+B36-S12,facts:summary:value,Church and convent pulled down.,Church and convent pulled down for the earlier station building.,the clearance was for the earlier station building
+B36-S15,facts:status_today:exact_quote,sarà inaugurata nella primavera del 2027,"Attualmente, il Museo Ferroviario di Trieste Campo Marzio è in fase di restauro",quote now shows the present state (article of 10 June 2026)
+B36-S15,facts:status_today:english_translation,it will be opened in spring 2027 (as a museum station),At present the Trieste Campo Marzio railway museum is being restored (article of 10 June 2026),quote now shows the present state (article of 10 June 2026)
+B36-S15,facts:country,,Italy | Sarà aperto a Trieste il primo museo-stazione d'Italia,quote on the cited page
+B36-S15,country,,Italy,quote on the cited page
+B36-S22,facts:architect,,"Gruppo Toscano (competition winners) | Giovanni Michelucci, coordinator of the Gruppo Toscano, the collective of architects that won the competition",named on the cited page
+B36-S22,architect,Giovanni Michelucci (royal area),Gruppo Toscano (competition winners); Giovanni Michelucci (royal area),named on the cited page
+B36-S22,facts:country,,"Italy | Florenz, Italien",place line of a photo record opened in this check
+B36-S22,country,,Italy,place line of a photo record opened in this check
+B36-S26,facts:country,,"Italy | Rom, Italien",place line of a photo record opened in this check
+B36-S26,country,,Italy,place line of a photo record opened in this check
+B36-S26,facts:interior_features,"atrium of 12,000 square metres | un atrio di 12mila mq, totalmente vuoto",,"the 12,000 square metre atrium was part of the unbuilt 1939 project, not the present station"
+B36-S26,interior_features,"atrium of 12,000 square metres",,the atrium belonged to the unbuilt 1939 project
+B36-S26,build-notes:footprint_and_size,"atrium of 12,000 square metres (text source)",,unbuilt 1939 project
+B36-S26,facts:architect:year,,1925,quote that names the commission
+B36-S26,facts:architect:exact_quote,"la gigantesca cappa mazzoniana, un raro esempio di architettura futurista",fu incaricato di progettare un nuovo ampliamento,quote that names the commission
+B36-S26,facts:architect:english_translation,"the giant Mazzoni hood, a rare example of Futurist architecture","was given the job of designing a new enlargement (said of Mazzoni, 1925)",quote that names the commission
+B36-S26,facts:architect,,"Montuori Vitellozzi group (completed the station) | il gruppo Montuori Vitellozzi, avrebbero completato l'opera di Mazzoni",named on the cited page
+B36-S26,architect,Salvatore Bianchi (1867); Angiolo Mazzoni (enlargement),Salvatore Bianchi (1867); Angiolo Mazzoni (enlargement); Montuori Vitellozzi group (completed the station),named on the cited page
+B36-S27,facts:exterior_materials,,imitation travertine (railway front above the canopy) | ove è stato rivestito in finto travertino,the same page makes this exception
+B36-S27,exterior_materials,travertine (cladding),travertine (cladding); imitation travertine (railway front above the canopy),the same page makes this exception
+B36-S29,facts:use_today,stop for special tourist trains | Sul restante tratto circolano treni straordinari turistici,,undated trust page replaced by an article of 13 August 2026
+B36-S29,facts:use_today,,stop for tourist trains (August 2026) | per poi arrivare alla stazione Rivisondoli-Pescocostanzo,dated source
+B36-S29,use_today,stop for special tourist trains,stop for tourist trains (August 2026),dated by an article of 13 August 2026
+B36-R13,facts:status_today:source_link,https://fondoambiente.it/luoghi/ferrovia-isernia-sulmona,https://www.geopop.it/la-ferrovia-dei-parchi-transiberiana-dabruzzo-come-funziona-e-quali-sono-le-tappe/,dated source (13 August 2026) instead of an undated page
+B36-R13,facts:status_today:source_type,heritage trust (public nominations page),news site,dated source (13 August 2026) instead of an undated page
+B36-R13,facts:status_today:exact_quote,Sul restante tratto circolano treni straordinari turistici,permette ai viaggiatori di scoprire questa zona viaggiando su convogli anni ’30,dated source (13 August 2026) instead of an undated page
+B36-R13,facts:status_today:english_translation,Special tourist trains run on the remaining stretch,lets travellers discover this area on 1930s trains (article of 13 August 2026),dated source (13 August 2026) instead of an undated page
+B36-S31,facts:architect,Armando Giuseppe Bayard (engineer and builder of the line) | l'Ingegner Armando Giuseppe Bayard de le Vingrtie,,he engineered and built the line; no page opened names a designer of the station
+B36-S31,architect,Armando Giuseppe Bayard (engineer and builder of the line),,no source names a designer of the station
+B36-S31,facts:use_today:value,ruin with safety works begun (2024),safety works starting (April 2024),"the article speaks of the start of safety works, not of a ruin"
+B36-S31,use_today,ruin with safety works begun (2024),safety works starting (April 2024),"the article speaks of the start of safety works, not of a ruin"
+B36-S32,facts:latitude,41.0785 | GPDPY - Coordinata Y 4547612.62,,worked out from map-grid numbers whose datum the register does not state
+B36-S32,facts:longitude,15.5506 | GPDPX - Coordinata X 546249.42,,worked out from map-grid numbers whose datum the register does not state
+B36-S32,latitude,41.0785,,worked out from map-grid numbers whose datum the register does not state
+B36-S32,longitude,15.5506,,worked out from map-grid numbers whose datum the register does not state
+B36-S33,facts:interior_features:exact_quote,green leather,The seating in the waiting room is covered in green leather,fuller quote
+B36-S35,facts:country,,"Italy | Via Nazionale, 43, 98039 Villagonia ME, Italia",address on the cited page
+B36-S35,country,,Italy,address on the cited page
+B36-R09,facts:railroad:value,Rete Ferroviaria Italiana (page publisher),Rete Ferroviaria Italiana (built the station),quote now names the builder
+B36-R09,facts:railroad:exact_quote,l'unica fermata intermedia sulla linea Alta Velocità Milano – Bologna,Realizzata da RFI,quote now names the builder
+B36-R09,facts:railroad:english_translation,the only intermediate stop on the Milan-Bologna high-speed line (page of Rete Ferroviaria Italiana),Built by RFI (said of the station),quote now names the builder
+B36-R09,railroad,Rete Ferroviaria Italiana (page publisher),Rete Ferroviaria Italiana (built the station),quote on the owner page
+B36-S01-P01,photos:license,Namensnennung - Weitergabe unter gleichen Bedingungen 4.0 International (CC BY-SA 4.0),Namensnennung - Weitergabe unter gleichen Bedingungen 4.0 International,exact wording on the page; the short code was added by us
+B36-S01-P02,photos:license,Namensnennung - Weitergabe unter gleichen Bedingungen 4.0 International (CC BY-SA 4.0),Namensnennung - Weitergabe unter gleichen Bedingungen 4.0 International,exact wording on the page; the short code was added by us
+B36-S01-P03,photos:license,Namensnennung - Weitergabe unter gleichen Bedingungen 4.0 International (CC BY-SA 4.0),Namensnennung - Weitergabe unter gleichen Bedingungen 4.0 International,exact wording on the page; the short code was added by us
+B36-S22-P01,photos:license,Namensnennung - Weitergabe unter gleichen Bedingungen 4.0 International (CC BY-SA 4.0),Namensnennung - Weitergabe unter gleichen Bedingungen 4.0 International,exact wording on the page; the short code was added by us
+B36-S22-P02,photos:license,Namensnennung - Weitergabe unter gleichen Bedingungen 4.0 International (CC BY-SA 4.0),Namensnennung - Weitergabe unter gleichen Bedingungen 4.0 International,exact wording on the page; the short code was added by us
+B36-S26-P01,photos:license,Namensnennung - Weitergabe unter gleichen Bedingungen 4.0 International (CC BY-SA 4.0),Namensnennung - Weitergabe unter gleichen Bedingungen 4.0 International,exact wording on the page; the short code was added by us
+B36-S26-P02,photos:license,Namensnennung - Weitergabe unter gleichen Bedingungen 4.0 International (CC BY-SA 4.0),Namensnennung - Weitergabe unter gleichen Bedingungen 4.0 International,exact wording on the page; the short code was added by us
+B36-S26-P03,photos:license,Namensnennung - Weitergabe unter gleichen Bedingungen 4.0 International (CC BY-SA 4.0),Namensnennung - Weitergabe unter gleichen Bedingungen 4.0 International,exact wording on the page; the short code was added by us
+B36-S26-P04,photos:license,Namensnennung - Weitergabe unter gleichen Bedingungen 4.0 International (CC BY-SA 4.0),Namensnennung - Weitergabe unter gleichen Bedingungen 4.0 International,exact wording on the page; the short code was added by us
+B36-S26-P05,photos:license,Namensnennung - Weitergabe unter gleichen Bedingungen 4.0 International (CC BY-SA 4.0),Namensnennung - Weitergabe unter gleichen Bedingungen 4.0 International,exact wording on the page; the short code was added by us
+B36-S02,summary,A wooden station opened here in 1872 and was replaced in about 1940-1942 by a reinforced concrete building credited to Roberto Narducci. The former waiting room is now a restaurant.,"A wooden station opened here in 1872 and was replaced in about 1940-1942 by a reinforced concrete building credited to Roberto Narducci. The heritage register, undated, lists the former waiting room as a restaurant.","kept to what the sources show, with dates"
+B36-S04,summary,The brick station at Caselle Torinese is dated 1866 to 1868 in the heritage register. It has been unused since a new station was built.,"The brick station at Caselle Torinese is dated 1866 to 1868 in the heritage register. The register, undated, describes it as unused since a new station was built.","kept to what the sources show, with dates"
+B36-S05,summary,Milan's central station was designed by Ulisse Stacchini; the register dates construction from 1926 and the operator's foundation gives 1931. It has iron and glass train sheds and a royal room with direct access to the tracks.,Milan's central station was designed by Ulisse Stacchini; the register dates construction from 1926 and it was inaugurated in 1931. It has iron and glass train sheds and a royal room with direct access to the tracks.,"kept to what the sources show, with dates"
+B36-S06,summary,"This terminus of the Milan-Monza line was built to Giulio Sarti's design from 1839 and is dated 1840 in the regional register, which calls the line the second Italian railway. It later held railway offices and housing and is now a hotel with an events hall.","This terminus of the Milan-Monza line was built to Giulio Sarti's design from 1839 and is dated 1840 in the regional register, which calls the line the second Italian railway. It later held railway offices and housing, and was a hotel with an events hall in 2011.","kept to what the sources show, with dates"
+B36-S07,summary,"The station entered service on 14 October 1911 on the Monza-Molteno line. It is a brick building with a pantile roof, and the passenger building was lent to the local fair association.","The station entered service on 14 October 1911 on the Monza-Molteno line. It is a brick building with a pantile roof, and trains there were suspended for a year from 7 September 2026.","kept to what the sources show, with dates"
+B36-S12,summary,"The church and convent of Santa Lucia were pulled down to make way for the station. The present rationalist building was finished in 1952, after Virgilio Vallot won a competition for it.","The church and convent of Santa Lucia were pulled down to make way for the earlier station building. The present rationalist building was finished in 1952, after Virgilio Vallot won a competition for it.","kept to what the sources show, with dates"
+B36-S23,summary,"The engineer Giuseppe Pianigiani was given the job of designing the Siena end of the Siena-Empoli railway in 1846; critics found its goods sheds, offices and platforms too cramped. The three-storey plastered brick building is now housing.","The engineer Giuseppe Pianigiani was given the job of designing the Siena end of the Siena-Empoli railway in 1846; critics found its goods sheds, offices and platforms too cramped. The register, undated, lists the three-storey plastered brick building as housing.","kept to what the sources show, with dates"
+B36-S26,summary,"The first Termini was built in 1867 to a design by Salvatore Bianchi. The new station, with its canopy called the ""dinosaur"", was inaugurated on 20 December 1950.","An earlier Termini was built in 1867 to a design by Salvatore Bianchi. The new station, with its canopy called the ""dinosaur"", was inaugurated on 20 December 1950.","kept to what the sources show, with dates"
+B36-S28,summary,"Teramo opened in 1884 and was meant to be a through station, but the line on to L'Aquila was never completed. Its goods shed survives as a store.","Teramo opened in 1884 and was meant to be a through station, but the line on to L'Aquila was never completed. The register lists its goods shed as a store.","kept to what the sources show, with dates"
+B36-S30,summary,Campobasso opened on 5 August 1883 and was set on fire by the last German soldiers left in the city. It was rebuilt between 1949 and 1960 with exposed red brick.,"Campobasso opened on 5 August 1883 and was set on fire by the last German soldiers left in the city. It was rebuilt between 1949 and 1960 with exposed red brick, and has had no trains since 2020 because of works on the line.","kept to what the sources show, with dates"
+B36-S31,summary,"This was the Naples end of the line inaugurated on 3 October 1839, which a heritage trust page calls the first Italian railway. Brick-faced pillars survive, and safety works on the ruin began in 2024.","This was the Naples end of the line inaugurated on 3 October 1839, which a heritage trust page calls the first Italian railway. Brick-faced pillars survive, and the start of safety works on the complex was reported in April 2024.","kept to what the sources show, with dates"
+B36-S39,summary,"The Reali Ferrovie Sarde put up this building when the line joined the two Gallura ports in 1883. It is now abandoned, and passengers use metal shelters.","The Reali Ferrovie Sarde put up this building when the line joined the two Gallura ports in 1883. The register, undated, describes it as abandoned, with metal shelters for passengers.","kept to what the sources show, with dates"
+B36-S40,summary,"The original building, a two-storey centre with single-storey wings, was replaced in works of 1954-1958. The register lists the ground floor as a station and the first floor as a dwelling.","The original building, a two-storey centre with single-storey wings, was replaced in works of 1954-1958. The register, undated, lists the ground floor as a station and the floor above as a dwelling.","kept to what the sources show, with dates"
+B36-S01,11 facts from the national heritage register,kept,kept,"NOT REOPENED: the register page (sigecweb.beniculturali.it) opened only as a file download, and its sister site had refused the browser"
+B36-S02,15 facts from the national heritage register,kept,kept,"NOT REOPENED: the register page (sigecweb.beniculturali.it) opened only as a file download, and its sister site had refused the browser"
+B36-S03,11 facts from the national heritage register,kept,kept,"NOT REOPENED: the register page (sigecweb.beniculturali.it) opened only as a file download, and its sister site had refused the browser"
+B36-S04,10 facts from the national heritage register,kept,kept,"NOT REOPENED: the register page (sigecweb.beniculturali.it) opened only as a file download, and its sister site had refused the browser"
+B36-S05,11 facts from the national heritage register,kept,kept,"NOT REOPENED: the register page (sigecweb.beniculturali.it) opened only as a file download, and its sister site had refused the browser"
+B36-S11,10 facts from the national heritage register,kept,kept,"NOT REOPENED: the register page (sigecweb.beniculturali.it) opened only as a file download, and its sister site had refused the browser"
+B36-S14,14 facts from the national heritage register,kept,kept,"NOT REOPENED: the register page (sigecweb.beniculturali.it) opened only as a file download, and its sister site had refused the browser"
+B36-S17,11 facts from the national heritage register,kept,kept,"NOT REOPENED: the register page (sigecweb.beniculturali.it) opened only as a file download, and its sister site had refused the browser"
+B36-S23,10 facts from the national heritage register,kept,kept,"NOT REOPENED: the register page (sigecweb.beniculturali.it) opened only as a file download, and its sister site had refused the browser"
+B36-S24,14 facts from the national heritage register,kept,kept,"NOT REOPENED: the register page (sigecweb.beniculturali.it) opened only as a file download, and its sister site had refused the browser"
+B36-S25,11 facts from the national heritage register,kept,kept,"NOT REOPENED: the register page (sigecweb.beniculturali.it) opened only as a file download, and its sister site had refused the browser"
+B36-S28,10 facts from the national heritage register,kept,kept,"NOT REOPENED: the register page (sigecweb.beniculturali.it) opened only as a file download, and its sister site had refused the browser"
+B36-S30,12 facts from the national heritage register,kept,kept,"NOT REOPENED: the register page (sigecweb.beniculturali.it) opened only as a file download, and its sister site had refused the browser"
+B36-S32,4 facts from the national heritage register,kept,kept,"NOT REOPENED: the register page (sigecweb.beniculturali.it) opened only as a file download, and its sister site had refused the browser"
+B36-S33,12 facts from the national heritage register,kept,kept,"NOT REOPENED: the register page (sigecweb.beniculturali.it) opened only as a file download, and its sister site had refused the browser"
+B36-S36,13 facts from the national heritage register,kept,kept,"NOT REOPENED: the register page (sigecweb.beniculturali.it) opened only as a file download, and its sister site had refused the browser"
+B36-S38,12 facts from the national heritage register,kept,kept,"NOT REOPENED: the register page (sigecweb.beniculturali.it) opened only as a file download, and its sister site had refused the browser"
+B36-S39,12 facts from the national heritage register,kept,kept,"NOT REOPENED: the register page (sigecweb.beniculturali.it) opened only as a file download, and its sister site had refused the browser"
+B36-S40,12 facts from the national heritage register,kept,kept,"NOT REOPENED: the register page (sigecweb.beniculturali.it) opened only as a file download, and its sister site had refused the browser"
+B36-R01,1 facts from the national heritage register,kept,kept,"NOT REOPENED: the register page (sigecweb.beniculturali.it) opened only as a file download, and its sister site had refused the browser"
+B36-R06,4 facts from the national heritage register,kept,kept,"NOT REOPENED: the register page (sigecweb.beniculturali.it) opened only as a file download, and its sister site had refused the browser"
+B36-R11,1 facts from the national heritage register,kept,kept,"NOT REOPENED: the register page (sigecweb.beniculturali.it) opened only as a file download, and its sister site had refused the browser"
+B36-R14,1 facts from the national heritage register,kept,kept,"NOT REOPENED: the register page (sigecweb.beniculturali.it) opened only as a file download, and its sister site had refused the browser"
+B36-R18,4 facts from the national heritage register,kept,kept,"NOT REOPENED: the register page (sigecweb.beniculturali.it) opened only as a file download, and its sister site had refused the browser"
+B36-R20,3 facts from the national heritage register,kept,kept,"NOT REOPENED: the register page (sigecweb.beniculturali.it) opened only as a file download, and its sister site had refused the browser"
+B36-S18,facts:station; R10 opened,kept,kept,"sanmarinopertutti.com timed out twice in the browser; text confirmed only in a stored copy; the date is also on sharry.land, opened"
+B36-S15,closed,kept,kept,disagreement: a Flickr caption gives 1959 for the end of trains and names Robert Seelig as architect; captions not used
+B36-S27,opened,kept,kept,"disagreement: a Flickr caption gives 2 October 1934, which the Holy See page gives as the handover of the line"
+B36-S16,exterior_materials,kept,kept,"italia.it says modules of 25 portals, the owner page says repeats of 19; both opened"
+B36-S32,status_today,,,only an infrastructure owner list that also names stations without trains; left empty
+B36-S05,documents read as a fetched copy,kept,kept,"PDF or press release confirmed through a page fetch, not in the browser"
+B36-S06,documents read as a fetched copy,kept,kept,"PDF or press release confirmed through a page fetch, not in the browser"
+B36-S09,documents read as a fetched copy,kept,kept,"PDF or press release confirmed through a page fetch, not in the browser"
+B36-S10,documents read as a fetched copy,kept,kept,"PDF or press release confirmed through a page fetch, not in the browser"
+B36-S18,documents read as a fetched copy,kept,kept,"PDF or press release confirmed through a page fetch, not in the browser"
+B36-S20,documents read as a fetched copy,kept,kept,"PDF or press release confirmed through a page fetch, not in the browser"
+B36-S22,documents read as a fetched copy,kept,kept,"PDF or press release confirmed through a page fetch, not in the browser"
+B36-S34,documents read as a fetched copy,kept,kept,"PDF or press release confirmed through a page fetch, not in the browser"
+B36-S37,documents read as a fetched copy,kept,kept,"PDF or press release confirmed through a page fetch, not in the browser"
+B36-S03-P01,photo page,kept,kept,not reopened in this check (DO NOT USE; 8 others spot-checked and matched)
+B36-S07-P01,photo page,kept,kept,not reopened in this check (DO NOT USE; 8 others spot-checked and matched)
+B36-S08-P01,photo page,kept,kept,not reopened in this check (DO NOT USE; 8 others spot-checked and matched)
+B36-S12-P01,photo page,kept,kept,not reopened in this check (DO NOT USE; 8 others spot-checked and matched)
+B36-S13-P01,photo page,kept,kept,not reopened in this check (DO NOT USE; 8 others spot-checked and matched)
+B36-S14-P01,photo page,kept,kept,not reopened in this check (DO NOT USE; 8 others spot-checked and matched)
+B36-S16-P01,photo page,kept,kept,not reopened in this check (DO NOT USE; 8 others spot-checked and matched)
+B36-S16-P02,photo page,kept,kept,not reopened in this check (DO NOT USE; 8 others spot-checked and matched)
+B36-S16-P03,photo page,kept,kept,not reopened in this check (DO NOT USE; 8 others spot-checked and matched)
+B36-S20-P01,photo page,kept,kept,not reopened in this check (DO NOT USE; 8 others spot-checked and matched)
+B36-S20-P02,photo page,kept,kept,not reopened in this check (DO NOT USE; 8 others spot-checked and matched)
+B36-S20-P03,photo page,kept,kept,not reopened in this check (DO NOT USE; 8 others spot-checked and matched)
+B36-S21-P01,photo page,kept,kept,not reopened in this check (DO NOT USE; 8 others spot-checked and matched)
+B36-S24-P01,photo page,kept,kept,not reopened in this check (DO NOT USE; 8 others spot-checked and matched)
+B36-S32-P01,photo page,kept,kept,not reopened in this check (DO NOT USE; 8 others spot-checked and matched)
+B36-S33-P01,photo page,kept,kept,not reopened in this check (DO NOT USE; 8 others spot-checked and matched)
+B36-S34-P01,photo page,kept,kept,not reopened in this check (DO NOT USE; 8 others spot-checked and matched)
+B36-S35-P01,photo page,kept,kept,not reopened in this check (DO NOT USE; 8 others spot-checked and matched)

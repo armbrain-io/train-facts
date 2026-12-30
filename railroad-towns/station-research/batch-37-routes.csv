@@ -1,0 +1,20 @@
+route_id,route,railroad,station_ids,towns,opened,closed,status_today
+B37-R01,Linha do Norte (terminus Lisboa Santa Apolónia),,B37-S14; B37-S18; B37-S09; B37-S13,Lisbon (Lisboa); Aveiro; Vila Nova de Gaia,1856-10-28 (first journey from Lisbon); 1863-06-08 (Vila Nova de Gaia terminus),,open (checked 2026-12-29)
+B37-R02,Linha do Minho (Porto - Valença),,B37-S03; B37-S04; B37-S05,Porto; Viana do Castelo; Caminha,1875-05-21 (Campanhã-Nine),,open (checked 2026-12-29)
+B37-R03,Ramal de Braga (Braga branch),,B37-S06,Braga,1875-05-21,,open (checked 2026-12-29)
+B37-R04,Linha do Douro (Ermesinde - Pocinho; formerly to Barca d'Alva),,B37-S01; B37-S02,Pinhão; Tua,1879 (Régua); 1880 (Pinhão); 1887-12-09 (through service Porto-Salamanca by Barca d'Alva),Pocinho-Barca d'Alva section (line was longer until 1988),open (checked 2026-12-29)
+B37-R05,Linha do Tâmega (Livração - Arco de Baúlhe),,B37-S07,Arco de Baúlhe,,,
+B37-R06,"Linha do Vouga (Espinho - Viseu, with the Aveiro branch)",,B37-S08; B37-S09,Macinhata do Vouga; Aveiro,1914-02-05 (whole line inaugurated),1990 (Viseu - Espinho line),open in part (checked 2026-12-29)
+B37-R07,Linha da Beira Alta (Figueira da Foz - Vilar Formoso),,B37-S11,Guarda,1882-08-03 (official inauguration),,open (Guarda - Vilar Formoso in the timetable; checked 2026-12-29)
+B37-R08,Linha da Beira Baixa (Abrantes - Covilhã - Guarda),,B37-S12; B37-S11,Castelo Branco; Guarda,1891 (Abrantes-Covilhã); 1893-05-11 (Covilhã-Guarda),"Covilhã-Guarda section (2009, since reopened)",open (checked 2026-12-29)
+B37-R09,Linha de Cascais (Lisbon Cais do Sodré - Cascais),Sociedade Estoril (until 1976); CP (from 1976),B37-S16,Lisbon (Lisboa),1894-09-04 (completed to Cais do Sodré),,open (checked 2026-12-29)
+B37-R10,Alcântara-Terra - Cacém (Linha do Oeste) with the Sintra branch,,B37-S17,Lisbon (Lisboa),1887-04-02,,
+B37-R11,Coimbra-B - Coimbra (Estação Nova),,B37-S10,Coimbra,1884 (branch finished),2025-01-12 (date given in the notice of 10 January 2025),closed (2025)
+B37-R12,Ramal de Cáceres (Torre das Vargens - Beirã),,B37-S20,Beirã (Marvão),1880-06-06,2012-08,
+B37-R13,Madrid - Ciudad Real,Compañía de los Caminos de Hierro de Ciudad Real a Badajoz,B37-S22,Madrid,,,
+B37-R14,"Ferrocarril del Urola (Urola railway, Urretxu to the port of Zumaia)",Diputación Provincial de Gipuzkoa,B37-S29,Azpeitia,1920-1926 (built),,
+B37-R15,Ferrocarril Vasco-Navarro (Vitoria - Estella section),,B37-S30,Antoñana,1927,1967-12-31,closed (greenway) (checked 2026-12-29)
+B37-R16,Ponferrada - Villablino,Minero Siderúrgica de Ponferrada (MSP),B37-S33,Ponferrada,1919,1980 (passenger trains); 2014 (end of freight),
+B37-R17,La Fuente de San Esteban - La Fregeneda - Barca d'Alva,,B37-S34,La Fuente de San Esteban,1887-12-08,1985-01-01,
+B37-R18,"Linares - Campo Real (Puente Genil), the ""Oil Train"" line",Compañía de los Ferrocarriles Andaluces,B37-S39,Martos,1893 (Martos),1985-01-01,
+B37-R19,Linares - Almería,Compañía de los Caminos de Hierro del Sur de España,B37-S38; B37-S40,Linares; Almería,1895 (section to Almería); 1899 (Almería joined to the rest of Spain by rail),,

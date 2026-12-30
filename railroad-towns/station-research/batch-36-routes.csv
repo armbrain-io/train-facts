@@ -1,0 +1,21 @@
+route_id,route,railroad,station_ids,towns,opened,closed,status_today
+B36-R01,Torino - Genova line,,B36-S01,Genova,,,
+B36-R02,Milano - Monza line,Società Mediterranea (1899),B36-S06,Milano,,,
+B36-R03,Monza - Molteno line,Società Anonima per le Ferrovie della Brianza Centrale,B36-S07,Biassono,1911 (built 1907-1911),,
+B36-R04,Voghera - Varzi electric railway,,B36-S08,Voghera,,,
+B36-R05,Valle Brembana railway,,B36-S09; B36-S10,San Pellegrino Terme; San Pellegrino Terme,,,
+B36-R06,Calalzo - Cortina - Dobbiaco line (Dolomites railway),,B36-S11,Cortina d'Ampezzo,1916 (for war needs),1964,demolished (checked 2026-12-29)
+B36-R07,Verona - Bolzano line,,B36-S13,Bolzano,about the middle of the 19th century,,
+B36-R08,Trieste Campo Marzio - Villa Opicina line via Rozzol,,B36-S15,Trieste,,,
+B36-R09,Milano - Bologna high-speed line,Rete Ferroviaria Italiana (built the station),B36-S16,Reggio Emilia,,,open (checked 2026-12-29)
+B36-R10,Rimini - San Marino railway,,B36-S18; B36-S19,San Marino; Borgo Maggiore,1932-06-12,1944,reused (950 metres open for a heritage railcar since 29 June 2026) (checked 2026-12-29)
+B36-R11,Siena - Empoli line,,B36-S23,Siena,,,
+B36-R12,Vatican railway (Roma San Pietro - Città del Vaticano),Ferrovie dello Stato (builder),B36-S27,Vatican City,1932-03 (first test locomotive); 1934-10-02 (handed over),,
+B36-R13,Sulmona - Isernia line,,B36-S29,Rivisondoli,1892 (Sulmona - Cansano),2011 (regular trains Sulmona - Castel di Sangro),reused (tourist trains only) (checked 2026-12-29)
+B36-R14,Napoli - Benevento - Campobasso - Termoli line,,B36-S30,Campobasso,,,
+B36-R15,Napoli - Portici railway,,B36-S31,Napoli,1839-10-03,,
+B36-R16,Avellino - Rocchetta Sant'Antonio line,,B36-S32,Rocchetta Sant'Antonio,1895 (built from 1889),2010,
+B36-R17,Messina - Catania line,,B36-S35,Taormina,,,
+B36-R18,Palermo - Marsala - Trapani line,Società Anonima per la Ferrovia Sicula Occidentale,B36-S36,Palermo,1880-06-01 (first section); 1881-06-04 (whole line),,
+B36-R19,Palermo - Agrigento - Porto Empedocle line,"Fondazione FS Italiane (tourist service, from 2014)",B36-S37,Porto Empedocle,1874-11-01 (Comitini - Porto Empedocle); 1876-12 (whole line),,reused (tourist trains on the end section from 2014) (checked 2026-12-29)
+B36-R20,Olbia - Golfo Aranci line,Compagnia Reale delle Ferrovie Sarde,B36-S39,Golfo Aranci,1883,,
