@@ -19,7 +19,7 @@ One table per kind of batch CSV, named `<folder>_<kind>`. The main `batch-NN.csv
 | Folder | Tables |
 |---|---|
 | railroad-news | `railroad_news_` + `events`, `facts`, `reports`, `pictures`, `writing_notes`, `check` |
-| railroad-news lookups | `railroad_news_index_` + `classification`, `companies`, `people`, `places`, `problems`; `railroad_news_pictures_found` |
+| railroad-news lookups | `railroad_news_index_` + `classification`, `companies`, `people`, `places`, `problems`, `locations`; `railroad_news_pictures_found` |
 | engines-and-cars | `engines_and_cars_` + `events` (the engines and cars), `facts`, `pictures`, `build_notes`, `check`, `index` |
 | people-and-rivals | `people_and_rivals_` + `people`, `companies`, `deals`, `facts`, `pictures`, `character_notes` (no `events`) |
 | railroad-towns | `railroad_towns_` + `events` (the stations), `facts`, `pictures`, `build_notes`, `routes` |
@@ -29,6 +29,8 @@ One table per kind of batch CSV, named `<folder>_<kind>`. The main `batch-NN.csv
 | the build itself | `load_problems` |
 
 View `playable`: one row for each news record, with its card and article (empty if not written yet). `card_stale` or `article_stale` is 1 if the record changed after the card or article was written.
+`playable.latitude` and `playable.longitude` use the news record's own coordinates when it has them, and otherwise the coordinates from `railroad_news_index_locations`.
+That lookup is built by `railroad-news/tools/place_stories.py` from the GeoNames cities list (https://www.geonames.org/), which is used under Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
 Not loaded: templates, plans, leads, progress files and decisions.
 

@@ -20,6 +20,7 @@ EXTRAS = {
     "railroad-news/index/people.csv": "railroad_news_index_people",
     "railroad-news/index/places.csv": "railroad_news_index_places",
     "railroad-news/index/problems.csv": "railroad_news_index_problems",
+    "railroad-news/index/locations.csv": "railroad_news_index_locations",
     "railroad-news/pictures/pictures-found.csv": "railroad_news_pictures_found",
     "engines-and-cars/index.csv": "engines_and_cars_index",
 }
@@ -39,15 +40,22 @@ STORY_COLS = ["storyline_id", "kind", "title", "premise", "link_basis", "record_
               "source_hash"] + ITEM_TAIL
 CHAPTER_COLS = ["storyline_id", "chapter_order", "record_id", "card_id", "beat"] + ITEM_TAIL
 
-# One row per news record even if an id, card or article is repeated.
-PLAYABLE = """create view playable as
-select e.id as record_id, e.event_date, e.place, e.country, e.railroad, e.event_type, e.killed, e.injured,
+def playable_sql(has_locations):
+    """Latitude and longitude: the news record's own figures, then the locations lookup."""
+    if has_locations:
+        lat, lon = "coalesce(e.latitude, l.latitude)", "coalesce(e.longitude, l.longitude)"
+        join = "\nleft join railroad_news_index_locations l on l.record_id = e.id"
+    else:
+        lat, lon, join = "e.latitude", "e.longitude", ""
+    return f"""create view playable as
+select e.id as record_id, e.event_date, e.place, e.country, {lat} as latitude, {lon} as longitude,
+  e.railroad, e.event_type, e.killed, e.injured,
   e.summary, e.how_it_ended, e.batch, e.source_file, e.source_status,
   c.card_id, c.title as card_title, c.setup, c.what_really_happened, c.sensitive,
   case when c.card_id is not null then c.source_hash is not e.record_hash end as card_stale,
   a.article_id, a.masthead, a.issue_date, a.headline, a.body, a.notice,
   case when a.article_id is not null then a.source_hash is not e.record_hash end as article_stale
-from railroad_news_events e
+from railroad_news_events e{join}
 left join cards c on c.rowid = (select min(rowid) from cards where record_id = e.id)
 left join articles a on a.rowid = (select min(rowid) from articles where record_id = e.id)
 where e.id is not null"""
@@ -292,7 +300,7 @@ class Builder:
                     self.con.execute(f'create index "ix_{table}_{c}" on "{table}" ("{c}")')
         self.con.execute("create table load_problems (source_file text, problem text)")
         self.con.executemany("insert into load_problems values (?,?)", self.problems)
-        self.con.execute(PLAYABLE)
+        self.con.execute(playable_sql("railroad_news_index_locations" in self.tables))
 
 
 def build(out=DEFAULT_OUT):
