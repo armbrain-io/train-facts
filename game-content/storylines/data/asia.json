@@ -384,19 +384,17 @@
  {
   "storyline_id": "SL-asia-05",
   "kind": "campaign",
-  "title": "From Khargpur to Perambur: Four Strikes on India's Railways",
-  "premise": "A fine and a transfer order, a workshop walk-out, and jobs cut by the dozen: between 1927 and 1936 Indian railwaymen stop work four times in these records, twice on the Bengal-Nagpur. The player learns how a dispute about a few names can empty a workshop of thousands.",
-  "link_basis": "All four are strikes of Indian railwaymen; 155-001 and 155-003 are both on the Bengal-Nagpur Railway, and 155-003 and 155-004 are both over men cut from the workforce. No record says one strike caused another.",
+  "title": "From Khargpur to Perambur: Three Strikes on India's Railways",
+  "premise": "A fine and a transfer, a workshop walk-out, and jobs cut by the dozen: between 1927 and 1936 Indian railwaymen stop work three times in these records, twice on the Bengal-Nagpur. The player learns how a dispute about a few names can empty a workshop of thousands.",
+  "link_basis": "All three are strikes of Indian railwaymen; 155-001 and 155-003 are both on the Bengal-Nagpur Railway, and 155-003 and 155-004 are both over men cut from the workforce. No record says one strike caused another.",
   "record_ids": [
    "155-001",
-   "155-002",
    "155-004",
    "155-003"
   ],
-  "source_status": "unchecked",
+  "source_status": "checked",
   "source_hash": {
-   "155-001": "3c11633449",
-   "155-002": "7cf07c9d9e",
+   "155-001": "bc442da5c2",
    "155-004": "22a534da39",
    "155-003": "ee35981e5f"
   },
@@ -405,22 +403,16 @@
     "order": 1,
     "record_id": "155-001",
     "card_id": "EC-155-001",
-    "beat": "Wagon-shop men at Khargpur walk out after a union branch secretary is ordered to transfer and fined. Crowds try to stop trains, police fire two rounds and 16 injuries are reported. Game hook: cancel the fine today and look weak, or stand firm while the yard fills."
+    "beat": "Wagon-shop men at Khargpur walk out after their union branch secretary is transferred and fined a day's pay. They go back when the fine is cancelled, then strike again on the 11th. Strikers try to stop the line by force, police fire two rounds and 16 men are hurt. Game hook: cancel the fine and look weak, or stand firm while the yard fills."
    },
    {
     "order": 2,
-    "record_id": "155-002",
-    "card_id": "EC-155-002",
-    "beat": "About 20,000 men strike, most from the workshops at Parel, Matunga, Jhansi and Manmad. Nearly 5,000 go back the next day, then the Jhansi men walk out again. Game hook: settle shop by shop with different terms, or make one offer to all and wait."
-   },
-   {
-    "order": 3,
     "record_id": "155-004",
     "card_id": "EC-155-004",
     "beat": "The Commons hears that some 7,800 workmen of the Perambur and other shops are on strike over 93 men cut the year before. Game hook: work is short. Share it out in shorter weeks for everybody, or keep full weeks for those who remain."
    },
    {
-    "order": 4,
+    "order": 3,
     "record_id": "155-003",
     "card_id": "EC-155-003",
     "beat": "A strike on the Bengal-Nagpur over the reduction of 27 men grows to about 30,000. Passenger trains run on while goods traffic falls to between 50 and 80 per cent of normal. Game hook: find places for the few, or pay for a strike by the many."
@@ -457,76 +449,6 @@
   ]
  },
  {
-  "storyline_id": "SL-asia-06",
-  "kind": "recurring-character",
-  "title": "Elephants on the Line",
-  "premise": "From India to Siam and the Malay Peninsula, elephants meet the railway and do not give way. One is pushed along the track, one charges, one herd raids a station and one bull simply stands there. The player lays track through country that already has owners.",
-  "link_basis": "Each record tells of elephants on or beside a railway. Different lines and lands, and no record links the animals. Three carry no event date, so they come first, in order of first report.",
-  "record_ids": [
-   "179-002",
-   "179-001",
-   "179-004",
-   "141-001"
-  ],
-  "source_status": "unchecked",
-  "source_hash": {
-   "179-002": "10286b4b38",
-   "179-001": "1f134baa27",
-   "179-004": "09ec06044a",
-   "141-001": "60f9ad74b9"
-  },
-  "chapters": [
-   {
-    "order": 1,
-    "record_id": "179-002",
-    "card_id": "EC-179-002",
-    "beat": "A mail train on the Bengal and Nagpore hits a wild elephant, and the engine and first five carriages leave the rails. The elephant is found dead below the bank; nobody aboard is hurt. The report dates from 1894. Game hook: slow the night mail through the jungle, or clear a wide strip beside the track."
-   },
-   {
-    "order": 2,
-    "record_id": "179-001",
-    "card_id": "EC-179-001",
-    "beat": "Near Ban Klap in Siam an elephant ignores the whistle and charges the morning train. It is killed, the engine is derailed, and the tusks vanish before anyone can collect them. Game hook: spend your time finding the missing ivory, or let it go and get the line open by dark."
-   },
-   {
-    "order": 3,
-    "record_id": "179-004",
-    "card_id": "EC-179-004",
-    "beat": "Wild elephants raid a station in the Malay Peninsula and wreck the stationmaster's kitchen while the staff watch from the trees. One carries off the weighing machine and drops it on the track. Game hook: move the station, build a ditch around it, or stop storing anything that smells of supper."
-   },
-   {
-    "order": 4,
-    "record_id": "141-001",
-    "card_id": "EC-141-001",
-    "beat": "A bull elephant stands on the railway near Teluk Anson and will not give way. The account says the same train had earlier killed a calf there. Game hook: wait until he leaves and miss the steamer, or back the train away and plan a crossing place for the herd."
-   }
-  ],
-  "recurring": [
-   {
-    "name": "Bengal and Nagpore Railway",
-    "real": true,
-    "note": "The line in 179-002."
-   },
-   {
-    "name": "Grey Matriarch",
-    "real": false,
-    "note": "Invented for the game; not in any record. A fictional elephant who leads the herd in the player's own district and remembers how the railway has treated it."
-   }
-  ],
-  "ending_hooks": [
-   "The Elephant Crossing: you leave gaps in the fences and slow each train; the herd passes and so do you.",
-   "The Long Way Round: a costly detour spares the forest and gives travellers a view they pay to see.",
-   "The Siege: you fence the whole line, and every wet season part of the fence comes down."
-  ],
-  "invented": [
-   "title",
-   "premise",
-   "beats",
-   "ending_hooks",
-   "fictional characters"
-  ]
- },
- {
   "storyline_id": "SL-asia-07",
   "kind": "campaign",
   "title": "An Island Reaches for the Mainland",
@@ -543,11 +465,11 @@
    "74-012",
    "74-013"
   ],
-  "source_status": "unchecked",
+  "source_status": "checked",
   "source_hash": {
    "74-003": "37091fe85d",
    "74-004": "37283f6c5d",
-   "74-005": "74e77e7a99",
+   "74-005": "57e8ce2307",
    "74-006": "2cc6286d29",
    "74-008": "f5b5e0e67f",
    "74-009": "95777ad1f0",
@@ -572,7 +494,7 @@
     "order": 3,
     "record_id": "74-005",
     "card_id": "EC-74-005",
-    "beat": "The railway reaches Woodlands, where a steam ferry crosses to Johor. The whole trip takes about 80 minutes. Game hook: the ferry sets your timetable. Buy a second boat, or hold every train until the slow one comes in."
+    "beat": "The railway reaches Woodlands, where a steam ferry crosses to Johor. The ride from Singapore station to Woodlands takes about 80 minutes. Game hook: the ferry sets your timetable. Buy a second boat, or hold every train until the slow one comes in."
    },
    {
     "order": 4,

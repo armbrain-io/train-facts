@@ -221,68 +221,6 @@
   ]
  },
  {
-  "storyline_id": "SL-europe-04",
-  "kind": "recurring-character",
-  "title": "The Great Western Against the Elements",
-  "premise": "Wind, sleep and rain take turns with the young Great Western. A gale moves carriages with no engine, a driver asleep runs past the end of the open line, and a wet cutting comes down on Christmas Eve. The tone darkens from comedy to disaster as the player learns that nature keeps no timetable.",
-  "link_basis": "All three records name the Great Western Railway between 1838 and 1841. They are separate mishaps; no record links their causes.",
-  "record_ids": [
-   "31-008",
-   "32-002",
-   "32-004"
-  ],
-  "source_status": "unchecked",
-  "source_hash": {
-   "31-008": "6e9b4f53d4",
-   "32-002": "523ff336f5",
-   "32-004": "2a77a863df"
-  },
-  "chapters": [
-   {
-    "order": 1,
-    "record_id": "31-008",
-    "card_id": "EC-31-008",
-    "beat": "On a Monday morning two carriages are found well away from Maidenhead, one of the places being Slough. The Spectator says the wind carried them there in the gale. Game hook: a cheap warning. Buy chocks and a night watch for every siding, or laugh it off and save the money."
-   },
-   {
-    "order": 2,
-    "record_id": "32-002",
-    "card_id": "EC-32-002",
-    "beat": "A train runs past the end of the open line at Faringdon Road with its driver asleep. One person is killed and four are hurt. Game hook: your crews are tired and the new section is nearly ready. Shorten the shifts and delay the works, or put a barrier and a lamp at the railhead."
-   },
-   {
-    "order": 3,
-    "record_id": "32-004",
-    "card_id": "EC-32-004",
-    "beat": "After heavy rain a train runs into a landslide in Sonning Cutting on Christmas Eve. The usual count is eight dead and seventeen hurt. Game hook: it is raining on your own deepest cutting tonight. Stop the trains until daylight, or send a man ahead with a lantern."
-   }
-  ],
-  "recurring": [
-   {
-    "name": "Great Western Railway",
-    "real": true,
-    "note": "The company in all three records."
-   },
-   {
-    "name": "Old Mercy Pratley",
-    "real": false,
-    "note": "Invented for the game; not in any record. A weather-wise crossing keeper whose forecasts are right just often enough to matter."
-   }
-  ],
-  "ending_hooks": [
-   "The Lantern Patrol: men walk every cutting after rain; wages rise and one slide is caught in time.",
-   "The Weather Desk: you hire a forecaster and lose trade on days when the storm never comes.",
-   "The Gamble: you run through the rain all winter, and the last night is settled by a single roll."
-  ],
-  "invented": [
-   "title",
-   "premise",
-   "beats",
-   "ending_hooks",
-   "fictional characters"
-  ]
- },
- {
   "storyline_id": "SL-europe-05",
   "kind": "recurring-character",
   "title": "The Holland Iron Railway: Water, Bridges and Red Signals",
@@ -375,14 +313,14 @@
    "171-005",
    "171-006"
   ],
-  "source_status": "unchecked",
+  "source_status": "checked",
   "source_hash": {
    "171-001": "aff77ff905",
    "171-002": "dbd4dc763f",
    "171-003": "2c4bcd671e",
    "171-004": "642de26d9e",
    "171-005": "3884954b76",
-   "171-006": "2bd2c08254"
+   "171-006": "6576daa4c5"
   },
   "chapters": [
    {
@@ -605,19 +543,17 @@
   "storyline_id": "SL-europe-09",
   "kind": "campaign",
   "title": "The Hot Summer of 1911: Troops on the Line",
-  "premise": "A walk-out stops trains in the Midlands and the North in August 1911 and soldiers guarding the line at Llanelly open fire. In September two goods men in Dublin refuse a load of timber and another strike spreads to Limerick, Waterford and Cork. The player faces a season in which the smallest order can stop a network.",
-  "link_basis": "Four railway strikes and clashes of August to October 1911. 153-001 names the national strike of 153-002, and 153-011 ends the Irish strike of 153-010. No record says the British strike caused the Irish one.",
+  "premise": "A walk-out stops trains in the Midlands and the North in August 1911 and soldiers guarding the line at Llanelly open fire. In October the Irish railway strike ends in defeat: the company takes back its locomotive men and nine in ten of the rest, and keeps the new hands. The player faces a season in which a stoppage ends on the company's terms.",
+  "link_basis": "Three records of railway strikes and clashes from August to October 1911. 153-001 names the national strike of 153-002, and 153-011 records the end of an Irish railway strike. No record here says the British strike caused the Irish one.",
   "record_ids": [
    "153-002",
    "153-001",
-   "153-010",
    "153-011"
   ],
   "source_status": "unchecked",
   "source_hash": {
    "153-002": "81fc10fae5",
    "153-001": "71ba074eb3",
-   "153-010": "f944ba5390",
    "153-011": "3c63471dac"
   },
   "chapters": [
@@ -635,23 +571,12 @@
    },
    {
     "order": 3,
-    "record_id": "153-010",
-    "card_id": "EC-153-010",
-    "beat": "Two goods men at Kingsbridge will not touch timber from a Dublin firm whose workers are on strike, and the whole goods department follows them out. Within days Limerick, Waterford and Cork are affected. Game hook: leave one load on the platform, or insist that every parcel moves."
-   },
-   {
-    "order": 4,
     "record_id": "153-011",
     "card_id": "EC-153-011",
     "beat": "The Irish strike ends in defeat. The company offers to take back all its locomotive men and nine in ten of the rest, and keeps its new hands. A bakers' strike leaves Dublin's poor short of bread. Game hook: decide who gets the last jobs, and whether your first trains carry flour or paying freight."
    }
   ],
   "recurring": [
-   {
-    "name": "Great Southern and Western Railway",
-    "real": true,
-    "note": "Scene of the Kingsbridge walk-out, 153-010."
-   },
    {
     "name": "Major Brownlow Stuart",
     "real": true,
