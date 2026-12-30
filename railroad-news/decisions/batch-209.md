@@ -5,3 +5,5 @@
 - 209-004: the page calls the founders tramway fans; no town is quoted.
 - 209-010: the page dates the sale 5 November and the journey 7 November 1981.
 - Left out: the 1879 Siemens electric line (already 44-003); the April 2025 lake-shore collapse at Katwijk (one page only, not checked).
+
+- 2026-12-29 evening: added 209-016 to 040. Own-site pages: Brussels tram museum, Munich (the operator's magazine), Flåm (the operator's site). Others are third-party pages because no own page was found; lokalhistoriewiki could not be read (robots rules) and was not retried.
