@@ -125,6 +125,26 @@ class RealData(Base):
             want = "checked" if gc.batch_status(unit) == "done" else "unchecked"
             self.assertEqual(self.q("select distinct source_status from railroad_news_events where batch=?", unit), [(want,)])
 
+    def test_locations_name_real_records(self):
+        self.assertIn("railroad_news_index_locations", self.counts)
+        real = {r[0] for r in self.q("select id from railroad_news_events")}
+        ids = [r[0] for r in self.q("select record_id from railroad_news_index_locations")]
+        self.assertTrue(ids)
+        self.assertFalse([i for i in ids if i not in real])
+        bad = []
+        for rid, lat, lon in self.q(
+                "select record_id, latitude, longitude from railroad_news_index_locations"):
+            if lat is None and lon is None:
+                continue
+            try:
+                la, lo = float(lat), float(lon)
+            except (TypeError, ValueError):
+                bad.append(rid)
+                continue
+            if lat is None or lon is None or not (-90 <= la <= 90 and -180 <= lo <= 180):
+                bad.append(rid)
+        self.assertFalse(bad)
+
     def test_playable(self):
         self.assertEqual(self.counts["playable"], self.q("select count(id) from railroad_news_events")[0][0])
         for kind in ("card", "article"):
