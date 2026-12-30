@@ -1,1 +1,65 @@
 id,field,old value,new value,reason
+RS-145-001,country (quote),"the company had a plant located in Ridgway, Pennsylvania","a plant located in Ridgway, Pennsylvania",quote trimmed to text confirmed
+RS-145-001,summary,An unpowered steel wedge plow built by Russell in 1936 and pushed by a locomotive. It is 44 ft 8 in long and has fold-out wing plows.,"An unpowered steel wedge plow built by Russell in 1936 for clearing snow off the track. It is 44 ft 8 in long, weighs 84,000 lb and was designed to be pushed by a locomotive.",summary stated things no fact supports
+RS-145-002,summary,"A Lima-built steam rotary snow plow of 1949 with its steam engine inside a streamlined body. It weighs 303,000 lb and had to be pushed by a locomotive.","A Lima-built steam rotary snow plow of 1949, 56 ft 10 in long and weighing 303,000 lb. It is not self-propelled and was designed to be pushed by a locomotive.",summary stated things no fact supports
+RS-145-004,power,two-cylinder steam engine,two-cylinder steam engine; not self-propelled,page states it
+RS-145-004,power (fact),,not self-propelled,added from opened page
+RS-145-004,retired (quote),It was retired once larger cranes became available,larger cranes became available with the creation of Burlington Northern,quote did not mention Burlington Northern
+RS-145-005,power,steam,"steam; crane body on a flat car, towed",page shows how it is moved
+RS-145-005,power (fact),,crane body on a flat car,added from opened page
+RS-145-005,power (fact),,towed,added from opened page
+RS-145-006,record,Denver & Salt Lake 10300 120-ton steam derrick,,no opened page shows whether this crane lacked its own traction; wrecking cranes of this kind were built both ways
+RS-145-009,record,Canadian National 250-ton Industrial-Brownhoist diesel crane 50387,,no opened page shows whether this crane lacked its own traction; wrecking cranes of this kind were built both ways
+RS-145-019,record,Soo Line X-3 60-ton steam wrecking crane,,no opened page shows whether this crane lacked its own traction; wrecking cranes of this kind were built both ways
+RS-145-020,record,Central Railroad of New Jersey No. 5 150-ton wreck crane,,no opened page shows whether this crane lacked its own traction; wrecking cranes of this kind were built both ways
+RS-145-008,record,Canadian Northern steam wrecking crane 50127 (63017),,"self-propelled: the museum page says ""It was self-propelled and powered by a vertical steam boiler inside the cab."""
+RS-145-007,survivors_today (quote),Henry Ford Museum of American Innovation,From the Collections of The Henry Ford. Gift of CP Rail.,old quote not on the page
+RS-145-007,name (fact),,No. 400850,added from opened page
+RS-145-011,railroad (fact),Alberta and Great Waterways Railway; NAR from 1929,Alberta and Great Waterways Railway,one fact per quote
+RS-145-011,railroad (fact),,NAR from 1929,added from opened page
+RS-145-012,summary,"A Jordan spreader built in 1951 for spreading ballast. CSX delivered it to the B&O museum in 1993, and it wears its original look again.","A Jordan spreader, a maintenance car designed to spread ballast, built in 1951 by the O.F. Jordan Company. It is at the B&O Railroad Museum, cosmetically restored to match its original appearance.",summary stated things no fact supports
+RS-145-012,power,,none for travel; Jordan spreaders are pushed by locomotives,shows no own traction
+RS-145-012,power (fact),,none for travel; Jordan spreaders are pushed by locomotives,added from opened page
+RS-145-018,power,air-operated wings and flanger,air-operated side wings; no traction of its own (Jordan spreaders are pushed),flanger wording is only in page metadata; traction added
+RS-145-018,power (fact),air-operated wings and flanger,air-operated side wings,flanger wording is only in page metadata
+RS-145-018,power (quote),A flanger mounted underneath to plow between the rails is actuated by air.,The side wings are air-operated and they can be operated from inside the cab for plowing and ditching.,flanger wording is only in page metadata
+RS-145-018,power (fact),,no traction of its own (Jordan spreaders are pushed),added from opened page
+RS-145-018,summary,A Jordan spreader built in 1916 and bought by the Lake Superior Terminal & Transfer in 1940. Its side wings and the flanger under it work by air.,"A Jordan spreader built in 1916 and bought by the Lake Superior Terminal & Transfer from Butler Brothers Company in 1940. Its side wings are worked by air from inside the cab, for plowing and ditching.",flanger wording removed
+RS-145-013,survivors_today (quote),The Dynamometer Car,The entirety of the recording device is displayed alongside a video presentation,old quote not seen on page
+RS-145-013,summary,A dynamometer car built in 1929 with instruments from Baldwin Locomotive Works. It recorded train and locomotive performance and housed its crew.,A dynamometer car built in 1929 with instruments provided by Baldwin Locomotive Works. It recorded train and locomotive performance.,summary stated things no fact supports
+RS-145-014,power (fact),,pushed by three or four locomotives,added from opened page
+RS-145-014,power,locomotive-type steam engine for the plow wheel,locomotive-type steam engine for the plow wheel; pushed by three or four locomotives,page states it
+RS-145-015,power (quote),one or more locomotives push it,The plow itself is not self-propelled – one or more locomotives push it.,fuller quote
+RS-145-016,power (fact),,pushed by a locomotive,added from opened page
+RS-145-016,power (fact),two steam cylinders for the blade; pushed by a locomotive,two steam cylinders for the blade,one fact per quote
+RS-145-016,fuel_or_current (quote),An oil fired steam boiler,An oil fired steam boiler and two steam cylinders inside the carbody power the blade.,fuller quote
+RS-145-016,summary,An oil-fired steam rotary plow built by American Locomotive Co. in November 1912. It became Union Pacific 051 in 1936 and was retired in 1971.,An oil-fired steam rotary plow built by American Locomotive Co. in November 1912 for the Oregon Short Line. It needs a locomotive to push it and was retired in 1971.,summary stated things no fact supports
+RS-145-017,power,,none; pushed by one or more steam locomotives,page states it
+RS-145-017,power (fact),,none; pushed by one or more steam locomotives,added from opened page
+RS-145-017,other_names,,BCG&A 3 (before 1935),"page: ""BCG&A #3 was renumbered #1 in 1935"""
+RS-145-021,retired,,1965,page states it
+RS-145-021,retired (fact),,1965,added from opened page
+RS-145-021,summary,A steam rotary snowplow built by Cooke in November 1898 with builder's number 55. The Park Service says it is the only survivor known to have worked on railroads east of the Mississippi.,A steam rotary snowplow built by Cooke in November 1898 with builder's number 55 and retired in 1965. The Park Service calls it the only surviving steam rotary snowplow known to have been used on railroads east of the Mississippi.,closer to source
+RS-145-022,power,steam as built; converted in 1970 with an electric motor in the body; large electric motor (after conversion),steam as built; converted in 1970 and given a large electric motor in the body; pushed by locomotives,wording matched to page
+RS-145-022,power (fact),steam as built; converted in 1970 with an electric motor in the body,last steam unit converted to diesel in 1970,value did not match quote
+RS-145-022,power (fact),large electric motor (after conversion),large electric motor in the body (after conversion),value did not match quote
+RS-145-022,power (fact),,pushed by locomotives,added from opened page
+RS-145-023,capacity,test weight 65000 (unit not printed),,a test weight is not a capacity and no unit is printed
+RS-145-023,capacity (fact),test weight 65000 (unit not printed),,a test weight is not a capacity and no unit is printed
+RS-145-023,summary,"A short scale test car built by American Car & Foundry in 1916 with a test weight of 65,000. Cars like it were used to calibrate railroad car scales.","A 17 ft 3 in scale test car built by American Car & Foundry in 1916 and weighing 25,800 lb. It is at the Illinois Railway Museum, under restoration.",summary stated things no fact supports
+RS-145-024,retired,after a derailment; year not stated,,wrong: the derailment came before the 1926 conversion
+RS-145-024,retired (fact),after a derailment; year not stated,,wrong: the derailment came before the 1926 conversion
+RS-145-024,railroad,Northern Pacific Railway; built for the Grand Trunk Railway; first owner Grand Trunk Railway,Northern Pacific Railway (as tool car); first owner Grand Trunk Railway,duplicate wording removed
+RS-145-024,railroad (fact),Northern Pacific Railway; built for the Grand Trunk Railway,Northern Pacific Railway (as tool car),wording
+RS-145-024,first_built,about 1912 (as a boxcar); tool car 1926; rebuilt 1926,about 1912 (as a boxcar); rebuilt as tool car 1926,duplicate wording removed
+RS-145-024,first_built (fact),about 1912 (as a boxcar); tool car 1926,about 1912 (as a boxcar),fuller quote
+RS-145-024,first_built (quote),circa 1912,Built by Canadian Car and Foundry circa 1912,fuller quote
+RS-145-024,first_built (fact),rebuilt 1926,rebuilt as tool car 1926,fuller quote
+RS-145-024,first_built (quote),in 1926,refit by the NP shops in 1926 as a scale test tool car,fuller quote
+RS-145-024,summary,A Grand Trunk boxcar of about 1912 that Northern Pacific shops rebuilt in 1926 as a tool car. It carried the tools for repairing rail car scales.,A Grand Trunk boxcar of about 1912 that Northern Pacific shops refitted in 1926 as a tool car. It carried tools for servicing and repairing rail car scales.,closer to source
+RS-145-010,name,Northern Alberta Railways Russell all-steel snowplow (CNR 55245),Russell all-steel snowplow of 1952 for the NAR (CNR 55245),no opened page expands NAR
+RS-145-010,name (fact),Northern Alberta Railways Russell all-steel snowplow (CNR 55245),Russell all-steel snowplow of 1952 for the NAR (CNR 55245),no opened page expands NAR
+RS-145-010,railroad,Northern Alberta Railways (NAR),NAR (as printed),no opened page expands NAR
+RS-145-010,railroad (fact),Northern Alberta Railways (NAR),NAR (as printed),no opened page expands NAR
+RS-145-010,summary,An all-steel snowplow built in 1952 by Russell for Northern Alberta Railways. It has wing elevators and ice diggers and became CNR 55245 after the 1981 merger.,An all-steel snowplow built in 1952 by Russell Car and Snowplow Company for the NAR. It has wing elevators and ice diggers and was numbered 55245 after the NAR joined CNR in 1981.,no opened page expands NAR
+RS-145-012,name (quote),B&O No. B-29 Jordan Spreader,"The B&O No. B-29 is a “Jordan Spreader,”",old quote not seen on cited page

@@ -1,1 +1,62 @@
 id,field,old value,new value,reason
+RS-146-002,retired quote,År 1915 överlämnade den sedan länge avställda vagnen till museet.,år 1915 överlämnade den sedan länge avställda vagnen till museet.,quote made literal
+RS-146-002,survivors_today quote,År 1915 överlämnade den sedan länge avställda vagnen till museet.,år 1915 överlämnade den sedan länge avställda vagnen till museet.,quote made literal
+RS-146-002,maker quote,Kristinehamns mekaniska verkstad.,men troligare Kristinehamns mekaniska verkstad.,page says this maker is more likely
+RS-146-002,maker fact,or Kristinehamns mekaniska verkstad (uncertain),more likely Kristinehamns mekaniska verkstad (uncertain),page says this maker is more likely
+RS-146-002,maker,"traditionally Kockums Mekaniska Verkstad, Malmö (uncertain); or Kristinehamns mekaniska verkstad (uncertain)","traditionally Kockums Mekaniska Verkstad, Malmö (uncertain); more likely Kristinehamns mekaniska verkstad (uncertain)",page weighs the two makers
+RS-146-002,railroad quote,Bredsjö Degerfors Järnväg (BDJ) BC nr 9 (1885-1914),Vikern-Möckelns Järnväg (VMJ) utan nr (1874-1885),old quote did not show the first owner
+RS-146-002,railroad fact added,,"Bredsjö-Degerfors Järnväg (BDJ), 1885-1914",split so each quote supports its value
+RS-146-002,summary,"A blue 802 mm gauge coach of 1874, only 4,600 mm long, with cushioned sofas in one class and wooden benches in the other. It was laid up long before it went to the railway museum in 1915.","A combined first and second class 802 mm gauge coach of 1874, 4,600 mm long. The museum page gives Kockums as the traditional maker but thinks Kristinehamn more likely, and the coach was laid up long before it went to the museum in 1915.",color and seating had no fact; maker disagreement added
+RS-146-003,maker fact added,,"AG für Fabrikation von Eisenbahnbedarf, Berlin (also printed on the page)",page names two makers; both kept
+RS-146-003,maker,"AG Norddeutsche Fabrik für Eisenbahn-Betriebs-Material, Berlin","AG Norddeutsche Fabrik für Eisenbahn-Betriebs-Material, Berlin; AG für Fabrikation von Eisenbahnbedarf, Berlin (also printed on the page)",both maker names kept
+RS-146-003,summary,"A German-built mail-sorting coach, 8,900 mm long, delivered to the Swedish State Railways from 1874. No. 612 ran until 1934 and then went to the Postal Museum before returning to the railway museum.","A mail-sorting coach, 8,900 mm long, delivered to the Swedish State Railways from 1874; the museum page gives two different German maker names. No. 612 ran until 1934 and is in the railway museum collection.",maker disagreement added; unsupported detail cut
+RS-146-006,capacity quote,"Postavdelningen upptog cirka 10 av vagnens 16 meters längd, knappt 30 kvadratmeter","Postavdelningen upptog cirka 10 av vagnens 16 meters längd, knappt 30 kvadratmeter",spelling as on page
+RS-146-006,summary,A 16 metre bogie coach built by Ljunggrens in Kristianstad in 1902 for mail and luggage. It was rebuilt in 1942 for mail only and stayed in use until 1971.,"A 16 metre coach built by Ljunggrens in Kristianstad in 1902 for mail and luggage, one of 21. It was classed DFo1 until 1942 and stayed in use until 1971.",bogies and rebuild to mail only had no fact
+RS-146-008,summary,"A welded steel second-class coach built in 1944 and later turned into a couchette coach with 48 lying places or 64 seats. It weighs 43 tonnes, is 23,500 mm long and was allowed 160 km/h.","A second-class coach built in 1944 and later turned into a couchette coach with 48 lying places or 64 seats. It weighs 43 tonnes, is 23,500 mm long and was allowed 160 km/h.",welded steel had no fact
+RS-146-009,name,"SJ DFo33 post coach of the 1950s, later DF40 (No. 4682)","SJ DFo33 post coach of 1947-57, later DF40 (No. 4682)","class bought 1947-1957, not only in the 1950s"
+RS-146-009,name quote,köpte SJ 31 stycken postvagnar littera DFo33.,Åren 1947-1957 köpte SJ 31 stycken postvagnar littera DFo33.,full sentence
+RS-146-009,number_built quote,köpte SJ 31 stycken postvagnar littera DFo33.,Åren 1947-1957 köpte SJ 31 stycken postvagnar littera DFo33.,full sentence
+RS-146-009,first_built fact added,,1947-1957 (class bought over these years),class dates on page
+RS-146-009,first_built,1957 (No. 4682),1957 (No. 4682); 1947-1957 (class bought over these years),class dates added
+RS-146-009,last_built fact added,,1957,class dates on page
+RS-146-009,last_built,,1957,class dates on page
+RS-146-009,summary,"A 23,500 mm long mail coach on MD12 bogies; the Swedish State Railways bought 31 of class DFo33. Kalmar Verkstad built No. 4682 in 1957, and it passed to the railway museum after being laid up in 1996.","A 23,500 mm long mail coach of a class of 31 that the Swedish State Railways bought in 1947-1957. Kalmar Verkstad built No. 4682 in 1957, and it passed to the railway museum after being laid up in 1996.",bogie type had no fact; class years added
+RS-146-011,name quote,Vognene DFo 937-939 ble brukt i dagtoget fra 1909.,"Til Bergenstogene ble det anskaffet tre DFovogner fra Skabo i 1907, DFo type 4 nr. 937-939.",quote shows the type
+RS-146-011,summary,Three mail and luggage coaches built by Skabo in 1907 for the Bergen Line day train. They had an 18 square metre mail section and gained a sick compartment in 1933-34.,"Three mail and luggage coaches bought from Skabo in 1907 for the Bergen Line trains, used in the day train from 1909. They had an 18 square metre mail section.",sick compartment of 1933-34 had no fact
+RS-146-012,retired fact added,,in use on the Dovre Line until 1954-55,end of Dovre Line use on page
+RS-146-012,retired fact,No. 18009 stored by 1971,No. 18009 stored at Drammen station in 1971,wording as source
+RS-146-012,retired,No. 18009 stored by 1971,No. 18009 stored at Drammen station in 1971; in use on the Dovre Line until 1954-55,both facts
+RS-146-014,kind quote,Vogn 18107 er en postvogn,18107 hører hjemme i en serie på 14 postvogner bygget i perioden 1914-22.,literal quote seen
+RS-146-014,retired quote,inntil den ble utrangert i 1969,ble utrangert i 1969,literal quote seen
+RS-146-014,country quote,ble satt inn i de nyetablerte natttogene på Dovrebanen,satt inn i de nyetablerte natttogene på Dovrebanen,literal quote seen
+RS-146-014,railroad quote,ble satt inn i de nyetablerte natttogene på Dovrebanen,satt inn i de nyetablerte natttogene på Dovrebanen,literal quote seen
+RS-146-014,what_it_pulled quote,ble satt inn i de nyetablerte natttogene på Dovrebanen,satt inn i de nyetablerte natttogene på Dovrebanen,literal quote seen
+RS-146-014,number_built fact added,,one of a series of 14 post coaches built 1914-22 (other source),sources disagree; both kept
+RS-146-014,number_built,"3 of this type (Nos. 787, 18106, 18107)","3 of this type (Nos. 787, 18106, 18107); one of a series of 14 post coaches built 1914-22 (other source)",both counts kept
+RS-146-014,retired fact added,,Dovre Line use until 1954-55 (history article),sources disagree; both kept
+RS-146-014,retired fact added,,"1992 (museum record, after later use as a lodging coach)",sources disagree; both kept
+RS-146-014,retired,1969 (No. 18107),"1969 (No. 18107); Dovre Line use until 1954-55 (history article); 1992 (museum record, after later use as a lodging coach)",all dates kept
+RS-146-014,summary,"A mail-only coach about 20 metres long and a little over 30 tonnes, built by Skabo in 1922 for the Dovre Line night trains. Three sorting staff worked in it, and No. 18107 is preserved by the Norwegian postal museum.","A mail coach about 20 metres long and a little over 30 tonnes, built by Skabo in 1922 for the Dovre Line night trains; one source counts three of the type, another a series of 14. Its withdrawal is dated 1969 or 1992, another article ends Dovre Line use in 1954-55, and No. 18107 is now with the Postal Museum.",staff had no fact; disagreements stated
+RS-146-016,summary,"Norway's first three steel mail coaches, delivered by Skabo in 1942 for the trains by way of Kornsjø. They ran through to Gothenburg until the 1959 timetable change, and No. 21303 was withdrawn in 1985.","The first three steel mail coaches, delivered by Skabo in 1942 for the trains by way of Kornsjø. They ran to Gothenburg until the 1959 timetable change, and No. 21303 was withdrawn in 1985.","""Norway's"" and ""through"" not in the quote"
+RS-146-020,first_built fact,1931-34 (new bodies),"1931-34 (new bodies, whole programme)",clearer
+RS-146-020,first_built fact,1898 (production date shown for the museum's coach),1898 (production date the museum shows; matches the old frames),page explains the date
+RS-146-020,first_built fact added,,"1932 (new bodies of Nos. 163 and 333, on frames from 1898-1899)",page explains the mixed dates
+RS-146-020,first_built,1931-34 (new bodies); 1898 (production date shown for the museum's coach),"1931-34 (new bodies, whole programme); 1898 (production date the museum shows; matches the old frames); 1932 (new bodies of Nos. 163 and 333, on frames from 1898-1899)",mixed dates explained
+RS-146-020,maker quote,Skabo jernbanevognfabrik,"Nr. 163 og 333 fikk ny vognkasse bygget av Skabo i 1932, bygget på rammer fra 1898-1899.",quote shows what Skabo built
+RS-146-020,maker fact,Skabo jernbanevognfabrik,Skabo Jernbanevognfabrik (new bodies),quote shows what Skabo built
+RS-146-020,maker,Skabo jernbanevognfabrik,Skabo Jernbanevognfabrik (new bodies),quote shows what Skabo built
+RS-146-020,retired fact,1949 on the Vestfold Line; No. 163 sold to the Sulitjelma Railway in 1962,No. 163 sold to the Sulitjelma Railway in 1962,split
+RS-146-020,retired fact added,,1949 on the Vestfold Line (Nos. 163 and 333),split so each quote supports its value
+RS-146-020,retired,1949 on the Vestfold Line; No. 163 sold to the Sulitjelma Railway in 1962,No. 163 sold to the Sulitjelma Railway in 1962; 1949 on the Vestfold Line (Nos. 163 and 333),split
+RS-146-020,summary,"A more modern narrow gauge coach body put on an underframe about 30 years old, for the main trains of the Røros and Vestfold lines. No. 163 ran on the Vestfold Line until 1949 and was sold to the Sulitjelma Railway in 1962.","A narrow gauge coach given a new body by Skabo in 1932 on a frame from 1898-1899, part of a 1931-34 programme for the main narrow gauge trains; the museum page shows 1898 as its production date. Nos. 163 and 333 ran on the Vestfold Line until 1949, and No. 163 was sold to the Sulitjelma Railway in 1962.",mixed dates explained
+RS-146-021,retired fact added,,last dining coach on the Bergen Line ran on 29 December 1995,summary needed a fact
+RS-146-021,retired,1996 (the remaining coaches),1996 (the remaining coaches); last dining coach on the Bergen Line ran on 29 December 1995,fact added
+RS-146-022,first_built quote,var ferdig 1. juni 1962.,var ferdig 1. juni 1962 og ble seks dager senere brukt i Nordlandsbanens åpningstog.,quote made literal
+RS-146-022,summary,"A royal coach for standard gauge built by Strømmens Værksted and finished on 1 June 1962. It is 23.5 metres long and 3.1 metres wide, with limed oak panels in the saloon and walnut in the royal bedrooms.","A royal coach for standard gauge built by Strømmens Værksted and finished on 1 June 1962. It is 23.5 metres long and 3.1 metres wide, and was used for royal journeys in Norway, Sweden and Denmark for over 40 years.",panels had no fact
+RS-146-023,first_built fact,1937 (No. 18149; the type was built over 28 years),1937 (No. 18149),split
+RS-146-023,first_built fact added,,type built over 28 years,28 years had no quote
+RS-146-023,first_built,1937 (No. 18149; the type was built over 28 years),1937 (No. 18149); type built over 28 years,quote added
+RS-146-024,survivors_today fact added,,part of the Valtteri heritage train,links the car to the train
+RS-146-024,survivors_today fact added,,train restored for the 2012 railway jubilee,supports summary
+RS-146-024,survivors_today,In the Finnish Railway Museum's heritage trains (page checked 2026-12-30),In the Finnish Railway Museum's heritage trains (page checked 2026-12-30); part of the Valtteri heritage train; train restored for the 2012 railway jubilee,facts added
+RS-146-024,summary,"A saloon car built in 1927 for the private use of the Finnish industrialist Walter Ahlström, known locally as the million coach. It was restored for the Valtteri heritage train of 2012.","A saloon car built in 1927 for the private use of Walter Ahlström. It is now part of the Valtteri heritage train, which was restored for the 2012 jubilee of the Finnish railways.",nickname and occupation had no fact
