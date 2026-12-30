@@ -181,3 +181,6 @@
 - RS-017-005: "passenger car (kitchen car)" is now "passenger car".
 - RS-017-013: "passenger car (sleeping car)" is now "passenger car".
 - RS-017-014: "passenger car (sleeping car)" is now "passenger car".
+
+## View labels (2026-12-30 08:17 CST)
+- 5 side pictures had no allowed view. The view is left empty and the description says "Side view; which side is not proved."

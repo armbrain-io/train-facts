@@ -131,3 +131,6 @@
 - RS-093-032 (pictures): The Commons caption says 74 people; the record gives 60.
 - RS-093-032 (pictures): Up to two pictures were taken per type; views not listed here were not looked for one by one.
 - RS-093-032 (pictures): Caption of picture 1 says the coaches carry 74 people; the record says 60. The record value is kept.
+
+## View labels (2026-12-30 08:17 CST)
+- 5 side pictures had no allowed view. The view is left empty and the description says "Side view; which side is not proved."

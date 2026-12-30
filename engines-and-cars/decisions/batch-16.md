@@ -241,3 +241,6 @@
 - RS-016-027: "passenger car (sleeper)" is now "passenger car".
 - RS-016-031: "passenger car (mail)" is now "passenger car".
 - RS-016-034: "passenger car (sleeper)" is now "passenger car".
+
+## View labels (2026-12-30 08:17 CST)
+- 3 side pictures had no allowed view. The view is left empty and the description says "Side view; which side is not proved."

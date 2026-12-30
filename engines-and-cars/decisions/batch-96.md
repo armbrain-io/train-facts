@@ -113,3 +113,6 @@
 - RS-096-031: The CAF project page redirected to a page with no Auckland data.
 - RS-096-031: searched, none found: front, side, cab, interior, drawing
 - RS-096-032: dropped. Ordered type, none built: the guide covers types first built for Australia or New Zealand and does not allow an ordered one; first train due mid 2028.
+
+## View labels (2026-12-30 08:17 CST)
+- 2 side pictures had no allowed view. The view is left empty and the description says "Side view; which side is not proved."

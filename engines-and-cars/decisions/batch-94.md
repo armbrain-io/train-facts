@@ -168,3 +168,6 @@
 - RS-094-032: CLW dates the first WAP7 to 10 May 2000, Wikipedia says 1999; CLW is used
 - RS-094-032 (pictures): A second file named WAP7 (No 30066) shows a WAP5 and was moved to RS-094-031.
 - RS-094-032 (pictures): At most two pictures were taken per type; views not listed here were not looked for one by one.
+
+## View labels (2026-12-30 08:17 CST)
+- 4 side pictures had no allowed view. The view is left empty and the description says "Side view; which side is not proved."

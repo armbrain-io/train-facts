@@ -133,3 +133,6 @@
 ## Kind label (2026-12-26 08:45 CST)
 
 - Eight rows were labeled "railcar and multiple unit (electric)". They now read "railcar and multiple unit".
+
+## View labels (2026-12-30 08:17 CST)
+- 16 side pictures had no allowed view. The view is left empty and the description says "Side view; which side is not proved."

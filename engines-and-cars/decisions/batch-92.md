@@ -157,3 +157,6 @@
 - RS-092-029: Papers Past pages were not opened after others on that site showed a bot check.
 - RS-092-029: searched, none found: all views
 - RS-092-029 (pictures): Wikimedia Commons only: the listing of New Zealand electric locomotives and a search for Stockton, Ngakawau and Millerton. Westport coal pictures found there show ships by caption. No picture confirmed as this type.
+
+## View labels (2026-12-30 08:17 CST)
+- 3 side pictures had no allowed view. The view is left empty and the description says "Side view; which side is not proved."

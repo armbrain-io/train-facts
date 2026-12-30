@@ -126,3 +126,8 @@ RS-093-021,looks.lights_and_couplers,Gangway with a closed black cover; oval buf
 RS-093-025,looks.interior_layout,"Restaurant car: long tables with rounded ends and metal rails down both sides of a middle aisle, seats along the walls, ceiling fan","Restaurant car: long tables with rounded ends and metal rails down both sides of a middle aisle, seats along the walls, fan high on the end wall",the fan is on the end wall in the picture
 RS-093-030,looks.lights_and_couplers,Gangway off-center on 80301; side buffers; cables on the end,Gangway; side buffers; cables on the end,an off-center gangway cannot be proved from the angle of the picture
 RS-093-032,pictures.decisions,,"note added: caption of P01 says 74 people, record says 60",disagreement recorded; no value changed
+RS-093-004-P01,view,side (left or right not proved),,"not an allowed view; the vehicle has no proved front, so left or right is not guessed"
+RS-093-013-P02,view,side (left or right not proved),,"not an allowed view; the vehicle has no proved front, so left or right is not guessed"
+RS-093-029-P01,view,side (left or right not proved),,"not an allowed view; the vehicle has no proved front, so left or right is not guessed"
+RS-093-029-P02,view,side (left or right not proved),,"not an allowed view; the vehicle has no proved front, so left or right is not guessed"
+RS-093-032-P02,view,side (left or right not proved),,"not an allowed view; the vehicle has no proved front, so left or right is not guessed"
