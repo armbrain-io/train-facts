@@ -5,3 +5,6 @@
 ## Checking (2026-12-30 09:20 CST)
 - Railway Gazette refused the browser, so facts resting on it were re-sourced or removed (006, 008-011).
 - RS-150-008 to 011: maker blanked. TasRail names project partners from CNR China, but no opened page says who built the wagons. The records stay as TasRail wagon types.
+
+## Checking (2026-12-30 09:23 CST)
+- A fresh helper reopened all pictures; all stay DO NOT USE.
