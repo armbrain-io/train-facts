@@ -4148,6 +4148,29 @@ RS-134-020,Uruguay ports locomotive Linke-Hofmann-Lauchhammer No. 2669,LHL 2669;
 RS-134-021,Criollo (No. 11),Criollo; Locomotora Número 11; North Western of Uruguay Railway No. 11,134,steam,Uruguay,North Western Uruguay Railway,,,standard gauge,standard-gauge; one-off; preserved,0,no,no,batch-134.csv
 RS-134-022,La Sortija (No. 85),La Sortija; Locomotora 85,134,steam,Argentina,later Ferrocarriles Argentinos,1910s,,,preserved; mixed-traffic,0,no,no,batch-134.csv
 RS-134-023,Paraguay locomotive No. 60 type (El Inglés),El Inglés; Locomotora 60,134,steam,Paraguay,,1910s,,,preserved,0,no,no,batch-134.csv
+RS-135-001,Copiapó,La Copiapó; Caldera-Copiapó railway locomotive No. 1 (Norris),135,steam,Chile,Caldera to Copiapó railway,1850s,4-4-0,,preserved,0,no,no,batch-135.csv
+RS-135-003,Chilean State Railways Type W (Red Norte),"Type W; Tipo W; Red Norte 2-8-2; Nos. 3501, 3511, 3518, 3525, 3573",135,steam,Chile,"Chilean State Railways, Red Norte; Arica to La Paz railway (No. 3573)",1920s,2-8-2,,preserved,0,no,no,batch-135.csv
+RS-135-004,FCNC Type Q,Type Q; Tipo Q; FCNC 2-6-0; No. 3223,135,steam,Chile,Chilean Northern Railway Company (FCNC),1910s,2-6-0,,preserved,0,no,no,batch-135.csv
+RS-135-005,Nitrate Railways Beyer-Garratt,Nitrate Railways Garratt; Ferrocarriles Salitreros Beyer-Garratt,135,steam,Chile,Nitrate Railways Co. Ltd.,,,4 ft 8 1/2 in,articulated; standard-gauge,0,no,no,batch-135.csv
+RS-135-006,Antofagasta and Bolivia Railway 4-8-2+2-8-4 Garratt,"FCAB Garratt; Antofagasta (Chili) and Bolivia Railway Garratt; Beyer, Peacock order 11145",135,steam,Chile,Antofagasta and Bolivia Railway (FCAB),,4-8-2+2-8-4,,articulated,0,no,no,batch-135.csv
+RS-135-007,Ferrocarril del Sur 2-8-0 No. 252,Locomotora 252 de Juliaca; Ferrocarril del Sur No. 252; Expreso Meiggs,135,steam,Peru,Ferrocarril del Sur,,2-8-0,,preserved,0,no,no,batch-135.csv
+RS-135-008,Tongoy Railway Rogers 2-6-0,Campanil and Pizarro; Tongoy Rogers 2-6-0,135,steam,Chile,Tongoy Railway (Ferrocarril de Tongoy),,2-6-0,,,0,no,yes,batch-135.csv
+RS-135-009,"Tongoy Railway Manning, Wardle 0-6-0","Hércules, Minero and Ovalle; Manning Wardle model L (Tongoy)",135,steam,Chile,Tongoy Railway (Ferrocarril de Tongoy),,0-6-0,,,0,no,yes,batch-135.csv
+RS-135-010,Santiago to Valparaíso railway Hawthorne 0-4-2,FCSV 0-4-2 of 1855/56,135,steam,Chile,Santiago to Valparaíso railway (FCSV),1850s,0-4-2,,,0,no,no,batch-135.csv
+RS-135-011,Santiago to Valparaíso railway Hawthorne 4-4-0,FCSV 4-4-0 of 1868,135,steam,Chile,Santiago to Valparaíso railway (FCSV),1860s,4-4-0,,,0,no,no,batch-135.csv
+RS-135-012,Santiago to Valparaíso railway Avonside 4-4-0,FCSV 4-4-0 of 1863,135,steam,Chile,Santiago to Valparaíso railway (FCSV),1860s,4-4-0,,,0,no,no,batch-135.csv
+RS-135-013,Santiago to Valparaíso railway Valparaíso-built 0-4-2,FCSV 0-4-2 of 1872,135,steam,Chile,Santiago to Valparaíso railway (FCSV),1870s,0-4-2,,,0,no,no,batch-135.csv
+RS-135-014,Santiago to Valparaíso railway Valparaíso-built 4-4-0,FCSV 4-4-0 of 1872,135,steam,Chile,Santiago to Valparaíso railway (FCSV),1870s,4-4-0,,,0,no,no,batch-135.csv
+RS-135-015,Tacora Railway Hanomag 0-8-0T,María; Chupiquiña; Hanomag 10376 and 10486,135,steam,Chile,Tacora Railway (Ferrocarril de Tacora),1920s,0-8-0T,75 cm,narrow-gauge; tank,0,no,no,batch-135.csv
+RS-135-016,Tacora Railway Rheinsche 0-6-0T,Tacora; Rheinsche 1001,135,steam,Chile,Tacora Railway (Ferrocarril de Tacora),1920s,0-6-0T,75 cm,narrow-gauge; tank,0,no,no,batch-135.csv
+RS-135-017,Ancud to Castro railway 0-6-0T Coquiao,Coquiao; Chiloé railway Orenstein & Koppel 40 cv,135,steam,Chile,"Ancud to Castro railway, Chiloé",,0-6-0T,,tank,0,no,no,batch-135.csv
+RS-135-018,Ancud to Castro railway 0-6-0T Chonchina,Chonchina; Chiloé railway Orenstein & Koppel 90 cv,135,steam,Chile,"Ancud to Castro railway, Chiloé",,0-6-0T,,tank,0,no,no,batch-135.csv
+RS-135-019,Puente Alto military railway Koppel locomotive La Panchita,La Panchita,135,steam,Chile,Puente Alto military railway,,,,preserved,0,no,no,batch-135.csv
+RS-135-020,Colombian Dewhurst 2-6-2 Prairie,Dewhurst Prairie; Praire,135,steam,Colombia,"Girardot, Sur, Nariño, Norte (Section 1) and Troncal de Occidente railways",,2-6-2,,,0,no,no,batch-135.csv
+RS-135-021,Colombian Dewhurst 2-6-2T,Dewhurst Prairie tank,135,steam,Colombia,"Norte (Section 2), Sur and Carare railways",,2-6-2T,,tank,0,no,no,batch-135.csv
+RS-135-022,Ferrocarril del Pacífico Dewhurst 2-8-2T,Pacífico Mikado tank,135,steam,Colombia,Ferrocarril del Pacífico,,2-8-2T,,tank,0,no,no,batch-135.csv
+RS-135-023,Ferrocarril del Norte Baldwin locomotive No. 8,Locomotora 8; originally No. 3,135,steam,Colombia,Ferrocarril del Norte,1920s,,,preserved,0,no,no,batch-135.csv
+RS-135-024,Yaguachi railway locomotives Quito and Guayaquil,Quito; Guayaquil; Yaguachi railway first locomotives,135,steam,Ecuador,Yaguachi railway (Ferrocarril de Yaguachi),,,narrow gauge (width not stated),narrow-gauge,0,no,yes,batch-135.csv
 RS-136-001,RVPSC mixed first- and second-class car PS-4,Carro de passageiros PS-4; Carro misto PS-4,136,passenger car,Brazil,Rede de Viação Paraná-Santa Catarina (RVPSC),,,,passenger; preserved,0,no,no,batch-136.csv
 RS-136-002,RVPSC pay car Z-100,Carro pagador Z-100; Vagão pagador Z-100,136,passenger car,Brazil,Rede de Viação Paraná-Santa Catarina (RVPSC),,,,preserved,0,no,no,batch-136.csv
 RS-136-003,Noroeste do Brasil passenger car S-51 (ABPF CA-35),Carro NOB CA-35; S-51,136,passenger car,Brazil,Estrada de Ferro Noroeste do Brasil (NOB),,,,passenger; preserved,0,no,no,batch-136.csv
