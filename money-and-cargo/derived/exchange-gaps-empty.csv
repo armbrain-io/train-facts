@@ -1,0 +1,111 @@
+currency,year,why
+Austria-Hungary florin,1858,no opened page with a yearly rate
+Austria-Hungary florin,1859,no opened page with a yearly rate
+Austria-Hungary florin,1860,no opened page with a yearly rate
+Austria-Hungary florin,1861,no opened page with a yearly rate
+Austria-Hungary florin,1862,no opened page with a yearly rate
+Austria-Hungary florin,1867,no opened page with a yearly rate
+Belgian Congo franc,1921,not in the Federal Reserve or Clio tables; the Belgian franc was not assumed
+Belgian Congo franc,1922,not in the Federal Reserve or Clio tables; the Belgian franc was not assumed
+Bolivian peso,1969,World Bank prints today's bolivianos; no opened page gives the conversion
+Brazilian milreis,1870,no opened page
+Brazilian milreis,1873,no opened page
+Brazilian milreis,1874,no opened page
+Brazilian milreis,1880,no opened page
+Brazilian cruzeiro,1942,"Clio gives 19.642 and 19.443 per dollar, but its later cruzeiro years do not convert cleanly, so none of its cruzeiro years are used"
+Brazilian cruzeiro,1946,"Clio gives 19.642 and 19.443 per dollar, but its later cruzeiro years do not convert cleanly, so none of its cruzeiro years are used"
+Brazilian cruzeiro,1958,World Bank and Clio values are off by about 1.19 after conversion
+Brazilian cruzeiro,1959,World Bank and Clio values are off by about 1.19 after conversion
+Brazilian cruzeiro,1963,World Bank and Clio values are off by about 1.19 after conversion
+Brazilian cruzeiro,1964,World Bank and Clio values are off by about 1.19 after conversion
+Brazilian cruzeiro,1984,World Bank and Clio values are off by about 1.19 after conversion
+Brazilian constant 1975 cruzeiro,1974,not a money that was ever traded
+Brazilian constant 1975 cruzeiro,1975,not a money that was ever traded
+Brazilian constant 1975 cruzeiro,1976,not a money that was ever traded
+Brazilian constant 1975 cruzeiro,1977,not a money that was ever traded
+Brazilian constant 1975 cruzeiro,1978,not a money that was ever traded
+Chilean peso,1910,Federal Reserve starts in 1917
+Chinese dollar and cents,1904,the rows do not say which Chinese money the cents are
+Chinese dollar and cents,1918,the rows do not say which Chinese money the cents are
+Chinese dollar and cents,1919,the rows do not say which Chinese money the cents are
+Chinese yuan,1944,"wartime inflation, no opened page"
+Chinese yuan,1945,"wartime inflation, no opened page"
+Colombian peso,1915,no opened page
+Costa Rican colon,1951,no opened page
+Czechoslovak koruna,1919,Federal Reserve starts in 1921
+Czechoslovak koruna,1920,Federal Reserve starts in 1921
+Estonian mark and kroon,1924,no opened page
+Estonian mark and kroon,1925,no opened page
+Estonian mark and kroon,1929,no opened page
+Estonian mark and kroon,1930,no opened page
+Estonian mark and kroon,1931,no opened page
+Estonian mark and kroon,1932,no opened page
+Estonian mark and kroon,1933,no opened page
+Estonian mark and kroon,1934,no opened page
+Estonian mark and kroon,1935,no opened page
+Estonian mark and kroon,1936,no opened page
+French franc,1941,no quotations in the war
+French franc,1944,no quotations in the war
+French Indochina piastre,1930,no opened page
+German reichsmark,1923,the rate fell so fast that a yearly average means nothing (printed: .0020 cents a mark)
+Guatemalan peso,1881,no opened page for the year (the Mint has 1880)
+Indian rupee,1853,no opened page
+Indian rupee,1854,no opened page
+Indian rupee,1856,no opened page
+Indian rupee,1859,no opened page
+Indian rupee,1865,no opened page
+Indian rupee,1866,no opened page
+Indian rupee,1869,no opened page
+Indian rupee,1870,no opened page
+Indian rupee,1894,"mints closed to silver in 1893, so the silver value is not the rate"
+Iraqi annas,1923,no opened page saying which rupee
+Iraqi annas,1924,no opened page saying which rupee
+Israeli pound,1953,no opened page
+Israeli pound,1954,no opened page
+Israeli pound,1955,no opened page
+Italian lira,1867,"paper lira, no opened page"
+Italian lira,1876,"paper lira, no opened page"
+Italian lira,1877,"paper lira, no opened page"
+Italian lira,1881,"paper lira, no opened page"
+"Jamaican, Nigerian, Rhodesian, Tanganyikan money",all,sterling rates for those years are in the file; whether to use them is a units question for you
+Japanese yen,1872,not in the opened tables
+Japanese yen,1914,not in the opened tables
+Japanese yen,1948,not in the opened tables
+Japanese yen,1950,not in the opened tables
+Mexican peso,1851,no opened page for the year
+Mexican peso,1854,no opened page for the year
+Mexican peso,1877,no opened page for the year
+Newfoundland dollar,1947,no opened page
+Nicaraguan peso,1885,"the Mint table has 1880, 1888 and later"
+Nicaraguan peso,1886,"the Mint table has 1880, 1888 and later"
+Ottoman piastre,1872,not a silver or paper case I could settle: gold parity may be yours
+Ottoman piastre,1888,not a silver or paper case I could settle: gold parity may be yours
+Ottoman piastre,1892,not a silver or paper case I could settle: gold parity may be yours
+Peruvian peso and sol,1856,no opened page
+Peruvian peso and sol,1860,no opened page
+Philippine peso,1921,"the Philippines are not in the Federal Reserve table; Clio has 1921 only, share-alike, not used"
+Philippine peso,1922,"the Philippines are not in the Federal Reserve table; Clio has 1921 only, share-alike, not used"
+Philippine peso,1923,"the Philippines are not in the Federal Reserve table; Clio has 1921 only, share-alike, not used"
+Russian ruble (paper),1879,the Mint gives the silver ruble only
+Russian ruble (paper),1880,the Mint gives the silver ruble only
+Siamese tical,1910,no opened page
+Soviet ruble,1922,no opened market rate
+Soviet ruble,1931,no opened market rate
+Soviet ruble,1933,no opened market rate
+Soviet ruble,1935,no opened market rate
+Soviet ruble,1938,no opened market rate
+Soviet ruble,1987,no opened market rate
+Soviet ruble,1988,no opened market rate
+Spanish peseta,1913,not in the table
+Sudan money,1914,no opened page
+Suriname guilder,1920,the Dutch guilder was not assumed
+Suriname guilder,1921,the Dutch guilder was not assumed
+Suriname guilder,1923,the Dutch guilder was not assumed
+Suriname guilder,1927,the Dutch guilder was not assumed
+Swedish krona,1942,no quotations in the war
+Swedish krona,1943,no quotations in the war
+Swedish krona,1944,no quotations in the war
+Swedish krona,1945,no quotations in the war
+Taiwan yen,1936,the Japanese yen was not assumed
+every currency,2026,the year has no published yearly average in the opened pages
+German gold mark,1899,the figure for the mark is missing from the opened scan of that year's Mint table

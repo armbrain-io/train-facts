@@ -1,0 +1,398 @@
+currency,country,year_from,year_to,currency_code,kind,per_major,why
+,*,,,,,,"the printed label, country and year do not settle one money"
+$,*,,,,,,"the printed label, country and year do not settle one money"
+$ (as printed),Argentina,,,,,,"the printed label, country and year do not settle one money"
+$ (as printed),Argentina,1992,1999,ARS,major,1,a dollar sign read with Argentina in the years of the 1992 peso
+$ (as printed),Australia,,,AUD,major,1,read from the label and the country
+$ (as printed),Brazil,,,,,,"the printed label, country and year do not settle one money"
+$ (as printed),Canada,,,CAD,major,1,read from the label and the country
+$ (as printed),Chile,,,,,,"the printed label, country and year do not settle one money"
+$ (as printed),Guatemala,,,,,,"the printed label, country and year do not settle one money"
+$ (as printed),Latvia,,,,,,"the printed label, country and year do not settle one money"
+$ (as printed),Lithuania,,,,,,"the printed label, country and year do not settle one money"
+$ (as printed),Mexico,,,,,,"the printed label, country and year do not settle one money"
+$ (as printed),Nicaragua,,,,,,"the printed label, country and year do not settle one money"
+$ (as printed),Puerto Rico,,,,,,"the printed label, country and year do not settle one money"
+$ (as printed),Tajikistan,,,,,,"the printed label, country and year do not settle one money"
+$ (as printed; Colombian book),*,,,,,,"the printed label, country and year do not settle one money"
+$ gold (as printed),*,,,,,,"the printed label, country and year do not settle one money"
+Argentine centavos,*,,,,,,"the printed label, country and year do not settle one money"
+Argentine pesos,*,,,,,,"the printed label, country and year do not settle one money"
+Argentine pesos,Argentina,1992,2100,ARS,major,1,the peso introduced in 1992; earlier Argentine pesos are a different money
+Australian cents,*,,,AUD,cents,100,"read from the label, for any country"
+Australian dollars,*,,,AUD,major,1,"read from the label, for any country"
+Australian pence,*,,,AUP,pence,,"read from the label, for any country"
+Australian pounds,*,,,AUP,major,1,"read from the label, for any country"
+Australian pounds (£ s d),*,,,AUP,lsd,,"read from the label, for any country"
+Austrian schillings,*,,,ATS,major,1,"read from the label, for any country"
+Belarusian rubles,*,,,,,,"the printed label, country and year do not settle one money"
+Belarusian rubles,Belarus,2016,2100,BYN,major,1,the ruble in use from 2016
+Belgian Congo francs,*,,,,,,"the printed label, country and year do not settle one money"
+Belgian centimes,*,,,FRF,centimes,100,"read from the label, for any country"
+Belgian centimes,Belgium,1914,2100,BEF,centimes,100,"a centime is one hundredth of the Belgian franc, after the gold-parity years"
+Belgian francs,*,,,FRF,major,1,"read from the label, for any country"
+Belgian francs,Belgium,1914,2100,BEF,major,1,the Belgian franc after the gold-parity years; earlier years stay on the French franc parity
+Bolivian pesos ($b),*,,,,,,"the printed label, country and year do not settle one money"
+Brazilian cruzeiros (Cr$),*,,,,,,"the printed label, country and year do not settle one money"
+Brazilian cruzeiros (Cr$),Brazil,,,,,,the cruzeiro was reformed more than once; no opened yearly rate is used for it
+Brazilian milréis,*,,,BRL_MILREIS,milreis_notation,,"milreis notation: 1$000 is one milreis, so three figures after the sign are thousandths"
+Brazilian reais (R$),*,,,BRL,major,1,the real
+British pence,*,,,GBP,pence,,"read from the label, for any country"
+British pence,Australia,1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British pence,Australia,1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British pence,Australia,1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British pence,India,1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British pence,India,1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British pence,India,1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British pence,Ireland,1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British pence,Ireland,1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British pence,Ireland,1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British pence,South Africa,1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British pence,South Africa,1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British pence,South Africa,1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British pence,United States,1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British pence,United States,1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British pence,United States,1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British pence (d.),*,,,GBP,pence,,"read from the label, for any country"
+British pence (d.),East Africa,1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British pence (d.),East Africa,1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British pence (d.),East Africa,1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British pounds,*,,,GBP,major,1,"read from the label, for any country"
+British pounds,Gold Coast,1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British pounds,Gold Coast,1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British pounds,Gold Coast,1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British shillings,*,,,GBP,shillings,20,"read from the label, for any country"
+British shillings,Argentina,1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British shillings,Argentina,1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British shillings,Argentina,1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British shillings,India,1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British shillings,India,1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British shillings,India,1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British shillings,Ireland,1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British shillings,Ireland,1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British shillings,Ireland,1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+British shillings (s.),*,,,GBP,shillings,20,"read from the label, for any country"
+CFA francs,*,,,,,,"the printed label, country and year do not settle one money"
+CFA francs,Senegal,,,XOF,major,1,the CFA franc in Senegal
+Canadian cents,*,,,,,,"the printed label, country and year do not settle one money"
+Canadian cents,Canada,,,CAD,cents,100,a cent is one hundredth of the Canadian dollar
+Canadian dollars,*,,,CAD,major,1,"read from the label, for any country"
+Ceylon cents,*,,,,,,"the printed label, country and year do not settle one money"
+Chilean pesos,*,,,,,,"the printed label, country and year do not settle one money"
+Chilean pesos,Chile,,,CLP,major,1,the Chilean peso; no rate for it was opened
+Chinese currency ($),*,,,,,,"the printed label, country and year do not settle one money"
+Chinese fen (0.01 yuan),*,,,,,,"the printed label, country and year do not settle one money"
+Chinese fen (0.01 yuan),China,1960,2100,CNY,fen,100,the label says 0.01 yuan; from 1960 the yuan in the rate table is the renminbi
+Chinese national currency yuan (國幣元),*,,,,,,"the printed label, country and year do not settle one money"
+Chinese national currency yuan (國幣元),China,,,CNY_NATIONAL,major,1,the label names the national currency yuan
+Chinese yuan,*,,,CNY,major,1,"read from the label, for any country"
+Costa Rican colones,*,,,,,,"the printed label, country and year do not settle one money"
+Costa Rican colones,Costa Rica,,,CRC,major,1,the Costa Rican colon; no rate for it was opened
+Cr$,*,,,,,,"the printed label, country and year do not settle one money"
+Cr$,Brazil,,,,,,Cr$ was printed for more than one Brazilian money; the label and year do not settle which
+Cr$ (as printed),*,,,,,,"the printed label, country and year do not settle one money"
+Cr$ (as printed),Brazil,,,,,,Cr$ was printed for more than one Brazilian money; the label and year do not settle which
+DA,*,,,,,,"the printed label, country and year do not settle one money"
+DA,Algeria,,,DZD,major,1,the rows say DA is the Algerian dinar
+Danish kroner,*,,,,,,"the printed label, country and year do not settle one money"
+Danish kroner,Denmark,,,DKK,major,1,the Danish krone; no Danish rate was opened
+Danish öre,*,,,,,,"the printed label, country and year do not settle one money"
+Deutsche Mark,*,,,DEM,major,1,"read from the label, for any country"
+Dutch East Indies cents,*,,,,,,"the printed label, country and year do not settle one money"
+Dutch East Indies guilders,*,,,,,,"the printed label, country and year do not settle one money"
+Dutch cents,*,,,,,,"the printed label, country and year do not settle one money"
+Dutch guilders,*,,,NLG,major,1,"read from the label, for any country"
+Egyptian milliemes (mms),*,,,,,,"the printed label, country and year do not settle one money"
+Egyptian milliemes (mms),Egypt,,,EGP,subunit,,milliemes of the Egyptian pound; the decisions read do not state how many make a pound
+Finnish penni,*,,,,,,"the printed label, country and year do not settle one money"
+French centimes,*,,,FRF,centimes,100,"read from the label, for any country"
+French francs,*,,,FRF,major,1,"read from the label, for any country"
+GBP (l s),*,,,GBP,lsd,,"read from the label, for any country"
+GBP (l s),India,1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (l s),India,1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (l s),India,1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (s d),*,,,GBP,lsd,,"read from the label, for any country"
+GBP (s d),Australia,1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (s d),Australia,1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (s d),Australia,1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (s d),Gold Coast,1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (s d),Gold Coast,1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (s d),Gold Coast,1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (s d),India,1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (s d),India,1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (s d),India,1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (s d),Ireland,1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (s d),Ireland,1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (s d),Ireland,1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (s d),Jamaica,1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (s d),Jamaica,1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (s d),Jamaica,1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (s d),South Africa,1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (s d),South Africa,1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (s d),South Africa,1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (£ s d),*,,,GBP,lsd,,"read from the label, for any country"
+GBP (£ s d),Australia,1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (£ s d),Australia,1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (£ s d),Australia,1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (£ s d),Ireland,1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (£ s d),Ireland,1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (£ s d),Ireland,1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (£ s d),Nigeria,1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (£ s d),Nigeria,1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (£ s d),Nigeria,1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (£ s d),Rhodesia (now Zimbabwe and Zambia),1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (£ s d),Rhodesia (now Zimbabwe and Zambia),1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (£ s d),Rhodesia (now Zimbabwe and Zambia),1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (£),*,,,GBP,major,1,"read from the label, for any country"
+GBP (£),Nigeria,1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (£),Nigeria,1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+GBP (£),Nigeria,1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+German marks,*,,,,,,"the printed label, country and year do not settle one money"
+"Gulden, Austrian currency",*,,,,,,"the printed label, country and year do not settle one money"
+"Heller, crown currency",*,,,,,,"the printed label, country and year do not settle one money"
+Hong Kong cents,*,,,,,,"the printed label, country and year do not settle one money"
+INR (Rs a p),*,,,,,,"the printed label, country and year do not settle one money"
+INR (Rs a p),India,,,INR,rap,,"rupees, annas and pies as three numbers; 16 annas to the rupee and 12 pies to the anna"
+INR (a p),*,,,,,,"the printed label, country and year do not settle one money"
+INR (a p),India,,,INR,ap,,annas and pies; 16 annas to the rupee and 12 pies to the anna
+Indian annas,*,,,,,,"the printed label, country and year do not settle one money"
+Indian annas,India,,,INR,annas,16,16 annas to the rupee
+Indian paise,*,,,,,,"the printed label, country and year do not settle one money"
+Indian paise,India,,,INR,paise,100,from the mid 1950s a rupee is 100 paise
+Indian pies,*,,,INR,pies,192,Indian pies: 12 pies to the anna and 16 annas to the rupee
+Indian rupees,*,,,INR,major,1,"read from the label, for any country"
+Indochinese piastres,*,,,,,,"the printed label, country and year do not settle one money"
+Italian lire,*,,,ITL,major,1,"read from the label, for any country"
+Japanese mo (as printed),*,,,,,,"the printed label, country and year do not settle one money"
+Japanese rin,*,,,JPY,rin,1000,the rows say a rin is a thousandth of a yen
+Japanese sen,*,,,,,,"the printed label, country and year do not settle one money"
+Japanese sen,Japan,,,JPY,sen,100,100 sen to the yen
+Japanese yen,China,,,,,,a yen label on a China row is not read as the Japanese yen without the row saying so
+Japanese yen,Japan,,,JPY,major,1,read from the label and the country
+Japanese yen,Taiwan,,,,,,the Japanese yen was not assumed for Taiwan
+"Kr, Ør (as printed)",*,,,,,,"the printed label, country and year do not settle one money"
+"Kr, Ør (as printed)",Denmark,,,,,,"the label names kroner and øre together; the decisions do not say how to split one amount, and no Danish rate was opened"
+Kreuzer,*,,,,,,"the printed label, country and year do not settle one money"
+Kreuzer (kr.),*,,,,,,"the printed label, country and year do not settle one money"
+"Kreuzer, Austrian currency",*,,,,,,"the printed label, country and year do not settle one money"
+L. (as printed),*,,,,,,"the printed label, country and year do not settle one money"
+Ls (Sudanese pounds),*,,,,,,"the printed label, country and year do not settle one money"
+Manchoukuo yuan,*,,,,,,"the printed label, country and year do not settle one money"
+Mark,*,,,,,,"the printed label, country and year do not settle one money"
+Mark,Germany,1921,1922,MARK_PAPER,major,1,the paper mark in 1921 and 1922
+Mexican cents,*,,,,,,"the printed label, country and year do not settle one money"
+Mexican dollars,*,,,,,,"the printed label, country and year do not settle one money"
+Mexican pesos,*,,,,,,"the printed label, country and year do not settle one money"
+Mexican pesos,Mexico,,,MXP,major,1,the Mexican peso; a gold-peso rate is used only when the label or summary says gold
+Mexican pesos (old),*,,,,,,"the printed label, country and year do not settle one money"
+Mexican pesos (old),Mexico,,,MXP,major,1,the label says the old Mexican peso
+Mexican pesos (silver),*,,,,,,"the printed label, country and year do not settle one money"
+Mexican reales,*,,,,,,"the printed label, country and year do not settle one money"
+New Taiwan dollars,*,,,,,,"the printed label, country and year do not settle one money"
+New Taiwan dollars,Taiwan,,,TWD,major,1,the New Taiwan dollar
+Norwegian øre,*,,,,,,"the printed label, country and year do not settle one money"
+Norwegian øre,Norway,,,NOK,subunit,,øre of the Norwegian krone; the decisions read do not state how many øre make a krone
+Pakistani paisas,*,,,,,,"the printed label, country and year do not settle one money"
+Pakistani paisas,Pakistan,,,PKR,subunit,,paisa of the Pakistani rupee; the decisions read do not state how many make a rupee
+Peruvian soles (S.),*,,,,,,"the printed label, country and year do not settle one money"
+Pfennig,*,,,GOLD_MARK,pfennig,100,"read from the label, for any country"
+Pfennig,Germany,1924,1948,RM,pfennig,100,a pfennig is one hundredth of the mark; 1924 to 1948 is the reichsmark where a rate is opened
+Pfennig (Mark),*,,,GOLD_MARK,pfennig,100,"read from the label, for any country"
+Pfennig (Mark),Germany,1924,1948,RM,pfennig,100,a pfennig is one hundredth of the mark; 1924 to 1948 is the reichsmark where a rate is opened
+Philippine pesos,*,,,,,,"the printed label, country and year do not settle one money"
+Philippine pesos,Philippines,,,PHP,major,1,the Philippine peso
+Polish grosz,*,,,,,,"the printed label, country and year do not settle one money"
+Polish grosz,Poland,,,PLN,subunit,,grosz of the zloty; the decisions read do not state how many make a zloty
+Polish marks (mk.),*,,,,,,"the printed label, country and year do not settle one money"
+Polish marks (mk.),Poland,,,PL_MARK,major,1,the Polish mark
+R (as printed),*,,,,,,"the printed label, country and year do not settle one money"
+R (as printed),South Africa,,,ZAR,major,1,the R sign read with South Africa is the rand
+R$ (as printed),*,,,,,,"the printed label, country and year do not settle one money"
+R$ (as printed),Brazil,1994,2100,BRL,major,1,the R$ sign is the real from 1994
+Reichsmark,*,,,,,,"the printed label, country and year do not settle one money"
+Reichsmark,Germany,,,RM,major,1,the reichsmark
+Reichspfennig,*,,,,,,"the printed label, country and year do not settle one money"
+Reichspfennig,Germany,,,RM,pfennig,100,a pfennig is one hundredth of the reichsmark
+Russian kopecks,*,,,,,,"the printed label, country and year do not settle one money"
+Russian kopecks,Russian Empire,,,RUB_TSAR,subunit,,"tsarist kopecks, not the Soviet ruble; no rate for that ruble was opened"
+Siamese baht,*,,,,,,"the printed label, country and year do not settle one money"
+Silbergroschen (Sgr.),*,,,,,,"the printed label, country and year do not settle one money"
+South African cents,*,,,,,,"the printed label, country and year do not settle one money"
+South African cents,South Africa,,,ZAR,cents,100,a cent is one hundredth of the rand
+South Korean won,*,,,KRW,major,1,"read from the label, for any country"
+Soviet kopecks,*,,,,,,"the printed label, country and year do not settle one money"
+Soviet kopecks,Soviet Union,,,RUB_SOV,subunit,,"Soviet kopecks, not the tsarist ruble; no Soviet market rate was opened"
+Sudanese pounds (LSd),*,,,,,,"the printed label, country and year do not settle one money"
+Swedish kronor,*,,,,,,"the printed label, country and year do not settle one money"
+Swedish kronor,Sweden,,,SEK,major,1,the Swedish krona
+Swedish öre,*,,,,,,"the printed label, country and year do not settle one money"
+Swedish öre,Sweden,,,SEK,subunit,,öre of the Swedish krona; the decisions read do not state how many make a krona
+Swiss Rappen,*,,,,,,"the printed label, country and year do not settle one money"
+Swiss Rappen,Switzerland,,,CHF,centimes,100,a rappen is one hundredth of the Swiss franc; no later Swiss rate was opened
+Swiss centimes,*,,,FRF,centimes,100,"read from the label, for any country"
+Swiss centimes,Switzerland,1914,2100,CHF,centimes,100,a centime is one hundredth of the Swiss franc; no later Swiss rate was opened
+Swiss francs,*,,,FRF,major,1,"read from the label, for any country"
+Swiss francs,Switzerland,1914,2100,CHF,major,1,the Swiss franc after the gold-parity years; no Swiss rate was opened for those later years
+Thaler,*,,,,,,"the printed label, country and year do not settle one money"
+Tunisian millimes,*,,,,,,"the printed label, country and year do not settle one money"
+Tunisian millimes,Tunisia,,,TND,subunit,,millimes of the Tunisian dinar; the decisions read do not state how many make a dinar
+US cents,*,,,USD,cents,100,"read from the label, for any country"
+US cents (not named on the table),*,,,USD,cents,100,"read from the label, for any country"
+US dollars,*,,,USD,major,1,"read from the label, for any country"
+US mills,*,,,USD,mills,1000,"read from the label, for any country"
+annas,*,,,,,,"the printed label, country and year do not settle one money"
+annas,Iraq,,,,,,no opened page says which rupee these annas belong to
+baht,*,,,,,,"the printed label, country and year do not settle one money"
+c. (as printed),*,,,,,,"the printed label, country and year do not settle one money"
+centavos,*,,,,,,"the printed label, country and year do not settle one money"
+centavos (as printed),*,,,,,,"the printed label, country and year do not settle one money"
+centavos (hundredths of a cruzeiro),*,,,,,,"the printed label, country and year do not settle one money"
+centavos (hundredths of a cruzeiro),Brazil,,,,,,"hundredths of a cruzeiro, and the cruzeiro reforms are not settled by this label"
+centavos de peso,*,,,,,,"the printed label, country and year do not settle one money"
+centimes,Belgium,,,FRF,centimes,100,read from the label and the country
+centimes,Belgium,1914,2100,BEF,centimes,100,centimes read with Belgium after the gold-parity years
+centimes,Guinea,,,,,,"the printed label, country and year do not settle one money"
+cents,*,,,,,,"the printed label, country and year do not settle one money"
+cents (Mexican),*,,,,,,"the printed label, country and year do not settle one money"
+cents (as printed),*,,,,,,"the printed label, country and year do not settle one money"
+cents (as printed),Australia,,,AUD,cents,100,read from the label and the country
+cents (as printed),Canada,,,CAD,cents,100,cents read with Canada; one hundredth of the Canadian dollar
+cents (as printed),Chile,,,,,,"the printed label, country and year do not settle one money"
+cents (as printed),China,,,,,,"the printed label, country and year do not settle one money"
+cents (as printed),Dominican Republic,,,,,,"the printed label, country and year do not settle one money"
+cents (as printed),Guatemala,,,,,,"the printed label, country and year do not settle one money"
+cents (as printed),Malaya (Federated Malay States),,,,,,"the printed label, country and year do not settle one money"
+cents (as printed),New Zealand,,,,,,"the printed label, country and year do not settle one money"
+cents (as printed),Panama,,,,,,"the printed label, country and year do not settle one money"
+cents (as printed),Puerto Rico,,,,,,"the printed label, country and year do not settle one money"
+cents (as printed: ¢),*,,,,,,"the printed label, country and year do not settle one money"
+cents (cts),*,,,,,,"the printed label, country and year do not settle one money"
+cents (cts),Kenya,,,KES,cents,100,Kenya: 100 cents to the shilling
+cents (money not stated on the page),*,,,,,,"the printed label, country and year do not settle one money"
+constant 1975 cruzeiros (1975 Cr$),*,,,,,,"the printed label, country and year do not settle one money"
+constant 1975 cruzeiros (1975 Cr$),Brazil,,,,,,"the constant 1975 cruzeiro was an accounting unit, not a money that was traded"
+crowns,*,,,,,,"the printed label, country and year do not settle one money"
+"d (pence, as printed)",*,,,GBP,pence,,"read from the label, for any country"
+"d (pence, as printed)",Cuba,1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+"d (pence, as printed)",Cuba,1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+"d (pence, as printed)",Cuba,1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+dollars,*,,,CAD,major,1,"read from the label, for any country"
+"dollars ($, as printed)",*,,,,,,"the printed label, country and year do not settle one money"
+dollars (as printed),Canada,,,CAD,major,1,read from the label and the country
+dollars (as printed),New Zealand,,,,,,"the printed label, country and year do not settle one money"
+euro cents,*,,,EUR,cents,100,a cent is one hundredth of the euro
+euros,*,,,EUR,major,1,the euro
+f (as printed),*,,,,,,"the printed label, country and year do not settle one money"
+farthings (quarter pence),*,,,GBP,farthing,960,"read from the label, for any country"
+farthings (quarter pence),Ireland,1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+farthings (quarter pence),Ireland,1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+farthings (quarter pence),Ireland,1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+fen,*,,,,,,"the printed label, country and year do not settle one money"
+fen (分),*,,,,,,"the printed label, country and year do not settle one money"
+fen (分),China,1916,1916,CNY_SILVER,fen,100,"a fen is 0.01 yuan, as the label Chinese fen (0.01 yuan) states; 1916 is the silver dollar"
+francs,Belgian Congo,,,,,,"the printed label, country and year do not settle one money"
+francs,Belgium,,,FRF,major,1,read from the label and the country
+francs,Belgium,1914,2100,BEF,major,1,francs read with Belgium after the gold-parity years
+francs,Bulgaria,,,,,,"the printed label, country and year do not settle one money"
+francs,Guinea,,,,,,"the printed label, country and year do not settle one money"
+francs,Ottoman Empire,,,,,,"the printed label, country and year do not settle one money"
+francs,Romania,,,,,,"the printed label, country and year do not settle one money"
+francs,Serbia,,,,,,"the printed label, country and year do not settle one money"
+gr (as printed),*,,,,,,"the printed label, country and year do not settle one money"
+gr (as printed),Poland,,,PLN,subunit,,gr. read with Poland; the decisions read do not state how many make a zloty
+grani,*,,,,,,"the printed label, country and year do not settle one money"
+heller,*,,,,,,"the printed label, country and year do not settle one money"
+kopecks,*,,,,,,"the printed label, country and year do not settle one money"
+kopecks,Soviet Russia,,,RUB_SOV,subunit,,kopecks read with Soviet Russia; no Soviet market rate was opened
+kr (as printed),*,,,,,,"the printed label, country and year do not settle one money"
+kr (as printed),Estonia,,,,,,"kr. in Estonia does not say kroon or another money, and no Estonian rate was opened"
+kr. (as printed),*,,,,,,"the printed label, country and year do not settle one money"
+kr. (as printed),Sweden,,,SEK,major,1,kr. read with Sweden is the krona; the row's year still has to be one covered year
+krans (Krs.),*,,,,,,"the printed label, country and year do not settle one money"
+"kroner (Kr., as printed)",*,,,,,,"the printed label, country and year do not settle one money"
+"kroner (Kr., as printed)",Norway,,,NOK,major,1,kroner read with Norway
+"li (釐, tenth of a fen)",*,,,,,,"the printed label, country and year do not settle one money"
+"li (釐, tenth of a fen)",China,1916,1916,CNY_SILVER,li,1000,"a li is a tenth of a fen and a fen is 0.01 yuan, so 1000 li to the yuan; 1916 is the silver dollar"
+lire,*,,,ITL,major,1,"read from the label, for any country"
+milliemes,*,,,,,,"the printed label, country and year do not settle one money"
+"milliemes (mms., as printed)",*,,,,,,"the printed label, country and year do not settle one money"
+paisa,*,,,,,,"the printed label, country and year do not settle one money"
+paisa,Pakistan,,,PKR,subunit,,paisa of the Pakistani rupee; the decisions read do not state how many make a rupee
+paoli,*,,,,,,"the printed label, country and year do not settle one money"
+para,*,,,,,,"the printed label, country and year do not settle one money"
+paras,*,,,,,,"the printed label, country and year do not settle one money"
+pence,*,,,,,,"the printed label, country and year do not settle one money"
+pence (as printed),Australia,,,AUP,pence,,read from the label and the country
+pence (as printed),Ireland,,,,,,"the printed label, country and year do not settle one money"
+pence (as printed),Ireland,1800,1970,IEP,pence,,"pence read with Ireland and the year; the Irish pound, old pence, 240 to the pound"
+pence (as printed),New Zealand,,,NZP,pence,,pence read with New Zealand; the New Zealand pound
+pence (as printed: d.),*,,,GBP,pence,,"read from the label, for any country"
+pence (as printed: d.),New Zealand,,,NZP,pence,,pence read with New Zealand; the New Zealand pound
+pence (as printed: d.),New Zealand,1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+pence (as printed: d.),New Zealand,1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+pence (as printed: d.),New Zealand,1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+pence (d),*,,,,,,"the printed label, country and year do not settle one money"
+"pence (d., as printed)",*,,,GBP,pence,,"read from the label, for any country"
+"pence (d., as printed)",Jamaica,1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+"pence (d., as printed)",Jamaica,1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+"pence (d., as printed)",Jamaica,1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+pesos,*,,,,,,"the printed label, country and year do not settle one money"
+pesos,Mexico,,,MXP,major,1,pesos read with Mexico; the gold peso is used only when the label or summary says gold
+pesos,Philippines,,,PHP,major,1,pesos read with the Philippines
+pesos gold,*,,,,,,"the printed label, country and year do not settle one money"
+pesos gold,Argentina,,,ARS_GOLD,major,1,the label says gold pesos; used only for the gold peso
+piastres,*,,,,,,"the printed label, country and year do not settle one money"
+"piastres (p.t., as printed)",*,,,,,,"the printed label, country and year do not settle one money"
+pies,*,,,,,,"the printed label, country and year do not settle one money"
+pies,India,,,INR,pies,192,pies in India: 12 pies to the anna and 16 annas to the rupee
+pies (as printed),*,,,,,,"the printed label, country and year do not settle one money"
+"pounds, shillings and pence",*,,,AUP,lsd,,"read from the label, for any country"
+prutot,*,,,,,,"the printed label, country and year do not settle one money"
+reales,*,,,,,,"the printed label, country and year do not settle one money"
+reales de vellón,*,,,,,,"the printed label, country and year do not settle one money"
+rials,*,,,,,,"the printed label, country and year do not settle one money"
+riels,*,,,,,,"the printed label, country and year do not settle one money"
+riels,Cambodia,,,KHR,major,1,the Cambodian riel
+rupees (Rs),*,,,PKR,major,1,"read from the label, for any country"
+"rupees and cents (R. c., as printed)",*,,,,,,"the printed label, country and year do not settle one money"
+"rupees and cents (R. c., as printed)",Ceylon,,,,,,"the batch reads these amounts as Ceylon rupees; no Ceylon rate was opened, and sterling was not assumed"
+réis,*,,,,,,"the printed label, country and year do not settle one money"
+réis,Brazil,,,BRL_MILREIS,reis,1000,"1000 reis make one milreis, from the printed form 1$000"
+réis (Rs.),*,,,,,,"the printed label, country and year do not settle one money"
+réis (Rs.),Brazil,,,BRL_MILREIS,reis,1000,"1000 reis make one milreis, from the printed form 1$000"
+réis (rs.),*,,,,,,"the printed label, country and year do not settle one money"
+réis (rs.),Brazil,,,BRL_MILREIS,reis,1000,"1000 reis make one milreis, from the printed form 1$000"
+s d (as printed),*,,,,,,"the printed label, country and year do not settle one money"
+satangs,*,,,,,,"the printed label, country and year do not settle one money"
+shillings (as printed: s.),*,,,GBP,shillings,20,"read from the label, for any country"
+shillings (as printed: s.),New Zealand,,,NZP,shillings,20,shillings read with New Zealand; 20 to the New Zealand pound
+shillings (as printed: s.),New Zealand,1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+shillings (as printed: s.),New Zealand,1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+shillings (as printed: s.),New Zealand,1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+shillings (s.),*,,,GBP,shillings,20,"read from the label, for any country"
+shillings (s.),South Africa,1914,1925,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+shillings (s.),South Africa,1931,1939,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+shillings (s.),South Africa,1946,1959,,,,sterling rates cover Britain only; no opened source says this country's money equalled sterling
+shillings and cents (Shs.),*,,,,,,"the printed label, country and year do not settle one money"
+shillings and pence (as printed),*,,,AUP,lsd,,"read from the label, for any country"
+"shillings and pence (s. d., as printed)",*,,,,,,"the printed label, country and year do not settle one money"
+silver dollars,*,,,,,,"the printed label, country and year do not settle one money"
+won,*,,,KRW,major,1,"read from the label, for any country"
+yuan,*,,,,,,"the printed label, country and year do not settle one money"
+yuan (元),*,,,,,,"the printed label, country and year do not settle one money"
+yuan (元),China,1916,1916,CNY_SILVER,major,1,"1916 yuan read as the silver dollar, the money named for that year in the rate table"
+yuan (元),China,1936,1936,CNY_NATIONAL,major,1,"1936 yuan read as the national currency, the money named for that year in the rate table"
+yuan (元),China,1944,1945,,,,"wartime yuan is not settled as silver, national currency or another unit, and no rate was opened"
+£ (as printed),Australia,,,AUP,lsd,,read from the label and the country
+£ (as printed),Persia,,,,,,"the printed label, country and year do not settle one money"
+£ (printed 'l.'),*,,,,,,"the printed label, country and year do not settle one money"
+£ s d (as printed),Australia,,,AUP,lsd,,read from the label and the country
+£ s d (as printed),New Zealand,,,NZP,lsd,,"pounds, shillings and pence read with New Zealand; the New Zealand pound, not sterling"
+£ s d (as printed),South Africa,,,ZAP,lsd,,"pounds, shillings and pence read with South Africa; the South African pound, not sterling"
+£ s. d. (as printed),*,,,,,,"the printed label, country and year do not settle one money"
+Øre (as printed),*,,,,,,"the printed label, country and year do not settle one money"
+öre (as printed),*,,,,,,"the printed label, country and year do not settle one money"
+öre (as printed),Sweden,,,SEK,subunit,,öre read with Sweden; the decisions read do not state how many make a krona
+øre (as printed),*,,,,,,"the printed label, country and year do not settle one money"
+øre (as printed),Norway,,,NOK,subunit,,øre read with Norway; the decisions read do not state how many øre make a krone
+元 (as printed),*,,,,,,"the printed label, country and year do not settle one money"
