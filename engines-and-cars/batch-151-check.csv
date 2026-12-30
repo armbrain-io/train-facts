@@ -1,1 +1,103 @@
 id,field,old value,new value,reason
+RS-151-001,maker.value,Canadian General Electric Co. Ltd. (the engine now numbered 6715),"Canadian General Electric, Peterborough (605)",page does not say number 6715; Canadian Rail names 605 as the all-Canadian unit
+RS-151-001,maker.source_link,https://collections.ingeniumcanada.org/en/id/1995.1330.001,https://exporail.org/canrail/canadian_rail_1990_plus/canadian-rail-446-1995.pdf,page does not say number 6715; Canadian Rail names 605 as the all-Canadian unit
+RS-151-001,maker.source_type,museum,journal,page does not say number 6715; Canadian Rail names 605 as the all-Canadian unit
+RS-151-001,maker.exact_quote,Canadian General Electric Co. Ltd.,"The final unit, 605, was all Canadian, being built at Canadian General Electric in Peterborough.",page does not say number 6715; Canadian Rail names 605 as the all-Canadian unit
+RS-151-001,maker,"General Electric, Erie (600 to 603); Canadian General Electric Co. Ltd. (the engine now numbered 6715)","General Electric, Erie (600 to 603); Canadian General Electric, Peterborough (605)",6715 not on the Ingenium page; 605 sourced
+RS-151-001,top_speed.fact,"23.4 mph at the one-hour rating (rated speed, not a maximum)",,one-hour rated speed is not a top speed
+RS-151-001,top_speed,"23.4 mph at the one-hour rating (rated speed, not a maximum)",,one-hour rated speed is not a top speed
+RS-151-001,length.value,37 ft 4 in (inside of knuckles),37 ft 4 in (inside of knuckles; design figure),article text is future tense (will have): design figures
+RS-151-001,length,37 ft 4 in (inside of knuckles),37 ft 4 in (inside of knuckles; design figure),design figures
+RS-151-001,weight.value,"83 tons (total, engine only, all on drivers)",83 tons (total on all drivers; design figure),article text is future tense (will have): design figures
+RS-151-001,weight,"83 tons (total, engine only, all on drivers)",83 tons (total on all drivers; design figure),design figures
+RS-151-001,power.value,1280 h.p. (one-hour rating),1280 h.p. (one-hour rating; design figure),article text is future tense (will have): design figures
+RS-151-001,power,1280 h.p. (one-hour rating),1280 h.p. (one-hour rating; design figure),design figures
+RS-151-001,pulling_force.value,"49,800 lb (at 30% tractive coefficient)","49,800 lb (at 30% tractive coefficient; design figure)",article text is future tense (will have): design figures
+RS-151-001,pulling_force,"49,800 lb (at 30% tractive coefficient)","49,800 lb (at 30% tractive coefficient; design figure)",design figures
+RS-151-001,what_it_pulled.fact,,also freight transfers,added from opened page
+RS-151-001,what_it_pulled,commuter passenger trains,commuter passenger trains; also freight transfers,added
+RS-151-001,summary,"Box-cab electric locomotives ordered by the Canadian Northern Railway in 1913 for its Mount Royal Tunnel, running on 2,400 volts direct current. They weighed 83 tons and stayed in service until the early 1990s.","Box-cab electric locomotives ordered by the Canadian Northern Railway in 1913 for 2,400 volts direct current, with a design weight of 83 tons. Six were built, the first four at Erie and the last wholly in Canada, and all were in service until the early 1990s.",only sourced facts
+RS-151-002,railroad.exact_quote,"The locomotives, therefore, were transferred to the Canadian National Railways in 1942 in exchange for nine steam-powered 0-6-0 switchers.",transferred to the Canadian National Railways in 1942 in exchange for,scan spelling
+RS-151-002,weight.value,100 tons (engine only),100 tons (Nos. 101 to 104),engine only is not on the page; figure is for Nos. 101 to 104
+RS-151-002,weight,100 tons (engine only),100 tons (Nos. 101 to 104),as source
+RS-151-002,name.exact_quote,These four 100-ton locomotives.,These four 100-ton locomotives,full stop not on page
+RS-151-002,weight.exact_quote,These four 100-ton locomotives.,These four 100-ton locomotives,full stop not on page
+RS-151-002,kind.exact_quote,the English Electric box cabs.,the English Electric box cabs which had been built in 1926 for the Harbours Board railway,full stop not on page
+RS-151-002,railroad.exact_quote,had been built in 1926 for the Harbours Board railway.,the English Electric box cabs which had been built in 1926 for the Harbours Board railway,full stop not on page
+RS-151-002,wheel_arrangement.value,double truck,Bo-Bo,BoBo printed in Canadian Rail 182
+RS-151-002,wheel_arrangement.source_link,https://exporail.org/canrail/news_report/crha-news-report-129-1962.pdf,https://exporail.org/canrail/canadian_rail_1962_1989/canadian-rail-182-1966.pdf,BoBo printed in Canadian Rail 182
+RS-151-002,wheel_arrangement.exact_quote,double truck units,for nine BoBo electric locomotives.,BoBo printed in Canadian Rail 182
+RS-151-002,wheel_arrangement,double truck,Bo-Bo,sourced
+RS-151-002,number_built.fact,,nine,added from opened page
+RS-151-002,number_built,,nine,sourced
+RS-151-002,power.fact,,four 430 h.p. motors each,added from opened page
+RS-151-002,power,,four 430 h.p. motors each,sourced
+RS-151-002,summary,Hundred-ton electric freight locomotives built at Preston by English Electric for the Montreal harbour railway and shipped between 1924 and 1926. They passed to Canadian National Railways in 1942 in exchange for steam switchers.,"Nine electric freight locomotives built at Preston by English Electric for the Montreal harbour railway; Nos. 101 to 104 are called 100-ton engines. One source has them shipped in 1924, 1925 and 1926 while another dates them to 1926, and Canadian National Railways took them over in 1942.","only sourced facts, disagreement stated"
+RS-151-002,first_built.fact,,1926 (another source),added from opened page
+RS-151-003,name.exact_quote,in 1950. three new steeple cab electric locomotives joined the roster.,in 1950. three new steeple cab electric locomotives joined the roster,full stop not on page
+RS-151-003,kind.exact_quote,in 1950. three new steeple cab electric locomotives joined the roster.,in 1950. three new steeple cab electric locomotives joined the roster,full stop not on page
+RS-151-003,first_built.exact_quote,in 1950. three new steeple cab electric locomotives joined the roster.,in 1950. three new steeple cab electric locomotives joined the roster,full stop not on page
+RS-151-003,number_built.exact_quote,in 1950. three new steeple cab electric locomotives joined the roster.,in 1950. three new steeple cab electric locomotives joined the roster,full stop not on page
+RS-151-003,first_built.value,1950 (joined the roster),1950,builder date in roster
+RS-151-003,first_built.source_link,https://exporail.org/canrail/canadian_rail_1990_plus/canadian-rail-446-1995.pdf,https://exporail.org/canrail/canadian_rail_1962_1989/canadian-rail-182-1966.pdf,builder date in roster
+RS-151-003,first_built.exact_quote,in 1950. three new steeple cab electric locomotives joined the roster,200-202 Can. Gen. Elec. 1950,builder date in roster
+RS-151-003,first_built,1950 (joined the roster),1950,roster
+RS-151-003,number_built.value,three (joined this railway),three,wording on the page
+RS-151-003,number_built,three (joined this railway),three,as source
+RS-151-003,country.fact,,Canada,added from opened page
+RS-151-003,country,,Canada,sourced
+RS-151-003,railroad.fact,,Canadian National,added from opened page
+RS-151-003,railroad,,Canadian National,sourced
+RS-151-003,maker.fact,,Canadian General Electric,added from opened page
+RS-151-003,maker,,Canadian General Electric,sourced
+RS-151-003,summary,Three steeple-cab electric locomotives that joined an existing electric fleet in 1950. Little else about them is given on the pages opened.,Three steeple-cab electric locomotives built by Canadian General Electric in 1950 for Canadian National. They joined the roster of its Mount Royal Tunnel electrification.,only sourced facts
+RS-151-004,maker.fact,,Westinghouse and Baldwin Locomotive Works,added from opened page
+RS-151-004,maker,,Westinghouse and Baldwin Locomotive Works,sourced from HAER MI-67
+RS-151-004,number_built.fact,,six (the original set),added from opened page
+RS-151-004,number_built,,six (the original set),sourced from HAER MI-67
+RS-151-004,power.fact,,three 250-horsepower motors each,added from opened page
+RS-151-004,power,,three 250-horsepower motors each,sourced from HAER MI-67
+RS-151-004,what_it_pulled.fact,,"trains of 1,000 tons (two units together)",added from opened page
+RS-151-004,what_it_pulled,,"trains of 1,000 tons (two units together)",sourced from HAER MI-67
+RS-151-004,railroad.value,St. Clair River Tunnel,St. Clair Tunnel Company,operator named in HAER
+RS-151-004,railroad.source_link,https://npgallery.nps.gov/NRHP/GetAsset/NHLS/70000684_text,https://tile.loc.gov/storage-services/master/pnp/habshaer/mi/mi0300/mi0363/data/mi0363data.pdf,operator named in HAER
+RS-151-004,railroad.exact_quote,"The St. Clair River Tunnel links Port Huron, Michigan with Sarnia, Ontario by crossing beneath the St. Clair River.",officially transferred control to the St. Clair Tunnel Company on 12 November 1908,operator named in HAER
+RS-151-004,railroad,St. Clair River Tunnel,St. Clair Tunnel Company,tunnel is not a railway; operator sourced
+RS-151-004,country.value,Canada (line crossing from the United States),"Canada (cross-border line, also United States)",plainer wording
+RS-151-004,country,Canada (line crossing from the United States),"Canada (cross-border line, also United States)",plainer
+RS-151-004,kind.exact_quote,"The electric engines were safer, cheaper, and cleaner, and continued in use until they were replaced by diesel locomotives","The electric engines were safer, cheaper, and cleaner",joined text
+RS-151-004,retired.exact_quote,continued in use until they were replaced by diesel locomotives in 1958.,replaced by diesel locomotives in 1958.,exact fragment
+RS-151-004,replaced_by.exact_quote,continued in use until they were replaced by diesel locomotives in 1958.,replaced by diesel locomotives in 1958.,exact fragment
+RS-151-004,summary,"Electric locomotives that replaced steam in 1908 in the St. Clair River tunnel between Port Huron, Michigan, and Sarnia, Ontario, using single-phase alternating current. Diesel locomotives replaced them.","Single-phase electric locomotives built by Westinghouse and Baldwin that replaced steam in 1908 in the St. Clair River tunnel between Port Huron, Michigan, and Sarnia, Ontario. Two together could pull a 1,000-ton train, and diesel locomotives replaced them in 1958.",only sourced facts
+RS-151-005,name.source_link,https://pgrfm.bc.ca/?museum-alphabet=e%CC%B2-%CC%B2%CC%B2i%CC%B2s%CC%B2-%CC%B2f%CC%B2o%CC%B2r%CC%B2-%CC%B2e%CC%B2l%CC%B2e%CC%B2c%CC%B2t%CC%B2r%CC%B2i%CC%B2c%CC%B2-%CC%B2l%CC%B2o%CC%B2c%CC%B2o%CC%B2m%CC%B2o%CC%B2t%CC%B2i%CC%B2v,https://pgrfm.bc.ca/collections/,class name appears on this page
+RS-151-005,name.exact_quote,The British Columbia Railway 6001 is the only surviving 50 kilovolt electric locomotive of its kind.,"The electric locomotive, GF6-C 6001, used to haul coal at Tumbler Ridge.",class name appears on this page
+RS-151-005,fuel_or_current.value,"50 kilovolts, overhead line",50 kilovolts,overhead line not on the page
+RS-151-005,fuel_or_current,"50 kilovolts, overhead line",50 kilovolts,overhead line not on the page
+RS-151-005,number_built.exact_quote,Only seven of these locomotives were made,"Only seven of these locomotives were made and all were scrapped, except for the 6001",fuller literal quote
+RS-151-005,survivors_today.value,"checked 2026-12-30 (stored copy, page date unknown): one, No. 6001, at the Central BC Railway and Forestry Museum","checked 2026-12-30: one, No. 6001, at the Central BC Railway and Forestry Museum",fuller literal quote; no stored-copy note on this page
+RS-151-005,survivors_today.exact_quote,"all were scrapped, except for the 6001","all were scrapped, except for the 6001 which is now located at the Museum.",fuller literal quote; no stored-copy note on this page
+RS-151-005,survivors_today,"checked 2026-12-30 (stored copy, page date unknown): one, No. 6001, at the Central BC Railway and Forestry Museum","checked 2026-12-30: one, No. 6001, at the Central BC Railway and Forestry Museum",no stored-copy note
+RS-151-006,country.fact,,Canada,added from opened page
+RS-151-006,country,,Canada,sourced
+RS-151-006,railroad.exact_quote,"INCO Electric #116 was built new for INCO by General Electric in December of 1948, Serial No. 29128; 100 ton type.",International Nickle Company (INCO) Electric #101,names the company in full
+RS-151-007,retired.fact,,1998 (No. 101),added from opened page
+RS-151-007,retired,,1998 (No. 101),now seen on page
+RS-151-007,summary,"An electric locomotive built in 1919 by Westinghouse and National Steel Car and formerly owned by Ontario's Hydro-Electric Power Commission. INCO acquired it in 1926, and it was placed on display in Prescott Park in 2007.","An electric locomotive built in 1919 by Westinghouse and National Steel Car and formerly owned by Ontario's Hydro-Electric Power Commission. INCO acquired it in 1926 and retired it in 1998, and it was placed on display in Prescott Park in 2007.",retirement added
+RS-151-008,country.exact_quote,Canada Wide Mines Ltd. (Granduc) copper operation below Granduc Mountain,"One of the five locos was wrecked in 1971 , soon after its arrival in B.C.",quote names the province
+RS-151-008,number_built.fact,,five (at this mine),added from opened page
+RS-151-008,number_built,,five (at this mine),sourced
+RS-151-008,track_gauge.fact,,42 in,added from opened page
+RS-151-008,track_gauge,,42 in,sourced
+RS-151-008,what_it_pulled.fact,,ore trains of 15 to 20 cars,added from opened page
+RS-151-008,what_it_pulled.fact,,4-car passenger trains,added from opened page
+RS-151-008,what_it_pulled,,ore trains of 15 to 20 cars; 4-car passenger trains,sourced
+RS-151-008,tags,,narrow-gauge,42 in gauge
+RS-151-008,summary,"Eight-wheel, double-ended 750 hp electric locomotives built by Mitsubishi in 1969-71 for the Granduc copper mine. They ran on 1,500 volts direct current until the mine closed in 1984.","Five eight-wheel, double-ended 750 hp electric locomotives built by Mitsubishi in 1969-71 for the 42-inch gauge line of the Granduc copper mine. They ran on 1,500 volts direct current; one was wrecked in 1971 and the other four worked until the mine closed in 1984.",sourced facts added
+RS-151-009,wheel_arrangement.fact,,4-wheel,added from opened page
+RS-151-009,wheel_arrangement,,4-wheel,sourced
+RS-151-009,summary,A battery-electric locomotive of 36-inch gauge built by the Goodman company of Chicago and numbered 69 by the mining company Cominco.,A four-wheel battery-electric mine locomotive of 36-inch gauge built by the Goodman company of Chicago and numbered 69 by the mining company Cominco. A 1994 article lists it in an outdoor museum display at Kimberley.,sourced facts added
+RS-151-010,name,Rossland mines Jeffrey-type trolley locomotive (Nos. 34 and 35),Rossland mines Jeffery-type trolley locomotive (Nos. 34 and 35),page's own spelling
+RS-151-010,name.value,Rossland mines Jeffrey-type trolley locomotive (Nos. 34 and 35),Rossland mines Jeffery-type trolley locomotive (Nos. 34 and 35),page's own spelling
+RS-151-010,summary,"Overhead-wire mine locomotives of the Jeffrey type, powered at 200 volts, that pulled ore carts in the consolidated mines at Rossland. Two, numbered 34 and 35, stand in the grounds of the Rossland Museum.","Overhead-wire mine locomotives of the Jeffery type, powered at 200 volts, that pulled ore carts in the consolidated mines at Rossland. Two, numbered 34 and 35, stand in the grounds of the Rossland Museum.",page's own spelling
+RS-151-010,track_gauge.exact_quote,electric narrow-gauge track laid in the consolidated mines.,of electric narrow-gauge track laid in the consolidated mines,exact fragment
+RS-151-010,what_it_pulled.fact,,men and equipment at times,added from opened page
