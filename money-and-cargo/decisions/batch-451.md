@@ -1,6 +1,8 @@
 # Batch 451 - France, freight rates, 1850 to 1899
 
-277 rates, all French. 129 are dated, all between 1851 and 1877 except the 1850 coal gap row. 180 have both ends filled in; 167 of those are two named towns or regions, the other 13 are "mine to place of use" or "any station". Nothing dated 1878 to 1899 was found.
+378 rates, all French (398 before the check; 20 removed). 222 are dated: 212 in 1850-1877 and 10 road prices of 1834-1847. 212 have both ends filled in; 209 of those are two named towns or regions, the other 3 have "any station" or several towns at one end.
+
+The batch was built in two passes. RATE-451-278 to 398 (121 rows) are a later top-up of railway rates: 93 dated 1852-1862 and 28 with no year (from a book of 1887), 52 with both ends named, 62 on the Paris-Lyon-Méditerranée or the companies that formed it.
 
 ## Sources (all page scans on archive.org, read in the browser)
 
@@ -10,6 +12,11 @@
 - Lucas, study of French roads, waterways and railways, 1873.
 - Grangez, reference book on French waterways, 1855 (Google scan).
 - Colson, transport and tariffs, 1898 (Google scan).
+
+Added in the top-up:
+
+- Journal des chemins de fer, a weekly railway newspaper, volumes for 1854, 1857, 1860 and 1862 (Google scans). They print company reports, police orders on tariffs and lists of new tariffs.
+- Picard, treatise on railways, volume 4, 1887.
 
 ## Choices
 
@@ -22,12 +29,21 @@
 - "Du 30 au 31 mai" 1853 is read as 30 April to 31 May, because the row before ends on 29 April.
 - Rhône steamboats: every period of 1852 to 1854 is entered for the 1st class; only one high and one low period a year for the 2nd and 3rd.
 - The printed "averages" of the Rhône table are only midpoints between highest and lowest, so they were left out.
-- The coal gap 1850 to 1875 is the difference between two average prices, for all kinds of transport together. It is not a tariff.
+- The coal gap 1850 to 1875 (Foville) is the difference between two average prices, not a price anyone charged. RATE-451-133 to 142 were removed in the check.
 - Canal tolls of 1853 are the State's toll only, without the boatman's price.
+- Paris-Lyon-Méditerranée and Est rates from the reports of April 1860 are dated 1860, as the rates in force then, unless the page names another year.
+- Est prices from Paris to five cities are dated "1852-1859", as the heading prints. The last digits are faint but read as 1859 at full size; the report is of April 1860, and its text confirms the start in 1852.
+- RATE-451-371 to 398 come from Picard's price tables for the Paris-Lyon-Méditerranée, in a book of 1887. The tables have no year, so the year is empty. Another page of the same volume says that all the company's new tariffs got provisional approval in 1885, but no page says the tables show those tariffs. Only a selection of distances was entered.
+- Monthly tariff lists print the day and month, not the year. The year comes from the same page or the next one.
+- Est, Orléans: "0,08 c." and the like are francs, as in Jacqmin.
+- 1862 rates come from a report of the Marseille chamber of commerce that sides with the Paris-Lyon-Méditerranée against the Midi. The figures may be picked to suit it.
 
 ## Disagreements and doubts
 
 - Average rate for 1851: Foville prints 9.70 centimes, RATE-027-002 has 7.70. Both are kept.
+- Averages for 1858: the Midi report gives 6.69 centimes for the Lyon-Méditerranée, the same as that company's own report. It was entered once.
+- Average for 1856 on the Paris-Lyon-Méditerranée, 6.88: the first 8 is blurred, but reads as 8 at full size.
+- Est coal: a 4th class of 0.06 to 0.08 francs and a special rate of 0.04 are both in the 1860 report. Both are kept; the 1859 average was 0.052.
 - Coal from Mons to Paris: Grangez (1855, no year printed for the price) has boat 10.65 and rail 10.80; Lucas has 6.40 and 9.20 for 1869. Different dates, both kept.
 - Flour from Saint-Jean de Losne to Lyon: the page prints 114 km, but its cost table uses 214 km.
 - Express livestock on the Paris-Lyon-Méditerranée, 0.50 franc a wagon-kilometre: the sentence ends by naming the Est and Nord, which may be a slip.
@@ -40,8 +56,17 @@
 - Marseille to Reims wool in general: the scan can be read as 63 or 65 francs. It was removed; the 37 francs for pressed bales is clear and stays.
 - Châlons to Paris meat: the printed price did not fit its distance.
 - Foville's 1866 running cost: a cost, not a rate.
+- Paris to Nantes grain, 1857: the page prints 32 francs, but 430 km at the printed 0.049 francs plus 1 franc of handling gives about 22. Probably a misprint, so left out.
+- Wine from "la Salase" to Cette, 1862: the fraction is unclear.
+- Plaster at 14.50 francs in Nantes and 17.50 in Bordeaux, 1856: that is the price of the plaster delivered, not a freight.
+- Est tariffs of late 1862 (chemicals, casks, tan, apples): only proposed.
+- Picard's iron bar lines look swapped, and lime has two different price lines on two pages.
+- 1854 and 1857 tariffs printed with no unit (grain on the Ouest, cattle and wine on the Lyon line).
 
 ## Checks
+
+- 1854 wood and stone prices to La Villette equal 0.035 francs a tonne-kilometre at every station.
+- Rows 1 to 277 were compared before and after the top-up: no change.
 
 - Station prices for grain on the Ouest, Orléans and Midi, less the extra charge and divided by distance, agree with the printed base rates.
 - Meat prices to Paris agree with 0.28 franc a kilometre plus 1.60.
@@ -53,10 +78,28 @@
 - davidrumsey.com: showed an access check; left alone.
 - Burat on coal (1869): word search gave a server error.
 - 1890 tariff treatise and the 1860-61 trade treaty enquiry (textile volume): searched, few or no freight figures.
+- Archive.org word search and text pages gave errors during the top-up; pages were read as pictures, so only parts of the newspaper volumes were seen.
 - HathiTrust, Retronews and ahicf: not tried.
 
 ## Not found
 
-- Rail prices for fruit, vegetables, cheese, fish, salt, sugar, cement, silk and machinery on their own.
-- Dated station-to-station tariffs of the Paris-Lyon-Méditerranée.
-- Le Creusot, Valence, Avignon, Nîmes, Chalon and Mâcon as named ends.
+- Rail prices for fruit, cheese, fish, cement, silk and machinery on their own.
+- A printed station-to-station price list of the Paris-Lyon-Méditerranée. The top-up has its dated rates per kilometre between named towns, and one Paris to Lyon price for grain.
+- Any price with a printed year for 1878 to 1899. The Picard rows (book of 1887) give a distance, not a route.
+- Le Creusot, Valence, Avignon, Nîmes and Chalon as named ends. The 1860 report says only that coal to Le Creusot paid under 5 centimes.
+
+## Check
+
+Second-helper check, done on the page scans.
+
+- All 398 rows were checked against the page. Every page cited in the facts file was opened and read.
+- 62 rows were changed, 20 were removed. Every change is in batch-451-check.csv.
+- Removed: RATE-451-133 to 142 (the coal price gap, not a price for carriage), and RATE-451-075, 076, 079, 080, 083, 084, 087, 088, 091 and 092 (undated copies of the dated prices RATE-451-316 to 325; the 1868 book reprints the table of the 1860 Est report).
+- Year emptied on RATE-451-371 to 398: the tables print no year (see Choices).
+- Year added on ten road prices (RATE-451-073, 074, 077, 078, 081, 082, 085, 086, 089, 090): the 1860 Est report heads the same prices "Roulage de 1834 à 1847". They are from before 1850 and serve only as a comparison.
+- RATE-451-362 to 365: the 1 franc of handling is inside the price, not on top. Rate times distance plus 1 franc gives the printed total.
+- RATE-451-110: the page prints 9,70 for 1851, clear at full size, between 11,30 for 1845 and 7,65 for 1855. RATE-027-002 (7.70, from a 1911 yearbook) was not opened again, so the two sources still disagree.
+- All rows for boats, ships, canals and road wagons say "not a railway" in the railroad field and name the road or water in the cargo field.
+- Small wording fixes in summaries; one translation finished; game notes corrected where they rested on removed rows, on the 1885 date or on the wrong book.
+- No amount was found wrong. Some digits are faint in the scan but readable: RATE-451-302 (6.88) and the heading year of RATE-451-316 to 325.
+- Could not verify: nothing left open among the rows kept.

@@ -8,7 +8,7 @@
 - Perdonnet, treatise on railways, second edition, volume 1 (1858) and volume 2 (1860) (page scans, archive.org): land, tunnels, bridges, stations, engines, whole-line costs.
 - Mathieu, jury report on carriages and wagons, Paris exhibition of 1867 (page scans, archive.org).
 - Lavollée, article on the 1883 agreements, and a railway memoir from Le Puy, 1878 (both proofread text on French Wikisource, not checked against the scan).
-- FRED, series A0286EFRA400NNBR: yearly spending on building railways. It is a 20th-century compilation, read as page text. 13 of its 50 years are entered.
+- FRED, series A0286EFRA400NNBR: yearly spending on building railways. It is a 20th-century compilation, read as page text. The series page says it covers only the private companies of the main systems and was worked out from running totals. 13 of its 50 years are entered.
 
 ## Choices
 
@@ -29,12 +29,14 @@
 - Price per seat in the 1867 report agrees with price divided by seats for the carriages used.
 - Paris and La Villette stations of the Strasbourg line: the parts add up to the printed totals.
 - Paris-Orléans, 30 June 1852: 59,578,954 francs over 132.7 km is about 449,000 a kilometre; another page says 444,000. Both kept.
-- Earthworks Tours-Nantes: table 106,661, text 106,601. The table is used.
+- Earthworks Tours-Nantes: 106,601 in both table and text. The first reading of the table, 106,661, was wrong (see Check).
 - Belleville tunnels: 2,130,000 francs over 2,000 metres is 1,065 a metre; the page says 1,000. The page is followed.
 - Forge buildings: 91,000 francs over 2,000 square metres is 45.5; the page prints 47.
 - Chézy tunnel: "over 2,290" on one page, 2,300 to 2,450 for such tunnels on another. Both kept.
 
 ## Needs a second look
+
+All of these were settled by the check below. The list is kept as first written, so its Strasbourg figure (437,000) is the old reading.
 
 The digits 3 and 5 look alike in the 1858 and 1860 books. The shared browser kept changing page, so close-ups of these pages failed. They were read at normal size only:
 
@@ -69,3 +71,33 @@ The rail contract tables, the running-cost tables and the 1867 price table were 
 - The cost of the Gare de Lyon in Paris.
 - A total for the Nerthe tunnel. The book says only that a metre cost about the same as at Blaisy.
 - Almost anything between 1885 and 1899 except the yearly spending series.
+
+## Check
+
+A second helper reopened every cited page and compared all 331 rows with it. 36 rows changed, 0 removed; two game-notes rows were also reworded. Most changes are to wording or quotes. Two amounts changed:
+
+- COST-454-167, Paris to Strasbourg per kilometre: 437,000 is now 457,000. In close-up the middle digit matches the 5s on the page and not the 3s. No total on the page tests it. The book's own table (scan n306) gives 427,000 for the line.
+- COST-454-119, earthworks Tours-Nantes: 106,661 is now 106,601. The totals in the table give this figure.
+
+The other flagged figures were read in close-up and stand:
+
+- Paris-Lyon per kilometre, 558,000 and 518,000 (165, 166). The table on scan n306 gives 563,000 for the line, so a figure in the 300,000s does not fit. Orléans, 444,000 (168).
+- Rails at 25 and 27, ties at 44, 75 and 55 (100, 101, 104 to 106). The rail prices fit the Est contract tables.
+- Tunnels at 2,300 to 2,450 (128). This fits Blaisy at 2,440 and Chézy at over 2,290.
+- Nord mixed engine, 83,000 (188). The 3 differs clearly from the 5 two lines above it.
+- Volume 1, scans n325 to n331, n346 and n720.
+
+Sums tested: the Orléans account, the Paris station account, the Est haulage account and seven of the eight years of the Est running-cost table add up exactly. 1858 is 0.60 short, on a damaged line that is not entered.
+
+FRED series (319 to 331): unit and meaning are shown, so the rows stay. They no longer say "France spent", because the data cover only the private companies of the main systems.
+
+Not settled, so taken out of the text:
+
+- the length of the Chézy tunnel (432 or 452 metres)
+- the exact area of land for the Paris station (one digit is damaged)
+
+The two Wikisource texts were checked as web text, not against the printed pages.
+
+A search by year and amount found no repeat of a figure in another batch's cost file. Two contracts share a year and price with batch 100 but belong to other railways.
+
+Every change is in batch-454-check.csv.
