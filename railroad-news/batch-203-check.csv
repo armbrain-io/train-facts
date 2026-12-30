@@ -1,0 +1,89 @@
+id,field,old value,new value,reason
+203-001,record,,added quote for event_date,supporting words found on recheck
+203-003,record,,added quote for how_it_ended,supporting words found on recheck
+203-003,event_type,wreck,daily life,"a bridge destroyed in war, not a train wreck"
+203-004,event_type,wreck,daily life,"a station destroyed in war, not a train wreck"
+203-004,record,,added quote for summary,supporting words found on recheck
+203-004,summary,"Austrian engineers under Lieutenant Colonel Wolfgang von Welsperg blew up Josefov station with gunpowder on 7 July 1866, after the war had turned against them.","Austrian engineers under Lieutenant Colonel Count Wolfgang Welsperg blew up Josefov station with gunpowder on 7 July 1866, four days after the decisive battle near Hradec Králové.","page gives ""hr."" (count), not ""von"""
+203-006,record,,added quote for summary,supporting words found on recheck
+203-006,record,,added quote for summary,supporting words found on recheck
+203-006,record,,added quote for what came later,supporting words found on recheck
+203-006,summary,"Railwaymen quietly made up a goods train carrying flour, sugar and petrol and sent it out in the evening. It was stopped at a guard's hut beyond the town, where the driver was told what was going on.","A goods train of flour, sugar, petrol and other goods was quietly made up at Jaroměř and sent out on the evening of 6 May 1945. The German commander noticed, took the dispatcher hostage and ordered it back, and it returned after nearly two hours.",fuller account read on the page
+203-006,what_was_known_that_day,A supply train has gone missing outside Jaroměř.,Germans have surrounded Jaroměř station over a goods train.,fuller account read on the page
+203-006,what_came_out_later,,"German officers looked into it as sabotage, and eased off when they found civilian goods.",fuller account read on the page
+203-006,headline_ideas,"The sugar train that vanished (new) | Flour, sugar, petrol and a wink (new) | Driver let in on the secret (new)","The sugar train that was called back (new) | Flour, sugar, petrol and a wink (new) | Driver let in on the secret (new)",the train did not vanish
+203-007,record,,added quote for people_named,supporting words found on recheck
+203-007,record,,added quote for people_named,supporting words found on recheck
+203-007,record,,added quote for summary,supporting words found on recheck
+203-007,summary,"A year after the rising, a memorial to victims of the occupation was unveiled in front of Jaroměř station. It honours railwaymen, among them Karel Čermák, an engine driver sent to Terezín.","A year after the rising, a memorial to railway workers who were victims of the occupation was unveiled in front of Jaroměř station. Among them was Karel Čermák, an engine driver who organised sabotage and died after being taken to Terezín.",fuller account read on the page
+203-007,record,,added quote for summary,supporting words found on recheck
+203-009,record,,added quote for killed,supporting words found on recheck
+203-009,summary,"A military train left the rails in Neuenmarkt station on 27 December 1944. The driver, the fireman and a sergeant died.","A military train left the rails in Neuenmarkt station on 27 December 1944. The driver, the fireman and a non-commissioned officer died.",page says non-commissioned officer
+203-011,summary,"The electric light railway in Hamburg's wooded villages was extended to Wohldorf on Ascension Day 1907, in time for the holiday walkers.",Hamburg's electric light railway was extended to Wohldorf on Ascension Day 1907.,holiday walkers are not on the page
+203-013,what_came_out_later,The old station became a museum.,,the station museum is not on the page
+203-016,record,,added quote for summary,supporting words found on recheck
+203-017,summary,The mill town of Chemnitz was joined to Riesa by rail on 1 September 1852. A line to Zwickau followed six years later.,Chemnitz was joined to Riesa by rail on 1 September 1852. A line to Zwickau followed six years later.,"""mill town"" is not on the page"
+203-017,headline_ideas,"Mill town gets its trains (new) | Chemnitz joined to the Elbe (new) | Coal in, cloth out (new)","Chemnitz gets its trains (new) | Chemnitz joined to the Elbe (new) | Coal in, cloth out (new)",not on the page
+203-017,headline_ideas,"Chemnitz gets its trains (new) | Chemnitz joined to the Elbe (new) | Coal in, cloth out (new)",Chemnitz gets its trains (new) | Chemnitz joined to the Elbe (new) | A new road of iron for Chemnitz (new),not on the page
+203-020,headline_ideas,Heilbronn meets the engine (new) | First locomotive in town (new) | The whole town turns out to look (new),Heilbronn meets the engine (new) | First locomotive in town (new) | Steam reaches Heilbronn (new),no crowd on the page
+203-021,record,,added quote for summary,supporting words found on recheck
+203-022,record,,added quote for summary,supporting words found on recheck
+203-022,summary,A goods train from Jagstfeld ran into departing passenger train 406 at Heilbronn five days before Christmas 1922.,A goods train from Jagstfeld ran past the entry signal at Heilbronn and struck departing passenger train 406 on 20 December 1922.,added the cause the page gives
+203-023,record,,added quote for summary,supporting words found on recheck
+203-023,event_type,wreck,daily life,war bombing is classed as daily life here
+203-025,record,,added quote for summary,supporting words found on recheck
+203-027,what_came_out_later,Belgrade was fully freed the next day.,,the date the city was freed is not on the page
+203-029,record,,added quote for summary,supporting words found on recheck
+203-032,record,,added quote for summary,supporting words found on recheck
+203-033,record,,added quote for summary,supporting words found on recheck
+203-034,record,,added quote for summary,supporting words found on recheck
+203-034,summary,"A narrow-gauge line opened from Mladenovac to the spa town of Aranđelovac on 10 November 1904, three years after work began.","A narrow-gauge line from Mladenovac to Aranđelovac opened on 10 November 1904, three years after work began.","""spa town"" is not on the page"
+203-034,headline_ideas,Take the train to the waters (new) | Spa town on the rails (new) | Three years for a little line (new),Aranđelovac gets its train (new) | Spa town on the rails (new) | Three years for a little line (new),spa is not on the page
+203-034,headline_ideas,Aranđelovac gets its train (new) | Spa town on the rails (new) | Three years for a little line (new),Aranđelovac gets its train (new) | Narrow gauge reaches Aranđelovac (new) | Three years for a little line (new),spa is not on the page
+203-034,what_was_known_that_day,The spa has its own train.,Aranđelovac has its own train.,spa is not on the page
+203-035,summary,"Trains began to run from Moscow to the old city of Vladimir on 14 June 1861, the first half of the road to the great fair at Nizhny Novgorod.","Trains began to run from Moscow to Vladimir on 14 June 1861, the first part of the line to Nizhny Novgorod.",the fair is not on the page
+203-039,record,,added quote for summary,supporting words found on recheck
+203-039,record,,added quote for what came later,supporting words found on recheck
+203-039,summary,Thirteen Communists and two sympathisers stayed after work at a Moscow depot on a Saturday and repaired three engines without pay. It became known as the first subbotnik.,Thirteen Communists and two sympathisers from a Moscow depot worked without pay from 8 on a Saturday evening to 6 the next morning and repaired three engines.,page does not call it the first
+203-039,what_came_out_later,Unpaid Saturday work spread across the country.,"Unpaid Saturday work, the subbotnik, later became a tradition.",as the page words it
+203-040,what_came_out_later,"It is still in use, longer and faster than at first.","It is still in use, and now runs faster.","""longer"" is not on the page"
+203-028,record,kept,removed,"page dates a through train to Sarajevo to December 1944, when Sarajevo was still occupied; likely a wrong year"
+203-001,record,,fixed,source reopened 2026-12-30
+203-002,record,,ok,source reopened 2026-12-30
+203-003,record,,fixed,source reopened 2026-12-30
+203-004,record,,fixed,source reopened 2026-12-30
+203-005,record,,ok,source reopened 2026-12-30
+203-006,record,,fixed,source reopened 2026-12-30
+203-007,record,,fixed,source reopened 2026-12-30
+203-008,record,,ok,source reopened 2026-12-30
+203-009,record,,fixed,source reopened 2026-12-30
+203-010,record,,ok,source reopened 2026-12-30
+203-011,record,,fixed,source reopened 2026-12-30
+203-012,record,,ok,source reopened 2026-12-30
+203-013,record,,fixed,source reopened 2026-12-30
+203-014,record,,ok,source reopened 2026-12-30
+203-015,record,,ok,source reopened 2026-12-30
+203-016,record,,fixed,source reopened 2026-12-30
+203-017,record,,fixed,source reopened 2026-12-30
+203-018,record,,ok,source reopened 2026-12-30
+203-019,record,,ok,source reopened 2026-12-30
+203-020,record,,fixed,source reopened 2026-12-30
+203-021,record,,fixed,source reopened 2026-12-30
+203-022,record,,fixed,source reopened 2026-12-30
+203-023,record,,fixed,source reopened 2026-12-30
+203-024,record,,ok,source reopened 2026-12-30
+203-025,record,,fixed,source reopened 2026-12-30
+203-027,record,,fixed,source reopened 2026-12-30
+203-029,record,,fixed,source reopened 2026-12-30
+203-030,record,,ok,source reopened 2026-12-30
+203-031,record,,ok,source reopened 2026-12-30
+203-032,record,,fixed,source reopened 2026-12-30
+203-033,record,,fixed,source reopened 2026-12-30
+203-034,record,,fixed,source reopened 2026-12-30
+203-035,record,,fixed,source reopened 2026-12-30
+203-036,record,,ok,source reopened 2026-12-30
+203-037,record,,ok,source reopened 2026-12-30
+203-038,record,,ok,source reopened 2026-12-30
+203-039,record,,fixed,source reopened 2026-12-30
+203-040,record,,fixed,source reopened 2026-12-30
+203-041,record,,ok,source reopened 2026-12-30

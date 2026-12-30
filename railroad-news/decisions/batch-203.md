@@ -28,3 +28,5 @@
 - 203-040 removed the same hour: repeats 80-028; kept as a second source.
 - 203-041 removed the same hour: repeats 81-022; kept as a second source.
 - 203-040: Hours and headway from the reader's table.
+
+- 2026-12-30: all records rechecked against reopened sources (39 kept, 23 fixed, 1 removed). 203-028 removed: the page year (1944) does not fit the occupation of Sarajevo until April 1945. Batch marked done.
