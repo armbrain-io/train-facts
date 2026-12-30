@@ -1,0 +1,88 @@
+id,field,old value,new value,reason
+205-001,record,,added quote for summary,supporting words found on recheck
+205-001,record,,added quote for summary,supporting words found on recheck
+205-002,record,,added quote for summary,supporting words found on recheck
+205-003,what_was_known_that_day,You can read a newspaper outside the station at midnight.,The front of the station is lit up.,the midnight newspaper remark was invented
+205-004,record,,added quote for summary,supporting words found on recheck
+205-005,summary,One of the new Littorina railcars left Termini for the new town of Littoria on 2 December 1932. Mussolini is said to have been aboard.,One of the new Littorina railcars left Termini for the new town of Littoria on 2 December 1932. It is said that Mussolini himself drove it.,page says he is said to have driven it
+205-005,record,,added quote for summary,supporting words found on recheck
+205-005,headline_ideas,"Railcar rushes to the new town (new) | The Littorina gets its name (new) | Swift car, new city (new)","Railcar rushes to the new town (new) | New railcar leaves Termini (new) | Swift car, new city (new)",naming not on the page
+205-006,record,,added quote for summary,supporting words found on recheck
+205-006,summary,Bombs meant for the rail yard fell thickly on the working district of San Lorenzo beside Termini on 19 July 1943.,"Allied bombs dropped on the rail yard fell heavily on the working district of San Lorenzo, beside Termini, on 19 July 1943.","added who dropped them, from the page"
+205-006,event_type,wreck,daily life,war destruction is classed as daily life here
+205-007,summary,Giuseppe Verdi took refuge at Termini station when his opera Falstaff was first given in Rome in 1893.,"At the first Rome performance of Falstaff in 1893, Giuseppe Verdi took refuge in a small room at Termini station, driven there by the public's suffocating enthusiasm.","added why, from the page"
+205-007,record,,added quote for summary,supporting words found on recheck
+205-007,record,,added quote for summary,supporting words found on recheck
+205-008,summary,"Copenhagen opened a new tram route, line 26, on 3 April 1944, in the middle of the occupation.","Copenhagen opened a new tram route, line 26, on 3 April 1944.",the occupation is not on the page
+205-008,what_was_known_that_day,A new tram number is on the streets.,A new tram line is running.,trimmed
+205-008,headline_ideas,New tram in dark days (new) | Line 26 takes to the streets (new) | Room for more on the trams (new),New tram line for Copenhagen (new) | Line 26 takes to the streets (new) | Room for more on the trams (new),not on the page
+205-009,record,,added quote for event_date,supporting words found on recheck
+205-009,what_was_known_that_day,The trams are gone and buses take their place.,Line 5 has made its last run as a tram.,buses are not on the page
+205-009,headline_ideas,Last tram for Copenhagen (new) | Line 5 rings its bell for the last time (new) | The yellow cars go home (new),Last tram for Copenhagen (new) | Line 5 rings its bell for the last time (new) | The last car goes home (new),colour not on the page
+205-010,record,,added quote for summary,supporting words found on recheck
+205-010,record,,added quote for summary,supporting words found on recheck
+205-010,headline_ideas,Little trains for the flax country (new) | Fifteen small engines get to work (new) | Panevėžys on the narrow rails (new),Little trains for the north (new) | Fifteen small engines get to work (new) | Panevėžys on the narrow rails (new),flax not on the page
+205-011,railroad,German military field railways,German army narrow-gauge lines,"""field railway"" is not on the page"
+205-011,summary,The German army laid new field railways only 600 mm wide across northern Lithuania in 1916.,The German army built new railway lines only 600 mm wide in northern Lithuania in 1916.,"""field railways"" is not on the page"
+205-011,headline_ideas,Army lays its own little railway (new) | Sixty centimetres wide and off to war (new) | Rails across the potato fields (new),Army lays its own little railway (new) | Sixty centimetres wide and off to war (new) | New narrow rails in wartime (new),potato fields not on the page
+205-019,headline_ideas,"Pigtail cut off (new) | Too many bridges, too few riders (new) | Curly line closed for now (new)","Pigtail cut off (new) | It did not pay, says the railway (new) | Curly line closed for now (new)",bridges not given as a reason
+205-020,record,,added quote for summary,supporting words found on recheck
+205-018,record,,added quote for event_date,supporting words found on recheck
+205-018,what_came_out_later,The line was finished through the hills in 1890.,Through trains ran from 20 May 1890.,exact date from the page
+205-021,summary,"The parliament of Württemberg set aside a first 250,000 marks towards a railway for the poor upland farms of the Härtsfeld.","The parliament of Württemberg set aside a first 250,000 marks towards a railway for the Härtsfeld uplands.","""poor farms"" is not on the page"
+205-022,record,,added quote for summary,supporting words found on recheck
+205-022,what_came_out_later,The line was carried on to Dillingen on 4 April 1906.,The line was lengthened to 55.49 km and regular trains began on it on 4 April 1906.,the town name is not in the sentence
+205-023,summary,"The Härtsfeld railway stopped running on 20 April 1945, after two air attacks on it had killed 16 people.",Traffic on the Härtsfeld railway stopped on 20 April 1945. Two air attacks on the line's trains that year cost 16 lives.,the page does not date the attacks
+205-023,killed,16,,the 16 deaths were not on this day
+205-023,record,,added quote for summary,supporting words found on recheck
+205-023,event_type,wreck,daily life,"war stoppage, not a wreck"
+205-024,record,,added quote for summary,supporting words found on recheck
+205-025,railroad,,Train de la Rhune,named on the page
+205-030,railroad,,Blonay-Chamby,named on the page
+205-032,railroad,,Blonay-Chamby,named on the page
+205-033,railroad,,Blonay-Chamby,named on the page
+205-034,railroad,,Blonay-Chamby,named on the page
+205-026,railroad,,Vevey Electric Railway Company,the concession holder named on the page
+205-027,railroad,,Vevey Electric Railway Company,the concession holder named on the page
+205-034,record,,added quote for summary,supporting words found on recheck
+205-034,summary,The Blonay-Chamby tourist railway was inaugurated.,"The Blonay-Chamby tourist railway was inaugurated on 20 July 1968, and 2,900 people rode on the first weekend.",added from the page
+205-001,record,,fixed,source reopened 2026-12-30
+205-002,record,,fixed,source reopened 2026-12-30
+205-003,record,,fixed,source reopened 2026-12-30
+205-004,record,,fixed,source reopened 2026-12-30
+205-005,record,,fixed,source reopened 2026-12-30
+205-006,record,,fixed,source reopened 2026-12-30
+205-007,record,,fixed,source reopened 2026-12-30
+205-008,record,,fixed,source reopened 2026-12-30
+205-009,record,,fixed,source reopened 2026-12-30
+205-010,record,,fixed,source reopened 2026-12-30
+205-011,record,,fixed,source reopened 2026-12-30
+205-012,record,,ok,source reopened 2026-12-30
+205-013,record,,ok,source reopened 2026-12-30
+205-014,record,,ok,source reopened 2026-12-30
+205-015,record,,ok,source reopened 2026-12-30
+205-016,record,,ok,source reopened 2026-12-30
+205-017,record,,ok,source reopened 2026-12-30
+205-018,record,,fixed,source reopened 2026-12-30
+205-019,record,,fixed,source reopened 2026-12-30
+205-020,record,,fixed,source reopened 2026-12-30
+205-021,record,,fixed,source reopened 2026-12-30
+205-022,record,,fixed,source reopened 2026-12-30
+205-023,record,,fixed,source reopened 2026-12-30
+205-024,record,,fixed,source reopened 2026-12-30
+205-025,record,,fixed,source reopened 2026-12-30
+205-026,record,,fixed,source reopened 2026-12-30
+205-027,record,,fixed,source reopened 2026-12-30
+205-028,record,,ok,source reopened 2026-12-30
+205-029,record,,ok,source reopened 2026-12-30
+205-030,record,,fixed,source reopened 2026-12-30
+205-031,record,,ok,source reopened 2026-12-30
+205-032,record,,fixed,source reopened 2026-12-30
+205-033,record,,fixed,source reopened 2026-12-30
+205-034,record,,fixed,source reopened 2026-12-30
+205-035,record,,ok,source reopened 2026-12-30
+205-036,record,,ok,source reopened 2026-12-30
+205-037,record,,ok,source reopened 2026-12-30
+205-038,record,,ok,source reopened 2026-12-30
+205-039,record,,ok,source reopened 2026-12-30
+205-040,record,,ok,source reopened 2026-12-30

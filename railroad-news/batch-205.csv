@@ -3,13 +3,13 @@ id,event_date,date_precision,place,country,latitude,longitude,railroad,event_typ
 205-002,1873-04-20,day,Rome Termini station,Italy,,,Società per le Strade Ferrate Romane,opening,"Salvatore Bianchi, architect",,,,,,"Rome opened its grand Termini station, by the architect Salvatore Bianchi, on 20 April 1873. It had six tracks."
 205-003,1883,year,Rome Termini station,Italy,,,Rome Termini station,first run,,,,,,,The front of Rome's Termini station was lit up in 1883 with 22 Siemens lamps.
 205-004,1921-11-01,day,Rome Termini station,Italy,,,Ferrovie dello Stato,famous passenger,,,,,,,The train bringing Italy's Unknown Soldier from Aquileia reached Termini on the morning of 1 November 1921.
-205-005,1932-12-02,day,Rome Termini to Littoria,Italy,,,Ferrovie dello Stato,first run,Benito Mussolini (reportedly),,,,,,One of the new Littorina railcars left Termini for the new town of Littoria on 2 December 1932. Mussolini is said to have been aboard.
-205-006,1943-07-19,day,"Rome, San Lorenzo yard",Italy,,,Ferrovie dello Stato,wreck,,,,,,,Bombs meant for the rail yard fell thickly on the working district of San Lorenzo beside Termini on 19 July 1943.
-205-007,1893,year,Rome Termini station,Italy,,,Rome Termini station,famous passenger,Giuseppe Verdi,,,,,,Giuseppe Verdi took refuge at Termini station when his opera Falstaff was first given in Rome in 1893.
-205-008,1944-04-03,day,Copenhagen,Denmark,,,Københavns Sporveje,opening,,,,,,,"Copenhagen opened a new tram route, line 26, on 3 April 1944, in the middle of the occupation."
+205-005,1932-12-02,day,Rome Termini to Littoria,Italy,,,Ferrovie dello Stato,first run,Benito Mussolini (reportedly),,,,,,One of the new Littorina railcars left Termini for the new town of Littoria on 2 December 1932. It is said that Mussolini himself drove it.
+205-006,1943-07-19,day,"Rome, San Lorenzo yard",Italy,,,Ferrovie dello Stato,daily life,,,,,,,"Allied bombs dropped on the rail yard fell heavily on the working district of San Lorenzo, beside Termini, on 19 July 1943."
+205-007,1893,year,Rome Termini station,Italy,,,Rome Termini station,famous passenger,Giuseppe Verdi,,,,,,"At the first Rome performance of Falstaff in 1893, Giuseppe Verdi took refuge in a small room at Termini station, driven there by the public's suffocating enthusiasm."
+205-008,1944-04-03,day,Copenhagen,Denmark,,,Københavns Sporveje,opening,,,,,,,"Copenhagen opened a new tram route, line 26, on 3 April 1944."
 205-009,1972-04-22,day,Copenhagen,Denmark,,,Københavns Sporveje,daily life,,,,,,,Copenhagen's last tram ran on 22 April 1972. Line 5 had become the city's most important route and was the last to go.
 205-010,1899,year,Panevėžys district,Lithuania (then Russian Empire),,,Panevėžys narrow-gauge railway,opening,,,,,,,"Trains on a new narrow-gauge section in northern Lithuania began to run in the autumn of 1899. The railway had 15 engines, 58 passenger cars and 112 goods wagons."
-205-011,1916,year,Gubernija to Pasvalys and Joniškis to Žeimelis,Lithuania (under German occupation),,,German military field railways,business,,,,,,,The German army laid new field railways only 600 mm wide across northern Lithuania in 1916.
+205-011,1916,year,Gubernija to Pasvalys and Joniškis to Žeimelis,Lithuania (under German occupation),,,German army narrow-gauge lines,business,,,,,,,The German army built new railway lines only 600 mm wide in northern Lithuania in 1916.
 205-012,1848-11-27,day,Charleroi to Walcourt,Belgium,,,Entre-Sambre-et-Meuse railway,opening,,,,,,,The railway from the coal town of Charleroi to Walcourt was opened on 27 November 1848.
 205-013,1854-06-15,day,"Mariembourg to Vireux, on the French border",Belgium and France,,,Entre-Sambre-et-Meuse railway,opening,,,,,,,The line through the hills from Mariembourg to Vireux joined the Belgian railway to the French one on 15 June 1854.
 205-014,1963-09-29,day,Mariembourg to Treignes,Belgium,,,SNCB line 132,daily life,,,,,,,Passenger trains ended on the valley line from Mariembourg on 29 September 1963.
@@ -19,20 +19,20 @@ id,event_date,date_precision,place,country,latitude,longitude,railroad,event_typ
 205-018,1875-04-16,day,"Oberlauchringen to Stühlingen, Baden",Germany,,,Wutachtalbahn (Pigtail Railway),opening,,,,,,,"The first piece of the Wutach valley railway, from Oberlauchringen to Stühlingen, opened on 16 April 1875."
 205-019,1955-05-22,day,"Wutach valley, middle section",Germany,,,Wutachtalbahn (Pigtail Railway),business,,,,,,,"The Federal Railway shut the costly middle part of the Wutach valley line on 22 May 1955, for the time being."
 205-020,1977-05-21,day,"Blumberg to Weizen, Baden",Germany,,,Sauschwänzlebahn,opening,,,,,,,"Museum trains began on the curliest part of the Wutach valley line on 21 May 1977, sixteen months after the last ordinary service had been given up."
-205-021,1899-07-01,day,"Stuttgart, Württemberg parliament",Germany (Kingdom of Württemberg),,,Härtsfeldbahn,business,,,,"250,000 marks",,,"The parliament of Württemberg set aside a first 250,000 marks towards a railway for the poor upland farms of the Härtsfeld."
+205-021,1899-07-01,day,"Stuttgart, Württemberg parliament",Germany (Kingdom of Württemberg),,,Härtsfeldbahn,business,,,,"250,000 marks",,,"The parliament of Württemberg set aside a first 250,000 marks towards a railway for the Härtsfeld uplands."
 205-022,1901-10-31,day,Aalen to Ballmertshofen,Germany (Kingdom of Württemberg),,,Härtsfeldbahn,opening,,,,,,,"Regular trains began on the Härtsfeld upland railway on 31 October 1901, with three pairs a day in the first timetable."
-205-023,1945-04-20,day,"Härtsfeld, Württemberg",Germany,,,Härtsfeldbahn,wreck,,16,,,,,"The Härtsfeld railway stopped running on 20 April 1945, after two air attacks on it had killed 16 people."
+205-023,1945-04-20,day,"Härtsfeld, Württemberg",Germany,,,Härtsfeldbahn,daily life,,,,,,,Traffic on the Härtsfeld railway stopped on 20 April 1945. Two air attacks on the line's trains that year cost 16 lives.
 205-024,1956-09-21,day,"Härtsfeld, Württemberg",Germany,,,Härtsfeldbahn,business,,,,"950,000 marks state aid (1954)",,,The Härtsfeld railway showed off its new trains and mended track with a festive run on 21 September 1956. Three years earlier its owner had asked to close it.
-205-025,1924-06-30,day,"La Rhune, Basque Country",France,,,,first run,,,,,,,The first trip by rail to the summit of La Rhune was inaugurated.
-205-026,1900-11-05,day,"Vevey to Chamby, Vaud",Switzerland,,,,business,,,,,,,Work began on the line between Vevey and Chamby.
-205-027,1902-10-01,day,"Vevey to Chamby, Vaud",Switzerland,,,,opening,,,,,,,The line from Vevey up to Chamby was inaugurated.
+205-025,1924-06-30,day,"La Rhune, Basque Country",France,,,Train de la Rhune,first run,,,,,,,The first trip by rail to the summit of La Rhune was inaugurated.
+205-026,1900-11-05,day,"Vevey to Chamby, Vaud",Switzerland,,,Vevey Electric Railway Company,business,,,,,,,Work began on the line between Vevey and Chamby.
+205-027,1902-10-01,day,"Vevey to Chamby, Vaud",Switzerland,,,Vevey Electric Railway Company,opening,,,,,,,The line from Vevey up to Chamby was inaugurated.
 205-028,1904-04-02,day,St-Légier to Châtel-St-Denis,Switzerland,,,,opening,,,,,,,The line from St-Légier to Châtel-St-Denis was inaugurated.
 205-029,1911-07-08,day,Blonay to Les Pléiades,Switzerland,,,,opening,,,,,,,A rack railway from Blonay up to Les Pléiades was inaugurated.
-205-030,1966-05-22,day,Blonay to Chamby,Switzerland,,,,daily life,,,,,,,The Blonay to Chamby line was closed to traffic.
+205-030,1966-05-22,day,Blonay to Chamby,Switzerland,,,Blonay-Chamby,daily life,,,,,,,The Blonay to Chamby line was closed to traffic.
 205-031,1966-12-05,day,Vaud,Switzerland,,,,daily life,,,,,,,Eighty-two people met to found a society to run the closed line as a museum railway.
-205-032,1967-01-25,day,Blonay to Chamby,Switzerland,,,,daily life,,,,,,,The new museum railway took in its first tramcar.
-205-033,1967-06-09,day,Blonay to Chamby,Switzerland,,,,daily life,,,,,,,The new museum railway took in its first steam locomotive.
-205-034,1968-07-20,day,Blonay to Chamby,Switzerland,,,,opening,,,,,,,The Blonay-Chamby tourist railway was inaugurated.
+205-032,1967-01-25,day,Blonay to Chamby,Switzerland,,,Blonay-Chamby,daily life,,,,,,,The new museum railway took in its first tramcar.
+205-033,1967-06-09,day,Blonay to Chamby,Switzerland,,,Blonay-Chamby,daily life,,,,,,,The new museum railway took in its first steam locomotive.
+205-034,1968-07-20,day,Blonay to Chamby,Switzerland,,,Blonay-Chamby,opening,,,,,,,"The Blonay-Chamby tourist railway was inaugurated on 20 July 1968, and 2,900 people rode on the first weekend."
 205-035,1886-07-01,day,Wolsztyn,Poland (then Germany),,,,opening,,,,,,,"The first railway line to Wolsztyn opened with a ceremony, linking the town with Zbąszyń."
 205-036,1898,year,Wolsztyn to Sulechów,Poland (then Germany),,,,opening,,,,,,,The railway from Wolsztyn to Sulechów was opened to use.
 205-037,1939-09-01,day,Wolsztyn,Poland,,,,daily life,,,,,,,"On the day the Second World War began, the station building at Wolsztyn was burned. A hut and a wooden freight office building took over its work."

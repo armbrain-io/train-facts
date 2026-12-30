@@ -13,3 +13,5 @@
 - 205-013: The day comes from the reader's table; the quoted fragment lacks it.
 - 205-021: "Poor upland farms" is colour; Stuttgart as the seat of parliament is general knowledge.
 - 205-023: 16 is the total for two raids before the closure, dates not in the extract; it is from the reader's summary.
+
+- 2026-12-30: all 40 records rechecked against reopened sources (25 fixed, 0 removed). Batch marked done.
