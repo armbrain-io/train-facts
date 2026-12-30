@@ -3890,6 +3890,84 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: RudolfSimon, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Im_Stra%C3%9Fenbahnmuseum_Stuttgart.jpeg>
   - Saved as: files/209-015-P2 (stories 209-015)
+- **1982-05 Dépot de trams de Woluwe, Woluwe-Saint-Pierre (11607228295).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Michel Huhardeaux
+  - Credit line: Michel Huhardeaux, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:1982-05_D%C3%A9pot_de_trams_de_Woluwe,_Woluwe-Saint-Pierre_(11607228295).jpg>
+  - Saved as: files/209-018-P1 (stories 209-018)
+- **Le musée du tram à Woluwé-St-Pierre (4659390981).jpg**
+  - License: CC BY 2.0
+  - Rights holder: Stephane Mignon
+  - Credit line: Stephane Mignon, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Le_mus%C3%A9e_du_tram_%C3%A0_Woluw%C3%A9-St-Pierre_(4659390981).jpg>
+  - Saved as: files/209-018-P2 (stories 209-018)
+- **München Maximilianstraße um 1900 001.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown photographer, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_Maximilianstra%C3%9Fe_um_1900_001.jpg>
+  - Saved as: files/209-019-P1 (stories 209-019)
+- **Hunslet 0-6-0 side tank locomotive, 2 ft 6 in (762 mm) gauge, the first locomotive to be imported into Cyprus and used during the construction of the Government Railway.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown photographer, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hunslet_0-6-0_side_tank_locomotive,_2_ft_6_in_(762_mm)_gauge,_the_first_locomotive_to_be_imported_into_Cyprus_and_used_during_the_construction_of_the_Government_Railway.jpg>
+  - Saved as: files/209-027-P1 (stories 209-027)
+- **Cyprus Railway Museum - Four new Nasmyth Wilson locomotives on the bridge near Mia Milea.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown photographer, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cyprus_Railway_Museum_-_Four_new_Nasmyth_Wilson_locomotives_on_the_bridge_near_Mia_Milea.jpg>
+  - Saved as: files/209-027-P2 (stories 209-027)
+- **Flåmsbana ved Lunden.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Anders Beer Wilse, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Fl%C3%A5msbana_ved_Lunden.jpg>
+  - Saved as: files/209-030-P1 (stories 209-030, 209-040)
+- **Flåmsbana ved Lunden 2.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Anders Beer Wilse, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Fl%C3%A5msbana_ved_Lunden_2.jpg>
+  - Saved as: files/209-031-P1 (stories 209-031)
+- **Schneefräse Rallarmuseum.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Tine.wv
+  - Credit line: Tine.wv, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Schneefr%C3%A4se_Rallarmuseum.jpg>
+  - Saved as: files/209-032-P1 (stories 209-032)
+- **Čierny Balog, ČHŽ, 2017 (01).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Draceane
+  - Credit line: Draceane, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:%C4%8Cierny_Balog,_%C4%8CH%C5%BD,_2017_(01).jpg>
+  - Saved as: files/209-033-P1 (stories 209-033, 209-036)
+- **Čierny Balog, ČHŽ, 2017 (03).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Draceane
+  - Credit line: Draceane, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:%C4%8Cierny_Balog,_%C4%8CH%C5%BD,_2017_(03).jpg>
+  - Saved as: files/209-034-P1 (stories 209-034, 209-036)
+- **Äldre spårvagn på Djurgårdslinjen utanför spårvagnshallen.jpg**
+  - License: CC0
+  - Rights holder: None (public domain)
+  - Credit line: AleWi, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:%C3%84ldre_sp%C3%A5rvagn_p%C3%A5_Djurg%C3%A5rdslinjen_utanf%C3%B6r_sp%C3%A5rvagnshallen.jpg>
+  - Saved as: files/209-038-P1 (stories 209-038)
+- **Spårvagn, Djurgårdslinjen, Skansen - 20260613 - 03.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: AleWi
+  - Credit line: AleWi, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sp%C3%A5rvagn,_Djurg%C3%A5rdslinjen,_Skansen_-_20260613_-_03.jpg>
+  - Saved as: files/209-038-P2 (stories 209-038)
+- **Flåm Line near Rjoandefossen.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Anders Beer Wilse, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Fl%C3%A5m_Line_near_Rjoandefossen.jpg>
+  - Saved as: files/209-040-P2 (stories 209-040)
 - **CSX ES44AH 1902 On Santa Train.png**
   - License: CC BY 4.0
   - Rights holder: Just an image guy
@@ -3950,6 +4028,168 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: National Photo Company, Library of Congress, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Southern_RR_Locomotive_LOC_npcc_32807.jpg>
   - Saved as: files/21-035-P2 (stories 21-035)
+- **Pferdebahn Spiekeroog im Bahnhof Spiekeroog.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Aagnverglaser
+  - Credit line: Aagnverglaser, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Pferdebahn_Spiekeroog_im_Bahnhof_Spiekeroog.jpg>
+  - Saved as: files/210-001-P1 (stories 210-001, 210-003)
+- **Pferdebahn Spiekeroog mit Deichschart (1).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Aagnverglaser
+  - Credit line: Aagnverglaser, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Pferdebahn_Spiekeroog_mit_Deichschart_(1).jpg>
+  - Saved as: files/210-003-P2 (stories 210-003)
+- **DBJAdministrationsbygning.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Beethoven9
+  - Credit line: Beethoven9, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:DBJAdministrationsbygning.jpg>
+  - Saved as: files/210-004-P1 (stories 210-004)
+- **01 Nexø Eisenbahn-Museum 2011-05.JPG**
+  - License: CC BY 3.0
+  - Rights holder: Hans-Peter Balfanz
+  - Credit line: Hans-Peter Balfanz, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:01_Nex%C3%B8_Eisenbahn-Museum_2011-05.JPG>
+  - Saved as: files/210-004-P2 (stories 210-004)
+- **BF Lux 109 - MASSIF DU MONT-BLANC - CHAMONIX - Gare du Montenvers et la Mer de Glace.JPG**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, BF postcard, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:BF_Lux_109_-_MASSIF_DU_MONT-BLANC_-_CHAMONIX_-_Gare_du_Montenvers_et_la_Mer_de_Glace.JPG>
+  - Saved as: files/210-006-P1 (stories 210-006, 210-007)
+- **Train du Montenvers en gare de Chamonix en soirée (juin 2022).JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Florian Pépellin
+  - Credit line: Florian Pépellin, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Train_du_Montenvers_en_gare_de_Chamonix_en_soir%C3%A9e_(juin_2022).JPG>
+  - Saved as: files/210-006-P2 (stories 210-006)
+- **Chamonix-Montenvers Train in Montenvers.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: BKP
+  - Credit line: BKP, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Chamonix-Montenvers_Train_in_Montenvers.JPG>
+  - Saved as: files/210-007-P2 (stories 210-007)
+- **Trains de la Mer de Glace (France) (6519937485).jpg**
+  - License: CC BY 2.0
+  - Rights holder: Alain Gavillet
+  - Credit line: Alain Gavillet, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Trains_de_la_Mer_de_Glace_(France)_(6519937485).jpg>
+  - Saved as: files/210-009-P1 (stories 210-009)
+- **335119572 2c4dbc3030 b train a cremaillere Chamonix.jpg**
+  - License: CC BY 2.0
+  - Rights holder: maarjaara
+  - Credit line: maarjaara, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:335119572_2c4dbc3030_b_train_a_cremaillere_Chamonix.jpg>
+  - Saved as: files/210-009-P2 (stories 210-009)
+- **CIGOGNE 13368 - COL DE VOZA - Chemin de fer du Mont-Blanc à la station de BELLEVUE.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, CIGOGNE postcard, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:CIGOGNE_13368_-_COL_DE_VOZA_-_Chemin_de_fer_du_Mont-Blanc_%C3%A0_la_station_de_BELLEVUE.jpg>
+  - Saved as: files/210-010-P1 (stories 210-010)
+- **Tramway du Mont-Blanc @ Col de Voza 01.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Remih
+  - Credit line: Remih, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tramway_du_Mont-Blanc_%40_Col_de_Voza_01.jpg>
+  - Saved as: files/210-010-P2 (stories 210-010)
+- **1.cod LMI -CS-II-a-A-10905 Muzeul locomotivelor cu abur Resita.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Gelu05
+  - Credit line: Gelu05, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:1.cod_LMI_-CS-II-a-A-10905_Muzeul_locomotivelor_cu_abur_Resita.jpg>
+  - Saved as: files/210-014-P1 (stories 210-014)
+- **Bahnhof Bayerisch Eisenstein CZ 2012 06 18.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: K. Jähne
+  - Credit line: K. Jähne, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bahnhof_Bayerisch_Eisenstein_CZ_2012_06_18.jpg>
+  - Saved as: files/210-015-P1 (stories 210-015)
+- **19.05.95 Bayerisch Eisenstein 211059.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Phil Richards
+  - Credit line: Phil Richards, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:19.05.95_Bayerisch_Eisenstein_211059.jpg>
+  - Saved as: files/210-017-P1 (stories 210-017)
+- **Bahnhof Bayerisch Eisenstein und Železná Ruda-Alžbětín.jpg**
+  - License: CC BY 3.0 de
+  - Rights holder: High Contrast
+  - Credit line: High Contrast, CC BY 3.0 de, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bahnhof_Bayerisch_Eisenstein_und_%C5%BDelezn%C3%A1_Ruda-Al%C5%BEb%C4%9Bt%C3%ADn.jpg>
+  - Saved as: files/210-017-P2 (stories 210-017)
+- **Cite du train.JPG**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Mauritsvink, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cite_du_train.JPG>
+  - Saved as: files/210-018-P1 (stories 210-018)
+- **Cite du Train Mulhouse 2014 085 (16112227626).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Klaus Nahr
+  - Credit line: Klaus Nahr, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cite_du_Train_Mulhouse_2014_085_(16112227626).jpg>
+  - Saved as: files/210-018-P2 (stories 210-018)
+- **Corte gare juillet 2009-c.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Didier Duforest
+  - Credit line: Didier Duforest, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Corte_gare_juillet_2009-c.jpg>
+  - Saved as: files/210-019-P1 (stories 210-019)
+- **Train la gare Corte Corsica.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Herbert wie
+  - Credit line: Herbert wie, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Train_la_gare_Corte_Corsica.jpg>
+  - Saved as: files/210-019-P2 (stories 210-019)
+- **August Kotzsch - Schillerplatz nach 1872.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: August Kotzsch, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:August_Kotzsch_-_Schillerplatz_nach_1872.jpg>
+  - Saved as: files/210-022-P1 (stories 210-022)
+- **Elektrische Strassenbahn Page 39.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: O.L. Kummer, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Elektrische_Strassenbahn_Page_39.jpg>
+  - Saved as: files/210-023-P1 (stories 210-023)
+- **Zug Kuestenbahn in Dornum.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Busbahnhof
+  - Credit line: Busbahnhof, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Zug_Kuestenbahn_in_Dornum.JPG>
+  - Saved as: files/210-031-P1 (stories 210-031)
+- **Bahnhof Dornum (Ostfriesland).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Stefan Flöper
+  - Credit line: Stefan Flöper, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bahnhof_Dornum_(Ostfriesland).jpg>
+  - Saved as: files/210-031-P2 (stories 210-031)
+- **Inside Istanbul Railway Station museum 2009.jpg**
+  - License: CC BY 2.5 au
+  - Rights holder: JarrahTree
+  - Credit line: JarrahTree, CC BY 2.5 au, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Inside_Istanbul_Railway_Station_museum_2009.jpg>
+  - Saved as: files/210-035-P1 (stories 210-035)
+- **Bremer Pferdebahn 23 beim Rathaus.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Jacek Rużyczka
+  - Credit line: Jacek Rużyczka, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bremer_Pferdebahn_23_beim_Rathaus.jpg>
+  - Saved as: files/210-037-P1 (stories 210-037)
+- **Elektrische Straßenbahn - Bremen - 1890.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Elektrische_Stra%C3%9Fenbahn_-_Bremen_-_1890.jpg>
+  - Saved as: files/210-038-P1 (stories 210-038)
+- **Nürnberg historisches Depot St Peter 2019-03-03.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Christian Mitschke
+  - Credit line: Christian Mitschke, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg_historisches_Depot_St_Peter_2019-03-03.jpg>
+  - Saved as: files/210-040-P1 (stories 210-040)
 - **Box Hill to Doncaster tram.jpg**
   - License: Public domain
   - Rights holder: Unknown author
@@ -5270,12 +5510,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Great Western Railway, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:GWR_book_Cheltenham_Flyer_1932.jpg>
   - Saved as: files/35-033-P1 (stories 35-033)
+- **The Silver Jubilee on a trial run in 1935.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, The Scotsman, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_Silver_Jubilee_on_a_trial_run_in_1935.png>
+  - Saved as: files/35-036-P1 (stories 35-036)
+- **'The Silver Jubilee' LNER poster.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Frank Newbould, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:'The_Silver_Jubilee'_LNER_poster.jpg>
+  - Saved as: files/35-036-P2 (stories 35-036)
 - **Coronation scot BNF.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
-  - Credit line: Agence Meurisse, Bibliothèque nationale de France, Public domain, via Wikimedia Commons
+  - Credit line: Agence de presse Meurisse, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Coronation_scot_BNF.jpg>
-  - Saved as: files/35-039-P1 (stories 35-039)
+  - Saved as: files/35-038-P1 (stories 35-038, 35-039)
+- **4468 MALLARD National Railway Museum.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: David Ingham
+  - Credit line: David Ingham, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:4468_MALLARD_National_Railway_Museum.jpg>
+  - Saved as: files/35-041-P1 (stories 35-041)
+- **Number 4468 Mallard in York.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: PTG Dudva
+  - Credit line: PTG Dudva, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Number_4468_Mallard_in_York.jpg>
+  - Saved as: files/35-041-P2 (stories 35-041)
 - **Northern Line 1938 Stock - geograph.org.uk - 199369.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Martin Addison
@@ -5366,6 +5630,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Robin Webster, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Triangular_junction,_West_India_Quay,_late_1987_-_geograph.org.uk_-_1653129.jpg>
   - Saved as: files/36-032-P2 (stories 36-032)
+- **43102 at Crewe.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Tutenkhamun Sleeping
+  - Credit line: Tutenkhamun Sleeping, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:43102_at_Crewe.jpg>
+  - Saved as: files/36-034-P1 (stories 36-034)
+- **Intercity 125 number 43102, Feb 2021.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Mjb1981
+  - Credit line: Mjb1981, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Intercity_125_number_43102,_Feb_2021.jpg>
+  - Saved as: files/36-034-P2 (stories 36-034)
 - **Speech of Queen Elizabeth II for the opening of the Channel Tunnel - 1994.jpg**
   - License: CC BY 4.0
   - Rights holder: Thierry Dauwe / European Communities, 1994 / EC - Audiovisual Service
@@ -5390,6 +5666,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Timothy Baldwin, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Eurostar_trains_at_Waterloo_International_-_geograph.org.uk_-_226624.jpg>
   - Saved as: files/36-039-P1 (stories 36-039)
+- **Hugh llewelyn 3313 (5698504885).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Hugh Llewelyn
+  - Credit line: Hugh Llewelyn, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hugh_llewelyn_3313_(5698504885).jpg>
+  - Saved as: files/36-040-P1 (stories 36-040)
 - **Eurostar at St Pancras railway station.jpg**
   - License: CC BY 2.5
   - Rights holder: Oxyman
@@ -5738,6 +6020,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Antonin-Marie Chatinière, Bibliothèque nationale de France, N-10672, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Train_de_plaisir_-_de_Paris_au_H%C3%A2vre_(sic)_-_quadrille_%C3%A0_toute_vapeur_-_pour_piano_-_par_A._Certain_;_(ill._par)_Chatini%C3%A8re_-_bpt6k3946314_(1_of_7).jpg>
   - Saved as: files/40-018-P1 (stories 40-018)
+- **Fig. 23a - Berglocomotive für den Mont-Cenis construiert von J. Fell, erbaut von Guin & Comp.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown engraver, 1869 atlas, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Fig._23a_-_Berglocomotive_f%C3%BCr_den_Mont-Cenis_construiert_von_J._Fell,_erbaut_von_Guin_%26_Comp.jpg>
+  - Saved as: files/40-021-P1 (stories 40-021, 46-025)
 - **Gare du Nord, one of the busiest train stations of the world (22474953045).jpg**
   - License: CC BY 2.0
   - Rights holder: Jorge Láscar
@@ -6014,6 +6302,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Florian Fèvre, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Eurotunnel_Class_9705_-_Sortie_Tunnel_sous_la_Manche_à_Coquelles.jpg>
   - Saved as: files/42-010-P1 (stories 42-010)
+- **TGV World Speed Record 574 km per hour.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Alain Stoll
+  - Credit line: Alain Stoll, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:TGV_World_Speed_Record_574_km_per_hour.jpg>
+  - Saved as: files/42-013-P1 (stories 42-013)
+- **TGV-V150-recordbreaker-on-Seine.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Stephen Lea
+  - Credit line: Stephen Lea, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:TGV-V150-recordbreaker-on-Seine.jpg>
+  - Saved as: files/42-013-P2 (stories 42-013)
 - **Gare de Boissy-St-Leger - parvis.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Bmazerolles
@@ -6272,6 +6572,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:U-Bahnhof_Oranienstraße_1902.jpg>
   - Saved as: files/44-020-P2 (stories 44-020)
+- **Siemens-TW-1903-Teilnehmer.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, Die Woche, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Siemens-TW-1903-Teilnehmer.jpg>
+  - Saved as: files/44-021-P1 (stories 44-021)
 - **S-Bhf Messe Nord Südzugang.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.5
   - Rights holder: Harald Rossa
@@ -6319,13 +6625,43 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Bundesarchiv
   - Credit line: Bundesarchiv, Bild 183-R98029, CC BY-SA 3.0 DE, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R98029,_Schienenzeppelin_in_Berlin.jpg>
-  - Saved as: files/45-001-P1 (stories 45-001, 45-002)
+  - Saved as: files/45-001-P1 (stories 45-001, 45-002, 45-003)
 - **Bundesarchiv Bild 102-11904, Schienenzeppelin, Förderer.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0 DE
   - Rights holder: Bundesarchiv
   - Credit line: Bundesarchiv, Bild 102-11904, CC BY-SA 3.0 DE, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-11904,_Schienenzeppelin,_F%C3%B6rderer.jpg>
   - Saved as: files/45-002-P2 (stories 45-002)
+- **Bundesarchiv Bild 102-11901, Schienenzeppelin.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0 de
+  - Rights holder: Bundesarchiv, Bild 102-11901
+  - Credit line: Bundesarchiv, Bild 102-11901, CC BY-SA 3.0 de, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-11901,_Schienenzeppelin.jpg>
+  - Saved as: files/45-003-P1 (stories 45-003)
+- **Dampflok 05 001 und E 19 12 Nürnberg.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Frank Nowotny
+  - Credit line: Frank Nowotny, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Dampflok_05_001_und_E_19_12_N%C3%BCrnberg.jpg>
+  - Saved as: files/45-010-P1 (stories 45-010)
+- **Nürnberg - Verkehrsmuseum Loks DB BR 05 + E19.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Roger W
+  - Credit line: Roger W, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:N%C3%BCrnberg_-_Verkehrsmuseum_Loks_DB_BR_05_%2B_E19.jpg>
+  - Saved as: files/45-010-P2 (stories 45-010)
+- **Db-410001-01.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.5
+  - Rights holder: K. Jähne
+  - Credit line: K. Jähne, CC BY-SA 2.5, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Db-410001-01.jpg>
+  - Saved as: files/45-014-P1 (stories 45-014)
+- **InterCity Experimental im Deutschen Museum Verkehrszentrum.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Wikiolo
+  - Credit line: Wikiolo, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:InterCity_Experimental_im_Deutschen_Museum_Verkehrszentrum.jpg>
+  - Saved as: files/45-014-P2 (stories 45-014)
 - **Flug -Nordholz-Hammelburg 2015 by-RaBoe 0998 - Hattenbach.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0 DE
   - Rights holder: Ra Boe / Wikipedia
@@ -6530,6 +6866,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Ferrovia_funicolare_di_Superga.jpg>
   - Saved as: files/46-035-P2 (stories 46-035)
+- **Treno FS ETR 200 (1936).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Publiphoto, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Treno_FS_ETR_200_(1936).jpg>
+  - Saved as: files/47-002-P1 (stories 47-002)
 - **Fiat ALb 80 Littorina v Praze (1933).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -6554,6 +6896,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, Centro Documentazione Fiat, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:D.341.1017_trenopresidenziale.jpg>
   - Saved as: files/47-009-P1 (stories 47-009, 47-010)
+- **E444 Tartaruga à Naples.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.5
+  - Rights holder: Antonino Taverna
+  - Credit line: Antonino Taverna, CC BY-SA 2.5, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:E444_Tartaruga_%C3%A0_Naples.jpg>
+  - Saved as: files/47-012-P1 (stories 47-012)
 - **Milano Centrale - celebrazioni 25 anni ETR.450 - Pendolino ETR.401.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: FC-1982
@@ -6710,6 +7058,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Robot8A, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Frontal_antigua_estaci%C3%B3n_de_Atocha.jpg>
   - Saved as: files/49-027-P1 (stories 49-027)
+- **353005 RENFE - Museu del Ferrocarril de Vilanova i la Geltru - fernand0.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Fernando
+  - Credit line: Fernando, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:353005_RENFE_-_Museu_del_Ferrocarril_de_Vilanova_i_la_Geltru_-_fernand0.jpg>
+  - Saved as: files/49-031-P1 (stories 49-031)
+- **Museu del Ferrocarril (Vilanova i la Geltrú) - A05 Renfe - Virgen de la Bien Aparecida.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Jordiferrer
+  - Credit line: Jordiferrer, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Museu_del_Ferrocarril_(Vilanova_i_la_Geltr%C3%BA)_-_A05_Renfe_-_Virgen_de_la_Bien_Aparecida.JPG>
+  - Saved as: files/49-031-P2 (stories 49-031)
 - **Tren Transcantabrico (01) Oviedo ⁄ Uvieu.jpg**
   - License: CC0
   - Rights holder: None (public domain)
