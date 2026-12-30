@@ -26,3 +26,16 @@ id,event_date,date_precision,place,country,latitude,longitude,railroad,event_typ
 210-025,1910-05-12,day,Arendsee (now Kühlungsborn),Germany,,,Molli,opening,,,,,,,The extension of the little seaside line to the Baltic resort of Arendsee opened.
 210-026,1969-05-31,day,Bad Doberan,Germany,,,Molli,business,,,,,,,Goods services were withdrawn from the Molli line.
 210-027,1995-10-01,day,Bad Doberan,Germany,,,Molli,business,,,,,,,A local company formed by the Bad Doberan district and the towns of Kühlungsborn and Bad Doberan took over the Molli line from Deutsche Bahn.
+210-028,1901-02-01,day,Werl to Hamm,Germany,,,Ruhr-Lippe railway,opening,,,,,,,A 16 km narrow-gauge line from Werl to Hamm was put into service.
+210-029,1964-09-27,day,Lippborg to Hamm,Germany,,,Ruhr-Lippe railway,daily life,,,,,,,The railcar making the last trip from Lippborg to Hamm was well filled.
+210-030,1983,year,Norden to Esens,Germany,,,Deutsche Bundesbahn,business,,,,,,Volunteers ran special trains to Dornum in 1987.,Passenger trains between Norden and Esens came to an end.
+210-031,1987-06-07,day,Norden to Dornum,Germany,,,Museumseisenbahn Küstenbahn Ostfriesland,first run,,,,,,,"The first special trains of a new museum railway ran to Dornum, on 7 and 8 June. Seven railway friends had founded the society in February."
+210-032,1945-04-17,day,Aalen,Germany,,,Deutsche Reichsbahn,daily life,,,,,,,Several people of Aalen died in an underpass at the railway when a water pipe broke and the underpass flooded.
+210-033,1945-12-15,day,Aalen,Germany,,,Deutsche Reichsbahn,daily life,,,,,,,"For lack of coal, one passenger train each from Aalen to Crailsheim and to Schwäbisch Gmünd was dropped from this day."
+210-034,1948-12-16,day,Aalen,Germany,,,Deutsche Reichsbahn,business,,,,,,,The rebuilding of the railway repair works at Aalen was finished.
+210-035,2005-05-23,day,"Sirkeci station, Istanbul",Turkey,,,TCDD,opening,,,,,,,The Istanbul Railway Museum of the Turkish State Railways was opened.
+210-036,1876-05-21,day,Milan to Saronno,Italy,,,Milan to Saronno line,business,,,,,,The line was declared open on 22 March 1879.,King Victor Emmanuel II signed the law approving the agreement for a railway from Milan to Saronno.
+210-037,1876,year,Bremen,Germany,,,Bremer Pferdebahn,opening,,,,,,Electric running began in 1892.,The Bremen horse tram company went into operation.
+210-038,1890,year,Bremen,Germany,,,Bremer Pferdebahn,first run,,,,,,Electric service began in 1892.,An electric test tram route went into operation in Bremen.
+210-039,1947,year,Bremen,Germany,,,Bremer Straßenbahn,business,,,,,,,"By this year, women and men who drove for the Bremen tram company received the same pay."
+210-040,1985,year,Nuremberg,Germany,,,Nuremberg-Fürth tramway,opening,,,,,,,"A historic tram depot museum was set up at St. Peter in Nuremberg, on the ground of a closed tramway works."

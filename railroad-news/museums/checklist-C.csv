@@ -24,7 +24,7 @@ C-022,Magyar Vasúttörténeti Park,Hungary,Budapest,https://vasuttortenetipark.
 C-023,Földalatti Vasúti Múzeum,Hungary,Budapest,https://www.bkv.hu,Wikipedia: List of railway museums,searched,1,2,,2026-12-22
 C-024,Magyar Műszaki és Közlekedési Múzeum,Hungary,Budapest,https://virtualiskiallitas.kozlekedesimuzeum.hu,Wikipedia: List of railway museums,partly,one biography page,0,"most pages: robots rules unreadable, not fetched",2026-12-23
 C-025,Museo Ferroviario di Primolano,Italy,Primolano,,Wikipedia: List of railway museums,not searched,0,0,,
-C-026,Museo delle Industrie e del Lavoro del Saronnese,Italy,Saronno,,Wikipedia: List of railway museums,not searched,0,0,,
+C-026,Museo delle Industrie e del Lavoro del Saronnese,Italy,Saronno,,Wikipedia: List of railway museums,partly,1,1,Ferrovienord museum page on the Milan-Saronno line; museum own site not opened,2026-12-30
 C-027,Museo Europeo dei Trasporti Ogliari (Volandia),Italy,Ranco / Somma Lombardo,,Wikipedia: List of railway museums,not searched,0,0,,
 C-028,Museo Ferroviario di Trieste Campo Marzio,Italy,Trieste,https://www.fondazionefs.it,Wikipedia: List of railway museums,searched,1,0,only year-level history on the page,2026-12-22
 C-029,Museo Ferroviario Piemontese,Italy,Savigliano,http://www.museoferroviariopiemontese.it,Wikipedia: List of railway museums,partly,0,0,site searched through the search engine only; no page opened yet,2026-12-22
@@ -103,7 +103,7 @@ C-101,Sveriges Järnvägsmuseum,Sweden,Gävle,https://www.jarnvagsmuseet.se,Wiki
 C-102,Upsala-Lenna Jernväg,Sweden,Uppsala,https://lennakatten.se,Wikipedia: List of railway museums,partly,0,0,Site rules could not be read; history page not fetched,2026-12-23
 C-103,Milli Mücadele'de Atatürk Konutu ve Demiryolları Müzesi,Turkey,Ankara,,Wikipedia: List of railway museums,not searched,0,0,,
 C-104,Çamlık Buharlı Lokomotif Müzesi,Turkey,Selçuk,,Wikipedia: List of railway museums,partly,0,0,search found no history page of its own,2026-12-25
-C-105,TCDD İstanbul Demiryolu Müzesi,Turkey,Istanbul,,Wikipedia: List of railway museums,not searched,0,0,,
+C-105,TCDD İstanbul Demiryolu Müzesi,Turkey,Istanbul,,Wikipedia: List of railway museums,partly,1,1,newspaper feature on the museum; official site not opened,2026-12-30
 C-106,TCDD İzmir Müze ve Sanat Galerisi,Turkey,İzmir,,Wikipedia: List of railway museums,not searched,0,0,,
 C-107,Rahmi M. Koç Müzesi,Turkey,Istanbul,https://rmk-museum.org.tr,Wikipedia: List of railway museums,searched,6,4,,2026-12-25
 C-108,TCDD Açık Hava Buharlı Lokomotif Müzesi,Turkey,Ankara,,Wikipedia: List of railway museums,partly,0,0,search found no history page of its own,2026-12-25
@@ -150,16 +150,16 @@ C-148,Härtsfeld-Museumsbahn,Germany,Neresheim,https://www.hmb-ev.de,Wikipedia: 
 C-149,Britzer Museumseisenbahn,Germany,Berlin,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-150,Kleinbahnmuseum Pollo,Germany,Lindenberg (Groß Pankow),https://www.pollo.de,Wikipedia: List of railway museums / in Germany,searched,1,0,"only year-level dates (opened 1897, closed 1969/1971)",2026-12-22
 C-151,Niederlausitzer Museumseisenbahn,Germany,Finsterwalde-Crinitz,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
-C-152,"Das Depot, Bremer Straßenbahnmuseum",Germany,Bremen,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
+C-152,"Das Depot, Bremer Straßenbahnmuseum",Germany,Bremen,,Wikipedia: List of railway museums / in Germany,partly,1,3,society flyer and tram company history page,2026-12-30
 C-153,Frankfurter Feldbahnmuseum,Germany,Frankfurt,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-154,Feld- und Grubenbahnmuseum Fortuna,Germany,Solms-Oberbiel,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-155,Museumspferdebahn Spiekeroog,Germany,Spiekeroog,,Wikipedia: List of railway museums / in Germany,partly,0,3,own site page not opened; used other pages,2026-12-30
 C-156,Borkumer Kleinbahn,Germany,Borkum,https://www.borkumer-kleinbahn.de,Wikipedia: List of railway museums / in Germany,searched,1,3,,2026-12-22
-C-157,Museumseisenbahn Küstenbahn Ostfriesland,Germany,Norden,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
+C-157,Museumseisenbahn Küstenbahn Ostfriesland,Germany,Norden,,Wikipedia: List of railway museums / in Germany,partly,1,2,portal page bahndampf.de; museum site not opened,2026-12-30
 C-158,Museumseisenbahn Ammerland-Saterland,Germany,Westerstede,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-159,Osnabrücker Dampflokfreunde Piesberg,Germany,Osnabrück,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-160,Museumseisenbahn Minden,Germany,Minden,https://www.museumseisenbahn-minden.de,Wikipedia: List of railway museums / in Germany,searched,1,0,club chronicle from 1977 only; pages on Mindener Kreisbahnen and Wittlager Kreisbahn left in leads,2026-12-22
-C-161,Museumseisenbahn Hamm,Germany,Hamm,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
+C-161,Museumseisenbahn Hamm,Germany,Hamm,,Wikipedia: List of railway museums / in Germany,partly,1,2,city archive plaque on the Ruhr-Lippe line; museum site not opened,2026-12-30
 C-162,Gruben- und Feldbahnmuseum Zeche Theresia,Germany,Witten,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-163,Lokschuppen Hochdahl,Germany,Erkrath,https://www.lokschuppen-hochdahl.de,Wikipedia: List of railway museums / in Germany,searched,1,1,,2026-12-22
 C-164,Eisenbahnmuseum Alter Bahnhof Lette,Germany,Coesfeld-Lette,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
@@ -175,17 +175,17 @@ C-173,Museumsfeldbahn Leipzig-Lindenau,Germany,Leipzig,,Wikipedia: List of railw
 C-174,Eisenbahnmuseum Leipzig,Germany,Leipzig,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-175,Museumsbahn Schönheide,Germany,Schönheide,,Wikipedia: List of railway museums / in Germany,not searched,0,0,,
 C-176,Dampflokmuseum Tuttlingen,Germany,Tuttlingen,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
-C-177,Eisenbahn-Museum Aalen,Germany,Aalen,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
+C-177,Eisenbahn-Museum Aalen,Germany,Aalen,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),partly,1,3,city of Aalen history of the rail junction; museum site not opened,2026-12-30
 C-178,Eisenbahnmuseum Schwarzwald,Germany,Schramberg,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
 C-179,TECHNOSEUM,Germany,Mannheim,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
 C-180,Bayerisches Moor- und Torfmuseum,Germany,Rottau,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
 C-181,Feldbahnmuseum Fürstenfeldbruck,Germany,Fürstenfeldbruck,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
-C-182,Historischer Lokschuppen Selb,Germany,Selb,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
-C-183,Historisches Straßenbahndepot St. Peter,Germany,Nuremberg,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
+C-182,Historischer Lokschuppen Selb,Germany,Selb,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),partly,1,0,portal page only; nothing dated and usable about the railway,2026-12-30
+C-183,Historisches Straßenbahndepot St. Peter,Germany,Nuremberg,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),partly,1,1,city tourism page and operator brochure,2026-12-30
 C-184,MVG Museum,Germany,Munich,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),searched,1,3,operator magazine page,2026-12-29
 C-185,NaturparkWelten im Grenzbahnhof,Germany,Bayerisch Eisenstein,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),partly,0,3,own site page not opened; used other pages,2026-12-30
-C-186,Berliner U-Bahn-Museum,Germany,Berlin,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
-C-187,Brandenburgisches Eisenbahnmuseum,Germany,Falkenberg/Elster,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
+C-186,Berliner U-Bahn-Museum,Germany,Berlin,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),partly,1,0,two pages failed to load; skipped,2026-12-30
+C-187,Brandenburgisches Eisenbahnmuseum,Germany,Falkenberg/Elster,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),partly,1,0,"portal page only; only museum opening dates, batch full",2026-12-30
 C-188,Eisenbahnmuseum Gramzow,Germany,Gramzow,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
 C-189,Eisenbahnmuseum Rheinsberg,Germany,Rheinsberg,,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),not searched,0,0,,
 C-190,Heidekrautbahn-Museum,Germany,Basdorf,https://www.berliner-eisenbahnfreunde.de,bahndampf.de: Eisenbahnmuseen Deutschland (model-only shows left out),partly,0,0,site searched through the search engine only; no page opened yet,2026-12-22
