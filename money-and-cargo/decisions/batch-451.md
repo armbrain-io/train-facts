@@ -1,6 +1,6 @@
 # Batch 451 - France, freight rates, 1850 to 1899
 
-378 rates, all French (398 before the check; 20 removed). 222 are dated: 212 in 1850-1877 and 10 road prices of 1834-1847. 212 have both ends filled in; 209 of those are two named towns or regions, the other 3 have "any station" or several towns at one end.
+378 rates, all French (398 before the check; 20 removed). 222 are dated: 212 in 1850-1877 and 10 road prices of 1834-1847. Of all 378, 212 have both ends filled in: 132 dated 1850-1899, 70 undated and 10 road prices before 1850. 209 of the 212 name two towns or regions; the other 3 have "any station" or several towns at one end.
 
 The batch was built in two passes. RATE-451-278 to 398 (121 rows) are a later top-up of railway rates: 93 dated 1852-1862 and 28 with no year (from a book of 1887), 52 with both ends named, 62 on the Paris-Lyon-Méditerranée or the companies that formed it.
 
