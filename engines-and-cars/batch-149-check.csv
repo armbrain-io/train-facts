@@ -1,0 +1,32 @@
+id,field,old value,new value,reason
+RS-149-005,record,kept,,"A fitting carried by an open goods wagon, not a vehicle of its own."
+RS-149-012,record,kept,,No opened source shows whether this 1967 crane was self-propelled or hauled.
+RS-149-013,record,kept,,Has its own diesel engine and no opened source shows whether it drove itself or was hauled.
+RS-149-001,capacity (quote),Snow throwers were used from a height of 1.50 m and were able to easily remove snow up to 6 m in height.,snow up to 6 m in height,trimmed to the words seen on the page
+RS-149-001,retired (quote),She was retired on 28.02.1984,retired on 28.02.1984,trimmed to the words seen on the page
+RS-149-002,kind (quote),erhielt den Dampf von der schiebenden Lokomotive,Dampf von der schiebenden Lokomotive,trimmed to the words seen on the page
+RS-149-002,fuel_or_current (quote),erhielt den Dampf von der schiebenden Lokomotive,Dampf von der schiebenden Lokomotive,trimmed to the words seen on the page
+RS-149-002,capacity (quote),den Schnee etwa 20 m hoch und bis zu 100 m seitwärts der Schienen,etwa 20 m hoch und bis zu 100 m seitwärts der Schienen,trimmed to the words seen on the page
+RS-149-002,first_built (quote),Das Vorbild wurde 1907 an die Eisenbahndirektion Breslau geliefert.,Das Vorbild wurde 1907 an die Eisenbahndirektion Breslau geliefert.,"source link moved to the German page, where the sentence was seen"
+RS-149-004,name (quote),Klima snow ploughs are named after their inventor Rudolf Klima.,named after their inventor Rudolf Klima,trimmed to the words seen on the page
+RS-149-004,designer (quote),Klima snow ploughs are named after their inventor Rudolf Klima.,named after their inventor Rudolf Klima,trimmed to the words seen on the page
+RS-149-004,capacity (quote),Klima snow ploughs can be used to clear snow on tracks up to a snow height of 1.50m.,up to a snow height of 1.50m,trimmed to the words seen on the page
+RS-149-004,summary,"The Klima snow plough is a pushed plough on an old tender chassis, with shares moved by compressed air. The Reichsbahn used the type from 1929, and a Henschel example of 1960 worked until 1998.","The Klima snow plough is pushed by a locomotive and usually sits on an old tender chassis, with shares moved by compressed air. The Reichsbahn used the type from 1929, and a Henschel example of 1960 worked until 1998.","page says mostly, not always, tender chassis"
+RS-149-006,summary,This pushed Soviet plough of 1951 for double track moves snow only to the left. It clears snow up to 1 m high and 5.1 m wide with its air-controlled wings open.,This pushed Soviet plough of 1951 for double track moves snow only to the left. It has pneumatic control and clears snow up to 1 m high and 5.1 m wide with its wings open.,"page gives pneumatic control for the plough, not the wings"
+RS-149-007,summary,The first Norwegian rotary snow plough came from Thune's works soon after a railway director studied American ploughs in 1905. A rotary working in 1937 had 1000 horsepower.,Thune's works turned out its first rotary snow plough soon after a railway mechanical director studied an American one in 1905. A rotary working in 1937 had 1000 horsepower.,"'Norwegian' first not literal; one American plough, not several"
+RS-149-008,country (source),JFJ/DSB,Museets sneplov blev bygget i 1869 til de jysk-fynske jernbaner på banens eget værksted,"better source: museum newsletter, December 2018"
+RS-149-008,maker (source),JFJ,Museets sneplov blev bygget i 1869 til de jysk-fynske jernbaner på banens eget værksted,"better source: museum newsletter, December 2018"
+RS-149-008,first_built (source),1869,Museets sneplov blev bygget i 1869 til de jysk-fynske jernbaner på banens eget værksted,"better source: museum newsletter, December 2018"
+RS-149-008,retired (fact),,1966,added from an opened page
+RS-149-008,retired,,1966,museum newsletter
+RS-149-008,summary,"The Danish Railway Museum lists this 1869 snow plough, built by JFJ itself. It served JFJ and later DSB.","The Jutland-Funen railways (JFJ) built this snow plough in their own workshop in 1869, and it later belonged to DSB. It was withdrawn in 1966 and given to the Danish Railway Museum.",newsletter facts added
+RS-149-010,wheel_arrangement (fact),,four axles,added from an opened page
+RS-149-010,wheel_arrangement,,four axles,trade magazine article
+RS-149-014,summary,"Hitachi delivered this bridge-girder crane to Japanese National Railways in May 1960 as a trial order. It could be hauled in ordinary trains, and two working together could handle a 140 t concrete girder.","Hitachi delivered this bridge-girder crane to Japanese National Railways in May 1960 as a trial order. It was specified to be hauled in ordinary trains, and two working together could handle a 140 t concrete girder.",page gives haulage as a specified requirement
+RS-149-015,summary,Japan's Railway Agency put this wooden wedge plough into use in 1911 after importing it from Russell in the United States. It had no power of its own and was pushed by a locomotive.,Japan's Railway Agency put this wooden snow plough into use in 1911 after importing it from Russell in the United States. It had no power of its own and was pushed by a locomotive.,wedge shape not on the page
+RS-149-017,maker (fact),,Van der Zypen & Charlier,added from an opened page
+RS-149-017,maker,,Van der Zypen & Charlier,page names the maker of the full-size crane
+RS-149-017,summary,Cöln 73853 was a small hand-worked rail crane rated at 5 tons. It is known from a 1:5 model of 1906 in the German Museum of Technology.,"Cöln 73853 was a small hand-worked rail crane rated at 5 tons, from Van der Zypen & Charlier. It is known from a 1:5 model of 1906 in the German Museum of Technology.",maker added
+RS-149-018,summary,"This three-axle standard-gauge slewing crane, No. 700184, was photographed for a 1914 record. It was allocated to the Königsberg railway directorate.","This three-axle standard-gauge slewing crane, No. 700184, appears in a works photograph dated 1914. It was allocated to the Königsberg railway directorate.",clearer wording
+RS-149-019,name (quote),"Fotografie: zweiachsiger fahrbarer Drehkran ohne Bremse, 1901.","Fotografie: zweiachsiger fahrbarer Drehkran ohne Bremse, 1901",trimmed to the words seen on the page
+RS-149-019,first_built (quote),Inventarisierung im Werksarchiv: 01.06.1901.,Inventarisierung im Werksarchiv: 01.06.1901,trimmed to the words seen on the page
