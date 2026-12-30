@@ -17,6 +17,9 @@ MAIN_IDS = {"railroad_news_reports": "report_id", "people_and_rivals_deals": "de
 warnings = []
 
 
+MONEY_TABLES = tuple("money_and_cargo_" + k for k in ("accounts", "costs", "fares", "rates", "shipments", "wages"))
+
+
 def set_root(root):
     gc.ROOT, gc.GC, gc.NEWS = root, os.path.join(root, "game-content"), os.path.join(root, "railroad-news")
 
@@ -79,7 +82,7 @@ class RealData(Base):
         return [t for t in self.counts if t not in ("playable", "load_problems")]
 
     def test_tables_exist(self):
-        for t in GAME_TABLES + ("railroad_news_events", "load_problems", "playable"):
+        for t in GAME_TABLES + MONEY_TABLES + ("railroad_news_events", "load_problems", "playable"):
             self.assertIn(t, self.counts)
         for t in self.data_tables():
             self.assertTrue({"source_file", "source_status"} <= set(self.columns(t)), t)
@@ -173,7 +176,8 @@ class RealData(Base):
         parents = {"railroad_towns_station_research": ("railroad_towns_station_research_events",),
                    "railroad_news": ("railroad_news_events",), "engines_and_cars": ("engines_and_cars_events",),
                    "people_and_rivals": ("people_and_rivals_people", "people_and_rivals_companies", "people_and_rivals_deals"),
-                   "railroad_towns": ("railroad_towns_events", "railroad_towns_routes")}
+                   "railroad_towns": ("railroad_towns_events", "railroad_towns_routes"),
+                   "money_and_cargo": MONEY_TABLES}
         for t in self.data_tables():
             group = next((g for g in parents if t.startswith(g + "_")), None)
             key = next((c for c in ("id", "id_or_deal_id") if c in self.columns(t)), None)
