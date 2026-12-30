@@ -24,6 +24,7 @@ One table per kind of batch CSV, named `<folder>_<kind>`. The main `batch-NN.csv
 | people-and-rivals | `people_and_rivals_` + `people`, `companies`, `deals`, `facts`, `pictures`, `character_notes` (no `events`) |
 | railroad-towns | `railroad_towns_` + `events` (the stations), `facts`, `pictures`, `build_notes`, `routes` |
 | railroad-towns/station-research | `railroad_towns_station_research_` + `events`, `facts`, `photos`, `build_notes`, `check` |
+| money-and-cargo | `money_and_cargo_` + `accounts`, `costs`, `facts`, `fares`, `game_notes`, `rates`, `shipments`, `wages`, `check` (no `events`) |
 | game-content | `cards`, `card_choices`, `articles`, `storylines`, `storyline_chapters`, `findings` |
 | the build itself | `load_problems` |
 

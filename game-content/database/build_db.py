@@ -11,7 +11,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(HERE), "tools"))
 import gclib as gc
 
 DEFAULT_OUT = os.path.join(HERE, "train_facts.db")
-FOLDERS = ("railroad-news", "engines-and-cars", "people-and-rivals", "railroad-towns")
+FOLDERS = ("railroad-news", "engines-and-cars", "people-and-rivals", "railroad-towns", "money-and-cargo")
 SKIP_SUB = ("templates", "progress", "index", "decisions", "pictures")
 # Lookup files that are not batches but help queries: path -> table
 EXTRAS = {
