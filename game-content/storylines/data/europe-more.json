@@ -16,7 +16,7 @@
    "107-012",
    "107-013"
   ],
-  "source_status": "unchecked",
+  "source_status": "checked",
   "source_hash": {
    "107-005": "ad06bbba4e",
    "107-006": "d3b3f5da5f",
@@ -24,7 +24,7 @@
    "107-008": "04419d8401",
    "107-009": "f331bd94f1",
    "107-010": "5b97ae87b8",
-   "107-011": "9a70537452",
+   "107-011": "f3fbb9e376",
    "107-012": "158fe36fec",
    "107-013": "c722108eb3"
   },
@@ -293,13 +293,13 @@
    "145-007",
    "145-008"
   ],
-  "source_status": "unchecked",
+  "source_status": "checked",
   "source_hash": {
    "145-001": "927863d210",
    "145-002": "8ac0beaa70",
    "145-003": "515dcc56a6",
    "145-004": "38129d9811",
-   "145-005": "cc2798b87e",
+   "145-005": "f5b5b70454",
    "145-006": "04cd69aedf",
    "145-007": "197b6ed188",
    "145-008": "b621fd3bc7"
@@ -389,18 +389,18 @@
   "storyline_id": "SL-europe-more-05",
   "kind": "campaign",
   "title": "After Mönchenstein: Every Bridge Under Suspicion",
-  "premise": "In June 1891 an iron bridge falls into the Birs under a Jura-Simplon train. Experts cannot yet say why, managers defend the clearing of the wreck and another railway inspects every bridge it owns. The player inherits a network where nobody knows which bridge is next.",
+  "premise": "In June 1891 an iron bridge falls into the Birs under a Jura-Simplon train. The experts cannot so far blame the design or the iron, and may never be sure why. Managers defend the clearing of the wreck and another railway inspects every bridge it owns. The player inherits a network where nobody knows which bridge is next.",
   "link_basis": "All three records concern the Mönchenstein bridge collapse and its immediate consequences in June 1891.",
   "record_ids": [
    "95-003",
    "95-002",
    "95-001"
   ],
-  "source_status": "unchecked",
+  "source_status": "checked",
   "source_hash": {
    "95-003": "044ad6871a",
-   "95-002": "f779b9dce0",
-   "95-001": "fb200d9137"
+   "95-002": "a155cfb72a",
+   "95-001": "72bd833dff"
   },
   "chapters": [
    {
@@ -413,7 +413,7 @@
     "order": 2,
     "record_id": "95-002",
     "card_id": "EC-95-002",
-    "beat": "Professors Ritter and Tetmayer report that iron quality, design and a derailment are all possible causes. Part of the wreck is still under water. Game hook: wait for certainty, or strengthen everything against all three."
+    "beat": "Professors Ritter and Tetmayer cannot so far blame the design or the iron. The position of the two engines points to a derailment as the likelier cause, and part of the wreck is still under water. Game hook: wait for a certainty that may never come, or strengthen the bridges you can."
    },
    {
     "order": 3,
@@ -527,74 +527,6 @@
   ]
  },
  {
-  "storyline_id": "SL-europe-more-07",
-  "kind": "rivalry",
-  "title": "One in the Morning: The Dutch Strikes of 1903",
-  "premise": "A sudden strike stops Amsterdam's trains in January 1903. Tram men at The Hague stop too and win terms of their own. In April a call goes out at one in the morning for the whole country. The player gets two warnings before the third stoppage.",
-  "link_basis": "All three records describe linked railway and steam-tram stoppages in the Netherlands from January to April 1903.",
-  "record_ids": [
-   "154-002",
-   "154-003",
-   "154-001"
-  ],
-  "source_status": "unchecked",
-  "source_hash": {
-   "154-002": "0516f84fea",
-   "154-003": "bfe900e057",
-   "154-001": "143925ce74"
-  },
-  "chapters": [
-   {
-    "order": 1,
-    "record_id": "154-002",
-    "card_id": "EC-154-002",
-    "beat": "A strike halts trains at Amsterdam and is over by 1 February. The socialist daily Het Volk, which backs the strikers, apologises to readers because its own papers are late. Game hook: use the calm to talk, or to prepare."
-   },
-   {
-    "order": 2,
-    "record_id": "154-003",
-    "card_id": "EC-154-003",
-    "beat": "Steam tram men stop work in support, then stay out for something of their own. After one more day they win much on pay, hours and pensions. Game hook: settle fast on a small line, knowing the big one is watching."
-   },
-   {
-    "order": 3,
-    "record_id": "154-001",
-    "card_id": "EC-154-001",
-    "beat": "Union meetings at one in the morning call a national strike, and the first trains cannot leave on time. Game hook: you have until dawn. Offer talks, run a skeleton service, or close and keep everyone safe."
-   }
-  ],
-  "recurring": [
-   {
-    "name": "Otterspoor",
-    "real": true,
-    "note": "Named in the tram stoppage, 154-003."
-   },
-   {
-    "name": "Ter Laan",
-    "real": true,
-    "note": "Named in the tram stoppage, 154-003."
-   },
-   {
-    "name": "Griet Vos",
-    "real": false,
-    "note": "Invented for the game; not in any record. A newspaper seller at the station who is late whenever the trains are."
-   }
-  ],
-  "ending_hooks": [
-   "The Tram Men's Bargain: one quick fair deal becomes the national pattern.",
-   "Dawn Service: a handful of trains carry milk, mail and nobody's flag.",
-   "Third Time: the country stops, and starts again under new rules."
-  ],
-  "invented": [
-   "title",
-   "premise",
-   "beats",
-   "game hooks",
-   "ending_hooks",
-   "fictional recurring character"
-  ]
- },
- {
   "storyline_id": "SL-europe-more-08",
   "kind": "rivalry",
   "title": "Nights Away From Home: Footplate Disputes of 1954 and 1955",
@@ -666,28 +598,24 @@
   "storyline_id": "SL-europe-more-09",
   "kind": "recurring-character",
   "title": "The Queen Changes Trains",
-  "premise": "Queen Victoria rides by rail from 1842 until her coffin goes to Windsor in 1901. She changes at Gloucester because the gauges differ, passes bonfires in Northumberland and is shot at outside Windsor station. The player carries one passenger for a lifetime.",
-  "link_basis": "Queen Victoria is named in all eight records, each of them a railway journey or an arrival at a station.",
+  "premise": "Queen Victoria rides by rail from 1842 through 1852 in these records. She changes trains at Gloucester because the gauges differ, and people light bonfires along the Northumberland line. The player carries one passenger the papers follow for a decade.",
+  "link_basis": "Queen Victoria is named in all six records, each of them a railway journey.",
   "record_ids": [
    "165-001",
    "165-002",
    "165-003",
    "165-004",
    "165-005",
-   "165-006",
-   "165-009",
-   "165-010"
+   "165-006"
   ],
-  "source_status": "unchecked",
+  "source_status": "checked",
   "source_hash": {
    "165-001": "8c256199fe",
    "165-002": "fc84309602",
    "165-003": "d64d1d1dfd",
-   "165-004": "e5968c007d",
+   "165-004": "05e837d78d",
    "165-005": "3d0baa75e4",
-   "165-006": "a37d023668",
-   "165-009": "ff4a75fe17",
-   "165-010": "7a467ee5fd"
+   "165-006": "a37d023668"
   },
   "chapters": [
    {
@@ -725,25 +653,13 @@
     "record_id": "165-006",
     "card_id": "EC-165-006",
     "beat": "The Queen herself has to change trains at Gloucester, where broad gauge meets narrow. Game hook: lay a red carpet between the platforms, or use the embarrassment to win money for one gauge."
-   },
-   {
-    "order": 7,
-    "record_id": "165-009",
-    "card_id": "EC-165-009",
-    "beat": "A man fires a pistol at her carriage outside Windsor station. A bystander stops a second shot and she is unhurt. Game hook: close the station yard at every arrival, or keep it open and post more people."
-   },
-   {
-    "order": 8,
-    "record_id": "165-010",
-    "card_id": "EC-165-010",
-    "beat": "Her last journey runs to Windsor behind a pilot engine. There a horse chilled by the wait will not pull the gun carriage. Game hook: every minute has been planned except this one. Who steps forward, and what do you use?"
    }
   ],
   "recurring": [
    {
     "name": "Queen Victoria",
     "real": true,
-    "note": "Named in every record, 1842 to 1901."
+    "note": "Named in every remaining record, from 1842 to 1852."
    },
    {
     "name": "Isambard Kingdom Brunel",
@@ -758,7 +674,7 @@
    {
     "name": "Thomas Pell",
     "real": false,
-    "note": "Invented for the game; not in any record. A lamp boy on the first journey and an old stationmaster on the last."
+    "note": "Invented for the game; not in any record. A lamp boy on the first journey who stays with the railway."
    }
   ],
   "ending_hooks": [

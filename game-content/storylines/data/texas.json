@@ -384,7 +384,7 @@
    "01-038": "05b62fedf4",
    "01-032": "9e9b59d5c1",
    "01-003": "964b3ad2b2",
-   "01-029": "07d1d054f4"
+   "01-029": "c9016ba708"
   },
   "chapters": [
    {
@@ -465,7 +465,7 @@
   ],
   "source_status": "unchecked",
   "source_hash": {
-   "01-037": "27a7c83862",
+   "01-037": "6fd2411286",
    "01-006": "1ef2b893a6",
    "01-028": "8d4fde989d",
    "01-011": "5db43da5d5",
@@ -872,11 +872,11 @@
    "03-004",
    "03-005"
   ],
-  "source_status": "unchecked",
+  "source_status": "checked",
   "source_hash": {
    "03-002": "45a7bc96d2",
    "03-003": "b164f5e459",
-   "03-004": "f955ace925",
+   "03-004": "b06f6ed094",
    "03-005": "bd9e03488a"
   },
   "chapters": [
@@ -896,7 +896,7 @@
     "order": 3,
     "record_id": "03-004",
     "card_id": "EC-03-004",
-    "beat": "Four masked men hold the agent, engineer and fireman at Eagle Ford and search the express and mail cars. The Dallas paper guesses they got about fifty dollars. Passengers are left alone. The trouble has crossed to another company: share what you know with your rival, or let it learn alone."
+    "beat": "Four masked men hold the agent, engineer and fireman at Eagle Ford and go through the express and mail cars. The express agent guesses they got about fifty dollars. The trouble has crossed to another company: share what you know with your rival, or let it learn alone."
    },
    {
     "order": 4,

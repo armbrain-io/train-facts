@@ -261,12 +261,12 @@
    "14-008",
    "11-002"
   ],
-  "source_status": "unchecked",
+  "source_status": "checked",
   "source_hash": {
    "15-009": "c47f20ae71",
    "23-004": "28297b069f",
    "23-005": "344f4656dd",
-   "14-008": "a7059dc772",
+   "14-008": "fb49c0249d",
    "11-002": "e1a33719d9"
   },
   "chapters": [
@@ -422,11 +422,11 @@
    "14-006",
    "14-007"
   ],
-  "source_status": "unchecked",
+  "source_status": "checked",
   "source_hash": {
    "14-002": "b0ccd6cb3c",
-   "14-006": "29f7d81ed0",
-   "14-007": "2b03bd3c17"
+   "14-006": "6ef8f65350",
+   "14-007": "5cf26babaa"
   },
   "chapters": [
    {
@@ -493,15 +493,15 @@
    "10-014",
    "14-013"
   ],
-  "source_status": "unchecked",
+  "source_status": "checked",
   "source_hash": {
-   "14-010": "34c027b2b2",
-   "10-017": "4c7b9a93a5",
+   "14-010": "411710ef89",
+   "10-017": "0d33a70a45",
    "10-018": "1708b547cb",
    "10-015": "e55f740742",
-   "10-016": "b4af784ea4",
+   "10-016": "1a93fa534e",
    "10-014": "ac5927cd9c",
-   "14-013": "16cbffdbb2"
+   "14-013": "4412602286"
   },
   "chapters": [
    {
@@ -532,7 +532,7 @@
     "order": 5,
     "record_id": "10-016",
     "card_id": "EC-10-016",
-    "beat": "Mosby's men descend on Duffields, take a few soldiers, burn a camp and leave the railroad alone. Nobody knows why, or whether there were 100 riders or 500. Do you stop every train for a rumor, or send one engine out to look?"
+    "beat": "Mosby's men descend on Duffields, take some soldiers, burn a camp and leave the railroad alone. The paper guesses 100 raiders in one issue and 200 to 500 in the next; army reports say about 400 to 800. Do you stop every train for a rumor, or send one engine out to look?"
    },
    {
     "order": 6,
@@ -704,9 +704,9 @@
    "10-004",
    "10-003"
   ],
-  "source_status": "unchecked",
+  "source_status": "checked",
   "source_hash": {
-   "09-001": "c77bba8cd6",
+   "09-001": "f485642a19",
    "10-012": "22879fb4e3",
    "10-013": "739d7e722b",
    "10-006": "fdd44ce6ab",
@@ -809,13 +809,13 @@
    "14-012",
    "14-014"
   ],
-  "source_status": "unchecked",
+  "source_status": "checked",
   "source_hash": {
-   "14-009": "a3c0dd889f",
+   "14-009": "41fe690eaa",
    "14-005": "346fbf7560",
    "10-002": "2e2dba39a6",
-   "14-012": "52382a73be",
-   "14-014": "1b4176f56a"
+   "14-012": "96451d7098",
+   "14-014": "d9a1df954d"
   },
   "chapters": [
    {
@@ -1076,11 +1076,11 @@
    "169-003",
    "169-006"
   ],
-  "source_status": "unchecked",
+  "source_status": "checked",
   "source_hash": {
    "169-005": "b6146ed9e3",
    "169-003": "d4e6bbb684",
-   "169-006": "78941723f8"
+   "169-006": "bf0337d1f2"
   },
   "chapters": [
    {

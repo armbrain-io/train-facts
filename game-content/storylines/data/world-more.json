@@ -121,74 +121,6 @@
   ]
  },
  {
-  "storyline_id": "SL-world-more-02",
-  "kind": "campaign",
-  "title": "La Porteña: From Flags to the Fever Train",
-  "premise": "The Buenos Aires Western Railway opens in 1857 after a derailment delays it. Fourteen years later the engine La Porteña and driver John Allan are called to a line nobody wanted, built in 30 days during the yellow fever. The player learns that a railway serves its city in bad times too.",
-  "link_basis": "All three records are about the early Buenos Aires Western Railway; La Porteña and driver John Allan appear in both the 1857 opening and the 1871 funeral line.",
-  "record_ids": [
-   "109-002",
-   "109-001",
-   "109-003"
-  ],
-  "source_status": "unchecked",
-  "source_hash": {
-   "109-002": "396fb29711",
-   "109-001": "6de74cea12",
-   "109-003": "0000879a9e"
-  },
-  "chapters": [
-   {
-    "order": 1,
-    "record_id": "109-002",
-    "card_id": "EC-109-002",
-    "beat": "A trial train coming back from San José de Flores leaves the rails without serious harm, and the opening slips to the end of the month. Game hook: tell the public about the mishap and delay, or repair the track quietly and give another reason."
-   },
-   {
-    "order": 2,
-    "record_id": "109-001",
-    "card_id": "EC-109-001",
-    "beat": "La Porteña and La Argentina leave Parque station under flags and flowers for La Floresta, with the governor aboard. Paying service starts the next day. Game hook: spend on the ceremony, or on a second set of brakes."
-   },
-   {
-    "order": 3,
-    "record_id": "109-003",
-    "card_id": "EC-109-003",
-    "beat": "Yellow fever fills the cemeteries. In 30 days the railway lays a line to new ground at Chacarita, and John Allan drives La Porteña on its first run. Three days later the fever kills him. Game hook: choose who works this line, how you protect them, and what you owe their families."
-   }
-  ],
-  "recurring": [
-   {
-    "name": "John Allan",
-    "real": true,
-    "note": "Engine driver at the opening and on the 1871 funeral line, 109-001 and 109-003."
-   },
-   {
-    "name": "La Porteña",
-    "real": true,
-    "note": "The engine named in both 109-001 and 109-003."
-   },
-   {
-    "name": "Benito Sosa",
-    "real": false,
-    "note": "Invented for the game; not in any record. An engine cleaner who polishes La Porteña for both of its first runs."
-   }
-  ],
-  "ending_hooks": [
-   "The Engine Kept: La Porteña is preserved, and the city knows both of her stories.",
-   "The Doctor's Train: your fever-time timetable becomes a plan for the next emergency.",
-   "Back to La Floresta: the line grows, and nobody mentions Chacarita."
-  ],
-  "invented": [
-   "title",
-   "premise",
-   "beats",
-   "game hooks",
-   "ending_hooks",
-   "fictional recurring character"
-  ]
- },
- {
   "storyline_id": "SL-world-more-03",
   "kind": "campaign",
   "title": "Tolosa: The Silent Workshops",
@@ -263,25 +195,23 @@
   "storyline_id": "SL-world-more-04",
   "kind": "campaign",
   "title": "Perseverance Conquers All: Valparaíso to Santiago",
-  "premise": "Chile's port and capital set out to join hands in 1852 and take eleven years to do it. The route is changed, a tunnel holds everyone up and London bankers step in before two decorated trains meet at Llay-Llay. Then a night in 1875 tests what was built.",
-  "link_basis": "All seven records concern the railway between Santiago and Valparaíso, from first stone to the Limache bridge accident.",
+  "premise": "Chile's port and capital set out to join hands in 1852. The route is changed, trains use a temporary way while the hardest tunnel is still being cut, and London bankers step in. Then a night in 1875 tests what was built.",
+  "link_basis": "All six records concern the railway between Santiago and Valparaíso, from the first stone to the Limache bridge accident.",
   "record_ids": [
    "110-002",
    "110-003",
    "110-004",
    "110-005",
    "110-006",
-   "110-001",
    "86-004"
   ],
   "source_status": "unchecked",
   "source_hash": {
    "110-002": "321cc4da3b",
    "110-003": "823dba098c",
-   "110-004": "cab391ce58",
-   "110-005": "5a464fbd54",
-   "110-006": "19aa37688f",
-   "110-001": "83278f0134",
+   "110-004": "6863483079",
+   "110-005": "c4d3569205",
+   "110-006": "c10147dc6e",
    "86-004": "fa1b7f500f"
   },
   "chapters": [
@@ -301,13 +231,13 @@
     "order": 3,
     "record_id": "110-004",
     "card_id": "EC-110-004",
-    "beat": "A locomotive reaches Viña del Mar for the first time and a blessing ceremony marks the run. Game hook: open the short stretch to the public for early fares, or keep it clear for hauling material."
+    "beat": "On 16 September the locomotives and the line are blessed. Shortly before, an engine ran in triumph from Valparaiso to Vina del Mar. Game hook: open the short stretch to the public for early fares, or keep it clear for hauling material."
    },
    {
     "order": 4,
     "record_id": "110-005",
     "card_id": "EC-110-005",
-    "beat": "Trains reach Quillota once the San Pedro tunnel, the hardest of the works, stops holding them back. Game hook: next time, start the tunnel first, or build a temporary way over the hill."
+    "beat": "Trains reach Quillota by a temporary way over the San Pedro pass, while the tunnel, the hardest of the works, is still being built. Game hook: spend on the temporary road, or hold passengers until the tunnel is finished."
    },
    {
     "order": 5,
@@ -317,23 +247,12 @@
    },
    {
     "order": 6,
-    "record_id": "110-001",
-    "card_id": "EC-110-001",
-    "beat": "Decorated trains from both ends meet at Llay-Llay. Builder Henry Meiggs thanks his workers and rejects the claim that Chilean labourers are lazy. Game hook: divide the banquet money between guests of honour and the gangs who built the line."
-   },
-   {
-    "order": 7,
     "record_id": "86-004",
     "card_id": "EC-86-004",
     "beat": "A bridge over the Limache stream gives way under a night train. Nine die, and a French passenger is credited with rescuing six people. No cause is settled. Game hook: inspect every bridge and halt traffic, or slow all trains and inspect by turns."
    }
   ],
   "recurring": [
-   {
-    "name": "Henry Meiggs",
-    "real": true,
-    "note": "Builder at the opening, 110-001."
-   },
    {
     "name": "Baring Brothers",
     "real": true,
@@ -364,19 +283,17 @@
   "kind": "campaign",
   "title": "The Golden Spike at Chimbacalle",
   "premise": "The Guayaquil and Quito Railway climbs to the capital in June 1908 with a golden spike, cannon and a presidential telegram. Rain wrecks part of it in 1925, and in 2011 a descendant walks the whole route with old photographs. The player builds a mountain line and then has to keep it.",
-  "link_basis": "All five records name the Guayaquil and Quito Railway, from its 1908 finish to a 2011 walk along the track.",
+  "link_basis": "All four records name the Guayaquil and Quito Railway, from its 1908 finish to a 2011 walk along the track.",
   "record_ids": [
    "86-005",
    "86-014",
-   "126-001",
    "126-002",
    "86-016"
   ],
   "source_status": "unchecked",
   "source_hash": {
-   "86-005": "651f6d5162",
-   "86-014": "4024d76903",
-   "126-001": "9aec116b48",
+   "86-005": "d17693c515",
+   "86-014": "1b92cbf5c1",
    "126-002": "578dbef742",
    "86-016": "5e97b22382"
   },
@@ -391,22 +308,16 @@
     "order": 2,
     "record_id": "86-014",
     "card_id": "EC-86-014",
-    "beat": "Cannon on three hills signal the train and about 30,000 people watch it pass under an arch of flowers. Game hook: the station is outside the centre. Build trams to meet the crowds, or leave them to the carriage drivers."
+    "beat": "Cannon on three hills tell Quito the train is coming, and about 30,000 people turn out. Theodore Roosevelt wires his congratulations, and the church bells ring through the day. Game hook: the station is outside the centre. Build trams to meet the crowds, or leave them to the carriage drivers."
    },
    {
     "order": 3,
-    "record_id": "126-001",
-    "card_id": "EC-126-001",
-    "beat": "President Theodore Roosevelt telegraphs his congratulations to President Alfaro. A later history gives another date for the station opening. Game hook: your own records disagree about opening day. Pick one for the plaque, or print both."
-   },
-   {
-    "order": 4,
     "record_id": "126-002",
     "card_id": "EC-126-002",
     "beat": "A hard rainy season destroys part of the line and the government takes on the rebuilding. Game hook: accept state money and lose control of the company, or patch the track with what you have."
    },
    {
-    "order": 5,
+    "order": 4,
     "record_id": "86-016",
     "card_id": "EC-86-016",
     "beat": "A photographer walks 466 kilometres of the railway his ancestor's company built, retaking 100 old views from the same spots. Game hook: help him find his way and learn which stations still stand, then choose one to restore."
@@ -800,21 +711,19 @@
   "storyline_id": "SL-world-more-10",
   "kind": "campaign",
   "title": "Get Out and Push: The Barbados Railway",
-  "premise": "The Barbados Railway has its first sod turned in 1877, stops within a week of opening, asks riders to push on the climbs, loses track to the sea and runs trains empty until the government buys it in 1916. The player keeps a small island line alive.",
-  "link_basis": "All six records follow one island railway, the Barbados Railway, later the Bridgetown and St. Andrews Railway.",
+  "premise": "The Barbados Railway has its first sod turned in 1877, later runs its first train the whole length and asks riders to push on the climbs, loses track to the sea and runs trains empty until the government buys it in 1916. The player keeps a small island line alive.",
+  "link_basis": "All five records follow one island railway, the Barbados Railway, later the Bridgetown and St. Andrews Railway.",
   "record_ids": [
    "128-025",
-   "128-026",
    "128-027",
    "128-028",
    "128-029",
    "128-030"
   ],
-  "source_status": "unchecked",
+  "source_status": "checked",
   "source_hash": {
    "128-025": "2063a94bd9",
-   "128-026": "4d8bc1e10d",
-   "128-027": "819b33b2e5",
+   "128-027": "5513ff15fe",
    "128-028": "b1c749de6f",
    "128-029": "dc668fa101",
    "128-030": "f6c7fcf710"
@@ -828,30 +737,24 @@
    },
    {
     "order": 2,
-    "record_id": "128-026",
-    "card_id": "EC-128-026",
-    "beat": "The line opens to Carrington and a car leaves the rails on the first day. Within a week trains stop so the track can be levelled. Game hook: stop at once and take the shame, or run slowly and level by night."
-   },
-   {
-    "order": 3,
     "record_id": "128-027",
     "card_id": "EC-128-027",
     "beat": "A train runs the whole length for the first time, down a very steep grade to the coast. Later history says riders were often asked to get out and push on the way back. Game hook: buy a stronger engine, or make the push part of the picnic."
    },
    {
-    "order": 4,
+    "order": 3,
     "record_id": "128-028",
     "card_id": "EC-128-028",
     "beat": "Storms almost wipe out parts of the line along the Atlantic shore. The replacement track is so good that the inspector wishes the whole line matched it. Game hook: rebuild only the gap, or borrow to do it all."
    },
    {
-    "order": 5,
+    "order": 4,
     "record_id": "128-029",
     "card_id": "EC-128-029",
     "beat": "The company complains that many trains lose money. One comes back empty every Saturday at a cost of £572 a year. Game hook: cancel the empty train and lose a promise, or find something to put in it."
    },
    {
-    "order": 6,
+    "order": 5,
     "record_id": "128-030",
     "card_id": "EC-128-030",
     "beat": "The government buys the railway for £20,000, part of it from private subscribers, and closes it for repairs. Passengers wait until the next August. Game hook: carry goods first to earn money, or people first to earn goodwill."
@@ -990,11 +893,11 @@
    "151-015",
    "151-018"
   ],
-  "source_status": "unchecked",
+  "source_status": "checked",
   "source_hash": {
    "151-001": "1ee862c280",
    "151-002": "587a28def1",
-   "151-003": "91fca987d7",
+   "151-003": "28f59bf085",
    "151-004": "37aacc455b",
    "151-009": "c6ecd7adac",
    "151-010": "2b27b4048c",
@@ -1260,9 +1163,9 @@
    "168-009",
    "168-010"
   ],
-  "source_status": "unchecked",
+  "source_status": "checked",
   "source_hash": {
-   "168-005": "224a417460",
+   "168-005": "75cf14c6e6",
    "168-008": "8e7ead3aa4",
    "168-009": "9542e5f77b",
    "168-010": "db0328043e"
@@ -1272,7 +1175,7 @@
     "order": 1,
     "record_id": "168-005",
     "card_id": "EC-168-005",
-    "beat": "A ten-car train sets out with cars named Cornwall, York, India and South Africa, and a car for the reporters. Game hook: divide a fixed budget between the royal cars, the kitchen and the press car."
+    "beat": "A ten-car train sets out with cars named for parts of the Empire, India and South Africa among them, and a car for the reporters. Game hook: divide a fixed budget between the royal cars, the kitchen and the press car."
    },
    {
     "order": 2,
@@ -1427,7 +1330,7 @@
    "176-004": "a346627be6",
    "176-003": "246d690c40",
    "169-013": "c21b73e302",
-   "173-010": "83c8d5f57e"
+   "173-010": "1578f9759b"
   },
   "chapters": [
    {
