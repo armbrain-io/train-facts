@@ -1,0 +1,28 @@
+id,event_date,date_precision,place,country,latitude,longitude,railroad,event_type,people_named,killed,injured,money,first_reported,how_it_ended,summary
+210-001,1885,year,Spiekeroog,Germany,,,,opening,,,,,,It was worked by horses until 1949.,A horse-drawn tramway began running on the island of Spiekeroog.
+210-002,1949,year,Spiekeroog,Germany,,,,business,,,,,,,Diesel locomotives took over from the horses on Spiekeroog's island line.
+210-003,1981,year,Spiekeroog,Germany,,,,first run,,,,,,,"A horse-drawn tramway started running again on Spiekeroog, in summer only."
+210-004,1900,year,Bornholm,Denmark,,,Bornholm railways,opening,,,,,,They ran until 1968.,The railways of the island of Bornholm began running.
+210-005,1968,year,Bornholm,Denmark,,,Bornholm railways,business,,,,,,A museum at Nexø keeps their story.,The railways of Bornholm stopped running.
+210-006,1908-08-09,day,Chamonix,France,,,Montenvers Railway,first run,,,,,,,"The rack railway from Chamonix towards Montenvers set down its first passengers, at a temporary platform."
+210-007,1909,year,"Montenvers, Chamonix",France,,,Montenvers Railway,opening,,,,,,,The Montenvers rack railway reached its upper terminus.
+210-008,1927-08-25,day,"Montenvers viaduct, Chamonix",France,,,Montenvers Railway,wreck,,15,30,,,,"A locomotive and the first car of a train derailed on the Montenvers viaduct, killing 15 people and injuring 30."
+210-009,1954,year,Chamonix,France,,,Montenvers Railway,first run,,,,,,,Electric motors replaced the steam locomotives on the Montenvers rack railway.
+210-010,1909,year,Saint-Gervais to the Col de Voza,France,,,Mont Blanc tramway,opening,,,,,,,The first section of the Mont Blanc tramway opened as far as the Col de Voza.
+210-011,1914-08,month,Mont Blanc,France,,,Mont Blanc tramway,daily life,,,,,,,"The Mont Blanc tramway reached the point where it still ends, and work stopped because of the World War. It was never taken up again."
+210-012,1956,year,Saint-Gervais,France,,,Mont Blanc tramway,first run,,,,,,,"The Mont Blanc tramway changed from steam to electricity, with three electric units named Marie, Jeanne and Anne."
+210-013,1872,year,Reșița,Romania,,,,daily life,,,,,,It worked until 1937.,"A steam locomotive, the Resicza, was built at Reșița. It is described as the first made in southeastern Europe."
+210-014,1972,year,Reșița,Romania,,,,opening,,,,,,,"An open-air museum of steam locomotives opened at Reșița, with the old engine Resicza in the middle."
+210-015,1877-10-20,day,Bayerisch Eisenstein,Germany,,,,opening,,,,,,,The line from the Bohemian side to Eisenstein station was opened.
+210-016,1953,year,Bayerisch Eisenstein,Germany,,,,daily life,,,,,,Rail traffic across the border resumed in 1991.,Czechoslovakia put a wire fence across the station yard at Eisenstein and the tracks were cut. A wall blocked the border inside the station building itself.
+210-017,1991-06-02,day,Bayerisch Eisenstein,Germany,,,,first run,,,,,,,The border crossing at Eisenstein station was opened to trains again.
+210-018,1974-06-29,day,Mulhouse,France,,,,opening,,,,,,,The first stone of the railway museum at Mulhouse was laid.
+210-019,1888-08-01,day,Bastia to Corte and Ajaccio to Bocognano,France,,,Chemins de fer de la Corse,opening,,,,,,,"Corsica's first railway lines opened, between Bastia and Corte and between Ajaccio and Bocognano."
+210-020,1943-09,month,East coast of Corsica,France,,,Chemins de fer de la Corse,daily life,,,,,,"Part of it, between Casamozza and Folleli, ran until 1953.",Corsica's east coast line was badly damaged in the Second World War and was never restored.
+210-021,1972,year,Corsica,France,,,Chemins de fer de la Corse,business,,,,,,,A proposal to close Corsica's railway was fought off.
+210-022,1872,year,Dresden to Blasewitz,Germany,,,,opening,,,,,,,"Dresden's first horse tram line opened, between the city centre and the village of Blasewitz."
+210-023,1893,year,"Blasewitz to Laubegast, Dresden",Germany,,,,first run,,,,,,,"Dresden's first electric tram line opened, from Blasewitz to Laubegast."
+210-024,1886-07-09,day,Bad Doberan to Heiligendamm,Germany,,,Molli,opening,,,,,,,The first section of the narrow-gauge line now called Molli opened from Doberan station to Heiligendamm.
+210-025,1910-05-12,day,Arendsee (now Kühlungsborn),Germany,,,Molli,opening,,,,,,,The extension of the little seaside line to the Baltic resort of Arendsee opened.
+210-026,1969-05-31,day,Bad Doberan,Germany,,,Molli,business,,,,,,,Goods services were withdrawn from the Molli line.
+210-027,1995-10-01,day,Bad Doberan,Germany,,,Molli,business,,,,,,,A local company formed by the Bad Doberan district and the towns of Kühlungsborn and Bad Doberan took over the Molli line from Deutsche Bahn.
