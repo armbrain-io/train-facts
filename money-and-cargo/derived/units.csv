@@ -1,0 +1,392 @@
+per_unit,mass_rule,mass_kg,mass_n,distance_unit,distance_n,not_a_price,why
+,none,,,none,,no,no unit on the row
+100 kg,fixed,100,,trip,,no,"100 kilograms, as the label states"
+100 kilograms,fixed,100,,trip,,no,"100 kilograms, as the label states"
+bale,none,,,none,,no,this unit has no stated mass
+bushel,none,,,none,,no,this unit has no stated mass
+carload,none,,,none,,no,this unit has no stated mass
+cubic meter,none,,,none,,no,this unit has no stated mass
+day,none,,,none,,no,this unit has no stated mass
+each,none,,,none,,no,this unit has no stated mass
+gallon,none,,,none,,no,this unit has no stated mass
+head,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+hectoliter,none,,,none,,no,this unit has no stated mass
+kilogram,none,,,none,,no,this unit has no stated mass
+kilometer,none,,,none,,no,this unit has no stated mass
+liter,none,,,none,,no,this unit has no stated mass
+mile,none,,,none,,no,this unit has no stated mass
+net tonne-kilometre,fixed,1000,,km,1,no,"metric tonne of 1,000 kg; the price already covers 1 km"
+other: 1 Stk. (head),none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: 1 horse,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: 1,000 cubic feet",none,,,none,,no,this unit has no stated mass
+"other: 1,000 feet of passenger train space",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: 1,000 francs of value per kilometer",none,,,none,,no,this unit has no stated mass
+"other: 1,000 francs or part of it",none,,,none,,no,"the label gives a maximum or a range, not one weight and distance"
+"other: 1,000 kilograms",fixed,1000,,trip,,no,"1000 kilograms, as the label states"
+"other: 1,000 kilograms per kilometer",fixed,1000,,km,1,no,"1000 kilograms, as the label states"
+"other: 1,000 kilos",fixed,1000,,trip,,no,"1000 kilograms, as the label states"
+"other: 1,000 net tonne-kilometres",fixed,1000,,km,1000,no,"metric tonne of 1,000 kg; the price already covers 1000 km"
+"other: 1,000 pounds",fixed,453.5924,,trip,,no,1000 pounds at 0.4535924 kg
+"other: 1,000 pounds per mile",fixed,453.5924,,mile,1,no,1000 pounds at 0.4535924 kg
+"other: 1,000 ton-km",country-ton,,1,km,1000,no,ton of a kind not named in the label; the price already covers 1000 km
+other: 1.75 piculs for the trip,none,,,none,,no,this unit has no stated mass
+other: 10 Russian pounds,none,,,none,,no,this unit has no stated mass
+other: 10 cantaia per miglio,none,,,none,,no,this unit has no stated mass
+other: 10 katis,none,,,none,,no,this unit has no stated mass
+other: 10 kg (started),fixed,10,,trip,,no,"10 kilograms, as the label states"
+other: 10 kg (started) per kilometer,fixed,10,,km,1,no,"10 kilograms, as the label states"
+other: 10 kilograms,fixed,10,,trip,,no,"10 kilograms, as the label states"
+other: 10 kilograms per kilometer,fixed,10,,km,1,no,"10 kilograms, as the label states"
+other: 10 tonne-kilometers,fixed,1000,,km,10,no,"metric tonne of 1,000 kg; the price already covers 10 km"
+other: 10-ton wagon,country-ton,,10,trip,,no,"the label states 10 ton, kind not named"
+other: 100 Pd.,none,,,none,,no,this unit has no stated mass
+other: 100 kg and kilometer,fixed,100,,km,1,no,"100 kilograms, as the label states"
+other: 100 kg and km,fixed,100,,km,1,no,"100 kilograms, as the label states"
+other: 100 kgrms,fixed,100,,trip,,no,"100 kilograms, as the label states"
+other: 100 kilogrammes per kilometre,fixed,100,,km,1,no,"100 kilograms, as the label states"
+other: 100 kilograms,fixed,100,,trip,,no,"100 kilograms, as the label states"
+other: 100 kilograms and league,fixed,100,,trip,,no,"100 kilograms, as the label states"
+other: 100 kilograms per 10 kilometers,fixed,100,,km,10,no,"100 kilograms, as the label states"
+other: 100 kilograms per kilometer,fixed,100,,km,1,no,"100 kilograms, as the label states"
+other: 100 lb,fixed,45.35924,,trip,,no,100 pounds at 0.4535924 kg
+other: 100 miles or part,none,,,none,,no,"the label gives a maximum or a range, not one weight and distance"
+other: 100 ounces,none,,,none,,no,this unit has no stated mass
+other: 100 pounds,fixed,45.35924,,trip,,no,100 pounds at 0.4535924 kg
+other: 100 tonne-kilometers,fixed,1000,,km,100,no,"metric tonne of 1,000 kg; the price already covers 100 km"
+other: 100 tons one mile,country-ton,,100,mile,1,no,"the label states 100 ton, kind not named"
+other: 100 troy ounces or part,none,,,none,,no,"the label gives a maximum or a range, not one weight and distance"
+other: 100 viss,none,,,none,,no,this unit has no stated mass
+other: 1000 kilos,fixed,1000,,trip,,no,"1000 kilograms, as the label states"
+other: 12000 Pd.,none,,,none,,no,this unit has no stated mass
+other: 140 pounds,fixed,63.502936,,trip,,no,140 pounds at 0.4535924 kg
+other: 2 horses,none,,,none,,no,this unit has no stated mass
+"other: 2,000 libbre",none,,,none,,no,this unit has no stated mass
+"other: 2,000 pounds per mile",fixed,907.1848,,mile,1,no,"short ton, 2,000 pounds at 0.4535924 kg"
+other: 20 pounds,fixed,9.071848,,trip,,no,20 pounds at 0.4535924 kg
+other: 20-ton wagon for the trip,country-ton,,20,trip,,no,"the label states 20 ton, kind not named"
+other: 20-ton wagon per kilometer (法里),fixed,20000,,km,1,no,"Twenty of the metric tons defined for this tariff (1,000 fa bang), per kilometer."
+other: 220 pounds (100 kilos),fixed,99.790328,,trip,,no,220 pounds at 0.4535924 kg
+other: 25 Pfund per station of 3 Meilen,none,,,none,,no,this unit has no stated mass
+other: 25 kilograms,fixed,25,,trip,,no,"25 kilograms, as the label states"
+"other: 25 pounds (libras) or part, above one quintal",none,,,none,,no,"the label gives a maximum or a range, not one weight and distance"
+other: 3 horses,none,,,none,,no,this unit has no stated mass
+other: 30 foot car,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: 40-foot container,none,,,none,,no,this unit has no stated mass
+other: 400 taels per kilometer (法里),none,,,none,,no,this unit has no stated mass
+other: 5 kg per zone of 50 kilometers,none,,,none,,no,"the label gives a maximum or a range, not one weight and distance"
+other: 5 kilograms,fixed,5,,trip,,no,"5 kilograms, as the label states"
+other: 5 piculs for the trip,none,,,none,,no,this unit has no stated mass
+other: 50 kilograms per day,fixed,50,,trip,,no,"50 kilograms, as the label states"
+other: 500 Pd.,none,,,none,,no,this unit has no stated mass
+other: 500 yuan per kilometer (法里),none,,,none,,no,this unit has no stated mass
+other: 6-ton truck,country-ton,,6,trip,,no,"the label states 6 ton, kind not named"
+other: 60-ton rail wagon,country-ton,,60,trip,,no,"the label states 60 ton, kind not named"
+other: 7lbs or fractional part,fixed,3.1751468,,trip,,no,7 pounds at 0.4535924 kg
+other: Centner,none,,,none,,no,this unit has no stated mass
+other: Centner and Meile,none,,,none,,no,this unit has no stated mass
+other: M (as printed),none,,,none,,no,this unit has no stated mass
+other: M. ft B. M.,none,,,none,,no,this unit has no stated mass
+other: Schock,none,,,none,,no,this unit has no stated mass
+other: Stk. (each),none,,,none,,no,this unit has no stated mass
+other: Zentner,none,,,none,,no,this unit has no stated mass
+other: Zentner (110 Pfund),none,,,none,,no,this unit has no stated mass
+other: Zentner and Meile,none,,,none,,no,this unit has no stated mass
+other: Zoll-Centner and Meile,none,,,none,,no,this unit has no stated mass
+other: Zoll-Zentner,none,,,none,,no,this unit has no stated mass
+other: a chilometro (per kilometer),none,,,none,,no,this unit has no stated mass
+other: additional 7lbs or fraction,fixed,3.1751468,,trip,,no,7 pounds at 0.4535924 kg
+other: animal,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: animal per kilometer,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: animal per miglio,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: animal per mile,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: animal, smallest charge",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: animal-kilometer,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: arroba,none,,,none,,no,this unit has no stated mass
+"other: article, up to 25 miles",none,,,none,,no,"the label gives a maximum or a range, not one weight and distance"
+other: axle-km,none,,,none,,no,this unit has no stated mass
+other: bag or barrel,none,,,none,,no,this unit has no stated mass
+other: bale,none,,,none,,no,this unit has no stated mass
+other: barrel,none,,,none,,no,this unit has no stated mass
+other: basket not exceeding 40 kilos,none,,,none,,no,"the label gives a maximum or a range, not one weight and distance"
+other: bird per kilometer,none,,,none,,no,this unit has no stated mass
+other: boat,none,,,none,,no,this unit has no stated mass
+other: box (base price 1),none,,,none,,no,this unit has no stated mass
+other: box-km (base price 2),none,,,none,,no,this unit has no stated mass
+other: bundle of one hundred and twelve pounds,none,,,none,,no,this unit has no stated mass
+other: bushel,none,,,none,,no,this unit has no stated mass
+other: can,none,,,none,,no,this unit has no stated mass
+other: can not exceeding 112 lbs,none,,,none,,no,"the label gives a maximum or a range, not one weight and distance"
+other: can not exceeding 84 lbs,none,,,none,,no,"the label gives a maximum or a range, not one weight and distance"
+other: can of 36 quarts,none,,,none,,no,this unit has no stated mass
+other: car,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: car load, large car",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: car load, small car",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: car mile,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: car of 12 tons,country-ton,,12,trip,,no,"the label states 12 ton, kind not named"
+other: car or unit,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: car-kilometer,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: carload,none,,,none,,no,this unit has no stated mass
+other: carload per kilometer,none,,,none,,no,this unit has no stated mass
+other: carload/unit,none,,,none,,no,this unit has no stated mass
+other: carriage,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: carriage per kilometer,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: carriage per miglio,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: carro (wagon),none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: cask,none,,,none,,no,this unit has no stated mass
+other: cattle mile,none,,,none,,no,this unit has no stated mass
+other: coffin,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: coffin per kilometer,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: coffin per kilometer (法里),none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: consignment,none,,,none,,no,this unit has no stated mass
+other: container (base price 1),none,,,none,,no,this unit has no stated mass
+other: container-km (base price 2),none,,,none,,no,this unit has no stated mass
+other: conventional net tonne-kilometer,fixed,1000,,km,1,no,"metric tonne of 1,000 kg; the price already covers 1 km"
+other: corpse,none,,,none,,no,this unit has no stated mass
+other: cubic foot,none,,,none,,no,this unit has no stated mass
+other: cubic meter,none,,,none,,no,this unit has no stated mass
+other: cubic meter-kilometer,none,,,none,,no,this unit has no stated mass
+other: cwt,country-cwt,,1,trip,,no,"hundredweight follows the country's ton, 20 to the ton"
+other: cwt.,country-cwt,,1,trip,,no,"hundredweight follows the country's ton, 20 to the ton"
+other: cwt. per mile,country-cwt,,1,mile,1,no,"hundredweight follows the country's ton, 20 to the ton"
+other: dog,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: dog, up to 25 miles",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: double truck,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: dozen per kilometer,none,,,none,,no,this unit has no stated mass
+other: each,none,,,none,,no,this unit has no stated mass
+other: each 10 Pd. begun,none,,,none,,no,this unit has no stated mass
+other: envelope,none,,,none,,no,this unit has no stated mass
+other: first 7lbs,fixed,3.1751468,,trip,,no,7 pounds at 0.4535924 kg
+other: five tons,country-ton,,5,trip,,no,"the label states 5 ton, kind not named"
+"other: flat car, one trip",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: foot,none,,,none,,no,this unit has no stated mass
+other: foot (as printed),none,,,none,,no,this unit has no stated mass
+other: four horses,none,,,none,,no,this unit has no stated mass
+other: fourteen pounds,none,,,none,,no,this unit has no stated mass
+other: full churn of 17 gallons,none,,,none,,no,this unit has no stated mass
+other: full truck,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: gallon,none,,,none,,no,this unit has no stated mass
+other: gondola car,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: goods-kilometer (Güterkm),none,,,none,,no,this unit has no stated mass
+other: gram-ton (グラムトン),country-ton,,1,trip,,no,ton of a kind not named in the label
+other: gram-ton (一グラムトン),country-ton,,1,trip,,no,ton of a kind not named in the label
+other: gross ton,none,,,trip,,no,gross ton weight is not stated
+other: gross tonne-kilometre,fixed,1000,,km,1,no,"metric tonne of 1,000 kg; the price already covers 1 km"
+"other: group of 1,000 francs, any distance",none,,,none,,no,this unit has no stated mass
+other: half hour,none,,,none,,no,this unit has no stated mass
+other: half picul (50 catties) per kilometer (法里),none,,,none,,no,this unit has no stated mass
+other: half-truck,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: hamper of 28 lbs,fixed,12.7005872,,trip,,no,28 pounds at 0.4535924 kg
+other: hamper weighing 1 cwt.,country-cwt,,1,trip,,no,"hundredweight follows the country's ton, 20 to the ton"
+other: head,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: head (Stück),none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: head per kilometer,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: head per kilometer (法里),none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: head per mile,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: head-kilometer,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: head-kilometre,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: hide,none,,,none,,no,this unit has no stated mass
+other: horse,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: horse per mile,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: hundred,none,,,none,,no,this unit has no stated mass
+other: hundred (as printed),none,,,none,,no,this unit has no stated mass
+other: hundredweight,country-cwt,,1,trip,,no,"hundredweight follows the country's ton, 20 to the ton"
+other: hundredweight (cwt.),country-cwt,,1,trip,,no,"hundredweight follows the country's ton, 20 to the ton"
+other: hundredweight per mile,country-cwt,,1,mile,1,no,"hundredweight follows the country's ton, 20 to the ton"
+other: imperial gallon,none,,,none,,no,this unit has no stated mass
+other: imperial gallon or part,none,,,none,,no,"the label gives a maximum or a range, not one weight and distance"
+other: increase per 100 pounds,none,,,none,,yes,an increase or surcharge is not a price
+other: increase per net ton,none,,,none,,yes,an increase or surcharge is not a price
+"other: increase per net ton of 2,000 pounds",none,,,none,,yes,an increase or surcharge is not a price
+other: iron flask,none,,,none,,no,this unit has no stated mass
+other: kharvar (650 lbs.),fixed,294.83506,,trip,,no,650 pounds at 0.4535924 kg
+other: kilo-ton,country-ton,,1,trip,,no,ton of a kind not named in the label
+other: kilometer,none,,,none,,no,this unit has no stated mass
+other: kilometer (number of animals not printed),none,,,none,,no,this unit has no stated mass
+other: kilometer (weight not printed),none,,,none,,no,this unit has no stated mass
+other: kilometer per locomotive,none,,,none,,no,this unit has no stated mass
+other: km,none,,,none,,no,this unit has no stated mass
+other: km and every 10 kg,fixed,10,,km,1,no,"10 kilograms, as the label states"
+other: km and square meter of wagon floor,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: large car,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: large open wagon per kilometer (法里),none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: lb.,none,,,none,,no,this unit has no stated mass
+other: load (carga),none,,,none,,no,this unit has no stated mass
+other: load (carga) of 16 arrobas,none,,,none,,no,this unit has no stated mass
+"other: long ton (2,240 pounds)",fixed,1016.046976,,trip,,no,"long ton, 2,240 pounds at 0.4535924 kg"
+other: maund,none,,,none,,no,this unit has no stated mass
+other: maund-mile,none,,,none,,no,this unit has no stated mass
+other: metric quintal (100 kg) per kilometer,fixed,100,,km,1,no,"100 kilograms, as the label states"
+other: metric ton per kilometer,fixed,1000,,km,1,no,"metric tonne of 1,000 kg; the price already covers 1 km"
+"other: metric ton, carload lots",fixed,1000,,trip,,no,"metric tonne of 1,000 kg"
+other: metric ton-kilometer,fixed,1000,,km,1,no,"metric tonne of 1,000 kg; the price already covers 1 km"
+other: minimum charge,none,,,none,,no,this unit has no stated mass
+other: mule load (carga de mula),none,,,none,,no,this unit has no stated mass
+other: net ton,country-ton,,1,trip,,no,ton of a kind not named in the label
+other: net ton mile,country-ton,,1,mile,1,no,ton of a kind not named in the label; the price already covers 1 mile
+other: net ton per mile,country-ton,,1,mile,1,no,ton of a kind not named in the label; the price already covers 1 mile
+other: net ton-mile,country-ton,,1,mile,1,no,ton of a kind not named in the label; the price already covers 1 mile
+"other: one carriage, whole trip",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: one horse, whole trip",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: open wagon, body up to 16 Fod",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: ordinary wagon,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: package,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: package (bulto),none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: package not exceeding 56 lbs,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: package not exceeding 84 lbs,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: package of 112 lbs,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: package of 14 lbs,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: package of 28 lbs,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: package of 3 lbs,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: package of 56 lbs,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: package of 7 lbs,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: package of 90 lbs,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: packet,none,,,none,,no,this unit has no stated mass
+other: pair of rails,none,,,none,,no,this unit has no stated mass
+other: parcel,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: parcel not exceeding 112 lbs,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: parcel not exceeding 14lbs,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: parcel not exceeding 28 lbs,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: parcel not exceeding 3 lbs,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: parcel not exceeding 7lbs,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: parcel of 1 kin, up to 50 miles",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: parcel of 10 kin, 500 miles",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: parcel of 10 kin, 700 miles and over",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: parcel of 10 kin, up to 50 miles",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: parcel of 20 kin, up to 50 miles",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: parcel of 3 lbs,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: parcel of over 90 and up to 100 kilograms,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: parcel of up to 5 kilograms,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: parcel, each further 15 kilometers",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: parcel, first 100 miles",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: parcel, first 30 kilometers",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: passenger, 30 to 60 kin",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: passenger, up to 30 kin",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: percent rise in rates,none,,,none,,yes,a percent is not a price
+"other: percent, after further increases",none,,,none,,yes,a percent is not a price
+other: picul (133 1/3 pounds) per mile,fixed,60.4789866667,,mile,1,no,133.3333333333 pounds at 0.4535924 kg
+other: picul (擔),none,,,none,,no,this unit has no stated mass
+other: picul (擔) per kilometer (法里),none,,,none,,no,this unit has no stated mass
+other: picul per mile,none,,,none,,no,this unit has no stated mass
+other: piece,none,,,none,,no,this unit has no stated mass
+other: pood and verst,none,,,none,,no,this unit has no stated mass
+other: pood-verst,none,,,none,,no,this unit has no stated mass
+other: quarter,none,,,none,,no,this unit has no stated mass
+other: quarter picul (25 catties) per kilometer (法里),none,,,none,,no,this unit has no stated mass
+other: quintal,none,,,none,,no,this unit has no stated mass
+other: quintal (qq),none,,,none,,no,this unit has no stated mass
+other: quintal per mile (milla),none,,,none,,no,this unit has no stated mass
+other: quintal-kilometer,none,,,none,,no,this unit has no stated mass
+other: quintal-kilometre,none,,,none,,no,this unit has no stated mass
+other: quintale (quintal),none,,,none,,no,this unit has no stated mass
+other: sedan chair,none,,,none,,no,this unit has no stated mass
+other: seven-pound parcel,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: shipment,none,,,none,,no,this unit has no stated mass
+"other: short ton (2,000 lbs.)",fixed,907.1848,,trip,,no,"short ton, 2,000 pounds at 0.4535924 kg"
+"other: short ton (2,000 pounds)",fixed,907.1848,,trip,,no,"short ton, 2,000 pounds at 0.4535924 kg"
+"other: short ton (2,000 pounds)-kilometer",fixed,907.1848,,km,1,no,"short ton, 2,000 pounds at 0.4535924 kg"
+other: short ton per mile,fixed,907.1848,,mile,1,no,"short ton, 2,000 pounds at 0.4535924 kg"
+other: short-line ton-mile,country-ton,,1,mile,1,no,ton of a kind not named in the label; the price already covers 1 mile
+other: sixteenth of a picul (100 taels) for the trip,none,,,none,,no,this unit has no stated mass
+other: small car,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: small truck,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: small wagon,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: spedizione (shipment) of one parcel, over 10 to 20 kg, distance from 101 to 400 km",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: spedizione (shipment) of one parcel, over 10 to 20 kg, distance over 400 km",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: spedizione (shipment) of one parcel, over 10 to 20 kg, distance up to 100 km",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: spedizione (shipment) of one parcel, over 20 to 30 kg, distance from 101 to 400 km",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: spedizione (shipment) of one parcel, over 20 to 30 kg, distance over 400 km",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: spedizione (shipment) of one parcel, over 20 to 30 kg, distance up to 100 km",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: spedizione (shipment) of one parcel, over 20 to 40 kg, distance over 400 km",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: spedizione (shipment) of one parcel, over 30 to 40 kg, distance from 101 to 400 km",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: spedizione (shipment) of one parcel, over 30 to 40 kg, distance over 400 km",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: spedizione (shipment) of one parcel, over 30 to 40 kg, distance up to 100 km",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: spedizione (shipment) of one parcel, up to 10 kg, distance from 101 to 400 km",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: spedizione (shipment) of one parcel, up to 10 kg, distance over 400 km",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: spedizione (shipment) of one parcel, up to 10 kg, distance up to 100 km",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: spedizione (shipment) of one parcel, up to 20 kg, distance over 400 km",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: spedizione (shipment), distance from 101 to 400 km",none,,,none,,no,this unit has no stated mass
+"other: spedizione (shipment), distance over 400 km",none,,,none,,no,this unit has no stated mass
+"other: spedizione (shipment), distance up to 100 km",none,,,none,,no,"the label gives a maximum or a range, not one weight and distance"
+other: started 10 kg,fixed,10,,trip,,no,"10 kilograms, as the label states"
+other: t (as printed),none,,,none,,no,this unit has no stated mass
+other: tank,none,,,none,,no,this unit has no stated mass
+other: tank car,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: thousand gross tonne miles,fixed,1000,,mile,1000,no,"metric tonne of 1,000 kg; the price already covers 1000 mile"
+other: thousand kilograms,fixed,1000,,trip,,no,"1000 kilograms, as the label states"
+other: thousand tonne-kilometers (TKU),fixed,1000,,km,1000,no,"metric tonne of 1,000 kg; the price already covers 1000 km"
+"other: three horses, whole trip",none,,,none,,no,this unit has no stated mass
+other: three pounds,none,,,none,,no,this unit has no stated mass
+"other: ton (2,240 pounds) per mile",fixed,1016.046976,,mile,1,no,"long ton, 2,240 pounds at 0.4535924 kg"
+other: ton (TU),country-ton,,1,trip,,no,ton of a kind not named in the label
+other: ton (as printed),country-ton,,1,trip,,no,ton of a kind not named in the label
+other: ton (tonelada),fixed,1000,,trip,,no,"metric tonne of 1,000 kg"
+other: ton (トン),country-ton,,1,trip,,no,ton of a kind not named in the label
+other: ton (噸) per kilometer (法里),fixed,1000,,km,1,no,"Batch decisions: 1,000 fa bang make one ton, read there as the metric ton, per kilometer."
+"other: ton of 2,000 pounds or 40 cubic feet",fixed,907.1848,,trip,,no,"short ton, 2,000 pounds at 0.4535924 kg"
+"other: ton of 2,000 pounds per mile",fixed,907.1848,,mile,1,no,"short ton, 2,000 pounds at 0.4535924 kg"
+other: ton of 20 quintals or 40 cubic feet,country-ton,,1,trip,,no,ton of a kind not named in the label
+other: ton of 2000 pounds,fixed,907.1848,,trip,,no,"short ton, 2,000 pounds at 0.4535924 kg"
+other: ton of car-carrying capacity per mile,country-ton,,1,mile,1,no,ton of a kind not named in the label
+other: ton of weight or measure,country-ton,,1,trip,,no,ton of a kind not named in the label
+other: ton or part of ton per 11 days or less,none,,,none,,no,"the label gives a maximum or a range, not one weight and distance"
+other: ton originated,country-ton,,1,trip,,no,ton of a kind not named in the label
+other: ton per English mile,country-ton,,1,mile,1,no,ton of a kind not named in the label
+other: ton per kilometre,country-ton,,1,km,1,no,ton of a kind not named in the label; the price already covers 1 km
+other: ton per mile,country-ton,,1,mile,1,no,ton of a kind not named in the label; the price already covers 1 mile
+"other: ton, added to the normal freight",none,,,none,,yes,an increase or surcharge is not a price
+other: ton-kilometer,country-ton,,1,km,1,no,ton of a kind not named in the label; the price already covers 1 km
+other: ton-kilometer (as printed),country-ton,,1,km,1,no,ton of a kind not named in the label; the price already covers 1 km
+other: tonkilometer,country-ton,,1,km,1,no,ton of a kind not named in the label; the price already covers 1 km
+other: tonne (TU),fixed,1000,,trip,,no,"metric tonne of 1,000 kg"
+other: tonne (base price 1),fixed,1000,,trip,,no,"metric tonne of 1,000 kg"
+other: tonne per kilometer,fixed,1000,,km,1,no,"metric tonne of 1,000 kg; the price already covers 1 km"
+other: tonne-km (base price 2),fixed,1000,,km,1,no,"metric tonne of 1,000 kg; the price already covers 1 km"
+other: tonneau,fixed,1000,,trip,,no,"metric tonne of 1,000 kg"
+other: tonneau and league,fixed,1000,,trip,,no,"metric tonne of 1,000 kg"
+other: tonnellata (tonne) of chargeable weight,fixed,1000,,trip,,no,"metric tonne of 1,000 kg"
+other: tonnellata per chilometro (tonne per kilometer),fixed,1000,,km,1,no,"metric tonne of 1,000 kg; the price already covers 1 km"
+other: traffic unit,none,,,none,,no,this unit has no stated mass
+other: train,none,,,none,,no,this unit has no stated mass
+other: train mile,none,,,none,,no,this unit has no stated mass
+other: train-kilometer,none,,,none,,no,this unit has no stated mass
+other: train-mile,none,,,none,,no,this unit has no stated mass
+other: transport unit,none,,,none,,no,this unit has no stated mass
+other: truck,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: truck mile,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: truck per mile,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: truck-load of ten tons,country-ton,,10,trip,,no,"the label states 10 ton, kind not named"
+other: twenty-five pounds,none,,,none,,no,this unit has no stated mass
+other: two 20-foot containers,none,,,none,,no,this unit has no stated mass
+"other: two carriages, whole trip",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: two horses, whole trip",none,,,none,,no,this unit has no stated mass
+other: van,none,,,none,,no,this unit has no stated mass
+other: vehicle,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: vehicle per kilometer,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: vehicle per kilometer (法里),none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: vehicle, smallest charge",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: vehicle-kilometer,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: wagon,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: wagon and league,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: wagon of 10 tonnes,fixed,10000,,trip,,no,"metric tonne of 1,000 kg"
+other: wagon per kilometer,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: wagon per kilometer (法里),none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: wagon per mile,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+"other: wagon, body up to 16 Fod",none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: wagon-kilometer,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: wagonload,none,,,none,,no,this unit has no stated mass
+other: whole truck,none,,,none,,no,"a head, car, wagon or parcel has no mass unless the label states the tons"
+other: £100 of value or part,none,,,none,,no,"the label gives a maximum or a range, not one weight and distance"
+other: £100 or part,none,,,none,,no,"the label gives a maximum or a range, not one weight and distance"
+other: £100 value or part,none,,,none,,no,"the label gives a maximum or a range, not one weight and distance"
+other: £T10 of value per kilometer,none,,,none,,no,this unit has no stated mass
+other: 瓲 (ton),country-ton,,1,trip,,no,ton of a kind not named in the label
+pound,none,,,none,,no,this unit has no stated mass
+ton,country-ton,,1,trip,,no,ton of a kind not named in the label
+ton mile,country-ton,,1,mile,1,no,ton of a kind not named in the label; the price already covers 1 mile
+ton-mile,country-ton,,1,mile,1,no,ton of a kind not named in the label; the price already covers 1 mile
+tonne,fixed,1000,,trip,,no,"metric tonne of 1,000 kg"
+tonne (inferred),fixed,1000,,trip,,no,"metric tonne of 1,000 kg"
+tonne-kilometer,fixed,1000,,km,1,no,"metric tonne of 1,000 kg; the price already covers 1 km"
+train,none,,,none,,no,this unit has no stated mass
+trip,none,,,none,,no,this unit has no stated mass
+year,none,,,none,,no,this unit has no stated mass
