@@ -19,3 +19,5 @@
 - 202-039: Whether the date means the foundation or the opening differs between histories; the page says "inaugurated".
 - 202-033 removed the same hour: repeats 78-016; kept as a second source.
 - 202-040 removed the same hour: repeats 81-002; kept as a second source.
+
+- 2026-12-29: all 38 records rechecked against reopened sources (26 fixed, 0 more removed). 202-019 engine price and 202-021 museum association could not be found on the reopened page and were cut. Batch marked done.
