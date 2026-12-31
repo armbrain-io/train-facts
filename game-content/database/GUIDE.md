@@ -42,6 +42,15 @@ Not loaded: templates, plans, leads, progress files and decisions.
 - CSV values are text, as written (`killed` can be `at least 4`). Use `cast(killed as integer)` to compare numbers.
 - `cards.event_date` is the card's `date`. `storyline_chapters.chapter_order` is the chapter's `order`. Lists such as `storylines.record_ids` are JSON text.
 
+## Find rows by plain words
+
+```
+python3 game-content/database/search.py passenger fares
+python3 game-content/database/search.py --checked --table money_and_cargo_fares 1861 local
+```
+
+It lists the rows that hold every word, in any order and any column except `source_file`. Only the database itself takes SQL: `sqlite3 train_facts.db "passenger fares"` gives a syntax error.
+
 ## Example queries
 
 Run them with `sqlite3 game-content/database/train_facts.db "..."`, or with Python's `sqlite3` module.
