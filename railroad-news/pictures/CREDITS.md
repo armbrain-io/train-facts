@@ -158,6 +158,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Union News Co. Courtesy of Special Collections, University of Houston Libraries, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Rusk_Avenue_looking_north,_Denison,_Texas.jpg>
   - Saved as: files/05-009-P1 (stories 05-009)
+- **Denison July 2016 06 (The KATY Depot Event Center).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Michael Barera
+  - Credit line: Michael Barera, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Denison_July_2016_06_(The_KATY_Depot_Event_Center).jpg>
+  - Saved as: files/06-003-P1 (stories 06-003)
 - **Sam Houston Zephyr circa 1936 - 1944.JPG**
   - License: Public domain
   - Rights holder: Chicago, Burlington & Quincy and Rock Island Railroads
@@ -218,6 +224,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: University of Houston Digital Library, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Houston_station_and_car_from_the_Galveston-Houston_Interurban_Railroad.jpg>
   - Saved as: files/06-031-P1 (stories 06-031)
+- **Texas and Pacific Terminal Complex.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Renelibrary
+  - Credit line: Renelibrary, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Texas_and_Pacific_Terminal_Complex.jpg>
+  - Saved as: files/07-001-P1 (stories 07-001, 07-002)
 - **Truman with wife and daughter.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -2096,6 +2108,234 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Adam Moss, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Maywood_Station_April_2014.jpg>
   - Saved as: files/184-038-P1 (stories 184-038)
+- **Pikes-Peak-Cog-Railway Train-24 2012-10-21.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Milan Suvajac
+  - Credit line: Milan Suvajac, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Pikes-Peak-Cog-Railway_Train-24_2012-10-21.JPG>
+  - Saved as: files/185-002-P1 (stories 185-002)
+- **Manitou and Pike's Peak Railway 001.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Salim Virji
+  - Credit line: Salim Virji, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Manitou_and_Pike's_Peak_Railway_001.jpg>
+  - Saved as: files/185-002-P2 (stories 185-002)
+- **Manitou and Pike's Peak Railway 008.jpg**
+  - License: CC BY 3.0
+  - Rights holder: John
+  - Credit line: John, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Manitou_and_Pike's_Peak_Railway_008.jpg>
+  - Saved as: files/185-002-P3 (stories 185-002)
+- **Pikes Peak Cog Railway Railcar No. 7.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Just an image guy
+  - Credit line: Just an image guy, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Pikes_Peak_Cog_Railway_Railcar_No._7.jpg>
+  - Saved as: files/185-004-P1 (stories 185-004)
+- **Georgetown loop 1899.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: William Henry Jackson, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Georgetown_loop_1899.jpg>
+  - Saved as: files/185-006-P1 (stories 185-006, 185-007)
+- **Georgetown Loop Railroad Train No. 12 - July 2012.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Des Runyan
+  - Credit line: Des Runyan, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Georgetown_Loop_Railroad_Train_No._12_-_July_2012.jpg>
+  - Saved as: files/185-006-P2 (stories 185-006)
+- **Larry & Kathy Koester - Georgetown Loop Railroad Colorado ca 8-1980 (26).jpg**
+  - License: CC BY 2.0
+  - Rights holder: Larry Koester
+  - Credit line: Larry Koester, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Larry_%26_Kathy_Koester_-_Georgetown_Loop_Railroad_Colorado_ca_8-1980_(26).jpg>
+  - Saved as: files/185-006-P3 (stories 185-006)
+- **Georgetown Loop Railroad in autumn.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: PhotogOne
+  - Credit line: PhotogOne, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Georgetown_Loop_Railroad_in_autumn.jpg>
+  - Saved as: files/185-007-P1 (stories 185-007)
+- **Georgetown Loop Railroad Train No. 12.jpg**
+  - License: CC BY 2.0
+  - Rights holder: MCA / Mike Allyn
+  - Credit line: MCA / Mike Allyn, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Georgetown_Loop_Railroad_Train_No._12.jpg>
+  - Saved as: files/185-007-P2 (stories 185-007)
+- **Strasburg Rail Road - Train Leaving Station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: roger4336
+  - Credit line: roger4336, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Strasburg_Rail_Road_-_Train_Leaving_Station.jpg>
+  - Saved as: files/185-011-P1 (stories 185-011)
+- **Strasburg Rail Road - Locomotive 31 and Train.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: roger4336
+  - Credit line: roger4336, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Strasburg_Rail_Road_-_Locomotive_31_and_Train.jpg>
+  - Saved as: files/185-011-P2 (stories 185-011)
+- **Strasburg Rail Road - Station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: roger4336
+  - Credit line: roger4336, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Strasburg_Rail_Road_-_Station.jpg>
+  - Saved as: files/185-011-P3 (stories 185-011)
+- **Duquesne Incline lower building.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Dllu
+  - Credit line: Dllu, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Duquesne_Incline_lower_building.jpg>
+  - Saved as: files/185-014-P1 (stories 185-014)
+- **Ascending the Duquesne Incline.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Dllu
+  - Credit line: Dllu, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ascending_the_Duquesne_Incline.jpg>
+  - Saved as: files/185-014-P2 (stories 185-014)
+- **Duquesne Incline, 2023-01-14, 01.jpg**
+  - License: CC0
+  - Rights holder: None (public domain)
+  - Credit line: Cbaile19, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Duquesne_Incline,_2023-01-14,_01.jpg>
+  - Saved as: files/185-015-P1 (stories 185-015)
+- **Duquesne Incline from top.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Plastikspork
+  - Credit line: Plastikspork, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Duquesne_Incline_from_top.jpg>
+  - Saved as: files/185-015-P2 (stories 185-015)
+- **Cass Scenic Railroad State Park - Shay 3 - 03.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Jarek Tuszyński
+  - Credit line: Jarek Tuszyński, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cass_Scenic_Railroad_State_Park_-_Shay_3_-_03.jpg>
+  - Saved as: files/185-017-P1 (stories 185-017)
+- **2003-05-16 Cass RR Shay Engine, Cass, WV USA.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Gordon Leggett
+  - Credit line: Gordon Leggett, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:2003-05-16_Cass_RR_Shay_Engine,_Cass,_WV_USA.jpg>
+  - Saved as: files/185-017-P2 (stories 185-017)
+- **Cass Scenic Railroad - 6 steam locomotive (Heisler 3-truck) 10 (27646139891).jpg**
+  - License: CC BY 2.0
+  - Rights holder: James St. John
+  - Credit line: James St. John, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cass_Scenic_Railroad_-_6_steam_locomotive_(Heisler_3-truck)_10_(27646139891).jpg>
+  - Saved as: files/185-017-P3 (stories 185-017)
+- **Sumpter Valley Railway first locomotive.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sumpter_Valley_Railway_first_locomotive.jpg>
+  - Saved as: files/185-018-P1 (stories 185-018)
+- **Sumpter, Sumpter Valley Railroad - DPLA - 1ad8c30e6e4ac156efdb647a7ee17040.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Gary Halvorson, Oregon State Archives
+  - Credit line: Gary Halvorson, Oregon State Archives, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sumpter,_Sumpter_Valley_Railroad_-_DPLA_-_1ad8c30e6e4ac156efdb647a7ee17040.jpg>
+  - Saved as: files/185-018-P2 (stories 185-018)
+- **Sumpter Valley Railway railcar - Sumpter Oregon.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Vatsun
+  - Credit line: Vatsun, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sumpter_Valley_Railway_railcar_-_Sumpter_Oregon.jpg>
+  - Saved as: files/185-018-P3 (stories 185-018)
+- **Depot Museum, Prairie City - DPLA - 30d0899012111f8629c1003809588d0c.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Gary Halvorson, Oregon State Archives
+  - Credit line: Gary Halvorson, Oregon State Archives, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Depot_Museum,_Prairie_City_-_DPLA_-_30d0899012111f8629c1003809588d0c.jpg>
+  - Saved as: files/185-019-P1 (stories 185-019)
+- **Depot Museum, Prairie City - DPLA - c9a2f0cc11a6e4504ef2745ee328bc8a.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Gary Halvorson, Oregon State Archives
+  - Credit line: Gary Halvorson, Oregon State Archives, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Depot_Museum,_Prairie_City_-_DPLA_-_c9a2f0cc11a6e4504ef2745ee328bc8a.jpg>
+  - Saved as: files/185-019-P2 (stories 185-019)
+- **Denver and Rio Grande narrow gauge freight near Chama 1968.JPG**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Western Electric press photo, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Denver_and_Rio_Grande_narrow_gauge_freight_near_Chama_1968.JPG>
+  - Saved as: files/185-024-P1 (stories 185-024)
+- **Denver and Rio Grande Western No. 489 - 14428453840.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Mark Levisay
+  - Credit line: Mark Levisay, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Denver_and_Rio_Grande_Western_No._489_-_14428453840.jpg>
+  - Saved as: files/185-024-P2 (stories 185-024)
+- **Cumbres & Toltec Scenic Railroad excursion train headed by locomotive 484 in 2015.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Drew Jacksich
+  - Credit line: Drew Jacksich, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cumbres_%26_Toltec_Scenic_Railroad_excursion_train_headed_by_locomotive_484_in_2015.jpg>
+  - Saved as: files/185-027-P1 (stories 185-027)
+- **Cumbres and Toltec Scenic Railroad No. 484 in Chama New Mexico - July 2024.jpg**
+  - License: CC BY 2.0
+  - Rights holder: David Rives
+  - Credit line: David Rives, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cumbres_and_Toltec_Scenic_Railroad_No._484_in_Chama_New_Mexico_-_July_2024.jpg>
+  - Saved as: files/185-027-P2 (stories 185-027)
+- **Cumbres & Toltec Scenic Railroad.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Wiringa
+  - Credit line: Wiringa, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cumbres_%26_Toltec_Scenic_Railroad.jpg>
+  - Saved as: files/185-027-P3 (stories 185-027)
+- **Conway Scenic Railroad Station in North Conway, New Hampshire, September 2010.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: David Brossard
+  - Credit line: David Brossard, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Conway_Scenic_Railroad_Station_in_North_Conway,_New_Hampshire,_September_2010.jpg>
+  - Saved as: files/185-028-P1 (stories 185-028, 185-031)
+- **Conway Scenic Railroad 38 Norcross Circle North Conway NH May 2023.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Artaxerxes
+  - Credit line: Artaxerxes, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Conway_Scenic_Railroad_38_Norcross_Circle_North_Conway_NH_May_2023.jpg>
+  - Saved as: files/185-031-P2 (stories 185-031)
+- **Conway Scenic Railway, Norcross Circle, North Conway (494315) (11924609095).jpg**
+  - License: CC BY 2.0
+  - Rights holder: Robert Linsdell
+  - Credit line: Robert Linsdell, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Conway_Scenic_Railway,_Norcross_Circle,_North_Conway_(494315)_(11924609095).jpg>
+  - Saved as: files/185-031-P3 (stories 185-031)
+- **Clay Street Hill Railroad Car No. 8, 1873, displayed in the 1893 Colombian Exposition - San Francisco Cable Car Museum - San Francisco, CA - DSC04001.jpg**
+  - License: CC0
+  - Rights holder: None (public domain)
+  - Credit line: Daderot, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Clay_Street_Hill_Railroad_Car_No._8,_1873,_displayed_in_the_1893_Colombian_Exposition_-_San_Francisco_Cable_Car_Museum_-_San_Francisco,_CA_-_DSC04001.jpg>
+  - Saved as: files/185-032-P1 (stories 185-032, 186-001)
+- **Geary Street Cable-Road, San Francisco.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Britton & Rey lithograph, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Geary_Street_Cable-Road,_San_Francisco.jpg>
+  - Saved as: files/185-034-P1 (stories 185-034)
+- **Frisco steam locomotive.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Darrel Drumm, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Frisco_steam_locomotive.jpg>
+  - Saved as: files/185-039-P1 (stories 185-039)
+- **Frisco 4-8-2 No. 1522.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: artistmac
+  - Credit line: artistmac, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Frisco_4-8-2_No._1522.jpg>
+  - Saved as: files/185-039-P2 (stories 185-039)
+- **1522 - NMT2015.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Steve Lerro
+  - Credit line: Steve Lerro, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:1522_-_NMT2015.jpg>
+  - Saved as: files/185-039-P3 (stories 185-039)
+- **Thompsonville trolley station with Hartford and Springfield trolley postcard.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown author, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Thompsonville_trolley_station_with_Hartford_and_Springfield_trolley_postcard.jpg>
+  - Saved as: files/186-011-P1 (stories 186-011)
 - **PSM V12 D284 The best friend 1830.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -4964,6 +5204,156 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Jack Heywood, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:New_South_Wales_D59_class_locomotive_No.5910_-_NSWRTM_Thirlmere_NSW_-_January_2009.jpg>
   - Saved as: files/215-019-P2 (stories 215-019)
+- **Rimutaka Tunnel Opening Ceremony, 3 November 1955 (10469156015).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Archives New Zealand
+  - Credit line: Archives New Zealand, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Rimutaka_Tunnel_Opening_Ceremony,_3_November_1955_(10469156015).jpg>
+  - Saved as: files/215-021-P1 (stories 215-021)
+- **Silverstream railway station 2021.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: YttriumShrew
+  - Credit line: YttriumShrew, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Silverstream_railway_station_2021.jpg>
+  - Saved as: files/215-022-P1 (stories 215-022)
+- **Upper Hutt Train Station (14492684217).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Archives New Zealand
+  - Credit line: Archives New Zealand, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Upper_Hutt_Train_Station_(14492684217).jpg>
+  - Saved as: files/215-023-P1 (stories 215-023)
+- **Silver Stream Railway - 2002-03-06.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Voice of Clam, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Silver_Stream_Railway_-_2002-03-06.jpg>
+  - Saved as: files/215-025-P1 (stories 215-025)
+- **C847 Silver Stream Railway.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Tom Ackroyd
+  - Credit line: Tom Ackroyd, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:C847_Silver_Stream_Railway.jpg>
+  - Saved as: files/215-025-P2 (stories 215-025)
+- **NZR Ab class locomotive No. 608 at the Silver Stream Railway - November 2013.jpg**
+  - License: CC BY 2.0
+  - Rights holder: nzsteam
+  - Credit line: nzsteam, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:NZR_Ab_class_locomotive_No._608_at_the_Silver_Stream_Railway_-_November_2013.jpg>
+  - Saved as: files/215-025-P3 (stories 215-025)
+- **NZR The Old Waiuku Railway Station (9889076773).jpg**
+  - License: CC BY 2.0
+  - Rights holder: GPS 56
+  - Credit line: GPS 56, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:NZR_The_Old_Waiuku_Railway_Station_(9889076773).jpg>
+  - Saved as: files/215-026-P1 (stories 215-026)
+- **Glenbrook Vintage Railway (8722640028).jpg**
+  - License: CC BY 2.0
+  - Rights holder: itravelNZ
+  - Credit line: itravelNZ, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Glenbrook_Vintage_Railway_(8722640028).jpg>
+  - Saved as: files/215-028-P1 (stories 215-028)
+- **NZR Ja1250 at Glenbrook Vintage Railway. (13923594016).jpg**
+  - License: CC BY 2.0
+  - Rights holder: GPS 56
+  - Credit line: GPS 56, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:NZR_Ja1250_at_Glenbrook_Vintage_Railway._(13923594016).jpg>
+  - Saved as: files/215-028-P2 (stories 215-028, 215-029)
+- **Glenbrook railway station.jpg**
+  - License: CC BY 2.0
+  - Rights holder: itravelNZ
+  - Credit line: itravelNZ, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Glenbrook_railway_station.jpg>
+  - Saved as: files/215-028-P3 (stories 215-028)
+- **Gvr workshops.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Lholden
+  - Credit line: Lholden, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gvr_workshops.jpg>
+  - Saved as: files/215-029-P1 (stories 215-029)
+- **StateLibQld 1 105244 Gympie Railway Station in 1882.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown photographer, State Library of Queensland, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:StateLibQld_1_105244_Gympie_Railway_Station_in_1882.jpg>
+  - Saved as: files/215-030-P1 (stories 215-030)
+- **StateLibQld 1 69679 Construction of a bridge on the Mary Valley Branch of the railway, 1918.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown photographer, State Library of Queensland, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:StateLibQld_1_69679_Construction_of_a_bridge_on_the_Mary_Valley_Branch_of_the_railway,_1918.jpg>
+  - Saved as: files/215-031-P1 (stories 215-031)
+- **BroolooHall.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Mattinbgn
+  - Credit line: Mattinbgn, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:BroolooHall.JPG>
+  - Saved as: files/215-031-P2 (stories 215-031)
+- **Mary Valley Rattler, pulling into Imbil. This was the original Mary Valley Rattler, which hauled the first train on 23rd May 1998. It's currently being overhauled, after doing 5 years of service in the MVHR fleet. Thi - panoramio.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Sue Allen
+  - Credit line: Sue Allen, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Mary_Valley_Rattler,_pulling_into_Imbil._This_was_the_original_Mary_Valley_Rattler,_which_hauled_the_first_train_on_23rd_May_1998._It's_currently_being_overhauled,_after_doing_5_years_of_service_in_the_MVHR_fleet._Thi_-_panoramio.jpg>
+  - Saved as: files/215-032-P1 (stories 215-032)
+- **Mary Valley Rattler 802.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: MaryValleyRattler
+  - Credit line: MaryValleyRattler, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Mary_Valley_Rattler_802.jpg>
+  - Saved as: files/215-032-P2 (stories 215-032)
+- **Mary Valley Rattler approaching Gilldora Road, Gilldora, 2019.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Paul Balfe
+  - Credit line: Paul Balfe, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Mary_Valley_Rattler_approaching_Gilldora_Road,_Gilldora,_2019.jpg>
+  - Saved as: files/215-032-P3 (stories 215-032)
+- **Maldon Railway Station.JPG**
+  - License: CC BY 3.0
+  - Rights holder: Mattinbgn
+  - Credit line: Mattinbgn, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Maldon_Railway_Station.JPG>
+  - Saved as: files/215-035-P1 (stories 215-035)
+- **Maldon Station ^3 - panoramio.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Joe "velojo" A
+  - Credit line: Joe "velojo" A, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Maldon_Station_%5E3_-_panoramio.jpg>
+  - Saved as: files/215-035-P2 (stories 215-035)
+- **Victorian Railways K190 on the Goldfields Railway - May 2014 - 06.jpg**
+  - License: CC BY 2.0
+  - Rights holder: nzsteam
+  - Credit line: nzsteam, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Victorian_Railways_K190_on_the_Goldfields_Railway_-_May_2014_-_06.jpg>
+  - Saved as: files/215-037-P1 (stories 215-037)
+- **Maldon Station ^1 - panoramio.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Joe "velojo" A
+  - Credit line: Joe "velojo" A, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Maldon_Station_%5E1_-_panoramio.jpg>
+  - Saved as: files/215-037-P2 (stories 215-037)
+- **Tourist train entering Maldon Station - panoramio.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Joe "velojo" A
+  - Credit line: Joe "velojo" A, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tourist_train_entering_Maldon_Station_-_panoramio.jpg>
+  - Saved as: files/215-037-P3 (stories 215-037)
+- **Nairobi railway museum 04.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Alexander Leisser
+  - Credit line: Alexander Leisser, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Nairobi_railway_museum_04.jpg>
+  - Saved as: files/215-039-P1 (stories 215-039)
+- **Nairobi Railway Museum locomotives.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Sam Wilson
+  - Credit line: Sam Wilson, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Nairobi_Railway_Museum_locomotives.jpg>
+  - Saved as: files/215-039-P2 (stories 215-039)
+- **At Nairobi Railway Museum 2025 004 - Kenya & Uganda Railway No. 327.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Mike Peel
+  - Credit line: Mike Peel, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:At_Nairobi_Railway_Museum_2025_004_-_Kenya_%26_Uganda_Railway_No._327.jpg>
+  - Saved as: files/215-039-P3 (stories 215-039)
 - **3 Nancy Hanks II Photos (25193033930).jpg**
   - License: Public domain
   - Rights holder: Roger Puta (posted by railfan 44)
@@ -9319,7 +9709,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Burton Brothers studio, Dunedin
   - Credit line: Burton Brothers studio, Dunedin, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Siberia_Rimutaka_Incline_712366.jpg>
-  - Saved as: files/65-026-P1 (stories 65-026)
+  - Saved as: files/65-026-P1 (stories 65-026, 65-030)
 - **Fell engine, Rimutaka Incline 195854.jpg**
   - License: Public domain
   - Rights holder: Burton Brothers studio, Dunedin
@@ -9344,6 +9734,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: T. Hann / Archives New Zealand, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Looking_south_west_at_Invercargill_Railway_Station.jpg>
   - Saved as: files/65-028-P2 (stories 65-028)
+- **Nearing Siberia, Rimutaka Incline 712363.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Burton Brothers studio, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Nearing_Siberia,_Rimutaka_Incline_712363.jpg>
+  - Saved as: files/65-030-P2 (stories 65-030)
 - **Wellington and Manawatu Railway Co goods train leaving Wellington; class Ob and Wa locomotives. ATLIB 272899.png**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -9434,6 +9830,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Albert Percy Godber, Alexander Turnbull Library, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:The_entrance_to_the_Otira_Tunnel_at_the_Arthur's_Pass_end,_under_construction,_circa_1916._ATLIB_288016.png>
   - Saved as: files/66-014-P2 (stories 66-014)
+- **Section of railway line visible through the mouth of a tunnel on the Rimutaka Incline ATLIB 274549.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Albert Percy Godber, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Section_of_railway_line_visible_through_the_mouth_of_a_tunnel_on_the_Rimutaka_Incline_ATLIB_274549.png>
+  - Saved as: files/66-018-P1 (stories 66-018)
+- **Fell engine and train exiting Siberia Tunnel on the Rimutaka Incline ATLIB 181393.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Albert Percy Godber, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Fell_engine_and_train_exiting_Siberia_Tunnel_on_the_Rimutaka_Incline_ATLIB_181393.png>
+  - Saved as: files/66-018-P2 (stories 66-018)
 - **2 July 1938 - Opening of electrified Wellington to Johnsonville line - Flickr - Archives New Zealand.jpg**
   - License: CC BY 2.0
   - Rights holder: Archives New Zealand
@@ -9800,6 +10208,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Park1996, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Tren_Maya_Estación_S._F._Campeche_Piso_Inferior.jpg>
   - Saved as: files/71-017-P2 (stories 71-017)
+- **Rozdilna station.jpeg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Suvorin & Co. postcard, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Rozdilna_station.jpeg>
+  - Saved as: files/72-001-P1 (stories 72-001)
 - **Varshavsky Rail Terminal (Saint Petersburg) 28.jpg**
   - License: CC BY 4.0
   - Rights holder: MBH
@@ -9890,6 +10304,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Johan Jönsson (Julle), CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Johor_Bahrus_gamla_järnvägsstation_med_Princess_Cove_i_bakgrunden.jpg>
   - Saved as: files/74-007-P2 (stories 74-007)
+- **Singapore-Kranji Railway, Singapore, with Hunslet A class locomotive 4-4-0T.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown photographer, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Singapore-Kranji_Railway,_Singapore,_with_Hunslet_A_class_locomotive_4-4-0T.jpg>
+  - Saved as: files/74-008-P1 (stories 74-008)
+- **Bukit Timah Railway Station opened in 1915 on the Singapore-Kranji Railway, a.ka.a. Singapore Government Railway.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Unknown photographer, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bukit_Timah_Railway_Station_opened_in_1915_on_the_Singapore-Kranji_Railway,_a.ka.a._Singapore_Government_Railway.jpg>
+  - Saved as: files/74-008-P2 (stories 74-008)
 - **Tanjong Pagar Railway Station, Singapore - 20100619-02.jpg**
   - License: CC BY 2.0
   - Rights holder: alicereneztay
@@ -10538,6 +10964,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Timothy Titus, CC BY 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:RHR-Pioner.JPG>
   - Saved as: files/79-025-P2 (stories 79-025)
+- **Nattavaara station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: RefDr
+  - Credit line: RefDr, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Nattavaara_station.jpg>
+  - Saved as: files/79-028-P1 (stories 79-028)
 - **Příjezd prvního vlaku z Vídně do Prahy 1845.gif**
   - License: Public domain
   - Rights holder: Unknown author
@@ -10730,6 +11162,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Dungodung, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Glavna_%C5%BEelezni%C4%8Dka_stanica_Beograd_3.jpg>
   - Saved as: files/81-016-P1 (stories 81-016)
+- **Központi pályaudvar romjai 1941 után, háttérben balra a megrongálódott postapalota . Fortepan 16217.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Fortepan / Martin Djemil
+  - Credit line: Fortepan / Martin Djemil, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:K%C3%B6zponti_p%C3%A1lyaudvar_romjai_1941_ut%C3%A1n,_h%C3%A1tt%C3%A9rben_balra_a_megrong%C3%A1l%C3%B3dott_postapalota_._Fortepan_16217.jpg>
+  - Saved as: files/81-018-P1 (stories 81-018)
 - **Starata-gara-grad-Belovo.jpg**
   - License: Public domain
   - Rights holder: Rejanowski
@@ -10940,6 +11378,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Juan Enrique Gilardi, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_Mar_del_Plata_-_tren_saliendo.jpg>
   - Saved as: files/83-010-P1 (stories 83-010, 83-011)
+- **Uepfp.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Roberto Yommi
+  - Credit line: Roberto Yommi, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Uepfp.jpg>
+  - Saved as: files/83-012-P1 (stories 83-012)
 - **Tren de las Nubes.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Kinkojim
@@ -10982,6 +11426,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: PatagoniaArgentina, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:LaTrochita01EnEstacionEsquelRetrocediendo.jpg>
   - Saved as: files/83-029-P2 (stories 83-029)
+- **LaTrochita Locomotora A.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Pablo Bruno D'Amico
+  - Credit line: Pablo Bruno D'Amico, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:LaTrochita_Locomotora_A.jpg>
+  - Saved as: files/83-030-P1 (stories 83-030, 83-033)
 - **LaTrochitaDeFrenteEnEstacionNahuelPan.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: PatagoniaArgentina
@@ -11258,6 +11708,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Panama_RR_opens_JAN_28_1855.jpg>
   - Saved as: files/87-017-P1 (stories 87-017)
+- **Transferring the specie at Aspinwall, 1866 (E. Jump).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Edward Jump, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Transferring_the_specie_at_Aspinwall,_1866_(E._Jump).jpg>
+  - Saved as: files/87-018-P1 (stories 87-018)
 - **'Rapid Transit', steam-hauled tramway in Port-au-Prince, Haiti 01.jpg**
   - License: Public domain
   - Rights holder: Unknown author
@@ -11324,6 +11780,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: NicholasNCE, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Al_Boraq_RGV2N2_at_Tanger_Ville.jpg>
   - Saved as: files/89-008-P1 (stories 89-008)
+- **Gare de Souk-Ahras (2).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Comte Abel / Collection Bousdira, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gare_de_Souk-Ahras_(2).jpg>
+  - Saved as: files/89-009-P1 (stories 89-009)
 - **Tunis station (45724056315).jpg**
   - License: Public domain
   - Rights holder: Trainiac
@@ -11426,6 +11888,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Babacar Dioum, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:La_gare_de_Thiès.jpg>
   - Saved as: files/90-015-P1 (stories 90-015)
+- **Thiès-La Gare (AOF).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: François-Edmond Fortier, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Thi%C3%A8s-La_Gare_(AOF).jpg>
+  - Saved as: files/90-016-P1 (stories 90-016)
 - **Articulated steam locomotive No 101 of Lagos Government Railway built by Hunslet Engine Co Ltd of Leeds in 1901.png**
   - License: Public domain
   - Rights holder: Unknown photographer
@@ -11594,6 +12062,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown photographer (Alleinverlag Friedrich Haack), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Bahnhof_von_Bad_Aibling,_um_1900.png>
   - Saved as: files/97-011-P2 (stories 97-011)
+- **KkStB 4 im Koppental bei Bad Aussee Franz Holluber 1900-09-17.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Franz Holluber, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:KkStB_4_im_Koppental_bei_Bad_Aussee_Franz_Holluber_1900-09-17.jpg>
+  - Saved as: files/98-005-P1 (stories 98-005)
 - **T-Jenbach-Achenseebahn-3.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: SchiDD
@@ -11606,6 +12080,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Global Fish, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:JenbachAchenseebahnAlterLokschuppenS.jpg>
   - Saved as: files/98-008-P2 (stories 98-008)
+- **Kollmann Opfer der Überschwemmung 1891.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Bartleby08
+  - Credit line: Bartleby08, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kollmann_Opfer_der_%C3%9Cberschwemmung_1891.jpg>
+  - Saved as: files/98-009-P1 (stories 98-009)
 - **Semmering Payerbach 1875.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
