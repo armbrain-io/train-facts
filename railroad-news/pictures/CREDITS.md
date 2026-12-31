@@ -229,7 +229,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Renelibrary
   - Credit line: Renelibrary, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Texas_and_Pacific_Terminal_Complex.jpg>
-  - Saved as: files/07-001-P1 (stories 07-001, 07-002)
+  - Saved as: files/07-001-P1 (stories 07-001, 07-002, 07-012)
 - **Truman with wife and daughter.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -518,6 +518,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Enrique Íñiguez Rodríguez (Qoan), CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Val%C3%A8ncia._Estaci%C3%B3_del_Grau.JPG>
   - Saved as: files/107-021-P1 (stories 107-021)
+- **Antigua estación del Norte (Valencia).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Antigua_estaci%C3%B3n_del_Norte_(Valencia).jpg>
+  - Saved as: files/107-028-P1 (stories 107-028)
 - **Portada principal de la Estacion del Norte de Valencia.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0 ES
   - Rights holder: Tadeo Crespi
@@ -536,6 +542,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Drkgk, CC0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_Buenavista_CDMX.jpg>
   - Saved as: files/108-008-P1 (stories 108-008)
+- **Estacion la plata del fco provincial.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estacion_la_plata_del_fco_provincial.jpg>
+  - Saved as: files/109-004-P1 (stories 109-004, 109-006, 109-007)
 - **Antigua estación Bahía Blanca Sud.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -620,6 +632,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, The Electrical Engineer vol. XXVI, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Central_London_Railway_1900_Stock.jpg>
   - Saved as: files/116-017-P1 (stories 116-017, 35-002)
+- **East Indian Railway (EIR) Class AP steam locomotive Nr. 120.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:East_Indian_Railway_(EIR)_Class_AP_steam_locomotive_Nr._120.jpg>
+  - Saved as: files/116-019-P1 (stories 116-019)
 - **J. Douglas Galyon Depot (Southern Railway Station), Greensboro, NC (48993208806).jpg**
   - License: CC0 1.0
   - Rights holder: Warren LeMay
@@ -668,6 +686,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Angel Labra Castillo, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Puente_del_Ferrocarril_de_Puente_Alto_a_El_Volc%C3%A1n..JPG>
   - Saved as: files/123-002-P1 (stories 123-002)
+- **FCAB locomotive 160 NBL 1911.jpg**
+  - License: CC0
+  - Rights holder: None (public domain)
+  - Credit line: unknown, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:FCAB_locomotive_160_NBL_1911.jpg>
+  - Saved as: files/123-005-P1 (stories 123-005)
 - **Primer tranvia electrico de Santiago en pruebas (1900).jpg**
   - License: Public domain
   - Rights holder: The Chilian Times
@@ -980,6 +1004,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: ...some guy (Flowizm), CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Railway_Station_Kumasi_2005.jpg>
   - Saved as: files/132-001-P1 (stories 132-001, 90-023)
+- **Cotton Tree Railway Station 3.30 p.m. Bungalow Train, Freetown.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Lisk-Carew Brothers, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cotton_Tree_Railway_Station_3.30_p.m._Bungalow_Train,_Freetown.jpg>
+  - Saved as: files/132-002-P1 (stories 132-002)
 - **Tarkwa Railway, Ghana.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Enock4seth
@@ -1028,6 +1058,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown photographer, Historical Railway Images, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Congo_Railways_-_Matadi_-_the_train_station_staff_with_native_workers.jpg>
   - Saved as: files/133-012-P1 (stories 133-012)
+- **Second Tsavo lion.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Second_Tsavo_lion.png>
+  - Saved as: files/134-005-P1 (stories 134-005)
+- **Roosevelt at the railway station in Mombasa.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Roosevelt_at_the_railway_station_in_Mombasa.jpg>
+  - Saved as: files/134-009-P1 (stories 134-009)
 - **République de Djibouti - gare ferroviaire de Djibouti (MédiHAL 617651).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Stéphane Pouyllau
@@ -1040,6 +1082,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: L. Gérard, contemporary postcard, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Dire_Dawa_railway_station_under_construction_1902.jpg>
   - Saved as: files/134-011-P1 (stories 134-011)
+- **Uganda railways assessment 2010-10.jpg**
+  - License: CC BY 2.0
+  - Rights holder: US Army Africa (John Hanson)
+  - Credit line: US Army Africa (John Hanson), CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Uganda_railways_assessment_2010-10.jpg>
+  - Saved as: files/134-015-P1 (stories 134-015)
+- **Beyer-Garratt locomotive (15th class, Zambia Railways ex Rhodesia Railways) no. 405 at Ndola, Zambia (Basil Roberts).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Basil Roberts
+  - Credit line: Basil Roberts, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Beyer-Garratt_locomotive_(15th_class,_Zambia_Railways_ex_Rhodesia_Railways)_no._405_at_Ndola,_Zambia_(Basil_Roberts).jpg>
+  - Saved as: files/135-005-P1 (stories 135-005, 135-007)
+- **Rhodesia Railways 19th.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Franciscus3668
+  - Credit line: Franciscus3668, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Rhodesia_Railways_19th.jpg>
+  - Saved as: files/135-006-P1 (stories 135-006)
 - **1231 BulawayoRailwayMuseumZimbabwe 19920807.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Nigel Tout (MaltaGC)
@@ -1088,6 +1148,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, Israel Railway Museum Archive, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Gaza_Railway_Station_in_1935.jpg>
   - Saved as: files/137-005-P1 (stories 137-005)
+- **PalestineRailways-1946-sabotage-JaffaJerusalem-1.jpg**
+  - License: CC0
+  - Rights holder: None (public domain)
+  - Credit line: Palestine Railways, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:PalestineRailways-1946-sabotage-JaffaJerusalem-1.jpg>
+  - Saved as: files/137-011-P1 (stories 137-011)
+- **PalestineRailways-1946-HaifaEastYard-1.jpg**
+  - License: CC0
+  - Rights holder: None (public domain)
+  - Credit line: Palestine Railways, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:PalestineRailways-1946-HaifaEastYard-1.jpg>
+  - Saved as: files/137-011-P2 (stories 137-011)
 - **PikiWiki Israel 52010 old jerusalem railway station.jpg**
   - License: CC BY 2.5
   - Rights holder: Shaula Haitner, Pikiwiki Israel
@@ -1124,6 +1196,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: William Waud, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Loudoun_Heights_-_1862_LCCN2004661247.jpg>
   - Saved as: files/14-010-P1 (stories 14-010)
+- **Istana Merdeka direstorasi.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Kementerian Penerangan Indonesia, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Istana_Merdeka_direstorasi.jpg>
+  - Saved as: files/143-001-P1 (stories 143-001)
 - **Station te Tjiandjoer, KITLV 40312.tiff**
   - License: CC BY 4.0
   - Rights holder: Leiden University Libraries, KITLV
@@ -1256,6 +1334,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: The Illustrated News (New York), 27 August 1853, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Scene_of_the_late_disaster_on_the_Providence_and_Worcester_R.R._-_IN_(NY)_1853.jpg>
   - Saved as: files/15-010-P2 (stories 15-010)
+- **S&CRR 2 - 1899.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Brooks Locomotive Works, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:S%26CRR_2_-_1899.jpg>
+  - Saved as: files/150-006-P1 (stories 150-006)
+- **Gyeongin Ry passenger cars.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: probably Gyeongin Railway Co., Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Gyeongin_Ry_passenger_cars.png>
+  - Saved as: files/150-006-P2 (stories 150-006)
 - **한강철교 (1900s).jpg**
   - License: Public domain
   - Rights holder: Unknown author
@@ -1292,6 +1382,162 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Dquai, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Steam_locomotive_No.353_in_Ciaotou_Sugar_Factory.jpg>
   - Saved as: files/150-016-P1 (stories 150-016)
+- **Harpers 8 11 1877 Blockade of Engines at Martinsburg W VA.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: not named (Harper's Weekly), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Harpers_8_11_1877_Blockade_of_Engines_at_Martinsburg_W_VA.jpg>
+  - Saved as: files/151-001-P1 (stories 151-001)
+- **Harpers 8 11 1877 Destruction of the Union Depot.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: M.B. Leiser, engraver, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Harpers_8_11_1877_Destruction_of_the_Union_Depot.jpg>
+  - Saved as: files/151-002-P1 (stories 151-002)
+- **The Great (railroad) Strike (Pittsburgh, Pa. 1877)- Burning of offices and machine shops, PRR; Burning and sacking freight trains, PRR; and mob outside James Bown & Son gunworks (composite LCCN99614205.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: not named (Library of Congress), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_Great_(railroad)_Strike_(Pittsburgh,_Pa._1877)-_Burning_of_offices_and_machine_shops,_PRR;_Burning_and_sacking_freight_trains,_PRR;_and_mob_outside_James_Bown_%26_Son_gunworks_(composite_LCCN99614205.jpg>
+  - Saved as: files/151-002-P2 (stories 151-002)
+- **Stereograph showing men standing amid the ruins caused during the 1877 Pittsburgh railroad riots.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: S. V. Albee, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Stereograph_showing_men_standing_amid_the_ruins_caused_during_the_1877_Pittsburgh_railroad_riots.png>
+  - Saved as: files/151-002-P3 (stories 151-002)
+- **Philadelphia and Reading Railroad, No. 97.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: D. Emery (copy photographer), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Philadelphia_and_Reading_Railroad,_No._97.jpg>
+  - Saved as: files/151-003-P1 (stories 151-003)
+- **Lake Shore and Michigan Southern Railway locomotive (approximately 1878) - DPLA - 3a1131d3cea99a4af92faa79910dee87.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Charles F. Mensing, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Lake_Shore_and_Michigan_Southern_Railway_locomotive_(approximately_1878)_-_DPLA_-_3a1131d3cea99a4af92faa79910dee87.jpg>
+  - Saved as: files/151-004-P1 (stories 151-004, 151-011)
+- **Marchers at the 1877 St. Louis general strike.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Marchers_at_the_1877_St._Louis_general_strike.png>
+  - Saved as: files/151-008-P1 (stories 151-008)
+- **Hornell Station.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: E. Bailey, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hornell_Station.jpg>
+  - Saved as: files/151-009-P1 (stories 151-009)
+- **Union Depot-1 (1850-1875) - DPLA - b0acc241f224e5674ce8f6ee8808bb26 (page 1).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Union_Depot-1_(1850-1875)_-_DPLA_-_b0acc241f224e5674ce8f6ee8808bb26_(page_1).jpg>
+  - Saved as: files/151-010-P1 (stories 151-010)
+- **Nycrr-freight-yards 1910 east-syracuse.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: William Jubb, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Nycrr-freight-yards_1910_east-syracuse.jpg>
+  - Saved as: files/151-015-P1 (stories 151-015)
+- **Sketch of the Fourth Street depot in Easton, 1889.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: S. Kind, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sketch_of_the_Fourth_Street_depot_in_Easton,_1889.png>
+  - Saved as: files/151-016-P1 (stories 151-016)
+- **Riots at the Halsted Street Viaduct 1877.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Riots_at_the_Halsted_Street_Viaduct_1877.jpg>
+  - Saved as: files/151-019-P1 (stories 151-019)
+- **Denver Zephyr McCook Nebraska 1936.JPG**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Ellingson, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Denver_Zephyr_McCook_Nebraska_1936.JPG>
+  - Saved as: files/151-021-P1 (stories 151-021)
+- **Chicago Burlington Quincy Locomotive 710 (1).JPG**
+  - License: CC0
+  - Rights holder: None (public domain)
+  - Credit line: Ammodramus, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Chicago_Burlington_Quincy_Locomotive_710_(1).JPG>
+  - Saved as: files/151-022-P1 (stories 151-022)
+- **1911 Railway Strike fatalities plaque, Llanelli - geograph.org.uk - 2945443.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Jaggery
+  - Credit line: Jaggery, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:1911_Railway_Strike_fatalities_plaque,_Llanelli_-_geograph.org.uk_-_2945443.jpg>
+  - Saved as: files/153-001-P1 (stories 153-001)
+- **Llanelli railway station, Wales in 1971.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Rosser1954 (Roger Griffith), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Llanelli_railway_station,_Wales_in_1971.jpg>
+  - Saved as: files/153-001-P2 (stories 153-001)
+- **Liverpool (Engeland), SFA006011511.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Liverpool_(Engeland),_SFA006011511.jpg>
+  - Saved as: files/153-002-P1 (stories 153-002)
+- **Motherwell railway station geograph-2171184-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ben Brooksbank
+  - Credit line: Ben Brooksbank, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Motherwell_railway_station_geograph-2171184-by-Ben-Brooksbank.jpg>
+  - Saved as: files/153-004-P1 (stories 153-004)
+- **NER Q1 1870 (Der Weltverkehr und seine Mittel, 1913).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:NER_Q1_1870_(Der_Weltverkehr_und_seine_Mittel,_1913).jpg>
+  - Saved as: files/153-006-P1 (stories 153-006, 153-009)
+- **LBSCR Stroudley 0-6-0 goods tank locomotive (Howden, Boys' Book of Locomotives, 1907).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: not named (book published 1907), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:LBSCR_Stroudley_0-6-0_goods_tank_locomotive_(Howden,_Boys'_Book_of_Locomotives,_1907).jpg>
+  - Saved as: files/153-007-P1 (stories 153-007)
+- **Taff Vale Railway locomotive no 28 at Caerphilly 1983.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Lester Brown
+  - Credit line: Lester Brown, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Taff_Vale_Railway_locomotive_no_28_at_Caerphilly_1983.jpg>
+  - Saved as: files/153-008-P1 (stories 153-008)
+- **Heuston Station, Dublin - geograph.org.uk - 375413.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Peter Gerken
+  - Credit line: Peter Gerken, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Heuston_Station,_Dublin_-_geograph.org.uk_-_375413.jpg>
+  - Saved as: files/153-011-P1 (stories 153-011, 153-015, 153-016)
+- **LNWR engine No.578 DX Class.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:LNWR_engine_No.578_DX_Class.jpg>
+  - Saved as: files/153-013-P1 (stories 153-013)
+- **Coatbridge Sunnyside railway station - geograph.org.uk - 2611537.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Andrew Reid
+  - Credit line: Andrew Reid, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Coatbridge_Sunnyside_railway_station_-_geograph.org.uk_-_2611537.jpg>
+  - Saved as: files/153-014-P1 (stories 153-014)
+- **Waterford station.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Graham Horn
+  - Credit line: Graham Horn, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Waterford_station.jpg>
+  - Saved as: files/153-015-P2 (stories 153-015)
+- **The first State Opening of Parliament of King George V.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Samuel Begg, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_first_State_Opening_of_Parliament_of_King_George_V.png>
+  - Saved as: files/153-017-P1 (stories 153-017)
 - **GreatBarringtonStation tracks.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Djflem
