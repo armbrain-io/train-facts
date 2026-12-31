@@ -36,7 +36,7 @@ D-034,DownsSteam Tourist Railway & Museum,Australia,"Drayton, Toowoomba",,Wikipe
 D-035,Ginger Train,Australia,Yandina,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-036,Gulflander,Australia,Normanton,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-037,Kuranda Scenic Railway,Australia,Cairns,,Wikipedia List of heritage railways in Australia,not searched,,0,,
-D-038,Mary Valley Rattler,Australia,Gympie,,Wikipedia List of heritage railways in Australia,not searched,,0,,
+D-038,Mary Valley Rattler,Australia,Gympie,,Wikipedia List of heritage railways in Australia,searched,1,3,history page on the railway site,2026-12-30
 D-039,Mary Ann Steam Train,Australia,Maryborough QLD,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-040,Queensland Pioneer Steam Railway,Australia,Swanbank,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-041,Ravenshoe Railway Company,Australia,Ravenshoe,,Wikipedia List of heritage railways in Australia,not searched,,0,,
@@ -79,7 +79,7 @@ D-077,Steamrail Victoria,Australia,Newport VIC,,Wikipedia List of heritage railw
 D-078,South Gippsland Railway,Australia,Korumburra,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-079,Tramway Heritage Centre,Australia,Bylands,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-080,The Stringybark Express,Australia,Wahgunyah,,Wikipedia List of heritage railways in Australia,not searched,,0,,
-D-081,Victorian Goldfields Railway,Australia,Maldon,,Wikipedia List of heritage railways in Australia,not searched,,0,,
+D-081,Victorian Goldfields Railway,Australia,Maldon,,Wikipedia List of heritage railways in Australia,partly,1,3,Wikipedia page; railway site not opened,2026-12-30
 D-082,Walhalla Goldfields Railway,Australia,Walhalla,https://www.walhallarail.com.au,Wikipedia List of heritage railways in Australia,searched,1,1,,2026-12-22
 D-083,Yarra Valley Railway,Australia,Healesville,,Wikipedia List of heritage railways in Australia,not searched,,0,,
 D-084,Bennett Brook Railway,Australia,"Whiteman Park, Perth",,Wikipedia List of heritage railways in Australia,not searched,,0,,
@@ -95,12 +95,12 @@ D-093,Canberra Railway Museum,Australia,Canberra,,Wikipedia List of railway muse
 D-094,Newport Railway Museum,Australia,Newport VIC,,Wikipedia List of railway museums,not searched,,0,,
 D-095,Rail Motor Society,Australia,Paterson,,Wikipedia List of railway museums,not searched,,0,,
 D-096,Railway Museum (Rail Heritage WA),Australia,Bassendean,https://www.railheritagewa.org.au,Wikipedia List of railway museums,partly,1,6,,2026-12-22
-D-097,Steamtown Heritage Rail Centre,Australia,Peterborough SA,,Wikipedia List of railway museums,not searched,,0,,
+D-097,Steamtown Heritage Rail Centre,Australia,Peterborough SA,,Wikipedia List of railway museums,partly,1,0,state history page; no dated events,2026-12-30
 D-098,The Workshops Rail Museum,Australia,Ipswich QLD,https://www.museum.qld.gov.au/rail-workshops,Wikipedia List of railway museums,partly,4,5,Two stories and one memoir read; more memoirs online.,2026-12-22
 D-099,Bay of Islands Vintage Railway,New Zealand,Kawakawa,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
 D-100,Whangarei Steam & Model Railway Club,New Zealand,Whangarei,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
 D-101,Mainline Steam Trust,New Zealand,Plimmerton,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
-D-102,Glenbrook Vintage Railway,New Zealand,Glenbrook,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
+D-102,Glenbrook Vintage Railway,New Zealand,Glenbrook,,Wikipedia List of New Zealand railway museums and heritage lines,searched,1,4,history timeline on the railway site,2026-12-30
 D-103,Waitakere Tramline Society,New Zealand,Waitakere,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
 D-104,"Museum of Transport and Technology (MOTAT), Western Springs Railway and Tramway",New Zealand,Auckland,https://www.motat.nz,Wikipedia List of New Zealand railway museums and heritage lines,partly,1,3,One topic page failed to load (client error).,2026-12-22
 D-105,Bush Tramway Club,New Zealand,Pukemiro,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
@@ -116,7 +116,7 @@ D-114,Hawkes Bay Steam Society,New Zealand,Hastings,,Wikipedia List of New Zeala
 D-115,Ormondville Rail Preservation Group,New Zealand,Ormondville,https://railheritage.org.nz/buildings/ormondville-station/,Wikipedia List of New Zealand railway museums and heritage lines,searched,1,0,Read on the Rail Heritage Trust site; years only.,2026-12-22
 D-116,Pioneer Village,New Zealand,Kaikohe,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
 D-117,Waitara Railway Preservation Society,New Zealand,Waitara,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
-D-118,Fell Engine Museum (Friends of the Fell Society),New Zealand,Featherston,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
+D-118,Fell Engine Museum (Friends of the Fell Society),New Zealand,Featherston,,Wikipedia List of New Zealand railway museums and heritage lines,partly,1,2,Wikipedia on the incline and a government blog; museum site not opened,2026-12-30
 D-119,Pahiatua Railcar Society,New Zealand,Pahiatua,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
 D-120,Wairarapa Railway Restoration Society,New Zealand,Carterton,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
 D-121,Feilding and District Steam Rail Society,New Zealand,Feilding,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
@@ -124,7 +124,7 @@ D-122,Steamrail Wanganui,New Zealand,Wanganui,,Wikipedia List of New Zealand rai
 D-123,New Zealand Railway and Locomotive Society,New Zealand,Lower Hutt,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
 D-124,Rail Heritage Trust of New Zealand,New Zealand,Wellington,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
 D-125,Rimutaka Incline Railway Heritage Trust,New Zealand,Maymorn,https://www.rimutaka-incline-railway.org.nz,Wikipedia List of New Zealand railway museums and heritage lines,searched,1,2,,2026-12-22
-D-126,Silver Stream Railway,New Zealand,Silverstream,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
+D-126,Silver Stream Railway,New Zealand,Silverstream,,Wikipedia List of New Zealand railway museums and heritage lines,partly,1,4,city council heritage report; museum site not opened,2026-12-30
 D-127,Steam Incorporated,New Zealand,Paekakariki,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
 D-128,Paekakariki Station Precinct Trust,New Zealand,Paekakariki,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
 D-129,Wellington Tramway Museum,New Zealand,Paekakariki,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
@@ -148,7 +148,7 @@ D-146,Oamaru Steam & Rail Restoration Society,New Zealand,Oamaru,,Wikipedia List
 D-147,Otago Excursion Train Trust,New Zealand,Dunedin,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
 D-148,Otago Railway & Locomotive Society (Ocean Beach Railway),New Zealand,Dunedin,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
 D-149,Ohai Railway Board Heritage Trust,New Zealand,Wairio,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
-D-150,Kingston Flyer,New Zealand,Kingston,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
+D-150,Kingston Flyer,New Zealand,Kingston,,Wikipedia List of New Zealand railway museums and heritage lines,searched,1,2,story page on the railway site,2026-12-30
 D-151,Toitu Otago Settlers Museum,New Zealand,Dunedin,,Wikipedia List of New Zealand railway museums and heritage lines,not searched,,0,,
 D-152,Zhan Tianyou (Chan T'ien-yu) Memorial Hall,China,"Badaling, Beijing",,Wikipedia List of railway museums; International Steam Pages Asia,not searched,,0,,
 D-153,China Railway Museum,China,Beijing,,Wikipedia List of railway museums; International Steam Pages Asia,not searched,,0,,
@@ -276,14 +276,14 @@ D-274,Da Lat Heritage Railway,Vietnam,Da Lat,,Wikipedia List of railway museums,
 D-275,Egyptian Railway Museum,Egypt,Cairo,,Wikipedia List of railway museums; International Steam Pages Africa,not searched,,0,,
 D-276,Musee Regional de Thies,Senegal,Thies,,Wikipedia List of railway museums,not searched,,0,,
 D-277,Railway museum (reported closed),Ethiopia,Addis Ababa,,International Steam Pages Africa,not searched,,0,,
-D-278,Nairobi Railway Museum,Kenya,Nairobi,,International Steam Pages Africa,not searched,,0,,
+D-278,Nairobi Railway Museum,Kenya,Nairobi,,International Steam Pages Africa,partly,1,2,newspaper pages; museum has no page opened,2026-12-30
 D-279,CFM Railway Museum,Mozambique,Maputo,,International Steam Pages Africa,not searched,,0,,
 D-280,TransNamib Railway Museum,Namibia,Windhoek,,International Steam Pages Africa,not searched,,0,,
 D-281,"Nigerian Railway museum, Ebute Metta (Legacy / Jaekel House)",Nigeria,Lagos,,International Steam Pages Africa,not searched,,0,,
 D-282,Grande Chaloupe railway museum,Reunion,La Possession,,International Steam Pages Africa,not searched,,0,,
 D-283,Sierra Leone National Railway Museum,Sierra Leone,Freetown,,International Steam Pages Africa,searched,1,3,Museum's own site gone; the national museum's online story about the railway was used.,2026-12-22
 D-284,Sandstone Heritage Trust,South Africa,Ficksburg,,International Steam Pages Africa,not searched,,0,,
-D-285,Outeniqua Transport Museum,South Africa,George,,International Steam Pages Africa,not searched,,0,,
+D-285,Outeniqua Transport Museum,South Africa,George,,International Steam Pages Africa,partly,1,1,history site on the George line; museum site not opened,2026-12-30
 D-286,Friends of the Rail,South Africa,Pretoria,,"web search result (Heritage Portal, Wikipedia, SA History)",not searched,,0,,
 D-287,Umgeni Steam Railway,South Africa,Kloof,,"web search result (Heritage Portal, Wikipedia, SA History)",not searched,,0,,
 D-288,SANRASM South African National Railway and Steam Museum,South Africa,Krugersdorp,,"web search result (Heritage Portal, Wikipedia, SA History)",not searched,,0,,
