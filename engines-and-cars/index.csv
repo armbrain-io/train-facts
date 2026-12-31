@@ -4148,8 +4148,8 @@ RS-134-020,Uruguay ports locomotive Linke-Hofmann-Lauchhammer No. 2669,LHL 2669;
 RS-134-021,Criollo (No. 11),Criollo; Locomotora Número 11; North Western of Uruguay Railway No. 11,134,steam,Uruguay,North Western Uruguay Railway,,,standard gauge,standard-gauge; one-off; preserved,0,no,no,batch-134.csv
 RS-134-022,La Sortija (No. 85),La Sortija; Locomotora 85,134,steam,Argentina,later Ferrocarriles Argentinos,1910s,,,preserved; mixed-traffic,0,no,no,batch-134.csv
 RS-134-023,Paraguay locomotive No. 60 type (El Inglés),El Inglés; Locomotora 60,134,steam,Paraguay,,1910s,,,preserved,0,no,no,batch-134.csv
-RS-135-001,Copiapó,La Copiapó; Caldera-Copiapó railway locomotive No. 1 (Norris),135,steam,Chile,Caldera to Copiapó railway,1850s,4-4-0,,preserved,0,no,no,batch-135.csv
-RS-135-003,Chilean State Railways Type W (Red Norte),"Type W; Tipo W; Red Norte 2-8-2; Nos. 3501, 3511, 3518, 3525, 3573",135,steam,Chile,"Chilean State Railways, Red Norte; Arica to La Paz railway (No. 3573)",1920s,2-8-2,,preserved,0,no,no,batch-135.csv
+RS-135-001,Copiapó,La Copiapó; Caldera-Copiapó railway locomotive No. 1 (Norris),135,steam,Chile,Caldera to Copiapó railway,1850s,4-4-0,,preserved,1,no,no,batch-135.csv
+RS-135-003,Chilean State Railways Type W (Red Norte),"Type W; Tipo W; Red Norte 2-8-2; Nos. 3501, 3511, 3518, 3525, 3573",135,steam,Chile,"Chilean State Railways, Red Norte; Arica to La Paz railway (No. 3573)",1920s,2-8-2,,preserved,2,yes,no,batch-135.csv
 RS-135-004,FCNC Type Q,Type Q; Tipo Q; FCNC 2-6-0; No. 3223,135,steam,Chile,Chilean Northern Railway Company (FCNC),1910s,2-6-0,,preserved,0,no,no,batch-135.csv
 RS-135-005,Nitrate Railways Beyer-Garratt,Nitrate Railways Garratt; Ferrocarriles Salitreros Beyer-Garratt,135,steam,Chile,Nitrate Railways Co. Ltd.,,,4 ft 8 1/2 in,articulated; standard-gauge,0,no,no,batch-135.csv
 RS-135-006,Antofagasta and Bolivia Railway 4-8-2+2-8-4 Garratt,"FCAB Garratt; Antofagasta (Chili) and Bolivia Railway Garratt; Beyer, Peacock order 11145",135,steam,Chile,Antofagasta and Bolivia Railway (FCAB),,4-8-2+2-8-4,,articulated,0,no,no,batch-135.csv
@@ -4417,6 +4417,30 @@ RS-146-021,NSB Eo restaurant coach of 1953-59 (No. 21255),NSB Eo type 5; Eo 2125
 RS-146-022,Norwegian royal coach of 1962 (NSB No. 24001),NSB Ao-A1K 24001; Kongevogn 24001; JM005316-1,146,passenger car,Norway,NSB,1960s,,standard gauge,standard-gauge; preserved,0,no,no,batch-146.csv
 RS-146-023,NSB Co3c open tourist coach (No. 18149),NSB Bo3c; NSB B22; NSB No. 18149; JM005283,146,passenger car,Norway,NSB,1930s,,,express; passenger; preserved,0,no,no,batch-146.csv
 RS-146-024,Walter Ahlström's private saloon car of 1927,Miljoonavaunu; Million coach; Valtteri heritage train saloon car,146,passenger car,Finland,Private car of Walter Ahlström,1920s,,,preserved; one-off,0,no,no,batch-146.csv
+RS-147-001,NZR Red Cross hospital train car (1915),,147,passenger car,New Zealand,New Zealand Railways (NZR),1910s,,,passenger,0,no,no,batch-147.csv
+RS-147-002,"NZR Main Trunk wooden sleeping carriage (1909, Aa 1060)",Aa 1060,147,passenger car,New Zealand,New Zealand Railways (NZR),1900s,,,passenger; preserved,0,no,no,batch-147.csv
+RS-147-003,NZR centre-balcony 'Gumdigger' carriage (A 255),Gumdigger carriage; A 255; Ea 2568,147,passenger car,New Zealand,New Zealand Railways (NZR),1880s,,,passenger; preserved,0,no,no,batch-147.csv
+RS-147-004,"NZR 47½ ft guard and freight van (F 121 type, 1906-1929)",F 121; 47 ft 6 in guard's van,147,passenger car,New Zealand,New Zealand Railways (NZR),1900s,,,express; goods; preserved,0,no,no,batch-147.csv
+RS-147-005,NZR F class guard's van of 1913 (F 394),F 394; F 285,147,passenger car,New Zealand,New Zealand Railways (NZR),1910s,bogie,,preserved,0,no,no,batch-147.csv
+RS-147-006,"NZR 37 ft 6 in wooden body brake van (F 699, 1964)",F 699; F 2854,147,passenger car,New Zealand,New Zealand Railways (NZR),1960s,,,preserved,0,no,no,batch-147.csv
+RS-147-007,"NZR 50 ft steel-panelled suburban carriage (Addington, 1931)",A 1730; A 50132,147,passenger car,New Zealand,New Zealand Railways (NZR),1930s,,,suburban; preserved,0,no,no,batch-147.csv
+RS-147-008,"NZR enamelled-panel suburban carriage (Aa 1670, 1930)",Aa 1670,147,passenger car,New Zealand,New Zealand Railways (NZR),1920s,,,suburban; preserved,0,no,no,batch-147.csv
+RS-147-009,NZR 50 ft suburban car-van rebuilt in 1969 (AL 1697),AL 1697; AL 50026,147,passenger car,New Zealand,New Zealand Railways (NZR),1930s,,,suburban; preserved,0,no,no,batch-147.csv
+RS-147-010,NZR 50 ft first-class day car of 1935 (A 1819),A 1819,147,passenger car,New Zealand,New Zealand Railways (NZR),1930s,,,passenger; preserved,0,no,no,batch-147.csv
+RS-147-011,"NZR standard North Island 50 ft second-class car (Aa 1783, 1933)",Aa 1783; North Island 50 foot second class car,147,passenger car,New Zealand,New Zealand Railways (NZR),1930s,bogie,,passenger; preserved,0,no,no,batch-147.csv
+RS-147-012,NZR 56 ft carriage rebuilt as a suburban car-van (AL 1917),AL 1917; A 1917,147,passenger car,New Zealand,New Zealand Railways (NZR),1930s,,,suburban; preserved,0,no,no,batch-147.csv
+RS-147-013,Oldbury wooden carriage of 1879 (C 472),C 472,147,passenger car,New Zealand,Glenbrook Vintage Railway (present operator),1870s,,,passenger; preserved,0,no,no,batch-147.csv
+RS-147-014,NZR wooden car-van of 1903 (Af 804),Af 804,147,passenger car,New Zealand,New Zealand Railways (NZR),1900s,,,passenger; preserved,0,no,no,batch-147.csv
+RS-147-015,"NZR Petone carriage of 1900, later car-van (A 382)",A 382; Af 382; Ea 2935,147,passenger car,New Zealand,New Zealand Railways (NZR),1900s,,,passenger; preserved,0,no,no,batch-147.csv
+RS-147-016,NZR bogie carriage rebuilt from two C cars (A 222),A 222,147,passenger car,New Zealand,New Zealand Railways (NZR),1880s,bogie,,passenger; preserved,0,no,no,batch-147.csv
+RS-147-017,NZR car-van B 231 (rebuilt from C 231),B 231; C 231,147,passenger car,New Zealand,New Zealand Railways (NZR),1870s,bogie (as listed),,passenger; preserved,0,no,no,batch-147.csv
+RS-147-018,NZR clerestory gallery car of 1894 (A 47),A 47; Gallery car,147,passenger car,New Zealand,New Zealand Railways (NZR),1890s,bogie,,passenger; preserved,0,no,no,batch-147.csv
+RS-147-019,NZR four-wheel guard's van of 1884 (F 78 and F 79),F 78; F 79,147,passenger car,New Zealand,New Zealand Railways (NZR),1880s,four-wheel,,passenger; preserved,0,no,no,batch-147.csv
+RS-147-020,NZR four-wheel clerestory guard's van of 1893 (F 199),F 199,147,passenger car,New Zealand,New Zealand Railways (NZR),1890s,four-wheel,,preserved,0,no,no,batch-147.csv
+RS-147-021,NZR Fell brake van for the Rewanui Incline (F 624),F 624; Rewanui Incline van; Fell brake van,147,passenger car,New Zealand,New Zealand Railways (NZR),1940s,four-wheel,,goods; mountain; preserved,0,no,no,batch-147.csv
+RS-147-022,NZR steel-panelled bogie guard's van of 1955 (F 634),F 634,147,passenger car,New Zealand,New Zealand Railways (NZR),1950s,bogie,,preserved,0,no,no,batch-147.csv
+RS-147-023,NZR royal car of 1927 for the Duke of York (A 1617),A 1617; Ministerial car,147,passenger car,New Zealand,New Zealand Railways (NZR),1920s,bogie,,passenger; preserved,0,no,no,batch-147.csv
+RS-147-024,NZR Southerner buffet car (AB 3511),AB 3511; Southerner buffet; Endeavour buffet; A 1898,147,passenger car,New Zealand,New Zealand Railways (NZR),1940s,,,passenger; preserved,0,no,no,batch-147.csv
 RS-148-001,NCC 25-ton goods brake van (No. 33),NCC Brake Van 33; LMS (NCC) 25T goods brake van,148,freight car,Ireland,"London, Midland & Scottish Railway (Northern Counties Committee)",,,,goods; preserved,0,no,no,batch-148.csv
 RS-148-002,CIÉ 12t Palvan (No. 26405 type),CIÉ 26405; CIE Palvan; pallet van,148,freight car,Ireland,Córas Iompair Éireann (CIÉ),1960s,,,goods; preserved; numerous,0,no,no,batch-148.csv
 RS-148-003,"GS&WR ballast hopper wagon (Nos. 8314 and 8411, 1902)",GSWR ballast wagon; GSWR 8314 and 8411,148,freight car,Ireland,Great Southern & Western Railway,1900s,,,goods; preserved,0,no,no,batch-148.csv
