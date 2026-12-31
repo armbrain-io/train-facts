@@ -151,7 +151,12 @@ RS-152-018,railroad (quote),"The 29000 sets operate in the Greater Dublin Area (
 RS-152-018,kind (quote),29000 Class DMU,4 car sets which can be coupled together to form a maximum 8 piece train,heading is not on the current page
 RS-152-018,summary (row),"The 29000 class are four-car diesel sets built from 2002 to 2005, with 185 seats a set. Twenty-nine sets are listed for Greater Dublin commuter services at up to 120 km/h.","The 29000 class are four-car sets built from 2002 to 2005, with 185 seats a set. Twenty-nine sets are listed for Greater Dublin commuter services at up to 120 km/h.",diesel not stated on the current page
 RS-152-018,other_names,IÉ 29000; 29000 Class DMU,IÉ 29000,heading is not on the current page
+RS-152-011,look,in service,on display at the Inchicore Works open day,"page says the train stood at the Inchicore Works open day, May 7, 2022"
+RS-152-017,look,in service,on display at the Inchicore Works open day,"page says the train stood at the Inchicore Works open day, May 7, 2022"
+RS-152-019-P01,description,Set with end car 22220 at a Dublin-area platform,Set with end car 22220 at a station platform,page does not name the station in the picture
 RS-152-016,track_gauge (quote),"the first Irish Standard Gauge (5'3"" or 1600mm)",the first Irish Standard Gauge (5’3″ or 1600mm ) self propelled vehicle,quote matched to the page's own characters and wording
 RS-152-008,first_built (quote),"on September 17 last,","put into service on the Dundalk-Clones line, on September 17 last.",quote matched to page wording and punctuation
 RS-152-008,wheel_arrangement (quote),utilizes pneumatic tyres in conjunction with the normal steel rail tyres.,utilizes pneumatic tyres in conjunction with the normal steel rail tyres with flanged rims,page sentence runs on; quote matched
 RS-152-019,number_built (quote),"formed into 28 three-car, 25 four-car and 10 five-car sets.","formed into 28 three-car, 25 four-car and 10 five-car sets, and work",page sentence runs on; quote matched
+RS-152-003,source_link (all 12 facts),https://www.iomsrsa.org/the-railway/locomotives/non-steam/no-20-railcar,https://www.iomsrsa.org/the-railway/motive-power/non-steam-locos/railcar-no-20,"old address 404; current page found, every quote matched word for word"
+RS-152-003,leads link,https://www.iomsrsa.org/projects/19-20,https://www.iomsrsa.org/the-railway/motive-power/non-steam-locos/railcar-no-20,"old address 404; study page not found, No. 20 page mentions the study"
