@@ -276,3 +276,27 @@ Wikimedia
 Refused the browser
 - pss-archi.eu and provence-alpes-cotedazur.com: rows moved to another source or removed. Their quotes were not looked for in copies.
 - medium.com (S17, rows on ore and the locomotive): read by web fetch before the browser was refused; not tried again.
+
+### Batch 61 recheck, Dec 31 2026 (Central)
+
+Took up only the 168 rows marked not checked above. The counts above describe the first check; these replace them. Script in the batch work folder (recheck). The old "NOT CHECKED" lines stay in batch-61-check.csv as history; the "recheck 2026-12-31" lines at its end say how each of the 168 stands now.
+
+Counts
+- 126 of the 168 rows checked: 123 against the live page, 3 by web fetch only (S09 railroad, S09 use_today, R08 opened; both sources are PDFs).
+- 66 were right as they stood, 60 were changed (37 kept their value and only got a new quote or source page), 0 removed. 18 rows added.
+- 42 rows STILL NOT CHECKED, unchanged: S01 latitude, S01 longitude, S01 railroad, S01 opened, R02 opened, R02 status_today, S02 main_industries, S02 shipped_in, S02 shipped_out, S03 opened, S05 main_industries, S07 latitude, S07 longitude, R08 route, S07 railroad, R08 railroad, R06 railroad, R06 status_today, S11 main_industries (x2), R12 railroad, R12 opened, S17 railroad, S17 opened, S17 country, S18 country, S18 railroad, S18 rebuilt, R03 route, R03 railroad, R03 opened, R03 status_today, R10 railroad, R10 opened (x2), R10 status_today, R11 railroad, R11 opened (x3), R11 status_today, R14 status_today.
+- Facts rows: 504 before, 522 now. All 18 stations and 14 routes kept.
+
+Main corrections
+- Full opening dates, lost in the copies the research read: Mâcon 10 July 1854, Sens 12 August 1849, Chalon's town terminus 1 September 1849.
+- S04 Besançon: 1855 is when the wooden station was built, 1856 when it opened. It burnt down in 1943 after a plane crashed on it. The English page ("opened in 1855") was not reopened.
+- R04: the two holes are filled: railway to Besançon 1856, Besançon to Belfort 1 June 1858. R14 Valence to Moirans had no date: opened 9 May 1864.
+- S08 Troyes: the concourse with ticket windows was in the 1857 building; a new passenger building opened in 1912. S14 Auxerre: present building finished 1927. S11 Nevers: works of 2016-2017, latitude 46.98722. S15 Valence: wooden station in 1854; the page itself gives both 1865 and 1866.
+- S07 Clermont-Ferrand: "1946" could not be confirmed; the heritage register says 1942 for the hall and tower and "just after the war" for the wings.
+- S18 Montélimar: 1854 is now the year the building was built (rail operator); the opening date is not confirmed.
+- R01: dates kept, but "by Sens", "by Mâcon" and "by Montélimar" were not on the page. R02: exact dates 24 April 1859 and 1 September 1862 from a regional history page.
+- Not new: S01's architect fact says "Jean-Antoine", the cell "Joseph-Antoine" (sources disagree, see above).
+
+Wikimedia
+- Waited until after midnight Central because of the three refusals on Dec 30. Then 12 pages opened, one at a time, at least 3 minutes apart (06:01-06:35 UTC). The 13th (Montélimar) was refused at 06:37:44 UTC. No Wikimedia page was opened after it, and no copy was used.
+- Pages still to open: Montélimar, Le Creusot (station and town), Clermont-Ferrand, Saint-Étienne, Orléans, the lines Marseille-Ventimiglia, Paris-Bordeaux, Moret-Lyon, Nevers-Chagny, Rognac-Aix, Saint-Germain-des-Fossés-Nîmes, Laroche-Cosne and Valence-Moirans, and Wikisource's Britannica (Toulon, Dijon, Nevers) and American Cyclopaedia (Nevers).
