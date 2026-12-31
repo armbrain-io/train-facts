@@ -1,1 +1,38 @@
 id,field,old value,new value,reason
+RS-152-001,tags,suburban,,no opened source calls the service suburban
+RS-152-004,country,Britain,Ireland,dataset rule: Northern Ireland vehicles are filed under Ireland
+RS-152-006,country,Britain,Ireland,dataset rule: Northern Ireland vehicles are filed under Ireland
+RS-152-009,country,Britain,Ireland,dataset rule: Northern Ireland vehicles are filed under Ireland
+RS-152-010,country,Britain,Ireland,dataset rule: Northern Ireland vehicles are filed under Ireland
+RS-152-011,country,Britain,Ireland,dataset rule: Northern Ireland vehicles are filed under Ireland
+RS-152-012,country,Britain,Ireland,dataset rule: Northern Ireland vehicles are filed under Ireland
+RS-152-003,first_built,,"1951 (No. 20, data table)","same page: table says 1951, text says 1950"
+RS-152-003,first_built,1950 (No. 20),"1950 (No. 20, text); 1951 (same page, data table)",page disagrees with itself; both kept
+RS-152-003,retired,withdrawn completely in 1998 (Isle of Man),"1998 (No. 20, on the Isle of Man)",wording
+RS-152-003,retired,withdrawn completely in 1998 (Isle of Man),"1998 (No. 20, on the Isle of Man)",wording
+RS-152-003,summary,"No. 20 is a Walker Bros. diesel railcar built in 1950 for the County Donegal Railways Joint Committee. It was sold with No. 19 in 1961, last used until 1998, and is stored part-finished at Douglas.","No. 20 is a Walker Bros. diesel railcar built for the County Donegal Railways Joint Committee; its page gives 1950 in the text and 1951 in the table. It was sold with No. 19 in 1961, withdrawn on the Isle of Man in 1998, and is stored part-finished at Douglas.",date disagreement added
+RS-152-004,name,The railcar was intended for commuter services,Railcar 1 last ran in service on 25th November 1965,quote now names the railcar
+RS-152-004,summary,"This petrol railcar was built at Belfast in 1932 for commuter services in what is now Northern Ireland, with 61 seats. It last ran in service in 1965 and is stored at Whitehead.","This petrol railcar was built at Belfast in 1932 for commuter services in Northern Ireland, with 61 seats. It last ran in service in 1965 and is stored at Whitehead.",Northern Ireland already had that name in 1932
+RS-152-006,price_new,,£5000 each (first two railmotors),added from the opened page
+RS-152-006,price_new,,£5000 each (first two railmotors),price printed on the page
+RS-152-006,known_faults,engine portions overworked; The locomotive portions of the railmotors were overworked,engine portions overworked by First World War traffic; The locomotive portions of the railmotors were overworked by the traffic effects of the First World War.,quote completed
+RS-152-006,known_faults,engine portions overworked,engine portions overworked by First World War traffic,value completed
+RS-152-007,retired,,back in 1974 as 6111,1974 part of the row had no quote
+RS-152-008,railroad,Railbuses were introduced to the Dundalk-Enniskillen line in 1934,the GNR(I) pioneered the use of railcars and railbuses in the 1930s.,quote now names the company
+RS-152-008,known_faults,smaller capacity than most of the railcars,,smaller capacity is not a fault in the source
+RS-152-008,survivors_today,,"one GNR(I) railbus at the Ulster Folk & Transport Museum, Cultra (county survey; page checked 2026-12-31)",added from the opened page
+RS-152-008,survivors_today,,"one GNR(I) railbus at the Ulster Folk & Transport Museum, Cultra (county survey; page checked 2026-12-31)",stated in the survey
+RS-152-008,tags,,preserved,survey states one is preserved
+RS-152-009,first_built,,1974/75 (first batch placed in operation),added from the opened page
+RS-152-009,first_built,,1974/75 (first batch placed in operation),stated in the factsheet
+RS-152-010,summary,"Nine three-car sets were built between 1985 and 1987 for Northern Ireland Railways, reusing engines and electrical gear from the 70 class. No. 458 is the only survivor and is at Downpatrick.","Nine three-car sets were built between 1985 and 1987 for Northern Ireland Railways, reusing engines and electrical gear from the 70 class; one source gives 227 passengers a set, while the seats listed for No. 458 add up to 184. No. 458 is the only survivor and is at Downpatrick.",capacity disagreement added
+RS-152-013,fuel_or_current,The Howth Junction to Howth section of overhead line was energised,the Howth Junction to Howth section of overhead line was energised,literal case
+RS-152-016,railroad,,Iarnród Éireann (Irish Rail),old quote did not name the company
+RS-152-016,number_built,,"27 vehicles: 12 two-car units, 2 single cars and 1 spare",added from the opened page
+RS-152-016,number_built,,"27 vehicles: 12 two-car units, 2 single cars and 1 spare",operator's FOI pack
+RS-152-016,number_built,,"27 vehicles: 12 two-car units, 2 single cars and 1 spare",added from the opened page
+RS-152-016,first_built,,1998 (supplied),added from the opened page
+RS-152-016,first_built,,1998 (supplied),operator's FOI pack
+RS-152-016,survivors_today,,scrapping of the fleet approved August 2023,added from the opened page
+RS-152-016,survivors_today,No. 2751 at Maam Cross (checked 2026-12-31),No. 2751 at Maam Cross; scrapping of the rest approved August 2023 (checked 2026-12-31),operator's FOI pack
+RS-152-016,summary,"GEC Alsthom built these railcars in Spain, and No. 2751 entered service in Ireland in 1999. It was withdrawn in 2012 and is now at Maam Cross.","GEC Alsthom built these railcars in Spain; the operator lists 27 vehicles, supplied in 1998. No. 2751 entered service in 1999, was withdrawn in 2012 and is now at Maam Cross, while scrapping of the fleet was approved in 2023.",new sourced facts
