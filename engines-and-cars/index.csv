@@ -4531,3 +4531,27 @@ RS-155-021,East Boston Tunnel car (No. 1 and No. 2 cars),Blue Line No. 1 cars; M
 RS-155-022,WMATA 2000-series,Metro 2000-series; Breda 2000-series,155,railcar and multiple unit,United States,"Metro (Washington, WMATA)",,,,passenger,0,no,no,batch-155.csv
 RS-155-023,MARTA CQ400,Stadler METRO for MARTA; CQ400,155,railcar and multiple unit,United States,MARTA (Atlanta),,TTMMMMMMMMMMMMTT,4 ft 8.5 in,passenger; standard-gauge,0,no,no,batch-155.csv
 RS-155-024,Miami Metrorail married pair by Hitachi,Hitachi Miami-Dade County metro car,155,railcar and multiple unit,United States,Miami Metrorail (Miami-Dade County),2010s,,1435 mm,passenger; standard-gauge,0,no,no,batch-155.csv
+RS-156-001,Metro de Santiago NS-16,NS16; NS 16,156,railcar and multiple unit,Chile,Metro de Santiago,,,,passenger,0,no,no,batch-156.csv
+RS-156-002,Mexico City Metro MP-68,MP68; MP-68 R93; MP-68 R96C,156,railcar and multiple unit,Mexico,"Mexico City Metro, Line 1",1960s,,,passenger,0,no,no,batch-156.csv
+RS-156-003,Mexico City Metro NM-79,NM79,156,railcar and multiple unit,Mexico,"Mexico City Metro, Line 3 (and others)",1970s,,,passenger,0,no,no,batch-156.csv
+RS-156-004,Mexico City Metro FE-10,FE10,156,railcar and multiple unit,Mexico,"Mexico City Metro, Line 12",2010s,,,passenger,0,no,no,batch-156.csv
+RS-156-005,Alstom Metropolis train for Panama Metro Line 1,Metropolis Panama Line 1,156,railcar and multiple unit,Panama,"Panama Metro, Line 1",,,,passenger,0,no,no,batch-156.csv
+RS-156-006,Alstom Metropolis train for Panama Metro Line 2,Metropolis Panama Line 2,156,railcar and multiple unit,Panama,"Panama Metro, Line 2",,,,passenger,0,no,no,batch-156.csv
+RS-156-007,Alstom Metropolis train for Santo Domingo Metro Line 2,Metropolis Santo Domingo Line 2,156,railcar and multiple unit,Dominican Republic,"Santo Domingo Metro, Line 2",,,,passenger,0,no,no,batch-156.csv
+RS-156-008,Medellín Metro first-generation train (MAN),MAN Medellín,156,railcar and multiple unit,Colombia,Metro de Medellín,,,,passenger,0,no,no,batch-156.csv
+RS-156-009,Medellín Metro second-generation train (CAF),CAF Medellín,156,railcar and multiple unit,Colombia,Metro de Medellín,,,,passenger,0,no,no,batch-156.csv
+RS-156-010,Tren Urbano metro car (Siemens),San Juan metro car,156,railcar and multiple unit,Puerto Rico,"Tren Urbano, San Juan",,,"1,435mm",passenger; standard-gauge,1,no,no,batch-156.csv
+RS-156-011,Addis Ababa light rail vehicle (CNR Changchun),Addis Ababa LRV; CRRC Changchun Addis Ababa tram,156,railcar and multiple unit,Ethiopia,Addis Ababa Light Rail,,,,passenger,1,no,no,batch-156.csv
+RS-156-012,Buenos Aires Subte Line A La Brugeoise car,La Brugeoise et Nicaise,156,railcar and multiple unit,Argentina,"Subte de Buenos Aires, Line A",,,,passenger; preserved,1,no,no,batch-156.csv
+RS-156-013,Lima Metro Line 1 MB-300 (AnsaldoBreda),MB300; Tren Eléctrico MB-300,156,railcar and multiple unit,Peru,"Lima Metro, Line 1 (Tren Eléctrico)",,,,passenger,0,no,no,batch-156.csv
+RS-156-014,Hitachi monorail train for Panama Metro Line 3,Panama Line 3 monorail,156,railcar and multiple unit,Panama,"Metro de Panamá, Line 3",,,,passenger,0,no,no,batch-156.csv
+RS-156-015,Cairo Monorail Innovia 300,Innovia Monorail 300 Cairo; Bombardier Innovia 300 Cairo,156,railcar and multiple unit,Egypt,Cairo Monorail,,,,passenger,0,no,no,batch-156.csv
+RS-156-016,São Paulo Line 15 Innovia 300 monorail train,Bombardier Innovia Monorail 300 São Paulo,156,railcar and multiple unit,Brazil,"São Paulo Metro, Line 15-Prata (monorail)",,,,passenger,0,no,no,batch-156.csv
+RS-156-017,São Paulo Line 17 BYD monorail train,BYD SkyRail São Paulo,156,railcar and multiple unit,Brazil,"São Paulo Metro, Line 17-Gold (monorail)",,,,passenger,0,no,no,batch-156.csv
+RS-156-018,São Paulo Metro Line 4 train (Hyundai Rotem),ViaQuatro Line 4 train,156,railcar and multiple unit,Brazil,"São Paulo Metro, Line 4",,,"1,600mm",passenger; broad-gauge,0,no,no,batch-156.csv
+RS-156-019,Salvador Metro train (Hyundai Rotem),Metrô de Salvador TUE,156,railcar and multiple unit,Brazil,"Salvador Metro, Bahia",,,standard gauge,passenger; standard-gauge,0,no,no,batch-156.csv
+RS-156-020,Bogotá Metro Line 1 train (CRRC),Metro de Bogotá tren CRRC,156,railcar and multiple unit,Colombia,"Bogotá Metro, Line 1",,,,passenger,0,no,no,batch-156.csv
+RS-156-021,Alstom Metropolis train for Guadalajara Line 3,Metropolis Guadalajara; Siteur Line 3 train,156,railcar and multiple unit,Mexico,"Guadalajara Light Rail, Line 3",,,,passenger,0,no,no,batch-156.csv
+RS-156-022,Cairo Metro Line 2 train,Cairo Metro second line stock,156,railcar and multiple unit,Egypt,"Cairo Metro, Line 2",,,,passenger,0,no,no,batch-156.csv
+RS-156-023,Abuja Light Rail train (CRRC),Abuja Rail Mass Transit train,156,railcar and multiple unit,Nigeria,Abuja Light Rail,,,standard gauge,passenger; standard-gauge,0,no,no,batch-156.csv
+RS-156-024,Lagos Red Line diesel multiple unit (CRRC Dalian),LRMT Red Line DMU,156,railcar and multiple unit,Nigeria,"Lagos metro, Red Line",,,,passenger,0,no,no,batch-156.csv

@@ -1,1 +1,52 @@
 id,field,old value,new value,reason
+RS-157-001,other_names,C381,,no opened page shows it
+RS-157-001,other_names,381型,,no opened page shows it
+RS-157-001,other_names,Taipei Metro Type 381,,no opened page shows it
+RS-157-002,other_names,C151A,,no opened page shows it
+RS-157-002,other_names,Kawasaki-CSR Sifang C151A,,no opened page shows it
+RS-157-009,other_names,C951,,no opened page shows it
+RS-157-009,other_names,C951A,,no opened page shows it
+RS-157-009,other_names,Bombardier Movia C951,,no opened page shows it
+RS-157-003,first_built,deliveries scheduled from 2015,first train in service April 2017,operator gives the actual start; earlier value was only a schedule
+RS-157-003,first_built (fact),,first train in service April 2017,fact added from opened page
+RS-157-003,number_built,"132 cars, 22 six-car trains (2012 order only)","132 cars, 22 six-car trains (2012 order); 45 trains of the class delivered by 2018",operator counts 45 trains of class C151B
+RS-157-003,number_built (fact),,"132 cars, 22 six-car trains (2012 order); 45 trains of the class delivered by 2018",fact added from opened page
+RS-157-003,summary,"Kawasaki and Sifang won a 17.7 billion yen contract in 2012 for 132 cars, or 22 six-car trains, for Singapore. Each car is 23.5 m long and the trains take 750 V DC from a third rail.","Kawasaki and Sifang won a 17.7 billion yen contract in 2012 for 132 cars, or 22 six-car trains, for Singapore. The first train ran in April 2017, and the operator counted 45 trains of the class in 2018.",matches facts
+RS-157-004,number_built (fact),,"72 cars, 12 six-car trains (this order)",fact added from opened page
+RS-157-007,capacity,"207 passengers in an end car, 48 of them seated; 216 in a middle car, 56 seated","207 passengers in a driving (DM) car, 48 of them seated; 216 in a middle car, 56 seated","the other end car carries baggage, so ""an end car"" was too broad"
+RS-157-008,other_names,Bombardier Movia R151,,no opened page shows it
+RS-157-008,name (fact),,Movia six-car train for the North-South and East-West lines,fact added from opened page
+RS-157-011,top_speed,,design: 80 km/h,added from the cited page
+RS-157-011,top_speed (fact),,design: 80 km/h,fact added from opened page
+RS-157-013,maker (fact),,Hyundai Rotem (supplied through a Marubeni-led consortium),fact added from opened page
+RS-157-014,number_built (quote),Number of train sets:,Number of train sets: 49,quote was a row label only
+RS-157-014,top_speed (quote),Maximum speed (km/hour),Maximum speed (km/hour) 100,quote was a row label only
+RS-157-014,capacity (quote),Passenger capacity per train:,"Passenger capacity per train: 1,204",quote was a row label only
+RS-157-014,number_built (fact),,49 four-car trains,fact added from opened page
+RS-157-016,other_names,ERL Equator,,no opened page shows it
+RS-157-017,other_names,S-Train,,no opened page shows it
+RS-157-017,other_names,South Island Line CNR Changchun EMU,,no opened page shows it
+RS-157-017,first_built,,"in service from December 28, 2016","added from the cited page; service start, not a build date"
+RS-157-017,first_built (fact),,"in service from December 28, 2016",fact added from opened page
+RS-157-017,summary,CRRC Changchun made ten driverless three-car trains for Hong Kong's South Island Line. The trains run on the MTR network.,"CRRC Changchun made ten driverless three-car trains for Hong Kong's South Island Line. They began running on December 28, 2016.",matches facts
+RS-157-019,other_names,EMU-A,,no opened page shows it
+RS-157-019,other_names,BTS Siemens Modular Metro,,no opened page shows it
+RS-157-019,summary,"Siemens supplied 35 three-car trains for Bangkok's elevated Skytrain, which opened in 1999. The operator now runs them as four-car trains 86.6 m long.","Siemens supplied 35 three-car trains for Bangkok's elevated Skytrain, which was handed over in 1999. All 35 were later made up to four cars, giving a train 86.6 m long.","source says handed over, not opened; ""now"" undated"
+RS-157-020,fuel_or_current (quote),Electrification comprises a 750 V DC third rail,"Supply voltage 750 V DC, third rail",literal line seen on the page
+RS-157-020,wheel_arrangement,,Bo'Bo'+2'2'+Bo'Bo' (three-car train),added from the cited page
+RS-157-020,wheel_arrangement (fact),,Bo'Bo'+2'2'+Bo'Bo' (three-car train),fact added from opened page
+RS-157-021,country (quote),The 34.5 km Pink Line has 30 stations,will run on Bangkok’s new Metropolitan Rapid Transit (MRT) Pink and Yellow Lines,old quote not found literally
+RS-157-021,railroad (quote),The 34.5 km Pink Line has 30 stations,will run on Bangkok’s new Metropolitan Rapid Transit (MRT) Pink and Yellow Lines,old quote not found literally
+RS-157-021,first_built,first vehicles presented October 2020,"first vehicles delivered, announced October 2, 2020",reworded to what the page says
+RS-157-021,first_built (quote),72 four-car INNOVIA monorail 300 trains,has celebrated the delivery of the first state-of-the-art BOMBARDIER INNOVIA monorail 300 vehicles,old quote did not support the field
+RS-157-021,top_speed,design: 80 km/h (able to operate at up to),up to 80 km/h (able to run at),source does not say design speed
+RS-157-021,maker (fact),,"CRRC Puzhen Bombardier joint venture, later CRRC Puzhen Alstom",fact added from opened page
+RS-157-022,other_names,Purple Line J-TREC sustina,,no opened page shows it
+RS-157-023,first_built,first train in service 6 May 2016,a new train in service 6 May 2016,"source says ""a new train"""
+RS-157-023,price_new,around 540 million yuan (US$87 million) for 48 vehicles (2014 contract),around 540 million yuan (US$87 million) for 48 vehicles (2014 contract); also given as 3.8 billion pesos,second source
+RS-157-023,price_new (fact),,around 540 million yuan (US$87 million) for 48 vehicles (2014 contract); also given as 3.8 billion pesos,fact added from opened page
+RS-157-023,weight,,"49.7 metric tons (one vehicle, as reported in 2018; contract limit 46.4)",added
+RS-157-023,weight (fact),,"49.7 metric tons (one vehicle, as reported in 2018; contract limit 46.4)",fact added from opened page
+RS-157-023,known_faults,,over the allowed weight; compatibility problems with maintenance facilities and signaling (2018),added
+RS-157-023,known_faults (fact),,over the allowed weight; compatibility problems with maintenance facilities and signaling (2018),fact added from opened page
+RS-157-023,summary,CRRC Dalian won a contract in June 2014 worth around 540 million yuan for 48 light rail vehicles for Manila's MRT Line 3. The first new train ran on 6 May 2016.,"CRRC Dalian won a contract in June 2014 for 48 light rail vehicles for Manila's MRT Line 3, and a new train ran on 6 May 2016. A senator's 2018 release said they were over the allowed weight and had compatibility problems.",matches facts
