@@ -26,3 +26,7 @@
 ## Gaps
 
 Railway staff pay for all three countries, and everyday prices for Turkey and Siam, are still missing for 1890 to 1950.
+- The checker opened the title page: Jerusalem, 1945, second edition.
+
+## After the check
+- 63 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

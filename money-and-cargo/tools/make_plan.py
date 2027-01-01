@@ -536,6 +536,7 @@ EXTRA += [
     ("France and Belgium", "1900", "1949", "thin decades: accounts, fares, freight, pay and coal from open official and consular reports"),
     ("Italy", "1878", "1910", "thin 1880s and 1890s: accounts, shipments, fares, freight, pay and coal from railway journal reports"),
     ("Egypt, Turkey and Siam", "1890", "1950", "missing railway pay and everyday prices from consular, labor and government reports"),
+    ("Switzerland and Norway", "1878", "1910", "accounts, shipments, fares, freight, staff pay and coal from railway journal reports"),
 ]
 
 for r, a, b, sc in EXTRA:
