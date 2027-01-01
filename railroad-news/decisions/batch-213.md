@@ -39,3 +39,5 @@
 - A fact row with an empty quote means the detail was in the page but no exact sentence was captured. Latitude and longitude are left blank.
 - "Museum" pages here include the museum's own magazine, papers and collection stories.
 - Sites or pages that did not open are named in museums/checklist-D.csv. No site showed a bot check. "robots.txt could not be read" pages were not opened.
+
+- 2026-12-31: all 40 records rechecked against reopened sources (33 fixed, 0 removed). Batch marked done.
