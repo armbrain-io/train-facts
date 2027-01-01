@@ -6,7 +6,7 @@
 
 - Archiv für Eisenbahnwesen 1897, the journal of the Prussian Ministry of Public Works (archive.org item bub_gb_08zNAAAAMAAJ). Used: an article on the Danish railway law of April 24, 1896 (printed pages 437 to 444), the review of Danish railways in 1895/96 (pages 820 to 824) and the review of Dutch railways in 1895 (pages 1160 and 1161).
 - Reuse: archive.org marks the item with the Public Domain Mark 1.0. The pages say only "Digitized by Google", with no "Original from" line.
-- The title page was not opened in this batch. The volume year comes from archive.org's item record and from batch 465, which used the same volume.
+- The title page (scan page n4) was opened in the check: volume 20, 1897, Berlin.
 
 ## Choices
 
@@ -38,3 +38,6 @@
 ## Gaps
 
 - No pay, no everyday prices, nothing after 1896 and nothing for the 1850s. The Dutch rows cover only 1894 and 1895.
+
+## After the check
+- 98 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
