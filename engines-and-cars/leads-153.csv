@@ -1,0 +1,8 @@
+link,place,what it may hold,why it matters
+https://www.stadlerrail.com/api/docs/x/38f5ba7c56/20250521_medienmitteilung_rochers-de-naye_en.pdf,Switzerland,"Eight Rochers-de-Naye 800 mm rack trains ordered 2025: 1,320 kW, 35 km/h, 113 seats",Opened; not recorded because they are due only from 2029
+https://www.stadlerrail.com/api/docs/x/4bb3d1b09d/2024_0325_schnellste_zahnradbahn_der_welt_stadler_mgb_de.pdf,Switzerland,MGB ORION trains: 11 plus 25 on order,"Opened; no dimensions, needs an MGB data page"
+https://sammlung.verkehrshaus.ch/de/literature/item/7689/,Switzerland,Documentation on SBB luggage railcar Fe 4/4 18518 of 1928,Class missing from the dataset; page has no dimensions
+https://company.sbb.ch/content/dam/internet/corporate/downloads/de/bahnentwicklung/bahnbetrieb/netzzugang/trassenpreissystem/Fahrtypenkatalog-2026.pdf.sbbdownload.pdf,Switzerland,SBB list of vehicle types,Refused to the fetch tool (client error)
+https://www.stadlerrail.com/api/docs/x/168771b751/fbemu_oebb0525_en.pdf,Austria,ÖBB FLIRT AKKU data sheet,Fetch failed (client error)
+https://blog.niederoesterreichbahnen.at/die-himmelstreppe-guelden-auf-wallfahrt-nach-mariazell/,Austria,Mariazellerbahn Himmelstreppe trains,Site's robots file could not be read
+https://eisenbahnmuseum-heizhaus.com/de/sammlung-forschung/fahrzeuge,Austria,Strasshof vehicle list with more railcars,Not opened; each vehicle has a data table

@@ -58,3 +58,6 @@ RATE-264-041,summary_note (facts),,legal maximum tariff,printed basis quoted fro
 COST-264-001,summary_note (facts),,legal maximum tariff,printed basis quoted from page n146; the summary relied on it without a fact row
 COST-264-002,summary_note (facts),,legal maximum tariff,printed basis quoted from page n146; the summary relied on it without a fact row
 COST-264-003,summary_note (facts),,legal maximum tariff,printed basis quoted from page n146; the summary relied on it without a fact row
+FARE-264-011,exact_quote (distance_converted),"to Jerusalem in 3 hrs. 35 min., for 70 pi. 20 (2nd cl., 25 pi.)",54 M. One train daily to Lydda in 36 min.,second check 450: converted distance now cites the same line as the distance it was converted from
+FARE-264-012,exact_quote (distance_converted),"to Jerusalem in 3 hrs. 35 min., for 70 pi. 20 (2nd cl., 25 pi.)",54 M. One train daily to Lydda in 36 min.,second check 450: converted distance now cites the same line as the distance it was converted from
+FARE-264-013,exact_quote (distance_converted),Return tickets from Yâfa to Jerusalem 95 pi.,54 M. One train daily to Lydda in 36 min.,second check 450: converted distance now cites the same line as the distance it was converted from
