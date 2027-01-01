@@ -479,6 +479,7 @@ EXTRA += [
     ("Argentina, Norway, Japan, Egypt and Serbia", "1880", "1912", "leads in the same German railway journal"),
     ("Worldwide", "1880", "1914", "staff pay tables and tariffs in other journal volumes"),
     ("Mexico", "1880", "1940", "company accounts, cargo and pay from official yearbooks"),
+    ("Mexico", "1896", "1938", "traffic and pay from historical yearbook scans of the statistics office"),
 ]
 
 for r, a, b, sc in EXTRA:

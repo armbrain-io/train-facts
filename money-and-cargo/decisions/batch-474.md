@@ -31,3 +31,6 @@
 
 - No site refused the browser and no human check came up. The word search inside the 1895 book gave a server error.
 - No railway pay or operating cost was found in the pages read, and nothing between 1896 and 1938 was added.
+
+## After the check
+- 104 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
