@@ -40,3 +40,6 @@
 ## Gaps
 
 - One year and one state's report. No freight earnings or rates.
+
+## After the check
+- 109 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
