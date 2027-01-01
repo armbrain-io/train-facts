@@ -32,3 +32,6 @@
 - search.library.wisc.edu: showed "Browser not allowed" and was not used.
 - The word search inside two Google-scanned books (1891 handbook, 1907 Campbell guide) gave a server error.
 - No railway pay, no tonnage by commodity and no fares between named places were found in the pages read.
+
+## After the check
+- 96 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

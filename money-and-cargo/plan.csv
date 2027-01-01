@@ -73,7 +73,7 @@ batch,country_or_region,from_year,to_year,scope,run_order
 072,Canada,1900,1969,thin decades,72
 073,United States,1900,1939,missing wages and fares,73
 074,Unusual cargo worldwide,1830,2026,,74
-075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",514
+075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",515
 076,United States,2000,2026,thin decades,75
 077,Britain,1990,2026,thin decades,76
 078,France,1950,2001,thin decades,77
@@ -513,3 +513,4 @@ batch,country_or_region,from_year,to_year,scope,run_order
 512,Austria,1870,1929,"the thin 1870s, 1900s, 1910s and 1920s: accounts, shipments, fares, freight, pay and coal from railway journal reports",511
 513,Spain,1850,1915,"thin fares, freight rates and shipments from official guides and railway journal reports",512
 514,Mexico,1873,1915,"thin fares, freight rates, shipments and pay from guidebooks, tariffs and official reports",513
+515,Netherlands,1870,1919,"thin 1870s, 1900s and 1910s: fares, freight income, shipments, pay and accounts from railway journal reports",514
