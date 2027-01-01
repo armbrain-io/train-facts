@@ -543,6 +543,7 @@ EXTRA += [
     ("Japan", "1890", "1915", "traffic by cargo, passengers by class, average receipts and accounts from English-language government railway reports"),
     ("Belgium", "1878", "1910", "accounts, shipments, fares, freight, staff pay and coal from railway journal reports"),
     ("Bavaria, Saxony, Wuerttemberg and Baden", "1878", "1906", "German state lines: staff pay, coal and upkeep costs, cargo and accounts from railway journal reports"),
+    ("Australia", "1878", "1906", "the colonies' lines: accounts, cargo, fares, freight, pay and coal from German railway journal reports"),
 ]
 
 for r, a, b, sc in EXTRA:
