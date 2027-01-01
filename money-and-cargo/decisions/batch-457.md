@@ -25,3 +25,6 @@
 ## Gaps
 - Nothing after 1901 and no state commission report: the brief ran to 1916, but one source filled the batch.
 - No hours are printed in these tables, so hours are empty.
+
+## After the check
+- 100 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
