@@ -4623,3 +4623,16 @@ RS-157-021,Innovia Monorail 300 (Bangkok Pink and Yellow lines),Innovia Monorail
 RS-157-022,J-TREC train for the Bangkok MRT Purple Line,MRT Chalong Ratchadham Line train,157,railcar and multiple unit,Thailand,"MRT Purple Line, Bangkok",,,,passenger,1,no,no,batch-157.csv
 RS-157-023,CRRC Dalian light rail vehicle for Manila MRT Line 3,Dalian train; MRT-3 Dalian LRV; CNR Dalian LRV,157,railcar and multiple unit,Philippines,"MRT Line 3, Metro Manila",,,,passenger,0,no,yes,batch-157.csv
 RS-157-024,Seoul Subway Line 5 new train of 2022,서울 지하철 5호선 신조전동차; Seoul Line 5 new train (501-505 first),157,railcar and multiple unit,South Korea,Seoul Subway Line 5,,,,passenger; numerous,0,no,no,batch-157.csv
+RS-159-001,Goldsworthy Mining B class,GML B class; GML 1 and GML 2,159,diesel,Australia,Goldsworthy Mining (GML),1960s,,4 ft 8 1/2 in,goods; industrial; standard-gauge; preserved,0,no,no,batch-159.csv
+RS-159-002,Goldsworthy Mining A class,GML A class; GML 3 to GML 8,159,diesel,Australia,Goldsworthy Mining (GML),,Co-Co,4 ft 8 1/2 in,goods; industrial; standard-gauge,0,no,no,batch-159.csv
+RS-159-003,Hamersley Iron C628 class,C628 class; Alco Century 628 (Hamersley),159,diesel,Australia,Hamersley Iron,,,,goods; industrial,0,no,no,batch-159.csv
+RS-159-004,Alco C636 (Hamersley Iron and Mount Newman Mining),C636 class; Alco Century 636 (Pilbara),159,diesel,Australia,Hamersley Iron; Mount Newman Mining,,,,goods; industrial,0,no,no,batch-159.csv
+RS-159-005,Hamersley Iron C636R class (CE636R),C636R class; CE636R class; Hamersley Iron Pilbara cab rebuild,159,diesel,Australia,Hamersley Iron,,,,goods; industrial,0,no,no,batch-159.csv
+RS-159-006,"Alco M636 (Australian-built, Pilbara ore railways)","M636 class; M-636; Century series M636 (Pilbara); Robe River No. 1712, later 9412",159,diesel,Australia,Cliffs Robe River; Hamersley Iron; Mount Newman Mining,,Co-Co,,goods; industrial; preserved,0,no,no,batch-159.csv
+RS-159-007,Hamersley Iron C415 class,"C415 class; No. 008, later 1000; Alco Century 415 (Hamersley)",159,diesel,Australia,Hamersley Iron,,,,industrial; preserved,0,no,no,batch-159.csv
+RS-159-008,Hamersley Iron C36-7 class,C36-7 class; GE Dash 7 (Hamersley),159,diesel,Australia,Hamersley Iron,,,,goods; industrial,0,no,no,batch-159.csv
+RS-159-009,Mount Newman Mining CM36-7M class,CM36-7M class; Goninan CM36-7M; Mt Newman rebuilt Dash 7,159,diesel,Australia,Mount Newman Mining,,,,industrial,0,no,no,batch-159.csv
+RS-159-011,EMD SD70ACe/LCi (BHP Iron Ore),SD70ACe/LCi; EMD SD70ACe (Pilbara),159,diesel,Australia,BHP Billiton Iron Ore,,,"1,435 mm",goods; industrial; standard-gauge,1,no,yes,batch-159.csv
+RS-159-012,Wabtec AC44C6M (Fortescue),AC44C6M (Fortescue); Fortescue modernised Dash 9; C44-9W rebuild,159,diesel,Australia,Fortescue Metals Group,,,,goods; industrial,0,no,no,batch-159.csv
+RS-159-013,Downer EDI JT42C (Weipa R1005 and R1006),JT42C; R1005 and R1006; Rio Tinto Weipa JT42C,159,diesel,Australia,RTA Weipa (Rio Tinto),2000s,,,industrial,0,no,no,batch-159.csv
+RS-159-014,CRRC Ziyang SDA1,SDA1; CSR SDA1; CRRC SDA1,159,diesel,Australia,SCT Logistics,,,,goods,1,no,no,batch-159.csv
