@@ -35,3 +35,6 @@
 - No freight rates, fares, pay or fuel prices. Page 218 says most companies did not furnish their rates.
 - Only 1881 and 1882 are covered. Other volumes are in leads-523.csv. The 1879 volume in the lead lists the railway statistics only as paper No. 188, outside that volume.
 - One search of the 1885 volume was stopped by the fetch service's own limit; not retried. No site refused access.
+
+## After the check
+- 150 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
