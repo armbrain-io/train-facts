@@ -1,0 +1,11 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-465-001,Romania,Romanian railways (rumänische Eisenbahnen),1894,,"all goods, loaded wagons (beladene Güterwagen)",406670,wagons,,,,,Loaded goods wagons carried on the Romanian railways in 1894: 406670.
+SHIP-465-002,Romania,Romanian railways (rumänische Eisenbahnen),1894,,grain (Getreide),129144,wagons,,,,,"Grain wagons carried on the Romanian railways in 1894: 129144, all destinations."
+SHIP-465-003,Romania,Romanian railways (rumänische Eisenbahnen),1894,,grain (Getreide),91749,wagons,,port stations (Hafenstationen),,,Loaded grain wagons arriving at Romanian port stations in 1894: 91749. Part of all grain wagons for the year.
+SHIP-465-004,Romania,Romanian railways (rumänische Eisenbahnen),1894,,grain (Getreide),20250,wagons,,foreign railways (fremde Linien),,,Grain wagons handed over at the border to foreign railways in 1894: 20250. Part of all grain wagons for the year.
+SHIP-465-005,Romania,Romanian railways (rumänische Eisenbahnen),1895,,"all goods, loaded wagons (beladene Güterwagen)",396364,wagons,,,,,Loaded goods wagons carried on the Romanian railways in 1895: 396364. The journal blames the trade crisis of 1895 for the drop.
+SHIP-465-006,Romania,Romanian railways (rumänische Eisenbahnen),1895,,grain (Getreide),135247,wagons,,,,,"Grain wagons carried on the Romanian railways in 1895: 135247, all destinations."
+SHIP-465-007,Romania,Romanian railways (rumänische Eisenbahnen),1895,,grain (Getreide),101310,wagons,,port stations (Hafenstationen),,,Loaded grain wagons arriving at Romanian port stations in 1895: 101310. Part of all grain wagons for the year.
+SHIP-465-008,Romania,Romanian railways (rumänische Eisenbahnen),1895,,grain (Getreide),13816,wagons,,foreign railways (fremde Linien),,,Grain wagons handed over at the border to foreign railways in 1895: 13816. Part of all grain wagons for the year.
+SHIP-465-009,Romania,Romanian railways (rumänische Eisenbahnen),1895,,all goods (Güter),4612319,tonnes,,,,,"All goods carried on the Romanian railways in 1895: 4,612,319 tonnes."
+SHIP-465-010,Romania,Romanian railways (rumänische Eisenbahnen),1895,,grain by weight (Getreide),1352470,tonnes,,,,,"Grain carried on the Romanian railways in 1895: about 1,352,470 tonnes, which the journal calls three tenths of all goods traffic."
