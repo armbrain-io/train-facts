@@ -43,3 +43,6 @@
 ## Skipped
 
 - No site refused access.
+
+## After the check
+- 144 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
