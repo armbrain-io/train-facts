@@ -520,7 +520,7 @@ EXTRA += [
     ("Spain", "1850", "1915", "thin fares, freight rates and shipments from official guides and railway journal reports"),
     ("Mexico", "1873", "1915", "thin fares, freight rates, shipments and pay from guidebooks, tariffs and official reports"),
     ("Netherlands", "1870", "1919", "thin 1870s, 1900s and 1910s: fares, freight income, shipments, pay and accounts from railway journal reports"),
-    ("Austria, Hungary and the Netherlands", "1908", "1919", "the thin 1910s: accounts, shipments, fares, freight, pay and coal from later volumes of a railway journal"),
+    ("Austria, Hungary and the Netherlands", "1908", "1919", "the thin 1910s: accounts, shipments, fares, freight, pay and coal from later journal volumes and a yearbook"),
 ]
 
 for r, a, b, sc in EXTRA:
