@@ -550,6 +550,7 @@ EXTRA += [
     ("United States", "1870", "1905", "freight rates by commodity and distance, including unusual cargo, from state railroad commission reports"),
     ("India", "1870", "1910", "goods rates and fares by class from period guides, tariff books and rate inquiries"),
     ("Argentina, Cuba, Peru and Colombia", "1870", "1940", "fares, freight rates, railway pay and everyday prices from guidebooks and government commercial reports"),
+    ("Portugal, Spain and Greece", "1878", "1908", "accounts, cargo, average receipts and pay from railway journal reports"),
 ]
 
 for r, a, b, sc in EXTRA:

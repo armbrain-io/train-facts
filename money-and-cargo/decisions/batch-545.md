@@ -5,7 +5,7 @@ Read on page images on January 1, 2027.
 ## Sources
 
 - Reseña histórica de los ferrocarriles del Perú, Ministerio de Fomento, cover dated 1908 (archive.org item reseahistricade01civigoog). Scans cited: n6, n42, n50, n52, n53, n54. Its item record says NOT_IN_COPYRIGHT. The details page says "Book digitized by Google" and names no licence, HathiTrust or "Original from". Google's own front leaf asks people to make non-commercial use of its files; that leaf is on ordinary Google scans, and the item itself carries no such licence.
-- Argentina, a country handbook (item argentinahirst00hirs). The title page prints no date; the library catalogue says 1910. Printed pages 126 to 129 read. NOT_IN_COPYRIGHT, no licence line. Not a Google scan.
+- Argentina, a country handbook (item argentinahirst00hirs). The title page prints no date; the back of it lists the first edition as 1910 and this copy as the sixth impression, 1922. The preface is dated April 22, 1910. The wage table itself has no date, so year is empty. Printed pages 126 to 129 read. NOT_IN_COPYRIGHT, no licence line. Not a Google scan.
 - Commercial Cuba, 1898 (item commercialcubaa00goog). Printed pages 367 and 401 cited. NOT_IN_COPYRIGHT, digitized by Google, no licence line.
 
 ## Choices
@@ -29,3 +29,6 @@ Read on page images on January 1, 2027.
 ## Sites skipped
 
 - Word search failed for two items (Norton's handbook and the Peruvian history), so pages were found by paging. No site refused the browser.
+
+## After the check
+- 135 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
