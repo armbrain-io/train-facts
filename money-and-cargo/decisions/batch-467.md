@@ -20,3 +20,6 @@ Read on January 1, 2027.
 
 ## Not read
 - Year-Books 1947-49 and 1950: the browser could not read them. This is a reading failure, not a refusal. So there are no railway accounts, cargo or pay rows here, and the gap from 1945 to 1963 stays open.
+
+## After the check
+- 87 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
