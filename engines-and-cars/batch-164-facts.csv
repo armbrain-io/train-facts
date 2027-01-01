@@ -9,7 +9,7 @@ RS-164-001,length,7.27 m,m,,https://artsandculture.google.com/asset/wagon-cp-k12
 RS-164-001,what_it_pulled,"carried pigs, goats and sheep",,,https://artsandculture.google.com/asset/wagon-cp-k12/JwEF_t-uTW_FQQ,museum,"for transporting pigs, goats and sheep",
 RS-164-002,name,Sf 1287 service wagon,,,https://artsandculture.google.com/asset/service-wagon-sf-1287/oAGJvyqAjPWI5w,museum,Service Wagon Sf 1287,
 RS-164-002,kind,freight car,,,https://artsandculture.google.com/asset/service-wagon-sf-1287/oAGJvyqAjPWI5w,museum,This is the case with this service wagon for assistance on the line and built in 1891 by the French company,
-RS-164-002,country,Portugal,,,https://artsandculture.google.com/asset/service-wagon-sf-1287/oAGJvyqAjPWI5w,museum,Fundação Museu Nacional Ferroviário,
+RS-164-002,country,Portugal,,,https://artsandculture.google.com/asset/service-wagon-sf-1287/oAGJvyqAjPWI5w,museum,"Entroncamento, Portugal",
 RS-164-002,maker,Désouches David & Cie,,,https://artsandculture.google.com/asset/service-wagon-sf-1287/oAGJvyqAjPWI5w,museum,"Désouches David & Cie., a regular manufacturer of coaches and saloons.",
 RS-164-002,first_built,1891,,1891,https://artsandculture.google.com/asset/service-wagon-sf-1287/oAGJvyqAjPWI5w,museum,built in 1891 by the French company,
 RS-164-002,length,7.83 m,m,,https://artsandculture.google.com/asset/service-wagon-sf-1287/oAGJvyqAjPWI5w,museum,Length 7.83 m,
@@ -77,6 +77,7 @@ RS-164-011,kind,freight car,,,https://vialibre-ffe.com/pdf/10240_pdf_10.pdf,maga
 RS-164-011,country,Spain,,,https://vialibre-ffe.com/pdf/10240_pdf_10.pdf,magazine,"la innovación introducida este año por RENFE, de los vagones con «containers»","the innovation introduced this year by RENFE, of wagons with containers"
 RS-164-011,railroad,RENFE,,,https://vialibre-ffe.com/pdf/10240_pdf_10.pdf,magazine,"la innovación introducida este año por RENFE, de los vagones con «containers»","the innovation introduced this year by RENFE, of wagons with containers"
 RS-164-011,capacity,two containers,,,https://vialibre-ffe.com/pdf/10240_pdf_10.pdf,magazine,Cada vagón lleva dos contenedores.,Each wagon carries two containers.
+RS-164-011,what_it_pulled,carried containers in trial use on RENFE's orange traffic,,,https://vialibre-ffe.com/pdf/10240_pdf_10.pdf,magazine,los doscientos contenedores empleados como vía de ensayo,the two hundred containers used as a trial
 RS-164-012,name,RENFE TT covered hopper wagon (TT 200.951 to 201.130),,,https://museudelferrocarril.org/35museu/pdf/articles/624.pdf,museum,Fueron matriculadas como TT 200.951 a la TT 201.130.,They were registered as TT 200.951 to TT 201.130.
 RS-164-012,kind,freight car,,,https://museudelferrocarril.org/35museu/pdf/articles/624.pdf,museum,que era empleada para el transporte de minerales cuando estaba en servicio.,which was used to carry minerals when in service.
 RS-164-012,country,Spain,,,https://museudelferrocarril.org/35Museu/pdf/7B-189.pdf,museum,"Beasain, Guipúzcoa",
@@ -85,7 +86,7 @@ RS-164-012,maker,CAF,,,https://museudelferrocarril.org/35Museu/pdf/7B-189.pdf,mu
 RS-164-012,first_built,1970 (article),,1970,https://museudelferrocarril.org/35museu/pdf/articles/624.pdf,museum,"una tolva de 1970, en proceso de restauración,","a hopper of 1970, being restored,"
 RS-164-012,first_built,1986 (museum guide),,1986,https://museudelferrocarril.org/35Museu/pdf/7B-189.pdf,museum,1986,
 RS-164-012,number_built,"180 (one lot, article)",,,https://museudelferrocarril.org/35museu/pdf/articles/624.pdf,museum,Pertenece a un lote de 180 tolvas que Renfe recibió dotadas de cubierta basculante,It belongs to a lot of 180 hoppers that Renfe received fitted with a tilting cover
-RS-164-012,number_built,"220 (identical design, museum guide)",,,https://museudelferrocarril.org/35Museu/pdf/7B-189.pdf,museum,Renfe va rebre un total de 220 tremuges d'idèntic disseny,Renfe received a total of 220 hoppers of identical design
+RS-164-012,number_built,"220 (identical design, museum guide)",,,https://museudelferrocarril.org/35Museu/pdf/7B-189.pdf,museum,Renfe va rebre un total de 220 tremuges,Renfe received a total of 220 hoppers of identical design
 RS-164-012,weight,"empty: 24,000 kg",kg,,https://museudelferrocarril.org/35Museu/pdf/7B-189.pdf,museum,24.000 kg,
 RS-164-012,capacity,"maximum load 56,000 kg",kg,,https://museudelferrocarril.org/35Museu/pdf/7B-189.pdf,museum,56.000 kg,
 RS-164-012,capacity,35 cubic metres,m³,,https://museudelferrocarril.org/35Museu/pdf/7B-189.pdf,museum,la capacitat de càrrega es va augmentar fins a 35 m³.,the load capacity was increased to 35 m³.
@@ -137,15 +138,15 @@ RS-164-017,railroad,Renfe Mercancías,,,https://repositorio.comillas.edu/jspui/b
 RS-164-017,maker,TAFESA,,,https://repositorio.comillas.edu/jspui/bitstream/11531/23593/1/TFM000721.pdf,other site,construidos por TAFESA en el año 2009,built by TAFESA in 2009
 RS-164-017,first_built,2009,,2009,https://repositorio.comillas.edu/jspui/bitstream/11531/23593/1/TFM000721.pdf,other site,construidos por TAFESA en el año 2009,built by TAFESA in 2009
 RS-164-017,number_built,50 (series),,,https://repositorio.comillas.edu/jspui/bitstream/11531/23593/1/TFM000721.pdf,other site,La serie está compuesta por 50 vagones,The series is made up of 50 wagons
-RS-164-017,wheel_arrangement,"bogies, type Y21-Pse",,,https://repositorio.comillas.edu/jspui/bitstream/11531/23593/1/TFM000721.pdf,other site,Sus bogies son del tipo Y21-Pse y disponen de válvula de pesada en uno de ellos.,Its bogies are of type Y21-Pse and have a weighing valve on one of them.
+RS-164-017,wheel_arrangement,"bogies, type Y21-Pse",,,https://repositorio.comillas.edu/jspui/bitstream/11531/23593/1/TFM000721.pdf,other site,Sus bogies son del tipo Y21-Pse,Its bogies are of the Y21-Pse type
 RS-164-017,what_it_pulled,carried liquid fuels,,,https://repositorio.comillas.edu/jspui/bitstream/11531/23593/1/TFM000721.pdf,other site,concretamente al transporte de combustibles líquidos,specifically for carrying liquid fuels
 RS-164-018,name,Talleres Alegría Sdggmrss pocket wagon,,,https://www.railvolution.net/news/talleres-alegria-introduces-its-pocket-wagon,magazine,one Talleres Alegría-built pocket wagon (Sdggmrss 32 71 4956 236),
-RS-164-018,kind,freight car,,,https://www.railvolution.net/news/talleres-alegria-introduces-its-pocket-wagon,magazine,has started to present a pocket wagon that is the result of its own development.,
+RS-164-018,kind,freight car,,,https://www.railvolution.net/news/talleres-alegria-introduces-its-pocket-wagon,magazine,a pocket wagon that is the result of its own development,
 RS-164-018,country,Spain,,,https://www.railvolution.net/news/talleres-alegria-introduces-its-pocket-wagon,magazine,"the Spanish manufacturer Talleres Alegría,",
 RS-164-018,railroad,Ermewa (ordering company),,,https://www.railvolution.net/news/talleres-alegria-introduces-its-pocket-wagon,magazine,"Ermewa currently has an order for 50 Talleres Alegría wagons,",
-RS-164-018,maker,"Talleres Alegría, Llanera, Asturias",,,https://www.railvolution.net/news/talleres-alegria-introduces-its-pocket-wagon,magazine,"the Spanish manufacturer Talleres Alegría,",
-RS-164-018,number_built,50 on order for Ermewa (reported late 2023),,,https://www.railvolution.net/news/talleres-alegria-introduces-its-pocket-wagon,magazine,"Ermewa currently has an order for 50 Talleres Alegría wagons,",
-RS-164-018,track_gauge,"1,435 mm or 1,668 mm",mm,,https://www.railvolution.net/news/talleres-alegria-introduces-its-pocket-wagon,magazine,"operating on this gauge as well as on 1,668 mm gauge.",
+RS-164-018,maker,"Talleres Alegría, Llanera, Asturias",,,https://www.railvolution.net/news/talleres-alegria-introduces-its-pocket-wagon,magazine,"the Spanish manufacturer Talleres Alegría, based in Llanera, Asturias",
+RS-164-018,number_built,50 Talleres Alegría wagons on order for Ermewa (reported November 2023),,,https://www.railvolution.net/news/talleres-alegria-introduces-its-pocket-wagon,magazine,Ermewa currently has an order for 50 Talleres Alegría wagons,
+RS-164-018,track_gauge,"1,435 mm or 1,668 mm",mm,,https://www.railvolution.net/news/talleres-alegria-introduces-its-pocket-wagon,magazine,"the wagons must be capable of operating on this gauge as well as on 1,668 mm gauge.",
 RS-164-018,length,34.20 m over buffers,m,,https://www.railvolution.net/news/talleres-alegria-introduces-its-pocket-wagon,magazine,The Talleres Alegría wagon is 34.20 m long over the buffers and has a tare weight of 36.2 t.,
 RS-164-018,weight,tare: 36.2 t,t,,https://www.railvolution.net/news/talleres-alegria-introduces-its-pocket-wagon,magazine,The Talleres Alegría wagon is 34.20 m long over the buffers and has a tare weight of 36.2 t.,
 RS-164-019,name,VTG Sdggmrs T4000 pocket wagon (Iberian version),,,https://www.uirr.com/web-news/vtg-introduces-its-intermodal-pocket-wagons-iberian-peninsula,history society,VTG introduced the Sdggmrs T4000 wagon for this purpose.,
@@ -171,7 +172,7 @@ RS-164-020,length,31 m,m,,https://www.railin.net/en/news/flash/transfesa-complet
 RS-164-020,what_it_pulled,"carried electric cars, vans and small trucks",,,https://www.railin.net/en/news/flash/transfesa-completes-delivery-of-its-new-200-laaers-car-carrier-wagons/,magazine,"allows transportation of various vehicle types, including electric cars, vans, and small trucks.",
 RS-164-021,name,Transfesa Lfqss flat wagon,,,https://repositorio.comillas.edu/jspui/bitstream/11531/12527/1/TFM000373.pdf,other site,Figura 1. Plataforma Lfqss utilizada en los tráficos internacionales. Propietario Transfesa.,Figure 1. Lfqss flat wagon used in international traffic. Owner Transfesa.
 RS-164-021,kind,freight car,,,https://repositorio.comillas.edu/jspui/bitstream/11531/12527/1/TFM000373.pdf,other site,Plataforma Lfqss utilizada en los tráficos internacionales.,Lfqss flat wagon used in international traffic.
-RS-164-021,country,Spain,,,https://repositorio.comillas.edu/jspui/bitstream/11531/12527/1/TFM000373.pdf,other site,Características similares a la plataforma serie Lgs MC/MC3 de Renfe,Features similar to Renfe's Lgs MC/MC3 flat wagon series
+RS-164-021,country,Spain,,,https://iberia.dbcargo.com/rail-es-en/news/transfesa-logistics-celebrates-its-80th-anniversary-13738306,railway company,It thus became one of the only Spanish multinationals.,
 RS-164-021,railroad,Transfesa,,,https://repositorio.comillas.edu/jspui/bitstream/11531/12527/1/TFM000373.pdf,other site,Propietario Transfesa.,Owner Transfesa.
 RS-164-021,wheel_arrangement,2 axles,,,https://repositorio.comillas.edu/jspui/bitstream/11531/12527/1/TFM000373.pdf,other site,Ejes: 2,Axles: 2
 RS-164-021,length,13.86 m over buffers,m,,https://repositorio.comillas.edu/jspui/bitstream/11531/12527/1/TFM000373.pdf,other site,"Longitud entre topes: 13,86m",Length over buffers: 13.86 m
@@ -180,6 +181,6 @@ RS-164-021,capacity,average maximum load 27.85 t,t,,https://repositorio.comillas
 RS-164-021,top_speed,100 km/h (type of speed not stated),km/h,,https://repositorio.comillas.edu/jspui/bitstream/11531/12527/1/TFM000373.pdf,other site,Velocidad: 100 km/h,Speed: 100 km/h
 RS-164-022,name,Transfesa interchangeable-axle wagon,,,https://vialibre-ffe.com/pdf/10240_pdf_10.pdf,magazine,"en vagones de ejes intercambiables, propiedad de TRANSFESA",in interchangeable-axle wagons owned by TRANSFESA
 RS-164-022,kind,freight car,,,https://vialibre-ffe.com/pdf/10240_pdf_10.pdf,magazine,"en vagones de ejes intercambiables, propiedad de TRANSFESA",in interchangeable-axle wagons owned by TRANSFESA
-RS-164-022,country,Spain,,,https://vialibre-ffe.com/pdf/10240_pdf_10.pdf,magazine,"la innovación introducida este año por RENFE, de los vagones con «containers»","the innovation introduced this year by RENFE, of wagons with containers"
+RS-164-022,country,Spain,,,https://iberia.dbcargo.com/rail-es-en/news/transfesa-logistics-celebrates-its-80th-anniversary-13738306,railway company,It thus became one of the only Spanish multinationals.,
 RS-164-022,railroad,Transfesa,,,https://vialibre-ffe.com/pdf/10240_pdf_10.pdf,magazine,"en vagones de ejes intercambiables, propiedad de TRANSFESA",in interchangeable-axle wagons owned by TRANSFESA
-RS-164-022,what_it_pulled,carried most of the rail orange traffic to Europe (late 1960s),,,https://vialibre-ffe.com/pdf/10240_pdf_10.pdf,magazine,"Se viene realizando, en su mayor parte, en vagones de ejes intercambiables, propiedad de TRANSFESA","It is being carried out, for the most part, in interchangeable-axle wagons owned by TRANSFESA"
+RS-164-022,what_it_pulled,carried most of the rail orange traffic to Europe (late 1960s),,,https://vialibre-ffe.com/pdf/10240_pdf_10.pdf,magazine,"se viene realizando, en su mayor parte, en vagones de ejes intercambiables, propiedad de TRANSFESA","It is being carried out, for the most part, in interchangeable-axle wagons owned by TRANSFESA"

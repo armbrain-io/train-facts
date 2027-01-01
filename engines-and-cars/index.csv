@@ -4694,3 +4694,24 @@ RS-161-021,Gredelj At coach,At coach,161,passenger car,Croatia,,1970s,,,passenge
 RS-161-022,Gredelj Bee coach,Bee coach; Putnički vagon 2. razreda Bee,161,passenger car,Croatia,,1980s,,,passenger,0,no,no,batch-161.csv
 RS-161-023,Gredelj Bcee couchette coach,Bcee coach; Putnički kušet vagon 2. razreda,161,passenger car,Croatia,,1980s,,,passenger,0,no,no,batch-161.csv
 RS-161-024,Gredelj WL sleeping car,WL sleeping car; Vagon za spavanje WL,161,passenger car,Croatia,,1980s,,,passenger,0,no,no,batch-161.csv
+RS-162-001,Imperial Coach of Sultan Abdülaziz,Saltanat vagonu; Sultan Abdülaziz's railway coach,162,passenger car,Turkey,,,,,preserved,0,no,no,batch-162.csv
+RS-162-002,Atatürk Carriage of the White Train (Beyaz Tren),Atatürk Vagonu; Beyaz Tren; White Train saloon car,162,passenger car,Turkey,Turkish State Railways (TCDD),1930s,,,preserved,0,no,no,batch-162.csv
+RS-162-003,"Atatürk's 1926 carriage at Alsancak station, Izmir",Atatürk'ün vagonu (1926),162,passenger car,Turkey,,1920s,,,preserved,0,no,no,batch-162.csv
+RS-162-004,TÜRASAŞ Sleeping Coach,Yataklı vagon,162,passenger car,Turkey,,,,1435 mm,passenger; standard-gauge,0,no,no,batch-162.csv
+RS-162-005,TÜRASAŞ VIP (Luxury) Sleeping Coach,Lüks yataklı vagon,162,passenger car,Turkey,,,,1435 mm,passenger; standard-gauge,0,no,no,batch-162.csv
+RS-162-006,TÜRASAŞ Pulman Coach,Pulman vagon,162,passenger car,Turkey,,,,1435 mm,passenger; standard-gauge,0,no,no,batch-162.csv
+RS-162-007,TÜRASAŞ Restaurant Coach,Yemekli vagon,162,passenger car,Turkey,,,,1435 mm,passenger; standard-gauge,0,no,no,batch-162.csv
+RS-162-008,TÜRASAŞ Couchette Coach,Kuşetli vagon,162,passenger car,Turkey,,,,1435 mm,passenger; standard-gauge,0,no,no,batch-162.csv
+RS-162-009,TÜRASAŞ Compartment Coach,Kompartımanlı vagon,162,passenger car,Turkey,,,,1435 mm,passenger; standard-gauge,0,no,no,batch-162.csv
+RS-162-010,SEMAF air-conditioned first-class coach (2012 order),عربات سيماف المكيفة,162,passenger car,Egypt,Egyptian National Railways,,,,passenger,0,no,yes,batch-162.csv
+RS-162-011,SEMAF air-conditioned second-class coach (2012 order),عربات سيماف المكيفة,162,passenger car,Egypt,Egyptian National Railways,,,,passenger,0,no,yes,batch-162.csv
+RS-162-012,SEMAF buffet coach (2012 order),عربة بوفيه سيماف,162,passenger car,Egypt,Egyptian National Railways,,,,passenger,0,no,yes,batch-162.csv
+RS-162-013,SEMAF business-class VIP coach (2012 order),عربة vip سيماف,162,passenger car,Egypt,Egyptian National Railways,,,,passenger,0,no,yes,batch-162.csv
+RS-162-014,TMH air-conditioned first-class coach for Egyptian National Railways,Transmashholding air-conditioned first-class coach for ENR,162,passenger car,Egypt,Egyptian National Railways (ENR),,,,passenger,0,no,yes,batch-162.csv
+RS-162-015,TMH air-conditioned second-class coach for Egyptian National Railways,Transmashholding air-conditioned second-class coach for ENR,162,passenger car,Egypt,Egyptian National Railways (ENR),,,,passenger,0,no,yes,batch-162.csv
+RS-162-016,TMH second-class coach with cafeteria for Egyptian National Railways,Transmashholding second-class coach with cafeteria for ENR; TMH restaurant coach for ENR,162,passenger car,Egypt,Egyptian National Railways (ENR),,,,passenger,0,no,yes,batch-162.csv
+RS-162-017,Palestine Railways saloon No. 98,Saloon coach No. 98; Ben-Gurion's train car; קרון טרקלין מס' 98,162,passenger car,Israel,"Palestine Railways, later Israel Railways",1920s,,,preserved,0,no,no,batch-162.csv
+RS-162-018,Siemens Viaggio Light coach for Israel Railways,Viaggio Low Floor; Viaggio Light ISR; Israel Railways Siemens coach,162,passenger car,Israel,Israel Railways,,,"1,435 mm",passenger; standard-gauge,0,no,no,batch-162.csv
+RS-162-019,Bombardier TWINDEXX Vario double-deck coach for Israel Railways,Israel Railways TWINDEXX Vario; Bombardier Double-deck Coach (Israel); Dosto Israel,162,passenger car,Israel,Israel Railways,,,,passenger; numerous,0,no,yes,batch-162.csv
+RS-162-020,Alstom double-deck coach for Israel Railways (2023 order),Alstom double-deck coach ISR,162,passenger car,Israel,Israel Railways,,,,passenger,0,no,yes,batch-162.csv
+RS-162-021,"Hejaz Railway wooden passenger carriages, Amman",Hejaz Jordan Railway wooden cars; Hijaz Railway carriages,162,passenger car,Jordan,Hejaz Railway (Jordan),,,,preserved,0,no,no,batch-162.csv
