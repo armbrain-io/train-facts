@@ -265,7 +265,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: gnomonic
   - Credit line: gnomonic, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Southern_Pine_Lumber_Co._No._28_at_Rusk_station_on_the_Texas_State_Rail_Road_-_October_2004.jpg>
-  - Saved as: files/08-002-P1 (stories 08-002)
+  - Saved as: files/08-002-P1 (stories 08-002, 188-032)
 - **Palestine Tx Texas State Railroad 20161207.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Steve Groom
@@ -2792,6 +2792,252 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Steve Morgan, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Oregon_Rail_Heritage_Center_with_UP_caboose_in_front_(2016).jpg>
   - Saved as: files/187-005-P1 (stories 187-005)
+- **Cincinnati Union Terminal - RA - 05.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown (Railway Age), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cincinnati_Union_Terminal_-_RA_-_05.jpg>
+  - Saved as: files/187-009-P1 (stories 187-009)
+- **Cincinnati Union Terminal - RA - 17.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown (Railway Age), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cincinnati_Union_Terminal_-_RA_-_17.jpg>
+  - Saved as: files/187-009-P2 (stories 187-009)
+- **Cincinnati Union Terminal - RA - 20.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown (Railway Age), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cincinnati_Union_Terminal_-_RA_-_20.jpg>
+  - Saved as: files/187-009-P3 (stories 187-009)
+- **Union Pacific Railroad Station (Boise Depot).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Chaenzer
+  - Credit line: Chaenzer, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Union_Pacific_Railroad_Station_(Boise_Depot).jpg>
+  - Saved as: files/187-014-P1 (stories 187-014)
+- **Boise Depot.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Wyatt Perry
+  - Credit line: Wyatt Perry, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Boise_Depot.jpg>
+  - Saved as: files/187-014-P2 (stories 187-014)
+- **Steam Into Clouds - Roaring Camp & Big Trees Railroad Train No. 7 - December 2009.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Orin Zebest
+  - Credit line: Orin Zebest, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Steam_Into_Clouds_-_Roaring_Camp_%26_Big_Trees_Railroad_Train_No._7_-_December_2009.jpg>
+  - Saved as: files/187-019-P1 (stories 187-019)
+- **Train & Trestle 'Tween Trees - Roaring Camp & Big Trees Railroad Train No. 7 - December 2009.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Orin Zebest
+  - Credit line: Orin Zebest, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Train_%26_Trestle_'Tween_Trees_-_Roaring_Camp_%26_Big_Trees_Railroad_Train_No._7_-_December_2009.jpg>
+  - Saved as: files/187-019-P2 (stories 187-019)
+- **Valley Railroad 3025 with full train at Essex, November 2016.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Soutrikdd
+  - Credit line: Soutrikdd, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Valley_Railroad_3025_with_full_train_at_Essex,_November_2016.jpg>
+  - Saved as: files/187-023-P1 (stories 187-023)
+- **Valley Railroad 3025 at Essex November 11 2019.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Nathan Dimartino
+  - Credit line: Nathan Dimartino, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Valley_Railroad_3025_at_Essex_November_11_2019.jpg>
+  - Saved as: files/187-023-P2 (stories 187-023)
+- **Kentucky Railway Museum (New Haven, Kentucky, USA) 1.jpg**
+  - License: CC BY 4.0
+  - Rights holder: James St. John
+  - Credit line: James St. John, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Kentucky_Railway_Museum_(New_Haven,_Kentucky,_USA)_1.jpg>
+  - Saved as: files/187-027-P1 (stories 187-027)
+- **Lincoln Heritage Scenic Highway - Kentucky Railway Museum - NARA - 7720053.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: A. E. Crane, U.S. Department of Transportation, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Lincoln_Heritage_Scenic_Highway_-_Kentucky_Railway_Museum_-_NARA_-_7720053.jpg>
+  - Saved as: files/187-027-P2 (stories 187-027)
+- **Edaville train 1966.jpg**
+  - License: CC0
+  - Rights holder: None (public domain)
+  - Credit line: Erector, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Edaville_train_1966.jpg>
+  - Saved as: files/187-028-P1 (stories 187-028)
+- **Edaville USA, South Carver MA.jpg**
+  - License: CC BY 3.0
+  - Rights holder: John Phelan
+  - Credit line: John Phelan, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Edaville_USA,_South_Carver_MA.jpg>
+  - Saved as: files/187-028-P2 (stories 187-028)
+- **SSW 819 at the Arkansas Railroad Museum - May 30, 2025.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Trainsfan13
+  - Credit line: Trainsfan13, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:SSW_819_at_the_Arkansas_Railroad_Museum_-_May_30,_2025.jpg>
+  - Saved as: files/187-036-P1 (stories 187-036, 187-039, 20-012)
+- **Cotton Belt 819 undergoing cosmetic restoration.jpg**
+  - License: CC BY 2.0
+  - Rights holder: tinkerbrad
+  - Credit line: tinkerbrad, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cotton_Belt_819_undergoing_cosmetic_restoration.jpg>
+  - Saved as: files/187-036-P2 (stories 187-036, 187-039)
+- **Yosemite Mountain Sugar Pine Railroad Number 15 Shay Locomotive.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Guywelch2000
+  - Credit line: Guywelch2000, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Yosemite_Mountain_Sugar_Pine_Railroad_Number_15_Shay_Locomotive.jpg>
+  - Saved as: files/188-001-P1 (stories 188-001)
+- **Yosemite Mountain Sugar Pine Railroad 03.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: NearEMPTiness
+  - Credit line: NearEMPTiness, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Yosemite_Mountain_Sugar_Pine_Railroad_03.jpg>
+  - Saved as: files/188-001-P2 (stories 188-001)
+- **Union Pacific EMD DDA40X 6900 Golden Spike Centennial 1969.JPG**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Union Pacific Railroad, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Union_Pacific_EMD_DDA40X_6900_Golden_Spike_Centennial_1969.JPG>
+  - Saved as: files/188-002-P1 (stories 188-002)
+- **Jackson Street Roundhouse.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Elkman
+  - Credit line: Elkman, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Jackson_Street_Roundhouse.jpg>
+  - Saved as: files/188-003-P1 (stories 188-003)
+- **Jackson St. Roundhouse.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Jerry Huddleston
+  - Credit line: Jerry Huddleston, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Jackson_St._Roundhouse.jpg>
+  - Saved as: files/188-003-P2 (stories 188-003)
+- **JacksonStreetShops.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: National Park Service, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:JacksonStreetShops.jpg>
+  - Saved as: files/188-003-P3 (stories 188-003)
+- **Oil Creek & Titusville Railroad crossing Oil Creek.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Niagara
+  - Credit line: Niagara, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Oil_Creek_%26_Titusville_Railroad_crossing_Oil_Creek.jpg>
+  - Saved as: files/188-007-P1 (stories 188-007)
+- **Petroleum Centre train station, June 2024.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Mr. Matté
+  - Credit line: Mr. Matté, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Petroleum_Centre_train_station,_June_2024.jpg>
+  - Saved as: files/188-007-P2 (stories 188-007)
+- **20250502 08 Age of Steam Roundhouse, Sugarcreek, Ohio.jpg**
+  - License: CC BY 4.0
+  - Rights holder: David Wilson
+  - Credit line: David Wilson, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:20250502_08_Age_of_Steam_Roundhouse,_Sugarcreek,_Ohio.jpg>
+  - Saved as: files/188-010-P1 (stories 188-010)
+- **20250502 06 Age of Steam Roundhouse, Sugarcreek, Ohio.jpg**
+  - License: CC BY 4.0
+  - Rights holder: David Wilson
+  - Credit line: David Wilson, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:20250502_06_Age_of_Steam_Roundhouse,_Sugarcreek,_Ohio.jpg>
+  - Saved as: files/188-010-P2 (stories 188-010)
+- **AgeOfSteamRoundhouseJune2021.png** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Alvintrusty
+  - Credit line: Alvintrusty, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:AgeOfSteamRoundhouseJune2021.png>
+  - Saved as: files/188-010-P3 (stories 188-010)
+- **Hocking Valley Railway depot in Canal Winchester.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Nyttend, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hocking_Valley_Railway_depot_in_Canal_Winchester.jpg>
+  - Saved as: files/188-011-P1 (stories 188-011)
+- **HVSRR Depot (88567152).jpg**
+  - License: CC BY 2.0
+  - Rights holder: Don O'Brien
+  - Credit line: Don O'Brien, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:HVSRR_Depot_(88567152).jpg>
+  - Saved as: files/188-012-P1 (stories 188-012)
+- **Monticello Railway Museum 1.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Daniel Schwen
+  - Credit line: Daniel Schwen, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Monticello_Railway_Museum_1.jpg>
+  - Saved as: files/188-017-P1 (stories 188-017)
+- **CUYAHOGA VALLEY LINE STEAM POWERED WEEKEND PASSENGER TRAIN CROSSES THE CUYAHOGA RIVER AT THE DEEP LOCK QUARRY, A PARK... - NARA - 557960.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Frank John Aleksandrowicz, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:CUYAHOGA_VALLEY_LINE_STEAM_POWERED_WEEKEND_PASSENGER_TRAIN_CROSSES_THE_CUYAHOGA_RIVER_AT_THE_DEEP_LOCK_QUARRY,_A_PARK..._-_NARA_-_557960.jpg>
+  - Saved as: files/188-020-P1 (stories 188-020)
+- **CUYAHOGA VALLEY LINE STEAM POWERED WEEKEND EXCURSION TRAIN PASSENGERS AT THE IRA ROAD AND RIVERVIEW ROAD STOP - NARA - 557961.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Frank John Aleksandrowicz, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:CUYAHOGA_VALLEY_LINE_STEAM_POWERED_WEEKEND_EXCURSION_TRAIN_PASSENGERS_AT_THE_IRA_ROAD_AND_RIVERVIEW_ROAD_STOP_-_NARA_-_557961.jpg>
+  - Saved as: files/188-020-P2 (stories 188-020)
+- **STEAM ENGINE AND TRAIN OF THE CUYAHOGA VALLEY LINE WHICH OPERATES WEEKENDS FROM THE CLEVELAND, OHIO, ZOO STATION TO... - NARA - 557956.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Frank John Aleksandrowicz, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:STEAM_ENGINE_AND_TRAIN_OF_THE_CUYAHOGA_VALLEY_LINE_WHICH_OPERATES_WEEKENDS_FROM_THE_CLEVELAND,_OHIO,_ZOO_STATION_TO..._-_NARA_-_557956.jpg>
+  - Saved as: files/188-020-P3 (stories 188-020)
+- **St Paul Pass Tunnel.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Wyked111
+  - Credit line: Wyked111, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:St_Paul_Pass_Tunnel.jpg>
+  - Saved as: files/188-021-P1 (stories 188-021)
+- **Thomas Edison Depot Museum (1).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Oaktree b
+  - Credit line: Oaktree b, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Thomas_Edison_Depot_Museum_(1).jpg>
+  - Saved as: files/188-026-P1 (stories 188-026, 188-027)
+- **Thomas Edison Depot Museum under the Blue Water Bridge, Port Huron, MI.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: PaulG5372
+  - Credit line: PaulG5372, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Thomas_Edison_Depot_Museum_under_the_Blue_Water_Bridge,_Port_Huron,_MI.jpg>
+  - Saved as: files/188-026-P2 (stories 188-026, 188-027)
+- **EtowahDepot.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Jdpaschal
+  - Credit line: Jdpaschal, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:EtowahDepot.jpg>
+  - Saved as: files/188-028-P1 (stories 188-028, 188-029)
+- **Southern Pine Lumber Co. No. 28 on the Texas State Rail Road - May 2007.jpg**
+  - License: CC BY 2.0
+  - Rights holder: M&R Glasgow
+  - Credit line: M&R Glasgow, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Southern_Pine_Lumber_Co._No._28_on_the_Texas_State_Rail_Road_-_May_2007.jpg>
+  - Saved as: files/188-032-P2 (stories 188-032)
+- **Naugatuck Railroad 859.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Emandolfo
+  - Credit line: Emandolfo, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Naugatuck_Railroad_859.jpg>
+  - Saved as: files/188-033-P1 (stories 188-033)
+- **Pioneer Tunnel coal mine (Ashland, Pennsylvania, USA) - December 2012.jpg**
+  - License: CC BY 2.0
+  - Rights holder: James St. John
+  - Credit line: James St. John, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Pioneer_Tunnel_coal_mine_(Ashland,_Pennsylvania,_USA)_-_December_2012.jpg>
+  - Saved as: files/188-036-P1 (stories 188-036)
+- **Pioneer Tunnel entrance in Ashland, PA - May 2024 - 01.jpg**
+  - License: CC0
+  - Rights holder: None (public domain)
+  - Credit line: LostplanetKD73, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Pioneer_Tunnel_entrance_in_Ashland,_PA_-_May_2024_-_01.jpg>
+  - Saved as: files/188-036-P2 (stories 188-036)
+- **Topeka, KS Overland Station (511631948).jpg**
+  - License: CC BY 2.0
+  - Rights holder: Ron Reiring
+  - Credit line: Ron Reiring, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Topeka,_KS_Overland_Station_(511631948).jpg>
+  - Saved as: files/188-037-P1 (stories 188-037)
 - **PSM V12 D284 The best friend 1830.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -3596,12 +3842,6 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Traveler7, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Centennial_Caboose_in_Rogers_Arkansas.JPG>
   - Saved as: files/20-011-P1 (stories 20-011)
-- **SSW 819 at the Arkansas Railroad Museum - May 30, 2025.jpg** **SHARE-ALIKE**
-  - License: CC BY-SA 4.0
-  - Rights holder: Trainsfan13
-  - Credit line: Trainsfan13, CC BY-SA 4.0, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:SSW_819_at_the_Arkansas_Railroad_Museum_-_May_30,_2025.jpg>
-  - Saved as: files/20-012-P1 (stories 20-012)
 - **Elverum1stasjon.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -5984,12 +6224,72 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: F. J. Bandholts, Library of Congress, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Winterset,_Iowa_-_1907.jpg>
   - Saved as: files/24-001-P1 (stories 24-001)
+- **Union Depot, St. Louis.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Boehl and Koenig, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Union_Depot,_St._Louis.jpg>
+  - Saved as: files/24-007-P1 (stories 24-007)
+- **Union Depot, St. Louis, Twelfth and Poplar Streets. Built in 1875 and used until new Union Station erected in 1894.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Union_Depot,_St._Louis,_Twelfth_and_Poplar_Streets._Built_in_1875_and_used_until_new_Union_Station_erected_in_1894.jpg>
+  - Saved as: files/24-007-P2 (stories 24-007)
+- **Sedalia MKT station, May 2019.jpg**
+  - License: CC BY 2.0
+  - Rights holder: MoBikeFed
+  - Credit line: MoBikeFed, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sedalia_MKT_station,_May_2019.jpg>
+  - Saved as: files/24-011-P1 (stories 24-011)
+- **Chicago, Burlington and Quincy Railroad-Creston Station.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Ted Wall, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Chicago,_Burlington_and_Quincy_Railroad-Creston_Station.jpg>
+  - Saved as: files/24-020-P1 (stories 24-020, 24-027)
+- **Chicago, Burlington and Quincy Railroad-Creston Station 2012-09-30.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Gvetterick
+  - Credit line: Gvetterick, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Chicago,_Burlington_and_Quincy_Railroad-Creston_Station_2012-09-30.jpg>
+  - Saved as: files/24-020-P2 (stories 24-020, 24-027)
+- **Nebraska City Burlington depot from SW 1.JPG**
+  - License: CC0
+  - Rights holder: None (public domain)
+  - Credit line: Ammodramus, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Nebraska_City_Burlington_depot_from_SW_1.JPG>
+  - Saved as: files/24-024-P1 (stories 24-024)
+- **Strikers attacking strikebreakers on train during the Brulington 1888.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown (Frank Leslie's newspaper), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Strikers_attacking_strikebreakers_on_train_during_the_Brulington_1888.jpg>
+  - Saved as: files/24-028-P1 (stories 24-028)
 - **Hinckley, Minnesota after the 1894 fire.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Unknown author, Minnesota Historical Society, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Hinckley,_Minnesota_after_the_1894_fire.jpg>
   - Saved as: files/24-030-P1 (stories 24-030, 24-031)
+- **Pullman strikers outside Arcade Building.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown (Pullman Company staff), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Pullman_strikers_outside_Arcade_Building.jpg>
+  - Saved as: files/24-036-P1 (stories 24-036)
+- **Pullman Strike Damage 1894 - Fordham Yard, Illinois.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Pullman_Strike_Damage_1894_-_Fordham_Yard,_Illinois.jpg>
+  - Saved as: files/24-037-P1 (stories 24-037)
+- **Pullman strike guard harpers.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: G. W. Peters from a sketch by G. A. Coffin, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Pullman_strike_guard_harpers.jpg>
+  - Saved as: files/24-037-P2 (stories 24-037)
 - **Pennsylvania Special Pennsylvania Railroad.JPG**
   - License: Public domain
   - Rights holder: Pittsburgh Post Card Publishing
@@ -6188,18 +6488,42 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Thomas Houseworth & Co., Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Winter_view_in_Upper_Cisco._Altitude_5911_feet._Central_Pacific_Railroad,_by_Thomas_Houseworth_%26_Co..jpg>
   - Saved as: files/27-037-P2 (stories 27-037)
+- **Chinese railroad workers near Summit Tunnel, California, 1865–1867.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Alfred A. Hart, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Chinese_railroad_workers_near_Summit_Tunnel,_California,_1865%E2%80%931867.jpg>
+  - Saved as: files/27-040-P1 (stories 27-040)
+- **Chinese railroad workers sierra nevada.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Joseph Becker, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Chinese_railroad_workers_sierra_nevada.jpg>
+  - Saved as: files/27-040-P2 (stories 27-040)
 - **Nevada Historical Marker 30 Reno.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Fleaghar
   - Credit line: Fleaghar, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Nevada_Historical_Marker_30_Reno.jpg>
   - Saved as: files/27-045-P1 (stories 27-045)
+- **Virginia & Truckee Railroad No. 11, Reno. Crown Point Ravine, Gold Hill, NV.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Virginia_%26_Truckee_Railroad_No._11,_Reno._Crown_Point_Ravine,_Gold_Hill,_NV.jpg>
+  - Saved as: files/27-047-P1 (stories 27-047)
 - **Temporary and permanent bridges and Citadel Rock Green River by Andrew J Russell.jpg**
   - License: Public domain
   - Rights holder: Andrew J. Russell (Beinecke Library, Yale University)
   - Credit line: Andrew J. Russell (Beinecke Library, Yale University), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Temporary_and_permanent_bridges_and_Citadel_Rock_Green_River_by_Andrew_J_Russell.jpg>
   - Saved as: files/27-051-P1 (stories 27-051)
+- **East and West Shaking hands at the laying of last rail Union Pacific Railroad.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: A. J. Russell, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:East_and_West_Shaking_hands_at_the_laying_of_last_rail_Union_Pacific_Railroad.jpg>
+  - Saved as: files/27-054-P1 (stories 27-054)
 - **Historic American Buildings Survey, P. Kent Fairbanks, Photographer July 22, 1967 SOUTH (FRONT) ELEVATION. - Staines-Jennings Mansion, 334 West South Temple Street, Salt Lake HABS UTAH,18-SALCI,8-3.tif**
   - License: Public domain
   - Rights holder: P. Kent Fairbanks, Historic American Buildings Survey
@@ -6716,6 +7040,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Andrew Abbott, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Thurso_railway_station_(geograph_6173895).jpg>
   - Saved as: files/34-030-P1 (stories 34-030)
+- **Railway Station, Porth, Rhondda Valley (4641643).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown (Martin Ridley Collection), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Railway_Station,_Porth,_Rhondda_Valley_(4641643).jpg>
+  - Saved as: files/34-034-P1 (stories 34-034)
 - **George's Dock 1897.jpg**
   - License: Public domain
   - Rights holder: Unknown author (Liverpool Record Office)
