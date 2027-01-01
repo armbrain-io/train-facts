@@ -28,3 +28,6 @@
 - Colorado Springs & Cripple Creek general officers: printed pay and average do not agree.
 - Florence & Cripple Creek and Midland Terminal (n320): nearly the same daily averages as the Colorado Springs & Cripple Creek. In the leads file.
 - Railroad engineers and brakemen on n329: printed as ranges.
+
+## After the check
+- 93 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

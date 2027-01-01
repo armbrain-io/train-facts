@@ -493,6 +493,7 @@ EXTRA += [
     ("United States", "1830", "1860", "early company and state reports: tariffs, fares, pay and running costs"),
     ("Russia, India and China", "1878", "1912", "cargo by commodity from journal articles and official returns"),
     ("United States", "1870", "1915", "pay by job and prices from other states' labour bureau reports"),
+    ("France, Italy, Spain and Austria-Hungary", "1878", "1912", "cargo by commodity and average rates from journal articles"),
 ]
 
 for r, a, b, sc in EXTRA:
