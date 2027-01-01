@@ -44,3 +44,7 @@
 
 - No site refused access in the browser. The archive.org word search inside the index volume returned an error, and one long archive.org query was refused for its length.
 - After rebuilding with `tools/build.py`, the extra facts must be added again.
+- Two print mismatches the checker noted: ACCT-530-046 is off by 1 lira, and RATE-530-001 prints 0.022 but works out at about 0.027. Both are kept as printed.
+
+## After the check
+- 134 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
