@@ -34,3 +34,6 @@
 - Page 437 (Q 141-152) prints the number of employees and their total pay but no average pay. An average would be our own sum, so no wages rows were made.
 - 1958 to 1969 was not researched: the token limit for the batch was reached. 1882 to 1889 is not in the tables read.
 - No site refused access.
+
+## After the check
+- 126 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
