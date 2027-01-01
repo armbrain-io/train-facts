@@ -1,0 +1,14 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-497-001,United States,,1926,everyday price,Pork chops,39.5,US cents,pound,Average US shop price over 1926; 1913 was 21.0 cents. Monthly prices ran from 36.3 cents (February) to 42.6 cents (October).
+COST-497-002,United States,,1926,everyday price,"Bacon, sliced",50.3,US cents,pound,Average US shop price over 1926; 1913 was 27.0 cents.
+COST-497-003,United States,,1926,everyday price,Hams,38.8,US cents,pound,Average US shop price over 1926; 1913 was 21.3 cents.
+COST-497-004,United States,,1926,everyday price,"Milk, fresh",14.0,US cents,other: quart,Average US shop price over 1926; 1913 was 8.9 cents. Monthly prices ran from 13.8 cents (June and July) to 14.2 cents (January and February and December).
+COST-497-005,United States,,1926,everyday price,Butter,53.1,US cents,pound,Average US shop price over 1926; 1913 was 38.3 cents. Monthly prices ran from 50.0 cents (May) to 59.3 cents (December).
+COST-497-006,United States,,1926,everyday price,Cheese,36.6,US cents,pound,Average US shop price over 1926; 1913 was 22.1 cents.
+COST-497-007,United States,,1926,everyday price,Lard,21.9,US cents,pound,Average US shop price over 1926; 1913 was 15.8 cents.
+COST-497-008,United States,,1926,everyday price,"Eggs, strictly fresh",48.5,US cents,dozen,Average US shop price over 1926; 1913 was 34.5 cents. Monthly prices ran from 38.5 cents (March) to 66.0 cents (November).
+COST-497-009,United States,,1926,everyday price,Bread,9.4,US cents,pound,Average US shop price over 1926; 1913 was 5.6 cents. It was the same on every monthly date.
+COST-497-010,United States,,1926,everyday price,Flour,6.0,US cents,pound,Average US shop price over 1926; 1913 was 3.3 cents.
+COST-497-011,United States,,1926,everyday price,Corn meal,5.1,US cents,pound,Average US shop price over 1926; 1913 was 3.0 cents.
+COST-497-012,United States,,1926,everyday price,Rice,11.6,US cents,pound,Average US shop price over 1926; 1913 was 8.7 cents.
+COST-497-013,United States,,1926,everyday price,Potatoes,4.9,US cents,pound,Average US shop price over 1926; 1913 was 1.7 cents. Monthly prices ran from 3.6 cents (August) to 6.7 cents (April).
