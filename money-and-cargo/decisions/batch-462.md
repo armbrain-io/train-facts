@@ -28,6 +28,9 @@
 - Texas & St. Louis 1883: earnings are printed as 90,000 in one table and 900,000 in another, and expenses are an estimate.
 - Cape Girardeau Southwestern freight rate for 1883: printed 1.38 cents, but the report's own figures give 4.38.
 - St. Louis bridge, terminal and Hannibal Bridge earnings for 1883 (scan page n436): one figure covers several companies.
-- Title pages were not seen. The report years come from the tables and text.
+- Title pages were not seen by the researcher; the checker read the 1882 cover (scan page n8, "for the year ending December 31, 1882"). The report years come from the tables and text.
 - The traffic tables print no totals, so passengers and tons could not be added up.
 - No pay, cost or shipment rows were filed.
+
+## After the check
+- 94 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

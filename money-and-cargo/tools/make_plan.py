@@ -467,6 +467,7 @@ EXTRA += [
     ("British colonies", "1860", "1913", "railway receipts, costs and traffic colony by colony from the colonial abstract"),
     ("United States", "1902", "1916", "daily pay by job in the remaining regions and later years"),
     ("United States", "1870", "1900", "accounts of small lines from state commission tables"),
+    ("United States", "1870", "1910", "railway pay and everyday prices from state labour bureau reports"),
 ]
 
 for r, a, b, sc in EXTRA:
