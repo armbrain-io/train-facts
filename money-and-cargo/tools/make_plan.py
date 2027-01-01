@@ -514,6 +514,7 @@ EXTRA += [
     ("United States", "1919", "1970", "freight by commodity for the years with few cargo rows, from Statistical Abstract and commerce commission tables"),
     ("United States", "1882", "1970", "yearly averages of freight rate per ton-mile, fare per passenger-mile, employee pay and railway income for years not yet covered, from historical statistics"),
     ("Denmark", "1870", "1980", "goods by kind, passengers, average receipts and yearly accounts from railway journal reports"),
+    ("Serbia, Bulgaria, Romania, Uruguay, Egypt and Chile", "1878", "1915", "thin places: accounts, shipments, fares, freight and staff pay from railway journal reports"),
 ]
 
 for r, a, b, sc in EXTRA:

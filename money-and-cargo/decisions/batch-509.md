@@ -35,3 +35,6 @@
 ## Gaps
 
 - No railway pay, no coal cost and no everyday prices: the pages read do not give them. Nothing after March 1907.
+
+## After the check
+- 131 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
