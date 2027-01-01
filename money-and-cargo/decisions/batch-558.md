@@ -42,3 +42,6 @@
 - Victorian Year-Books on archive.org: not opened, because the uploads may copy a site that is off limits.
 - archive.org's search inside a book returned an error, so pages were found from contents lists and page numbers.
 - One archive.org lookup hit the fetch service's own limit. No site refused access.
+
+## After the check
+- 128 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
