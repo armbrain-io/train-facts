@@ -23,3 +23,6 @@ All numbers were read on page images on January 1, 2027.
 ## Gaps
 - Italy and Spain have no rows. The 1905 volume's article on Italy (pages 1030 and 1033 opened) discusses tariffs without figures by cargo, and the 1884 volume's page 469 on Spain gives only line lengths and subsidies.
 - No cargo split for Austria or France was found on the pages opened.
+
+## After the check
+- 91 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
