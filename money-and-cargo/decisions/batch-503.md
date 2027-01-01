@@ -24,3 +24,6 @@
 ## Gaps
 - Nothing for 1884 to 1889, no freight rate by cargo, no pay and no yearly accounts before 1900 from this batch.
 - The 1891 engineering paper on zenodo.org (record 2067293) is marked CC0 there but its pages are stamped all rights reserved by the publisher. Not used.
+
+## After the check
+- 46 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

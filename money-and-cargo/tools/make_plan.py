@@ -508,6 +508,7 @@ EXTRA += [
     ("New Zealand", "1860", "1969", "fares, freight, pay and accounts for the thin 1860s and 1950s, from official yearbooks and early records"),
     ("Netherlands", "1850", "1879", "fares, freight, pay and accounts for the empty decades, from scanned books and company or state reports"),
     ("China", "1870", "1915", "fares, freight, pay and costs for the empty 1870s and 1880s and the early lines, from scanned books and reports"),
+    ("Portugal", "1870", "1949", "the empty 1870s, 1920s and 1940s, from sources other than the Portuguese railway company site"),
 ]
 
 for r, a, b, sc in EXTRA:
