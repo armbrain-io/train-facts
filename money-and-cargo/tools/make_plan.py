@@ -485,6 +485,7 @@ EXTRA += [
     ("United States", "1850", "1900", "tonnage by commodity and line from company and state reports"),
     ("United States", "1870", "1900", "average rates and fares per mile road by road from state tables"),
     ("India", "1900", "1909", "remaining years of the dense railway tables in the 1910 abstract"),
+    ("Japan", "1907", "1936", "cargo, fares and pay from year books and official guides"),
 ]
 
 for r, a, b, sc in EXTRA:

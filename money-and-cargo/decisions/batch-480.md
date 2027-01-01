@@ -24,3 +24,6 @@
 
 ## Sites
 - No site refused the browser.
+
+## After the check
+- 107 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
