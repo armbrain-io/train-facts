@@ -11,7 +11,7 @@ Pages read on January 1, 2027. 85 records: 58 yearly accounts and 27 average rec
 - Earlier batches had no account of the Belgian State railway between 1851 and 1911, so this one table fills most of that gap. 1835 to 1850 is in the same table but outside the batch years.
 - Revenue is the column "Ensemble ou recettes brutes". It includes the share of receipts paid over to concession companies. Operating cost is "Dépenses d'exploitation", without pensions.
 - Net result is "Soldes annuels": the yearly balance after pensions and financial charges. Deficits are printed in their own column without a minus sign; the minus sign is ours.
-- The report's notes: 1903 to 1906 line lengths are corrected figures, 1907 is final, 1908 is provisional.
+- The report's notes: 1903 to 1906 line lengths are corrected figures (1905 is left out, see below), 1907 is final, 1908 is provisional.
 - Average receipts for 1870, 1874, 1880, 1885, 1890, 1896 and 1904 are already in batch 149 and were not repeated.
 
 ## Checks
@@ -22,7 +22,7 @@ Pages read on January 1, 2027. 85 records: 58 yearly accounts and 27 average rec
 
 ## Left out
 
-- Line length of 1887, 1896 and 1908: a digit could not be read for certain.
+- Line length of 1887, 1896, 1905 and 1908: a digit could not be read for certain.
 - Average receipt per passenger for 1865, 1866, 1872, 1879, 1886, 1888, 1900, 1902, 1905 and 1906: 3 and 5 look alike on the scan and nothing read settles which it is.
 
 ## Gaps
@@ -30,3 +30,6 @@ Pages read on January 1, 2027. 85 records: 58 yearly accounts and 27 average rec
 - No France or Italy rows: both already have rows across these years, and the reading limit was used on Belgium.
 - No freight or passenger split by year and no seasonal figures in the tables used.
 - Les chemins de fer de l'État belge (archive.org, 1910) was looked at in its text only; it has network lengths but no yearly accounts.
+
+## After the check
+- 85 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

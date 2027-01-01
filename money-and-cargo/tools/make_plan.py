@@ -474,6 +474,7 @@ EXTRA += [
     ("New Zealand", "1880", "1990", "pay, fares, freight and everyday prices from official yearbooks"),
     ("Canada", "1875", "1975", "pay, accounts and traffic from year books and railway statistics"),
     ("France, Belgium and Italy", "1850", "1914", "company accounts, traffic and average rates from official tables"),
+    ("Netherlands and Denmark", "1850", "1940", "accounts, fares, rates and pay from official statistics"),
 ]
 
 for r, a, b, sc in EXTRA:

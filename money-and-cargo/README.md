@@ -50,3 +50,4 @@ World Bank figures are the official exchange rate, World Development Indicators 
 Figures in the result are rounded half-even to 10 decimal places. A second run writes the same bytes. A ton with no kind stated is 2,000 lb in the United States and Canada, and 2,240 lb in Britain and the former British colonies named in the script, and that assumption is written on the row.
 - Rows cited to the Western Australian Government Gazette of 1898 and 1907: sourced from the Western Australian Legislation website, 1 January 2027.
 - Rows cited to Stats NZ publications use material licensed CC BY 4.0; source Stats NZ. Figures were selected and relabelled for this dataset.
+- Rows cited to lachambre.be are from official parliamentary documents of the Belgian Chamber of Representatives (lachambre.be), which its site says may be freely reproduced.
