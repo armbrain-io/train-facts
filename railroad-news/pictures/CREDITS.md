@@ -1483,7 +1483,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (public domain)
   - Credit line: unknown, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Liverpool_(Engeland),_SFA006011511.jpg>
-  - Saved as: files/153-002-P1 (stories 153-002)
+  - Saved as: files/153-002-P1 (stories 153-002, 35-025)
 - **Motherwell railway station geograph-2171184-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Ben Brooksbank
@@ -1507,13 +1507,13 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Lester Brown
   - Credit line: Lester Brown, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Taff_Vale_Railway_locomotive_no_28_at_Caerphilly_1983.jpg>
-  - Saved as: files/153-008-P1 (stories 153-008)
+  - Saved as: files/153-008-P1 (stories 153-008, 34-035, 34-036)
 - **Heuston Station, Dublin - geograph.org.uk - 375413.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Peter Gerken
   - Credit line: Peter Gerken, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Heuston_Station,_Dublin_-_geograph.org.uk_-_375413.jpg>
-  - Saved as: files/153-011-P1 (stories 153-011, 153-015, 153-016)
+  - Saved as: files/153-011-P1 (stories 153-011, 153-015, 153-016, 38-024)
 - **LNWR engine No.578 DX Class.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -5689,13 +5689,13 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Bahnfrend
   - Credit line: Bahnfrend, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Station_building,_Semarang_Tawang_Station,_2025_(01).jpg>
-  - Saved as: files/213-002-P1 (stories 213-002)
+  - Saved as: files/213-002-P1 (stories 213-002, 76-009)
 - **Semarang Tawang 2019.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Rizal Febri Ardiansyah
   - Credit line: Rizal Febri Ardiansyah, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Semarang_Tawang_2019.jpg>
-  - Saved as: files/213-002-P2 (stories 213-002)
+  - Saved as: files/213-002-P2 (stories 213-002, 76-009)
 - **Milang Railway Station building, South Australia - May 2021.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Philip Mallis
@@ -7136,6 +7136,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Stephen Craven, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Exterior_of_Crystal_Palace_(low_level)_station_-_geograph.org.uk_-_840954.jpg>
   - Saved as: files/35-024-P2 (stories 35-024)
+- **Guarding a great terminus. Euston station occupied by troops during the railway strike.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Guarding_a_great_terminus._Euston_station_occupied_by_troops_during_the_railway_strike.jpg>
+  - Saved as: files/35-025-P2 (stories 35-025)
 - **Locomotive Parade, Rainhill 1980 , 4472 Flying Scotsman - geograph.org.uk - 6874430.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Nigel Thompson
@@ -7520,24 +7526,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: P L Chadwick, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Cavan_^_Leitrim_Railway_Station_(1),_Dromod-Dromad_-_geograph.org.uk_-_2069992.jpg>
   - Saved as: files/38-016-P1 (stories 38-016)
+- **Dublin, Mansion House, Dawson Street - geograph.org.uk - 2506136.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Dr Neil Clifton
+  - Credit line: Dr Neil Clifton, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Dublin,_Mansion_House,_Dawson_Street_-_geograph.org.uk_-_2506136.jpg>
+  - Saved as: files/38-023-P1 (stories 38-023)
+- **Mansion House, Dawson Street - geograph.org.uk - 1582543.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Stephen Sweeney
+  - Credit line: Stephen Sweeney, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Mansion_House,_Dawson_Street_-_geograph.org.uk_-_1582543.jpg>
+  - Saved as: files/38-023-P2 (stories 38-023)
+- **Clifden railway station (site), County Galway (geograph 4635117).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Nigel Thompson
+  - Credit line: Nigel Thompson, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Clifden_railway_station_(site),_County_Galway_(geograph_4635117).jpg>
+  - Saved as: files/38-025-P1 (stories 38-025, 38-028)
 - **Railway bridge, part of the former Galway to Clifden Railway - geograph.org.uk - 1919133.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Rhiannon Kavanagh
   - Credit line: Rhiannon Kavanagh, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Railway_bridge,_part_of_the_former_Galway_to_Clifden_Railway_-_geograph.org.uk_-_1919133.jpg>
-  - Saved as: files/38-027-P1 (stories 38-027)
+  - Saved as: files/38-025-P2 (stories 38-025, 38-027)
 - **Recess-Hotel-Platform-1906-connemaraneighbo00stoniala 0135.jpg**
   - License: Public domain
   - Rights holder: J. Harris Stone
   - Credit line: J. Harris Stone, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Recess-Hotel-Platform-1906-connemaraneighbo00stoniala_0135.jpg>
   - Saved as: files/38-028-P1 (stories 38-028)
-- **Clifden railway station (site), County Galway (geograph 4635117).jpg** **SHARE-ALIKE**
-  - License: CC BY-SA 2.0
-  - Rights holder: Nigel Thompson
-  - Credit line: Nigel Thompson, CC BY-SA 2.0, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Clifden_railway_station_(site),_County_Galway_(geograph_4635117).jpg>
-  - Saved as: files/38-028-P2 (stories 38-028)
 - **Waterford Station, Ireland.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -8054,6 +8072,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Chabe01, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Gare_Montargis_1.jpg>
   - Saved as: files/42-026-P1 (stories 42-026)
+- **28-2-20, grève des cheminots (voies désertes) - btv1b530365668.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Agence Rol, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:28-2-20,_gr%C3%A8ve_des_cheminots_(voies_d%C3%A9sertes)_-_btv1b530365668.jpg>
+  - Saved as: files/42-032-P1 (stories 42-032)
+- **25-2-20, gare de Lyon (grève des cheminots) - btv1b530363368.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Agence Rol, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:25-2-20,_gare_de_Lyon_(gr%C3%A8ve_des_cheminots)_-_btv1b530363368.jpg>
+  - Saved as: files/42-032-P2 (stories 42-032)
+- **28-2-20, grève des cheminots à la gare St Lazare, un groupe d'employés mobilisés - btv1b53036563x.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Agence Rol, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:28-2-20,_gr%C3%A8ve_des_cheminots_%C3%A0_la_gare_St_Lazare,_un_groupe_d'employ%C3%A9s_mobilis%C3%A9s_-_btv1b53036563x.jpg>
+  - Saved as: files/42-032-P3 (stories 42-032)
 - **Adler Originalfoto.jpg**
   - License: Public domain
   - Rights holder: Unknown author
@@ -8306,6 +8342,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Harald Rossa, CC BY-SA 2.5, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:S-Bhf_Messe_Nord_Südzugang.jpg>
   - Saved as: files/44-029-P1 (stories 44-029)
+- **Rath.charlottbg.F 5322.jpg**
+  - License: CC0
+  - Rights holder: None (public domain)
+  - Credit line: Rehse & Co, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Rath.charlottbg.F_5322.jpg>
+  - Saved as: files/44-032-P1 (stories 44-032)
 - **Gare de Zell im Wiesental.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Pehaha
@@ -9050,6 +9092,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Luxamman, CC0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Jauntalbruecke_2024.jpg>
   - Saved as: files/51-021-P3 (stories 51-021)
+- **Bundesarchiv Bild 102-00815, Wien, Streikende Eisenbahner.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0 de
+  - Rights holder: unknown
+  - Credit line: unknown, CC BY-SA 3.0 de, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-00815,_Wien,_Streikende_Eisenbahner.jpg>
+  - Saved as: files/51-023-P1 (stories 51-023)
+- **Bundesarchiv Bild 102-00816, Wien, Streikende Eisenbahner.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0 de
+  - Rights holder: unknown
+  - Credit line: unknown, CC BY-SA 3.0 de, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-00816,_Wien,_Streikende_Eisenbahner.jpg>
+  - Saved as: files/51-023-P2 (stories 51-023)
 - **BfStAntonArlbergBstg.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Global Fish
@@ -9140,6 +9194,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Marion Golsteijn, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Station_d'Eenhonderd_Roe.JPG>
   - Saved as: files/52-008-P3 (stories 52-008)
+- **August Grotegoed - Loods bij het rangeerterrein in de Rietlanden - SA 37910 - Amsterdam Museum.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: August Grotegoed, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:August_Grotegoed_-_Loods_bij_het_rangeerterrein_in_de_Rietlanden_-_SA_37910_-_Amsterdam_Museum.jpg>
+  - Saved as: files/52-009-P1 (stories 52-009)
+- **Tijdens de Spoorwegstaking van 1903 werden militairen ingezet, SFA002018772.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tijdens_de_Spoorwegstaking_van_1903_werden_militairen_ingezet,_SFA002018772.jpg>
+  - Saved as: files/52-011-P1 (stories 52-011)
+- **Spoorwegstaking 6 april 1903, Inventarisnummer NL-HlmNHA 1100 KNA006007932.JPG**
+  - License: CC0
+  - Rights holder: None (public domain)
+  - Credit line: unknown, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Spoorwegstaking_6_april_1903,_Inventarisnummer_NL-HlmNHA_1100_KNA006007932.JPG>
+  - Saved as: files/52-011-P2 (stories 52-011)
+- **Haarlemse deelnemers aan de landelijke spoorwegstaking op het Stationsplein, Inventarisnummer NL-HlmNHA 01256.JPG**
+  - License: CC0
+  - Rights holder: None (public domain)
+  - Credit line: unknown, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Haarlemse_deelnemers_aan_de_landelijke_spoorwegstaking_op_het_Stationsplein,_Inventarisnummer_NL-HlmNHA_01256.JPG>
+  - Saved as: files/52-011-P3 (stories 52-011)
 - **Voormalig station te Leiden.jpg**
   - License: Public domain
   - Rights holder: Hollandsche IJzeren Spoorweg-Maatschappij
@@ -9176,6 +9254,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Steven Lek, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Arnhem_station_2017_3.jpg>
   - Saved as: files/52-016-P2 (stories 52-016)
+- **Spoorwegstaking september 1944.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Spoorwegstaking_september_1944.jpg>
+  - Saved as: files/53-005-P1 (stories 53-005)
+- **Spoorwegstaking Duitse propaganda.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Spoorwegstaking_Duitse_propaganda.jpg>
+  - Saved as: files/53-005-P2 (stories 53-005)
 - **Station Dronten 1.JPG**
   - License: Public domain
   - Rights holder: Maurits90
@@ -9398,6 +9488,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:%E7%94%B2%E6%AD%A6%E9%89%84%E9%81%93%E5%BE%A1%E8%8C%B6%E3%83%8E%E6%B0%B4%E9%A7%85%EF%BC%881905%E5%B9%B4%EF%BC%89.jpg>
   - Saved as: files/56-030-P1 (stories 56-030)
+- **Hibiya Incendiary Incident1.JPG**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hibiya_Incendiary_Incident1.JPG>
+  - Saved as: files/56-031-P1 (stories 56-031)
+- **Hibiya Incendiary Incident2.JPG**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hibiya_Incendiary_Incident2.JPG>
+  - Saved as: files/56-031-P2 (stories 56-031)
+- **Tokyo Tram 1905.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: U.S. Copyright Office deposit, author unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Tokyo_Tram_1905.jpg>
+  - Saved as: files/56-031-P3 (stories 56-031, 56-032)
 - **Aomori Hakkodamaru.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: MaedaAkihiko
@@ -10249,7 +10357,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Queensland State Public Relations Bureau, Photographic Unit (Queensland State Archives)
   - Credit line: Queensland State Public Relations Bureau, Photographic Unit (Queensland State Archives), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Queensland_State_Archives_3384_Building_Stoney_Creek_Bridge_for_the_Cairns_to_Kuranda_Railway_1890.png>
-  - Saved as: files/63-009-P1 (stories 63-009, 63-014)
+  - Saved as: files/63-009-P1 (stories 63-009, 63-011, 63-013, 63-014)
 - **Queensland State Archives 2216 Surprise Creek Bridge CairnsHerberton Railway 1897.png**
   - License: Public domain
   - Rights holder: Queensland Lands Department, Photographic Branch (Queensland State Archives)
@@ -10316,6 +10424,30 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Dbromage, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:DL1_Workshops_Rail_Museum.JPG>
   - Saved as: files/63-025-P1 (stories 63-025)
+- **StateLibQld 1 293807 Railway Strike on St. Patrick's Day, Brisbane, 1948.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:StateLibQld_1_293807_Railway_Strike_on_St._Patrick's_Day,_Brisbane,_1948.jpg>
+  - Saved as: files/63-026-P1 (stories 63-026)
+- **StateLibQld 1 296179 Railway Workers' strike, Brisbane, 1948.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:StateLibQld_1_296179_Railway_Workers'_strike,_Brisbane,_1948.jpg>
+  - Saved as: files/63-026-P2 (stories 63-026, 63-027)
+- **StateLibQld 1 290395 Police in Edward Street during the Railway's Strike, Brisbane, 1948.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:StateLibQld_1_290395_Police_in_Edward_Street_during_the_Railway's_Strike,_Brisbane,_1948.jpg>
+  - Saved as: files/63-027-P1 (stories 63-027)
+- **StateLibQld 2 290399 Crowds and police in Edward Street infront of the Trades Hall during the Railways Strike, Brisbane, 1948.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:StateLibQld_2_290399_Crowds_and_police_in_Edward_Street_infront_of_the_Trades_Hall_during_the_Railways_Strike,_Brisbane,_1948.jpg>
+  - Saved as: files/63-027-P2 (stories 63-027)
 - **ITM3580130 LOCO ARTISTS IMPRESSION DIESEL ELECTRIC LOCOMOTIVE 1200 CLASS Dept No.QSA0672 X2889 L24.jpg**
   - License: CC0
   - Rights holder: None (public domain)
@@ -10706,6 +10838,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Albert Percy Godber, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Auckland_Express_leaving_Wellington;_class_A_Locomotive,_1909_ATLIB_272867.png>
   - Saved as: files/66-007-P1 (stories 66-007)
+- **The Rotorua express leaving Auckland, alongside Customs Street East, 1909. ATLIB 282822.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Albert Percy Godber, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_Rotorua_express_leaving_Auckland,_alongside_Customs_Street_East,_1909._ATLIB_282822.png>
+  - Saved as: files/66-012-P1 (stories 66-012)
 - **Otira Tunnel entrance ATLIB 299399.png**
   - License: Public domain
   - Rights holder: Albert Percy Godber, Alexander Turnbull Library
@@ -10928,12 +11066,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: William Notman, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:QMO&OR_1880_Pont_de_glace_Gravure_&_photo_W._Notman.jpg>
   - Saved as: files/67-029-P2 (stories 67-029)
+- **CPR rail station Winnipeg 1884 (2).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: William McFarlane Notman, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:CPR_rail_station_Winnipeg_1884_(2).jpg>
+  - Saved as: files/67-034-P1 (stories 67-034)
 - **HarbourGraceNL RailwayStation.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Magicpiano
   - Credit line: Magicpiano, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:HarbourGraceNL_RailwayStation.jpg>
   - Saved as: files/67-035-P1 (stories 67-035)
+- **CPR Beavermouth Station 1899.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:CPR_Beavermouth_Station_1899.jpg>
+  - Saved as: files/67-037-P1 (stories 67-037)
 - **Locomotive at Windsor Station circa 1890.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -11066,6 +11216,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Bain News Service, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Station_on_Mexican_National_railway_LCCN2014688842.jpg>
   - Saved as: files/70-023-P1 (stories 70-023)
+- **Estación del Golfo Monterrey 1899.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Reau Campbell, Sonora News Company, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_del_Golfo_Monterrey_1899.jpg>
+  - Saved as: files/70-027-P1 (stories 70-027, 70-033)
 - **Toma aérea de la estación Salina Cruz 04.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: ProtoplasmaKid
@@ -11084,6 +11240,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Fred J. Feldman, Library of Congress, LCCN 91789772, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:U.S._President_William_Taft_and_Mexican_President_Porfirio_D%C3%ADaz,_posed_in_the_Ciudad_Juarez_Customs_House_with_Captain_Archibald_Butt_(left)_and_Colonel_Pablos_Escandon_(right)_LCCN91789772.jpg>
   - Saved as: files/70-039-P1 (stories 70-039)
+- **Ferrocarriles Unidos De Yucatan, No. 39 (14564184943).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: SMU Central University Libraries, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Ferrocarriles_Unidos_De_Yucatan,_No._39_(14564184943).jpg>
+  - Saved as: files/71-011-P1 (stories 71-011)
 - **Tren Maya Estación S. F. Campeche Piso Superior.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Park1996
@@ -11672,6 +11834,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Giorgio Sommer, Rijksmuseum, CC0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:HigiBahn,_RP-F-F80465-B.jpg>
   - Saved as: files/78-004-P1 (stories 78-004)
+- **Strike at the north side of the Gotthard Tunnel near Göschenen, 1875.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Strike_at_the_north_side_of_the_Gotthard_Tunnel_near_G%C3%B6schenen,_1875.jpg>
+  - Saved as: files/78-005-P1 (stories 78-005)
+- **The workers' unrest near Göschenen at the St. Gotthard Tunnel, 1875.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Georg Specht, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:The_workers'_unrest_near_G%C3%B6schenen_at_the_St._Gotthard_Tunnel,_1875.jpg>
+  - Saved as: files/78-005-P2 (stories 78-005)
+- **Works at the St. Gotthard Tunnel, 1875 (Illustrirte Zeitung).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Jakob Adolf Honegger, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Works_at_the_St._Gotthard_Tunnel,_1875_(Illustrirte_Zeitung).jpg>
+  - Saved as: files/78-005-P3 (stories 78-005)
 - **Göschenen Tunnel CH-NB Photoglob-Wehrli EAD-WEHR-14767-B (cropped).webp**
   - License: Public domain
   - Rights holder: Artur Wehrli, Swiss National Library
@@ -11996,6 +12176,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: qwesy qwesy, CC BY 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Diakopto–Kalavryta,_Οδοντωτός_σιδηρόδρομος_Διακοπτού_–_Καλαβρύτων_-_panoramio.jpg>
   - Saved as: files/81-003-P2 (stories 81-003)
+- **Photograph from the aftermath of Grivița strike, February 1933.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Photograph_from_the_aftermath_of_Grivi%C8%9Ba_strike,_February_1933.png>
+  - Saved as: files/81-006-P1 (stories 81-006)
 - **Plavi voz u Pirotu, 1965.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Historical Archive in Pirot
@@ -12224,6 +12410,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Rmolfino, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_ferroviaria_de_Trelew_locomotora.jpg>
   - Saved as: files/82-028-P1 (stories 82-028)
+- **FCCC en Construcción.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:FCCC_en_Construcci%C3%B3n.jpg>
+  - Saved as: files/82-029-P1 (stories 82-029)
 - **Ex Estaciòn Ferroviaria Trelew - Chubut.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Ivalú Henriquez
@@ -12254,6 +12446,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, Museo de la Ciudad de Rosario, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:AR-MCR.FOWM_VX0168.tif>
   - Saved as: files/82-033-P1 (stories 82-033)
+- **Estación-Justo-Daract-FCGSM.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Gustavo9089
+  - Credit line: Gustavo9089, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n-Justo-Daract-FCGSM.jpg>
+  - Saved as: files/83-005-P1 (stories 83-005)
+- **Huelga Ferroviaria 1961.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Huelga_Ferroviaria_1961.jpg>
+  - Saved as: files/83-008-P1 (stories 83-008)
 - **Archivo General de la Nación Argentina 1951 Servicio de té en el tren de lujo a Mar del Plata "El Marplatense".jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -12398,6 +12602,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Dimas E. Soares Ferreira, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Trecho_da_antiga_Estrada_de_Ferro_Oeste_de_Minas.jpg>
   - Saved as: files/84-009-P2 (stories 84-009)
+- **Estação Ferroviária, Jundiaí - SP.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: RenataCanuto
+  - Credit line: RenataCanuto, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Esta%C3%A7%C3%A3o_Ferrovi%C3%A1ria,_Jundia%C3%AD_-_SP.jpg>
+  - Saved as: files/84-010-P1 (stories 84-010, 84-011)
+- **Visão de cima da Estação Ferroviária de Jundiaí - SP.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: RenataCanuto
+  - Credit line: RenataCanuto, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Vis%C3%A3o_de_cima_da_Esta%C3%A7%C3%A3o_Ferrovi%C3%A1ria_de_Jundia%C3%AD_-_SP.jpg>
+  - Saved as: files/84-010-P2 (stories 84-010, 84-011)
 - **Autoridades em Visita ao Trecho Concluído da Ferrovia Madeira-Mamoré - 582, Acervo do Museu Paulista da USP.jpg**
   - License: Public domain
   - Rights holder: Dana B. Merrill, Museu Paulista da USP
