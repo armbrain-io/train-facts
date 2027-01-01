@@ -4148,8 +4148,8 @@ RS-134-020,Uruguay ports locomotive Linke-Hofmann-Lauchhammer No. 2669,LHL 2669;
 RS-134-021,Criollo (No. 11),Criollo; Locomotora Número 11; North Western of Uruguay Railway No. 11,134,steam,Uruguay,North Western Uruguay Railway,,,standard gauge,standard-gauge; one-off; preserved,0,no,no,batch-134.csv
 RS-134-022,La Sortija (No. 85),La Sortija; Locomotora 85,134,steam,Argentina,later Ferrocarriles Argentinos,1910s,,,preserved; mixed-traffic,0,no,no,batch-134.csv
 RS-134-023,Paraguay locomotive No. 60 type (El Inglés),El Inglés; Locomotora 60,134,steam,Paraguay,,1910s,,,preserved,0,no,no,batch-134.csv
-RS-135-001,Copiapó,La Copiapó; Caldera-Copiapó railway locomotive No. 1 (Norris),135,steam,Chile,Caldera to Copiapó railway,1850s,4-4-0,,preserved,0,no,no,batch-135.csv
-RS-135-003,Chilean State Railways Type W (Red Norte),"Type W; Tipo W; Red Norte 2-8-2; Nos. 3501, 3511, 3518, 3525, 3573",135,steam,Chile,"Chilean State Railways, Red Norte; Arica to La Paz railway (No. 3573)",1920s,2-8-2,,preserved,0,no,no,batch-135.csv
+RS-135-001,Copiapó,La Copiapó; Caldera-Copiapó railway locomotive No. 1 (Norris),135,steam,Chile,Caldera to Copiapó railway,1850s,4-4-0,,preserved,1,no,no,batch-135.csv
+RS-135-003,Chilean State Railways Type W (Red Norte),"Type W; Tipo W; Red Norte 2-8-2; Nos. 3501, 3511, 3518, 3525, 3573",135,steam,Chile,"Chilean State Railways, Red Norte; Arica to La Paz railway (No. 3573)",1920s,2-8-2,,preserved,2,yes,no,batch-135.csv
 RS-135-004,FCNC Type Q,Type Q; Tipo Q; FCNC 2-6-0; No. 3223,135,steam,Chile,Chilean Northern Railway Company (FCNC),1910s,2-6-0,,preserved,0,no,no,batch-135.csv
 RS-135-005,Nitrate Railways Beyer-Garratt,Nitrate Railways Garratt; Ferrocarriles Salitreros Beyer-Garratt,135,steam,Chile,Nitrate Railways Co. Ltd.,,,4 ft 8 1/2 in,articulated; standard-gauge,0,no,no,batch-135.csv
 RS-135-006,Antofagasta and Bolivia Railway 4-8-2+2-8-4 Garratt,"FCAB Garratt; Antofagasta (Chili) and Bolivia Railway Garratt; Beyer, Peacock order 11145",135,steam,Chile,Antofagasta and Bolivia Railway (FCAB),,4-8-2+2-8-4,,articulated,0,no,no,batch-135.csv
@@ -4417,6 +4417,30 @@ RS-146-021,NSB Eo restaurant coach of 1953-59 (No. 21255),NSB Eo type 5; Eo 2125
 RS-146-022,Norwegian royal coach of 1962 (NSB No. 24001),NSB Ao-A1K 24001; Kongevogn 24001; JM005316-1,146,passenger car,Norway,NSB,1960s,,standard gauge,standard-gauge; preserved,0,no,no,batch-146.csv
 RS-146-023,NSB Co3c open tourist coach (No. 18149),NSB Bo3c; NSB B22; NSB No. 18149; JM005283,146,passenger car,Norway,NSB,1930s,,,express; passenger; preserved,0,no,no,batch-146.csv
 RS-146-024,Walter Ahlström's private saloon car of 1927,Miljoonavaunu; Million coach; Valtteri heritage train saloon car,146,passenger car,Finland,Private car of Walter Ahlström,1920s,,,preserved; one-off,0,no,no,batch-146.csv
+RS-147-001,NZR Red Cross hospital train car (1915),,147,passenger car,New Zealand,New Zealand Railways (NZR),1910s,,,passenger,0,no,no,batch-147.csv
+RS-147-002,"NZR Main Trunk wooden sleeping carriage (1909, Aa 1060)",Aa 1060,147,passenger car,New Zealand,New Zealand Railways (NZR),1900s,,,passenger; preserved,0,no,no,batch-147.csv
+RS-147-003,NZR centre-balcony 'Gumdigger' carriage (A 255),Gumdigger carriage; A 255; Ea 2568,147,passenger car,New Zealand,New Zealand Railways (NZR),1880s,,,passenger; preserved,0,no,no,batch-147.csv
+RS-147-004,"NZR 47½ ft guard and freight van (F 121 type, 1906-1929)",F 121; 47 ft 6 in guard's van,147,passenger car,New Zealand,New Zealand Railways (NZR),1900s,,,express; goods; preserved,0,no,no,batch-147.csv
+RS-147-005,NZR F class guard's van of 1913 (F 394),F 394; F 285,147,passenger car,New Zealand,New Zealand Railways (NZR),1910s,bogie,,preserved,0,no,no,batch-147.csv
+RS-147-006,"NZR 37 ft 6 in wooden body brake van (F 699, 1964)",F 699; F 2854,147,passenger car,New Zealand,New Zealand Railways (NZR),1960s,,,preserved,0,no,no,batch-147.csv
+RS-147-007,"NZR 50 ft steel-panelled suburban carriage (Addington, 1931)",A 1730; A 50132,147,passenger car,New Zealand,New Zealand Railways (NZR),1930s,,,suburban; preserved,0,no,no,batch-147.csv
+RS-147-008,"NZR enamelled-panel suburban carriage (Aa 1670, 1930)",Aa 1670,147,passenger car,New Zealand,New Zealand Railways (NZR),1920s,,,suburban; preserved,0,no,no,batch-147.csv
+RS-147-009,NZR 50 ft suburban car-van rebuilt in 1969 (AL 1697),AL 1697; AL 50026,147,passenger car,New Zealand,New Zealand Railways (NZR),1930s,,,suburban; preserved,0,no,no,batch-147.csv
+RS-147-010,NZR 50 ft first-class day car of 1935 (A 1819),A 1819,147,passenger car,New Zealand,New Zealand Railways (NZR),1930s,,,passenger; preserved,0,no,no,batch-147.csv
+RS-147-011,"NZR standard North Island 50 ft second-class car (Aa 1783, 1933)",Aa 1783; North Island 50 foot second class car,147,passenger car,New Zealand,New Zealand Railways (NZR),1930s,bogie,,passenger; preserved,0,no,no,batch-147.csv
+RS-147-012,NZR 56 ft carriage rebuilt as a suburban car-van (AL 1917),AL 1917; A 1917,147,passenger car,New Zealand,New Zealand Railways (NZR),1930s,,,suburban; preserved,0,no,no,batch-147.csv
+RS-147-013,Oldbury wooden carriage of 1879 (C 472),C 472,147,passenger car,New Zealand,Glenbrook Vintage Railway (present operator),1870s,,,passenger; preserved,0,no,no,batch-147.csv
+RS-147-014,NZR wooden car-van of 1903 (Af 804),Af 804,147,passenger car,New Zealand,New Zealand Railways (NZR),1900s,,,passenger; preserved,0,no,no,batch-147.csv
+RS-147-015,"NZR Petone carriage of 1900, later car-van (A 382)",A 382; Af 382; Ea 2935,147,passenger car,New Zealand,New Zealand Railways (NZR),1900s,,,passenger; preserved,0,no,no,batch-147.csv
+RS-147-016,NZR bogie carriage rebuilt from two C cars (A 222),A 222,147,passenger car,New Zealand,New Zealand Railways (NZR),1880s,bogie,,passenger; preserved,0,no,no,batch-147.csv
+RS-147-017,NZR car-van B 231 (rebuilt from C 231),B 231; C 231,147,passenger car,New Zealand,New Zealand Railways (NZR),1870s,bogie (as listed),,passenger; preserved,0,no,no,batch-147.csv
+RS-147-018,NZR clerestory gallery car of 1894 (A 47),A 47; Gallery car,147,passenger car,New Zealand,New Zealand Railways (NZR),1890s,bogie,,passenger; preserved,0,no,no,batch-147.csv
+RS-147-019,NZR four-wheel guard's van of 1884 (F 78 and F 79),F 78; F 79,147,passenger car,New Zealand,New Zealand Railways (NZR),1880s,four-wheel,,passenger; preserved,0,no,no,batch-147.csv
+RS-147-020,NZR four-wheel clerestory guard's van of 1893 (F 199),F 199,147,passenger car,New Zealand,New Zealand Railways (NZR),1890s,four-wheel,,preserved,0,no,no,batch-147.csv
+RS-147-021,NZR Fell brake van for the Rewanui Incline (F 624),F 624; Rewanui Incline van; Fell brake van,147,passenger car,New Zealand,New Zealand Railways (NZR),1940s,four-wheel,,goods; mountain; preserved,0,no,no,batch-147.csv
+RS-147-022,NZR steel-panelled bogie guard's van of 1955 (F 634),F 634,147,passenger car,New Zealand,New Zealand Railways (NZR),1950s,bogie,,preserved,0,no,no,batch-147.csv
+RS-147-023,NZR royal car of 1927 for the Duke of York (A 1617),A 1617; Ministerial car,147,passenger car,New Zealand,New Zealand Railways (NZR),1920s,bogie,,passenger; preserved,0,no,no,batch-147.csv
+RS-147-024,NZR Southerner buffet car (AB 3511),AB 3511; Southerner buffet; Endeavour buffet; A 1898,147,passenger car,New Zealand,New Zealand Railways (NZR),1940s,,,passenger; preserved,0,no,no,batch-147.csv
 RS-148-001,NCC 25-ton goods brake van (No. 33),NCC Brake Van 33; LMS (NCC) 25T goods brake van,148,freight car,Ireland,"London, Midland & Scottish Railway (Northern Counties Committee)",,,,goods; preserved,0,no,no,batch-148.csv
 RS-148-002,CIÉ 12t Palvan (No. 26405 type),CIÉ 26405; CIE Palvan; pallet van,148,freight car,Ireland,Córas Iompair Éireann (CIÉ),1960s,,,goods; preserved; numerous,0,no,no,batch-148.csv
 RS-148-003,"GS&WR ballast hopper wagon (Nos. 8314 and 8411, 1902)",GSWR ballast wagon; GSWR 8314 and 8411,148,freight car,Ireland,Great Southern & Western Railway,1900s,,,goods; preserved,0,no,no,batch-148.csv
@@ -4483,6 +4507,74 @@ RS-151-007,"Hydro-Electric Power Commission locomotive, later INCO No. 101",INCO
 RS-151-008,Granduc Mine Mitsubishi 750 hp locomotive,Canada Wide Mines Mitsubishi electrics; Granduc Mine tunnel locomotives,151,electric,Canada,Canada Wide Mines Ltd. (Granduc),1960s,8-wheel,42 in,goods; industrial; narrow-gauge,0,no,no,batch-151.csv
 RS-151-009,Cominco No. 69 Goodman battery-electric mine locomotive,Cominco 69; Sullivan Mine battery locomotive 69,151,electric,Canada,Cominco,,4-wheel,36 in,industrial; narrow-gauge; preserved,0,no,no,batch-151.csv
 RS-151-010,Rossland mines Jeffery-type trolley locomotive (Nos. 34 and 35),Rossland mules; Consolidated Mining & Smelting 34 and 35; Jeffery-type mine locomotive; Jeffrey-type mine locomotive,151,electric,Canada,Rossland consolidated mines,,,narrow gauge (width not stated),industrial; narrow-gauge; preserved,0,no,no,batch-151.csv
+RS-152-001,Drumm battery train,Drumm train; Drumm battery railcars,152,railcar and multiple unit,Ireland,Great Southern Railways,,,,passenger,0,no,no,batch-152.csv
+RS-152-002,County Donegal Railways Railcar 15,CDR Railcar 15; CDRJC No. 15,152,railcar and multiple unit,Ireland,County Donegal Railways,1930s,,,passenger; articulated; preserved,0,no,yes,batch-152.csv
+RS-152-003,County Donegal Railways railcar No. 20 (Nos. 19 and 20 type),CDRJC Nos. 19 and 20; Isle of Man Railway Nos. 19 and 20,152,railcar and multiple unit,Ireland,County Donegal Railways Joint Committee,1950s,,,passenger; preserved,0,no,no,batch-152.csv
+RS-152-004,NCC Railcar No. 1,LMS NCC Railcar 1; RPSI Railcar 1,152,railcar and multiple unit,Ireland,LMS Northern Counties Committee,1930s,,,passenger; suburban; preserved,0,no,no,batch-152.csv
+RS-152-005,"Sligo, Leitrim and Northern Counties Railway diesel railcar of 1947",,152,railcar and multiple unit,Ireland,"Sligo, Leitrim and Northern Counties Railway",1940s,,,passenger,0,no,no,batch-152.csv
+RS-152-006,BCDR Holywood steam railmotor,BCDR steam railmotor; Holywood railmotor; BCDR 72,152,railcar and multiple unit,Ireland,Belfast and County Down Railway,1900s,0-4-0T engine attached to the coach,,passenger; suburban; preserved,0,no,yes,batch-152.csv
+RS-152-007,CIÉ AEC diesel railcar,AEC railcars; CIÉ 2624; CIÉ 6111,152,railcar and multiple unit,Ireland,Córas Iompair Éireann (CIÉ),1950s,,,passenger; preserved,0,no,no,batch-152.csv
+RS-152-008,GNR(I) railbus of 1934,GNR(I) pneumatic-tyred railbus; GNRI railbus,152,railcar and multiple unit,Ireland,Great Northern Railway (Ireland),1930s,road-bus layout with pneumatic tyres working with steel rail tyres,,passenger; preserved,0,no,no,batch-152.csv
+RS-152-009,NIR 80 class,80 class; NIR 80; 80 Class DEMU,152,railcar and multiple unit,Ireland,Northern Ireland Railways,1970s,,,passenger; suburban; preserved,1,no,no,batch-152.csv
+RS-152-010,NIR 450 class (Castle class),Castle class; NIR 450,152,railcar and multiple unit,Ireland,Northern Ireland Railways,,,,passenger,1,no,no,batch-152.csv
+RS-152-011,NIR Class 3000,Class 3000,152,railcar and multiple unit,Ireland,NI Railways (Translink),,,,passenger,1,no,yes,batch-152.csv
+RS-152-012,NIR Class 4000,Class 4000,152,railcar and multiple unit,Ireland,NI Railways (Translink),,,,passenger,0,no,yes,batch-152.csv
+RS-152-013,CIÉ 8100 class DART unit,8100 class; 8300 class (trailers); DART original fleet,152,railcar and multiple unit,Ireland,Córas Iompair Éireann (CIÉ),1980s,,,passenger; suburban,1,no,no,batch-152.csv
+RS-152-014,"Iarnród Éireann 8500, 8510 and 8520 series DART sets",8510 class; 8520 class; 8500/8510/8520 series,152,railcar and multiple unit,Ireland,Iarnród Éireann (DART),2000s,,,passenger; suburban,0,no,no,batch-152.csv
+RS-152-015,Iarnród Éireann 2600 class,IÉ 2600; DC1 and DC2,152,railcar and multiple unit,Ireland,Iarnród Éireann,1990s,,,passenger; suburban,0,no,no,batch-152.csv
+RS-152-016,Iarnród Éireann 2700 class (including single car 2751),2750 class; Spanish Arrow; No. 2751,152,railcar and multiple unit,Ireland,Iarnród Éireann (Irish Rail),1990s,,5 ft 3 in,passenger; preserved,0,no,no,batch-152.csv
+RS-152-017,Iarnród Éireann 2800 class,IÉ 2800,152,railcar and multiple unit,Ireland,Iarnród Éireann,2000s,,,passenger; suburban,1,no,no,batch-152.csv
+RS-152-018,Iarnród Éireann 29000 class,IÉ 29000,152,railcar and multiple unit,Ireland,Iarnród Éireann,2000s,,,passenger; suburban,1,no,no,batch-152.csv
+RS-152-019,Iarnród Éireann 22000 class InterCity Railcar,InterCity Railcar; ICR; Rotem railcar,152,railcar and multiple unit,Ireland,Iarnród Éireann (Irish Rail),2000s,,,passenger; numerous,1,no,yes,batch-152.csv
+RS-152-020,Alstom X'trapolis DART+ train,DART+ fleet; X'trapolis DART; Alstom DART BEMU,152,railcar and multiple unit,Ireland,Iarnród Éireann (Irish Rail),,,,passenger; suburban,0,no,yes,batch-152.csv
+RS-155-001,Northwestern Elevated gate car (No. 24 type),Northwestern Elevated Railroad 24; Chicago gate car,155,railcar and multiple unit,United States,Northwestern Elevated Railroad (Chicago),1890s,,,passenger; preserved,0,no,no,batch-155.csv
+RS-155-002,Northwestern Elevated wood 'L' car (No. 1797 type),Chicago Rapid Transit 1797; Northwestern Elevated 288,155,railcar and multiple unit,United States,"Northwestern Elevated Railroad, later Chicago Rapid Transit",1900s,,,passenger; preserved,0,no,no,batch-155.csv
+RS-155-003,CTA 4000-series,Baldies (early cars); Chicago Rapid Transit 4000-series; CTA 4146; CTA 4410,155,railcar and multiple unit,United States,Chicago Elevated Railway; later Chicago Transit Authority,1910s,,,passenger; preserved,0,no,no,batch-155.csv
+RS-155-004,CTA articulated PCC 'L' train (car 52 type),CTA 52,155,railcar and multiple unit,United States,Chicago Transit Authority,1940s,,,passenger; preserved; articulated,0,no,no,batch-155.csv
+RS-155-005,CTA 6000-series,CTA 6125; PCC 'L' car,155,railcar and multiple unit,United States,Chicago Transit Authority,1950s,,,passenger; preserved; numerous,0,no,no,batch-155.csv
+RS-155-006,CTA single-unit PCC 'L' car (1-50 series),CTA 41; CTA 1-50 series,155,railcar and multiple unit,United States,Chicago Transit Authority,1950s,,,passenger; preserved,0,no,no,batch-155.csv
+RS-155-007,CTA 2000-series (No. 2153 type),CTA 2153; CTA 2154,155,railcar and multiple unit,United States,Chicago Transit Authority,1960s,,,passenger; preserved,0,no,no,batch-155.csv
+RS-155-008,CTA 2200-series (No. 2243 type),CTA 2243; CTA 2244,155,railcar and multiple unit,United States,Chicago Transit Authority,1960s,,,passenger; preserved,0,no,no,batch-155.csv
+RS-155-009,CTA 2400-series,CTA 2433; CTA 2434,155,railcar and multiple unit,United States,Chicago Transit Authority,1970s,,,passenger; preserved; numerous,0,no,no,batch-155.csv
+RS-155-010,R28 subway car,R28; Redbird; NYCTA 7926,155,railcar and multiple unit,United States,New York City Transit Authority,1960s,,,passenger; preserved; numerous,0,no,no,batch-155.csv
+RS-155-011,Broad Street Subway original car (No. 55 type),SEPTA 55; City of Philadelphia 55,155,railcar and multiple unit,United States,"City of Philadelphia, Broad Street Subway; later SEPTA",1920s,,,passenger; preserved,0,no,no,batch-155.csv
+RS-155-012,R110B subway car,R110B,155,railcar and multiple unit,United States,New York City subway (A train),1990s,,,passenger; preserved,0,no,no,batch-155.csv
+RS-155-013,BRT BU elevated car,BU; Brooklyn Union elevated car; BU gate car,155,railcar and multiple unit,United States,BRT (Brooklyn elevated lines),1900s,,,passenger; preserved,0,no,no,batch-155.csv
+RS-155-014,R1 to R9 subway cars (Arnines),R1/9; Arnines; City cars; R1; R4; R6; R7; R9,155,railcar and multiple unit,United States,"Independent Subway (IND), New York",1930s,,,passenger; preserved; numerous,1,no,no,batch-155.csv
+RS-155-015,IRT Lo-V subway car,Lo-V; Low-voltage car; Flivver; Steinway Lo-V; World's Fair Lo-V,155,railcar and multiple unit,United States,"Interborough Rapid Transit (IRT), New York",1910s,,,passenger; preserved; numerous,0,no,no,batch-155.csv
+RS-155-016,BRT/BMT Standard subway car,BMT Standard; AB Standard,155,railcar and multiple unit,United States,"BRT, later BMT (New York)",,,,passenger,0,no,no,batch-155.csv
+RS-155-017,BMT D-Type Triplex,Triplex; D-Type,155,railcar and multiple unit,United States,BMT (New York),,,,passenger; articulated,0,no,no,batch-155.csv
+RS-155-018,MBTA 01400-series,MTA 01400s; MBTA Nos. 01450 and 01455; Cambridge-Dorchester No. 5 cars,155,railcar and multiple unit,United States,"Metropolitan Transit Authority, later MBTA (Boston)",1960s,,,passenger; preserved,0,no,no,batch-155.csv
+RS-155-019,Boston Elevated Series 10 car (Main Line),Main Line Elevated No. 10 car; BERy 0997; MBTA 0997; MBTA 01000,155,railcar and multiple unit,United States,Boston Elevated Railway,1920s,,,passenger; preserved,0,no,no,batch-155.csv
+RS-155-020,Boston Elevated No. 3 steel car (Main Line),Main Line Elevated No. 3 car; BERy 0210; MTA 0210,155,railcar and multiple unit,United States,Boston Elevated Railway (BERy),1900s,,,passenger; preserved,0,no,no,batch-155.csv
+RS-155-021,East Boston Tunnel car (No. 1 and No. 2 cars),Blue Line No. 1 cars; MBTA 0512 and 0513; BERy 0500-0547,155,railcar and multiple unit,United States,Boston Elevated Railway (BERy); later MBTA,1920s,,,passenger; preserved,0,no,no,batch-155.csv
+RS-155-022,WMATA 2000-series,Metro 2000-series; Breda 2000-series,155,railcar and multiple unit,United States,"Metro (Washington, WMATA)",,,,passenger,0,no,no,batch-155.csv
+RS-155-023,MARTA CQ400,Stadler METRO for MARTA; CQ400,155,railcar and multiple unit,United States,MARTA (Atlanta),,TTMMMMMMMMMMMMTT,4 ft 8.5 in,passenger; standard-gauge,0,no,no,batch-155.csv
+RS-155-024,Miami Metrorail married pair by Hitachi,Hitachi Miami-Dade County metro car,155,railcar and multiple unit,United States,Miami Metrorail (Miami-Dade County),2010s,,1435 mm,passenger; standard-gauge,0,no,no,batch-155.csv
+RS-156-001,Metro de Santiago NS-16,NS16; NS 16,156,railcar and multiple unit,Chile,Metro de Santiago,,,,passenger,0,no,no,batch-156.csv
+RS-156-002,Mexico City Metro MP-68,MP68; MP-68 R93; MP-68 R96C,156,railcar and multiple unit,Mexico,"Mexico City Metro, Line 1",1960s,,,passenger,0,no,no,batch-156.csv
+RS-156-003,Mexico City Metro NM-79,NM79,156,railcar and multiple unit,Mexico,"Mexico City Metro, Line 3 (and others)",1970s,,,passenger,0,no,no,batch-156.csv
+RS-156-004,Mexico City Metro FE-10,FE10,156,railcar and multiple unit,Mexico,"Mexico City Metro, Line 12",2010s,,,passenger,0,no,no,batch-156.csv
+RS-156-005,Alstom Metropolis train for Panama Metro Line 1,Metropolis Panama Line 1,156,railcar and multiple unit,Panama,"Panama Metro, Line 1",,,,passenger,0,no,no,batch-156.csv
+RS-156-006,Alstom Metropolis train for Panama Metro Line 2,Metropolis Panama Line 2,156,railcar and multiple unit,Panama,"Panama Metro, Line 2",,,,passenger,0,no,no,batch-156.csv
+RS-156-007,Alstom Metropolis train for Santo Domingo Metro Line 2,Metropolis Santo Domingo Line 2,156,railcar and multiple unit,Dominican Republic,"Santo Domingo Metro, Line 2",,,,passenger,0,no,no,batch-156.csv
+RS-156-008,Medellín Metro first-generation train (MAN),MAN Medellín,156,railcar and multiple unit,Colombia,Metro de Medellín,,,,passenger,0,no,no,batch-156.csv
+RS-156-009,Medellín Metro second-generation train (CAF),CAF Medellín,156,railcar and multiple unit,Colombia,Metro de Medellín,,,,passenger,0,no,no,batch-156.csv
+RS-156-010,Tren Urbano metro car (Siemens),San Juan metro car,156,railcar and multiple unit,Puerto Rico,"Tren Urbano, San Juan",,,"1,435mm",passenger; standard-gauge,1,no,no,batch-156.csv
+RS-156-011,Addis Ababa light rail vehicle (CNR Changchun),Addis Ababa LRV; CRRC Changchun Addis Ababa tram,156,railcar and multiple unit,Ethiopia,Addis Ababa Light Rail,,,,passenger,1,no,no,batch-156.csv
+RS-156-012,Buenos Aires Subte Line A La Brugeoise car,La Brugeoise et Nicaise,156,railcar and multiple unit,Argentina,"Subte de Buenos Aires, Line A",,,,passenger; preserved,1,no,no,batch-156.csv
+RS-156-013,Lima Metro Line 1 MB-300 (AnsaldoBreda),MB300; Tren Eléctrico MB-300,156,railcar and multiple unit,Peru,"Lima Metro, Line 1 (Tren Eléctrico)",,,,passenger,0,no,no,batch-156.csv
+RS-156-014,Hitachi monorail train for Panama Metro Line 3,Panama Line 3 monorail,156,railcar and multiple unit,Panama,"Metro de Panamá, Line 3",,,,passenger,0,no,no,batch-156.csv
+RS-156-015,Cairo Monorail Innovia 300,Innovia Monorail 300 Cairo; Bombardier Innovia 300 Cairo,156,railcar and multiple unit,Egypt,Cairo Monorail,,,,passenger,0,no,no,batch-156.csv
+RS-156-016,São Paulo Line 15 Innovia 300 monorail train,Bombardier Innovia Monorail 300 São Paulo,156,railcar and multiple unit,Brazil,"São Paulo Metro, Line 15-Prata (monorail)",,,,passenger,0,no,no,batch-156.csv
+RS-156-017,São Paulo Line 17 BYD monorail train,BYD SkyRail São Paulo,156,railcar and multiple unit,Brazil,"São Paulo Metro, Line 17-Gold (monorail)",,,,passenger,0,no,no,batch-156.csv
+RS-156-018,São Paulo Metro Line 4 train (Hyundai Rotem),ViaQuatro Line 4 train,156,railcar and multiple unit,Brazil,"São Paulo Metro, Line 4",,,"1,600mm",passenger; broad-gauge,0,no,no,batch-156.csv
+RS-156-019,Salvador Metro train (Hyundai Rotem),Metrô de Salvador TUE,156,railcar and multiple unit,Brazil,"Salvador Metro, Bahia",,,standard gauge,passenger; standard-gauge,0,no,no,batch-156.csv
+RS-156-020,Bogotá Metro Line 1 train (CRRC),Metro de Bogotá tren CRRC,156,railcar and multiple unit,Colombia,"Bogotá Metro, Line 1",,,,passenger,0,no,no,batch-156.csv
+RS-156-021,Alstom Metropolis train for Guadalajara Line 3,Metropolis Guadalajara; Siteur Line 3 train,156,railcar and multiple unit,Mexico,"Guadalajara Light Rail, Line 3",,,,passenger,0,no,no,batch-156.csv
+RS-156-022,Cairo Metro Line 2 train,Cairo Metro second line stock,156,railcar and multiple unit,Egypt,"Cairo Metro, Line 2",,,,passenger,0,no,no,batch-156.csv
+RS-156-023,Abuja Light Rail train (CRRC),Abuja Rail Mass Transit train,156,railcar and multiple unit,Nigeria,Abuja Light Rail,,,standard gauge,passenger; standard-gauge,0,no,no,batch-156.csv
+RS-156-024,Lagos Red Line diesel multiple unit (CRRC Dalian),LRMT Red Line DMU,156,railcar and multiple unit,Nigeria,"Lagos metro, Red Line",,,,passenger,0,no,no,batch-156.csv
 RS-181-001,"Paris-Lyon Crampton (later PLM 1 to 30, plus 10 more of 1864)",,181,steam,France,"Chemin de fer de Paris à Lyon, then Paris-Lyon-Méditerranée (PLM)",1850s,,,express; passenger; standard-gauge,0,no,no,batch-181.csv
 RS-181-002,Stephenson long-boiler passenger engine (1845 model) on French lines,,181,steam,France,Nord; Paris-Strasbourg (among others),1840s,,,passenger,0,no,no,batch-181.csv
 RS-181-003,PLM Bourbonnais 0-6-0,,181,steam,France,"Paris-Lyon and neighbouring companies, then Paris-Lyon-Méditerranée (PLM)",1850s,0-6-0 (French 030),,goods; standard-gauge; numerous,0,no,no,batch-181.csv

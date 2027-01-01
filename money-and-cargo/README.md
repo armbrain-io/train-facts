@@ -48,3 +48,4 @@ World Bank figures are the official exchange rate, World Development Indicators 
 `derived/units.csv` maps every freight unit to a weight, or leaves the weight empty, and says whether the price already covers a distance.
 `python3 money-and-cargo/tools/one_scale.py` writes `derived/rates-one-scale.csv`, one row for every freight rate, in the same order. The dollar rate is blank when the year, the money, the weight or the distance is missing, and `reason_not_converted` says why. `--report` counts converted and not converted rows.
 Figures in the result are rounded half-even to 10 decimal places. A second run writes the same bytes. A ton with no kind stated is 2,000 lb in the United States and Canada, and 2,240 lb in Britain and the former British colonies named in the script, and that assumption is written on the row.
+- Rows cited to the Western Australian Government Gazette of 1898 and 1907: sourced from the Western Australian Legislation website, 1 January 2027.
