@@ -27,3 +27,7 @@
 
 - The Federated Malay States Manual of Statistics (to 1933) looks like a book of government fees: the part of its index that was opened lists no railway entry. Not used.
 - No site refused access. One word search address was too long for the page fetcher.
+- One smudged British Guiana figure (1926 West Coast total receipts) was also removed at the check.
+
+## After the check
+- 85 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
