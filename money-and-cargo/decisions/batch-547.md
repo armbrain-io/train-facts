@@ -45,3 +45,6 @@
 ## Skipped
 
 - No site refused access. The book has no searchable text, so pages were found by opening them.
+
+## After the check
+- 149 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

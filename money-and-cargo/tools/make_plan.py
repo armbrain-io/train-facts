@@ -552,6 +552,7 @@ EXTRA += [
     ("Argentina, Cuba, Peru and Colombia", "1870", "1940", "fares, freight rates, railway pay and everyday prices from guidebooks and government commercial reports"),
     ("Portugal, Spain and Greece", "1878", "1908", "accounts, cargo, average receipts and pay from railway journal reports"),
     ("United States", "1898", "1906", "commission freight and passenger rates in Florida, Arkansas, Georgia and other states not yet covered"),
+    ("Japan, Netherlands, Belgium and other thin countries", "1870", "1900", "railway pay by job and everyday prices from government wage compilations"),
 ]
 
 for r, a, b, sc in EXTRA:
