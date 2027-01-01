@@ -29,3 +29,9 @@
 - No site refused the browser. cp.pt was not opened.
 ## Gaps
 - 1920s and 1940s are still empty. Research stopped at the usage limit.
+## Check
+- Now 87 records: the 6 state telegraph pay rows were removed on checking (not railway pay, nothing in the batch to compare them with). All other figures matched the scans. Details are in batch-504-check.csv.
+- Two baggage tonnage rows (SHIP-504-055 and -059) were removed: a smudged digit made each figure a guess.
+
+## After the check
+- 85 records kept, 8 removed. `tools/build.py` must not be rerun for this batch from the old data file.
