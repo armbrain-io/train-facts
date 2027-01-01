@@ -506,6 +506,7 @@ EXTRA += [
     ("Sweden", "1870", "1990", "railway pay, fares and costs from historical official statistics"),
     ("Germany", "1875", "1914", "staff pay by job, running costs and fares from journal volumes and state reports"),
     ("New Zealand", "1860", "1969", "fares, freight, pay and accounts for the thin 1860s and 1950s, from official yearbooks and early records"),
+    ("Netherlands", "1850", "1879", "fares, freight, pay and accounts for the empty decades, from scanned books and company or state reports"),
 ]
 
 for r, a, b, sc in EXTRA:

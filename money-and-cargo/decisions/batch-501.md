@@ -29,3 +29,6 @@
 - Statistics of New Zealand for 1864: opened. A search of the page found no table of wages and no railway traffic. Its price table was not looked for.
 - archive.org: one search listed 1860s books on New Zealand; none was opened.
 - Research stopped at the usage limit for the batch.
+
+## After the check
+- 78 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
