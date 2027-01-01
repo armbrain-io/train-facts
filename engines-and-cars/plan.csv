@@ -159,10 +159,6 @@ batch,country or region,period,kind
 158,"North, West and Central Africa (Egypt, Algeria, Tunisia, Morocco, Senegal, Ghana, Nigeria, Cameroon and Congo)",1852-1975,steam
 159,"Australia: Pilbara iron ore, steelworks and private operator engines",1950-today,diesel
 160,"France: metre-gauge, 60 cm, steam tram and works lines",1870-1960,steam
-<<<<<<< HEAD
-181,"France: engines of the Paris to the Sea map, what crews and passengers said (mostly new facts on existing records)",1840-today,steam and electric
-182,"Britain, United States and Japan: well-known engines, what crews and passengers said (mostly new facts on existing records)",1830-today,steam and electric
-=======
 161,"Balkans and Greece (Romania, Bulgaria, Greece, Serbia, Croatia, Slovenia, Bosnia): state coaches, royal and presidential trains, narrow gauge coaches",1865-today,passenger car
 162,"Turkey, Egypt, Iran, Israel, Syria and the Hejaz Railway",1858-today,passenger car
 163,"Mexico, Central America, Cuba and the Caribbean: goods, sugar cane, banana and mine wagons",1870-today,freight car
@@ -183,4 +179,5 @@ batch,country or region,period,kind
 178,"Britain and Ireland: narrow gauge, industrial and light railway petrol and diesel engines",1900-today,diesel
 179,"Germany, Austria, Switzerland, Czech lands, Poland and France: field, mine, works and narrow gauge diesels",1905-today,diesel
 180,"United States and Canada: industrial, mine, logging and narrow gauge gasoline and diesel engines",1905-today,diesel
->>>>>>> origin/main
+181,"France: engines of the Paris to the Sea map, what crews and passengers said (mostly new facts on existing records)",1840-today,steam and electric
+182,"Britain, United States and Japan: well-known engines, what crews and passengers said (mostly new facts on existing records)",1830-today,steam and electric
