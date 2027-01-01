@@ -27,3 +27,6 @@
 ## Gaps
 - No cargo rows were found for China. India in 1897 has only the export wheat rows.
 - No site refused the browser and no bot check appeared. Some archive.org mirror search addresses gave an error; the main server answered.
+
+## After the check
+- 122 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
