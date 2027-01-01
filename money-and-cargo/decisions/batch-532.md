@@ -46,3 +46,7 @@
 
 - No site refused access. One archive.org word search returned no matches.
 - After rebuilding with `tools/build.py`, the extra facts must be added again.
+- The checker opened the title and details pages: 1890 and 1898, Public Domain Mark.
+
+## After the check
+- 135 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
