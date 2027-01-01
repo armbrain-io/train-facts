@@ -31,3 +31,6 @@
 - Left out as unclear: beef in the 1915 price table and carpenters in the 1915 pay table.
 - No freight rates or fares were found on the pages opened.
 - Nothing on Southern Africa was read; the sources found there were already used or are on the do-not-open list.
+
+## After the check
+- 93 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

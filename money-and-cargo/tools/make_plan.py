@@ -481,6 +481,7 @@ EXTRA += [
     ("Mexico", "1880", "1940", "company accounts, cargo and pay from official yearbooks"),
     ("Mexico", "1896", "1938", "traffic and pay from historical yearbook scans of the statistics office"),
     ("Southern and East Africa", "1890", "1970", "pay, fares, cargo and accounts from official yearbooks and reports"),
+    ("South Africa and Rhodesia", "1880", "1960", "pay, fares and rates from blue books and official yearbooks"),
 ]
 
 for r, a, b, sc in EXTRA:

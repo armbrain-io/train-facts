@@ -73,7 +73,7 @@ batch,country_or_region,from_year,to_year,scope,run_order
 072,Canada,1900,1969,thin decades,72
 073,United States,1900,1939,missing wages and fares,73
 074,Unusual cargo worldwide,1830,2026,,74
-075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",476
+075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",477
 076,United States,2000,2026,thin decades,75
 077,Britain,1990,2026,thin decades,76
 078,France,1950,2001,thin decades,77
@@ -475,3 +475,4 @@ batch,country_or_region,from_year,to_year,scope,run_order
 474,Mexico,1880,1940,"company accounts, cargo and pay from official yearbooks",473
 475,Mexico,1896,1938,traffic and pay from historical yearbook scans of the statistics office,474
 476,Southern and East Africa,1890,1970,"pay, fares, cargo and accounts from official yearbooks and reports",475
+477,South Africa and Rhodesia,1880,1960,"pay, fares and rates from blue books and official yearbooks",476
