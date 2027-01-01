@@ -24,3 +24,7 @@
 ## Skipped
 - The Travelers' Handbook for China, 1913 (archive.org travelershandbo00crowgoog): the text search returned an error; no page opened.
 - The 1921 edition of the same handbook is outside the years.
+- The scan comes from the University of Michigan, whose own library site speaks of educational and research use, so the rows are listed in reuse-terms.csv.
+
+## After the check
+- 132 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
