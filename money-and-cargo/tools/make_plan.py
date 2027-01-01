@@ -556,6 +556,7 @@ EXTRA += [
     ("World", "1870", "1900", "remaining railway jobs (conductors, brakemen, firemen, station agents and others) from the 1900 United States wage compilation"),
     ("Egypt, Turkey, Palestine, Syria and North Africa", "1870", "1914", "passenger fares, baggage and freight charges and everyday prices from period guidebooks and consular reports"),
     ("United States", "1898", "1906", "Florida railroad commission freight rates, passenger fare rules and earnings"),
+    ("Mexico and Central America", "1870", "1930", "railway pay by job, fares, freight rates and everyday prices from United States consular and labor reports"),
 ]
 
 for r, a, b, sc in EXTRA:

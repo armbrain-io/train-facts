@@ -58,3 +58,6 @@
 ## Rebuilding
 
 - Built with `tools/build.py`, then a small script added coverage notes and removed conversions for rates with no printed currency. Do not rerun the build alone.
+
+## After the check
+- 149 records kept, none removed. The blurred operating expense of ACCT-551-009 was emptied. `tools/build.py` must not be rerun for this batch from the old data file.
