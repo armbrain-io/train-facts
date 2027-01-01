@@ -23,3 +23,6 @@
 ## Gaps
 - No site blocked the work. Nothing was found on the pages read for circuses, bees, silk or ice by rail.
 - North Carolina express rates for bodies and oysters were left out: no railroad was seen named for them.
+
+## After the check
+- 64 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

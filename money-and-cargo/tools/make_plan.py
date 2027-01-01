@@ -457,6 +457,7 @@ EXTRA += [
     ("Older batches", "1830", "2026", "sample recheck of extra batches"),
     ("Worldwide", "1850", "1950", "unusual cargo rates and loads"),
     ("United States and Europe", "1830", "1950", "unusual cargo, second search"),
+    ("Europe and the Americas", "1830", "1869", "fares and pay from early guidebooks and reports"),
 ]
 
 for r, a, b, sc in EXTRA:
