@@ -460,6 +460,7 @@ EXTRA += [
     ("Europe and the Americas", "1830", "1869", "fares and pay from early guidebooks and reports"),
     ("Africa and Asia", "1860", "1914", "fares and prices from travellers' handbooks"),
     ("Worldwide", "1830", "2026", "best unused leads from batches 420 to 454"),
+    ("Norway, Sweden and Finland", "1870", "2000", "pay, fares and freight from official historical statistics"),
 ]
 
 for r, a, b, sc in EXTRA:

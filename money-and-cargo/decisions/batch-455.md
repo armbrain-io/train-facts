@@ -28,3 +28,6 @@
 
 ## Gaps
 - No freight rates or accounts in these two sources.
+
+## After the check
+- 69 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
