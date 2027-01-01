@@ -463,6 +463,7 @@ EXTRA += [
     ("Norway, Sweden and Finland", "1870", "2000", "pay, fares and freight from official historical statistics"),
     ("United States", "1892", "1916", "daily pay by job and region from national and state commission tables"),
     ("Britain, Ireland and the British colonies", "1850", "1913", "company accounts and traffic from dense official returns"),
+    ("India and the British colonies", "1875", "1913", "accounts and traffic from later statistical abstracts"),
 ]
 
 for r, a, b, sc in EXTRA:
