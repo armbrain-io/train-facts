@@ -40,3 +40,7 @@
 ## Skipped
 
 - No site refused access. One archive.org word search hit a fetch limit and worked on the second try.
+- SHIP-510-023: grain imports by Zaribrod (7,658.1 t) exceed the total printed for all imports at that crossing (7,148.3 t). Kept as printed.
+
+## After the check
+- 130 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
