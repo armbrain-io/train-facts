@@ -1411,7 +1411,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (public domain)
   - Credit line: D. Emery (copy photographer), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Philadelphia_and_Reading_Railroad,_No._97.jpg>
-  - Saved as: files/151-003-P1 (stories 151-003)
+  - Saved as: files/151-003-P1 (stories 151-003, 17-003)
 - **Lake Shore and Michigan Southern Railway locomotive (approximately 1878) - DPLA - 3a1131d3cea99a4af92faa79910dee87.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1538,6 +1538,108 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Samuel Begg, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:The_first_State_Opening_of_Parliament_of_King_George_V.png>
   - Saved as: files/153-017-P1 (stories 153-017)
+- **Paddington 4 geograph-2456689-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ben Brooksbank
+  - Credit line: Ben Brooksbank, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Paddington_4_geograph-2456689-by-Ben-Brooksbank.jpg>
+  - Saved as: files/153-018-P1 (stories 153-018)
+- **Paddington Pannier tank geograph-2958216-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ben Brooksbank
+  - Credit line: Ben Brooksbank, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Paddington_Pannier_tank_geograph-2958216-by-Ben-Brooksbank.jpg>
+  - Saved as: files/153-018-P2 (stories 153-018)
+- **ECR(1851) p13 - Our Starting Train.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: J.W. Whimper, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:ECR(1851)_p13_-_Our_Starting_Train.jpg>
+  - Saved as: files/153-020-P1 (stories 153-020)
+- **York n Station, with Down express leaving geograph-2276930-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ben Brooksbank
+  - Credit line: Ben Brooksbank, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:York_n_Station,_with_Down_express_leaving_geograph-2276930-by-Ben-Brooksbank.jpg>
+  - Saved as: files/153-022-P1 (stories 153-022)
+- **Newport High Street with Cardiff express geograph-2911587-by-Ben-Brooksbank.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Ben Brooksbank
+  - Credit line: Ben Brooksbank, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Newport_High_Street_with_Cardiff_express_geograph-2911587-by-Ben-Brooksbank.jpg>
+  - Saved as: files/153-022-P2 (stories 153-022)
+- **Cowlairs Works, North British Railway (NBR) 592 (Ans 05373-0530).jpg**
+  - License: CC0
+  - Rights holder: None (public domain)
+  - Credit line: unknown, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Cowlairs_Works,_North_British_Railway_(NBR)_592_(Ans_05373-0530).jpg>
+  - Saved as: files/153-024-P1 (stories 153-024)
+- **Rijswijkseplein, gezien naar het Huijgenspark, met de stoomtram 1900.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Rijswijkseplein,_gezien_naar_het_Huijgenspark,_met_de_stoomtram_1900.jpg>
+  - Saved as: files/154-003-P1 (stories 154-003)
+- **Paris - Grève des cheminots du Nord (1910) - La gare du Nord désertée.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Paris_-_Gr%C3%A8ve_des_cheminots_du_Nord_(1910)_-_La_gare_du_Nord_d%C3%A9sert%C3%A9e.jpg>
+  - Saved as: files/154-004-P1 (stories 154-004)
+- **Octobre 1910, grève des cheminots, Gare du Nord, voies ferrées désertées - btv1b6914861t.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Octobre_1910,_gr%C3%A8ve_des_cheminots,_Gare_du_Nord,_voies_ferr%C3%A9es_d%C3%A9sert%C3%A9es_-_btv1b6914861t.jpg>
+  - Saved as: files/154-004-P2 (stories 154-004)
+- **(Octobre) 1910, grève des cheminots, gare Saint-Lazare (hall vide à Paris-Nord) - btv1b6914847j.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:(Octobre)_1910,_gr%C3%A8ve_des_cheminots,_gare_Saint-Lazare_(hall_vide_%C3%A0_Paris-Nord)_-_btv1b6914847j.jpg>
+  - Saved as: files/154-004-P3 (stories 154-004)
+- **(Octobre) 1910, grève des cheminots (de la gare Saint-Lazare, cheminots sur le quai) - btv1b6914851f.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:(Octobre)_1910,_gr%C3%A8ve_des_cheminots_(de_la_gare_Saint-Lazare,_cheminots_sur_le_quai)_-_btv1b6914851f.jpg>
+  - Saved as: files/154-005-P1 (stories 154-005)
+- **(Octobre 1910), grève des cheminots, Gare du Nord (cheminots avec brassards près des voies) - btv1b6914858b.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:(Octobre_1910),_gr%C3%A8ve_des_cheminots,_Gare_du_Nord_(cheminots_avec_brassards_pr%C3%A8s_des_voies)_-_btv1b6914858b.jpg>
+  - Saved as: files/154-005-P2 (stories 154-005)
+- **BNR coal wagon 17209.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:BNR_coal_wagon_17209.jpg>
+  - Saved as: files/155-001-P1 (stories 155-001, 155-003)
+- **Heavy goods engine for the Bengal–Nagpur Railway built by Robert Stephenson and Co. Ltd. Darlington.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Heavy_goods_engine_for_the_Bengal%E2%80%93Nagpur_Railway_built_by_Robert_Stephenson_and_Co._Ltd._Darlington.jpg>
+  - Saved as: files/155-001-P2 (stories 155-001, 155-003)
+- **Madras & Southern Mahratta Railway 381, gebaut von NBL in 1913.jpg**
+  - License: CC0
+  - Rights holder: None (public domain)
+  - Credit line: unknown, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Madras_%26_Southern_Mahratta_Railway_381,_gebaut_von_NBL_in_1913.jpg>
+  - Saved as: files/155-004-P1 (stories 155-004)
+- **A Postcard of Hankow Station from 1927.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:A_Postcard_of_Hankow_Station_from_1927.jpg>
+  - Saved as: files/155-005-P1 (stories 155-005)
+- **Le train en gare d'Hankéou, à l'ouest de la Concession française - D2775.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Alfred Dutertre, musée Albert-Kahn
+  - Credit line: Alfred Dutertre, musée Albert-Kahn, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Le_train_en_gare_d'Hank%C3%A9ou,_%C3%A0_l'ouest_de_la_Concession_fran%C3%A7aise_-_D2775.jpg>
+  - Saved as: files/155-005-P2 (stories 155-005)
 - **GreatBarringtonStation tracks.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Djflem
@@ -1946,6 +2048,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: NZASM collection, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:North-eastern_view_of_the_covered_platform_of_Park_Station_1897_-_NZASM_100.jpg>
   - Saved as: files/168-012-P1 (stories 168-012)
+- **Grand Central Terminal 1919.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Grand_Central_Terminal_1919.jpg>
+  - Saved as: files/17-021-P1 (stories 17-021)
+- **Concourse, Grand Central LCCN2003673554.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Concourse,_Grand_Central_LCCN2003673554.jpg>
+  - Saved as: files/17-021-P2 (stories 17-021)
+- **Night view of Broad Street with lit tower of City Hall, Philadelphia, Pennsylvania LCCN90705756.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown (Library of Congress), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Night_view_of_Broad_Street_with_lit_tower_of_City_Hall,_Philadelphia,_Pennsylvania_LCCN90705756.jpg>
+  - Saved as: files/17-023-P1 (stories 17-023)
 - **PATH junction.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -1994,6 +2114,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Wm. Notman & Son, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Rideau_Canal_and_Interprovincial_Bridge,_Ottawa,_ON,_1901.jpg>
   - Saved as: files/174-011-P3 (stories 174-011)
+- **Rutland, Vt., Railroad Station.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Rutland,_Vt.,_Railroad_Station.jpg>
+  - Saved as: files/18-004-P1 (stories 18-004)
 - **Phoebe Snow Erie Lackawanna Railroad.JPG**
   - License: Public domain
   - Rights holder: Eagle Postcard View Company
@@ -2246,6 +2372,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Timothy H. O'Sullivan, Library of Congress, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Culpeper_Court_House,_Va._Freight_train_on_Orange_and_Alexandria_Railroad_LOC_cwpb.01079.jpg>
   - Saved as: files/183-014-P1 (stories 183-014)
+- **Colebrookdale Railroad Boyertown Station - August 2017.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Montgomery County Planning Commission
+  - Credit line: Montgomery County Planning Commission, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Colebrookdale_Railroad_Boyertown_Station_-_August_2017.jpg>
+  - Saved as: files/183-015-P1 (stories 183-015)
 - **Colebrookdale Railroad train at Boyertown station, August 2017.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Montgomery County Planning Commission
@@ -2582,6 +2714,84 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Thompsonville_trolley_station_with_Hartford_and_Springfield_trolley_postcard.jpg>
   - Saved as: files/186-011-P1 (stories 186-011)
+- **New York Transit Museum Court Street platform.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Marcin Wichary
+  - Credit line: Marcin Wichary, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:New_York_Transit_Museum_Court_Street_platform.jpg>
+  - Saved as: files/186-022-P1 (stories 186-022, 186-023)
+- **Court St signage at New York Transit Museum.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: wctaiwan
+  - Credit line: wctaiwan, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Court_St_signage_at_New_York_Transit_Museum.jpg>
+  - Saved as: files/186-022-P2 (stories 186-022)
+- **Omaha Union Station by night, Omaha, Nebraska (80317).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Tichnor Bros., Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Omaha_Union_Station_by_night,_Omaha,_Nebraska_(80317).jpg>
+  - Saved as: files/186-027-P1 (stories 186-027)
+- **Omaha Union Station (The Durham Museum), 10th Street, Omaha, NE.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: w_lemay
+  - Credit line: w_lemay, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Omaha_Union_Station_(The_Durham_Museum),_10th_Street,_Omaha,_NE.jpg>
+  - Saved as: files/186-027-P2 (stories 186-027)
+- **SP 4449, at 3rd and King Street, San Francisco.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Drew Jacksich
+  - Credit line: Drew Jacksich, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:SP_4449,_at_3rd_and_King_Street,_San_Francisco.jpg>
+  - Saved as: files/186-032-P1 (stories 186-032, 186-035)
+- **Southern Pacific 4449 at the Oregon Rail Heritage Center.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Spaghettifier
+  - Credit line: Spaghettifier, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Southern_Pacific_4449_at_the_Oregon_Rail_Heritage_Center.jpg>
+  - Saved as: files/186-032-P2 (stories 186-032, 187-005)
+- **Freedom Train, Minnehaha Depot, Minnehaha Park, Minneapolis, MN 1976-003.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Gary Hoover
+  - Credit line: Gary Hoover, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Freedom_Train,_Minnehaha_Depot,_Minnehaha_Park,_Minneapolis,_MN_1976-003.jpg>
+  - Saved as: files/186-035-P2 (stories 186-035)
+- **Steam Railroading Institute Pere Marquette 1225 (16).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Oaktree b
+  - Credit line: Oaktree b, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Steam_Railroading_Institute_Pere_Marquette_1225_(16).jpg>
+  - Saved as: files/186-038-P1 (stories 186-038)
+- **Dallas Railroad museum 1.jpg**
+  - License: CC BY 3.0
+  - Rights holder: Andreas Praefcke
+  - Credit line: Andreas Praefcke, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Dallas_Railroad_museum_1.jpg>
+  - Saved as: files/186-040-P1 (stories 186-040)
+- **Frisco June 2019 27 (Museum of the American Railroad).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Michael Barera
+  - Credit line: Michael Barera, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Frisco_June_2019_27_(Museum_of_the_American_Railroad).jpg>
+  - Saved as: files/187-001-P1 (stories 187-001)
+- **Frisco June 2019 28 (Museum of the American Railroad).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Michael Barera
+  - Credit line: Michael Barera, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Frisco_June_2019_28_(Museum_of_the_American_Railroad).jpg>
+  - Saved as: files/187-001-P2 (stories 187-001)
+- **Spokane, Portland and Seattle Railroad No. 700 - November 2014.jpg**
+  - License: CC BY 2.0
+  - Rights holder: Fred Renspies
+  - Credit line: Fred Renspies, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Spokane,_Portland_and_Seattle_Railroad_No._700_-_November_2014.jpg>
+  - Saved as: files/187-004-P1 (stories 187-004, 187-005)
+- **Oregon Rail Heritage Center with UP caboose in front (2016).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Steve Morgan
+  - Credit line: Steve Morgan, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Oregon_Rail_Heritage_Center_with_UP_caboose_in_front_(2016).jpg>
+  - Saved as: files/187-005-P1 (stories 187-005)
 - **PSM V12 D284 The best friend 1830.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -3032,6 +3242,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Ben Brooksbank / Site of Hawick station, now Teviot Leisure Centre, 1998 / CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Hawick_station_site_geograph-3622586-by-Ben-Brooksbank.jpg>
   - Saved as: files/194-007-P2 (stories 194-007)
+- **Newcastleton - geograph-5456287-by-Rose-and-Trev-Clough.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Rose and Trev Clough
+  - Credit line: Rose and Trev Clough, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Newcastleton_-_geograph-5456287-by-Rose-and-Trev-Clough.jpg>
+  - Saved as: files/194-008-P1 (stories 194-008)
 - **Joan, a miniature railway locomotive (geograph 4037893).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Richard Hoare
@@ -3056,6 +3272,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: kitmasterbloke, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Southend_Pier_Railway,_Essex_UK.jpg>
   - Saved as: files/194-019-P2 (stories 194-019)
+- **Women in the First World War Q109768.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown (Imperial War Museum), Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Women_in_the_First_World_War_Q109768.jpg>
+  - Saved as: files/194-025-P1 (stories 194-025)
 - **First train to arrive in Vancouver.jpg**
   - License: Public domain
   - Rights holder: City of Vancouver Archives
@@ -3116,6 +3338,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Ben Brooksbank / Sir Winston Churchill's Funeral Train passing Clapham Junction / CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Clapham_Junction_Sir_Winston_Churchill%27s_Funeral_Train_geograph-2675150-by-Ben-Brooksbank.jpg>
   - Saved as: files/194-039-P1 (stories 194-039)
+- **Hawker-Eaton-InternmentCamp.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: SriMesh
+  - Credit line: SriMesh, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hawker-Eaton-InternmentCamp.jpg>
+  - Saved as: files/194-040-P1 (stories 194-040)
 - **Prairie Dog Central Railway, Winnipeg (470729) (9444532101).jpg**
   - License: CC BY 2.0
   - Rights holder: Robert Linsdell
@@ -4676,6 +4904,36 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Anders Beer Wilse, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Fl%C3%A5m_Line_near_Rjoandefossen.jpg>
   - Saved as: files/209-040-P2 (stories 209-040)
+- **Waycross Rail Depot (East face).JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Michael Rivera
+  - Credit line: Michael Rivera, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Waycross_Rail_Depot_(East_face).JPG>
+  - Saved as: files/21-012-P1 (stories 21-012)
+- **Rocky Mount Amtrak-ACL Station; Trackside Canopies.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: DanTD
+  - Credit line: DanTD, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Rocky_Mount_Amtrak-ACL_Station;_Trackside_Canopies.JPG>
+  - Saved as: files/21-013-P1 (stories 21-013)
+- **Hamlet Depot and S.A.L. Hotel.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Hamlet_Depot_and_S.A.L._Hotel.jpg>
+  - Saved as: files/21-014-P1 (stories 21-014)
+- **SAL depot Hamlet ca 1915.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:SAL_depot_Hamlet_ca_1915.jpg>
+  - Saved as: files/21-014-P2 (stories 21-014)
+- **C and O Rly Station, Richmond, Va. (16836345651).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Bamforth and Co., Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:C_and_O_Rly_Station,_Richmond,_Va._(16836345651).jpg>
+  - Saved as: files/21-016-P1 (stories 21-016)
 - **CSX ES44AH 1902 On Santa Train.png**
   - License: CC BY 4.0
   - Rights holder: Just an image guy
@@ -4994,6 +5252,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Albert Percy Godber, Alexander Turnbull Library, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Kelburn_cable_car_and_power_house,_Wellington_ATLIB_197001.png>
   - Saved as: files/211-029-P1 (stories 211-029)
+- **Port Dock Railway Station 1909.png**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Port_Dock_Railway_Station_1909.png>
+  - Saved as: files/211-034-P1 (stories 211-034)
 - **Kalgoorlie railway station, 20 November 1930.jpg**
   - License: CC BY 2.0
   - Rights holder: William Edward Fretwell
@@ -5090,12 +5354,48 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author (Alexander Turnbull Library), Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:30th_June_1904,_the_first_electric_tram_Wellington.jpg>
   - Saved as: files/212-021-P1 (stories 212-021)
+- **WallsendNSW(1930)trams195+73A.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:WallsendNSW(1930)trams195%2B73A.jpg>
+  - Saved as: files/212-023-P1 (stories 212-023)
 - **West Wallsend Colliery, 1888 (6104773722).jpg**
   - License: CC BY 2.0
   - Rights holder: State Records NSW
   - Credit line: State Records NSW, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:West_Wallsend_Colliery,_1888_(6104773722).jpg>
   - Saved as: files/212-024-P1 (stories 212-024)
+- **StateLibQld 1 390741 Tram Strike, Brisbane, 1912.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:StateLibQld_1_390741_Tram_Strike,_Brisbane,_1912.jpg>
+  - Saved as: files/212-026-P1 (stories 212-026, 212-027)
+- **StateLibQld 1 15542 Demonstration in Albert Square during the 1912 General Strike, Brisbane.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:StateLibQld_1_15542_Demonstration_in_Albert_Square_during_the_1912_General_Strike,_Brisbane.jpg>
+  - Saved as: files/212-027-P1 (stories 212-027)
+- **StateLibQld 2 15538 Workers on strike on Brisbane streets during the General Strike, Brisbane, 1912.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:StateLibQld_2_15538_Workers_on_strike_on_Brisbane_streets_during_the_General_Strike,_Brisbane,_1912.jpg>
+  - Saved as: files/212-027-P2 (stories 212-027)
+- **StateLibQld 1 93092 Women marching in a strike procession in Brisbane in 1912.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Queenslander, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:StateLibQld_1_93092_Women_marching_in_a_strike_procession_in_Brisbane_in_1912.jpg>
+  - Saved as: files/212-028-P1 (stories 212-028)
+- **Black Friday 1912.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Jim Case, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Black_Friday_1912.jpg>
+  - Saved as: files/212-028-P2 (stories 212-028)
 - **Leonora, Western Australia, Electric Tram in Leonora, W.A. - circa 1910 (Photographer, Roy Millar).jpg**
   - License: Public domain
   - Rights holder: Roy Millar (photographer); Aussie~mobs
@@ -5137,7 +5437,13 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Argus, Melbourne
   - Credit line: Argus, Melbourne, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:W_class_tram_c1942.jpg>
-  - Saved as: files/212-037-P1 (stories 212-037, 213-008, 213-032)
+  - Saved as: files/212-037-P1 (stories 212-037, 212-039, 212-040, 213-001, 213-008, 213-026, 213-032)
+- **Melbourne tram surf.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Australian War Memorial, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Melbourne_tram_surf.jpg>
+  - Saved as: files/212-039-P1 (stories 212-039, 212-040)
 - **Station building, Semarang Tawang Station, 2025 (01).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Bahnfrend
@@ -5630,6 +5936,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Hikki Nagasaki, TrainWeb, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Auto_Train_leaving_Lorton,_October_1993.jpg>
   - Saved as: files/22-010-P2 (stories 22-010)
+- **Wreck at Delray Beach (5592792191).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Florida Memory, State Library and Archives of Florida, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Wreck_at_Delray_Beach_(5592792191).jpg>
+  - Saved as: files/22-013-P1 (stories 22-013)
 - **SOU 4501 with the Smoky Mountain Special near Paint Rock, NC on May 30, 1970.jpg**
   - License: Public domain
   - Rights holder: Roger Puta (posted by Marty Bernard)
