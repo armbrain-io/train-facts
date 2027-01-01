@@ -455,6 +455,7 @@ EXTRA += [
     ("Middle East and South Asia", "1960", "2026", "accounts from annual reports"),
     ("Older batches", "1830", "2026", "third sample recheck of planned batches"),
     ("Older batches", "1830", "2026", "sample recheck of extra batches"),
+    ("Worldwide", "1850", "1950", "unusual cargo rates and loads"),
 ]
 
 for r, a, b, sc in EXTRA:
