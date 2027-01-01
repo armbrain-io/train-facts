@@ -1,0 +1,3 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Germany,1890s,,,,"Four classes, four prices: on the Prussian state railways in 1895/96 a passenger-km brought in 8.18 Pfennig in 1st class, 4.74 in 2nd, 2.85 in 3rd and 2.04 in 4th. Let players add a cheap 4th class.",FARE-500-031 FARE-500-032 FARE-500-033 FARE-500-034,medium
+Germany,1900s,,,,"Two levers: workers' weekly tickets sold in millions (11,968,804 in 1906) for little money (10,581,884 Mark), while every 1,000 locomotive-km cost 147.77 Mark in fuel.",FARE-500-019 FARE-500-020 FARE-500-023 COST-500-001 COST-500-002,medium
