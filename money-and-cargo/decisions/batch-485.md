@@ -27,3 +27,6 @@ All 56 line rows read were added up against the printed totals, and the lines of
 
 ## Gaps
 - More readable cargo cells remain on these pages, mostly small amounts. See leads-485.csv.
+
+## After the check
+- 139 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
