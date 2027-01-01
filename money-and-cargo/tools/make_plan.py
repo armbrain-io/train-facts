@@ -499,6 +499,7 @@ EXTRA += [
     ("Chile, Peru, Colombia, Ecuador and Venezuela", "1870", "1950", "accounts, cargo, fares and pay from official yearbooks"),
     ("South America", "1915", "1930", "line accounts and cargo from United States commerce reports on foreign railways"),
     ("Britain", "1880", "1920", "railway pay by grade and district from official earnings and hours inquiries"),
+    ("Switzerland and Belgium", "1960", "2026", "fares, pay and traffic from openly licensed data and reports"),
 ]
 
 for r, a, b, sc in EXTRA:

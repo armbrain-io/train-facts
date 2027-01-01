@@ -11,3 +11,6 @@
 - Runs in January 1912: two of seven London & South Western runs were used. Two Great Western London to Bristol rows differ by time on duty, so that time is part of the job name.
 - The 1914 and 1919 rates come from the official online text of Hansard, which prints "58a." for 58s. in the guards row. Its carting and dock rows have muddled units and were left out.
 - Gaps: nothing for the 1880s, nothing between 1914 and 1919, and hours only for 1907 and the Great Western runs.
+
+## After the check
+- 110 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
