@@ -1,0 +1,13 @@
+id,field,old value,new value,reason
+ACCT-471-024,net_result,-4025,,Page 1221 prints 4 025 with no minus sign under the heading Betriebsüberschuß (operating surplus); no words on the page call it a deficit
+ACCT-471-024,summary,"The 4 km double-track city line in Lisbon in 1903: 2,004,644 riders, traffic income 93,708 milreis, cost 97,733. The result is a loss of 4,025: the page prints 4 025 without a minus sign, but cost is above traffic income and it gives the cost ratio as 1.04.","The 4 km double-track city line in Lisbon in 1903: 2,004,644 riders, traffic income 93,708 milreis, cost 97,733. The result field is empty: the page prints 4 025 as an operating surplus with no minus sign, yet cost is above traffic income and the printed cost ratio is 1.04.",No longer states a loss the page does not print
+ACCT-471-024,net_result fact row,,,Row removed: supported the emptied net_result
+SHIP-471-021,season exact_quote,Juli August Septbr. Oktober Novbr. Dezbr.,Juli August Septbr. Oktbr. Novbr. Dezbr.,Page 946 prints Oktbr.
+SHIP-471-021,season english_translation,July August Sept. October Nov. Dec.,July August Sept. Oct. Nov. Dec.,Follows the corrected quote
+SHIP-471-022,season exact_quote,Juli August Septbr. Oktober Novbr. Dezbr.,Juli August Septbr. Oktbr. Novbr. Dezbr.,Page 946 prints Oktbr.
+SHIP-471-022,season english_translation,July August Sept. October Nov. Dec.,July August Sept. Oct. Nov. Dec.,Follows the corrected quote
+SHIP-471-023,season exact_quote,Juli August Septbr. Oktober Novbr. Dezbr.,Juli August Septbr. Oktbr. Novbr. Dezbr.,Page 946 prints Oktbr.
+SHIP-471-023,season english_translation,July August Sept. October Nov. Dec.,July August Sept. Oct. Nov. Dec.,Follows the corrected quote
+SHIP-471-024,season exact_quote,Juli August Septbr. Oktober Novbr. Dezbr.,Juli August Septbr. Oktbr. Novbr. Dezbr.,Page 946 prints Oktbr.
+SHIP-471-024,season english_translation,July August Sept. October Nov. Dec.,July August Sept. Oct. Nov. Dec.,Follows the corrected quote
+game-notes Portugal 1900s,what_in_a_game_this_could_become,"Mix good and bad lines: in 1903 the national network kept about half of its traffic income as surplus, while the 4 km Lisbon city line carried 2,004,644 riders and lost 4,025 milreis.","Mix good and bad lines: in 1903 the national network kept about half of its traffic income as surplus, while the 4 km Lisbon city line carried 2,004,644 riders but cost 97,733 milreis to run against 93,708 of traffic income.",The printed page does not call 4 025 a loss; uses printed income and cost of ACCT-471-024

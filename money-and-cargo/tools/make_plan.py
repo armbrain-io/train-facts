@@ -476,6 +476,7 @@ EXTRA += [
     ("France, Belgium and Italy", "1850", "1914", "company accounts, traffic and average rates from official tables"),
     ("Netherlands and Denmark", "1850", "1940", "accounts, fares, rates and pay from official statistics"),
     ("Worldwide", "1878", "1912", "traffic, pay and rates from other volumes of a German railway journal"),
+    ("Argentina, Norway, Japan, Egypt and Serbia", "1880", "1912", "leads in the same German railway journal"),
 ]
 
 for r, a, b, sc in EXTRA:

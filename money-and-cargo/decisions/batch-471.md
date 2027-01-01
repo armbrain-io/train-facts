@@ -14,7 +14,7 @@
 - The private-railway pay table prints only "1" above its first column. That column was left out, and only 1902 was used.
 - The Ussuri Railway in 1901 was left out: the last digit of its cost cannot be read for certain.
 - Portugal: revenue is traffic income without tax, because the printed surplus is that figure less cost. The larger total with side income is in the summary. Freight revenue and freight carried are ordinary goods only; express goods are in the summary.
-- Lisbon city line 1903: the page prints the result as 4 025 with no minus sign. Cost is above traffic income and the printed ratio is 1.04, so it is entered as a loss.
+- Lisbon city line 1903: the page prints the result as 4 025 with no minus sign. The heading says operating surplus, although cost is above traffic income and the printed ratio is 1.04, so the result field was emptied in checking.
 - Bulgaria 1901 and 1902: goods income includes baggage. Passenger income for 1903 is printed only as a percentage, so that field is empty.
 - Russian monthly cargo is in wagon loads, and no weight per load is printed. Monthly income is printed for passengers and goods together, so it was not put on the goods rows.
 - The average freight income per pud in 1901 was left out because its last digit was not clear.
@@ -35,3 +35,6 @@
 - No site was blocked.
 - Argentina, Norway, Japan, Egypt and Serbia were not reached; see the leads.
 - No everyday prices and no published tariffs.
+
+## After the check
+- 100 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
