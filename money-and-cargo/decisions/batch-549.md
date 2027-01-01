@@ -23,3 +23,6 @@ Wage rows only. Read on page images on January 1, 2027.
 - Page 357 (passenger conductors, 1873 to 1885) was seen but not zoomed, so none of its lines were used, including an England 1878 line from report No. 43.
 - The titles of the numbered reports (pages 21 to 32), pages 40 and 42, more street railway conductors on page 362, the remaining brakemen and firemen pages, and volume II were not read.
 - No site refused the browser.
+
+## After the check
+- 150 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
