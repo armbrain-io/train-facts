@@ -20,3 +20,6 @@
 - Nothing new for Peru, Colombia, Ecuador or Venezuela, and no rates, fares or pay: the reading limit was spent on this one dense source.
 - The archive.org catalogue search could not be fetched, so no official yearbook volume was opened directly.
 - Same report, not yet read: money and traffic tables on scan pages n245, n246, n251, n252 and n256.
+
+## After the check
+- 92 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
