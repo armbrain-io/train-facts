@@ -29,3 +29,6 @@
 
 ## Gaps
 - Nothing for China, Korea or Manchuria, nothing after 1906, and no railway pay by job. Earlier batches already hold many rows there.
+
+## After the check
+- 92 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
