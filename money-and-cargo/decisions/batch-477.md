@@ -19,3 +19,6 @@
 ## Skipped
 - State of the Union year-books of 1957 and 1960 on archive.org: recent books, not opened.
 - Sites on the do-not-open list were not opened.
+
+## After the check
+- 79 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
