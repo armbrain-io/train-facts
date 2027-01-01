@@ -496,6 +496,7 @@ EXTRA += [
     ("France, Italy, Spain and Austria-Hungary", "1878", "1912", "cargo by commodity and average rates from journal articles"),
     ("United States", "1912", "1916", "daily pay by job and district in the last years of the national pay tables"),
     ("Worldwide", "1830", "2026", "best unused leads from batches 455 to 490"),
+    ("Chile, Peru, Colombia, Ecuador and Venezuela", "1870", "1950", "accounts, cargo, fares and pay from official yearbooks"),
 ]
 
 for r, a, b, sc in EXTRA:
