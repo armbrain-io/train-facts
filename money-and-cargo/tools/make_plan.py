@@ -522,6 +522,7 @@ EXTRA += [
     ("Netherlands", "1870", "1919", "thin 1870s, 1900s and 1910s: fares, freight income, shipments, pay and accounts from railway journal reports"),
     ("Austria, Hungary and the Netherlands", "1908", "1919", "the thin 1910s: accounts, shipments, fares, freight, pay and coal from later journal volumes and a yearbook"),
     ("Britain and Ireland", "1860", "1899", "thin decades: company accounts, fares, freight, pay and coal from shareholder manuals, directories and official returns"),
+    ("Britain and Ireland", "1840", "1867", "fares and freight rates of more companies from the 1867 royal commission returns"),
 ]
 
 for r, a, b, sc in EXTRA:

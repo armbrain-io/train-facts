@@ -26,3 +26,6 @@
 
 - Britain in the 1860s and Ireland in the 1880s and 1890s are not covered by this batch. Research stopped at the reading limit.
 - The Bradshaw's Railway Manual scan found (bradshawsrailwa00unkngoog) is the 1905 issue, and the Railway Returns scan (railwayreturnsr00tradgoog) covers 1873, so neither fits these decades.
+
+## After the check
+- 132 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
