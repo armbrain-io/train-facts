@@ -33,3 +33,6 @@ All numbers were read on page images on January 1, 2027.
 - No everyday prices and no published tariffs were on the pages used.
 - The Norway review for 1903 was not where the contents list suggested; see the leads.
 - The money-mark wrapper was reused unchanged except for the batch number; the build script was not changed.
+
+## After the check
+- 98 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
