@@ -24,7 +24,7 @@
 - 1906: track laborers are 71,383 on page 394 and 73,994 on page 391. The pages do not explain it.
 - 1895/96: coal, oils, track upkeep, workshop costs, welfare costs and ticket kinds add to the printed totals.
 - 1895/96 mismatch: the five groups of staff spending add to 279,634,260 Mark; the printed total is 279,640,410.
-- Each average per passenger-km was checked by dividing income by traffic.
+- Each average per passenger-km was checked by dividing income by traffic. The checker found one exception: FARE-500-038 is printed as 4.05 Pfennig where the page totals give 4.04; the printed figure is kept.
 
 ## Skipped and gaps
 
@@ -32,3 +32,6 @@
 - One archive.org text search hit a fetch limit. No site refused the browser.
 - No years before 1895 or after 1906, and no Bavarian, Saxon or Baden rows.
 - The build ran through `wrap500.py`, which adds money marks to the quote check; the build script was not changed.
+
+## After the check
+- 110 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
