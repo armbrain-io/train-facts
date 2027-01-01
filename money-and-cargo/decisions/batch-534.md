@@ -32,3 +32,7 @@ All 115 wage rows were read on page images on January 1, 2027, with closer crops
 
 - No weekly hours, no figures by company, and no rates by job after 1891.
 - `tools/build.py` alone drops the conflict and note facts; they were added after it ran.
+- The checker opened all three details pages: no restrictive licence, HathiTrust or "Original from" mark.
+
+## After the check
+- 115 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
