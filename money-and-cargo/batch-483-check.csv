@@ -1,0 +1,10 @@
+id,field,old value,new value,reason
+SHIP-483-009,english_translation (railroad),55 Mogyana ... Ribeirão Preto to Jaguára to ramal de Caldas,55 Mogyana ... Ribeirão Preto to Jaguára to Caldas branch,translation left ramal de in Portuguese
+SHIP-483-009,english_translation (quantity),"55 Mogyana ... Ribeirão Preto to Jaguára to ramal de Caldas ... 221,0 — 38.562,0 5.201,0 8.506,0 59.357,0 1.449,0 354,0 45 357,0","55 Mogyana ... Ribeirão Preto to Jaguára to Caldas branch ... 221,0 — 38.562,0 5.201,0 8.506,0 59.357,0 1.449,0 354,0 45 357,0",translation left ramal de in Portuguese
+SHIP-483-011,exact_quote (quantity),"42 São Paulo-Rio Grande ... Itararé ao Uruguay ... — — 1.477,0 27 062,0 2.730,0 1 831,0 919,0 221,0 14.797,0","42 São Paulo-Rio Grande ... Itararé ao Uruguay ... — — 1.477,0 27 062,0 2.730,0 1 834,0 919,0 221,0 14.797,0","page 110 prints 1 834,0 for cloth; the printed column total 3.197,0 agrees"
+SHIP-483-011,english_translation (quantity),"42 São Paulo-Rio Grande ... Itararé to the Uruguay ... — — 1.477,0 27 062,0 2.730,0 1 831,0 919,0 221,0 14.797,0","42 São Paulo-Rio Grande ... Itararé to the Uruguay ... — — 1.477,0 27 062,0 2.730,0 1 834,0 919,0 221,0 14.797,0","page 110 prints 1 834,0 for cloth; the printed column total 3.197,0 agrees"
+SHIP-483-019,english_translation (railroad),Great Western ... » Sul,Great Western ... » South,translation left Sul in Portuguese
+SHIP-483-019,english_translation (quantity),"16 ... » Sul ... — — 1.442,0 — 151.531,0 3.401,0 7.344,0","16 ... » South ... — — 1.442,0 — 151.531,0 3.401,0 7.344,0",translation left Sul in Portuguese
+SHIP-483-020,english_translation (railroad),Great Western ... Network Norte,Great Western ... North network,translation left Norte in Portuguese
+SHIP-483-020,english_translation (quantity),"14 ... Network Norte ... — — 633,0 — 37.329,0 2.980,0 34 931,0 1.174,0 10.325,0","14 ... North network ... — — 633,0 — 37.329,0 2.980,0 34 931,0 1.174,0 10.325,0",translation left Norte in Portuguese
+SHIP-483-021,english_translation (railroad),Network Bahiana ... Bahia e Minas,Bahia network ... Bahia e Minas,translation half in Portuguese

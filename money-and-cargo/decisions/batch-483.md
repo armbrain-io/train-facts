@@ -27,3 +27,6 @@
 
 ## Gaps
 - No pay: the staff table on page 92 gives head counts only. No ticket prices or tariffs were seen. Fuel and cost-by-department pages were not opened. See leads-483.csv.
+
+## After the check
+- 101 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
