@@ -4670,3 +4670,27 @@ RS-160-015,"Decauville Progrès type 020 T (No. 869, La Bouillotte)",La Bouillot
 RS-160-016,Koppel 020 T of the Nemours sand quarries (No. 2649),020 T 2649; Koppel 2649,160,steam,France,Sablières de Nemours (sand quarries),1900s,0-4-0T (French 020 T),60 cm,tank; industrial; narrow-gauge; preserved,0,no,no,batch-160.csv
 RS-160-017,Borsig 60 cm tank engine of the Orb mines (No. 7983),Borsig 030 T n° 7983; Borsig 020 T n° 7983,160,steam,France,"Mines de l'Orb, Hérault",1910s,"0-4-0T (French 020 T) per the notice's description, two axles; its title prints 030 T",0.60 m,tank; industrial; narrow-gauge; preserved,0,no,no,batch-160.csv
 RS-160-018,Couillet 030 T of the Maizy-Hauterive sugar works (No. 1576),Couillet 1576; 030 T 1576 n° 1,160,steam,France,Maizy-Hauterive farm sugar works (Aisne),1910s,0-6-0T (French 030 T),0.50 m,tank; industrial; narrow-gauge; preserved,0,no,no,batch-160.csv
+RS-161-001,"Passenger car No. 1 ""Sultanie""",Sultanie; Султание,161,passenger car,Bulgaria,,1860s,,,preserved; one-off; passenger,0,no,no,batch-161.csv
+RS-161-002,Passenger car No. 5 of Tsar Ferdinand,Salon car of Tsar Ferdinand I; Личният вагон на цар Фердинанд I,161,passenger car,Bulgaria,,1890s,,,preserved; one-off; passenger,0,no,no,batch-161.csv
+RS-161-003,Passenger car No. 17 of Boris III,Salon car of knyaz Boris,161,passenger car,Bulgaria,,1910s,,,preserved; one-off; passenger,0,no,no,batch-161.csv
+RS-161-004,Royal train sleeping car No. 101,Passenger car No. 101,161,passenger car,Bulgaria,,1900s,,,preserved; one-off; passenger,0,no,no,batch-161.csv
+RS-161-005,"Bulgarian royal saloons 050, 051 and 052",Korona Express saloons; Корона експрес; 050-1 A; 051-9 A; 052-7,161,passenger car,Bulgaria,Bulgarian State Railways (BDZ),1930s,,standard gauge,standard-gauge; preserved; passenger,0,no,no,batch-161.csv
+RS-161-006,Korona Express carriage 055-0,Iranian Shah's carriage; Korona Express 055-0,161,passenger car,Bulgaria,Bulgarian State Railways (BDZ),1940s,,standard gauge,standard-gauge; preserved; one-off; passenger,0,no,no,batch-161.csv
+RS-161-007,Korona Express security carriage 056-8 DK,Korona Express security carriage; 056-8 DK,161,passenger car,Bulgaria,Bulgarian State Railways (BDZ),,,standard gauge,standard-gauge; preserved; one-off,0,no,no,batch-161.csv
+RS-161-008,Korona Express carriage 057-8,Korona Express 057-8,161,passenger car,Bulgaria,Bulgarian State Railways (BDZ),1950s,,standard gauge,standard-gauge; preserved; one-off; passenger,0,no,no,batch-161.csv
+RS-161-009,Korona Express carriage 058-4 A,Korona Express 058-4,161,passenger car,Bulgaria,Bulgarian State Railways (BDZ),1960s,,standard gauge,standard-gauge; preserved; one-off; passenger,0,no,no,batch-161.csv
+RS-161-010,Bulgarian 760 mm third-class carriage C764 (No. 502),C764 502; С764,161,passenger car,Bulgaria,,1920s,,760 mm,narrow-gauge; preserved; passenger,0,no,no,batch-161.csv
+RS-161-011,Bulgarian 760 mm composite carriage BC764 (No. 558),BC764 558; ВС764,161,passenger car,Bulgaria,,1940s,,760 mm,narrow-gauge; preserved; passenger,0,no,no,batch-161.csv
+RS-161-012,Romanian Royal Train coaches (Breda),Trenul Regal; Romanian Royal Train; Trenul Regal al României,161,passenger car,Romania,,,,,preserved; passenger,0,no,no,batch-161.csv
+RS-161-013,Călugăreni train coaches,Trenul Călugăreni; Calugareni train,161,passenger car,Romania,Bucharest Filaret - Giurgiu line,1860s,,,preserved; passenger,0,no,no,batch-161.csv
+RS-161-014,Moldovița train coaches,Trenul Moldovița; Moldovita train,161,passenger car,Romania,,1880s,,,preserved; passenger,0,no,no,batch-161.csv
+RS-161-015,Astra AVA 200 coach,AVA 200; Seria 21-90; Seria 21-91; Z-type Astra coach,161,passenger car,Romania,"Romanian Railways (CFR), later CFR Călători",1990s,,,passenger; express,0,no,no,batch-161.csv
+RS-161-016,Astra InterRegio Type 1 coach,InterRegio type 1 AEE,161,passenger car,Romania,,,,,passenger,0,no,no,batch-161.csv
+RS-161-017,Astra InterRegio Type 2 coach,InterRegio type 2 AEE,161,passenger car,Romania,,,,,passenger,0,no,no,batch-161.csv
+RS-161-018,Tito's Blue Train (Plavi voz),Plavi voz; Plavi voz Josipa Broza Tita; Blue Train (Yugoslavia),161,passenger car,Serbia,,1950s,,,passenger; preserved,0,no,no,batch-161.csv
+RS-161-019,Saloon car of Emperor Franz Joseph (Požega),Salon kola cara Franca Jozefa; Franz Joseph saloon car,161,passenger car,Bosnia and Herzegovina,,1880s,,,preserved; one-off; passenger,0,no,no,batch-161.csv
+RS-161-020,Gredelj ABee coach,ABee coach,161,passenger car,Croatia,,1980s,,,passenger,0,no,no,batch-161.csv
+RS-161-021,Gredelj At coach,At coach,161,passenger car,Croatia,,1970s,,,passenger,0,no,no,batch-161.csv
+RS-161-022,Gredelj Bee coach,Bee coach; Putnički vagon 2. razreda Bee,161,passenger car,Croatia,,1980s,,,passenger,0,no,no,batch-161.csv
+RS-161-023,Gredelj Bcee couchette coach,Bcee coach; Putnički kušet vagon 2. razreda,161,passenger car,Croatia,,1980s,,,passenger,0,no,no,batch-161.csv
+RS-161-024,Gredelj WL sleeping car,WL sleeping car; Vagon za spavanje WL,161,passenger car,Croatia,,1980s,,,passenger,0,no,no,batch-161.csv

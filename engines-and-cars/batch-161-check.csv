@@ -52,3 +52,20 @@ RS-161-023,name (quote),Putnički kušet vagon 2. razreda,Bcee 2nd class couchet
 RS-161-023,first_built (quote),has been built by reconstruction and modernization of Y coach type manufactured in 1984 year,Y coach type manufactured in 1984 year,trimmed to the words confirmed
 RS-161-023,top_speed (quote),The maximum permitted speed of coach is 160 km/h,maximum permitted speed of coach is 160 km/h,trimmed to the words confirmed
 RS-161-023,kind (quote),"divided in 9 compartments with 6 beds, 1 personnel compartment",divided in 9 compartments with 6 beds,trimmed to the words confirmed
+RS-161-003,looks.interior_layout,Two large round ceiling lamps in line with a fan hung on a rod between them.,Two large round ceiling lamps in line with a fan hung on a rod between them; three clock dials in a row above the end doorway.,dials clearly visible in the picture
+RS-161-011,pictures.P01.description,Side of a blue-green coach with eight or so wide windows and small end doors.,Side of a blue-green coach with a row of wide windows and narrower end windows or doors.,"""eight or so"" not confirmed when counted on the page"
+RS-161-011,looks.windows_and_doors,Wide windows with rounded corners; a door at each end of the side.,Wide windows with rounded corners; narrower openings at each end of the side.,small picture does not prove both end openings are doors
+RS-161-011,looks.wheel_sizes_and_spacing,,Two-axle bogies near each end.,running gear visible when the page is scrolled
+RS-161-011,pictures.decisions,"The running gear was behind the cookie notice, so it is not described.",,running gear seen clear of the notice
+RS-161-015,pictures.P01.description,"First-class coach at a platform, whole side and one end seen at an angle.","First-class coach at a platform, side seen at an angle from one end.",the coach end itself is hidden by the next coach
+RS-161-015,looks.windows_and_doors,"Row of square-cornered dark windows, some with a top light; one door at each end.","Row of square-cornered dark windows, some with a top light; door at the near end.",far-end door not distinguishable
+RS-161-020,pictures.decisions,,page not reopened: on 1 January 2027 the checker met an automatic visitor check on tzv-gredelj.hr and left it.,"bot check; licence, view and notes could not be rechecked; stays DO NOT USE"
+RS-161-020,looks.confidence,high,low,"page not reopened, notes not rechecked against the picture"
+RS-161-021,pictures.decisions,,page not reopened: on 1 January 2027 the checker met an automatic visitor check on tzv-gredelj.hr and left it.,"bot check; licence, view and notes could not be rechecked; stays DO NOT USE"
+RS-161-021,looks.confidence,medium,low,"page not reopened, notes not rechecked against the picture"
+RS-161-022,pictures.decisions,,page not reopened: on 1 January 2027 the checker met an automatic visitor check on tzv-gredelj.hr and left it.,"bot check; licence, view and notes could not be rechecked; stays DO NOT USE"
+RS-161-022,looks.confidence,medium,low,"page not reopened, notes not rechecked against the picture"
+RS-161-023,pictures.decisions,,page not reopened: on 1 January 2027 the checker met an automatic visitor check on tzv-gredelj.hr and left it.,"bot check; licence, view and notes could not be rechecked; stays DO NOT USE"
+RS-161-023,looks.confidence,high,low,"page not reopened, notes not rechecked against the picture"
+RS-161-024,pictures.decisions,,page not reopened: on 1 January 2027 the checker met an automatic visitor check on tzv-gredelj.hr and left it.,"bot check; licence, view and notes could not be rechecked; stays DO NOT USE"
+RS-161-024,looks.confidence,medium,low,"page not reopened, notes not rechecked against the picture"
