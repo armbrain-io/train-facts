@@ -34,3 +34,8 @@ id,event_date,date_precision,place,country,latitude,longitude,railroad,event_typ
 187-033,1859,year,"Baltimore, Maryland",United States,,,,opening,,,,,,The city ran its last streetcar by 1963.,"Public transit came to Baltimore, a city that had grown to 170,000 people."
 187-034,1963,year,"Baltimore, Maryland",United States,,,,business,,,,,,Rail fans opened a streetcar museum a few years later.,Baltimore ran its last streetcar.
 187-035,1970,year,"Baltimore, Maryland",United States,,,,daily life,,,,,,,The Baltimore Streetcar Museum moved its collection from Lake Roland Park to its home on Falls Road.
+187-036,1943-02-08,day,"Pine Bluff, Arkansas",United States,,,St. Louis Southwestern (Cotton Belt),first run,,,,,,It was retired in 1955.,Cotton Belt steam locomotive No. 819 began service.
+187-037,1955,year,"Pine Bluff, Arkansas",United States,,,St. Louis Southwestern (Cotton Belt),daily life,,,,,,Rail fans set out to save it in 1983.,Steam locomotive No. 819 was retired and given to the City of Pine Bluff.
+187-038,1983-10-18,day,"Pine Bluff, Arkansas",United States,,,,business,,,,,,Restoration began in 1984.,"The Cotton Belt Rail Historical Society was organized, mainly to save steam locomotive No. 819."
+187-039,1986,year,"Pine Bluff, Arkansas",United States,,,,first run,,,,,,It was in service until 1992.,"Restored steam locomotive No. 819 went back into service, more than thirty years after it was retired."
+187-040,1965,year,"Fish Camp, California",United States,,,Yosemite Mountain Sugar Pine,business,Rudy Stauffer,,,,,The first run came in 1967.,Rudy Stauffer bought the Shay logging locomotive No. 10 and several logging cars to start a steam line near Yosemite.
