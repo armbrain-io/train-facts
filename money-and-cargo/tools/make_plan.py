@@ -480,6 +480,7 @@ EXTRA += [
     ("Worldwide", "1880", "1914", "staff pay tables and tariffs in other journal volumes"),
     ("Mexico", "1880", "1940", "company accounts, cargo and pay from official yearbooks"),
     ("Mexico", "1896", "1938", "traffic and pay from historical yearbook scans of the statistics office"),
+    ("Southern and East Africa", "1890", "1970", "pay, fares, cargo and accounts from official yearbooks and reports"),
 ]
 
 for r, a, b, sc in EXTRA:

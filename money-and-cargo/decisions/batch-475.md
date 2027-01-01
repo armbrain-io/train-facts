@@ -32,3 +32,6 @@
 - No site refused the browser and no human check came up. The first part of the 1905 yearbook gave a server error when its text was fetched.
 - No pay, fares, freight rates or operating costs were found in the pages read.
 - Three railways are listed in the 1905 table with no figures: Oriental Mexicano, Marfil á San Gregorio é Irapuato, and Otumba á Calpulalpan. Campeche á Lerma has passenger figures but no total. None is entered.
+
+## After the check
+- 85 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
