@@ -49,3 +49,7 @@
 ## Skipped
 
 - No site refused access.
+- The checker opened both details pages: Public Domain Mark.
+
+## After the check
+- 148 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
