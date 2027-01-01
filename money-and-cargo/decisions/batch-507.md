@@ -31,3 +31,6 @@
 ## Skipped and gaps
 
 - No site refused access. No 1960s tons by commodity were found in the pages read.
+
+## After the check
+- 129 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

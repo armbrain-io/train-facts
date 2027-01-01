@@ -512,6 +512,7 @@ EXTRA += [
     ("New Zealand", "1950", "1959", "the empty 1950s: railway fares, freight, pay, costs and accounts from official yearbooks"),
     ("British Guiana, Malaya, Nyasaland and Iraq", "1870", "1939", "thin places: railway fares, freight, pay, costs and accounts from scanned colonial and government reports"),
     ("United States", "1919", "1970", "freight by commodity for the years with few cargo rows, from Statistical Abstract and commerce commission tables"),
+    ("United States", "1882", "1970", "yearly averages of freight rate per ton-mile, fare per passenger-mile, employee pay and railway income for years not yet covered, from historical statistics"),
 ]
 
 for r, a, b, sc in EXTRA:
