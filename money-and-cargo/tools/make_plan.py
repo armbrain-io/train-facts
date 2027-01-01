@@ -470,6 +470,7 @@ EXTRA += [
     ("United States", "1870", "1910", "railway pay and everyday prices from state labour bureau reports"),
     ("Latin America", "1870", "1940", "pay, fares and freight from official yearbooks with dense tables"),
     ("Central and southern Europe", "1870", "1938", "company accounts and traffic from dense official tables"),
+    ("China, Japan and Korea", "1890", "1945", "fares, pay and traffic from guidebooks and official yearbooks"),
 ]
 
 for r, a, b, sc in EXTRA:

@@ -23,3 +23,8 @@
 
 ## Gaps
 - No single private companies, no wages or costs, nothing for Spain, Portugal, Greece, Serbia or Bulgaria, and nothing after 1895.
+
+- After the check, English translations were added to the German quotes that had none.
+
+## After the check
+- 93 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
