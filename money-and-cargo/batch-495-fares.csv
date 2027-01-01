@@ -1,0 +1,3 @@
+id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
+FARE-495-001,Switzerland,SBB,2025,"Long-Distance Services, all passengers, average",,,,0.200,CHF,other: passenger-kilometer,"On average SBB earned 0.200 Swiss francs for each kilometer a passenger travelled on its long-distance trains in 2025. This is income per passenger-kilometer, not a ticket price. Read on 1 January 2027."
+FARE-495-002,Switzerland,SBB,2025,"Regional Services, all passengers, average",,,,0.186,CHF,other: passenger-kilometer,"On average SBB earned 0.186 Swiss francs for each kilometer a passenger travelled on its regional trains in 2025. This is income per passenger-kilometer, not a ticket price. Read on 1 January 2027."
