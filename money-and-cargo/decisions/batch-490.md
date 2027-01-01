@@ -30,3 +30,6 @@
 
 ## Gaps
 - No pay by district for 1912 to 1916 and nothing for 1916.
+
+## After the check
+- 92 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
