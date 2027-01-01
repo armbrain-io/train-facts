@@ -548,6 +548,7 @@ EXTRA += [
     ("Russia", "1878", "1895", "the earlier years: cargo, fares, freight, fuel and accounts from railway journal reports"),
     ("Many countries", "1878", "1898", "railway staff pay, hours and coal prices from articles found through the journal's own subject index"),
     ("United States", "1870", "1905", "freight rates by commodity and distance, including unusual cargo, from state railroad commission reports"),
+    ("India", "1870", "1910", "goods rates and fares by class from period guides, tariff books and rate inquiries"),
 ]
 
 for r, a, b, sc in EXTRA:
