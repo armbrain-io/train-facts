@@ -545,6 +545,7 @@ EXTRA += [
     ("Bavaria, Saxony, Wuerttemberg and Baden", "1878", "1906", "German state lines: staff pay, coal and upkeep costs, cargo and accounts from railway journal reports"),
     ("Australia", "1878", "1906", "the colonies' lines: accounts, cargo, fares, freight, pay and coal from German railway journal reports"),
     ("Russia", "1878", "1906", "cargo, fares, freight, staff pay, coal and accounts from railway journal reports"),
+    ("Russia", "1878", "1895", "the earlier years: cargo, fares, freight, fuel and accounts from railway journal reports"),
 ]
 
 for r, a, b, sc in EXTRA:
