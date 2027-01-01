@@ -525,6 +525,7 @@ EXTRA += [
     ("Britain and Ireland", "1840", "1867", "fares and freight rates of more companies from the 1867 royal commission returns"),
     ("England", "1840", "1867", "fares and freight rates of the large English companies from the 1867 royal commission returns"),
     ("Canada", "1860", "1879", "thin 1870s: company accounts, traffic by cargo, fares, freight, pay and fuel from official railway statistics"),
+    ("India", "1850", "1869", "the thin 1850s and early 1860s: fares, freight rates, traffic by cargo, pay, coal and accounts from official railway reports"),
 ]
 
 for r, a, b, sc in EXTRA:

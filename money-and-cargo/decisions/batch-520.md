@@ -4,7 +4,7 @@
 
 ## Source
 
-- Returns: Railway Statistics of Canada, printed 1876 (archive.org item returnsrailwayst00cana; the item record names Queen's University Library as contributor and gives the full title and the 1876 date). The title page itself was not read on the scan. Country is quoted from the opening table (n8).
+- Returns: Railway Statistics of Canada, printed 1876 (archive.org item returnsrailwayst00cana; the item record names Queen's University Library as contributor and gives the full title and the 1876 date). The title page (scan n6) was read in the check: Returns. Railway Statistics of Canada, Ottawa, printed by Maclean, Roger & Co., 1876. Country is quoted from the opening table (n8).
 - Pages used: 8, 10, 11, 23, 24, 25, 26, 27 and 30 (scan number = printed page + 15).
 
 ## Choices
@@ -32,3 +32,6 @@
 
 - No freight rates, pay or fuel costs were found on the pages read. Second class, way and immigrant way fares were seen but not used; see leads-520.csv.
 - No site refused access. Other years of the 1870s were not read.
+
+## After the check
+- 133 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
