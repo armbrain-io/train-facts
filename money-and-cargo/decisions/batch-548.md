@@ -22,3 +22,6 @@ Wage rows only. Read on page images on January 1, 2027.
 
 - No Japan, Denmark or Portugal line was seen in the tables used. Everyday prices were not recorded.
 - Railroad conductors (printed pages 356 to 360), the first and last pages of the brakemen and firemen tables, station agents, and volume II of the report were not read.
+
+## After the check
+- 135 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
