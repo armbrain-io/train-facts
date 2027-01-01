@@ -26,3 +26,6 @@
 
 ## Gaps
 - The pay rolls of July 1842, 1843 and 1844, the other station agents, and the toll-only through table were not filed. See leads-486.csv.
+
+## After the check
+- 129 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
