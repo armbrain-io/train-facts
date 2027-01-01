@@ -5,7 +5,7 @@ Read on page images on January 1, 2027.
 ## Sources
 
 - Railway Policy in India (archive.org item railwaypolicyin00bellgoog). Preface dated Calcutta, January 1894. The preface says the book is based on Government of India records but has no official authority. Printed pages cited: 203, 204, 205, 218, 221, 224, 225 and the preface.
-- Illustrated guide to the South Indian Railway (archive.org item illustratedguid00ltdgoog). Printed pages cited: 123, 124, 131, 132, 135, 137 and 141.
+- Illustrated guide to the South Indian Railway (archive.org item illustratedguid00ltdgoog). Printed pages cited: 123, 124, 130, 131, 132, 135, 137 and 141.
 - Both details pages say NOT_IN_COPYRIGHT and "Book digitized by Google from the library of the University of Michigan". Neither names HathiTrust or "Original from".
 
 ## Choices
@@ -29,3 +29,6 @@ Read on page images on January 1, 2027.
 - No station-to-station fares and no rates by single cargo were found in the pages read. Coal and grain appear only as limits.
 - No totals to add up in the tables used.
 - The search inside the 1879 railway report and the policy book failed on the archive's side, so the 1879 report was not read. No site refused the browser.
+
+## After the check
+- 119 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

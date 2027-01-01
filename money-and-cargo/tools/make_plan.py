@@ -549,6 +549,7 @@ EXTRA += [
     ("Many countries", "1878", "1898", "railway staff pay, hours and coal prices from articles found through the journal's own subject index"),
     ("United States", "1870", "1905", "freight rates by commodity and distance, including unusual cargo, from state railroad commission reports"),
     ("India", "1870", "1910", "goods rates and fares by class from period guides, tariff books and rate inquiries"),
+    ("Argentina, Cuba, Peru and Colombia", "1870", "1940", "fares, freight rates, railway pay and everyday prices from guidebooks and government commercial reports"),
 ]
 
 for r, a, b, sc in EXTRA:
