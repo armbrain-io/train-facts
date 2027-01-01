@@ -1,0 +1,2 @@
+id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
+FARE-502-001,Netherlands,Hollandsche IJzeren Spoorweg,1857,all classes together (reiziger),,,,0.033135,Dutch guilders,other: Ned. mijl (Dutch mile),"Each passenger brought in 0.033135 guilders per mile travelled on average in 1857. This is an average of income, not a ticket price. The 1,187,824 passengers covered 29,508,081 miles."
