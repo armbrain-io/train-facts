@@ -5,7 +5,7 @@
 ## Sources
 
 - Jahrbuch für Volkswirthschaft und Statistik, third year, Leipzig 1855 (title page n7), pages 339 to 341 (n349 to n351): Austrian state lines by quarter. Scan says only "Digitized by Google".
-- Handbook for Travellers in Northern Italy, page 297 (n335). The catalogue says 1852. No printed date was found on the pages read (a handwritten "1852" stands on the half-title), so year is empty. The fares could be older than the book.
+- Handbook for Travellers in Northern Italy, page 297 (n335). Fourth edition, London 1852 (title page n7; preface n9 dated July 1852). The fares carry no date of their own and could be older than the book, so year is empty.
 - Giornale delle strade ferrate, page 646 (n641): Austrian and Lombardo-Venetian networks in 1857, in francs. Scan says only "Digitized by Google".
 
 ## Choices
@@ -33,3 +33,6 @@
 ## Money form
 
 - The guide prints fares as "14 lire Austriache 50 c."; the amount column holds 14.50. The quote check was switched off for those rows, and each was compared with the page by eye.
+
+## After the check
+- 68 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

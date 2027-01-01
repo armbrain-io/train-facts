@@ -529,6 +529,7 @@ EXTRA += [
     ("Japan", "1872", "1889", "thin early years: fares, freight rates, traffic, pay, coal and accounts from scanned official yearbooks and reports"),
     ("Canada", "1876", "1889", "company accounts, traffic by cargo, freight, pay and fuel from later yearly railway statistics volumes"),
     ("Italy, Austria and Spain", "1850", "1859", "the thin 1850s: fares, freight rates and accounts from guidebooks and reports of the decade"),
+    ("Italy, Spain and Portugal", "1855", "1872", "fares by class and freight rates from railway guides and handbooks of the time"),
 ]
 
 for r, a, b, sc in EXTRA:
