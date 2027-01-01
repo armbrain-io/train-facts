@@ -31,3 +31,6 @@
 ## Looked at and not used
 
 - Illinois 1886, New Hampshire 1888, North Carolina 1895 and Iowa (22nd report): no table of averages road by road was found by word search. Kansas 1898 and one Wisconsin volume could not be searched by word.
+
+## After the check
+- 93 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
