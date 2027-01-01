@@ -27,3 +27,7 @@ All numbers were read on page images on January 1, 2027, with closer crops of th
 
 - The Ulster Railway left the Inquiry 9 table blank (n252). The London, Brighton and South Coast return ends at Inquiry 4 (n161).
 - No Welsh company is covered.
+- The checker opened the item page: 1867, no HathiTrust or licence line.
+
+## After the check
+- 150 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

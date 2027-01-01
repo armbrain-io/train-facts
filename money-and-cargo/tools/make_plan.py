@@ -538,6 +538,7 @@ EXTRA += [
     ("Egypt, Turkey and Siam", "1890", "1950", "missing railway pay and everyday prices from consular, labor and government reports"),
     ("Switzerland and Norway", "1878", "1910", "accounts, shipments, fares, freight, staff pay and coal from railway journal reports"),
     ("Britain and Ireland", "1844", "1867", "goods rates by class and unusual cargo for companies still missing from the 1867 royal commission returns"),
+    ("Britain and Ireland", "1886", "1914", "railway pay by job and hours from official wage inquiries and returns"),
 ]
 
 for r, a, b, sc in EXTRA:
