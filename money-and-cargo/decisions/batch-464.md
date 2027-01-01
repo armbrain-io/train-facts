@@ -23,3 +23,6 @@
 
 ## Gaps
 - One country and two years only. No pay, ticket prices or tariffs were read. See leads-464.csv.
+
+## After the check
+- 106 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
