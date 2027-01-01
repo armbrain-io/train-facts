@@ -1,4 +1,4 @@
-# Batch 452 - France, passenger fares and railway pay, 1860s to 1890s
+# Batch 502 - France, passenger fares and railway pay, 1860s to 1890s
 
 - 225 records after the check: 172 fares (169 between named towns, 3 prices by distance) and 53 pay rows. All figures were read on page scans at archive.org.
 - Fare sources: travel guides printed or dated 1867 (Paris and northern France, German), 1868, 1870 and 1874 (northern Italy, with the way there through France), 1874 (Paris), 1886 (southern France, French) and 1895 (south-eastern France).
@@ -36,15 +36,15 @@
 
 ## Check
 - Second helper, December 30, 2026. All 228 records were checked against the page scans they cite, every page opened: 175 fares and 53 pay rows. Every amount matches the page.
-- Changed: 113 records. In 39 of them the record or a quote changed; in the other 74 only the source label changed, because the guide's year is now read in the book itself. Removed: none. Every change is in batch-452-check.csv.
-- Guides of 1867 (FARE-452-158 to 169): the introduction, page XXXI, prints the order 1st, 2nd, 3rd class. The rows now name the class.
+- Changed: 113 records. In 39 of them the record or a quote changed; in the other 74 only the source label changed, because the guide's year is now read in the book itself. Removed: none. Every change is in batch-502-check.csv.
+- Guides of 1867 (FARE-502-158 to 169): the introduction, page XXXI, prints the order 1st, 2nd, 3rd class. The rows now name the class.
 - Chagny to Roanne (010 to 012, 073, 074): the summaries said the line passes Le Creusot. Both guides show that the town is on another branch, from Montchanin.
 - Nevers to Lyon (084 to 086): the place quote was not on the page word for word. Replaced.
-- Est day rate (WAGE-452-008, 009): the rate is printed without "a day". The summary now says so.
+- Est day rate (WAGE-502-008, 009): the rate is printed without "a day". The summary now says so.
 - Est 1897 (010 to 018): the distance premium also covers engine-shed duty. The pension figures come from the next page, now cited.
 - Misprint Chagny to Roanne 1886 ("9 h. 40") and the Rouen guards (lowest 25, highest 22, average 23.50) are printed as the batch says. Both are left as they were.
 - Two printed fares do not fit the usual 4 : 3 ratio and may be misprints; kept as printed: Dijon to Neuchâtel 15.20 (guide of 1867) and Paris to Neuchâtel 44.15 (Paris guide of 1874).
-- FARE-452-173 to 175 repeated the figures of FARE-354-017 to 019 from a sister guide. The lead removed them after the check; their IDs are not reused.
+- FARE-502-173 to 175 repeated the figures of FARE-354-017 to 019 from a sister guide. The lead removed them after the check; their IDs are not reused.
 - Not opened by the checker: the title page of the 1874 northern Italy guide, which the researcher read. The fare page itself is marked "Italy I. 3rd Edit." The other six guides' years were confirmed on scans.
 - Rows that could not be verified: none.
 - Not added: the 1867 guide's price by distance, about 11, 8 and 6 centimes a kilometre (scan n43 of 10620422bsb). It would make three good records.

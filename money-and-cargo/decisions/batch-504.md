@@ -1,4 +1,4 @@
-# Batch 454 - France, costs, 1850 to 1899
+# Batch 504 - France, costs, 1850 to 1899
 
 331 costs, all French. 236 carry a year between 1850 and 1899; 228 of those fall in 1850-1877. 95 have no year because the page gives none. 46 name the Paris-Lyon-Méditerranée or a line that joined it.
 
@@ -40,10 +40,10 @@ All of these were settled by the check below. The list is kept as first written,
 
 The digits 3 and 5 look alike in the 1858 and 1860 books. The shared browser kept changing page, so close-ups of these pages failed. They were read at normal size only:
 
-- Volume 1, page n318: cost per kilometre of Paris-Lyon (558,000 and 518,000; the machine text has 338,000 and 318,000), Strasbourg (437,000) and Orléans (444,000). Land, works and track on other pages support the 500,000s for Paris-Lyon. COST-454-165 to 168.
-- Volume 1, page n332: ties 44, 75 and 55, rails 25 and 27. COST-454-100, 101, 104 to 106.
-- Volume 1, page n347: tunnels at 2,300 to 2,450. COST-454-128.
-- Volume 2, page n607: engine at 83,000; the machine text has 85,000. COST-454-188.
+- Volume 1, page n318: cost per kilometre of Paris-Lyon (558,000 and 518,000; the machine text has 338,000 and 318,000), Strasbourg (437,000) and Orléans (444,000). Land, works and track on other pages support the 500,000s for Paris-Lyon. COST-504-165 to 168.
+- Volume 1, page n332: ties 44, 75 and 55, rails 25 and 27. COST-504-100, 101, 104 to 106.
+- Volume 1, page n347: tunnels at 2,300 to 2,450. COST-504-128.
+- Volume 2, page n607: engine at 83,000; the machine text has 85,000. COST-504-188.
 - Volume 1, pages n325 to n331, n346 and n720.
 
 The rail contract tables, the running-cost tables and the 1867 price table were checked in close-up.
@@ -76,8 +76,8 @@ The rail contract tables, the running-cost tables and the 1867 price table were 
 
 A second helper reopened every cited page and compared all 331 rows with it. 36 rows changed, 0 removed; two game-notes rows were also reworded. Most changes are to wording or quotes. Two amounts changed:
 
-- COST-454-167, Paris to Strasbourg per kilometre: 437,000 is now 457,000. In close-up the middle digit matches the 5s on the page and not the 3s. No total on the page tests it. The book's own table (scan n306) gives 427,000 for the line.
-- COST-454-119, earthworks Tours-Nantes: 106,661 is now 106,601. The totals in the table give this figure.
+- COST-504-167, Paris to Strasbourg per kilometre: 437,000 is now 457,000. In close-up the middle digit matches the 5s on the page and not the 3s. No total on the page tests it. The book's own table (scan n306) gives 427,000 for the line.
+- COST-504-119, earthworks Tours-Nantes: 106,661 is now 106,601. The totals in the table give this figure.
 
 The other flagged figures were read in close-up and stand:
 
@@ -100,4 +100,4 @@ The two Wikisource texts were checked as web text, not against the printed pages
 
 A search by year and amount found no repeat of a figure in another batch's cost file. Two contracts share a year and price with batch 100 but belong to other railways.
 
-Every change is in batch-454-check.csv.
+Every change is in batch-504-check.csv.
