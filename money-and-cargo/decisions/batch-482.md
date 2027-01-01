@@ -26,3 +26,6 @@
 
 ## Gaps
 - Nothing for 1912 to 1916 and no older regional groups for 1907 to 1910. No hours are printed in this table, so hours are empty.
+
+## After the check
+- 98 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
