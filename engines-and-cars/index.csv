@@ -4623,6 +4623,22 @@ RS-157-021,Innovia Monorail 300 (Bangkok Pink and Yellow lines),Innovia Monorail
 RS-157-022,J-TREC train for the Bangkok MRT Purple Line,MRT Chalong Ratchadham Line train,157,railcar and multiple unit,Thailand,"MRT Purple Line, Bangkok",,,,passenger,1,no,no,batch-157.csv
 RS-157-023,CRRC Dalian light rail vehicle for Manila MRT Line 3,Dalian train; MRT-3 Dalian LRV; CNR Dalian LRV,157,railcar and multiple unit,Philippines,"MRT Line 3, Metro Manila",,,,passenger,0,no,yes,batch-157.csv
 RS-157-024,Seoul Subway Line 5 new train of 2022,서울 지하철 5호선 신조전동차; Seoul Line 5 new train (501-505 first),157,railcar and multiple unit,South Korea,Seoul Subway Line 5,,,,passenger; numerous,0,no,no,batch-157.csv
+RS-158-001,Egyptian Government Railway Beyer Peacock 0-6-0 (order 160),,158,steam,Egypt,Egyptian Government Railway,,0-6-0,,,0,no,no,batch-158.csv
+RS-158-002,Egyptian Government Railway Beyer Peacock 0-4-2 (order 268),,158,steam,Egypt,Egyptian Government Railway,,0-4-2,,,0,no,no,batch-158.csv
+RS-158-003,Egyptian Government Railway Beyer Peacock 0-6-0 (order 670),,158,steam,Egypt,Egyptian Government Railway,,0-6-0,,,0,no,no,batch-158.csv
+RS-158-004,Egyptian State Railway Beyer Peacock 2-4-0 tank (order 2927),,158,steam,Egypt,Egyptian State Railway,,2-4-0T,,tank,0,no,no,batch-158.csv
+RS-158-005,Egyptian Railway Robert Stephenson long-boiler engine,"Egyptian Railway Nos 995, 996, 1021, 1022",158,steam,Egypt,Egyptian Railway,,,,,0,no,no,batch-158.csv
+RS-158-006,Egyptian Government Railway Neilson 2-4-0 (order E647),,158,steam,Egypt,Egyptian Government Railway,,2-4-0,4 ft 8 1/2 in,standard-gauge,0,no,no,batch-158.csv
+RS-158-007,Egyptian Government Railways Neilson 0-6-0 (order E807),,158,steam,Egypt,Egyptian Government Railways,,0-6-0,4 ft 8 1/2 in,standard-gauge,0,no,no,batch-158.csv
+RS-158-008,Egyptian State Railway North British/Sentinel 2-4-2 (order L908),,158,steam,Egypt,Egyptian State Railway,,2-4-2,4 ft 8 1/2 in,standard-gauge,0,no,no,batch-158.csv
+RS-158-009,Egyptian State Railways Nasmyth Wilson 2-8-2 (2 ft 5 1/2 in gauge),,158,steam,Egypt,Egyptian State Railways,,2-8-2,2 ft 5 1/2 in,narrow-gauge,0,no,no,batch-158.csv
+RS-158-010,Gold Coast Railway Nasmyth Wilson 2-8-2,,158,steam,Ghana,Gold Coast Railway,,2-8-2,3 ft 6 in,narrow-gauge,0,no,no,batch-158.csv
+RS-158-011,Nigerian Railway Nasmyth Wilson 4-8-0,,158,steam,Nigeria,Nigerian Railway,,4-8-0,3 ft 6 in,narrow-gauge,0,no,no,batch-158.csv
+RS-158-012,Nigerian Railway Nasmyth Wilson 4-6-2,,158,steam,Nigeria,Nigerian Railway,,4-6-2,3 ft 6 in,narrow-gauge,0,no,no,batch-158.csv
+RS-158-013,Togoland Railway Nasmyth Wilson 4-6-0,,158,steam,Togo,Togoland Railway,,4-6-0,metre,narrow-gauge,0,no,no,batch-158.csv
+RS-158-014,Sierra Leone Government Railway Manning Wardle 0-4-0ST 'Nellie',Nellie,158,steam,Sierra Leone,Sierra Leone Government Railway,1910s,0-4-0ST,2 ft 6 in,tank; shunting; narrow-gauge; preserved,0,no,no,batch-158.csv
+RS-158-015,Sierra Leone Government Railway Hunslet 0-6-0T (1897),,158,steam,Sierra Leone,Sierra Leone Government Railway,,0-6-0T,2 ft 6 in,tank; narrow-gauge,0,no,no,batch-158.csv
+RS-158-016,Egyptian Railways Robert Stephenson engine of 1865,,158,steam,Egypt,Egyptian Railways,1860s,,,preserved,0,no,no,batch-158.csv
 RS-159-001,Goldsworthy Mining B class,GML B class; GML 1 and GML 2,159,diesel,Australia,Goldsworthy Mining (GML),1960s,,4 ft 8 1/2 in,goods; industrial; standard-gauge; preserved,0,no,no,batch-159.csv
 RS-159-002,Goldsworthy Mining A class,GML A class; GML 3 to GML 8,159,diesel,Australia,Goldsworthy Mining (GML),,Co-Co,4 ft 8 1/2 in,goods; industrial; standard-gauge,0,no,no,batch-159.csv
 RS-159-003,Hamersley Iron C628 class,C628 class; Alco Century 628 (Hamersley),159,diesel,Australia,Hamersley Iron,,,,goods; industrial,0,no,no,batch-159.csv
