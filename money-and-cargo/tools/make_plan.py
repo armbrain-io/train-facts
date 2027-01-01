@@ -468,6 +468,7 @@ EXTRA += [
     ("United States", "1902", "1916", "daily pay by job in the remaining regions and later years"),
     ("United States", "1870", "1900", "accounts of small lines from state commission tables"),
     ("United States", "1870", "1910", "railway pay and everyday prices from state labour bureau reports"),
+    ("Latin America", "1870", "1940", "pay, fares and freight from official yearbooks with dense tables"),
 ]
 
 for r, a, b, sc in EXTRA:

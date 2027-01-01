@@ -29,3 +29,8 @@
 - Colorado stationary engineers: the printed average does not match the railroads' figures as read.
 - No board or rent rows: no table of them was found by word search in the Colorado report.
 - The rest of both tables, and the other Colorado counties, are in the leads file.
+
+- The checker proposed spelling "B. & M." out as Burlington & Missouri from the report's index. No page says the initials mean that road, so the printed initials were kept (inferred match: Burlington & Missouri R. R., listed in the same report's index, scan page n531).
+
+## After the check
+- 97 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
