@@ -32,3 +32,6 @@
 ## Gaps
 
 - No large English company is covered. Pages not listed above were not read.
+
+## After the check
+- 144 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
