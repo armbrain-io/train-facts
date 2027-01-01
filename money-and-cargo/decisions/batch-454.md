@@ -22,3 +22,6 @@
 - The pages read do not state railway pay, so there are no wage rows. Labour pay in the Malay States is in costs as an everyday price.
 - Nothing for Africa: searches for guides to Algeria, Tunis and South Africa found no open scan of a fitting handbook in the time allowed.
 - The archive.org advanced search address refused the page fetcher, so it was not used.
+
+## After the check
+- 70 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
