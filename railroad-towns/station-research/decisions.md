@@ -300,3 +300,22 @@ Main corrections
 Wikimedia
 - Waited until after midnight Central because of the three refusals on Dec 30. Then 12 pages opened, one at a time, at least 3 minutes apart (06:01-06:35 UTC). The 13th (Montélimar) was refused at 06:37:44 UTC. No Wikimedia page was opened after it, and no copy was used.
 - Pages still to open: Montélimar, Le Creusot (station and town), Clermont-Ferrand, Saint-Étienne, Orléans, the lines Marseille-Ventimiglia, Paris-Bordeaux, Moret-Lyon, Nevers-Chagny, Rognac-Aix, Saint-Germain-des-Fossés-Nîmes, Laroche-Cosne and Valence-Moirans, and Wikisource's Britannica (Toulon, Dijon, Nevers) and American Cyclopaedia (Nevers).
+
+### Batch 61 second recheck, Jan 1 2027
+
+Took up only the 42 rows listed as still not checked above. Every one is now checked against its live page in the browser; none is left. Script in the batch work folder (recheck2); changes are the "recheck 2027-01-01" lines at the end of batch-61-check.csv.
+
+Counts
+- 42 of 42 rows checked: 24 right as they stood, 18 changed, 0 removed. 10 rows added.
+- Facts rows: 522 before, 532 now. All 18 stations and 14 routes kept.
+
+Main corrections
+- R06 Rognac to Aix: "open for goods (2025)" said too much. The page says goods trains ran until the last bauxite train on 28 January 2022; later goods trains are not confirmed. Sources disagree on the inauguration: 31 August 1856 (Wikipedia, which gives 10 October 1856 as the opening to traffic) or 10 October 1856 (Aix council). S09 still follows the council.
+- S18 Montélimar: opened 29 June 1854 (this replaces "the opening date is not confirmed" above). Taking down part of the old building in the 2016 works was a plan; the page does not say it was done.
+- S17 Le Creusot: latitude and longitude added from the station's page (this replaces "no coordinates found" above). Country now cites the station's page, so the town's page was not needed.
+- S07 and R08: the Grand-Central company got the line to Clermont-Ferrand in 1855, the PLM from 1857, now one row each.
+- Status: R02 is now "open (2025)" and R10 "open (2022)", the years those pages were last edited. R11 and R14 have quotes that say trains run.
+
+Sources
+- 17 Wikimedia pages opened, one at a time, at least 3 minutes apart (06:44-07:35 UTC). No refusal.
+- Other official pages were searched first. Two agree but were read by web fetch only, so the rows were not moved: the town of Aubagne (train arrived 27 October 1858) and the Burgundy heritage register (Auxerre to Clamecy opened 4 July 1870).
