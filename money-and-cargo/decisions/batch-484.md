@@ -31,3 +31,6 @@
 
 ## Gaps
 - No passengers by class, and miles for one company only. Nothing new for the 1840s, 1860s or 1870s. See leads-484.csv.
+
+## After the check
+- 110 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

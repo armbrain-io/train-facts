@@ -489,6 +489,7 @@ EXTRA += [
     ("United States", "1907", "1916", "daily pay by job from later national statistics volumes"),
     ("Brazil", "1919", "1920", "remaining lines and cargo in the 1920 federal railway statistics"),
     ("Britain and Ireland", "1840", "1875", "company receipts, costs and traffic from early official returns"),
+    ("Brazil", "1919", "1920", "cargo by commodity still unfiled in the 1920 statistics"),
 ]
 
 for r, a, b, sc in EXTRA:
