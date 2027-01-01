@@ -25,3 +25,6 @@
 ## Gaps
 - Nothing after 1906. No hours are printed in these tables, so hours are empty.
 - Groups I to V, IX and X are left as leads.
+
+## After the check
+- 83 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
