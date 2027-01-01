@@ -49,3 +49,7 @@
 ## Skipped
 
 - No site refused access.
+- SHIP-539-007 income left out: its last digit is smudged and no total confirms it.
+
+## After the check
+- 143 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
