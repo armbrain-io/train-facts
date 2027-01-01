@@ -17,3 +17,6 @@
 ## Gaps
 - No railway pay was found in these two guides, so there are no wage rows.
 - The build script does not know "Rvn." (reales de vellón) as a money sign. The batch was built with a scratch copy of the script that has this one sign added; the shared script was not changed.
+
+## After the check
+- 78 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

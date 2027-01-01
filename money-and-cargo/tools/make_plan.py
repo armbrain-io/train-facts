@@ -458,6 +458,7 @@ EXTRA += [
     ("Worldwide", "1850", "1950", "unusual cargo rates and loads"),
     ("United States and Europe", "1830", "1950", "unusual cargo, second search"),
     ("Europe and the Americas", "1830", "1869", "fares and pay from early guidebooks and reports"),
+    ("Africa and Asia", "1860", "1914", "fares and prices from travellers' handbooks"),
 ]
 
 for r, a, b, sc in EXTRA:
