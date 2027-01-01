@@ -1,10 +1,4 @@
 id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
-SHIP-498-001,Finland,Finnish State Railways,1933,January,goods of all kinds,687.4,thousand tons,,,,,All goods carried by the state railways in January 1933.
-SHIP-498-002,Finland,Finnish State Railways,1933,June,goods of all kinds,"1,008.2",thousand tons,,,,,All goods carried by the state railways in June 1933.
-SHIP-498-003,Finland,Finnish State Railways,1934,January,goods of all kinds,"1,064.0",thousand tons,,,,,All goods carried by the state railways in January 1934. The figure is marked preliminary.
-SHIP-498-004,Finland,Finnish State Railways,1934,June,goods of all kinds,"1,184.1",thousand tons,,,,,All goods carried by the state railways in June 1934. The figure is marked preliminary.
-SHIP-498-005,Finland,Finnish State Railways,1935,January,goods of all kinds,980.5,thousand tons,,,,,All goods carried by the state railways in January 1935. The figure is marked preliminary.
-SHIP-498-006,Finland,Finnish State Railways,1935,June,goods of all kinds,"1,029.3",thousand tons,,,,,All goods carried by the state railways in June 1935. The figure is marked preliminary.
 SHIP-498-007,Sweden,Swedish State Railways,1904,,"meat (Kött), wagonloads (vagnslastgods)","3,381",tons,,,"58,723",Kronor (as printed),"3,381 tons of meat carried an average 412 km for 58,723 kronor. Own traffic means goods carried only on the state lines, in loads of 5 tons and more."
 SHIP-498-008,Sweden,Swedish State Railways,1904,,"butter (Smör), wagonloads (vagnslastgods)",480,tons,,,"7,694",Kronor (as printed),"480 tons of butter carried an average 328 km for 7,694 kronor. Own traffic means goods carried only on the state lines, in loads of 5 tons and more."
 SHIP-498-009,Sweden,Swedish State Railways,1904,,"cheese (Ost), wagonloads (vagnslastgods)","3,366",tons,,,"66,123",Kronor (as printed),"3,366 tons of cheese carried an average 539 km for 66,123 kronor. Own traffic means goods carried only on the state lines, in loads of 5 tons and more."

@@ -2,7 +2,7 @@
 
 ## Sources and terms
 - Statistics Sweden scans: statistical yearbook 1939 and the state railway board's 1904 goods traffic report. The office's page on digitized older statistics says the files are free to use and copy, with credit. Credit: Source: Statistics Sweden and the title of the publication.
-- Bank of Finland Monthly Bulletin, October 1935. The bank's terms keep its copyright and allow limited reuse with credit. Only single figures are used. Credit: Source: Bank of Finland.
+- Bank of Finland Monthly Bulletin, October 1935: not used. The check removed its 8 records and the Finland game note, because the archive's terms (https://publications.bof.fi/info/copyright) allow public reuse only for non-commercial purposes ("ei-kaupallisiin tarkoituksiin").
 
 ## Choices
 - Private lines: all 24 lines for 1936, and the 12 lines for 1937 that batch 211 left as a lead. Railway names follow batch 211.
@@ -11,13 +11,11 @@
 - The average rates include commission and extra fees, as the report's introduction says (printed page VI, PDF page 8). They are averages, not tariff rates.
 - 24 of the cargo kinds on printed pages 515 to 518 were used. Each gives one rate row and one shipment row.
 - Batch 211 has 1904 tons of coal and coke and of charcoal from another book with a wider count. Both are kept and the summaries warn about it.
-- Finnish figures marked * are preliminary, and the summaries say so.
 
 ## Total check
 - Private lines 1936: income, passenger income, goods income, costs and surplus of the 24 lines add up to the printed totals. The line lengths add up to the printed 4,965.8 km.
 - Private lines 1937: income less costs is one (thousand kr.) more than the printed surplus for Karlskrona—Växjö and Norra Östergötlands. The printed figures are kept.
 - 1904 cargo: tons, ton-kilometers and income were divided to check every average used; all agree.
-- Finland: the twelve months add up to the printed totals for goods, revenue and cost in 1933 and 1934.
 
 ## Skipped
 - otos.stat.fi: the transport yearbooks of 1958 and 1975 only download in the browser, and other files gave the page fetcher a client error. No figure was taken from the machine text.
@@ -25,3 +23,8 @@
 
 ## Gaps
 - No pay and no passenger fares. Nothing from 1860 to 1903 or after 1937. The state railway yearly reports in the leads are the best next step.
+
+- The checker found that the Bank of Finland archive terms allow non-commercial, unaltered reuse only, so the 8 Finnish records and the Finland game note were removed.
+
+## After the check
+- 84 records kept, 8 removed. `tools/build.py` must not be rerun for this batch from the old data file.
