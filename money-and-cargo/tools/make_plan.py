@@ -502,6 +502,7 @@ EXTRA += [
     ("Switzerland and Belgium", "1960", "2026", "fares, pay and traffic from openly licensed data and reports"),
     ("Canada", "1930", "1975", "pay, accounts and cargo from national railway statistics reports"),
     ("United States", "1916", "1950", "railway pay and prices from labour statistics bulletins"),
+    ("Sweden and Finland", "1860", "1990", "pay, fares, freight and accounts from historical official statistics"),
 ]
 
 for r, a, b, sc in EXTRA:

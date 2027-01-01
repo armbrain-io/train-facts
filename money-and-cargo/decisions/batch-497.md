@@ -27,3 +27,6 @@ Read on January 1, 2027.
 
 ## Not found
 - The handbook's report of the eastern trainmen's award of December 1, 1926. See leads-497.csv.
+
+## After the check
+- 108 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
