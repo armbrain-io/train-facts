@@ -41,3 +41,6 @@
 
 - No pay, fuel, rates or fares on the pages opened. Only the year to June 1887 is covered; 1883, 1884, 1886, 1888 and 1889 are still open.
 - The 1885 volume was not opened (see leads-526.csv). No site refused access.
+
+## After the check
+- 150 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
