@@ -30,3 +30,6 @@
 
 - No site refused the browser. One archive.org text search address failed and another server answered.
 - Opened and not used: Bradshaw's Continental guide bub_gb_w3dKAAAAYAAJ (dated July 1887). Checked through the page fetcher only: bradshawsmonthly00lond (catalogued 1878), and bradshawsillust01chargoog and bradshawsillust03bradgoog (no fares by class found in the part read).
+
+## After the check
+- 72 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

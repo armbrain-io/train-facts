@@ -530,6 +530,7 @@ EXTRA += [
     ("Canada", "1876", "1889", "company accounts, traffic by cargo, freight, pay and fuel from later yearly railway statistics volumes"),
     ("Italy, Austria and Spain", "1850", "1859", "the thin 1850s: fares, freight rates and accounts from guidebooks and reports of the decade"),
     ("Italy, Spain and Portugal", "1855", "1872", "fares by class and freight rates from railway guides and handbooks of the time"),
+    ("Canada", "1883", "1889", "company accounts and traffic by cargo for later years from yearly railway statistics volumes"),
 ]
 
 for r, a, b, sc in EXTRA:
