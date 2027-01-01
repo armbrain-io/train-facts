@@ -18,7 +18,7 @@
 - Tariffs, fares and bridge tolls are not dated in the articles, so their year is empty. The summaries give the year of the article.
 - The Egyptian goods tariff was turned by the journal from miles, cantars and paras into kilometers, 100 kilograms and centimes. It is kept as the journal prints it. Express goods and the special tariff on the same page were left out (see the leads).
 - Egypt: income from "fast traffic" covers passengers, animals and express goods together, so the passenger income field is empty for 1883 to 1888.
-- Egypt 1881 and 1882 are already in batch 059 and were left out. Total income and costs for 1889 are in batch 203, so the 1889 row holds only what was missing. Batch 203 has other passenger and goods figures for 1888; both are kept.
+- Egypt 1881 and 1882 are already in batch 059 and were left out. Total income and costs for 1889 are in batch 203, so the 1889 row holds only what was missing. Passenger numbers for 1889 and 1890 are there too and were taken out here in the check. Batch 203 has other passenger and goods figures for 1888; both are kept.
 - Egypt 1887: two yearly reports print different money and passenger figures. The first is in the fields, the second in extra facts marked conflicting.
 - Egyptian goods weight for 1880 to 1888 was left out: the heading says tonnes, but the figures (such as 1,134) can only be millions of tonnes.
 - Chile: two columns are headed passenger traffic with very different income. The one in the passenger table is used and no total is given.
@@ -44,3 +44,6 @@
 ## Skipped
 
 - No site refused access. The word search of the index volume failed with an error, and one search hit a fetch limit; the index was read on the page images instead.
+
+## After the check
+- 125 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

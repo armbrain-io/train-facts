@@ -516,6 +516,7 @@ EXTRA += [
     ("Denmark", "1870", "1980", "goods by kind, passengers, average receipts and yearly accounts from railway journal reports"),
     ("Serbia, Bulgaria, Romania, Uruguay, Egypt and Chile", "1878", "1915", "thin places: accounts, shipments, fares, freight and staff pay from railway journal reports"),
     ("Egypt, Uruguay, Chile, Greece and Luxembourg", "1880", "1915", "thin places still missing: accounts, shipments, passengers, freight and pay from railway journal reports"),
+    ("Austria", "1870", "1929", "the thin 1870s, 1900s, 1910s and 1920s: accounts, shipments, fares, freight, pay and coal from railway journal reports"),
 ]
 
 for r, a, b, sc in EXTRA:
