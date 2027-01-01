@@ -1,0 +1,79 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-501-001,New Zealand,,1867,everyday price,wheaten bread (Auckland),0 0 2½,£ s d (as printed),pound,Wheaten bread cost 2½d. a pound on average in Auckland province in 1867.
+COST-501-002,New Zealand,,1867,everyday price,wheaten bread (Taranaki),0 0 2½,£ s d (as printed),pound,Wheaten bread cost 2½d. a pound on average in Taranaki province in 1867.
+COST-501-003,New Zealand,,1867,everyday price,wheaten bread (Wellington),0 0 2,£ s d (as printed),pound,Wheaten bread cost 2d. a pound on average in Wellington province in 1867.
+COST-501-004,New Zealand,,1867,everyday price,wheaten bread (Hawke's Bay),0 0 2¼,£ s d (as printed),pound,Wheaten bread cost 2¼d. a pound on average in Hawke's Bay province in 1867.
+COST-501-005,New Zealand,,1867,everyday price,wheaten bread (Nelson),0 0 2½,£ s d (as printed),pound,Wheaten bread cost 2½d. a pound on average in Nelson province in 1867.
+COST-501-006,New Zealand,,1867,everyday price,wheaten bread (Marlborough),0 0 3,£ s d (as printed),pound,Wheaten bread cost 3d. a pound on average in Marlborough province in 1867.
+COST-501-007,New Zealand,,1867,everyday price,wheaten bread (Canterbury),0 0 1¾,£ s d (as printed),pound,Wheaten bread cost 1¾d. a pound on average in Canterbury province in 1867.
+COST-501-008,New Zealand,,1867,everyday price,wheaten bread (Otago),0 0 2,£ s d (as printed),pound,Wheaten bread cost 2d. a pound on average in Otago province in 1867.
+COST-501-009,New Zealand,,1867,everyday price,wheaten bread (Southland),0 0 3,£ s d (as printed),pound,Wheaten bread cost 3d. a pound on average in Southland province in 1867.
+COST-501-010,New Zealand,,1867,everyday price,fresh butter (Auckland),0 1 3,£ s d (as printed),pound,Fresh butter cost 1s. 3d. a pound on average in Auckland province in 1867.
+COST-501-011,New Zealand,,1867,everyday price,fresh butter (Taranaki),0 1 0,£ s d (as printed),pound,Fresh butter cost 1s. a pound on average in Taranaki province in 1867.
+COST-501-012,New Zealand,,1867,everyday price,fresh butter (Wellington),0 1 3,£ s d (as printed),pound,Fresh butter cost 1s. 3d. a pound on average in Wellington province in 1867.
+COST-501-013,New Zealand,,1867,everyday price,fresh butter (Hawke's Bay),0 1 3,£ s d (as printed),pound,Fresh butter cost 1s. 3d. a pound on average in Hawke's Bay province in 1867.
+COST-501-014,New Zealand,,1867,everyday price,fresh butter (Nelson),0 1 5,£ s d (as printed),pound,Fresh butter cost 1s. 5d. a pound on average in Nelson province in 1867.
+COST-501-015,New Zealand,,1867,everyday price,fresh butter (Marlborough),0 1 4,£ s d (as printed),pound,Fresh butter cost 1s. 4d. a pound on average in Marlborough province in 1867.
+COST-501-016,New Zealand,,1867,everyday price,fresh butter (Canterbury),0 1 2,£ s d (as printed),pound,Fresh butter cost 1s. 2d. a pound on average in Canterbury province in 1867.
+COST-501-017,New Zealand,,1867,everyday price,fresh butter (Otago),0 1 6,£ s d (as printed),pound,Fresh butter cost 1s. 6d. a pound on average in Otago province in 1867.
+COST-501-018,New Zealand,,1867,everyday price,fresh butter (Southland),0 1 3,£ s d (as printed),pound,Fresh butter cost 1s. 3d. a pound on average in Southland province in 1867.
+COST-501-019,New Zealand,,1867,everyday price,coffee (Auckland),0 1 4,£ s d (as printed),pound,Coffee cost 1s. 4d. a pound on average in Auckland province in 1867. A note under the table says the prices of all dutiable articles include the duty.
+COST-501-020,New Zealand,,1867,everyday price,coffee (Taranaki),0 1 10,£ s d (as printed),pound,Coffee cost 1s. 10d. a pound on average in Taranaki province in 1867. A note under the table says the prices of all dutiable articles include the duty.
+COST-501-021,New Zealand,,1867,everyday price,coffee (Wellington),0 1 8,£ s d (as printed),pound,Coffee cost 1s. 8d. a pound on average in Wellington province in 1867. A note under the table says the prices of all dutiable articles include the duty.
+COST-501-022,New Zealand,,1867,everyday price,coffee (Hawke's Bay),0 1 9,£ s d (as printed),pound,Coffee cost 1s. 9d. a pound on average in Hawke's Bay province in 1867. A note under the table says the prices of all dutiable articles include the duty.
+COST-501-023,New Zealand,,1867,everyday price,coffee (Nelson),0 1 10,£ s d (as printed),pound,Coffee cost 1s. 10d. a pound on average in Nelson province in 1867. A note under the table says the prices of all dutiable articles include the duty.
+COST-501-024,New Zealand,,1867,everyday price,coffee (Marlborough),0 2 0,£ s d (as printed),pound,Coffee cost 2s. a pound on average in Marlborough province in 1867. A note under the table says the prices of all dutiable articles include the duty.
+COST-501-025,New Zealand,,1867,everyday price,coffee (Canterbury),0 1 9,£ s d (as printed),pound,Coffee cost 1s. 9d. a pound on average in Canterbury province in 1867. A note under the table says the prices of all dutiable articles include the duty.
+COST-501-026,New Zealand,,1867,everyday price,coffee (Otago),0 1 6,£ s d (as printed),pound,Coffee cost 1s. 6d. a pound on average in Otago province in 1867. A note under the table says the prices of all dutiable articles include the duty.
+COST-501-027,New Zealand,,1867,everyday price,coffee (Southland),0 1 9,£ s d (as printed),pound,Coffee cost 1s. 9d. a pound on average in Southland province in 1867. A note under the table says the prices of all dutiable articles include the duty.
+COST-501-028,New Zealand,,1867,everyday price,flour (Auckland),1 14 0,£ s d (as printed),other: 196 lbs.,Flour cost £1 14s. for 196 pounds on average in Auckland province in 1867.
+COST-501-029,New Zealand,,1867,everyday price,flour (Taranaki),2 4 0,£ s d (as printed),other: 196 lbs.,Flour cost £2 4s. for 196 pounds on average in Taranaki province in 1867.
+COST-501-030,New Zealand,,1867,everyday price,flour (Wellington),1 6 0,£ s d (as printed),other: 196 lbs.,Flour cost £1 6s. for 196 pounds on average in Wellington province in 1867.
+COST-501-031,New Zealand,,1867,everyday price,flour (Hawke's Bay),2 10 0,£ s d (as printed),other: 196 lbs.,Flour cost £2 10s. for 196 pounds on average in Hawke's Bay province in 1867.
+COST-501-032,New Zealand,,1867,everyday price,flour (Nelson),1 10 0,£ s d (as printed),other: 196 lbs.,Flour cost £1 10s. for 196 pounds on average in Nelson province in 1867.
+COST-501-033,New Zealand,,1867,everyday price,flour (Marlborough),1 12 0,£ s d (as printed),other: 196 lbs.,Flour cost £1 12s. for 196 pounds on average in Marlborough province in 1867.
+COST-501-034,New Zealand,,1867,everyday price,flour (Canterbury),1 4 0,£ s d (as printed),other: 196 lbs.,Flour cost £1 4s. for 196 pounds on average in Canterbury province in 1867.
+COST-501-035,New Zealand,,1867,everyday price,flour (Otago),1 4 0,£ s d (as printed),other: 196 lbs.,Flour cost £1 4s. for 196 pounds on average in Otago province in 1867.
+COST-501-036,New Zealand,,1867,everyday price,flour (Southland),2 10 0,£ s d (as printed),other: 196 lbs.,Flour cost £2 10s. for 196 pounds on average in Southland province in 1867.
+COST-501-037,New Zealand,,1867,everyday price,wheat (Auckland),0 5 6,£ s d (as printed),other: Imperial bushel,Wheat cost 5s. 6d. an Imperial bushel on average in Auckland province in 1867.
+COST-501-038,New Zealand,,1867,everyday price,wheat (Taranaki),0 7 6,£ s d (as printed),other: Imperial bushel,Wheat cost 7s. 6d. an Imperial bushel on average in Taranaki province in 1867.
+COST-501-039,New Zealand,,1867,everyday price,wheat (Wellington),0 4 6,£ s d (as printed),other: Imperial bushel,Wheat cost 4s. 6d. an Imperial bushel on average in Wellington province in 1867.
+COST-501-040,New Zealand,,1867,everyday price,wheat (Hawke's Bay),0 5 6,£ s d (as printed),other: Imperial bushel,Wheat cost 5s. 6d. an Imperial bushel on average in Hawke's Bay province in 1867.
+COST-501-041,New Zealand,,1867,everyday price,wheat (Nelson),0 5 6,£ s d (as printed),other: Imperial bushel,Wheat cost 5s. 6d. an Imperial bushel on average in Nelson province in 1867.
+COST-501-042,New Zealand,,1867,everyday price,wheat (Marlborough),0 5 0,£ s d (as printed),other: Imperial bushel,Wheat cost 5s. an Imperial bushel on average in Marlborough province in 1867.
+COST-501-043,New Zealand,,1867,everyday price,wheat (Canterbury),0 3 9,£ s d (as printed),other: Imperial bushel,Wheat cost 3s. 9d. an Imperial bushel on average in Canterbury province in 1867.
+COST-501-044,New Zealand,,1867,everyday price,wheat (Otago),0 5 6,£ s d (as printed),other: Imperial bushel,Wheat cost 5s. 6d. an Imperial bushel on average in Otago province in 1867.
+COST-501-045,New Zealand,,1867,everyday price,wheat (Southland),0 6 0,£ s d (as printed),other: Imperial bushel,Wheat cost 6s. an Imperial bushel on average in Southland province in 1867.
+COST-501-046,New Zealand,,1867,everyday price,beef (Auckland),0 0 6¾,£ s d (as printed),pound,Beef cost 6¾d. a pound on average in Auckland province in 1867.
+COST-501-047,New Zealand,,1867,everyday price,beef (Taranaki),0 0 7½,£ s d (as printed),pound,Beef cost 7½d. a pound on average in Taranaki province in 1867.
+COST-501-048,New Zealand,,1867,everyday price,beef (Wellington),0 0 6,£ s d (as printed),pound,Beef cost 6d. a pound on average in Wellington province in 1867.
+COST-501-049,New Zealand,,1867,everyday price,beef (Hawke's Bay),0 0 3,£ s d (as printed),pound,Beef cost 3d. a pound on average in Hawke's Bay province in 1867.
+COST-501-050,New Zealand,,1867,everyday price,beef (Nelson),0 0 7,£ s d (as printed),pound,Beef cost 7d. a pound on average in Nelson province in 1867.
+COST-501-051,New Zealand,,1867,everyday price,beef (Marlborough),0 0 6,£ s d (as printed),pound,Beef cost 6d. a pound on average in Marlborough province in 1867.
+COST-501-052,New Zealand,,1867,everyday price,beef (Canterbury),0 0 7,£ s d (as printed),pound,Beef cost 7d. a pound on average in Canterbury province in 1867.
+COST-501-053,New Zealand,,1867,everyday price,beef (Southland),0 0 9,£ s d (as printed),pound,Beef cost 9d. a pound on average in Southland province in 1867.
+COST-501-054,New Zealand,,1867,everyday price,mutton (Auckland),0 0 5¾,£ s d (as printed),pound,Mutton cost 5¾d. a pound on average in Auckland province in 1867.
+COST-501-055,New Zealand,,1867,everyday price,mutton (Taranaki),0 0 6,£ s d (as printed),pound,Mutton cost 6d. a pound on average in Taranaki province in 1867.
+COST-501-056,New Zealand,,1867,everyday price,mutton (Wellington),0 0 7,£ s d (as printed),pound,Mutton cost 7d. a pound on average in Wellington province in 1867.
+COST-501-057,New Zealand,,1867,everyday price,mutton (Hawke's Bay),0 0 3,£ s d (as printed),pound,Mutton cost 3d. a pound on average in Hawke's Bay province in 1867.
+COST-501-058,New Zealand,,1867,everyday price,mutton (Nelson),0 0 6,£ s d (as printed),pound,Mutton cost 6d. a pound on average in Nelson province in 1867.
+COST-501-059,New Zealand,,1867,everyday price,mutton (Marlborough),0 0 6,£ s d (as printed),pound,Mutton cost 6d. a pound on average in Marlborough province in 1867.
+COST-501-060,New Zealand,,1867,everyday price,mutton (Canterbury),0 0 5,£ s d (as printed),pound,Mutton cost 5d. a pound on average in Canterbury province in 1867.
+COST-501-061,New Zealand,,1867,everyday price,mutton (Southland),0 0 8,£ s d (as printed),pound,Mutton cost 8d. a pound on average in Southland province in 1867.
+COST-501-062,New Zealand,,1867,everyday price,pork (Auckland),0 0 6¼,£ s d (as printed),pound,Pork cost 6¼d. a pound on average in Auckland province in 1867.
+COST-501-063,New Zealand,,1867,everyday price,pork (Taranaki),0 0 6,£ s d (as printed),pound,Pork cost 6d. a pound on average in Taranaki province in 1867.
+COST-501-064,New Zealand,,1867,everyday price,pork (Wellington),0 0 7,£ s d (as printed),pound,Pork cost 7d. a pound on average in Wellington province in 1867.
+COST-501-065,New Zealand,,1867,everyday price,pork (Hawke's Bay),0 0 3,£ s d (as printed),pound,Pork cost 3d. a pound on average in Hawke's Bay province in 1867.
+COST-501-066,New Zealand,,1867,everyday price,pork (Nelson),0 0 8,£ s d (as printed),pound,Pork cost 8d. a pound on average in Nelson province in 1867.
+COST-501-067,New Zealand,,1867,everyday price,pork (Marlborough),0 0 7,£ s d (as printed),pound,Pork cost 7d. a pound on average in Marlborough province in 1867.
+COST-501-068,New Zealand,,1867,everyday price,pork (Canterbury),0 0 6,£ s d (as printed),pound,Pork cost 6d. a pound on average in Canterbury province in 1867.
+COST-501-069,New Zealand,,1867,everyday price,pork (Southland),0 0 11,£ s d (as printed),pound,Pork cost 11d. a pound on average in Southland province in 1867.
+COST-501-070,New Zealand,,1867,everyday price,milk (Auckland),0 0 5,£ s d (as printed),other: quart,Milk cost 5d. a quart on average in Auckland province in 1867.
+COST-501-071,New Zealand,,1867,everyday price,milk (Taranaki),0 0 4,£ s d (as printed),other: quart,Milk cost 4d. a quart on average in Taranaki province in 1867.
+COST-501-072,New Zealand,,1867,everyday price,milk (Wellington),0 0 5,£ s d (as printed),other: quart,Milk cost 5d. a quart on average in Wellington province in 1867.
+COST-501-073,New Zealand,,1867,everyday price,milk (Hawke's Bay),0 0 6,£ s d (as printed),other: quart,Milk cost 6d. a quart on average in Hawke's Bay province in 1867.
+COST-501-074,New Zealand,,1867,everyday price,milk (Nelson),0 0 6,£ s d (as printed),other: quart,Milk cost 6d. a quart on average in Nelson province in 1867.
+COST-501-075,New Zealand,,1867,everyday price,milk (Marlborough),0 0 6,£ s d (as printed),other: quart,Milk cost 6d. a quart on average in Marlborough province in 1867.
+COST-501-076,New Zealand,,1867,everyday price,milk (Canterbury),0 0 4,£ s d (as printed),other: quart,Milk cost 4d. a quart on average in Canterbury province in 1867.
+COST-501-077,New Zealand,,1867,everyday price,milk (Otago),0 0 6,£ s d (as printed),other: quart,Milk cost 6d. a quart on average in Otago province in 1867.
+COST-501-078,New Zealand,,1867,everyday price,milk (Southland),0 0 6,£ s d (as printed),other: quart,Milk cost 6d. a quart on average in Southland province in 1867.
