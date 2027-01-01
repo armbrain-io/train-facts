@@ -26,3 +26,8 @@ Read on January 1, 2027.
 
 ## Not read
 - The introduction (pages 5 and 6) beyond its opening lines, fuel, ties, rails and taxes (pages 36 to 39), materials (page 48), freight and passengers by company (page 130), 1936 pay (from page 30). See leads-496.csv.
+
+- Page 29 really prints 899.66 for the yearly average pay of freight handlers, so it is a misprint in the source; that job stays out.
+
+## After the check
+- 110 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
