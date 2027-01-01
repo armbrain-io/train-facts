@@ -1,0 +1,6 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-503-001,China,"Woosung Road Co., Limited",1876,festivals and holydays,passengers,250,passengers per train,,,,,"Holiday crowds on the train, described as quite common after traffic began on July 3, 1876. The train had 130 seats."
+SHIP-503-002,China,Kaiping Mines and Railway,1883,,coal,135 to 150,tons per day,,,,,Average coal carried each day. The report says no outside freight was carried at the time. The year is the date of the report; the kind of ton is not stated.
+SHIP-503-003,China,Kaiping Mines and Railway,1883,,coke,20,tons per day,,,,,Coke carried each day. The report says no outside freight was carried at the time. The year is the date of the report; the kind of ton is not stated.
+SHIP-503-004,China,Kaiping Mines and Railway,1883,,limestone,25,tons per day,,,,,Limestone carried each day. The report says no outside freight was carried at the time. The year is the date of the report; the kind of ton is not stated.
+SHIP-503-005,China,Kaiping Mines and Railway,1883,,all freight,200,tons per day,,,,,"All freight together each day, given as about 200 tons, including the coal, coke and limestone listed in the same sentence. The report says no outside freight was carried at the time. The year is the date of the report; the kind of ton is not stated."
