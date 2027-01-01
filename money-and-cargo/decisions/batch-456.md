@@ -27,3 +27,6 @@
 
 ## Gaps
 - No fares or freight rates: the pages used print none.
+
+## After the check
+- 65 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
