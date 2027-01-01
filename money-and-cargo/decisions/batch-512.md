@@ -42,3 +42,6 @@
 ## Skipped
 
 - No site refused access. Some archive.org catalog searches failed with an error.
+
+## After the check
+- 81 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
