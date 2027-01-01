@@ -1,1 +1,54 @@
 id,field,old value,new value,reason
+RS-167-002,kind,steam; steam,steam,kind must be exactly steam
+RS-167-003,kind,steam; steam,steam,kind must be exactly steam
+RS-167-004,kind,steam; steam,steam,kind must be exactly steam
+RS-167-005,kind,steam; steam,steam,kind must be exactly steam
+RS-167-006,kind,steam; steam,steam,kind must be exactly steam
+RS-167-007,kind,steam; steam,steam,kind must be exactly steam
+RS-167-008,kind,steam; steam,steam,kind must be exactly steam
+RS-167-009,kind,steam; steam,steam,kind must be exactly steam
+RS-167-010,kind,steam; steam,steam,kind must be exactly steam
+RS-167-011,kind,steam; steam,steam,kind must be exactly steam
+RS-167-012,kind,steam; steam,steam,kind must be exactly steam
+RS-167-013,kind,steam; steam,steam,kind must be exactly steam
+RS-167-014,kind,steam; steam,steam,kind must be exactly steam
+RS-167-015,kind,steam; steam,steam,kind must be exactly steam
+RS-167-016,kind,steam; steam,steam,kind must be exactly steam
+RS-167-017,kind,steam; steam,steam,kind must be exactly steam
+RS-167-018,kind,steam; steam,steam,kind must be exactly steam
+RS-167-019,kind,steam; steam,steam,kind must be exactly steam
+RS-167-020,kind,steam; steam,steam,kind must be exactly steam
+RS-167-001,record,Burma Railways YB class,,"duplicate of RS-051-028: same Vulcan sheet, same 50 Burma engines of 1947 and same figures already recorded there"
+RS-167-005,summary,"The Staatsspoorwegen brought in the D14 from Hanomag and Werkspoor, with the first engines dated 1921 and 1922. Engine D1410 now hauls the Jaladara tourist train in Solo.","The Staatsspoorwegen brought in the D14 from Hanomag and Werkspoor, with the first engines dated 1921 and 1922; the source gives a total of 23 but numbers them 01 to 24. Engine D1410 now belongs to the Jaladara tourist train fleet in Solo.",disagreement inside the source mentioned
+RS-167-006,survivors_today fact exact_quote,lokomotif TC.10.08 dipurna tugaskan dan disimpan di Dipo Karawang,dibawa ke Bandung untuk dimonumenkan,quote did not show the monument
+RS-167-006,survivors_today fact english_translation,locomotive TC.10.08 was retired and kept at Karawang depot,brought to Bandung to be made a monument,quote did not show the monument
+RS-167-008,railroad fact exact_quote,"didatangkan oleh Staatsspoorwegen (SS), perusahaan kereta milik pemerintah Kerajaan Belanda antara tahun 1879-1891.","didatangkan oleh Staatsspoorwegen (SS), perusahaan kereta milik pemerintah Kerajaan Belanda antara tahun 1879-1891",page has no full stop there
+RS-167-009,name,Siam State Railways Baldwin Mikado (No. 305),Baldwin Mikado No. 305 (Thailand),"""Siam State Railways"" is not on the page"
+RS-167-009,name fact value,Siam State Railways Baldwin Mikado (No. 305),Baldwin Mikado No. 305 (Thailand),same
+RS-167-009,railroad,State Railway of Thailand (then Siam's state railway),State Railway of Thailand,earlier owner name not on the page
+RS-167-009,railroad fact value,State Railway of Thailand (then Siam's state railway),State Railway of Thailand,same
+RS-167-009,survivors_today fact value,"No. 305, Hua Hin (page checked Jan 1, 2027)","No. 305, opposite the old Hua Hin station (page checked Jan 1, 2027)",quote described a temporary place; page says it is back at its old spot
+RS-167-009,survivors_today fact exact_quote,ไปตั้งชั่วคราวที่ริมทางรถไฟทางขึ้นสนามกอล์ฟหลวงหัวหิน,ตั้งที่เดิมบริเวณตรงข้ามสถานีรถไฟหัวหินหลังเก่า,quote described a temporary place; page says it is back at its old spot
+RS-167-009,survivors_today fact english_translation,placed temporarily beside the railway at the way up to the Royal Hua Hin golf course,standing at its original spot opposite the old Hua Hin railway station,quote described a temporary place; page says it is back at its old spot
+RS-167-009,survivors_today,"No. 305, Hua Hin (page checked Jan 1, 2027)","No. 305, opposite the old Hua Hin station (page checked Jan 1, 2027)",as the fact
+RS-167-009,summary,"Baldwin of the United States built Thai engine No. 305, a 2-8-2 Mikado, in 1925. It is described as the last of its kind in Thailand and stands at Hua Hin.","Thai engine No. 305 is listed as a Baldwin (United States) 2-8-2 Mikado of 1925, though the same article says it was ordered from England. It is described as the last one in Thailand and stands opposite the old Hua Hin station.",place and disagreement corrected
+RS-167-012,track_gauge fact value,750 mm as built; 2 ft since a 2004 rebuild,750 mm as built,one gauge per fact
+RS-167-012,track_gauge fact,,2 ft since a 2004 rebuild,fact added from opened page
+RS-167-012,tags,one-off,,no source says it was the only one of its type
+RS-167-018,tags,one-off,,no source says it was the only one of its type
+RS-167-019,tags,one-off,,no source says it was the only one of its type
+RS-167-015,survivors_today,"6-016 in service; 6-014 derelict at Papar (page checked Jan 1, 2027)","6-016 in service; 6-014 derelict at Papar (undated article, about 2019; page checked Jan 1, 2027)",article carries a July 2019 issue note; not a current state
+RS-167-015,survivors_today fact value,"6-016 in service; 6-014 derelict at Papar (page checked Jan 1, 2027)","6-016 in service (undated article, about 2019; page checked Jan 1, 2027)",same
+RS-167-015,survivors_today fact value,6-014 derelict,"6-014 derelict at Papar (undated article, about 2019; page checked Jan 1, 2027)",same
+RS-167-015,summary,"Vulcan Foundry built three metre-gauge 2-6-2 engines for the North Borneo Railway in 1955, numbered 6-014 to 6-016. Number 6-016 is the one in service on tourist trains.","Vulcan Foundry built three metre-gauge 2-6-2 engines for the North Borneo Railway in 1955, numbered 6-014 to 6-016. An article from about 2019 says only 6-016 was in service, with 6-014 derelict at Papar.",dated; tourist-train claim had no fact
+RS-167-016,maker,Alexander Penney,Alexander Penney (supplier; the source thinks it was a London firm of agents),"source says Penney appears to be agents, so actual builder unknown"
+RS-167-016,maker fact value,Alexander Penney,Alexander Penney (supplier; the source thinks it was a London firm of agents),same
+RS-167-016,maker fact,,"Alexander Penney described as agents, not a builder",fact added from opened page
+RS-167-016,what_it_pulled,construction trains on the main line; later shunting (PROGRESS),construction of the main line; later shunting (PROGRESS),page does not say construction trains
+RS-167-016,what_it_pulled fact value,construction trains on the main line; later shunting (PROGRESS),construction of the main line,same
+RS-167-016,summary,"Alexander Penney supplied two 0-4-2 side tank engines, PROGRESS and ENTERPRISE, dated 1897 and 1898. They were used to build the North Borneo main line, and PROGRESS then shunted at Jesselton until 1922.","Two 0-4-2 side tank engines, PROGRESS and ENTERPRISE, carry Alexander Penney numbers of 1897 and 1898, though the source thinks Penney was a firm of agents. They were used to build the North Borneo main line, and PROGRESS then shunted at Jesselton until 1922.",maker doubt added
+RS-167-020,what_it_pulled,stone from the quarry at Mile 10,,"page says the railway hauled stone, without naming these engines"
+RS-167-020,tags,goods,,same
+RS-167-020,country fact exact_quote,before shipment to the Sarawak Government Railway.,before shipment to the Sarawak Government Railway,page has no full stop there
+RS-167-020,railroad fact exact_quote,before shipment to the Sarawak Government Railway.,before shipment to the Sarawak Government Railway,same
+RS-167-020,summary,"Peckett built two 10-ton 4-4-0 side tanks in 1914, BULAN and BINTANG, for the metre-gauge Sarawak Government Railway. The engines there hauled stone from the quarry at Mile 10.","Peckett supplied two 10-ton 4-4-0 side tanks dated 1914, BULAN and BINTANG, to the metre-gauge Sarawak Government Railway. Their names mean moon and star.",stone claim removed

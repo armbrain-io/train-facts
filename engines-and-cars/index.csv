@@ -4756,3 +4756,38 @@ RS-164-019,VTG Sdggmrs T4000 pocket wagon (Iberian version),T4000; Sdggmrs T4000
 RS-164-020,Transfesa Laaers car carrier wagon (2024 to 2025 delivery),Transfesa Laaers,164,freight car,Spain,Transfesa,,4 axles,"1,435 mm",goods; standard-gauge; numerous,0,no,no,batch-164.csv
 RS-164-021,Transfesa Lfqss flat wagon,Lfqss; similar to Renfe Lgs MC/MC3,164,freight car,Spain,Transfesa,,2 axles,,goods,0,no,no,batch-164.csv
 RS-164-022,Transfesa interchangeable-axle wagon,vagones de ejes intercambiables,164,freight car,Spain,Transfesa,,,,goods,0,no,no,batch-164.csv
+RS-165-001,FS tipo 308 refrigerator wagon,"Carri tipo 308, ex siculo-agrumi",165,freight car,Italy,Ferrovie dello Stato (FS),1910s,,,goods,0,no,no,batch-165.csv
+RS-165-002,FS tipo 348 refrigerator wagon,"Carri tipo 348, ex F derrate alimentari",165,freight car,Italy,Ferrovie dello Stato (FS),1910s,,,goods; numerous,0,no,no,batch-165.csv
+RS-165-003,FS tipo 349 insulated wagon,"Carri tipo 349, ex F a forte isolamento",165,freight car,Italy,Ferrovie dello Stato (FS),1910s,,,goods; numerous,0,no,no,batch-165.csv
+RS-165-004,FS tipo 350 insulated wagon with double roof,"Carri tipo 350, ex 348",165,freight car,Italy,Ferrovie dello Stato (FS),,,,goods,0,no,no,batch-165.csv
+RS-165-005,Sardinian 'Castellamare' covered wagon,Carro modello Castellamare,165,freight car,Italy,"ARST, Sardinia (present owner; original railway not named)",1880s,,,goods; preserved,0,no,no,batch-165.csv
+RS-165-006,Sardinian 'Breda' covered wagon,Carro modello Breda,165,freight car,Italy,"ARST, Sardinia (present owner; original railway not named)",,,,goods; preserved,0,no,no,batch-165.csv
+RS-165-007,Titagarh Firema 45 ft container wagon,Carro merci 45',165,freight car,Italy,,,4 axles,"1,435 mm",goods; standard-gauge,0,no,no,batch-165.csv
+RS-165-008,GCF flat wagons by Titagarh Firema,Titagarh Firema intermodal wagons for GCF,165,freight car,Italy,GCF Generale Costruzioni Ferroviarie,,,,goods,0,no,yes,batch-165.csv
+RS-165-009,InnoWaggon 80 ft platform wagon (Innoway Trieste),"InnoWagon, non-articulated 80-foot InnoWaggon",165,freight car,Italy,Yellow2Rail and Papierholz Austria (first customers),2020s,,,goods,0,no,no,batch-165.csv
+RS-165-012,FS sulphuric acid tank wagon (Breda),Carro cisterna per acido solforico,165,freight car,Italy,Ferrovie dello Stato (FS),,,,goods; tank,0,no,no,batch-165.csv
+RS-165-013,FS fuel tank wagon (Breda),Carro cisterna per combustibili,165,freight car,Italy,Ferrovie dello Stato (FS),,,,goods; tank,0,no,no,batch-165.csv
+RS-165-015,Ilva two-way side-tipping wagon (Breda),Carro autoscaricatore a piano ribaltabile,165,freight car,Italy,Società Ilva,,,,goods; industrial,0,no,no,batch-165.csv
+RS-165-018,Avezzano sugar factory beet wagon (Breda),Carro per barbabietole,165,freight car,Italy,Zuccherificio di Avezzano (sugar factory),,,,goods; industrial,0,no,no,batch-165.csv
+RS-165-019,Dalmine steel ingot wagon (Breda),Carro per lingotti,165,freight car,Italy,Società Dalmine,,,,goods; industrial,0,no,no,batch-165.csv
+RS-165-021,FS closed-sided food wagon (Breda),Carro a sponde chiuse per derrate alimentari,165,freight car,Italy,Ferrovie dello Stato (FS),,,,goods,0,no,no,batch-165.csv
+RS-165-023,FCS open wagon with brakeman's cabin (Breda),Carro aperto con cabina frenatore FCS,165,freight car,Italy,Ferrovie Complementari della Sardegna (FCS),,,,goods,0,no,no,batch-165.csv
+RS-165-024,Valsugana Railway low-sided open wagon (Breda),Carro a sponde aperte tipo basso SIFV,165,freight car,Italy,Società Italiana per la Ferrovia della Valsugana (SIFV),,,,goods,0,no,no,batch-165.csv
+RS-166-001,Class E3 (Taiwan Nos. 3-8),E3形; Taiwan Railway Nos. 3-8,166,steam,Taiwan,Railways Administration of Taiwan Governor-General Office (Railway Department),1880s,2-6-2,,,0,no,no,batch-166.csv
+RS-166-002,"Class E14 (Baldwin 2-4-2, Nos. 14-17)",E14形; 14形; Taiwan Railway Nos. 14-17,166,steam,Taiwan,Railways Administration of Taiwan Governor-General Office (Railway Department),1890s,2-4-2,,,0,no,yes,batch-166.csv
+RS-166-003,"Class 18, later B33 and BK10",18形; E18形; E30形; E33形; B33形; BK10形; BK10; BK24; Taiwan Nos. 18-37,166,steam,Taiwan,Railways Administration of Taiwan Governor-General Office; Taiwan Railway Administration after the war,,2-4-2 tank,,tank; preserved,0,no,no,batch-166.csv
+RS-166-004,Class E50 (Kisha Seizo 2-6-2 tank),E50形; Kisha Seizo 1C1 tank engine for Taiwan,166,steam,Taiwan,Railways Administration of Taiwan Governor-General Office,,2-6-2 tank (1C1),,tank,0,no,no,batch-166.csv
+RS-166-005,Class E70 (North British 4-4-0),E70形; North British 4-4-0 for Taiwan,166,steam,Taiwan,Railways Administration of Taiwan Governor-General Office,,4-4-0,,express,0,no,no,batch-166.csv
+RS-166-006,Class E110 (ALCO 2-6-0),E110形; ALCO 2-6-0 for Taiwan,166,steam,Taiwan,Railways Administration of Taiwan Governor-General Office (Taipei-Takao trunk line),,2-6-0 tender (1C),,express,0,no,no,batch-166.csv
+RS-166-007,Class E200 (ALCO Pacific),E200形; ALCO Pacific for Taiwan,166,steam,Taiwan,Taiwan trunk line (Railways Administration of Taiwan Governor-General Office),,4-6-2 superheated tender engine (2C1),,,0,no,no,batch-166.csv
+RS-166-008,CK101,CK101; CK100型; CK100,166,steam,Taiwan,Taiwan Railway Administration (TRA),,,,preserved,1,no,no,batch-166.csv
+RS-166-009,LDK58,LDK58; LDK50型,166,steam,Taiwan,"East Line narrow gauge, Taiwan Railway",1920s,,0.762 m,narrow-gauge; preserved,1,yes,no,batch-166.csv
+RS-166-010,Taiwan Sugar No. 650,650號蒸汽火車; 台糖650,166,steam,Taiwan,Taiwan Sugar Corporation,,,,industrial; preserved,0,no,no,batch-166.csv
+RS-166-011,Taiwan Sugar No. 346,346號蒸汽火車; 346蒸汽五分車; 台糖346,166,steam,Taiwan,Taiwan Sugar Corporation (Xihu sugar factory),1940s,,,industrial; preserved,1,no,no,batch-166.csv
+RS-166-012,"Moga type (Mogul tank, Gyeongin Railway)",모가형; 모갈형; Moga; Mogal; Mogul-tank형,166,steam,Korea,Gyeongin Railway (Noryangjin-Incheon),,"2 leading wheels and 6 driving wheels, tank engine",,tank,0,no,no,batch-166.csv
+RS-166-013,Hyeogi 11 type (No. 13),혀기11형; 협궤 증기기관차 13호; Hyeogi 11; Hyeoki 11,166,steam,Korea,Suryeo Line and Suin Line,1930s,,762 mm,narrow-gauge; preserved,0,no,no,batch-166.csv
+RS-166-014,Mikai (Mika 1),미카이형; ミカイ; 미카1; Mika 1,166,steam,Korea,Korean trunk lines (Chosen railways),,2-8-2,,goods,0,no,no,batch-166.csv
+RS-166-015,Mikani (Mika 2),미카니형; ミカニ; 미카2; Mika 2,166,steam,Korea,Korean trunk lines (Chosen railways),,2-8-2,,goods,0,no,no,batch-166.csv
+RS-166-016,Pureo type (Prairie tank),푸러; 푸러형; 프레; 프레형; 프레리형; Pureo; Pure; Prairie tank,166,steam,Korea,Gyeongbu Railway and the temporary military railway,,2-6-2 tank,,tank,0,no,no,batch-166.csv
+RS-166-017,Pureha,프레하; 푸러8; Pureha; プレハ,166,steam,Korea,"Gyeongin Line, Chosen railways",,,,,0,no,no,batch-166.csv
+RS-166-018,Sori type (Consolidation),소리; 소리형; Sori 1,166,steam,Korea,,,,,,0,no,no,batch-166.csv

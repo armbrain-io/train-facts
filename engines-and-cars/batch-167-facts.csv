@@ -1,26 +1,4 @@
 id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
-RS-167-001,name,"Burma Railways YB class (Vulcan Foundry, 1947)",,,https://vulcan.newton-le-willows.com/vulcan_foundry/photographs/locomotives/Publicity/Burma%20YB.pdf,maker,The YB 4-6-2 passenger locomotive,
-RS-167-001,kind,steam,,,https://vulcan.newton-le-willows.com/vulcan_foundry/photographs/locomotives/Publicity/Burma%20YB.pdf,maker,(2) 16 in. Diam. x 24 in. Stroke,
-RS-167-001,country,Myanmar (then Burma),,,https://vulcan.newton-le-willows.com/vulcan_foundry/photographs/locomotives/Publicity/Burma%20YB.pdf,maker,subsequently ordered from Vulcan and shipped to Rangoon in 1947,
-RS-167-001,railroad,Burma Railways,,,https://vulcan.newton-le-willows.com/vulcan_foundry/photographs/locomotives/Publicity/Burma%20YB.pdf,maker,subsequently ordered from Vulcan and shipped to Rangoon in 1947,
-RS-167-001,maker,"Vulcan Foundry, Newton-le-Willows",,,https://vulcan.newton-le-willows.com/vulcan_foundry/photographs/locomotives/Publicity/Burma%20YB.pdf,maker,subsequently ordered from Vulcan and shipped to Rangoon in 1947,
-RS-167-001,first_built,1947 (shipped),,1947,https://vulcan.newton-le-willows.com/vulcan_foundry/photographs/locomotives/Publicity/Burma%20YB.pdf,maker,subsequently ordered from Vulcan and shipped to Rangoon in 1947,
-RS-167-001,number_built,50 (Burma order),,,https://vulcan.newton-le-willows.com/vulcan_foundry/photographs/locomotives/Publicity/Burma%20YB.pdf,maker,"50 of these engines, modernised and brought up to date, were",
-RS-167-001,wheel_arrangement,4-6-2,,,https://vulcan.newton-le-willows.com/vulcan_foundry/photographs/locomotives/Publicity/Burma%20YB.pdf,maker,The YB 4-6-2 passenger locomotive,
-RS-167-001,track_gauge,metre gauge,,,https://vulcan.newton-le-willows.com/vulcan_foundry/photographs/locomotives/Publicity/Burma%20YB.pdf,maker,on the metre gauge lines of the Indian Railways,
-RS-167-001,weight,"51.75 tons engine, in working order",tons,,https://vulcan.newton-le-willows.com/vulcan_foundry/photographs/locomotives/Publicity/Burma%20YB.pdf,maker,51.75,
-RS-167-001,weight,52.6,t,,https://vulcan.newton-le-willows.com/vulcan_foundry/photographs/locomotives/Publicity/Burma%20YB.pdf,converted,51.75,
-RS-167-001,weight,39.25 tons tender,tons,,https://vulcan.newton-le-willows.com/vulcan_foundry/photographs/locomotives/Publicity/Burma%20YB.pdf,maker,39.25,
-RS-167-001,weight,39.9,t,,https://vulcan.newton-le-willows.com/vulcan_foundry/photographs/locomotives/Publicity/Burma%20YB.pdf,converted,39.25,
-RS-167-001,weight,91 tons total,tons,,https://vulcan.newton-le-willows.com/vulcan_foundry/photographs/locomotives/Publicity/Burma%20YB.pdf,maker,91,
-RS-167-001,weight,92.5,t,,https://vulcan.newton-le-willows.com/vulcan_foundry/photographs/locomotives/Publicity/Burma%20YB.pdf,converted,91,
-RS-167-001,pulling_force,"16,492 lb at 85% pressure",lbf,,https://vulcan.newton-le-willows.com/vulcan_foundry/photographs/locomotives/Publicity/Burma%20YB.pdf,maker,"16,492 lb.",
-RS-167-001,pulling_force,73.4,kN,,https://vulcan.newton-le-willows.com/vulcan_foundry/photographs/locomotives/Publicity/Burma%20YB.pdf,converted,"16,492 lb.",
-RS-167-001,capacity,"3,000 gallons water",gal,,https://vulcan.newton-le-willows.com/vulcan_foundry/photographs/locomotives/Publicity/Burma%20YB.pdf,maker,"3,000 gallon water tank",
-RS-167-001,capacity,13638,L,,https://vulcan.newton-le-willows.com/vulcan_foundry/photographs/locomotives/Publicity/Burma%20YB.pdf,converted,"3,000 gallon water tank",
-RS-167-001,capacity,8 tons coal,tons,,https://vulcan.newton-le-willows.com/vulcan_foundry/photographs/locomotives/Publicity/Burma%20YB.pdf,maker,the coal capacity of eight tons,
-RS-167-001,capacity,8.1,t,,https://vulcan.newton-le-willows.com/vulcan_foundry/photographs/locomotives/Publicity/Burma%20YB.pdf,converted,the coal capacity of eight tons,
-RS-167-001,what_it_pulled,passenger trains,,,https://vulcan.newton-le-willows.com/vulcan_foundry/photographs/locomotives/Publicity/Burma%20YB.pdf,maker,The YB 4-6-2 passenger locomotive,
 RS-167-002,name,Indonesian Railways class C26,,,https://www.antaranews.com/berita/784779/madiun-kini-punya-taman-monumen-lokomotif-c2606,magazine,"Lokomotif C2606 adalah lokomotif uap buatan Pabrik Henschel, Jerman","Locomotive C2606 is a steam locomotive made by the Henschel works, Germany"
 RS-167-002,kind,steam,,,https://www.antaranews.com/berita/784779/madiun-kini-punya-taman-monumen-lokomotif-c2606,magazine,"Lokomotif C2606 adalah lokomotif uap buatan Pabrik Henschel, Jerman","Locomotive C2606 is a steam locomotive made by the Henschel works, Germany"
 RS-167-002,country,Indonesia (then Dutch East Indies),,,https://www.antaranews.com/berita/784779/madiun-kini-punya-taman-monumen-lokomotif-c2606,magazine,yang digunakan pada masa penjajahan Belanda,which was used during the Dutch colonial period
@@ -86,7 +64,7 @@ RS-167-006,weight,12.7 tons overall,ton,,https://www.kompas.com/properti/read/20
 RS-167-006,top_speed,maximum: 25 km/h,km/h,,https://www.kompas.com/properti/read/2022/08/01/094933621/mengenal-monumen-lokomotif-penyambut-wisatawan-di-stasiun-bandung,magazine,dapat melaju dengan kecepatan maksimum 25 km/jam,can run at a maximum speed of 25 km/h
 RS-167-006,fuel_or_current,teak wood,,,https://www.kompas.com/properti/read/2022/08/01/094933621/mengenal-monumen-lokomotif-penyambut-wisatawan-di-stasiun-bandung,magazine,Bahan bakar yang digunakan adalah kayu jati.,The fuel used is teak wood.
 RS-167-006,what_it_pulled,goods and passengers,,,https://www.kompas.com/properti/read/2022/08/01/094933621/mengenal-monumen-lokomotif-penyambut-wisatawan-di-stasiun-bandung,magazine,yang bisa mengangkut barang dan penumpang,which could carry goods and passengers
-RS-167-006,survivors_today,"TC10.08, monument at Bandung station (page checked Jan 1, 2027)",,,https://www.kompas.com/properti/read/2022/08/01/094933621/mengenal-monumen-lokomotif-penyambut-wisatawan-di-stasiun-bandung,magazine,lokomotif TC.10.08 dipurna tugaskan dan disimpan di Dipo Karawang,locomotive TC.10.08 was retired and kept at Karawang depot
+RS-167-006,survivors_today,"TC10.08, monument at Bandung station (page checked Jan 1, 2027)",,,https://www.kompas.com/properti/read/2022/08/01/094933621/mengenal-monumen-lokomotif-penyambut-wisatawan-di-stasiun-bandung,magazine,dibawa ke Bandung untuk dimonumenkan,brought to Bandung to be made a monument
 RS-167-007,name,Indonesian Railways class B13,,,https://www.detik.com/jabar/berita/d-7269343/cerita-lokomotif-legendaris-di-stasiun-kejaksan-cirebon,magazine,lokomotif kereta uap yang bertuliskan B1304,steam train locomotive lettered B1304
 RS-167-007,kind,steam,,,https://www.detik.com/jabar/berita/d-7269343/cerita-lokomotif-legendaris-di-stasiun-kejaksan-cirebon,magazine,lokomotif kereta uap yang bertuliskan B1304,steam train locomotive lettered B1304
 RS-167-007,country,Indonesia (then Dutch East Indies),,,https://www.detik.com/jabar/berita/d-7269343/cerita-lokomotif-legendaris-di-stasiun-kejaksan-cirebon,magazine,"Tinggal satu-satunya di Indonesia, milik perusahaan Staatsspoorwegen","The only one left in Indonesia, owned by the Staatsspoorwegen company"
@@ -104,21 +82,21 @@ RS-167-007,survivors_today,"1: B1304, Cirebon Kejaksan station (page checked Jan
 RS-167-008,name,Indonesian Railways class C11,,,https://www.antaranews.com/berita/4345139/kai-resmikan-monumen-lokomotif-di-stasiun-kediri,magazine,salah satu dari seri lokomotif uap C11,one of the C11 series of steam locomotives
 RS-167-008,kind,steam,,,https://www.antaranews.com/berita/4345139/kai-resmikan-monumen-lokomotif-di-stasiun-kediri,magazine,salah satu dari seri lokomotif uap C11,one of the C11 series of steam locomotives
 RS-167-008,country,Indonesia (then Dutch East Indies),,,https://www.antaranews.com/berita/4345139/kai-resmikan-monumen-lokomotif-di-stasiun-kediri,magazine,dioperasikan untuk menghubungkan kota-kota besar di wilayah Jawa timur,operated to connect the large cities of East Java
-RS-167-008,railroad,"Staatsspoorwegen (SS), Dutch East Indies",,,https://www.antaranews.com/berita/4345139/kai-resmikan-monumen-lokomotif-di-stasiun-kediri,magazine,"didatangkan oleh Staatsspoorwegen (SS), perusahaan kereta milik pemerintah Kerajaan Belanda antara tahun 1879-1891.","brought in by Staatsspoorwegen (SS), the railway company owned by the government of the Kingdom of the Netherlands, between 1879-1891."
+RS-167-008,railroad,"Staatsspoorwegen (SS), Dutch East Indies",,,https://www.antaranews.com/berita/4345139/kai-resmikan-monumen-lokomotif-di-stasiun-kediri,magazine,"didatangkan oleh Staatsspoorwegen (SS), perusahaan kereta milik pemerintah Kerajaan Belanda antara tahun 1879-1891","brought in by Staatsspoorwegen (SS), the railway company owned by the government of the Kingdom of the Netherlands, between 1879-1891."
 RS-167-008,first_built,1879 (first brought in),,1879,https://www.antaranews.com/berita/4345139/kai-resmikan-monumen-lokomotif-di-stasiun-kediri,magazine,antara tahun 1879-1891,between 1879-1891
 RS-167-008,last_built,1891 (last brought in),,1891,https://www.antaranews.com/berita/4345139/kai-resmikan-monumen-lokomotif-di-stasiun-kediri,magazine,antara tahun 1879-1891,between 1879-1891
 RS-167-008,weight,33.6 tons (loading not stated),ton,,https://www.antaranews.com/berita/4345139/kai-resmikan-monumen-lokomotif-di-stasiun-kediri,magazine,"memiliki berat 33,6 ton dan kecepatan maksimum 50 kilometer per jam",weighs 33.6 tons and has a maximum speed of 50 kilometres per hour
 RS-167-008,top_speed,maximum: 50 km/h,km/h,,https://www.antaranews.com/berita/4345139/kai-resmikan-monumen-lokomotif-di-stasiun-kediri,magazine,"memiliki berat 33,6 ton dan kecepatan maksimum 50 kilometer per jam",weighs 33.6 tons and has a maximum speed of 50 kilometres per hour
 RS-167-008,survivors_today,"C 1140, monument at Kediri station (page checked Jan 1, 2027)",,,https://www.antaranews.com/berita/4345139/kai-resmikan-monumen-lokomotif-di-stasiun-kediri,magazine,monumen Lokomotif C 1140,Locomotive C 1140 monument
-RS-167-009,name,Siam State Railways Baldwin Mikado (No. 305),,,https://www.khaosod.co.th/around-thailand/news_9303941,magazine,หัวรถจักรไอน้ำ Mikado 2-8-2 1925 Baldwin (United States) 58672 หัวสุดท้ายในเมืองไทย,"Steam locomotive Mikado 2-8-2 1925 Baldwin (United States) 58672, the last one in Thailand"
+RS-167-009,name,Baldwin Mikado No. 305 (Thailand),,,https://www.khaosod.co.th/around-thailand/news_9303941,magazine,หัวรถจักรไอน้ำ Mikado 2-8-2 1925 Baldwin (United States) 58672 หัวสุดท้ายในเมืองไทย,"Steam locomotive Mikado 2-8-2 1925 Baldwin (United States) 58672, the last one in Thailand"
 RS-167-009,name,No. 305,,,https://www.khaosod.co.th/around-thailand/news_9303941,magazine,การเคลื่อนย้ายหัวรถจักรไอน้ำ Baldwin หมายเลข 305,the moving of Baldwin steam locomotive number 305
 RS-167-009,kind,steam,,,https://www.khaosod.co.th/around-thailand/news_9303941,magazine,การเคลื่อนย้ายหัวรถจักรไอน้ำ Baldwin หมายเลข 305,the moving of Baldwin steam locomotive number 305
 RS-167-009,country,Thailand (then Siam),,,https://www.khaosod.co.th/around-thailand/news_9303941,magazine,ที่การรถไฟแห่งประเทศไทย ได้สั่งซื้อมาจากประเทศอังกฤษ,which the State Railway of Thailand ordered from England
-RS-167-009,railroad,State Railway of Thailand (then Siam's state railway),,,https://www.khaosod.co.th/around-thailand/news_9303941,magazine,ที่การรถไฟแห่งประเทศไทย ได้สั่งซื้อมาจากประเทศอังกฤษ,which the State Railway of Thailand ordered from England
+RS-167-009,railroad,State Railway of Thailand,,,https://www.khaosod.co.th/around-thailand/news_9303941,magazine,ที่การรถไฟแห่งประเทศไทย ได้สั่งซื้อมาจากประเทศอังกฤษ,which the State Railway of Thailand ordered from England
 RS-167-009,maker,Baldwin,,,https://www.khaosod.co.th/around-thailand/news_9303941,magazine,หัวรถจักรไอน้ำ Mikado 2-8-2 1925 Baldwin (United States) 58672 หัวสุดท้ายในเมืองไทย,"Steam locomotive Mikado 2-8-2 1925 Baldwin (United States) 58672, the last one in Thailand"
 RS-167-009,first_built,1925 (No. 305),,1925,https://www.khaosod.co.th/around-thailand/news_9303941,magazine,หัวรถจักรไอน้ำ Mikado 2-8-2 1925 Baldwin (United States) 58672 หัวสุดท้ายในเมืองไทย,"Steam locomotive Mikado 2-8-2 1925 Baldwin (United States) 58672, the last one in Thailand"
 RS-167-009,wheel_arrangement,2-8-2,,,https://www.khaosod.co.th/around-thailand/news_9303941,magazine,หัวรถจักรไอน้ำ Mikado 2-8-2 1925 Baldwin (United States) 58672 หัวสุดท้ายในเมืองไทย,"Steam locomotive Mikado 2-8-2 1925 Baldwin (United States) 58672, the last one in Thailand"
-RS-167-009,survivors_today,"No. 305, Hua Hin (page checked Jan 1, 2027)",,,https://www.khaosod.co.th/around-thailand/news_9303941,magazine,ไปตั้งชั่วคราวที่ริมทางรถไฟทางขึ้นสนามกอล์ฟหลวงหัวหิน,placed temporarily beside the railway at the way up to the Royal Hua Hin golf course
+RS-167-009,survivors_today,"No. 305, opposite the old Hua Hin station (page checked Jan 1, 2027)",,,https://www.khaosod.co.th/around-thailand/news_9303941,magazine,ตั้งที่เดิมบริเวณตรงข้ามสถานีรถไฟหัวหินหลังเก่า,standing at its original spot opposite the old Hua Hin railway station
 RS-167-010,name,"Phnom-Penh Pacifics (CFSI Nos 1-7, later CFI 231-401 to 231-407)",,,https://historicvietnam.com/turbulent-history-indochinas-1m-gauge-pacific-mikado-locomotives-pascal-bejul,other site,"(series CFSI Nos 1-7 then CFI 231-401 to 231-407), of German design and execution,",
 RS-167-010,kind,steam,,,https://historicvietnam.com/turbulent-history-indochinas-1m-gauge-pacific-mikado-locomotives-pascal-bejul,other site,"Originally, the fleet of locomotives for the independent line of Cambodia",
 RS-167-010,country,Cambodia,,,https://historicvietnam.com/turbulent-history-indochinas-1m-gauge-pacific-mikado-locomotives-pascal-bejul,other site,"Originally, the fleet of locomotives for the independent line of Cambodia",
@@ -144,8 +122,10 @@ RS-167-012,railroad,"Trangkil Sugar Mill, Pati, Central Java",,,https://www.fest
 RS-167-012,maker,"Hunslet Engine Company, Leeds",,,https://statfold.com/museum/,museum,Built by Hunslet Engine Company (Leeds),
 RS-167-012,first_built,1971,,1971,https://statfold.com/museum/,museum,Works number and build date 3902 of 1971,
 RS-167-012,wheel_arrangement,0-4-2ST,,,https://statfold.com/museum/,museum,Wheel arrangement 0-4-2ST,
-RS-167-012,track_gauge,750 mm as built; 2 ft since a 2004 rebuild,mm,,https://statfold.com/museum/,museum,Originally built to 750mm gauge before its rebuild at Statfold in 2004,
+RS-167-012,track_gauge,750 mm as built,mm,,https://statfold.com/museum/,museum,Originally built to 750mm gauge before its rebuild at Statfold in 2004,
 RS-167-012,survivors_today,"preserved at Statfold, England (page checked Jan 1, 2027)",,,https://statfold.com/museum/,museum,Trangkill No.4 was the first steam engine in the collection,
+RS-167-012,track_gauge,2 ft since a 2004 rebuild,ft,,https://statfold.com/museum/,museum,2-foot gauge,
+RS-167-012,track_gauge,0.610,m,,https://statfold.com/museum/,converted,2-foot gauge,
 RS-167-013,name,Sragi No. 1,,,https://statfold.com/museum/,museum,Acquired from the Sragi sugar mill on the island of Java in Indonesia,
 RS-167-013,kind,steam,,,https://statfold.com/museum/,museum,Wheel arrangement 0-4-2T,
 RS-167-013,country,Indonesia (then Dutch East Indies),,,https://statfold.com/museum/,museum,Acquired from the Sragi sugar mill on the island of Java in Indonesia,
@@ -176,22 +156,23 @@ RS-167-015,first_built,1955,,1955,https://therailwayhub.co.uk/?p=6419,magazine,T
 RS-167-015,number_built,3 (whole class),,,https://therailwayhub.co.uk/?p=6419,magazine,Three metre-gauge 2-6-2s were built for the north Borneo Railway in 1955,
 RS-167-015,wheel_arrangement,2-6-2,,,https://therailwayhub.co.uk/?p=6419,magazine,Three metre-gauge 2-6-2s were built for the north Borneo Railway in 1955,
 RS-167-015,track_gauge,metre gauge,,,https://therailwayhub.co.uk/?p=6419,magazine,Three metre-gauge 2-6-2s were built for the north Borneo Railway in 1955,
-RS-167-015,survivors_today,"6-016 in service; 6-014 derelict at Papar (page checked Jan 1, 2027)",,,https://therailwayhub.co.uk/?p=6419,magazine,Currently only 6-016 is in service.,
-RS-167-015,survivors_today,6-014 derelict,,,https://therailwayhub.co.uk/?p=6419,magazine,6-014 is now derelict at the JKNS depot at Papar.,
+RS-167-015,survivors_today,"6-016 in service (undated article, about 2019; page checked Jan 1, 2027)",,,https://therailwayhub.co.uk/?p=6419,magazine,Currently only 6-016 is in service.,
+RS-167-015,survivors_today,"6-014 derelict at Papar (undated article, about 2019; page checked Jan 1, 2027)",,,https://therailwayhub.co.uk/?p=6419,magazine,6-014 is now derelict at the JKNS depot at Papar.,
 RS-167-016,name,Alexander Penney 0-4-2T PROGRESS and ENTERPRISE,,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,Both PROGRESS and ENTERPRISE were used by Pauling & Co. Ltd. in the construction of the main line,
 RS-167-016,kind,steam,,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,0−4−2 side tanks with domeless boilers and raised fireboxes,
 RS-167-016,country,Malaysia (then British North Borneo),,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,The British North Borneo (Chartered) Company Ltd.,
 RS-167-016,railroad,British North Borneo State Railway,,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,"The State Railway, once 124 miles long",
-RS-167-016,maker,Alexander Penney,,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,Alexander Penney Nos. 1009 of 1897 and 1011 of 1898,
+RS-167-016,maker,Alexander Penney (supplier; the source thinks it was a London firm of agents),,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,Alexander Penney Nos. 1009 of 1897 and 1011 of 1898,
 RS-167-016,first_built,1897,,1897,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,Alexander Penney Nos. 1009 of 1897 and 1011 of 1898,
 RS-167-016,last_built,1898,,1898,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,Alexander Penney Nos. 1009 of 1897 and 1011 of 1898,
 RS-167-016,number_built,2 (for North Borneo),,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,Alexander Penney Nos. 1009 of 1897 and 1011 of 1898,
 RS-167-016,wheel_arrangement,0-4-2T,,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,0−4−2 side tanks with domeless boilers and raised fireboxes,
 RS-167-016,track_gauge,metre gauge,,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,"the State Railway, also of metre gauge,",
-RS-167-016,what_it_pulled,construction trains on the main line; later shunting (PROGRESS),,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,Both PROGRESS and ENTERPRISE were used by Pauling & Co. Ltd. in the construction of the main line,
+RS-167-016,what_it_pulled,construction of the main line,,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,Both PROGRESS and ENTERPRISE were used by Pauling & Co. Ltd. in the construction of the main line,
 RS-167-016,what_it_pulled,shunting,,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,"PROGRESS survived on shunting duties, mainly between Jesselton Station and the wharf, until 1922.",
 RS-167-016,retired,ENTERPRISE scrapped before 1914; PROGRESS sold 1922,,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,was scrapped before 1914,
 RS-167-016,retired,PROGRESS sold 1922,,1922,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,being sold to a timber firm in the Philippines in 1922.,
+RS-167-016,maker,"Alexander Penney described as agents, not a builder",,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,Alexander Penney & Company appears to have been a London firm of agents dealing mainly with Brush (and Falcon).,
 RS-167-017,name,"Kerr Stuart ""Waterloo"" 0-4-2T, EDWARD DENT and BILIAJONG",,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,"Kerr Stuart ""Waterloo"" 0−4−2 side tank, No. 765 of 1902",
 RS-167-017,kind,steam,,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,as a stationary boiler,
 RS-167-017,country,Malaysia (then British North Borneo),,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,The British North Borneo (Chartered) Company Ltd.,
@@ -227,8 +208,8 @@ RS-167-019,what_it_pulled,yard shunting,,,https://shop.irsociety.co.uk/Archives/
 RS-167-019,retired,withdrawn 1964,,1964,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,"It remained in service as a yard shunter until 1963, and was finally withdrawn in 1964.",
 RS-167-020,name,Sarawak Government Railway 4-4-0T BULAN and BINTANG,,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,"two 10−ton 4−4−0 side tanks, BULAN (moon) and BINTANG (star)",
 RS-167-020,kind,steam,,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,Three Peckett locomotives arrived later,
-RS-167-020,country,Malaysia (then Sarawak),,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,before shipment to the Sarawak Government Railway.,
-RS-167-020,railroad,Sarawak Government Railway,,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,before shipment to the Sarawak Government Railway.,
+RS-167-020,country,Malaysia (then Sarawak),,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,before shipment to the Sarawak Government Railway,
+RS-167-020,railroad,Sarawak Government Railway,,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,before shipment to the Sarawak Government Railway,
 RS-167-020,maker,Peckett,,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,Three Peckett locomotives arrived later,
 RS-167-020,first_built,1914,,1914,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,"1284 of 1912, 1362 of 1914, and 1363 of 1914",
 RS-167-020,number_built,2 (for Sarawak),,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,"two 10−ton 4−4−0 side tanks, BULAN (moon) and BINTANG (star)",
@@ -236,4 +217,3 @@ RS-167-020,wheel_arrangement,4-4-0T,,,https://shop.irsociety.co.uk/Archives/14/B
 RS-167-020,track_gauge,metre gauge,,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,this metre gauge railway,
 RS-167-020,weight,10 tons (nominal; loading not stated),tons,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,"two 10−ton 4−4−0 side tanks, BULAN (moon) and BINTANG (star)",
 RS-167-020,weight,10.2,t,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,converted,"two 10−ton 4−4−0 side tanks, BULAN (moon) and BINTANG (star)",
-RS-167-020,what_it_pulled,stone from the quarry at Mile 10,,,https://shop.irsociety.co.uk/Archives/14/Borneo.htm,history society,for hauling stone from the quarry at Mile 10,
