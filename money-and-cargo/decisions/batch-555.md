@@ -5,7 +5,7 @@
 ## Sources
 
 - State of Labor in Europe, 1878 (US government, printed 1879), archive.org item stateoflaborineu00unse, scanned for Yale University's medical library. Details page opened: no licence or rights limit is printed there. Used: pages 304 to 307, 413, 414 and 417.
-- Labor in America, Asia, Africa, Australasia, and Polynesia (US government, 1885), archive.org item laborinamericaas00unit, University of California copy. The item record says NOT_IN_COPYRIGHT. Used: pages 342 to 348. The book's title and year come from the archive.org record; its title page was not opened.
+- Labor in America, Asia, Africa, Australasia, and Polynesia (US government, 1885), archive.org item laborinamericaas00unit, University of California copy. The item record says NOT_IN_COPYRIGHT. Used: pages 342 to 348. The title page was opened in the check: Washington, Government Printing Office, 1885.
 - Every cited page was read as an image. The page fetcher was used only to find pages.
 
 ## Choices
@@ -34,3 +34,6 @@
 
 - The Netherlands 1858 to 1868 and 1870 to 1876: no railway accounts, fares or freight charges from this batch.
 - China: nothing on the Kaiping and Tientsin railway for 1884 to 1889.
+
+## After the check
+- 137 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

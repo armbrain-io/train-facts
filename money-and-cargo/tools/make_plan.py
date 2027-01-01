@@ -560,6 +560,7 @@ EXTRA += [
     ("Japan", "1872", "1920", "railway earnings, passengers, goods, fares and prices from English and French statistical yearbooks, guidebooks and consular reports"),
     ("Japan", "1905", "1920", "later railway accounts, goods, prices and pay from further volumes of the financial and economic annual"),
     ("Netherlands and China", "1850", "1889", "gap years: Dutch fares, earnings and everyday prices from period guidebooks and journals; the Woosung railway"),
+    ("Netherlands, Denmark, Belgium, Switzerland, Romania, Serbia and Bulgaria", "1878", "1908", "yearly railway accounts, goods and average receipts from railway journal reports"),
 ]
 
 for r, a, b, sc in EXTRA:
