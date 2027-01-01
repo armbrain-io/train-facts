@@ -37,3 +37,6 @@
 ## Skipped
 
 - No site refused access. Two archive.org word searches hit a fetch limit and worked on the second try.
+
+## After the check
+- 115 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
