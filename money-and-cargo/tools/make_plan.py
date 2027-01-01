@@ -465,6 +465,7 @@ EXTRA += [
     ("Britain, Ireland and the British colonies", "1850", "1913", "company accounts and traffic from dense official returns"),
     ("India and the British colonies", "1875", "1913", "accounts and traffic from later statistical abstracts"),
     ("British colonies", "1860", "1913", "railway receipts, costs and traffic colony by colony from the colonial abstract"),
+    ("United States", "1902", "1916", "daily pay by job in the remaining regions and later years"),
 ]
 
 for r, a, b, sc in EXTRA:

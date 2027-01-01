@@ -28,3 +28,6 @@
 
 ## Sites
 - No site blocked the browser. Two archive.org record pages hit a fetch limit; one loaded on a second try.
+
+## After the check
+- 109 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
