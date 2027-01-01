@@ -3,7 +3,7 @@
 - Main gap first: no railway fares, freight rates, staff pay or coal prices were found in the pages read, and nothing later than December 1884.
 
 ## Sources
-- The British report on Japanese railways of 1885 (archive.org item reportonrailway00trengoog). Batch 039 used it for some years; this batch takes the years and lines of the tables it left out. Scan pages read: n5, n7, n9 to n13, n15 to n18. The line name and length on n6 follow batch 039, which read that page.
+- The British report on Japanese railways of 1885 (archive.org item reportonrailway00trengoog). Batch 039 used it for some years; this batch takes the years and lines of the tables it left out. Scan pages read: n5, n7, n9 to n13, n15 to n18. The line name and length (18 miles) on n6 were confirmed in the check.
 - A travellers' handbook for central and northern Japan, title page 1881 (archive.org item ahandbookfortra00hawegoog). Scan pages read: n8 (title), n30, n36, n320. No HathiTrust mark was seen on the pages opened. Some carry a plain black block at the top edge.
 
 ## Choices
@@ -27,3 +27,12 @@
 ## Sites
 - The French-language statistical yearbook of Japan was looked for on archive.org and by web search, and no open copy turned up.
 - No site refused the browser and no human check appeared. One archive.org search address was rejected by the page fetcher for its length.
+
+## Check
+- Every record was compared with its scan page. All railway figures matched.
+- Six Tokyo rickshaw prices (COST-522-002, 005, 011, 012, 013, 019) were removed: batch 356 already has them.
+- All other handbook prices, tolls included, now have the kind "everyday price" and start with "Not a railway charge."
+- 1884 goods add up once the Kiodo Unyu Kwaisha line in batch 039 is counted.
+
+## After the check
+- 130 records kept, 6 removed. `tools/build.py` must not be rerun for this batch from the old data file.

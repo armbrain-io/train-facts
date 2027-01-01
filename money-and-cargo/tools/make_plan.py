@@ -527,6 +527,7 @@ EXTRA += [
     ("Canada", "1860", "1879", "thin 1870s: company accounts, traffic by cargo, fares, freight, pay and fuel from official railway statistics"),
     ("India", "1850", "1869", "the thin 1850s and early 1860s: fares, freight rates, traffic by cargo, pay, coal and accounts from official railway reports"),
     ("Japan", "1872", "1889", "thin early years: fares, freight rates, traffic, pay, coal and accounts from scanned official yearbooks and reports"),
+    ("Canada", "1876", "1889", "company accounts, traffic by cargo, freight, pay and fuel from later yearly railway statistics volumes"),
 ]
 
 for r, a, b, sc in EXTRA:
