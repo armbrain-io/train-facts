@@ -4715,3 +4715,23 @@ RS-162-018,Siemens Viaggio Light coach for Israel Railways,Viaggio Low Floor; Vi
 RS-162-019,Bombardier TWINDEXX Vario double-deck coach for Israel Railways,Israel Railways TWINDEXX Vario; Bombardier Double-deck Coach (Israel); Dosto Israel,162,passenger car,Israel,Israel Railways,,,,passenger; numerous,0,no,yes,batch-162.csv
 RS-162-020,Alstom double-deck coach for Israel Railways (2023 order),Alstom double-deck coach ISR,162,passenger car,Israel,Israel Railways,,,,passenger,0,no,yes,batch-162.csv
 RS-162-021,"Hejaz Railway wooden passenger carriages, Amman",Hejaz Jordan Railway wooden cars; Hijaz Railway carriages,162,passenger car,Jordan,Hejaz Railway (Jordan),,,,preserved,0,no,no,batch-162.csv
+RS-163-001,Panama Canal large steel dump car,17-yard dump car,163,freight car,Panama,Isthmian Canal Commission (Panama Canal construction),,,,goods; industrial; numerous,0,no,no,batch-163.csv
+RS-163-002,Panama Canal small steel dump car,10-yard dump car,163,freight car,Panama,Isthmian Canal Commission (Panama Canal construction),,,,goods; industrial; numerous,0,no,no,batch-163.csv
+RS-163-003,Panama Canal plow-unloaded flat car,,163,freight car,Panama,Isthmian Canal Commission (Panama Canal construction),,,,goods; industrial; numerous,0,no,no,batch-163.csv
+RS-163-004,Panama Canal steel flat car,,163,freight car,Panama,Isthmian Canal Commission (Panama Canal construction),,,,goods; industrial; numerous,0,no,no,batch-163.csv
+RS-163-005,Concarril box car (furgón),furgón; carro caja,163,freight car,Mexico,,,,,goods; numerous,0,no,no,batch-163.csv
+RS-163-006,Concarril hopper car (tolva),tolva,163,freight car,Mexico,,1960s,,,goods; numerous,0,no,no,batch-163.csv
+RS-163-007,Concarril gondola car (góndola),góndola,163,freight car,Mexico,,1960s,,,goods; numerous,0,no,no,batch-163.csv
+RS-163-008,Concarril flat car (plataforma),plataforma,163,freight car,Mexico,,1960s,,,goods; numerous,0,no,no,batch-163.csv
+RS-163-009,Ferrocarriles Consolidados de Cuba Victoria steel box car,casilla Victoria,163,freight car,Cuba,Ferrocarriles Consolidados de Cuba,,,,goods; numerous,0,no,no,batch-163.csv
+RS-163-010,Ferrocarriles Consolidados de Cuba 1952 steel box car,casilla de acero,163,freight car,Cuba,Ferrocarriles Consolidados de Cuba,,,,goods; numerous,0,no,no,batch-163.csv
+RS-163-011,Ferrocarriles Consolidados de Cuba ballast gondola,góndola,163,freight car,Cuba,Ferrocarriles Consolidados de Cuba,,,,goods,0,no,no,batch-163.csv
+RS-163-012,Ferrocarriles Consolidados de Cuba ore dump car,volqueta,163,freight car,Cuba,Ferrocarriles Consolidados de Cuba,,,,goods,0,no,no,batch-163.csv
+RS-163-013,Ferrocarriles Consolidados de Cuba caboose,caboose,163,freight car,Cuba,Ferrocarriles Consolidados de Cuba,,,,goods,0,no,no,batch-163.csv
+RS-163-014,Ferrocarriles Consolidados de Cuba refrigerator car,carro refrigerador,163,freight car,Cuba,Ferrocarriles Consolidados de Cuba,,,,goods,0,no,no,batch-163.csv
+RS-163-015,"Cupey Sugar Co. sugar cane car (ACF, 1917)",ACF sugar cane car,163,freight car,Cuba,Cupey Sugar Co.,1910s,,,goods; industrial,0,no,no,batch-163.csv
+RS-163-016,"Miranda Sugar Co. sugar carrying car (ACF, 1917)",ACF sugar carrying car,163,freight car,Cuba,Miranda Sugar Co.,1910s,,,goods; industrial,0,no,no,batch-163.csv
+RS-163-017,"IRCA caboose, El Salvador",Furgón de Cola,163,freight car,El Salvador,International Railways of Central America (IRCA),,,,goods; preserved,0,no,no,batch-163.csv
+RS-163-018,"Zepellin tank car, El Salvador",Carro Tanque; Zepellin,163,freight car,El Salvador,,,,,goods; preserved,0,no,no,batch-163.csv
+RS-163-019,Ferromex Trinity grain hopper (2011 order),tolva granelera,163,freight car,Mexico,Ferromex,,,,goods; numerous,0,no,yes,batch-163.csv
+RS-163-020,Ferromex Greenbrier mill gondola (2013 order),góndola Mill Gon,163,freight car,Mexico,Ferromex,,,,goods; numerous,0,no,yes,batch-163.csv

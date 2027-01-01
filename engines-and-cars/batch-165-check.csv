@@ -1,1 +1,22 @@
 id,field,old value,new value,reason
+RS-165-002,first_built (quote),del secondo gruppo dei rimanenti 150 carri entro il novembre 1915,150 carri entro il novembre 1915,scan spells one word differently; quote cut to the literal part
+RS-165-005,railroad,Sardinian lines now owned by ARST,"ARST, Sardinia (present owner; original railway not named)",page names ARST only as owner
+RS-165-006,railroad,Sardinian lines now owned by ARST,"ARST, Sardinia (present owner; original railway not named)",page names ARST only as owner
+RS-165-007,country (quote),Titagarh Firema S.p.A.,"81100 Caserta, CE • Italia",old quote did not show the country
+RS-165-008,summary,"GCF ordered 36 flat wagons for intermodal and special use from Titagarh Firema for EUR 5 million. They come in 40, 45, 60 and 90 ft versions and were to be made at Caserta.","GCF ordered 36 flat wagons for intermodal and special use from Titagarh Firema for EUR 5 million. They were to be based on 40, 45, 60 and 90 ft wagons and made at Caserta.","source says based on, not that they come in, these sizes"
+RS-165-009,length,"25,710 mm over buffers",,"comes from the prototype made by Tatravagonka outside Italy, not the Trieste wagon"
+RS-165-009,weight,19.5 t tare,,"comes from the prototype made by Tatravagonka outside Italy, not the Trieste wagon"
+RS-165-009,number_built,"170 wagons of all kinds made at the plant, July to December 2025",,"170 counts all wagons from the plant, not this type"
+RS-165-009,summary,"Innoway Trieste delivered its first two InnoWaggon platform wagons in July 2025. The 80 ft design is 25,710 mm long over the buffers and weighs 19.5 t empty.","Innoway Trieste, a joint venture with a plant near Trieste, builds this 80 ft platform wagon for intermodal loads. It delivered the first two on 2 July 2025 to Yellow2Rail and Papierholz Austria.",dimensions removed
+RS-165-010,(whole record),Breda tank wagon for wine and must,,page names no railway or owner; only a photo title and photo date
+RS-165-011,(whole record),Breda butane gas tank wagon,,page names no railway or owner; only a photo title and photo date
+RS-165-014,(whole record),Breda tar tank wagon,,page names no railway or owner; only a photo title and photo date
+RS-165-016,(whole record),Breda refrigerator wagon for train ferries,,page names no railway or owner; only a photo title and photo date
+RS-165-017,(whole record),Breda refrigerator wagon for meat,,page names no railway or owner; only a photo title and photo date
+RS-165-020,(whole record),Breda salt wagon,,page names no railway or owner; only a photo title and photo date
+RS-165-022,(whole record),Breda open timber wagon,,page names no railway or owner; only a photo title and photo date
+RS-165-013,maker,Ernesto Breda (works photograph dated 1942/08/22 ante),Ernesto Breda (works photograph dated before 22 August 1942),plain wording of 1942/08/22 ante
+RS-165-019,maker,Ernesto Breda (works photograph dated 1962/09/18),Ernesto Breda (works photograph dated 18 September 1962),plain wording of the date
+RS-165-021,railroad,,Ferrovie dello Stato (FS),full page heading names the FS
+RS-165-021,name,Breda closed-sided food wagon,FS closed-sided food wagon (Breda),heading names the FS
+RS-165-021,summary,Breda built this closed-sided wagon to carry foodstuffs. Its works photograph is dated about 1910 to 1920.,Breda built this closed-sided wagon for the FS to carry foodstuffs. Its works photograph is dated about 1910 to 1920.,heading names the FS
