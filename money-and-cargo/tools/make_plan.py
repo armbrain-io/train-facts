@@ -534,6 +534,7 @@ EXTRA += [
     ("Japan, China, Korea and Siam", "1884", "1915", "fares by class and everyday travel prices from guidebooks of the time"),
     ("Ireland", "1870", "1899", "thin decades: rates, fares, pay, coal and company accounts from commission evidence and official returns"),
     ("France and Belgium", "1900", "1949", "thin decades: accounts, fares, freight, pay and coal from open official and consular reports"),
+    ("Italy", "1878", "1910", "thin 1880s and 1890s: accounts, shipments, fares, freight, pay and coal from railway journal reports"),
 ]
 
 for r, a, b, sc in EXTRA:

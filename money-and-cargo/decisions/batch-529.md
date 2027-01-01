@@ -29,3 +29,7 @@
 ## Sites
 
 - archive.org's search inside the book returned a server error and one catalogue search was refused as too long an address. No other site was opened.
+- The 1933 and 1934 goods rates carry the same "treat as approximate" warning as 1931 and 1935.
+
+## After the check
+- 127 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
