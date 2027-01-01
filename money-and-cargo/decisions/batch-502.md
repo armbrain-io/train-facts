@@ -31,3 +31,6 @@
 - The 1866 yearbook (bub_gb_l1UKAAAAIAAJ): its contents list has no railway chapter for the home country.
 - No Dutch tariff rates by route, no pay by job and no row for the 1870s. The Dutch handbook of 1876 and the 1871 and 1878 guides were used in earlier batches, and their prices carry no date.
 - No site refused the browser. The archive.org text search inside books was broken, so pages were found from contents lists.
+
+## After the check
+- 101 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
