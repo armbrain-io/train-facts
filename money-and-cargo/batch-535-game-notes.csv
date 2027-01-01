@@ -1,0 +1,3 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+France,1900s,Pay depended on the job: on the state railways engine drivers ran from 347.40 to 636.90 dollars a year and gatekeepers from 173.70 to 241.25.,,,"Each job could have a starting wage and a top wage, and drivers could earn a distance bonus that rises with monthly kilometers, as on the Paris-Orleans Railway.",WAGE-535-019 WAGE-535-020 WAGE-535-039 WAGE-535-040 WAGE-535-101 WAGE-535-106,high
+France,1910s,Food prices differed by city: beef was 32.7 cents a pound in Paris and 20.9 in Lyons in 1910.,,,Living costs for staff could differ from city to city.,COST-535-009 COST-535-018,medium
