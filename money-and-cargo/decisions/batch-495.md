@@ -16,3 +16,8 @@
 - Infrabel website and its annual reports: the legal notice allows only personal, non-commercial copying. Its separate open data site was not opened.
 - data.sbb.ch: the terms page came back empty, so no data was taken.
 - SNCB annual reports on belgiantrain.be: reuse terms not checked, not opened.
+
+- The checker later opened the SBB imprint in the browser; it says the information can be used freely if reporting.sbb.ch is named.
+
+## After the check
+- 94 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
