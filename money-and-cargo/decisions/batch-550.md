@@ -23,3 +23,9 @@ Read on page images on January 1, 2027.
 
 - The search-inside address for this item failed in the page fetcher, so pages were found from the contents list.
 - Murray's Algeria and Tunis handbooks (1878, 1895) and Cook's guide (1904) were not read on the scan. They are in the leads file.
+
+## Earlier note about this book
+- decisions/batch-264.md says this book was left alone after its word search was refused with a client error. Batch 550 saw the same search fail. The choice here: the failure is in the search box only, the site served the item page and the page scans to everyone with no sign-in or challenge, so the rows are kept. To undo this, remove the batch 550 rows.
+
+## After the check
+- 142 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
