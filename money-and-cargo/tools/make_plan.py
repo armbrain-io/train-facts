@@ -557,6 +557,7 @@ EXTRA += [
     ("Egypt, Turkey, Palestine, Syria and North Africa", "1870", "1914", "passenger fares, baggage and freight charges and everyday prices from period guidebooks and consular reports"),
     ("United States", "1898", "1906", "Florida railroad commission freight rates, passenger fare rules and earnings"),
     ("Mexico and Central America", "1870", "1930", "railway pay by job, fares, freight rates and everyday prices from United States consular and labor reports"),
+    ("Japan", "1872", "1920", "railway earnings, passengers, goods, fares and prices from English and French statistical yearbooks, guidebooks and consular reports"),
 ]
 
 for r, a, b, sc in EXTRA:

@@ -30,3 +30,6 @@
 - terrysguidetomex00terr on archive.org is a 1972 edition under lending restrictions, so it was not used.
 - The United States Bureau of Labor's 1902 study of Mexico was searched for once and not found on archive.org.
 - No railway pay was added, and no Central American rows. Batches 548, 549, 282, 345 and 052 already hold Mexican railway pay.
+
+## After the check
+- 128 records kept, none removed. The guide money-section note above does not support any summary; that clause was cut by the check. `tools/build.py` must not be rerun for this batch from the old data file.
