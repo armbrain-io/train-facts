@@ -43,3 +43,6 @@
 - archive.org word searches hit a fetch limit several times and worked on the second try.
 
 `tools/build.py` must not be rerun for this batch alone: extra facts (conflicting figures and footnotes) were added to batch-516-facts.csv afterwards.
+
+## After the check
+- 67 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
