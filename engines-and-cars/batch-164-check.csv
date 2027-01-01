@@ -25,3 +25,9 @@ RS-164-022,country exact_quote,"la innovación introducida este año por RENFE, 
 RS-164-022,country source_link,https://vialibre-ffe.com/pdf/10240_pdf_10.pdf,https://iberia.dbcargo.com/rail-es-en/news/transfesa-logistics-celebrates-its-80th-anniversary-13738306,quote was about other wagons; re-sourced: owner Transfesa is a Spanish company
 RS-164-022,what_it_pulled exact_quote,"Se viene realizando, en su mayor parte, en vagones de ejes intercambiables, propiedad de TRANSFESA","se viene realizando, en su mayor parte, en vagones de ejes intercambiables, propiedad de TRANSFESA",capital letter corrected
 RS-164-021,summary,"The Lfqss is a two-axle flat wagon owned by Transfesa and used in international traffic. It is 13.86 m long over buffers, averages 12.15 t empty and runs at up to 100 km/h.","The Lfqss is a two-axle flat wagon owned by Transfesa and used in international traffic. It is 13.86 m long over buffers, with an average empty weight of 12.15 t and a listed speed of 100 km/h.",speed type not stated
+RS-164-015,P01 year_taken,,2019,"page says: Taken on April 17, 2019"
+RS-164-015,decision,"The date taken was not read, so year_taken is blank.",,no longer true
+RS-164-015,look years,,2019,date of the picture
+RS-164-022,P01,https://iberia.dbcargo.com/rail-es-en/news/transfesa-logistics-celebrates-its-80th-anniversary-13738306,,page does not say this wagon has interchangeable axles; type not proved
+RS-164-022,build note,whole note,,it described the removed picture
+RS-164-014,decision,"The caption calls it J2 402.915, while the record says its sources do not say J2; main session should review against RS-073-010. The record was not changed.",(extended),comparison with the museum J2-401.430 picture

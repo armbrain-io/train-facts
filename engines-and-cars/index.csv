@@ -4735,3 +4735,24 @@ RS-163-017,"IRCA caboose, El Salvador",Furgón de Cola,163,freight car,El Salvad
 RS-163-018,"Zepellin tank car, El Salvador",Carro Tanque; Zepellin,163,freight car,El Salvador,,,,,goods; preserved,0,no,no,batch-163.csv
 RS-163-019,Ferromex Trinity grain hopper (2011 order),tolva granelera,163,freight car,Mexico,Ferromex,,,,goods; numerous,0,no,yes,batch-163.csv
 RS-163-020,Ferromex Greenbrier mill gondola (2013 order),góndola Mill Gon,163,freight car,Mexico,Ferromex,,,,goods; numerous,0,no,yes,batch-163.csv
+RS-164-001,CP K12 livestock wagon,Wagon CP K12,164,freight car,Portugal,CP,1880s,,,goods; preserved,0,no,no,batch-164.csv
+RS-164-002,Sf 1287 service wagon,Service Wagon Sf 1287; Sf 1287,164,freight car,Portugal,,1890s,,,preserved,0,no,no,batch-164.csv
+RS-164-003,G12 steam crane wagon,Wagon Crane G12 - SS; G12 SS,164,freight car,Portugal,South and Southeast State Railways,1900s,,,dock; preserved,0,no,no,batch-164.csv
+RS-164-004,Norte Xf-15900 high-sided wagon with brakeman's cabin,Xf-15900; Unión Eléctrica Madrileña 6; Vagón de bordes altos con garita Xf-15900,164,freight car,Spain,Norte,1920s,,,goods; preserved,0,no,no,batch-164.csv
+RS-164-005,MZA DW-11 van (later mail van DDE-3307),DDE-3307; MZA DW-11; RENFE DD-311; Furgón estafeta DDE-3307,164,freight car,Spain,MZA,1920s,,,preserved,0,no,no,batch-164.csv
+RS-164-006,PJ-1221 wagon with brakeman's cabin,PJ-1221; Vagón con garita PJ-1221,164,freight car,Spain,,1940s,,,goods; preserved,0,no,no,batch-164.csv
+RS-164-007,Rfv-304.910 tank wagon,Rfv-304.910; Vagón cisterna Rfv-304.910,164,freight car,Spain,,1940s,,,goods; preserved,0,no,no,batch-164.csv
+RS-164-008,PR-14.660 wine and alcohol tank wagon,PR-14.660; RENFE PR-14.660; PRfhv-14.660,164,freight car,Spain,"Unión Alcoholera Española (private owner), RENFE number",1950s,two axles,,goods; preserved,0,no,no,batch-164.csv
+RS-164-009,J3 wagon (J3-303.826 and J3-305.176),J3-303.826; J3-305.176,164,freight car,Spain,,1950s,,,goods; preserved,0,no,no,batch-164.csv
+RS-164-010,"Jvt-306260 ""calderín"" wagon","Jvt-306260; Vagón ""calderín"" Jvt-306260",164,freight car,Spain,,,,,preserved,0,no,no,batch-164.csv
+RS-164-011,Series 450.000 container flat wagon,Serie 450.000,164,freight car,Spain,RENFE,,,,goods,0,no,no,batch-164.csv
+RS-164-012,RENFE TT covered hopper wagon (TT 200.951 to 201.130),TT 200.951 to TT 201.130; TT3; Vagó Tremuja TT3,164,freight car,Spain,RENFE,1970s,,,goods; preserved; numerous,1,no,no,batch-164.csv
+RS-164-013,D8 baggage van (D8-8144 and D8-8150),D8-8144; D8-8150; Furgón de equipajes D8,164,freight car,Spain,,1970s,,,preserved,0,no,no,batch-164.csv
+RS-164-015,RENFE XX (Ealos) open wagon,XX; Ealos; XX 285.001 to 286.000; 285.120,164,freight car,Spain,RENFE,1970s,,,goods; preserved; numerous,1,no,no,batch-164.csv
+RS-164-016,ENDESA PM-1 and PM-2 flat wagons,PM-1; PM-2,164,freight car,Spain,"ENDESA, Andorra to Escatrón line",,two axles,,industrial; goods; preserved,0,no,no,batch-164.csv
+RS-164-017,RR92 tank wagon,RR92; RR-310.723 to RR-310.782,164,freight car,Spain,Renfe Mercancías,2000s,"bogies, type Y21-Pse",,goods,0,no,no,batch-164.csv
+RS-164-018,Talleres Alegría Sdggmrss pocket wagon,Sdggmrss; Sdggmrss 32 71 4956 236,164,freight car,Spain,Ermewa (ordering company),,,"1,435 mm or 1,668 mm",goods,0,no,no,batch-164.csv
+RS-164-019,VTG Sdggmrs T4000 pocket wagon (Iberian version),T4000; Sdggmrs T4000,164,freight car,Spain,VTG (leasing company),,,"1,435 mm and 1,668 mm",goods; numerous,0,no,no,batch-164.csv
+RS-164-020,Transfesa Laaers car carrier wagon (2024 to 2025 delivery),Transfesa Laaers,164,freight car,Spain,Transfesa,,4 axles,"1,435 mm",goods; standard-gauge; numerous,0,no,no,batch-164.csv
+RS-164-021,Transfesa Lfqss flat wagon,Lfqss; similar to Renfe Lgs MC/MC3,164,freight car,Spain,Transfesa,,2 axles,,goods,0,no,no,batch-164.csv
+RS-164-022,Transfesa interchangeable-axle wagon,vagones de ejes intercambiables,164,freight car,Spain,Transfesa,,,,goods,0,no,no,batch-164.csv
