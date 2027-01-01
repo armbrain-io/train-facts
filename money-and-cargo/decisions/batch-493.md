@@ -23,3 +23,6 @@
 - The word search inside the Paraguay book failed with a server error, so its contents page was used.
 ## Gaps
 - Nothing new for Argentina, Bolivia, Peru, Ecuador or Uruguay, and nothing after 1919.
+
+## After the check
+- 97 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

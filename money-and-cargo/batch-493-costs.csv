@@ -1,3 +1,3 @@
 id,country,railroad,year,kind,item,amount,currency,per_unit,summary
-COST-493-001,Venezuela,,1919,fuel,coal,24.59,bolivars,metric ton,Average cost in 1919 of coal from the government mines put on board ship at Guanta.
-COST-493-002,Venezuela,,1919,fuel,briquettes,90,bolivars,ton,Selling price at the government plant in the last four months of 1919.
+COST-493-001,Venezuela,,1919,fuel,coal,24.59,bolivars,metric ton,Average cost in 1919 of coal from the government mines put on board ship at Guanta. The page prints no unit beside this average; the next sentence gives its 1920 figure per metric ton.
+COST-493-002,Venezuela,,1919,fuel,briquettes,90,bolivars,metric ton,"Selling price of briquettes in the last four months of 1919. They cost 75 bolivars a ton to make, and the price was later raised to 100."
