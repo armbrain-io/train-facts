@@ -28,3 +28,6 @@
 ## Gaps
 
 - No Welsh company is covered. The London and South-western page opened (n141) ends at Inquiry 4 and holds no dated table. Pages not listed here or in leads-519.csv were not read, except n137 (London and South-western mineral charges, not used).
+
+## After the check
+- 150 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
