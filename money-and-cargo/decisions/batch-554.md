@@ -31,3 +31,6 @@
 - Of the three leads in leads-553.csv, two are catalogued 1902 and 1904, too early for this batch. The third, probably 1931, was not opened.
 - No site refused a page. One archive.org details page hit the fetch service's own limit and opened on the second try.
 - Still missing: goods by kind, passengers by class and railway staff pay. This batch adds nothing after 1907.
+
+## After the check
+- 145 records kept, none removed. The title page and railway tables noted above as not reopened were both read by the check. `tools/build.py` must not be rerun for this batch from the old data file.
