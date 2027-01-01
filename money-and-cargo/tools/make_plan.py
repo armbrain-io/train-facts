@@ -540,6 +540,7 @@ EXTRA += [
     ("Britain and Ireland", "1844", "1867", "goods rates by class and unusual cargo for companies still missing from the 1867 royal commission returns"),
     ("Britain and Ireland", "1886", "1914", "railway pay by job and hours from official wage inquiries and returns"),
     ("France, Japan and the Netherlands", "1890", "1940", "missing railway staff pay by job from official inquiries, labor bulletins and consular reports"),
+    ("Japan", "1890", "1915", "traffic by cargo, passengers by class, average receipts and accounts from English-language government railway reports"),
 ]
 
 for r, a, b, sc in EXTRA:

@@ -10,7 +10,7 @@
 ## Choices
 
 - A note on page 24 says that, unless otherwise specified, the French data come from a British Board of Trade report which relates to 1908, so the year is 1908. The state railway salaries were fixed by decrees of 1899 and 1901, and the summaries say so.
-- The book prints only dollars and cents for French pay, never francs. The money field is "$ (as printed)" or "cents (as printed)". Nothing was converted back to francs.
+- The book prints only dollars and cents for French pay, never francs. The money field is "US dollars (converted by the source)" or "US cents (converted by the source)". The book states no exchange rate for francs. Nothing was converted back to francs.
 - Each job has one row for the minimum and one for the maximum. The book itself warns that these are rates of pay, not actual earnings. A selection of jobs was taken; office and management grades remain in the book.
 - The Paris-Orleans table on page 27 prints no salary for engine drivers or firemen, only distance premiums on page 28.
 - The engine driver maximum on the Southern Railway is printed 597.00. Page 32 gives salary plus allowances of 828.60, and 597.00 plus the printed allowance of 231.60 makes that total. The same check works for the other driver and fireman figures.
@@ -23,3 +23,7 @@
 
 - Japan and the Netherlands: archive.org title and keyword searches found no open volume with railway pay by job before the reading budget ran out. Nothing was opened for either country. See leads-535.csv.
 - One archive.org search was refused because its address was too long; shorter searches worked. No site blocked the browser.
+- The checker opened the details page: no HathiTrust mark and no restrictive licence in the part shown. The book gives no method or rate for its dollar figures.
+
+## After the check
+- 140 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
