@@ -28,3 +28,6 @@
 - The Japan Year Book 1910 on archive.org was not opened: an earlier batch found an "Original from" mark in it.
 - No site refused a page. One long and one other archive.org search address failed in the fetch service. The Résumé statistique was not found in one web search.
 - Still missing: goods by kind, passengers by class, railway staff pay, and anything new for 1905 to 1920. This batch adds no fares, freight rates or shipments.
+
+## After the check
+- 149 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
