@@ -562,6 +562,7 @@ EXTRA += [
     ("Netherlands and China", "1850", "1889", "gap years: Dutch fares, earnings and everyday prices from period guidebooks and journals; the Woosung railway"),
     ("Netherlands, Denmark, Belgium, Switzerland, Romania, Serbia and Bulgaria", "1878", "1908", "yearly railway accounts, goods and average receipts from railway journal reports"),
     ("Denmark, Belgium, Romania, Serbia and Bulgaria", "1878", "1908", "yearly railway accounts, goods, average receipts and pay from railway journal reports"),
+    ("New Zealand and Australian colonies", "1854", "1879", "gap years: early railway accounts, fares, freight rates, pay and prices from colonial year-books and handbooks"),
 ]
 
 for r, a, b, sc in EXTRA:
