@@ -28,3 +28,6 @@
 - No site was blocked. Some archive.org lookups hit a fetch limit, so other volumes were not checked for pay by single job.
 - No freight tariffs were on the pages used.
 - The build ran through `wrap473.py`, which adds money marks to the quote check; the build script was not changed.
+
+## After the check
+- 107 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
