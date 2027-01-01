@@ -21,3 +21,8 @@
 ## Skipped and gaps
 - The page fetcher failed on the 1906 and 1907 reports; the browser opened the 1907 one normally.
 - Only 1902 to 1907 is covered. Pay and costs are for 1907 alone. Other years are in the leads.
+
+- After the check, two remarks in the fare summaries that rested on pages not rechecked were taken out.
+
+## After the check
+- 95 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
