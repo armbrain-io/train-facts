@@ -7,7 +7,7 @@
 - Archiv für Eisenbahnwesen, the journal of the Prussian Ministry of Public Works, as open Google scans on archive.org: 1890 (bub_gb_8GIwAAAAYAAJ), 1895 (bub_gb_nsrNAAAAMAAJ) and 1898 (bub_gb_Ns7NAAAAMAAJ). The pages used say only "Digitized by Google", with no "Original from" line. Archive.org's record gives the Public Domain Mark for 1895 (read in this batch); batch 532 records the same for 1890 and 1898.
 - Each article reviews the yearly report of the Belgian government. Articles were found in the journal's own index for 1878 to 1898 (bub_gb_KU8wAAAAYAAJ, image n16).
 - Printed pages used: 1890: 630 to 635. 1895: 1216, 1218, 1220, 1221. 1898: 1316, 1319, 1321 to 1324. Pages 1217 (1895), 1317, 1318, 1320 and 1325 (1898) were read and not used.
-- Title pages were not opened in this batch.
+- Title pages were opened in the check on January 1, 2027: 1890, 1895 and 1898 confirmed. The details pages of all three volumes show the Public Domain Mark.
 
 ## Choices
 
@@ -38,3 +38,6 @@
 ## Skipped
 
 - No site refused access.
+
+## After the check
+- 140 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

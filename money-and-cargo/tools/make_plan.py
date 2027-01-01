@@ -542,6 +542,7 @@ EXTRA += [
     ("France, Japan and the Netherlands", "1890", "1940", "missing railway staff pay by job from official inquiries, labor bulletins and consular reports"),
     ("Japan", "1890", "1915", "traffic by cargo, passengers by class, average receipts and accounts from English-language government railway reports"),
     ("Belgium", "1878", "1910", "accounts, shipments, fares, freight, staff pay and coal from railway journal reports"),
+    ("Bavaria, Saxony, Wuerttemberg and Baden", "1878", "1906", "German state lines: staff pay, coal and upkeep costs, cargo and accounts from railway journal reports"),
 ]
 
 for r, a, b, sc in EXTRA:
