@@ -30,3 +30,7 @@
 ## Sites skipped
 
 - archive.org's search inside the 1873 volume returned a server error; pages were found by number instead. One catalogue search was rate limited and two were refused as too long an address. No site barred the browser.
+- The 1899 scan (archive.org op1254157-1001) is licensed CC BY-NC-ND 3.0 on its item page, so the checker pass ended with its rows removed. Earlier rows from the same scan are listed in reuse-terms.csv. Do not use this scan again.
+
+## After the check
+- 42 records kept, 104 removed. `tools/build.py` must not be rerun for this batch from the old data file.
