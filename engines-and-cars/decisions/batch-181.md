@@ -1,9 +1,9 @@
-# Batch 161: engines a French player meets
+# Batch 181: engines a French player meets
 
 Aim: what crews, engineers and passengers said, and what went wrong.
 
 ## New records
-- RS-161-001 Paris-Lyon Crampton; 002 Stephenson long-boiler (1845 model); 003 PLM Bourbonnais; 004 Nord Outrance; 005 PLM 241 A; 006 Chapelon Pacific; 007 BB 67000; 008 Paris-Lyon passenger engine of 1846.
+- RS-181-001 Paris-Lyon Crampton; 002 Stephenson long-boiler (1845 model); 003 PLM Bourbonnais; 004 Nord Outrance; 005 PLM 241 A; 006 Chapelon Pacific; 007 BB 67000; 008 Paris-Lyon passenger engine of 1846.
 - 008 was not on the list. Perdonnet treats it as a different design from the long-boiler engine, so its figures could not go in 002.
 
 ## Facts added to records that already exist
@@ -16,7 +16,7 @@ RS-029-001, RS-029-002, RS-029-003, RS-029-005, RS-029-006, RS-029-017 (the de G
 - Quotes that begin "[Table]" give cells from a table, not a sentence.
 - The Outrance ramp limit (Le Goaster) comes from a very poor scan. The 65 and 60 km/h figures need checking on the page picture. Another page of the same paper seems to say 63 km/h.
 - Mallet's page numbers could not be fixed, so the link is to the whole file.
-- The rain and slipping facts are about engines in general. They sit under RS-161-001 and say so.
+- The rain and slipping facts are about engines in general. They sit under RS-181-001 and say so.
 - Est and Nord disagree about the Engerth. Both views are kept, each under its own railway's record.
 - The first PLM Crampton is 1849 (Lamming) or 1855 (Wikipedia); the first Bourbonnais 1854 (Wikipedia) or 1855 (Lamming); the 241 A class 144 or 145. Both are noted.
 - Where a source does not name the crew, writer or date, the value says so.
@@ -43,7 +43,7 @@ Pictures and build notes: header only.
 ## Check
 Done 2026-12-30 by someone other than the researcher.
 
-- Facts rows checked: 233 of 233. Changed: 34. Removed: 2. Added: 2. Rows now: 233. All 8 new records kept. Every change is in batch-161-check.csv.
+- Facts rows checked: 233 of 233. Changed: 34. Removed: 2. Added: 2. Rows now: 233. All 8 new records kept. Every change is in batch-181-check.csv.
 - Perdonnet, Jacqmin and Monkswell: every cited page was read as a page picture. The Bourbonnais heating surface reads 135 square metres, though 3 and 5 look much alike in this print.
 - The English Wikipedia Crampton page and the Lamming Crampton article were read in the browser. The other web pages were read through a page-reading tool that returns short exact quotes, sometimes from a stored copy.
 - Lillonum (Le Goaster) refused the browser (403), so its three rows were not confirmed. The Outrance ramp limit (150 t at 65 km/h, 200 t at 60 km/h) is gone, replaced by Lamming's 150 to 160 t at 60 km/h. The fuel-saving reason for replacement is removed, and the cell is empty. The railroad row now cites Lamming. This replaces what "Choices" says about Le Goaster.

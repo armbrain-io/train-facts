@@ -1,4 +1,4 @@
-# Batch 162: well-known engines elsewhere, what crews and passengers said
+# Batch 182: well-known engines elsewhere, what crews and passengers said
 
 Unchecked until its progress file says done.
 
@@ -8,7 +8,7 @@ RS-001-009 (Stirling Single), RS-002-001 (A1/A3, Flying Scotsman), RS-002-002 (A
 
 ## New records
 
-- RS-162-001, American type 4-4-0, and RS-162-002, Consolidation 2-8-0. Existing records are single engines or one railroad's class, and the opinions of the day are about the type, so each type got a record. Their counts cover all makers and must not be added to class counts.
+- RS-182-001, American type 4-4-0, and RS-182-002, Consolidation 2-8-0. Existing records are single engines or one railroad's class, and the opinions of the day are about the type, so each type got a record. Their counts cover all makers and must not be added to class counts.
 - No new Mikado record: the USRA light Mikado (RS-010-011) stands for the type.
 
 ## Calls and gaps
@@ -23,8 +23,8 @@ RS-001-009 (Stirling Single), RS-002-001 (A1/A3, Flying Scotsman), RS-002-002 (A
 - RS-003-009: the speeding at Morpeth was the driver's error, not an engine fault.
 - RS-046-001: the "will not ride" remark is hearsay in the source. The driver interviewed in 2025 is Atsushi Niwa, who drove from 1975, not at the opening. The opening-day driver is Kameo Seki.
 - RS-010-011: the crew opinion is reported by a landmark booklet of 23 October 1990 and names no one. The Lafayette hill row concerns the Nickel Plate H-6, described there as a heavier version. No price found.
-- RS-162-001: Sinclair's manual was read in its tenth edition (1888, copyright 1884). His passage on slippery engines was left out because it does not name a type. The wood figure covers main-line engines in general.
-- RS-162-002: Lehigh Valley history gives 10 July 1866 as the first engine's debut only on a blog, so just the year is used. The 1898 cab complaints are about one special design. No price found. The Fry letter's day is unclear in the scan. The Norfolk & Western pages are undated; about 1885 from their contents.
+- RS-182-001: Sinclair's manual was read in its tenth edition (1888, copyright 1884). His passage on slippery engines was left out because it does not name a type. The wood figure covers main-line engines in general.
+- RS-182-002: Lehigh Valley history gives 10 July 1866 as the first engine's debut only on a blog, so just the year is used. The 1898 cab complaints are about one special design. No price found. The Fry letter's day is unclear in the scan. The Norfolk & Western pages are undated; about 1885 from their contents.
 - Lehigh Valley ten-coupled engines "Ant" and "Bee" gave trouble on curves and were cut down to 2-8-2, an early Mikado (same 1907 source); not used, as it is another engine.
 
 ## Fewer than two opinions or faults
@@ -52,8 +52,8 @@ Done by someone other than the researcher, 30 December 2026.
 - RS-003-009: four rows from Whyte's 2018 paper.
 - RS-046-001: six rows from trafficnews.jp (blocked in the browser). The Japanese matched the stored copies.
 - RS-010-011: the landmark booklet, the shop article and the Lafayette hill story.
-- RS-162-001: two rows from White, 1973, and Sinclair's "Running for a hill" (the page view was cut at that word).
-- RS-162-002: two rows from Fry's 1876 letter (Issuu page now missing) and two Norfolk & Western rows (machine-read text; page pictures not seen).
+- RS-182-001: two rows from White, 1973, and Sinclair's "Running for a hill" (the page view was cut at that word).
+- RS-182-002: two rows from Fry's 1876 letter (Issuu page now missing) and two Norfolk & Western rows (machine-read text; page pictures not seen).
 
 ### Sources that disagree
 

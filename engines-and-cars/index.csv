@@ -4483,13 +4483,13 @@ RS-151-007,"Hydro-Electric Power Commission locomotive, later INCO No. 101",INCO
 RS-151-008,Granduc Mine Mitsubishi 750 hp locomotive,Canada Wide Mines Mitsubishi electrics; Granduc Mine tunnel locomotives,151,electric,Canada,Canada Wide Mines Ltd. (Granduc),1960s,8-wheel,42 in,goods; industrial; narrow-gauge,0,no,no,batch-151.csv
 RS-151-009,Cominco No. 69 Goodman battery-electric mine locomotive,Cominco 69; Sullivan Mine battery locomotive 69,151,electric,Canada,Cominco,,4-wheel,36 in,industrial; narrow-gauge; preserved,0,no,no,batch-151.csv
 RS-151-010,Rossland mines Jeffery-type trolley locomotive (Nos. 34 and 35),Rossland mules; Consolidated Mining & Smelting 34 and 35; Jeffery-type mine locomotive; Jeffrey-type mine locomotive,151,electric,Canada,Rossland consolidated mines,,,narrow gauge (width not stated),industrial; narrow-gauge; preserved,0,no,no,batch-151.csv
-RS-161-001,"Paris-Lyon Crampton (later PLM 1 to 30, plus 10 more of 1864)",,161,steam,France,"Chemin de fer de Paris à Lyon, then Paris-Lyon-Méditerranée (PLM)",1850s,,,express; passenger; standard-gauge,0,no,no,batch-161.csv
-RS-161-002,Stephenson long-boiler passenger engine (1845 model) on French lines,,161,steam,France,Nord; Paris-Strasbourg (among others),1840s,,,passenger,0,no,no,batch-161.csv
-RS-161-003,PLM Bourbonnais 0-6-0,,161,steam,France,"Paris-Lyon and neighbouring companies, then Paris-Lyon-Méditerranée (PLM)",1850s,0-6-0 (French 030),,goods; standard-gauge; numerous,0,no,no,batch-161.csv
-RS-161-004,Nord Outrance (2.821 to 2.911 and 2.201 to 2.212),,161,steam,France,Chemins de fer du Nord,1870s,"2-4-0, then 4-4-0",,express; passenger,0,no,no,batch-161.csv
-RS-161-005,PLM 241 A (4-8-2),,161,steam,France,Paris-Lyon-Méditerranée (PLM),1920s,"4-8-2 (241, Mountain)",,express; mountain; compound; numerous,0,no,no,batch-161.csv
-RS-161-006,Chapelon Pacific (PO 3566 and 3701 to 3721; Nord 231 E),,161,steam,France,Paris-Orléans (PO); Nord,1920s,"4-6-2 (231, Pacific)",,express; passenger; compound,0,no,no,batch-161.csv
-RS-161-007,SNCF BB 67000,,161,diesel,France,SNCF,1960s,Bo'Bo' (as printed),"1,435 mm",mixed-traffic; diesel-electric; numerous; standard-gauge,0,no,no,batch-161.csv
-RS-161-008,"Paris-Lyon passenger engine, 1846 type",,161,steam,France,Chemin de fer de Paris à Lyon,1840s,,,passenger,0,no,no,batch-161.csv
-RS-162-001,"American type 4-4-0 (eight-wheeler, the general type)",,162,steam,United States,,1830s,4-4-0,,passenger; mixed-traffic; numerous,0,no,yes,batch-162.csv
-RS-162-002,"Consolidation (2-8-0 type, from the first engine Consolidation of 1866)",,162,steam,United States,Lehigh Valley Railroad (first engine),1860s,2-8-0,,goods; numerous,0,no,no,batch-162.csv
+RS-181-001,"Paris-Lyon Crampton (later PLM 1 to 30, plus 10 more of 1864)",,181,steam,France,"Chemin de fer de Paris à Lyon, then Paris-Lyon-Méditerranée (PLM)",1850s,,,express; passenger; standard-gauge,0,no,no,batch-181.csv
+RS-181-002,Stephenson long-boiler passenger engine (1845 model) on French lines,,181,steam,France,Nord; Paris-Strasbourg (among others),1840s,,,passenger,0,no,no,batch-181.csv
+RS-181-003,PLM Bourbonnais 0-6-0,,181,steam,France,"Paris-Lyon and neighbouring companies, then Paris-Lyon-Méditerranée (PLM)",1850s,0-6-0 (French 030),,goods; standard-gauge; numerous,0,no,no,batch-181.csv
+RS-181-004,Nord Outrance (2.821 to 2.911 and 2.201 to 2.212),,181,steam,France,Chemins de fer du Nord,1870s,"2-4-0, then 4-4-0",,express; passenger,0,no,no,batch-181.csv
+RS-181-005,PLM 241 A (4-8-2),,181,steam,France,Paris-Lyon-Méditerranée (PLM),1920s,"4-8-2 (241, Mountain)",,express; mountain; compound; numerous,0,no,no,batch-181.csv
+RS-181-006,Chapelon Pacific (PO 3566 and 3701 to 3721; Nord 231 E),,181,steam,France,Paris-Orléans (PO); Nord,1920s,"4-6-2 (231, Pacific)",,express; passenger; compound,0,no,no,batch-181.csv
+RS-181-007,SNCF BB 67000,,181,diesel,France,SNCF,1960s,Bo'Bo' (as printed),"1,435 mm",mixed-traffic; diesel-electric; numerous; standard-gauge,0,no,no,batch-181.csv
+RS-181-008,"Paris-Lyon passenger engine, 1846 type",,181,steam,France,Chemin de fer de Paris à Lyon,1840s,,,passenger,0,no,no,batch-181.csv
+RS-182-001,"American type 4-4-0 (eight-wheeler, the general type)",,182,steam,United States,,1830s,4-4-0,,passenger; mixed-traffic; numerous,0,no,yes,batch-182.csv
+RS-182-002,"Consolidation (2-8-0 type, from the first engine Consolidation of 1866)",,182,steam,United States,Lehigh Valley Railroad (first engine),1860s,2-8-0,,goods; numerous,0,no,no,batch-182.csv
