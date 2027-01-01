@@ -35,3 +35,7 @@
 ## Skipped
 
 - No site refused access. The word search inside the index volume returned a server error, so the index was read page by page.
+- The two Saxon coal value rows were removed: a whole country's coal bill is not a railway running cost or a price.
+
+## After the check
+- 128 records kept, 2 removed. `tools/build.py` must not be rerun for this batch from the old data file.
