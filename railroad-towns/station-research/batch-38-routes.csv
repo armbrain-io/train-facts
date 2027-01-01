@@ -1,0 +1,36 @@
+route_id,route,railroad,station_ids,towns,opened,closed,status_today
+B38-R01,Torpshammar-Sundsvall railway,,B38-S01,Sundsvall,1874,,
+B38-R02,Västra stambanan (Stockholm-Göteborg),,B38-S02,Hallsberg,1862 (completed at Hallsberg),,
+B38-R03,Örnsköldsvik branch (Örnsköldsvik - main line),,B38-S03,Örnsköldsvik,1892-11-01,,
+B38-R04,Sölvesborg-Kristianstad railway,,B38-S04,Sölvesborg,1874 (built),,
+B38-R05,Sölvesborg-Karlshamn-Karlskrona line (Blekinge kustbanor),Blekinge kustbanor (1906-1942),B38-S04,Sölvesborg,1886 (Sölvesborg-Karlshamn),,
+B38-R06,Stockholm-Uppsala railway,,B38-S05,Uppsala,1866,,
+B38-R07,Ljusdal-Hudiksvall line,Statens Järnvägar,B38-S06; B38-S07,Hudiksvall; Hybo,1888,,
+B38-R08,Kristinehamn-Mora line,Mora-Vänerns järnväg,B38-S08,Vansbro,1890 (to Vansbro),,
+B38-R09,Ängelsberg-Vansbro line,,B38-S09,Smedjebacken,,,
+B38-R10,Sölvesborg-Olofström-Älmhult railway,Sölvesborg-Olofström-Älmhults Järnväg (state railway from 1942),B38-S10,Olofström,1901,1984 (passenger traffic; the Sölvesborg-Olofström track was then taken up),
+B38-R11,Bergensbanen (Bergen Line),,B38-S11,Finse,1909-11-27 (official opening),,open (checked 2026-12-30)
+B38-R12,Ofotbanen (Narvik-Bjørnfjell),,B38-S12; B38-S13; B38-S14,Narvik; Bjørnfjell; Katterat,1902,,open (checked 2026-12-30)
+B38-R13,Dovrebanen (Dovre Line),,B38-S15; B38-S16,Hjerkinn; Kongsvoll,1921 (opened throughout),,open (checked 2026-12-30)
+B38-R14,Rørosbanen (Røros Line),,B38-S17,Røros,1877-10-13 (ceremonial opening of the whole line),,open (checked 2026-12-30)
+B38-R15,Østfoldbanen (Østfold Line),,B38-S18,Halden,1879-01-02 (Oslo-Halden); 1879-07-25 (to Kornsjø),,open (checked 2026-12-30)
+B38-R16,Krøderbanen (Vikersund-Krøderen),,B38-S19,Krøderen,1872,1958 (last ordinary passenger train); 1985 (goods traffic),reused (museum railway) (checked 2026-12-30)
+B38-R17,Nordlandsbanen (Nordland Line),,B38-S20,Bodø,1962-06-07 (official opening),,open (checked 2026-12-30)
+B38-R18,Haapamäki-Jyväskylä line,,B38-S21,Haapamäki,1897 (completed),,
+B38-R19,Haapamäki-Pori line,,B38-S21,Haapamäki,1938 (building finished),,
+B38-R20,Pieksämäki-Savonlinna and Varkaus line,,B38-S22,Huutokoski,,,
+B38-R21,Tampere-Vaasa line,,B38-S23; B38-S24,Vilppula; Kolho,1883,,
+B38-R22,Vilppula-Mänttä narrow-gauge line,,B38-S23,Vilppula,1896,,
+B38-R23,Hyvinkää-Hanko line,,B38-S25; B38-S27,Hanko; Karjaa,1873,,
+B38-R24,Porvoo-Kerava railway,,B38-S26,Porvoo,1875 (joined to the Helsinki-Hämeenlinna line),1981 (passenger traffic),
+B38-R25,Helsinki-Turku line,,B38-S27,Karjaa,1903,,
+B38-R26,Helsinki-Hämeenlinna line,,B38-S28,Vantaa (Tikkurila),1862-03,,
+B38-R27,Savo line,,B38-S30,Suonenjoki,1889 (building finished),,
+B38-R28,Hjørring-Løkken-Aabybro line,,B38-S31,Lønstrup,,,
+B38-R29,Nørresundby-Sæby-Frederikshavn line,,B38-S32,Dybvad,,,
+B38-R30,Roskilde-Korsør line,,B38-S33,Korsør,1856-04-27 (Korsør station opened),,
+B38-R31,Randers-Aalborg line,,B38-S34,Aalborg,,,
+B38-R32,Skagensbanen (Frederikshavn-Skagen),Frederikshavn-Skagen Jernbane; trains by Nordjyske Jernbaner (checked 2026-12-30),B38-S35; B38-S40,Skagen; Frederikshavn,1890-07-24 (Skagen station opened),,open (checked 2026-12-30)
+B38-R33,Gudhjembanen (Almindingen-Gudhjem),Almindingen-Gudhjem Jernbane,B38-S36,Gudhjem,1916,1952 (Gudhjem-Aakirkeby),
+B38-R34,Gedserbanen (terminus Gedser),,B38-S37,Gedser,,,
+B38-R35,Kystbanen (terminus Helsingør),,B38-S38,Helsingør,1897-08-02 (Helsingør became the terminus),,

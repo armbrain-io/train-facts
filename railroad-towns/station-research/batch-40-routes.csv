@@ -1,0 +1,22 @@
+route_id,route,railroad,station_ids,towns,opened,closed,status_today
+B40-R01,Prague-Dresden railway,Northern State Railway,B40-S01; B40-S02,Prague; Prague,,,
+B40-R02,Olomouc-Prague railway,,B40-S02,Prague,,,
+B40-R03,Trutnov-Chlumec nad Cidlinou line,Austrian Northwestern Railway (ÖNWB),B40-S09,Martinice v Krkonoších,1870-12-21 (first two sections); 1871-06-01 (joining section through Martinice),,
+B40-R04,Tanvald-Kořenov-Harrachov rack railway,Liberec-Jablonec railway,B40-S10,Kořenov,1902,after the Second World War (cross-border traffic at that time),open (checked 2026-12-30)
+B40-R05,Most-Dubí-Moldava railway,Prague-Duchcov Railway,B40-S11,Dubí,1877-05-15 (Most-Hrob); 1884-12-06 (Hrob-Moldava),1950s (German side beyond Moldava),
+B40-R06,Jindřichův Hradec-Nová Bystřice narrow-gauge railway,,B40-S14,Nová Bystřice,1897,,
+B40-R07,Trenčianska Teplá-Trenčianske Teplice narrow-gauge railway,,B40-S16,Trenčianske Teplice,,,
+B40-R08,Bratislava-Žilina main line,,B40-S17,Trenčín,1883-11-01 (Trenčín-Žilina section),,
+B40-R09,Zvolen-Kremnica-Vrútky line,,B40-S18,Zvolen,1872-08-12,,
+B40-R10,Zvolen-Banská Bystrica-Horná Štubňa-Diviaky railway,,B40-S18; B40-S19,Zvolen; Banská Bystrica,,,
+B40-R11,Poprad-Kežmarok railway,,B40-S20,Kežmarok,1889-12-18,,
+B40-R12,Humenné-Snina-Stakčín line,,B40-S24,Humenné,1909-11-30,,
+B40-R13,Čierny Hron Railway (Chvatimech-Čierny Balog-Vydrovská dolina),,B40-S25,Čierny Balog,1908 (first 10.8 km),1982-12-31 (forest traffic; later reopened for visitors),open for visitors (checked 2026-12-30)
+B40-R14,Štrba-Štrbské Pleso rack railway,,B40-S26,Štrbské Pleso,1896-07-27 (steam line); 1969-02-12 (electric line),1933 (steam line),
+B40-R15,Tatra Electric Railway,,B40-S26,Štrbské Pleso,1908-12-17 (opening section); 1912-08-13 (to Štrbské Pleso),,
+B40-R16,Pest-Hatvan railway,,B40-S30; B40-S31,Gödöllő; Hatvan,1867-04-02 or 1867-05-19 (sources differ),,
+B40-R17,Győr-Kiscell (Celldömölk)-Szombathely railway,,B40-S33,Celldömölk (Kiscell),1871-10-01,,
+B40-R18,Újszőny (Komárom)-Székesfehérvár railway,,B40-S32,Székesfehérvár,1860,,
+B40-R19,Buda-Nagykanizsa railway,Southern Railway,B40-S29,Budapest,,,
+B40-R20,Lillafüred forest railway (Dorottya utca-Lillafüred-Garadna),,B40-S39,Lillafüred,1920-11,,open for tourists (checked 2026-12-30)
+B40-R21,Széchenyi Museum Railway (Nagycenk-Fertőboz),,B40-S40,Nagycenk,1972,,open on summer weekends (checked 2026-12-30)
