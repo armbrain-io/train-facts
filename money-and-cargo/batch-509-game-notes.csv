@@ -1,0 +1,3 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Denmark,1890s,,,"The big labor stoppage of summer 1899 cut bricks, lime and timber on the state railways from 625,000 to 548,000 tonnes in a year.","A strike event that empties the brick and timber wagons while pigs keep rolling: 501,450 pigs in 1898/99 and 622,502 in 1899/1900.",SHIP-509-031 SHIP-509-032 SHIP-509-035 SHIP-509-039,high
+Denmark,1900s,,,,"Sell speed and care: in 1906/07 a tonne of express and fast goods brought 23.91 kroner on average, piece goods 7.81 and wagonload goods 2.51.",RATE-509-025 RATE-509-026 RATE-509-027,high

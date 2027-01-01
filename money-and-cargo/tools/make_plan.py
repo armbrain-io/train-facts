@@ -513,7 +513,7 @@ EXTRA += [
     ("British Guiana, Malaya, Nyasaland and Iraq", "1870", "1939", "thin places: railway fares, freight, pay, costs and accounts from scanned colonial and government reports"),
     ("United States", "1919", "1970", "freight by commodity for the years with few cargo rows, from Statistical Abstract and commerce commission tables"),
     ("United States", "1882", "1970", "yearly averages of freight rate per ton-mile, fare per passenger-mile, employee pay and railway income for years not yet covered, from historical statistics"),
-    ("Denmark", "1870", "1980", "goods by kind, passengers, staff pay, coal and yearly accounts from Statistics Denmark yearbooks"),
+    ("Denmark", "1870", "1980", "goods by kind, passengers, average receipts and yearly accounts from railway journal reports"),
 ]
 
 for r, a, b, sc in EXTRA:
