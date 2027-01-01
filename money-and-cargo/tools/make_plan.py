@@ -510,6 +510,7 @@ EXTRA += [
     ("China", "1870", "1915", "fares, freight, pay and costs for the empty 1870s and 1880s and the early lines, from scanned books and reports"),
     ("Portugal", "1870", "1949", "the empty 1870s, 1920s and 1940s, from sources other than the Portuguese railway company site"),
     ("New Zealand", "1950", "1959", "the empty 1950s: railway fares, freight, pay, costs and accounts from official yearbooks"),
+    ("British Guiana, Malaya, Nyasaland and Iraq", "1870", "1939", "thin places: railway fares, freight, pay, costs and accounts from scanned colonial and government reports"),
 ]
 
 for r, a, b, sc in EXTRA:

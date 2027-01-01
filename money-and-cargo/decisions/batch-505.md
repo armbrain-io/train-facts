@@ -34,3 +34,9 @@
 - www3.stats.govt.nz, 1960 and 1961 books: the page fetcher reported an error at the site, with no reason given. Not tried again.
 - The command line cannot reach the Stats NZ site from this workspace (network setting). No way round was tried.
 - Missing: fares, freight rates, fuel costs, separate coal tonnage after 1950, and the year to March 1959.
+
+## Check, January 1, 2027
+
+- All 94 records and the game note were removed. The checker's browser could not read any of the eight cited Year-Books (1950, 1951-52 and 1953 to 1958); the smaller 1945 book on the same site opened normally. This is a reading failure, not a refusal.
+- Nothing was found wrong: no figure could be compared with its page. The sections above describe the records as first researched, before removal.
+- All 94 rows were removed at the check because no cited Yearbook page could be read directly. The figures are not confirmed; a reader that can open these Yearbooks could redo the batch from the same pages.
