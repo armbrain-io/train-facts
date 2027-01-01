@@ -24,3 +24,8 @@ Read on January 1, 2027.
 
 ## Not read
 - Averages per ton-mile and passenger-mile (page 22), rails and taxes (page 50), freight and passengers by company (page 122), 1929 pay (pages 32 to 35).
+
+- Credit for these rows: Adapted from Statistics Canada, Statistics of Steam Railways of Canada, 1929. This does not constitute an endorsement by Statistics Canada of this product. The Open Licence names Statistics Canada's own website or a contract as the channel; this scan is on publications.gc.ca, so that the licence covers it is a reading of it, not a stated fact.
+
+## After the check
+- 111 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
