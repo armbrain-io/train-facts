@@ -26,3 +26,6 @@
 - digital.soas.ac.uk (Japan Year Book set): an acknowledgement page stands before the scans; not accepted.
 - An archive.org advanced search address was refused by the fetch tool and not tried again.
 - The text search inside the 1915 yearbook and the 1908 Financial Annual returned a server error.
+
+## After the check
+- 99 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
