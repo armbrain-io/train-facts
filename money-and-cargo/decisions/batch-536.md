@@ -21,10 +21,13 @@
 - The digits 3 and 8 look alike in this print. Every row was added up (state plus private against total; parts against totals; earnings minus expenses against net) and the averages were recalculated from traffic and receipts. Digits were settled by these sums. One case needed the column totals: Hokkaidō-Tankō freight is 2,206,539 and total earnings 2,872,636.
 - Left out because the digit read did not match the recalculated average: private passenger receipts per mile for 1892-93, private average passenger trip for 1898-99, private average goods trip for 1897-98 and private receipts per ton for 1900-01.
 - State receipts per passenger for 1896-97 are printed 0.262; the division gives 0.263.
-- The state lines on page 178 add up to 2,300,664 yen for upkeep, 3,937,030 for motive power and 255,768 for general expenses. The totals on page 180 read 2,306,164, 3,932,030 and 255,268. The three differences cancel out, and every line adds up by itself. The page 180 totals were read at normal size only.
+- Check pass: all pages were opened again and every row compared. Two state lines were misread in a way that still added up: Shinonoi (upkeep 77,845, general 5,345) and Ō-u North (upkeep 158,909, motive power 203,257). With these, every column of Table 73 adds up to the totals on page 180, for state and private lines alike.
 - Passenger receipts of the state lines for 1904-05 are 11,874,184 in the traffic table (page 174) and 12,904,144 in the line-by-line table (page 180). The pages read do not explain the gap, so passenger receipts from the two tables should not be compared.
 
 ## Gaps
 
 - Not found in the pages read: goods by kind, passengers by class, staff pay and railway coal. Nothing was added for 1905 to 1915.
 - No site refused access. Two archive.org lookups were rate limited and worked on the second try; one long search address was rejected by the fetch service. The text search inside the book failed, so pages were found from its contents list.
+
+## After the check
+- 138 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
