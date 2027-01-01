@@ -13,14 +13,14 @@
 - The guide and the 1885 tariff rates print no date, so year is empty on all rates and fares.
 - The 1885 rates are ranges. Each end is its own row, and the cargo or class field says which end.
 - Money in the guide: reales de vellón where "Rvn." is printed, plain reales where only "Rs." is printed. The general goods table on page 45 prints no money sign, so its 15 rows have no currency.
-- Income and costs of single companies for 1892 to 1894 are per kilometer worked, not totals. The currency field says so.
-- Revenue for 1882 and 1884 (all Spain) was left out because batch 068 has it. The goods weight and goods income of 1884 are new and stand in shipments.
+- Income and costs of single companies for 1892 to 1894 are per kilometer, not totals (1892: per kilometer worked; 1893 and 1894: per kilometer of line, as the table heads it). The currency field says so.
+- Total receipts, costs and surplus (all Spain) were left out because batch 068 has 1882 and 1884, and batch 200 has 1881 and 1883. The goods weight and goods income of 1884 are new and stand in shipments.
 
 ## Conflicts and mismatches
 
-- All Spain 1883: receipts less costs give 99,441,280 pesetas; the page prints 99,431,280. Kept as printed.
+- All Spain 1883: the journal prints costs of 73,822,306 pesetas and a surplus of 99,431,280; batch 200, from the Spanish statistics, has 73,828,365.63 and 99,435,220.84. Batch 200 is kept; the journal figures stand only in the summary.
 - Large livestock, upper end: 0.13 pesetas is printed beside 0.108 marks, which does not match the ratio of the other pairs. Kept as printed.
-- Receipts less costs agree for 1881 and for all four companies in 1892.
+- Receipts less costs agree for all four companies in 1892.
 
 ## Left out
 
@@ -32,3 +32,6 @@
 
 - No tonnage by cargo, no pay and no coal price was found on the pages read. Nothing after 1894.
 - The word search inside the journal scans returned an error, so pages were found through the printed index.
+
+## After the check
+- 126 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

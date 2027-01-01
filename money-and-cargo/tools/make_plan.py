@@ -518,6 +518,7 @@ EXTRA += [
     ("Egypt, Uruguay, Chile, Greece and Luxembourg", "1880", "1915", "thin places still missing: accounts, shipments, passengers, freight and pay from railway journal reports"),
     ("Austria", "1870", "1929", "the thin 1870s, 1900s, 1910s and 1920s: accounts, shipments, fares, freight, pay and coal from railway journal reports"),
     ("Spain", "1850", "1915", "thin fares, freight rates and shipments from official guides and railway journal reports"),
+    ("Mexico", "1873", "1915", "thin fares, freight rates, shipments and pay from guidebooks, tariffs and official reports"),
 ]
 
 for r, a, b, sc in EXTRA:
