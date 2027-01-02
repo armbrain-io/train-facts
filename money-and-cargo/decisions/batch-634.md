@@ -2,13 +2,13 @@
 
 ## Source
 
-- New Zealand Official Year-Book, preface dated October 1895, archive.org item newzealandoffic07deptgoog (a Google scan). Used: printed pages 163, 165, 167, 168, 379, 380 and 381, which are scan pages n185, n187, n189, n190, n411, n412 and n413. The preface is scan page n9; the title page was not opened.
+- New Zealand Official Year-Book, preface dated October 1895, archive.org item newzealandoffic07deptgoog (a Google scan). Used: printed pages 163, 165, 167, 168, 379, 380 and 381, which are scan pages n185, n187, n189, n190, n411, n412 and n413. The preface is scan page n9; the title page (1895) is scan page n7.
 - The details page says "NOT_IN_COPYRIGHT", names no licence and carries no HathiTrust mark.
 - Every figure was read on the page image. WebFetch was used only to find pages and read the details page.
 
 ## Choices
 
-- Earlier batches (049, 460, 613) already hold total income and spending for 1884-85 to 1894-95. Rows for those years here carry only what was missing (passengers, tons, split of income, net) and name the earlier row.
+- Earlier batches (049, 460, 613) already hold total income and spending for 1884-85 to 1894-95. What was missing for those years (passengers, tons, split of income, net) was checked and moved into the earlier rows, ACCT-460-097 to 103 and ACCT-613-037; the eight rows here were removed (batch-634-check.csv).
 - 1884-85, 1889-90 and 1892-93 have no account row because batch 049 has them. The split for 1889-90 is new but the build script allows one row per railway and year: passenger fares £369,348, goods and live-stock £655,007, net £412,782 (scan page n189).
 - Cargo rows already held (wool, grain and minerals 1892-93; all animals 1892-93; grain and sheep with pigs 1894-95) were not repeated.
 - Tons come from the column headed "Tonnage" on page 379. Page 167 has a larger figure for 1888-89 on, because it adds an equivalent weight for live-stock.

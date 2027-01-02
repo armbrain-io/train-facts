@@ -1,0 +1,18 @@
+id,field,old value,new value,reason
+ACCT-634-005,row removed,,,Same railway and year as ACCT-613-037; checked figures moved there
+ACCT-634-006,row removed,,,Same railway and year as ACCT-460-097; checked figures moved there
+ACCT-634-007,row removed,,,Same railway and year as ACCT-460-098; checked figures moved there
+ACCT-634-008,row removed,,,Same railway and year as ACCT-460-099; checked figures moved there
+ACCT-634-009,row removed,,,Same railway and year as ACCT-460-100; checked figures moved there
+ACCT-634-010,row removed,,,Same railway and year as ACCT-460-101; checked figures moved there
+ACCT-634-011,row removed,,,Same railway and year as ACCT-460-102; checked figures moved there
+ACCT-634-012,row removed,,,Same railway and year as ACCT-460-103; checked figures moved there
+ACCT-634-013,fiscal_year_end (exact_quote),NEW ZEALAND OFFICIAL YEAR-BOOK.,"The revenue for the twelve months ending the 28th February, 1895, amounted to £91,780",The old quote did not show the value
+ACCT-634-014,fiscal_year_end (exact_quote),NEW ZEALAND OFFICIAL YEAR-BOOK.,"for the year ended the 30th June, 1894, £15,376 1s. 9d.",The old quote did not show the value
+SHIP-634-065,season (exact_quote),A very large reduction—about 20 per cent.—was made in the rates for the conveyance of sheep.,"During the two months ending the 31st March, 1895, 476,096 sheep were carried, as against 427,168 for the corresponding period of last year",The old quote did not show the value
+SHIP-634-065,cargo (exact_quote),A very large reduction—about 20 per cent.—was made in the rates for the conveyance of sheep.,"During the two months ending the 31st March, 1895, 476,096 sheep were carried, as against 427,168 for the corresponding period of last year",The old quote did not show the value
+SHIP-634-065,unit (exact_quote),A very large reduction—about 20 per cent.—was made in the rates for the conveyance of sheep.,"During the two months ending the 31st March, 1895, 476,096 sheep were carried, as against 427,168 for the corresponding period of last year",The old quote did not show the value
+SHIP-634-066,season (exact_quote),A very large reduction—about 20 per cent.—was made in the rates for the conveyance of sheep.,"During the two months ending the 31st March, 1895, 476,096 sheep were carried, as against 427,168 for the corresponding period of last year",The old quote did not show the value
+SHIP-634-066,cargo (exact_quote),A very large reduction—about 20 per cent.—was made in the rates for the conveyance of sheep.,"During the two months ending the 31st March, 1895, 476,096 sheep were carried, as against 427,168 for the corresponding period of last year",The old quote did not show the value
+SHIP-634-066,unit (exact_quote),A very large reduction—about 20 per cent.—was made in the rates for the conveyance of sheep.,"During the two months ending the 31st March, 1895, 476,096 sheep were carried, as against 427,168 for the corresponding period of last year",The old quote did not show the value
+game-notes New Zealand 1890s,what_drove_prices,"Competition with the road: sheep rates were cut by about 20 per cent, and the book says many owners who had sent sheep by road now sent them by rail.","Sheep rates were cut by about 20 per cent, and the book says many owners who had sent sheep by road now sent them by rail.",The page does not say that competition with the road was the reason for the cut

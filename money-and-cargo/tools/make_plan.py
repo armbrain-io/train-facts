@@ -639,6 +639,7 @@ EXTRA += [
     ("British India", "1870", "1900", "further railway years, goods carried by kind and miles open from earlier and later statistical abstracts"),
     ("Australian colonies", "1860", "1900", "pay, everyday prices, railway rates and accounts from colonial year books and statistical handbooks"),
     ("New Zealand", "1880", "1900", "railway accounts, goods carried by kind, rates, pay and everyday prices from official year books"),
+    ("United States", "1879", "1881", "employees, pay, fuel use, costs and traffic by region from the 1880 census report on transportation"),
 ]
 
 for r, a, b, sc in EXTRA:
