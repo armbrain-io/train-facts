@@ -3,7 +3,7 @@
 ## Source
 
 - The Official Handbook of New Zealand, London 1875, archive.org item officialhandbook00newz (University of California scan). The details page lists it as not in copyright and shows no HathiTrust note or non-commercial licence. WebFetch was used only for the rights lines and to find pages.
-- Pages read on the scan and used: title page (n6) and printed pages 136 (n149), 258 (n287) and 259 (n288). Pages 112, 134 and 135 were also read; they give no rows.
+- Pages read on the scan and used: title page (n6) and printed pages 134 (n147, for the place and the arrival note on the Canterbury rows), 136 (n149), 258 (n287) and 259 (n288). Pages 112 and 135 were also read; they give no rows.
 
 ## Choices
 
@@ -20,3 +20,6 @@
 
 - No railway fares, freight rates, receipts or running costs turned up in the word searches tried in this handbook (passengers, railways, per mile; results partly cut off), so it may still hold some. Research stopped at the usage limit, so 1860 to 1872 and 1875 to 1879 have no new rows.
 - No site refused access. There were no tables with totals to check.
+
+## After the check
+- 86 records kept, none removed; Canterbury source links fixed. `tools/build.py` must not be rerun for this batch from the old data file.

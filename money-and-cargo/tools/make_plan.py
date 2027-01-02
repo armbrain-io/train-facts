@@ -616,6 +616,7 @@ EXTRA += [
     ("Nigeria and Nyasaland", "1905", "1924", "railway fares, freight rates and everyday prices from period colonial handbooks"),
     ("Netherlands", "1850", "1879", "railway traffic, receipts, costs and rates from period official statistics and journals, a thin decade range"),
     ("New Zealand", "1860", "1879", "provincial and early government railway fares, charges, costs and pay from official handbooks and returns, a thin decade range"),
+    ("British colonies", "1860", "1880", "railway length, traffic, receipts and costs by colony from the statistical abstract for the colonial possessions"),
 ]
 
 for r, a, b, sc in EXTRA:
