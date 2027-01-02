@@ -33,3 +33,6 @@
 ## Gaps
 
 - No Egyptian State Railways accounts, goods by kind, cotton traffic, freight rates, fares or railway pay were found for 1902 to 1925. Baedeker fares and prices are already in batches 168, 203, 303, 511 and 600.
+
+## After the check
+- 18 records kept, none removed or changed; the checker opened the cotton report title page and it matches. `tools/build.py` must not be rerun for this batch from the old data file.
