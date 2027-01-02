@@ -663,6 +663,7 @@ EXTRA += [
     ("India", "1905", "1910", "railway fuel costs and averages by line from the same administration report, earlier years"),
     ("Egypt", "1902", "1925", "railway traffic, receipts, costs, fares and cargo from Egyptian government statistical yearbooks and period guidebooks, missing decades"),
     ("Egypt", "1895", "1929", "railway fares by class and route, inn, food, cab and guide prices from period guidebooks"),
+    ("Britain", "2000", "2026", "rail freight by commodity, passenger journeys, fares income, industry costs and fare changes from the rail regulator's open statistics, thin decades"),
 ]
 
 for r, a, b, sc in EXTRA:
