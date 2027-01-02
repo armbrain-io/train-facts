@@ -668,6 +668,7 @@ EXTRA += [
     ("United States", "1960", "2025", "average freight revenue per ton-mile, passenger fares, employee pay, fuel prices and traffic from federal transportation statistics, thin decades"),
     ("Sweden and Norway", "1975", "2025", "railway traffic, goods by kind, revenue, costs, fares and pay from national statistics offices with open licences, thin decades"),
     ("Italy", "1839", "1860", "railway fares, journey details, receipts and inn and food prices from period guidebooks and reports, a missing decade"),
+    ("Belgium, Portugal and Switzerland", "1970", "1999", "rail passengers, goods by kind and tonne-kilometres from European statistics with an open licence, missing decades"),
 ]
 
 for r, a, b, sc in EXTRA:

@@ -28,3 +28,6 @@ Numbers were read on page images on January 2, 2027. The brief called the 1850s 
 
 - No freight rates, yearly receipts or wages were found in the pages read.
 - The book search does not work for the 1858 Southern Italy guide (item not indexed), and the page fetcher hit its limit once. No site refused the browser.
+
+## After the check
+- 88 records kept, none removed; 1 game note fix. `tools/build.py` must not be rerun for this batch from the old data file.
