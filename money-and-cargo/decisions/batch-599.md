@@ -27,3 +27,6 @@
 
 ## Gaps
 - Few third class fares were printed on the pages read. No pay, accounts or shipments were looked for.
+
+## After the check
+- 91 records kept, none removed, none changed. Shanghai-Hangchow: the page prints 193.6 km while the converted figure from 121 miles is 194.7; both are kept. `tools/build.py` must not be rerun for this batch (facts were added by hand).
