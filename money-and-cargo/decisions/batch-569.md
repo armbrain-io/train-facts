@@ -1,6 +1,6 @@
 # Batch 569 decisions: Italy, 1879 to 1896
 
-84 records: 32 accounts, 39 shipments (income by kind of goods), 9 costs, 3 average freight income rows and 1 average fare income row. All numbers were read on page images on January 1, 2027.
+83 records: 32 accounts, 39 shipments (income by kind of goods), 8 costs, 3 average freight income rows and 1 average fare income row. All numbers were read on page images on January 1, 2027.
 
 ## Source
 
@@ -48,3 +48,6 @@
 ## Skipped
 
 - No site refused access. Research stopped at the reading limit.
+
+## After the check
+- 83 records kept, 1 removed (COST-569-009: the Sicilian fuel price has a smudged digit, 28.70 or 23.70). `tools/build.py` must not be rerun for this batch from the old data file.

@@ -574,6 +574,7 @@ EXTRA += [
     ("United States", "1830", "1850", "earliest American lines: fares, freight rates, running costs, pay and traffic from period engineer surveys such as Gerstner and yearbooks"),
     ("Russian Empire", "1878", "1908", "railway earnings, costs, grain and other goods shipped, average receipts and pay from railway journal reports"),
     ("Italy", "1878", "1908", "yearly railway accounts, goods, average receipts, pay and coal from railway journal reports"),
+    ("Canada", "1850", "1875", "early Canadian lines: fares, freight rates, accounts, pay and prices from year-books, guides and company reports"),
 ]
 
 for r, a, b, sc in EXTRA:
