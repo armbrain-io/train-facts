@@ -26,3 +26,6 @@
 ## Gaps
 - No Italy rows: the reading limit was reached before an Italian guide was opened.
 - No freight or extra baggage charges and no railway pay were found on the pages read.
+
+## After the check
+- 133 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
