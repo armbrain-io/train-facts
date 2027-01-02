@@ -1,0 +1,4 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Soviet Union,1960s,,,,"In 1965 timber travelled 1,502 km on average and mineral building materials 395 km, so a game could give timber long hauls and building materials short ones.",SHIP-648-026 SHIP-648-011,medium
+Soviet Union,1970s,,,"Railroad freight fell from 3,429.4 billion ton-kilometers in 1978 to 3,349.3 billion in 1979, then reached 3,439.9 billion in 1980.","A one-year dip in freight that recovers the next year, as in 1978-80.",ACCT-648-014 ACCT-648-015 ACCT-648-016,medium
+Soviet Union,1980s,,,"Railroad freight went from 3,924.8 billion ton-kilometers in 1988 to 3,851.7 billion in 1989.",Coal as a bulk cargo: in 1980 railroads originated 731.6 million tons of coal and moved it 818 km on average.,SHIP-648-064 SHIP-648-065 SHIP-648-004 SHIP-648-005,medium
