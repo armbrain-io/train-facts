@@ -30,3 +30,6 @@
 ## Gaps
 
 - No goods by kind: batch 631 found no such railway table on this volume's contents page. No other issue was opened, to keep the batch small.
+
+## After the check
+- 102 records kept, none removed. The passengers figure for Rajputana-Malwa 1885 (ACCT-632-041) was emptied: its last digit is broken, and it is almost certainly why the State lines total came out 5 short. `tools/build.py` must not be rerun for this batch from the old data file.

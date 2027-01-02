@@ -637,6 +637,7 @@ EXTRA += [
     ("United States", "1885", "1890", "other trades in the railroad labor report: brakemen, firemen, station, track and shop pay by road or state"),
     ("British India", "1860", "1905", "railway traffic, receipts, costs and goods carried by year from the statistical abstract relating to British India"),
     ("British India", "1870", "1900", "further railway years, goods carried by kind and miles open from earlier and later statistical abstracts"),
+    ("Australian colonies", "1860", "1900", "pay, everyday prices, railway rates and accounts from colonial year books and statistical handbooks"),
 ]
 
 for r, a, b, sc in EXTRA:
