@@ -16,3 +16,6 @@
 - Undated, so the year is empty: four Uruguay fares on page 356. Montevideo to Rio Negro has no railway name because the sentence does not give one.
 - Santa Fe working expenses: the column that includes payments to the renewal fund is used; the summary also gives the figure without them.
 - Gap: no railway pay and no freight rate for a named cargo were found on the pages read.
+
+## After the check
+- 120 records kept, none removed; 2 game notes reworded. `tools/build.py` must not be rerun for this batch from the old data file.

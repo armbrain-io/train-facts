@@ -631,6 +631,7 @@ EXTRA += [
     ("Britain and Germany: railway and related pay", "1884", "1884", "further pay tables in the first volume of the US consular labor reports, with everyday prices from the same towns"),
     ("Russian Empire", "1900", "1916", "railway traffic, grain and coal carried, receipts, rates and pay from the English-language Russian year books"),
     ("South America", "1905", "1918", "railway fares, freight rates, traffic, receipts and pay from US government trade and consular reports"),
+    ("Chile, Peru, Colombia, Central America and the West Indies", "1905", "1918", "railway traffic, receipts, fares and costs from unread pages of the 1918 US report on investments in Latin America"),
 ]
 
 for r, a, b, sc in EXTRA:
