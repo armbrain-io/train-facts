@@ -1,0 +1,29 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-634-001,New Zealand,,1894,everyday price,geese,5/,£ s d (as printed),other: pair,Average price of geese in Auckland district in 1894: 5s per pair.
+COST-634-002,New Zealand,,1894,everyday price,ducks,4/,£ s d (as printed),other: pair,Average price of ducks in Auckland district in 1894: 4s per pair.
+COST-634-003,New Zealand,,1894,everyday price,fowls,3/6,£ s d (as printed),other: pair,Average price of fowls in Auckland district in 1894: 3s 6d per pair.
+COST-634-004,New Zealand,,1894,everyday price,ham,10d.,£ s d (as printed),pound,Average price of ham in Auckland district in 1894: 10d per lb.
+COST-634-005,New Zealand,,1894,everyday price,eggs,9d.,£ s d (as printed),dozen,Average price of eggs in Auckland district in 1894: 9d per doz.
+COST-634-006,New Zealand,,1894,everyday price,"potatoes, wholesale",3,£ s d (as printed),ton,"Average price of potatoes, wholesale in Auckland district in 1894: £3 per ton."
+COST-634-007,New Zealand,,1894,everyday price,"potatoes, retail",3/6,£ s d (as printed),other: cwt.,"Average price of potatoes, retail in Auckland district in 1894: 3s 6d per cwt."
+COST-634-008,New Zealand,,1894,everyday price,carrots,9d.,£ s d (as printed),other: dozen bunches,Average price of carrots in Auckland district in 1894: 9d per doz. bnchs.
+COST-634-009,New Zealand,,1894,everyday price,turnips,9d.,£ s d (as printed),other: dozen bunches,Average price of turnips in Auckland district in 1894: 9d per doz. bnchs.
+COST-634-010,New Zealand,,1894,everyday price,tea,1/8,£ s d (as printed),pound,Average price of tea in Auckland district in 1894: 1s 8d per lb.
+COST-634-011,New Zealand,,1894,everyday price,coffee,1/6,£ s d (as printed),pound,Average price of coffee in Auckland district in 1894: 1s 6d per lb.
+COST-634-012,New Zealand,,1894,everyday price,salt,1d.,£ s d (as printed),pound,Average price of salt in Auckland district in 1894: 1d per lb.
+COST-634-013,New Zealand,,1894,everyday price,tobacco,5/4,£ s d (as printed),pound,Average price of tobacco in Auckland district in 1894: 5s 4d per lb.
+COST-634-014,New Zealand,,1894,fuel,coal,25/,£ s d (as printed),ton,Average price of coal in Auckland district in 1894: 25s per ton. The table does not say what the railways paid.
+COST-634-015,New Zealand,,1894,fuel,firewood,32/,£ s d (as printed),other: cord,Average price of firewood in Auckland district in 1894: 32s per cord. The table does not say what the railways paid.
+COST-634-016,New Zealand,,1894,everyday price,pay: masons,8/,£ s d (as printed),day,"Average pay for masons in Auckland district in 1894: 8s a day without board. This is a district average for the trade, not a railway pay scale."
+COST-634-017,New Zealand,,1894,everyday price,pay: plasterers,8/,£ s d (as printed),day,"Average pay for plasterers in Auckland district in 1894: 8s a day without board. This is a district average for the trade, not a railway pay scale."
+COST-634-018,New Zealand,,1894,everyday price,pay: bricklayers,8/,£ s d (as printed),day,"Average pay for bricklayers in Auckland district in 1894: 8s a day without board. This is a district average for the trade, not a railway pay scale."
+COST-634-019,New Zealand,,1894,everyday price,pay: carpenters,7/ to 8,£ s d (as printed),day,"Average pay for carpenters in Auckland district in 1894: 7s to 8s a day without board. This is a district average for the trade, not a railway pay scale."
+COST-634-020,New Zealand,,1894,everyday price,pay: smiths,7/,£ s d (as printed),day,"Average pay for smiths in Auckland district in 1894: 7s a day without board. This is a district average for the trade, not a railway pay scale."
+COST-634-021,New Zealand,,1894,everyday price,pay: wheelwrights,7/,£ s d (as printed),day,"Average pay for wheelwrights in Auckland district in 1894: 7s a day without board. This is a district average for the trade, not a railway pay scale."
+COST-634-022,New Zealand,,1894,everyday price,pay: shipwrights,8/,£ s d (as printed),day,"Average pay for shipwrights in Auckland district in 1894: 8s a day without board. This is a district average for the trade, not a railway pay scale."
+COST-634-023,New Zealand,,1894,everyday price,pay: plumbers,7/ to 8/,£ s d (as printed),day,"Average pay for plumbers in Auckland district in 1894: 7s to 8s a day without board. This is a district average for the trade, not a railway pay scale."
+COST-634-024,New Zealand,,1894,everyday price,pay: painters,7/6,£ s d (as printed),day,"Average pay for painters in Auckland district in 1894: 7s 6d a day without board. This is a district average for the trade, not a railway pay scale."
+COST-634-025,New Zealand,,1894,everyday price,pay: saddlers,7/,£ s d (as printed),day,"Average pay for saddlers in Auckland district in 1894: 7s a day without board. This is a district average for the trade, not a railway pay scale."
+COST-634-026,New Zealand,,1894,everyday price,pay: shoemakers,6/6,£ s d (as printed),day,"Average pay for shoemakers in Auckland district in 1894: 6s 6d a day without board. This is a district average for the trade, not a railway pay scale."
+COST-634-027,New Zealand,,1894,everyday price,pay: coopers,6/,£ s d (as printed),day,"Average pay for coopers in Auckland district in 1894: 6s a day without board. This is a district average for the trade, not a railway pay scale."
+COST-634-028,New Zealand,,1894,everyday price,pay: watchmakers,8/,£ s d (as printed),day,"Average pay for watchmakers in Auckland district in 1894: 8s a day without board. This is a district average for the trade, not a railway pay scale."
