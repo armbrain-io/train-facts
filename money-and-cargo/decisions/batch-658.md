@@ -23,3 +23,6 @@
 
 - Fares on other pages (Luxor, Assuân, Ḥelwân, Manṣûra, Fayûm) were not read, to keep the batch small; see the leads file.
 - No totals to add up on these pages. One word search of the book was limited by the fetch service and was not tried again.
+
+## After the check
+- 113 records kept, none removed; 17 wording fixes. `tools/build.py` must not be rerun for this batch from the old data file.
