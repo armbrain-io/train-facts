@@ -31,3 +31,17 @@ RS-171-010,survivors_today (quote),"Großraumwagen, Bauart Granby, der Victor Ha
 RS-171-011,survivors_today (quote),"Muldenförderwagen, Stahlwerke Brüninghaus","Muldenförderwagen, Stahlwerke Brüninghaus :: Deutsches Bergbau-Museum Bochum",old quote did not name the museum
 RS-171-011,country (quote),Stahlwerke Brüninghaus,Westhofen (Schwerte),place of making shows the country
 RS-171-011,maker (added fact),,Rheinstahl Eisenwerke (wheelsets),wheelset maker had no fact
+RS-171-009,looks.wheel_sizes_and_spacing,Two axles; solid disc wheels outside the frame.,"Two axles; disc wheels with small round holes, outside the frame.","Close-up shows small round holes in the discs, so not solid"
+RS-171-010-P01,description,"Large white mine car with a sloping hinged side, underground display","Large white mine car, flat on one side and angled in on the other, underground display","Page puts the maker plate on the side that flaps open, which in the picture is the flat side, not the sloping one"
+RS-171-010,looks.windows_and_doors,One side wall is hinged at the top and swings open (page).,One side wall flaps open (page).,Page says only that a side wall flaps open; it does not say hinged at the top
+RS-171-013,looks.body_shape,"Shallow curved tray on a low frame, with tall uprights at both ends and two crossed bars along each side.","Deeply curved open tray on a low frame, with tall uprights at both ends and two crossed bars along each side.","Tray in the picture is deeply curved, not shallow"
+RS-171-016,looks.wheel_sizes_and_spacing,Two axles with spoked wheels.,Two axles with spoked wheels; painted wheelbase 2.5 m.,"Painted Radst. 2,5 m read in close-up"
+RS-171-017,looks.body_shape,Box body on two axles with slightly raised ends.,Straight box body on two axles with flat ends.,No raised ends seen in close-up
+RS-171-017,looks.windows_and_doors,Wide drop door mid-side with latches.,Wide door mid-side with latches and a low grab handle.,Nothing shows that the door drops down
+RS-171-017,looks.main_dimensions,,Painted on the side: floor 11.0 qm.,"Painted Bodenfl. 11,0 qm read in close-up"
+RS-171-017,looks.wheel_sizes_and_spacing,,Two axles; painted wheelbase 3.00 m.,"Painted Radst. 3,00 m read in close-up"
+RS-171-018,looks.main_dimensions,Painted on the side: floor 12 qm.,Painted on the side: floor 12.3 qm.,"Close-up reads Bodenfl. 12,3 qm"
+RS-171-018,looks.wheel_sizes_and_spacing,,Two axles; painted wheelbase 3.50 m.,"Painted Radst. 3,50 m read in close-up"
+RS-171-018,looks.windows_and_doors,Sliding door mid-side; small vent openings high near each end.,Sliding door mid-side; small shuttered opening high near each end.,"Close-up shows a shutter, not an open vent"
+RS-171-020,looks.windows_and_doors,Hinged flaps along the lower sides.,Long side panels hang from a round bar along the top edge and swing open at the bottom as flaps.,"Close-up shows the whole side panel hung from the top bar, not flaps along the lower sides only"
+RS-171-020,looks.colors_and_lettering,Light gray sides with white lettering on the upper part (black and white photo).,Light gray sides with white lettering Oficina Chacabuco on the upper part (black and white photo).,Lettering read in close-up
