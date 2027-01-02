@@ -24,3 +24,6 @@
 - Nothing for 1996 to July 2022, and no passengers, fares, revenue, costs, staff or pay: the research budget ran out. See leads-685.csv.
 - The Ministry's 2023 cost study (DTCC) was opened in the browser, but its rail pages were not read, so no figure from it is used.
 - No site refused access.
+
+## After the check
+- 111 records kept, none removed; 1 summary fix. Rows flagged in reuse-terms.csv (KiwiRail data shown on a Ministry dashboard). `tools/build.py` must not be rerun for this batch from the old data file.
