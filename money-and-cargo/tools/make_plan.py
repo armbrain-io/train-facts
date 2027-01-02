@@ -686,6 +686,7 @@ EXTRA += [
     ("Ireland", "1975", "2025", "rail passengers, goods, receipts, costs, fares and pay from Central Statistics Office open data and official reports, thin decades"),
     ("Germany", "1940", "1949", "railway traffic, cargo, tariffs, pay and prices from occupation-era and US government reports, a thin decade"),
     ("India", "1975", "2000", "railway goods by commodity, passengers, earnings, expenses, staff and pay from open government data and official reports, thin decades"),
+    ("Switzerland", "1850", "1900", "railway fares by class and route, mountain railway prices, inn and food prices from period guidebooks, a thin country"),
 ]
 
 for r, a, b, sc in EXTRA:
