@@ -31,3 +31,6 @@
 - The data portal's full tables are spreadsheet downloads that the page reader could not read, so long yearly runs by commodity are missing.
 - The freight release for January to March 2023 and an old table viewer gave "not found".
 - No rows for 2000 to 2017, freight lifted, fares revenue or freight operator income.
+
+## After the check
+- 96 records kept, none removed; 1 summary fix. The checker confirmed the Open Government Licence v3.0 sentence in all six releases from the page text. `tools/build.py` must not be rerun for this batch from the old data file.
