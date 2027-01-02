@@ -628,6 +628,7 @@ EXTRA += [
     ("Japan", "1880", "1905", "railway fares, baggage charges and everyday prices from period guidebooks"),
     ("World: railway pay", "1878", "1900", "railway employees' pay by job and country from government consular reports on labour"),
     ("Continental Europe: railway pay", "1884", "1885", "railway employees' pay by job in continental countries from the US consular reports on labor, printed local money where given"),
+    ("Britain and Germany: railway and related pay", "1884", "1884", "further pay tables in the first volume of the US consular labor reports, with everyday prices from the same towns"),
 ]
 
 for r, a, b, sc in EXTRA:

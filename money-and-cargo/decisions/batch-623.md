@@ -11,3 +11,6 @@
 - Werra traffic covers "the last year", with no year named, so the year is empty. The freight items (with $1,940.15 for postal packages and $8,517.50 other receipts) add to $499,404.42½; the page prints $499,403.66.
 - Not used: the Copenhagen table on p. 167 (batch 332 has Copenhagen from volume II). A printed running cost of 5½ mills a locomotive mile on p. 534 is an estimate and looks too low.
 - Gap: no table here gives working hours.
+
+## After the check
+- 126 records kept, none removed. Werra freight receipts add to $499,404.42½ against $499,403.66 printed; listed tons add to 482,472 against "about 485,000". Page 534 (scan n545) says Werra station laborers were on duty 5.30 a.m. to 10.30 p.m., seven days a week; this is not entered in hours_worked. `tools/build.py` must not be rerun for this batch from the old data file.
