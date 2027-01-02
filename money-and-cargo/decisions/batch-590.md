@@ -22,3 +22,6 @@
 - No table with totals was used. No freight rates, wages or accounts are in the pages read.
 - Existing batches have no row from this guide. Nearest rows are FARE-033-013 and 014 (1867 per-kilometer prices) and batch 121 (1876-1877 averages).
 - No site refused the browser. The book's text search on archive.org returned a server error.
+
+## After the check
+- 99 records kept, none removed. All pages were compared enlarged. `tools/build.py` must not be rerun for this batch from the old data file.
