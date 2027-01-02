@@ -41,6 +41,7 @@ Record IDs are `RATE`, `FARE`, `WAGE`, `COST`, `ACCT` or `SHIP`, then batch and 
 - Rows cited to German Bundestag printed papers (Bundestags-Drucksachen; the number is in each source link) use figures selected and translated from those papers. The data are available free of charge at https://dip.bundestag.de.
 - Rows cited to SDES (French ministry statistics service) reports are reused under the Licence Ouverte (source: SDES, report and year named in each source link; figures selected and translated).
 - Source: STATISTIK AUSTRIA (Verkehrsstatistik 2018 and 2023); extracts, translated and edited.
+- Rows cited to the Central Statistics Office (Ireland) use its content under CC BY 4.0 (source: CSO; figures selected and reformatted). The 1997-2005 rows are also listed in reuse-terms.csv.
 
 ## One scale
 
