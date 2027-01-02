@@ -9,3 +9,6 @@
 - Left out: charges printed only as a range (small boat packages, firearms duty, porter's 2 to 10 cents as its own row), "as low as" bullock hackery prices, and parcel post.
 - Gaps: no station-to-station railway fares, freight rates or railway pay were found on the pages read, and the whole book was not read. There are no Burma price rows; the only Burma item is a telegram rate from Ceylon.
 - In-book text search did not work for this item. No site refused access.
+
+## After the check
+- 92 records kept, none removed; 91 summaries reworded to cite the title page date. `tools/build.py` must not be rerun for this batch from the old data file.

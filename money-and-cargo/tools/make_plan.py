@@ -624,6 +624,7 @@ EXTRA += [
     ("Argentina, Uruguay and Paraguay", "1860", "1895", "railway fares, freight rates, receipts, pay and everyday prices from period handbooks of the River Plate"),
     ("Mexico", "1881", "1910", "railway fares, baggage charges and everyday prices from period guidebooks"),
     ("Ceylon and Burma", "1865", "1914", "railway fares, freight rates, receipts, pay and everyday prices from period handbooks"),
+    ("Burma and Ceylon", "1870", "1900", "rice prices, farm pay, railway fares and rates from the handbooks noted as leads"),
 ]
 
 for r, a, b, sc in EXTRA:
