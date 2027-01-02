@@ -1,0 +1,6 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+United States,1840s,,,,"Crew pay by role at one Massachusetts railroad in January 1847: passenger conductors got 2.30 dollars a day, passenger brakemen 1.15 and freight brakemen 1.00.",WAGE-674-095 WAGE-674-008 WAGE-674-054,medium
+United States,1850s,,,,Pay that holds still and then steps up: passenger conductors at one Massachusetts railroad got 2.49 dollars a day in January 1857 and 2.875 in January 1858.,WAGE-674-104 WAGE-674-105,medium
+United States,1860s,,,Passenger brakemen at one Massachusetts railroad got 1.25 dollars a day in January 1865 and 2.30 in July 1867. The table does not say whether this is paper currency or gold.,A wage jump event for train crews.,WAGE-674-026 WAGE-674-028,medium
+United States,1870s,,,Pay at one Massachusetts railroad was lower late in the decade: passenger brakemen got 2.25 dollars a day in January 1876 and 1.80 in January 1877; freight brakemen got 1.75 and 1.65.,A pay-cut event for brakemen.,WAGE-674-037 WAGE-674-038 WAGE-674-077 WAGE-674-078,medium
+United States,1880s,,,,"Crew pay by role at one Massachusetts railroad in January 1882: freight conductors averaged 2.57 dollars a day, passenger brakemen got 2.00 and freight brakemen 1.75.",WAGE-674-107 WAGE-674-043 WAGE-674-082,medium
