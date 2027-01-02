@@ -1,0 +1,6 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-677-001,France,SNCF,2008,tolls,redevance infrastructure (track access charge),3004,million euros,year,SNCF's charge for using the tracks in 2008: 3004 million euros for the whole year.
+COST-677-002,France,SNCF,2008,taxes,Impôts (taxes),739,million euros,year,SNCF's taxes in 2008: 739 million euros for the whole year.
+COST-677-003,France,SNCF,2009,tolls,redevance infrastructure (track access charge),3149,million euros,year,SNCF's charge for using the tracks in 2009: 3149 million euros for the whole year.
+COST-677-004,France,SNCF,2009,taxes,Impôts (taxes),804,million euros,year,SNCF's taxes in 2009: 804 million euros for the whole year.
+COST-677-005,France,,2009,everyday price,"pay: Smic horaire (brut) (legal minimum hourly wage, before deductions)",8.82,euros,hour,"The legal minimum wage in France rose by 1.3 % to 8.82 euros an hour, before deductions, on 1 July 2009."

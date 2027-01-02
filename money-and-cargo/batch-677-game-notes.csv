@@ -1,0 +1,3 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+France,2000s,In 2009 SNCF earned about 10 euro cents per passenger-kilometre and 4.4 per tonne-kilometre of freight.,,"Rail freight fell from 40.6 to 32.1 billion tonne-kilometres between 2008 and 2009, and SNCF went from a net profit of 633 million euros to a loss of 382 million.","A downturn year: freight drops by about a fifth while the track charge still goes up, from 3004 to 3149 million euros.",FARE-677-005 RATE-677-001 SHIP-677-003 SHIP-677-004 ACCT-677-001 ACCT-677-002 COST-677-001 COST-677-003,high
+France,2020s,,,,A passenger network where high-speed trains make 66690 of 113296 million passenger-kilometres in 2024.,SHIP-677-029 SHIP-677-034,high
