@@ -26,3 +26,6 @@
 - Page n343 gives upper limits in a railway concession, which are not rates. The guide's guess that Toluca hams could sell at 20 cents a pound is not a price.
 - The inland postage planned from January 1, 1884 is in the summaries, not a row.
 - Other pages of the guide with fares (steamers, more coach routes, Guatemala) were not read, and no book from after 1884 was opened, so 1885 to 1910 is not covered here.
+
+## After the check
+- 91 records kept, none removed; 5 summary wording fixes. `tools/build.py` must not be rerun for this batch from the old data file.
