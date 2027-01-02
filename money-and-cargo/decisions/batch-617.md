@@ -18,7 +18,7 @@
 
 ## Totals
 
-- Tramway passengers for 1873 add up to the printed 13,838,271.
+- Tramway passengers for 1873 add up to the printed 13,838,271. Miles run also match (2,521,463); journeys add up to 487,769, one less than the printed 487,770.
 - The values in the 1872 and 1873 export table do not add up to the printed 99,002,000: the four clear values for beef, tallow, sheepskins and ox hides plus "Horse-hides, bones, metals, &c." make 51,552,090, and the wool value has an unclear first figure. With that figure read either way the sum still misses the total. The wool value was left out.
 
 ## Left out
@@ -28,3 +28,6 @@
 ## Gaps
 
 - No Paraguay rows: the book's short railway entry for Paraguay (n87; its last lines on n88 were not opened) gives no traffic or fares. No railway fare table, railway goods tariff or railway staff pay was found in the searches made; the whole book was not read.
+
+## After the check
+- 88 records kept, none removed; 25 summaries reworded. The 1873 tramway journeys add to 487,769 against 487,770 printed. `tools/build.py` must not be rerun for this batch from the old data file.
