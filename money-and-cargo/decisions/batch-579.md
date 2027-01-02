@@ -20,3 +20,6 @@
 - No goods-train rates were found on the railway pages read (510 to 517).
 - archive.org's search inside the book gave no results for this item and failed for the Trinidad book, so pages were found from the contents list. One details record (handbookjamaica00cundgoog) was not read because the fetch service was at its limit.
 - A catalogue search found no annual reports of the Panama Railroad Company under that title.
+
+## After the check
+- 144 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

@@ -584,6 +584,7 @@ EXTRA += [
     ("Japan, Korea and Taiwan", "1910", "1920", "fares, prices, pay and traffic from the official guide to Eastern Asia and yearbooks"),
     ("Southern, East and West Africa", "1875", "1920", "fares, freight rates, railway earnings, pay and everyday prices from colonial handbooks and guidebooks"),
     ("Caribbean and Central America", "1870", "1920", "fares, freight rates, railway earnings, cargo, pay and everyday prices from handbooks, guidebooks and consular reports"),
+    ("Trinidad, British Guiana, Barbados, Costa Rica and Panama", "1860", "1920", "fares, freight rates, earnings, cargo, pay and prices from colonial handbooks and company guides"),
 ]
 
 for r, a, b, sc in EXTRA:
