@@ -13,3 +13,6 @@
 - Tram fares in Kingston and Port of Spain are in the fares file under the tram companies' names.
 - Gaps: no railway baggage charge was seen on the pages read.
 - No site refused access.
+
+## After the check
+- 97 records kept, none removed; 3 wording fixes logged. The Jamaica Riversdale row (26½ miles, 1st class 4s 1d, 2nd class 2s 3d, scan n223) is clearly printed and is not in the dataset: its first-class fare breaks the half-fare pattern of the other rows. `tools/build.py` must not be rerun for this batch from the old data file.
