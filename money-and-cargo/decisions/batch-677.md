@@ -21,3 +21,6 @@ Left out:
 Gaps: fewer rows than the 80 asked for, because research stopped at its limit. Not found or not read: passenger numbers (as opposed to passenger-kilometres), freight by kind of goods as printed numbers, rail staff numbers and pay by job, and the years 2001 to 2006 and 2010 to 2023. The long series are in Excel files that the reading tool could not open; they are in leads-677.csv.
 
 Sites: statistiques.developpement-durable.gouv.fr without "www" could not be fetched (its robots file did not load), so the 2025 report there was skipped.
+
+## After the check
+- 48 records kept, none removed or changed. The 2024 report adds its own line on PDF page 219 ("Reproduction partielle autorisée sous réserve de la mention de la source et de l'auteur"); the 7 rows it covers (SHIP-677-029 to 034, ACCT-677-003) use a few figures with the source named. `tools/build.py` must not be rerun for this batch from the old data file.
