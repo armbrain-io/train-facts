@@ -14,11 +14,14 @@
 - The fares for Meliana, Burjasot and Bétera have no starting place printed beside them, so from_place is empty.
 - "La Encina" as the end of the 70-mile route is taken from the route heading, which also names Carcagente.
 - Solares and Ontaneda: the starting place is taken from the page heading (Santander).
-- Castejón to Pampeluna: the page prints 1¾ hours for the ordinary train and 3¾ hours "only" for the Rápido. Both are named in the summary.
+- Castejón to Pampeluna: the page prints 1¾ hours, then says the Rápido takes 3¾ hours "only" without saying whether that is for the whole route to Alsasua. The summary gives only the 1¾ hours.
 
 ## Left out
-- Smudged figures: the second Bilbao to Santander fare; the kilometre tickets for 2000, 2600, 3800, 6000 and 12,000 kilometres; the second price of both half-circle tours; the miles from Monforte to Santiago.
+- Smudged figures: the second Bilbao to Santander fare; the kilometre tickets for 2000, 2600, 3800, 6000 and 12,000 kilometres; the second price of both half-circle tours.
 - Already in batch 602 with the same figures: circular tours Serie A, Serie C and Serie D no. 1, the Montserrat return ticket, the lead seals for trunks, and the deposit and fee for a kilometre ticket.
 - Steamers and road diligences.
 - No freight, pay or accounts were read.
 - No site refused the browser.
+
+## After the check
+- 115 records kept, none removed; 36 fixes. `tools/build.py` must not be rerun for this batch from the old data file.
