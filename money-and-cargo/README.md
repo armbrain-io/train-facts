@@ -53,3 +53,5 @@ Figures in the result are rounded half-even to 10 decimal places. A second run w
 - Rows cited to lachambre.be are from official parliamentary documents of the Belgian Chamber of Representatives (lachambre.be), which its site says may be freely reproduced.
 - Rows cited to INEGI: Fuente: INEGI, Anuario estadístico de los Estados Unidos Mexicanos 1941 (historical scan). Figures were selected, relabelled and translated for this dataset; INEGI does not endorse it.
 - Rows cited to SBB's statistics portal: source reporting.sbb.ch.
+
+Money signs: in Brazilian rows the "$" sign marks réis (1$000 is one mil-réis), not US dollars. Read the currency field with the summary before using any "$" amount.

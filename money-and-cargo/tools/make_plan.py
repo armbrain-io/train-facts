@@ -586,6 +586,7 @@ EXTRA += [
     ("Caribbean and Central America", "1870", "1920", "fares, freight rates, railway earnings, cargo, pay and everyday prices from handbooks, guidebooks and consular reports"),
     ("Trinidad, British Guiana, Barbados, Costa Rica and Panama", "1860", "1920", "fares, freight rates, earnings, cargo, pay and prices from colonial handbooks and company guides"),
     ("Brazil, Venezuela, Ecuador and Bolivia", "1870", "1920", "fares, freight rates, cargo, pay and everyday prices from guidebooks, handbooks and consular reports"),
+    ("Brazil", "1910", "1912", "more of the 1910 federal railway statistics: earnings, costs, cargo and average receipts by line"),
 ]
 
 for r, a, b, sc in EXTRA:
