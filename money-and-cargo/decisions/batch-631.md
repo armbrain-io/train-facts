@@ -28,3 +28,6 @@
 - No miles of line: the length tables (printed pages 147 to 149) were not opened.
 - No goods by kind: this volume's contents page lists no such railway table.
 - 1875 to 1879 and most of 1884 and 1885 are still open (see leads).
+
+## After the check
+- 108 records kept, 3 removed: ACCT-631-052, 057 and 058 repeat ACCT-274-004, 005 and 006. The Indus Valley goods tonnage for 1882 was added to ACCT-274-004. `tools/build.py` must not be rerun for this batch from the old data file.

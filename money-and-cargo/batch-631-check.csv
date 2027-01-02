@@ -1,0 +1,5 @@
+id,field,old value,new value,reason
+ACCT-631-057,row,,,"Row removed: same line and year 1882 already in ACCT-274-005 (Northern Bengal) with the same passengers, tons and money"
+ACCT-631-058,row,,,"Row removed: same line and year 1882 already in ACCT-274-006 (Kaunia-Dhurla) with the same passengers, tons and money"
+ACCT-631-105,exact_quote,"Year ended 31st December 1884. ... Rajpura-Patiala ... No. 18,236","Year ended 31st December 1884. ... Rajpura-Pattiala ... No. 18,236",Passenger table prints the name as Rajpura-Pattiala
+ACCT-631-052,(row),,,repeats ACCT-274-004 (same line and year); its goods tonnage was moved there

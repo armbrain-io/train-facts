@@ -34,3 +34,5 @@
 
 ## After the check
 - 93 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
+
+- Batch 631 added the 1882 goods tonnage (817,748 tons) to ACCT-274-004 from the Statistical Abstract for British India.
