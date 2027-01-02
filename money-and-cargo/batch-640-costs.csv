@@ -1,0 +1,4 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-640-001,Russian Empire,,,everyday price,"farm day wage, spring sowing, Grodno government",29,Russian kopecks,day,"A farm hand earned 29 kopecks a day at spring sowing in Grodno government, which the report calls the lowest price. The page speaks of ten years but does not name them, so the year is empty."
+COST-640-002,Russian Empire,,,everyday price,"farm day wage, spring sowing, Arkhangel government",72,Russian kopecks,day,"A farm hand earned 72 kopecks a day at spring sowing in Arkhangel government, which the report calls the highest. The page speaks of ten years but does not name them, so the year is empty."
+COST-640-003,Russian Empire,,,everyday price,"farm day wage, harvest, Archangel government",73,Russian kopecks,day,"A farm hand earned 73 kopecks a day at harvest in Archangel government. The page speaks of ten years but does not name them, so the year is empty."
