@@ -1,0 +1,6 @@
+id,field,old value,new value,reason
+RATE-588-001,cargo (exact_quote),SPECIAL CLASS PER TON PER MILE. Food-grains. Pies.,SPECIAL CLASS PER TON PER MILE. Food grains. Pies.,the page prints the heading without a hyphen
+RATE-588-001,cargo,Food-grains,Food grains,the page prints the heading without a hyphen
+RATE-588-001,currency (exact_quote),SPECIAL CLASS PER TON PER MILE. Food-grains. Pies.,SPECIAL CLASS PER TON PER MILE. Food grains. Pies.,the page prints the heading without a hyphen
+RATE-588-001,per_unit (exact_quote),SPECIAL CLASS PER TON PER MILE. Food-grains. Pies.,SPECIAL CLASS PER TON PER MILE. Food grains. Pies.,the page prints the heading without a hyphen
+RATE-588-001,summary,On 31 December 1886 the Burma railway's rate for food-grains was 7.98 pies a ton for each mile.,On 31 December 1886 the Burma railway's rate for food grains was 7.98 pies a ton for each mile.,spelling matched to the page

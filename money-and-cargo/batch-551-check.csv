@@ -1,0 +1,7 @@
+id,field,old value,new value,reason
+COST-551-011,amount,8309.26,8300.26,"Zoomed table prints 8,300 26; row adds to printed total 22,282.93 only with 8,300.26"
+COST-551-011,summary,"St. Johns and Lake Eustis spent $8,309.26 on maintenance of ways and structures in Florida in the 12 months to June 30, 1901.","St. Johns and Lake Eustis spent $8,300.26 on maintenance of ways and structures in Florida in the 12 months to June 30, 1901.","Zoomed table prints 8,300 26; row adds to printed total 22,282.93 only with 8,300.26"
+COST-551-011,facts amount: value,8309.26,8300.26,"Zoomed table prints 8,300 26; row adds to printed total 22,282.93 only with 8,300.26"
+COST-551-011,facts amount: exact_quote,"St. Johns and Lake Eustis ... 8,309 26 ...","St. Johns and Lake Eustis ... 8,300 26 ...","Zoomed table prints 8,300 26; row adds to printed total 22,282.93 only with 8,300.26"
+ACCT-551-009,operating_cost,9872.70,,"blurred last digit: the column sum points to 9,872.77, so the field is left empty"
+ACCT-551-009,summary,"Live Oak and Gulf, Florida business, year to June 30, 1901: operating expenses $9,872.70; 6,149 paying passengers and $3,362.22 from passenger fares alone (mail and express are not in this figure).","Live Oak and Gulf, Florida business, year to June 30, 1901: 6,149 paying passengers and $3,362.22 from passenger fares alone (mail and express are not in this figure). The operating expense figure is blurred in the scan and is left out.",blurred operating expense removed

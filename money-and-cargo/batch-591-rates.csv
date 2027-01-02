@@ -1,0 +1,3 @@
+id,country,railroad,year,cargo,from_place,to_place,distance,amount,currency,per_unit,rate_kind,summary
+RATE-591-001,Russian Empire,,,"passengers' luggage on the Crimea steamers, lower charge printed",Odessa,,,30,copecks (c.),other: pud,,"Luggage on the Odessa to Crimea steamers, lower of the two charges printed: 30c. per pud. The guide says it is made for all luggage. Printed without a date in a guide whose title page says 1888."
+RATE-591-002,Russian Empire,,,"passengers' luggage on the Crimea steamers, upper charge printed",Odessa,,,35,copecks (c.),other: pud,,"Luggage on the Odessa to Crimea steamers, upper of the two charges printed: 35c. per pud. The guide says it is made for all luggage. Printed without a date in a guide whose title page says 1888."

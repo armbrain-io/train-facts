@@ -1,0 +1,3 @@
+id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
+FARE-554-001,Japan,State Railways,1905-06,all classes (average),,,,1.43,Japanese sen,mile,"Average taken from each passenger for one mile on all government lines together in financial year 1905-06. It is an average, not a ticket price. The average trip is printed as 30 miles 37 chains and the average fare as 0.434 yen."
+FARE-554-002,Japan,Private Railways,1905-06,all classes (average),,,,1.32,Japanese sen,mile,"Average taken from each passenger for one mile on all private lines together in financial year 1905-06. It is an average, not a ticket price. The average trip is printed as 18 miles 70 chains and the average fare as 0.250 yen."

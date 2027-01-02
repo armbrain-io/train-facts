@@ -1,0 +1,5 @@
+id,field,old value,new value,reason
+WAGE-461-020,job exact_quote,Conductors 3.82 3.82 3.74 3.45 3.31 3.36 3.38 3.35 3.38 3.20 3.31,Conductors 3.82 3.82 3.74 3.45 3.31 3.36 3.38 3.35 3.38 ...,1897 figure is blurred in the scan (3.20 or 3.26); quote cut before it. Recorded amount unaffected.
+WAGE-461-020,amount exact_quote,Conductors 3.82 3.82 3.74 3.45 3.31 3.36 3.38 3.35 3.38 3.20 3.31,Conductors 3.82 3.82 3.74 3.45 3.31 3.36 3.38 3.35 3.38 ...,1897 figure is blurred in the scan (3.20 or 3.26); quote cut before it. Recorded amount unaffected.
+WAGE-461-062,job exact_quote,Conductors 3.82 3.82 3.74 3.45 3.31 3.36 3.38 3.35 3.38 3.20 3.31,Conductors 3.82 3.82 3.74 3.45 3.31 3.36 3.38 3.35 3.38 ...,1897 figure is blurred in the scan (3.20 or 3.26); quote cut before it. Recorded amount unaffected.
+WAGE-461-062,amount exact_quote,Conductors 3.82 3.82 3.74 3.45 3.31 3.36 3.38 3.35 3.38 3.20 3.31,Conductors 3.82 3.82 3.74 3.45 3.31 3.36 3.38 3.35 3.38 ...,1897 figure is blurred in the scan (3.20 or 3.26); quote cut before it. Recorded amount unaffected.

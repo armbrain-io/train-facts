@@ -4527,6 +4527,30 @@ RS-152-017,Iarnród Éireann 2800 class,IÉ 2800,152,railcar and multiple unit,I
 RS-152-018,Iarnród Éireann 29000 class,IÉ 29000,152,railcar and multiple unit,Ireland,Iarnród Éireann,2000s,,,passenger; suburban,1,no,no,batch-152.csv
 RS-152-019,Iarnród Éireann 22000 class InterCity Railcar,InterCity Railcar; ICR; Rotem railcar,152,railcar and multiple unit,Ireland,Iarnród Éireann (Irish Rail),2000s,,,passenger; numerous,1,no,yes,batch-152.csv
 RS-152-020,Alstom X'trapolis DART+ train,DART+ fleet; X'trapolis DART; Alstom DART BEMU,152,railcar and multiple unit,Ireland,Iarnród Éireann (Irish Rail),,,,passenger; suburban,0,no,yes,batch-152.csv
+RS-153-001,MOB BCFe 4/4 (No. 11),BCFe 4/4; MOB 11,153,railcar and multiple unit,Switzerland,Montreux Oberland Bernois railway (MOB),1900s,,narrow gauge,narrow-gauge; passenger; preserved,1,no,no,batch-153.csv
+RS-153-002,MCM BCFeh 4/4 (No. 6),BCFeh 4/4; Monthey-Champéry-Morgins 6,153,railcar and multiple unit,Switzerland,Monthey-Champéry-Morgins railway (MCM),1900s,,,rack; passenger; preserved,1,no,no,batch-153.csv
+RS-153-003,LLB BCFeh 4/4 (No. 10),BCFeh 4/4; Leuk-Leukerbad-Bahn 10,153,railcar and multiple unit,Switzerland,"Leuk-Leukerbad railway (Loèche - Loèche-les-Bains, LLB)",1910s,,,rack; passenger; preserved,0,no,no,batch-153.csv
+RS-153-004,RhB BCe 4/4 (No. 35),BCe 4/4; Bernina railcar 35,153,railcar and multiple unit,Switzerland,Rhätische Bahn (RhB),1900s,,,passenger; preserved,0,no,no,batch-153.csv
+RS-153-005,CEV BCFe 4/4 (No. 105),BCFe 4/4; Chemins de fer électriques veveysans 105,153,railcar and multiple unit,Switzerland,Chemins de fer électriques veveysans (CEV),1910s,,,passenger; preserved,0,no,no,batch-153.csv
+RS-153-006,MIB BFa 2/2 battery railcar (No. 4),BFa 2/2; MIB 4; Akkumulatoren-Triebwagen BFa 2/2,153,railcar and multiple unit,Switzerland,Meiringen-Innertkirchen-Bahn (MIB/KWO),1930s,,metre gauge,narrow-gauge; passenger; preserved,0,no,no,batch-153.csv
+RS-153-007,BLM CFe 2/4 (No. 11),CFe 2/4; BLM 11,153,railcar and multiple unit,Switzerland,Bergbahn Lauterbrunnen-Mürren (BLM),1910s,,narrow gauge,narrow-gauge; mountain; passenger; preserved,0,no,no,batch-153.csv
+RS-153-008,Pilatusbahn Bhm 1/2 steam rack railcar (No. 9),Bhm 1/2; BFhm 1/2; Pilatusbahn 9; Dampftriebwagen Zahnradbahn,153,railcar and multiple unit,Switzerland,Pilatusbahn (PB),1880s,,800 mm,rack; mountain; narrow-gauge; passenger; preserved,0,no,no,batch-153.csv
+RS-153-009,BLS BCFe 4/6 Blauer Pfeil (No. 736),Blauer Pfeil; BCFZe 4/6; BCFe 4/6 736,153,railcar and multiple unit,Switzerland,BLS (Bern-Lötschberg-Simplon),1930s,,,passenger; preserved,0,no,no,batch-153.csv
+RS-153-010,"BOB rack and adhesion multiple unit (2016/2017, Stadler)",ABDeh 8/8; ABDeh 8/8 321-326,153,railcar and multiple unit,Switzerland,Berner Oberland-Bahnen (BOB),2010s,Bo' Bo' Bo' Bo',1000 mm,rack; narrow-gauge; mountain; passenger,0,no,no,batch-153.csv
+RS-153-011,BLS FLIRT (2018 order),FLIRT,153,railcar and multiple unit,Switzerland,BLS,2020s,Bo’Bo’2’2’2’Bo’Bo,1435 mm,passenger; suburban; standard-gauge,0,no,no,batch-153.csv
+RS-153-012,Appenzeller Bahnen ABe 4/12,ABe 4/12,153,railcar and multiple unit,Switzerland,Appenzeller Bahnen (AB),2010s,Bo'2'+2'2'+2'Bo',1000 mm,narrow-gauge; passenger,0,no,no,batch-153.csv
+RS-153-013,RhB Allegra three-unit dual-voltage railcar,Allegra; Allegra dual-voltage railcar,153,railcar and multiple unit,Switzerland,Rhätische Bahn (RhB),2000s,,metre gauge,narrow-gauge; passenger,0,no,yes,batch-153.csv
+RS-153-014,RhB Allegra four-unit main line railcar,Allegra main line railcar,153,railcar and multiple unit,Switzerland,Rhätische Bahn (RhB),,,,passenger,0,no,yes,batch-153.csv
+RS-153-015,RhB ABe 4/16 Capricorn,Capricorn; ABe 4/16 3111-3166; 3111-3166,153,railcar and multiple unit,Switzerland,Rhätische Bahn (RhB),2020s,Bo'Bo+2'2+2'2'+2'2',,passenger,0,no,no,batch-153.csv
+RS-153-016,SOB Traverso,Traverso,153,railcar and multiple unit,Switzerland,Schweizerische Südostbahn (SOB),,,,passenger; articulated,0,no,no,batch-153.csv
+RS-153-017,ÖBB Cityjet (Siemens Desiro ML),Cityjet; Desiro ML,153,railcar and multiple unit,Austria,ÖBB,,Bo‘Bo‘+2‘2‘+Bo‘Bo‘,1.435 mm (1435 mm),passenger; suburban; standard-gauge,0,no,no,batch-153.csv
+RS-153-018,ÖBB Cityjet eco battery train,Cityjet eco; Akku-Cityjet; Desiro ML,153,railcar and multiple unit,Austria,ÖBB,,Bo‘Bo‘+2‘2‘+Bo‘Bo‘,1.435 mm (1435 mm),passenger; suburban; standard-gauge; one-off,0,no,no,batch-153.csv
+RS-153-019,BBÖ ET10,BBÖ ET10.003; ET 10; ÖBB 4041.03,153,railcar and multiple unit,Austria,"Austrian Federal Railways (BBÖ, later ÖBB)",1920s,Bo´2´,,passenger; preserved,0,no,no,batch-153.csv
+RS-153-020,BBÖ DT1 (ÖBB 3071),BBÖ DT1.07; ÖBB 3071; DT 1,153,railcar and multiple unit,Austria,"Austrian Federal Railways (BBÖ, later ÖBB)",1930s,1B1 h2t,,preserved,0,no,no,batch-153.csv
+RS-153-021,"ET 30 electric luggage railcar (ÖBB 4060, later MBS ET10.106)",MBS ET10.106; ET 30.02; ÖBB 4060,153,railcar and multiple unit,Austria,ÖBB (as 4060 from 1953); Montafonerbahn 1972-1994,1930s,Bo´Bo´,,preserved,0,no,no,batch-153.csv
+RS-153-022,VT 42 (ÖBB 5042),ÖSEK 5042.14; VT 42; ÖBB 5042,153,railcar and multiple unit,Austria,ÖBB (class 5042; first in service at Bregenz depot as VT 42),1930s,(1A)(A1) de,,passenger; preserved,0,no,no,batch-153.csv
+RS-153-023,ÖBB 5041 (No. 5041.03),ÖBB 5041; 5041.03,153,railcar and multiple unit,Austria,ÖBB,1930s,2’Bo‘-de,,passenger; preserved,0,no,no,batch-153.csv
+RS-153-024,ÖBB 4030,ÖBB 4030; 4030.2; 4030.210,153,railcar and multiple unit,Austria,ÖBB,1950s,Bo‘ Bo‘ (power car),,passenger; suburban; preserved,0,no,no,batch-153.csv
 RS-155-001,Northwestern Elevated gate car (No. 24 type),Northwestern Elevated Railroad 24; Chicago gate car,155,railcar and multiple unit,United States,Northwestern Elevated Railroad (Chicago),1890s,,,passenger; preserved,0,no,no,batch-155.csv
 RS-155-002,Northwestern Elevated wood 'L' car (No. 1797 type),Chicago Rapid Transit 1797; Northwestern Elevated 288,155,railcar and multiple unit,United States,"Northwestern Elevated Railroad, later Chicago Rapid Transit",1900s,,,passenger; preserved,0,no,no,batch-155.csv
 RS-155-003,CTA 4000-series,Baldies (early cars); Chicago Rapid Transit 4000-series; CTA 4146; CTA 4410,155,railcar and multiple unit,United States,Chicago Elevated Railway; later Chicago Transit Authority,1910s,,,passenger; preserved,0,no,no,batch-155.csv
@@ -4575,6 +4599,198 @@ RS-156-021,Alstom Metropolis train for Guadalajara Line 3,Metropolis Guadalajara
 RS-156-022,Cairo Metro Line 2 train,Cairo Metro second line stock,156,railcar and multiple unit,Egypt,"Cairo Metro, Line 2",,,,passenger,0,no,no,batch-156.csv
 RS-156-023,Abuja Light Rail train (CRRC),Abuja Rail Mass Transit train,156,railcar and multiple unit,Nigeria,Abuja Light Rail,,,standard gauge,passenger; standard-gauge,0,no,no,batch-156.csv
 RS-156-024,Lagos Red Line diesel multiple unit (CRRC Dalian),LRMT Red Line DMU,156,railcar and multiple unit,Nigeria,"Lagos metro, Red Line",,,,passenger,0,no,no,batch-156.csv
+RS-157-001,Taipei Metro six-car train for the Xinyi and Songshan lines,,157,railcar and multiple unit,Taiwan,"Taipei Metro, Xinyi and Songshan lines",,,,passenger; numerous,0,no,no,batch-157.csv
+RS-157-002,"Kawasaki-Sifang train for the North-South and East-West lines, 2009 order",,157,railcar and multiple unit,Singapore,North-South and East-West lines (Singapore MRT),2010s,,,passenger; numerous,1,no,yes,batch-157.csv
+RS-157-003,"Kawasaki-Sifang train for the North-South and East-West lines, 2012 order",C151B; Kawasaki-CSR Sifang C151B,157,railcar and multiple unit,Singapore,"North-South and East-West lines, and Tuas West Extension (Singapore MRT)",,,,passenger; numerous,1,no,yes,batch-157.csv
+RS-157-004,"Kawasaki-Sifang train for the North-South and East-West lines, 2015 order",C151C; Kawasaki-CRRC Sifang C151C,157,railcar and multiple unit,Singapore,North-South and East-West lines (Singapore MRT),,,,passenger,1,no,yes,batch-157.csv
+RS-157-005,Taichung Metro Green Line two-car train,臺中捷運電聯車; Taichung Metro Green Line EMU,157,railcar and multiple unit,Taiwan,Taichung Metro Green Line (Wuri-Wenxin-Beitun Line),,,"1,435 mm",passenger; standard-gauge,1,no,no,batch-157.csv
+RS-157-006,Taoyuan Airport MRT Commuter train,Taoyuan Airport MRT Commuter train; 桃園機場捷運普通車,157,railcar and multiple unit,Taiwan,Taiwan Taoyuan International Airport Access MRT,,,"1,435 mm",passenger; standard-gauge,1,no,no,batch-157.csv
+RS-157-007,Taoyuan Airport MRT Express train,Taoyuan Airport MRT Express train; 桃園機場捷運直達車,157,railcar and multiple unit,Taiwan,Taiwan Taoyuan International Airport Access MRT,,,"1,435 mm",passenger; standard-gauge; express,1,no,no,batch-157.csv
+RS-157-008,Movia six-car train for the North-South and East-West lines,R151; Alstom Movia R151,157,railcar and multiple unit,Singapore,North-South and East-West lines (Singapore MRT),,,,passenger; numerous,1,no,yes,batch-157.csv
+RS-157-009,Bombardier Movia train for the Downtown Line,,157,railcar and multiple unit,Singapore,Downtown Line (Singapore MRT),,,,passenger; numerous,0,no,no,batch-157.csv
+RS-157-010,Alstom Metropolis C751A,C751A; Alstom Metropolis C751A; North East Line first-generation train,157,railcar and multiple unit,Singapore,North East Line (Singapore MRT),,,,passenger,0,no,no,batch-157.csv
+RS-157-011,Alstom Metropolis C830,C830; C830C; Alstom Metropolis C830,157,railcar and multiple unit,Singapore,Circle Line (Singapore MRT),,,,passenger,0,no,no,batch-157.csv
+RS-157-012,Alstom Metropolis C851E,C851E; Alstom Metropolis C851E,157,railcar and multiple unit,Singapore,North East Line and Circle Line (Singapore MRT),,,,passenger,0,no,yes,batch-157.csv
+RS-157-013,Manila LRT Line 2 Hyundai Rotem train,LRT-2 Hyundai Rotem train; Line 2 first-generation train,157,railcar and multiple unit,Philippines,"LRT Line 2, Light Rail Transit Authority, Metro Manila",,,,passenger,0,no,no,batch-157.csv
+RS-157-014,Putrajaya Line four-car train,MRT Putrajaya Line train; SSP Line train; MRT2 train,157,railcar and multiple unit,Malaysia,"MRT Putrajaya Line, Klang Valley",,,,passenger; numerous,1,no,no,batch-157.csv
+RS-157-015,Bombardier Innovia Metro 300 (Kelana Jaya Line),Bombardier Innovia Metro 300 Kuala Lumpur,157,railcar and multiple unit,Malaysia,"Kelana Jaya Line, Kuala Lumpur (Prasarana)",,,,passenger,1,no,yes,batch-157.csv
+RS-157-016,KLIA Ekspres and KLIA Transit train by CRRC Changchun,ERL CRRC Changchun train; KLIA Transit new train,157,railcar and multiple unit,Malaysia,"Express Rail Link (KLIA Ekspres and KLIA Transit), Kuala Lumpur",,,,passenger; express,1,no,no,batch-157.csv
+RS-157-017,MTR South Island Line driverless train,港鐵南港島綫列車,157,railcar and multiple unit,Hong Kong,MTR South Island Line,,,,passenger,0,no,no,batch-157.csv
+RS-157-018,Hitachi driverless train for the Taipei Circular Line,Taipei Circular Line train; 環狀線電聯車; Hitachi Rail Italy Driverless Metro (Taipei),157,railcar and multiple unit,Taiwan,Taipei Metro Circular Line,,,1435 mm,passenger; standard-gauge,1,no,no,batch-157.csv
+RS-157-019,BTS Skytrain Siemens train (first series),BTS Skytrain Siemens train,157,railcar and multiple unit,Thailand,"BTS Skytrain, Bangkok",,,"1,435 mm",passenger; standard-gauge; numerous,1,no,no,batch-157.csv
+RS-157-020,Siemens train for the Bangkok MRT Blue Line Extension,Blue Line Extension train; MRT Blue Line second series,157,railcar and multiple unit,Thailand,"MRT Blue Line and its extension, Bangkok",,Bo'Bo'+2'2'+Bo'Bo' (three-car train),"1,435 mm",passenger; standard-gauge; numerous,1,no,no,batch-157.csv
+RS-157-021,Innovia Monorail 300 (Bangkok Pink and Yellow lines),Innovia Monorail 300 Bangkok; MRT Pink Line monorail; MRT Yellow Line monorail,157,railcar and multiple unit,Thailand,"MRT Pink Line and Yellow Line, Bangkok",,,,passenger; numerous,1,no,no,batch-157.csv
+RS-157-022,J-TREC train for the Bangkok MRT Purple Line,MRT Chalong Ratchadham Line train,157,railcar and multiple unit,Thailand,"MRT Purple Line, Bangkok",,,,passenger,1,no,no,batch-157.csv
+RS-157-023,CRRC Dalian light rail vehicle for Manila MRT Line 3,Dalian train; MRT-3 Dalian LRV; CNR Dalian LRV,157,railcar and multiple unit,Philippines,"MRT Line 3, Metro Manila",,,,passenger,0,no,yes,batch-157.csv
+RS-157-024,Seoul Subway Line 5 new train of 2022,서울 지하철 5호선 신조전동차; Seoul Line 5 new train (501-505 first),157,railcar and multiple unit,South Korea,Seoul Subway Line 5,,,,passenger; numerous,0,no,no,batch-157.csv
+RS-158-001,Egyptian Government Railway Beyer Peacock 0-6-0 (order 160),,158,steam,Egypt,Egyptian Government Railway,,0-6-0,,,0,no,no,batch-158.csv
+RS-158-002,Egyptian Government Railway Beyer Peacock 0-4-2 (order 268),,158,steam,Egypt,Egyptian Government Railway,,0-4-2,,,0,no,no,batch-158.csv
+RS-158-003,Egyptian Government Railway Beyer Peacock 0-6-0 (order 670),,158,steam,Egypt,Egyptian Government Railway,,0-6-0,,,0,no,no,batch-158.csv
+RS-158-004,Egyptian State Railway Beyer Peacock 2-4-0 tank (order 2927),,158,steam,Egypt,Egyptian State Railway,,2-4-0T,,tank,0,no,no,batch-158.csv
+RS-158-005,Egyptian Railway Robert Stephenson long-boiler engine,"Egyptian Railway Nos 995, 996, 1021, 1022",158,steam,Egypt,Egyptian Railway,,,,,0,no,no,batch-158.csv
+RS-158-006,Egyptian Government Railway Neilson 2-4-0 (order E647),,158,steam,Egypt,Egyptian Government Railway,,2-4-0,4 ft 8 1/2 in,standard-gauge,0,no,no,batch-158.csv
+RS-158-007,Egyptian Government Railways Neilson 0-6-0 (order E807),,158,steam,Egypt,Egyptian Government Railways,,0-6-0,4 ft 8 1/2 in,standard-gauge,0,no,no,batch-158.csv
+RS-158-008,Egyptian State Railway North British/Sentinel 2-4-2 (order L908),,158,steam,Egypt,Egyptian State Railway,,2-4-2,4 ft 8 1/2 in,standard-gauge,0,no,no,batch-158.csv
+RS-158-009,Egyptian State Railways Nasmyth Wilson 2-8-2 (2 ft 5 1/2 in gauge),,158,steam,Egypt,Egyptian State Railways,,2-8-2,2 ft 5 1/2 in,narrow-gauge,0,no,no,batch-158.csv
+RS-158-010,Gold Coast Railway Nasmyth Wilson 2-8-2,,158,steam,Ghana,Gold Coast Railway,,2-8-2,3 ft 6 in,narrow-gauge,0,no,no,batch-158.csv
+RS-158-011,Nigerian Railway Nasmyth Wilson 4-8-0,,158,steam,Nigeria,Nigerian Railway,,4-8-0,3 ft 6 in,narrow-gauge,0,no,no,batch-158.csv
+RS-158-012,Nigerian Railway Nasmyth Wilson 4-6-2,,158,steam,Nigeria,Nigerian Railway,,4-6-2,3 ft 6 in,narrow-gauge,0,no,no,batch-158.csv
+RS-158-013,Togoland Railway Nasmyth Wilson 4-6-0,,158,steam,Togo,Togoland Railway,,4-6-0,metre,narrow-gauge,0,no,no,batch-158.csv
+RS-158-014,Sierra Leone Government Railway Manning Wardle 0-4-0ST 'Nellie',Nellie,158,steam,Sierra Leone,Sierra Leone Government Railway,1910s,0-4-0ST,2 ft 6 in,tank; shunting; narrow-gauge; preserved,0,no,no,batch-158.csv
+RS-158-015,Sierra Leone Government Railway Hunslet 0-6-0T (1897),,158,steam,Sierra Leone,Sierra Leone Government Railway,,0-6-0T,2 ft 6 in,tank; narrow-gauge,0,no,no,batch-158.csv
+RS-158-016,Egyptian Railways Robert Stephenson engine of 1865,,158,steam,Egypt,Egyptian Railways,1860s,,,preserved,0,no,no,batch-158.csv
+RS-159-001,Goldsworthy Mining B class,GML B class; GML 1 and GML 2,159,diesel,Australia,Goldsworthy Mining (GML),1960s,,4 ft 8 1/2 in,goods; industrial; standard-gauge; preserved,0,no,no,batch-159.csv
+RS-159-002,Goldsworthy Mining A class,GML A class; GML 3 to GML 8,159,diesel,Australia,Goldsworthy Mining (GML),,Co-Co,4 ft 8 1/2 in,goods; industrial; standard-gauge,0,no,no,batch-159.csv
+RS-159-003,Hamersley Iron C628 class,C628 class; Alco Century 628 (Hamersley),159,diesel,Australia,Hamersley Iron,,,,goods; industrial,0,no,no,batch-159.csv
+RS-159-004,Alco C636 (Hamersley Iron and Mount Newman Mining),C636 class; Alco Century 636 (Pilbara),159,diesel,Australia,Hamersley Iron; Mount Newman Mining,,,,goods; industrial,0,no,no,batch-159.csv
+RS-159-005,Hamersley Iron C636R class (CE636R),C636R class; CE636R class; Hamersley Iron Pilbara cab rebuild,159,diesel,Australia,Hamersley Iron,,,,goods; industrial,0,no,no,batch-159.csv
+RS-159-006,"Alco M636 (Australian-built, Pilbara ore railways)","M636 class; M-636; Century series M636 (Pilbara); Robe River No. 1712, later 9412",159,diesel,Australia,Cliffs Robe River; Hamersley Iron; Mount Newman Mining,,Co-Co,,goods; industrial; preserved,0,no,no,batch-159.csv
+RS-159-007,Hamersley Iron C415 class,"C415 class; No. 008, later 1000; Alco Century 415 (Hamersley)",159,diesel,Australia,Hamersley Iron,,,,industrial; preserved,0,no,no,batch-159.csv
+RS-159-008,Hamersley Iron C36-7 class,C36-7 class; GE Dash 7 (Hamersley),159,diesel,Australia,Hamersley Iron,,,,goods; industrial,0,no,no,batch-159.csv
+RS-159-009,Mount Newman Mining CM36-7M class,CM36-7M class; Goninan CM36-7M; Mt Newman rebuilt Dash 7,159,diesel,Australia,Mount Newman Mining,,,,industrial,0,no,no,batch-159.csv
+RS-159-011,EMD SD70ACe/LCi (BHP Iron Ore),SD70ACe/LCi; EMD SD70ACe (Pilbara),159,diesel,Australia,BHP Billiton Iron Ore,,,"1,435 mm",goods; industrial; standard-gauge,1,no,yes,batch-159.csv
+RS-159-012,Wabtec AC44C6M (Fortescue),AC44C6M (Fortescue); Fortescue modernised Dash 9; C44-9W rebuild,159,diesel,Australia,Fortescue Metals Group,,,,goods; industrial,0,no,no,batch-159.csv
+RS-159-013,Downer EDI JT42C (Weipa R1005 and R1006),JT42C; R1005 and R1006; Rio Tinto Weipa JT42C,159,diesel,Australia,RTA Weipa (Rio Tinto),2000s,,,industrial,0,no,no,batch-159.csv
+RS-159-014,CRRC Ziyang SDA1,SDA1; CSR SDA1; CRRC SDA1,159,diesel,Australia,SCT Logistics,,,,goods,1,no,no,batch-159.csv
+RS-160-001,"Tramways de la Sarthe 030 T (Blanc-Misseron, No. 60)",Locomotive Blanc-Misseron 030T n° 60; La Ferté-Bernard; 030 T n° 60 Tramways de la Sarthe,160,steam,France,Tramways de la Sarthe,1890s,0-6-0T (French 030 T),metre gauge,tank; narrow-gauge; preserved,0,no,no,batch-160.csv
+RS-160-002,"Tramways de la Sarthe 020 T (Corpet-Louvet, No. 9)",020 T 9; Corpet-Louvet 020 T Tramways de la Sarthe,160,steam,France,Tramways de la Sarthe,1880s,0-4-0T (French 020 T),metre gauge,tank; narrow-gauge; preserved,0,no,no,batch-160.csv
+RS-160-003,"Chemins de fer de la Drôme 030 T (Corpet-Louvet, No. 14)",La Drôme; 030 T n° 14 Corpet-Louvet,160,steam,France,Chemins de fer de la Drôme,1890s,0-6-0T (French 030 T),100 cm,tank; narrow-gauge; preserved,0,no,no,batch-160.csv
+RS-160-004,"Tramways d'Ille-et-Vilaine (TIV) 030 T (Corpet-Louvet, No. 75)",Locomotive Corpet-Louvet 030T n° 75; TIV 75,160,steam,France,Tramways d'Ille-et-Vilaine (TIV),1900s,0-6-0T (French 030 T),,tank; preserved; industrial,0,no,no,batch-160.csv
+RS-160-005,"Chemins de fer des Côtes-du-Nord 030 T (Corpet-Louvet, No. 36)",Lulu; Locomotive Corpet-Louvet 030T n°36,160,steam,France,Chemins de fer des Côtes-du-Nord,1920s,0-6-0T (French 030 T),,tank; preserved,0,no,no,batch-160.csv
+RS-160-006,"Corpet-Louvet 020 T (1927, No. 26)",Locomotive Corpet-Louvet 020T n°26,160,steam,France,,1920s,0-4-0T (French 020 T),,tank; preserved,0,no,no,batch-160.csv
+RS-160-007,"Tramway du Mont-Blanc 020 T rack engine (SLM, No. 4)",Pierre Janssen; TMB n° 4; Locomotive TMB 020T n° 4,160,steam,France,Tramway du Mont-Blanc (TMB),1900s,"0-4-0T (French 020 T), rack and adhesion",,rack; mountain; tank; preserved,0,no,no,batch-160.csv
+RS-160-008,"Oise local railways 130 T (Haine-Saint-Pierre, No. 15)",130 T 15; Haine-Saint-Pierre n° 15,160,steam,France,Voies ferrées d'intérêt local de l'Oise,1920s,2-6-0T (French 130 T),metre gauge,tank; narrow-gauge; preserved,1,no,no,batch-160.csv
+RS-160-009,Chemins de fer du Morbihan Pinguely tank engine (No. 101),30 T 101; Pinguely 101 Morbihan,160,steam,France,Chemins de fer du Morbihan,1900s,,metre gauge,tank; narrow-gauge; preserved,1,no,no,batch-160.csv
+RS-160-010,PO Corrèze Mallet 020+020 T (No. 101),020 + 020 T 101; Mallet PO Corrèze 101; POC 101,160,steam,France,P.O. Corrèze,1900s,0-4-4-0T Mallet (French 020+020 T),metre gauge,articulated; tank; narrow-gauge; preserved,0,no,no,batch-160.csv
+RS-160-011,Chemin de fer du Montenvers 021 T rack engine (No. 6),021 T 6; Montenvers n° 6; NE 2873,160,steam,France,Chemin de fer du Montenvers,1920s,"0-4-2T (French 021 T), rack",metre gauge,rack; mountain; tank; narrow-gauge; preserved,0,no,no,batch-160.csv
+RS-160-012,"Chemins de fer du Centre 130 T (Decauville, E96)",130 T E96; Koppel 5755; Decauville E 96,160,steam,France,Chemins de fer du Centre,1910s,2-6-0T (French 130 T),metre gauge,tank; narrow-gauge; preserved,0,no,no,batch-160.csv
+RS-160-013,Decauville 030 T (type of No. 1770),030 T 06; Decauville 030 T n° 1770; Decauville 1770; Chanteraine,160,steam,France,Société Mérillon-Corvol (No. 1770),,0-6-0T (French 030 T),under 1 metre (figure not printed),tank; industrial; narrow-gauge; preserved; numerous,0,no,no,batch-160.csv
+RS-160-014,"Decauville 031 T sugar works engine (No. 360, La Martroy)",La Martroy; 031 T 360; MTP 10,160,steam,France,"Aubineau sugar works, Ciry-Salsogne; later Ternynck sugar works, Coucy-le-Château",1900s,0-6-2T (French 031 T),under 1 metre (figure not printed),tank; industrial; narrow-gauge; preserved,0,no,no,batch-160.csv
+RS-160-015,"Decauville Progrès type 020 T (No. 869, La Bouillotte)",La Bouillotte; 020 T 869; Decauville Progrès,160,steam,France,,,0-4-0T (French 020 T),60 cm,tank; narrow-gauge; preserved,0,no,no,batch-160.csv
+RS-160-016,Koppel 020 T of the Nemours sand quarries (No. 2649),020 T 2649; Koppel 2649,160,steam,France,Sablières de Nemours (sand quarries),1900s,0-4-0T (French 020 T),60 cm,tank; industrial; narrow-gauge; preserved,0,no,no,batch-160.csv
+RS-160-017,Borsig 60 cm tank engine of the Orb mines (No. 7983),Borsig 030 T n° 7983; Borsig 020 T n° 7983,160,steam,France,"Mines de l'Orb, Hérault",1910s,"0-4-0T (French 020 T) per the notice's description, two axles; its title prints 030 T",0.60 m,tank; industrial; narrow-gauge; preserved,0,no,no,batch-160.csv
+RS-160-018,Couillet 030 T of the Maizy-Hauterive sugar works (No. 1576),Couillet 1576; 030 T 1576 n° 1,160,steam,France,Maizy-Hauterive farm sugar works (Aisne),1910s,0-6-0T (French 030 T),0.50 m,tank; industrial; narrow-gauge; preserved,0,no,no,batch-160.csv
+RS-161-001,"Passenger car No. 1 ""Sultanie""",Sultanie; Султание,161,passenger car,Bulgaria,,1860s,,,preserved; one-off; passenger,0,no,no,batch-161.csv
+RS-161-002,Passenger car No. 5 of Tsar Ferdinand,Salon car of Tsar Ferdinand I; Личният вагон на цар Фердинанд I,161,passenger car,Bulgaria,,1890s,,,preserved; one-off; passenger,0,no,no,batch-161.csv
+RS-161-003,Passenger car No. 17 of Boris III,Salon car of knyaz Boris,161,passenger car,Bulgaria,,1910s,,,preserved; one-off; passenger,0,no,no,batch-161.csv
+RS-161-004,Royal train sleeping car No. 101,Passenger car No. 101,161,passenger car,Bulgaria,,1900s,,,preserved; one-off; passenger,0,no,no,batch-161.csv
+RS-161-005,"Bulgarian royal saloons 050, 051 and 052",Korona Express saloons; Корона експрес; 050-1 A; 051-9 A; 052-7,161,passenger car,Bulgaria,Bulgarian State Railways (BDZ),1930s,,standard gauge,standard-gauge; preserved; passenger,0,no,no,batch-161.csv
+RS-161-006,Korona Express carriage 055-0,Iranian Shah's carriage; Korona Express 055-0,161,passenger car,Bulgaria,Bulgarian State Railways (BDZ),1940s,,standard gauge,standard-gauge; preserved; one-off; passenger,0,no,no,batch-161.csv
+RS-161-007,Korona Express security carriage 056-8 DK,Korona Express security carriage; 056-8 DK,161,passenger car,Bulgaria,Bulgarian State Railways (BDZ),,,standard gauge,standard-gauge; preserved; one-off,0,no,no,batch-161.csv
+RS-161-008,Korona Express carriage 057-8,Korona Express 057-8,161,passenger car,Bulgaria,Bulgarian State Railways (BDZ),1950s,,standard gauge,standard-gauge; preserved; one-off; passenger,0,no,no,batch-161.csv
+RS-161-009,Korona Express carriage 058-4 A,Korona Express 058-4,161,passenger car,Bulgaria,Bulgarian State Railways (BDZ),1960s,,standard gauge,standard-gauge; preserved; one-off; passenger,0,no,no,batch-161.csv
+RS-161-010,Bulgarian 760 mm third-class carriage C764 (No. 502),C764 502; С764,161,passenger car,Bulgaria,,1920s,,760 mm,narrow-gauge; preserved; passenger,0,no,no,batch-161.csv
+RS-161-011,Bulgarian 760 mm composite carriage BC764 (No. 558),BC764 558; ВС764,161,passenger car,Bulgaria,,1940s,,760 mm,narrow-gauge; preserved; passenger,0,no,no,batch-161.csv
+RS-161-012,Romanian Royal Train coaches (Breda),Trenul Regal; Romanian Royal Train; Trenul Regal al României,161,passenger car,Romania,,,,,preserved; passenger,0,no,no,batch-161.csv
+RS-161-013,Călugăreni train coaches,Trenul Călugăreni; Calugareni train,161,passenger car,Romania,Bucharest Filaret - Giurgiu line,1860s,,,preserved; passenger,0,no,no,batch-161.csv
+RS-161-014,Moldovița train coaches,Trenul Moldovița; Moldovita train,161,passenger car,Romania,,1880s,,,preserved; passenger,0,no,no,batch-161.csv
+RS-161-015,Astra AVA 200 coach,AVA 200; Seria 21-90; Seria 21-91; Z-type Astra coach,161,passenger car,Romania,"Romanian Railways (CFR), later CFR Călători",1990s,,,passenger; express,0,no,no,batch-161.csv
+RS-161-016,Astra InterRegio Type 1 coach,InterRegio type 1 AEE,161,passenger car,Romania,,,,,passenger,0,no,no,batch-161.csv
+RS-161-017,Astra InterRegio Type 2 coach,InterRegio type 2 AEE,161,passenger car,Romania,,,,,passenger,0,no,no,batch-161.csv
+RS-161-018,Tito's Blue Train (Plavi voz),Plavi voz; Plavi voz Josipa Broza Tita; Blue Train (Yugoslavia),161,passenger car,Serbia,,1950s,,,passenger; preserved,0,no,no,batch-161.csv
+RS-161-019,Saloon car of Emperor Franz Joseph (Požega),Salon kola cara Franca Jozefa; Franz Joseph saloon car,161,passenger car,Bosnia and Herzegovina,,1880s,,,preserved; one-off; passenger,0,no,no,batch-161.csv
+RS-161-020,Gredelj ABee coach,ABee coach,161,passenger car,Croatia,,1980s,,,passenger,0,no,no,batch-161.csv
+RS-161-021,Gredelj At coach,At coach,161,passenger car,Croatia,,1970s,,,passenger,0,no,no,batch-161.csv
+RS-161-022,Gredelj Bee coach,Bee coach; Putnički vagon 2. razreda Bee,161,passenger car,Croatia,,1980s,,,passenger,0,no,no,batch-161.csv
+RS-161-023,Gredelj Bcee couchette coach,Bcee coach; Putnički kušet vagon 2. razreda,161,passenger car,Croatia,,1980s,,,passenger,0,no,no,batch-161.csv
+RS-161-024,Gredelj WL sleeping car,WL sleeping car; Vagon za spavanje WL,161,passenger car,Croatia,,1980s,,,passenger,0,no,no,batch-161.csv
+RS-162-001,Imperial Coach of Sultan Abdülaziz,Saltanat vagonu; Sultan Abdülaziz's railway coach,162,passenger car,Turkey,,,,,preserved,0,no,no,batch-162.csv
+RS-162-002,Atatürk Carriage of the White Train (Beyaz Tren),Atatürk Vagonu; Beyaz Tren; White Train saloon car,162,passenger car,Turkey,Turkish State Railways (TCDD),1930s,,,preserved,0,no,no,batch-162.csv
+RS-162-003,"Atatürk's 1926 carriage at Alsancak station, Izmir",Atatürk'ün vagonu (1926),162,passenger car,Turkey,,1920s,,,preserved,0,no,no,batch-162.csv
+RS-162-004,TÜRASAŞ Sleeping Coach,Yataklı vagon,162,passenger car,Turkey,,,,1435 mm,passenger; standard-gauge,0,no,no,batch-162.csv
+RS-162-005,TÜRASAŞ VIP (Luxury) Sleeping Coach,Lüks yataklı vagon,162,passenger car,Turkey,,,,1435 mm,passenger; standard-gauge,0,no,no,batch-162.csv
+RS-162-006,TÜRASAŞ Pulman Coach,Pulman vagon,162,passenger car,Turkey,,,,1435 mm,passenger; standard-gauge,0,no,no,batch-162.csv
+RS-162-007,TÜRASAŞ Restaurant Coach,Yemekli vagon,162,passenger car,Turkey,,,,1435 mm,passenger; standard-gauge,0,no,no,batch-162.csv
+RS-162-008,TÜRASAŞ Couchette Coach,Kuşetli vagon,162,passenger car,Turkey,,,,1435 mm,passenger; standard-gauge,0,no,no,batch-162.csv
+RS-162-009,TÜRASAŞ Compartment Coach,Kompartımanlı vagon,162,passenger car,Turkey,,,,1435 mm,passenger; standard-gauge,0,no,no,batch-162.csv
+RS-162-010,SEMAF air-conditioned first-class coach (2012 order),عربات سيماف المكيفة,162,passenger car,Egypt,Egyptian National Railways,,,,passenger,0,no,yes,batch-162.csv
+RS-162-011,SEMAF air-conditioned second-class coach (2012 order),عربات سيماف المكيفة,162,passenger car,Egypt,Egyptian National Railways,,,,passenger,0,no,yes,batch-162.csv
+RS-162-012,SEMAF buffet coach (2012 order),عربة بوفيه سيماف,162,passenger car,Egypt,Egyptian National Railways,,,,passenger,0,no,yes,batch-162.csv
+RS-162-013,SEMAF business-class VIP coach (2012 order),عربة vip سيماف,162,passenger car,Egypt,Egyptian National Railways,,,,passenger,0,no,yes,batch-162.csv
+RS-162-014,TMH air-conditioned first-class coach for Egyptian National Railways,Transmashholding air-conditioned first-class coach for ENR,162,passenger car,Egypt,Egyptian National Railways (ENR),,,,passenger,0,no,yes,batch-162.csv
+RS-162-015,TMH air-conditioned second-class coach for Egyptian National Railways,Transmashholding air-conditioned second-class coach for ENR,162,passenger car,Egypt,Egyptian National Railways (ENR),,,,passenger,0,no,yes,batch-162.csv
+RS-162-016,TMH second-class coach with cafeteria for Egyptian National Railways,Transmashholding second-class coach with cafeteria for ENR; TMH restaurant coach for ENR,162,passenger car,Egypt,Egyptian National Railways (ENR),,,,passenger,0,no,yes,batch-162.csv
+RS-162-017,Palestine Railways saloon No. 98,Saloon coach No. 98; Ben-Gurion's train car; קרון טרקלין מס' 98,162,passenger car,Israel,"Palestine Railways, later Israel Railways",1920s,,,preserved,0,no,no,batch-162.csv
+RS-162-018,Siemens Viaggio Light coach for Israel Railways,Viaggio Low Floor; Viaggio Light ISR; Israel Railways Siemens coach,162,passenger car,Israel,Israel Railways,,,"1,435 mm",passenger; standard-gauge,0,no,no,batch-162.csv
+RS-162-019,Bombardier TWINDEXX Vario double-deck coach for Israel Railways,Israel Railways TWINDEXX Vario; Bombardier Double-deck Coach (Israel); Dosto Israel,162,passenger car,Israel,Israel Railways,,,,passenger; numerous,0,no,yes,batch-162.csv
+RS-162-020,Alstom double-deck coach for Israel Railways (2023 order),Alstom double-deck coach ISR,162,passenger car,Israel,Israel Railways,,,,passenger,0,no,yes,batch-162.csv
+RS-162-021,"Hejaz Railway wooden passenger carriages, Amman",Hejaz Jordan Railway wooden cars; Hijaz Railway carriages,162,passenger car,Jordan,Hejaz Railway (Jordan),,,,preserved,0,no,no,batch-162.csv
+RS-163-001,Panama Canal large steel dump car,17-yard dump car,163,freight car,Panama,Isthmian Canal Commission (Panama Canal construction),,,,goods; industrial; numerous,0,no,no,batch-163.csv
+RS-163-002,Panama Canal small steel dump car,10-yard dump car,163,freight car,Panama,Isthmian Canal Commission (Panama Canal construction),,,,goods; industrial; numerous,0,no,no,batch-163.csv
+RS-163-003,Panama Canal plow-unloaded flat car,,163,freight car,Panama,Isthmian Canal Commission (Panama Canal construction),,,,goods; industrial; numerous,0,no,no,batch-163.csv
+RS-163-004,Panama Canal steel flat car,,163,freight car,Panama,Isthmian Canal Commission (Panama Canal construction),,,,goods; industrial; numerous,0,no,no,batch-163.csv
+RS-163-005,Concarril box car (furgón),furgón; carro caja,163,freight car,Mexico,,,,,goods; numerous,0,no,no,batch-163.csv
+RS-163-006,Concarril hopper car (tolva),tolva,163,freight car,Mexico,,1960s,,,goods; numerous,0,no,no,batch-163.csv
+RS-163-007,Concarril gondola car (góndola),góndola,163,freight car,Mexico,,1960s,,,goods; numerous,0,no,no,batch-163.csv
+RS-163-008,Concarril flat car (plataforma),plataforma,163,freight car,Mexico,,1960s,,,goods; numerous,0,no,no,batch-163.csv
+RS-163-009,Ferrocarriles Consolidados de Cuba Victoria steel box car,casilla Victoria,163,freight car,Cuba,Ferrocarriles Consolidados de Cuba,,,,goods; numerous,0,no,no,batch-163.csv
+RS-163-010,Ferrocarriles Consolidados de Cuba 1952 steel box car,casilla de acero,163,freight car,Cuba,Ferrocarriles Consolidados de Cuba,,,,goods; numerous,0,no,no,batch-163.csv
+RS-163-011,Ferrocarriles Consolidados de Cuba ballast gondola,góndola,163,freight car,Cuba,Ferrocarriles Consolidados de Cuba,,,,goods,0,no,no,batch-163.csv
+RS-163-012,Ferrocarriles Consolidados de Cuba ore dump car,volqueta,163,freight car,Cuba,Ferrocarriles Consolidados de Cuba,,,,goods,0,no,no,batch-163.csv
+RS-163-013,Ferrocarriles Consolidados de Cuba caboose,caboose,163,freight car,Cuba,Ferrocarriles Consolidados de Cuba,,,,goods,0,no,no,batch-163.csv
+RS-163-014,Ferrocarriles Consolidados de Cuba refrigerator car,carro refrigerador,163,freight car,Cuba,Ferrocarriles Consolidados de Cuba,,,,goods,0,no,no,batch-163.csv
+RS-163-015,"Cupey Sugar Co. sugar cane car (ACF, 1917)",ACF sugar cane car,163,freight car,Cuba,Cupey Sugar Co.,1910s,,,goods; industrial,0,no,no,batch-163.csv
+RS-163-016,"Miranda Sugar Co. sugar carrying car (ACF, 1917)",ACF sugar carrying car,163,freight car,Cuba,Miranda Sugar Co.,1910s,,,goods; industrial,0,no,no,batch-163.csv
+RS-163-017,"IRCA caboose, El Salvador",Furgón de Cola,163,freight car,El Salvador,International Railways of Central America (IRCA),,,,goods; preserved,0,no,no,batch-163.csv
+RS-163-018,"Zepellin tank car, El Salvador",Carro Tanque; Zepellin,163,freight car,El Salvador,,,,,goods; preserved,0,no,no,batch-163.csv
+RS-163-019,Ferromex Trinity grain hopper (2011 order),tolva granelera,163,freight car,Mexico,Ferromex,,,,goods; numerous,0,no,yes,batch-163.csv
+RS-163-020,Ferromex Greenbrier mill gondola (2013 order),góndola Mill Gon,163,freight car,Mexico,Ferromex,,,,goods; numerous,0,no,yes,batch-163.csv
+RS-164-001,CP K12 livestock wagon,Wagon CP K12,164,freight car,Portugal,CP,1880s,,,goods; preserved,0,no,no,batch-164.csv
+RS-164-002,Sf 1287 service wagon,Service Wagon Sf 1287; Sf 1287,164,freight car,Portugal,,1890s,,,preserved,0,no,no,batch-164.csv
+RS-164-003,G12 steam crane wagon,Wagon Crane G12 - SS; G12 SS,164,freight car,Portugal,South and Southeast State Railways,1900s,,,dock; preserved,0,no,no,batch-164.csv
+RS-164-004,Norte Xf-15900 high-sided wagon with brakeman's cabin,Xf-15900; Unión Eléctrica Madrileña 6; Vagón de bordes altos con garita Xf-15900,164,freight car,Spain,Norte,1920s,,,goods; preserved,0,no,no,batch-164.csv
+RS-164-005,MZA DW-11 van (later mail van DDE-3307),DDE-3307; MZA DW-11; RENFE DD-311; Furgón estafeta DDE-3307,164,freight car,Spain,MZA,1920s,,,preserved,0,no,no,batch-164.csv
+RS-164-006,PJ-1221 wagon with brakeman's cabin,PJ-1221; Vagón con garita PJ-1221,164,freight car,Spain,,1940s,,,goods; preserved,0,no,no,batch-164.csv
+RS-164-007,Rfv-304.910 tank wagon,Rfv-304.910; Vagón cisterna Rfv-304.910,164,freight car,Spain,,1940s,,,goods; preserved,0,no,no,batch-164.csv
+RS-164-008,PR-14.660 wine and alcohol tank wagon,PR-14.660; RENFE PR-14.660; PRfhv-14.660,164,freight car,Spain,"Unión Alcoholera Española (private owner), RENFE number",1950s,two axles,,goods; preserved,0,no,no,batch-164.csv
+RS-164-009,J3 wagon (J3-303.826 and J3-305.176),J3-303.826; J3-305.176,164,freight car,Spain,,1950s,,,goods; preserved,0,no,no,batch-164.csv
+RS-164-010,"Jvt-306260 ""calderín"" wagon","Jvt-306260; Vagón ""calderín"" Jvt-306260",164,freight car,Spain,,,,,preserved,0,no,no,batch-164.csv
+RS-164-011,Series 450.000 container flat wagon,Serie 450.000,164,freight car,Spain,RENFE,,,,goods,0,no,no,batch-164.csv
+RS-164-012,RENFE TT covered hopper wagon (TT 200.951 to 201.130),TT 200.951 to TT 201.130; TT3; Vagó Tremuja TT3,164,freight car,Spain,RENFE,1970s,,,goods; preserved; numerous,1,no,no,batch-164.csv
+RS-164-013,D8 baggage van (D8-8144 and D8-8150),D8-8144; D8-8150; Furgón de equipajes D8,164,freight car,Spain,,1970s,,,preserved,0,no,no,batch-164.csv
+RS-164-015,RENFE XX (Ealos) open wagon,XX; Ealos; XX 285.001 to 286.000; 285.120,164,freight car,Spain,RENFE,1970s,,,goods; preserved; numerous,1,no,no,batch-164.csv
+RS-164-016,ENDESA PM-1 and PM-2 flat wagons,PM-1; PM-2,164,freight car,Spain,"ENDESA, Andorra to Escatrón line",,two axles,,industrial; goods; preserved,0,no,no,batch-164.csv
+RS-164-017,RR92 tank wagon,RR92; RR-310.723 to RR-310.782,164,freight car,Spain,Renfe Mercancías,2000s,"bogies, type Y21-Pse",,goods,0,no,no,batch-164.csv
+RS-164-018,Talleres Alegría Sdggmrss pocket wagon,Sdggmrss; Sdggmrss 32 71 4956 236,164,freight car,Spain,Ermewa (ordering company),,,"1,435 mm or 1,668 mm",goods,0,no,no,batch-164.csv
+RS-164-019,VTG Sdggmrs T4000 pocket wagon (Iberian version),T4000; Sdggmrs T4000,164,freight car,Spain,VTG (leasing company),,,"1,435 mm and 1,668 mm",goods; numerous,0,no,no,batch-164.csv
+RS-164-020,Transfesa Laaers car carrier wagon (2024 to 2025 delivery),Transfesa Laaers,164,freight car,Spain,Transfesa,,4 axles,"1,435 mm",goods; standard-gauge; numerous,0,no,no,batch-164.csv
+RS-164-021,Transfesa Lfqss flat wagon,Lfqss; similar to Renfe Lgs MC/MC3,164,freight car,Spain,Transfesa,,2 axles,,goods,0,no,no,batch-164.csv
+RS-164-022,Transfesa interchangeable-axle wagon,vagones de ejes intercambiables,164,freight car,Spain,Transfesa,,,,goods,0,no,no,batch-164.csv
+RS-165-001,FS tipo 308 refrigerator wagon,"Carri tipo 308, ex siculo-agrumi",165,freight car,Italy,Ferrovie dello Stato (FS),1910s,,,goods,0,no,no,batch-165.csv
+RS-165-002,FS tipo 348 refrigerator wagon,"Carri tipo 348, ex F derrate alimentari",165,freight car,Italy,Ferrovie dello Stato (FS),1910s,,,goods; numerous,0,no,no,batch-165.csv
+RS-165-003,FS tipo 349 insulated wagon,"Carri tipo 349, ex F a forte isolamento",165,freight car,Italy,Ferrovie dello Stato (FS),1910s,,,goods; numerous,0,no,no,batch-165.csv
+RS-165-004,FS tipo 350 insulated wagon with double roof,"Carri tipo 350, ex 348",165,freight car,Italy,Ferrovie dello Stato (FS),,,,goods,0,no,no,batch-165.csv
+RS-165-005,Sardinian 'Castellamare' covered wagon,Carro modello Castellamare,165,freight car,Italy,"ARST, Sardinia (present owner; original railway not named)",1880s,,,goods; preserved,0,no,no,batch-165.csv
+RS-165-006,Sardinian 'Breda' covered wagon,Carro modello Breda,165,freight car,Italy,"ARST, Sardinia (present owner; original railway not named)",,,,goods; preserved,0,no,no,batch-165.csv
+RS-165-007,Titagarh Firema 45 ft container wagon,Carro merci 45',165,freight car,Italy,,,4 axles,"1,435 mm",goods; standard-gauge,0,no,no,batch-165.csv
+RS-165-008,GCF flat wagons by Titagarh Firema,Titagarh Firema intermodal wagons for GCF,165,freight car,Italy,GCF Generale Costruzioni Ferroviarie,,,,goods,0,no,yes,batch-165.csv
+RS-165-009,InnoWaggon 80 ft platform wagon (Innoway Trieste),"InnoWagon, non-articulated 80-foot InnoWaggon",165,freight car,Italy,Yellow2Rail and Papierholz Austria (first customers),2020s,,,goods,0,no,no,batch-165.csv
+RS-165-012,FS sulphuric acid tank wagon (Breda),Carro cisterna per acido solforico,165,freight car,Italy,Ferrovie dello Stato (FS),,,,goods; tank,0,no,no,batch-165.csv
+RS-165-013,FS fuel tank wagon (Breda),Carro cisterna per combustibili,165,freight car,Italy,Ferrovie dello Stato (FS),,,,goods; tank,0,no,no,batch-165.csv
+RS-165-015,Ilva two-way side-tipping wagon (Breda),Carro autoscaricatore a piano ribaltabile,165,freight car,Italy,Società Ilva,,,,goods; industrial,0,no,no,batch-165.csv
+RS-165-018,Avezzano sugar factory beet wagon (Breda),Carro per barbabietole,165,freight car,Italy,Zuccherificio di Avezzano (sugar factory),,,,goods; industrial,0,no,no,batch-165.csv
+RS-165-019,Dalmine steel ingot wagon (Breda),Carro per lingotti,165,freight car,Italy,Società Dalmine,,,,goods; industrial,0,no,no,batch-165.csv
+RS-165-021,FS closed-sided food wagon (Breda),Carro a sponde chiuse per derrate alimentari,165,freight car,Italy,Ferrovie dello Stato (FS),,,,goods,0,no,no,batch-165.csv
+RS-165-023,FCS open wagon with brakeman's cabin (Breda),Carro aperto con cabina frenatore FCS,165,freight car,Italy,Ferrovie Complementari della Sardegna (FCS),,,,goods,0,no,no,batch-165.csv
+RS-165-024,Valsugana Railway low-sided open wagon (Breda),Carro a sponde aperte tipo basso SIFV,165,freight car,Italy,Società Italiana per la Ferrovia della Valsugana (SIFV),,,,goods,0,no,no,batch-165.csv
+RS-166-001,Class E3 (Taiwan Nos. 3-8),E3形; Taiwan Railway Nos. 3-8,166,steam,Taiwan,Railways Administration of Taiwan Governor-General Office (Railway Department),1880s,2-6-2,,,0,no,no,batch-166.csv
+RS-166-002,"Class E14 (Baldwin 2-4-2, Nos. 14-17)",E14形; 14形; Taiwan Railway Nos. 14-17,166,steam,Taiwan,Railways Administration of Taiwan Governor-General Office (Railway Department),1890s,2-4-2,,,0,no,yes,batch-166.csv
+RS-166-003,"Class 18, later B33 and BK10",18形; E18形; E30形; E33形; B33形; BK10形; BK10; BK24; Taiwan Nos. 18-37,166,steam,Taiwan,Railways Administration of Taiwan Governor-General Office; Taiwan Railway Administration after the war,,2-4-2 tank,,tank; preserved,0,no,no,batch-166.csv
+RS-166-004,Class E50 (Kisha Seizo 2-6-2 tank),E50形; Kisha Seizo 1C1 tank engine for Taiwan,166,steam,Taiwan,Railways Administration of Taiwan Governor-General Office,,2-6-2 tank (1C1),,tank,0,no,no,batch-166.csv
+RS-166-005,Class E70 (North British 4-4-0),E70形; North British 4-4-0 for Taiwan,166,steam,Taiwan,Railways Administration of Taiwan Governor-General Office,,4-4-0,,express,0,no,no,batch-166.csv
+RS-166-006,Class E110 (ALCO 2-6-0),E110形; ALCO 2-6-0 for Taiwan,166,steam,Taiwan,Railways Administration of Taiwan Governor-General Office (Taipei-Takao trunk line),,2-6-0 tender (1C),,express,0,no,no,batch-166.csv
+RS-166-007,Class E200 (ALCO Pacific),E200形; ALCO Pacific for Taiwan,166,steam,Taiwan,Taiwan trunk line (Railways Administration of Taiwan Governor-General Office),,4-6-2 superheated tender engine (2C1),,,0,no,no,batch-166.csv
+RS-166-008,CK101,CK101; CK100型; CK100,166,steam,Taiwan,Taiwan Railway Administration (TRA),,,,preserved,1,no,no,batch-166.csv
+RS-166-009,LDK58,LDK58; LDK50型,166,steam,Taiwan,"East Line narrow gauge, Taiwan Railway",1920s,,0.762 m,narrow-gauge; preserved,1,yes,no,batch-166.csv
+RS-166-010,Taiwan Sugar No. 650,650號蒸汽火車; 台糖650,166,steam,Taiwan,Taiwan Sugar Corporation,,,,industrial; preserved,0,no,no,batch-166.csv
+RS-166-011,Taiwan Sugar No. 346,346號蒸汽火車; 346蒸汽五分車; 台糖346,166,steam,Taiwan,Taiwan Sugar Corporation (Xihu sugar factory),1940s,,,industrial; preserved,1,no,no,batch-166.csv
+RS-166-012,"Moga type (Mogul tank, Gyeongin Railway)",모가형; 모갈형; Moga; Mogal; Mogul-tank형,166,steam,Korea,Gyeongin Railway (Noryangjin-Incheon),,"2 leading wheels and 6 driving wheels, tank engine",,tank,0,no,no,batch-166.csv
+RS-166-013,Hyeogi 11 type (No. 13),혀기11형; 협궤 증기기관차 13호; Hyeogi 11; Hyeoki 11,166,steam,Korea,Suryeo Line and Suin Line,1930s,,762 mm,narrow-gauge; preserved,0,no,no,batch-166.csv
+RS-166-014,Mikai (Mika 1),미카이형; ミカイ; 미카1; Mika 1,166,steam,Korea,Korean trunk lines (Chosen railways),,2-8-2,,goods,0,no,no,batch-166.csv
+RS-166-015,Mikani (Mika 2),미카니형; ミカニ; 미카2; Mika 2,166,steam,Korea,Korean trunk lines (Chosen railways),,2-8-2,,goods,0,no,no,batch-166.csv
+RS-166-016,Pureo type (Prairie tank),푸러; 푸러형; 프레; 프레형; 프레리형; Pureo; Pure; Prairie tank,166,steam,Korea,Gyeongbu Railway and the temporary military railway,,2-6-2 tank,,tank,0,no,no,batch-166.csv
+RS-166-017,Pureha,프레하; 푸러8; Pureha; プレハ,166,steam,Korea,"Gyeongin Line, Chosen railways",,,,,0,no,no,batch-166.csv
+RS-166-018,Sori type (Consolidation),소리; 소리형; Sori 1,166,steam,Korea,,,,,,0,no,no,batch-166.csv
 RS-181-001,"Paris-Lyon Crampton (later PLM 1 to 30, plus 10 more of 1864)",,181,steam,France,"Chemin de fer de Paris à Lyon, then Paris-Lyon-Méditerranée (PLM)",1850s,,,express; passenger; standard-gauge,0,no,no,batch-181.csv
 RS-181-002,Stephenson long-boiler passenger engine (1845 model) on French lines,,181,steam,France,Nord; Paris-Strasbourg (among others),1840s,,,passenger,0,no,no,batch-181.csv
 RS-181-003,PLM Bourbonnais 0-6-0,,181,steam,France,"Paris-Lyon and neighbouring companies, then Paris-Lyon-Méditerranée (PLM)",1850s,0-6-0 (French 030),,goods; standard-gauge; numerous,0,no,no,batch-181.csv

@@ -1,0 +1,2 @@
+id,country,railroad,year,fiscal_year_end,revenue,freight_revenue,passenger_revenue,operating_cost,net_result,currency,passengers_carried,freight_carried,route_length,summary
+ACCT-486-001,United States,North Carolina Railroad,1856,"June 30th, 1856",229160.09,119158.71,90109.39,,,US dollars,51190,,,"Year ending June 30, 1856. Mail brought 19,891.99. The total leaves out 1,141.17 of lumber freight still due, printed below it. The twelve monthly passenger counts add up to 51,090, 100 fewer than the printed total; the money columns add up."

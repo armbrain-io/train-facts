@@ -16,10 +16,10 @@ id,event_date,date_precision,place,country,latitude,longitude,railroad,event_typ
 187-015,1996,year,"Boise, Idaho",United States,,,Union Pacific,business,,,,,,,The City of Boise took possession of the old railroad depot.
 187-016,1997,year,"Boise, Idaho",United States,,,Amtrak,business,,,,,,,Amtrak's last passenger train rolled out of Boise.
 187-017,2007-12-09,day,"Boise, Idaho",United States,,,,daily life,,,,,,,The big steam locomotive known as Big Mike was moved to a new home on a siding beside the Boise Depot.
-187-018,1875,year,"Felton, California",United States,,,Santa Cruz & Felton,opening,,,,,,,"The Santa Cruz and Felton, the area's first railroad, was carrying tourists to the Big Trees and the beach."
+187-018,1875,year,"Felton, California",United States,,,Santa Cruz & Felton,opening,,,,,,,"The Santa Cruz and Felton, the area's first railroad, began carrying tourists to the Big Trees and the beach."
 187-019,1963-04-06,day,"Felton, California",United States,,,Roaring Camp,first run,F. Norman Clark,,,,,,F. Norman Clark started steam train service from Roaring Camp.
 187-020,1871-07-29,day,"Connecticut River valley, Connecticut",United States,,,Connecticut Valley Railroad,first run,,,,,,The official opening followed in August.,The first ceremonial train ran over the 45 mile Connecticut Valley Railroad.
-187-021,1871-08-24,day,"Connecticut River valley, Connecticut",United States,,,Connecticut Valley Railroad,opening,,,,,,The last train ran over the valley in 1968.,The Connecticut Valley Railroad declared its line officially open.
+187-021,1871-08-24,day,"Connecticut River valley, Connecticut",United States,,,Connecticut Valley Railroad,opening,,,,,,The New Haven's last train ran there in 1968.,The Connecticut Valley Railroad declared its line officially open.
 187-022,1968-03,month,"Connecticut River valley, Connecticut",United States,,,New Haven,business,,,,,,Excursion trains began in 1971.,The last train of the New Haven era ran over the Connecticut Valley line.
 187-023,1971-07-29,day,"Essex, Connecticut",United States,,,Valley Railroad,first run,,,,,,,"A hundred years to the day after the first ceremonial run, the first train of the new Valley Railroad steamed from Essex to Deep River."
 187-024,1954,year,"Louisville, Kentucky",United States,,,,business,,,,,,It opened to the public in 1958.,The Kentucky Railway Museum was officially chartered.
@@ -27,10 +27,15 @@ id,event_date,date_precision,place,country,latitude,longitude,railroad,event_typ
 187-026,1985-09,month,"Louisville, Kentucky",United States,,,Louisville & Nashville,daily life,,,,,,,"After thirteen years of work by volunteers, steam locomotive No. 152 was restored."
 187-027,1990-07-04,day,"New Haven, Kentucky",United States,,,,opening,,,,,,,The Kentucky Railway Museum opened its permanent home in New Haven on the Fourth of July.
 187-028,1947,year,"South Carver, Massachusetts",United States,,,Edaville,opening,Ellis D. Atwood,,,,,"Rides, free at first, later cost a nickel.",Ellis Atwood completed the Edaville Railroad on his cranberry farm. The name took its first letters from his initials.
-187-029,1941,year,"Bridgton, Maine",United States,,,Bridgton and Saco River,business,,,,,,Its engines and cars went on to Edaville in Massachusetts.,The narrow gauge Bridgton and Saco River line stopped running.
+187-029,1941,year,"Bridgton, Maine",United States,,,Bridgton and Saco River,business,,,,,,Two of its locomotives and most of its cars went on to Edaville in Massachusetts.,The narrow gauge Bridgton and Saco River line stopped running.
 187-030,1933,year,"Philadelphia, Pennsylvania",United States,,,Baldwin Locomotive Works,daily life,,,,,,The story goes that it was meant as a loan; the museum walled it in.,A 350-ton locomotive was brought to the Franklin Institute. It took five days to move it five blocks.
 187-031,1889-12-24,day,"Minneapolis, Minnesota",United States,,,Twin City Rapid Transit,opening,,,,,,The last streetcar ran in 1954.,A new electric streetcar line went into service on Fourth Avenue South in Minneapolis on Christmas Eve.
 187-032,1954-06-19,day,"Minneapolis, Minnesota",United States,,,Twin City Rapid Transit,business,,,,,,,The last streetcar made a final ceremonial run in Minneapolis.
 187-033,1859,year,"Baltimore, Maryland",United States,,,,opening,,,,,,The city ran its last streetcar by 1963.,"Public transit came to Baltimore, a city that had grown to 170,000 people."
-187-034,1963,year,"Baltimore, Maryland",United States,,,,business,,,,,,Rail fans opened a streetcar museum a few years later.,Baltimore ran its last streetcar.
+187-034,1963,year,"Baltimore, Maryland",United States,,,,business,,,,,,Rail fans opened a streetcar museum a few years later.,By this year Baltimore had run its last streetcar.
 187-035,1970,year,"Baltimore, Maryland",United States,,,,daily life,,,,,,,The Baltimore Streetcar Museum moved its collection from Lake Roland Park to its home on Falls Road.
+187-036,1943-02-08,day,"Pine Bluff, Arkansas",United States,,,St. Louis Southwestern (Cotton Belt),first run,,,,,,It was retired in 1955.,Cotton Belt steam locomotive No. 819 began service.
+187-037,1955,year,"Pine Bluff, Arkansas",United States,,,St. Louis Southwestern (Cotton Belt),daily life,,,,,,Rail fans set out to save it in 1983.,Steam locomotive No. 819 was retired and given to the City of Pine Bluff.
+187-038,1983-10-18,day,"Pine Bluff, Arkansas",United States,,,,business,,,,,,Restoration began in 1984.,"The Cotton Belt Rail Historical Society was organized, mainly to save steam locomotive No. 819."
+187-039,1986,year,"Pine Bluff, Arkansas",United States,,,,first run,,,,,,It was in service until 1992.,"Restored steam locomotive No. 819 went back into service, more than thirty years after it was retired."
+187-040,1965,year,"Fish Camp, California",United States,,,Yosemite Mountain Sugar Pine,business,Rudy Stauffer,,,,,The first run came in 1967.,Rudy Stauffer bought the Shay logging locomotive No. 10 and several logging cars to start a steam line near Yosemite.

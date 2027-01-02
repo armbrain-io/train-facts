@@ -1,0 +1,3 @@
+id,field,old value,new value,reason
+FARE-455-005,to_place exact_quote,Binghamptn ... Owego¶ ... Elmira††,Miles 186 Fares 3 75 Elmira††,old quote came from the New York to Dunkirk table; this fare is in the Dunkirk to New York table on the same page
+game note United States 1850s,what_in_a_game_this_could_become,"Let the price per mile fall with distance, and sell return tickets a little under two singles: Alexandria to Union Mills was 90 cents one way and $1.25 there and back.","Let the price per mile fall with distance, and sell return tickets well under two singles: Alexandria to Union Mills was 90 cents one way and $1.25 there and back.","two singles cost $1.80, so the $1.25 return is 55 cents (about 31 percent) less, not a little"

@@ -1,0 +1,3 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Mexico,1880s,,,"Mérida and Progreso receipts fell from $149,467.54 in 1885 to $94,104.64 in 1888.",A short port line whose income can drop by a third in three years.,ACCT-552-003 ACCT-552-005,medium
+Mexico,1890s,The Mérida to Progreso tariff charged goods by class and by ton and kilometer.,,"Monterey and Gulf receipts went from $30,585.17 in 1889 to $861,583.55 in 1890.","Two kinds of line: in 1893 the Mexican Northern took $13,087.90 of its $1,347,612.37 from passengers, while the Valley of Mexico line took $110,160.60 of its $131,658.08 from them.",RATE-552-001 RATE-552-002 ACCT-552-045 ACCT-552-046 ACCT-552-083 ACCT-552-075,medium

@@ -1,0 +1,2 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Britain,1830s,"On the London and Birmingham toll list, which is undated, bulk goods paid less per ton per mile than finer goods: 1d. for manure, 1½d. for coal and 3d. for cotton.",,,"Give each cargo a toll class by the ton and mile. Labour can be a big part of running cost: the Newcastle and Carlisle paid its waymen £8,969 18s. 9d. in 1839, against £4,153 18s. 3d. for coke.",RATE-564-003 RATE-564-004 RATE-564-015 WAGE-564-002 COST-564-002,medium

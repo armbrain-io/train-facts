@@ -1,0 +1,5 @@
+id,field,old value,new value,reason
+FARE-591-010,to_place,Sarâtof,Saràtof,Enlarged heading prints a grave accent (SARÀTOF).
+FARE-591-010,from_place exact_quote,III. TAMBOF TO SARÂTOF.,III. TAMBOF TO SARÀTOF.,Quote matched to the enlarged heading.
+FARE-591-010,to_place exact_quote,III. TAMBOF TO SARÂTOF.,III. TAMBOF TO SARÀTOF.,Quote matched to the enlarged heading.
+FARE-591-043,from_place exact_quote,A rly. runs from Riga to Bolderaa ... The trip can be made by steamer,"By Riga-Tuckum Rly. ... DUBBELN (which can also be reached by str. in 2 hrs. (fare, 50 cop.)","Old quote was about the steamer to Bolderaa, a different trip. New quote is from the Dubbeln excursion on the same page."

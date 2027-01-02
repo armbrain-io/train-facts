@@ -1,0 +1,4 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Germany,1870s,,,"Coal on the Saxon State Railways grew from 2,427,662 tonnes in 1870 to 4,440,868 in 1874, then per kilometer of line it fell from 3,275 tonnes in 1874 to 2,282 in 1878.","A boom and slump: coal traffic per kilometer climbs for four years, then drops while the network keeps growing.",SHIP-542-018 SHIP-542-022 SHIP-542-026,high
+Germany,1880s,,,,"Rival coal fields: in 1887 railways brought Saxon users 2,563,180 tonnes of local hard coal and 1,666,305 tonnes of Bohemian brown coal.",SHIP-542-060 SHIP-542-071,high
+Russian Empire,1880s,"In 1887 the Russian railways paid 72,251,576 rubles to 218,154 people. The locomotive and rolling stock service took 25,401,501 of it.",,,"Two kinds of crew: 160,237 permanent staff paid 57,861,181 rubles and 57,917 day laborers paid 14,390,395.",WAGE-542-022 WAGE-542-023 WAGE-542-024 WAGE-542-021,high

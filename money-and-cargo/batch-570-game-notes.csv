@@ -1,0 +1,4 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Canada,1850s,,,"The Northern Railway made a loss in 1856 and again, by 15.90, in 1858.","A line that can slip from profit to loss and back: the Northern cleared 45,858.26 in 1855, lost 5,475.13 in 1856 and cleared 63,596.29 in 1857.",ACCT-570-024 ACCT-570-025 ACCT-570-027 ACCT-570-028,high
+Canada,1860s,,,,"Growing traffic with growing upkeep. The Northern carried 27,626,000 feet of sawn lumber in 1862 and 88,855,000 in 1869. The Great Western spent £29,728 7s 6d on track, works and stations in 1860 and £135,387 2s 5d in 1869, a sum that by then included renewals.",COST-570-001 COST-570-009 SHIP-570-001 SHIP-570-007,high
+Canada,1870s,,,,"Busy but losing money: in the year to June 1870 the Nova Scotia Railway carried more passengers and tons than in 1869, yet spent $291,038.80 against earnings of $275,687.13.",ACCT-570-021 ACCT-570-022,high

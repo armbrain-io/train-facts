@@ -128,3 +128,13 @@ Claim as in spec.md run notes. Keep your progress.csv row's time fresh at least 
 ## Added Dec 27
 - No mirrors or copies of Wikipedia or Commons (for example franco.wiki). No Flickr search pages (Flickr's robots file disallows them); a single photo page found by a web search is fine.
 - Wikimedia has refused often: space its pages 150-180 seconds apart and stop using it for the day after a third refusal.
+
+## Added Dec 30
+- Wikimedia: at most 10 page loads per helper, at least 200 seconds apart, and stop for the rest of the day at the first refusal. No large recheck runs on Wikimedia.
+- A site that refused the browser before (403, "request blocked", human or robot check) is not tried again.
+- Write helper scripts in a new mktemp folder; never run a script left over from another run.
+- finna.fi's robots.txt disallows Claude's crawlers: do not open or cite it. digitaltmuseum.se and .no showed a robot check on Dec 30: do not open them by any route.
+- banenor.no showed a human check on Dec 30: do not open it by any route.
+- lsm.lv, harjuelu.ee and bazakolejowa.pl refused the browser on Dec 30: do not reopen them by any route.
+- iispp.npu.cz (403) and sita.sk refused the browser on Dec 30: do not reopen them by any route.
+- eptort.bme.hu showed a human check on Dec 30: do not open it by any route.

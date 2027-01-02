@@ -1,0 +1,56 @@
+id,field,old value,new value,reason
+RS-159-001,maker (quote),"The first two locomotives were 640kW diesel electric locomotives, manufactured by the English Electric Company of Australia","The first two locomotives were 640kW diesel electric locomotives, manufactured by the English Electric Company of Australia at their Rocklea, Queensland plant.",old quote stopped before Rocklea
+RS-159-002,maker (fact added),,"Rocklea, Queensland plant (the larger locomotives came from the same source as the first two) | Three larger locomotives, each rated at 1453kW, were then procured from the same source.",support opened and quoted by checker
+RS-159-003,kind (fact),"diesel | Hamersley Iron Alco locos C628 class 2000 and C415 class 008, later renumbered to 1000",,caption does not show diesel
+RS-159-003,kind (fact added),,diesel | CENTURY 628 (3090/2790 CV) DIESEL-ELECTRIC LOCOMOTIVE,support opened and quoted by checker
+RS-159-004,other_names,CE636,,not printed on any source opened
+RS-159-004,kind (fact added),,diesel (Hamersley Iron 636 pictured in the Diesel Traction section) | Diesel Traction (continued),support opened and quoted by checker
+RS-159-004,what_it_pulled (fact added),,"Hamersley Iron: loaded iron ore train, No. 3006 with a C628 | Hamersley iron (HI) C636 class 3006, C628 class 2005 haul loaded iron ore train over the Harding River near Emu.",support opened and quoted by checker
+RS-159-004,what_it_pulled,"first Mount Newman train: 40 ore cars behind one C-636; first scheduled Mount Newman ore train, 17 March 1969: 90 cars behind two Alcos, Nos. 5452 and 5456","first Mount Newman train: 40 ore cars behind one C-636; first scheduled Mount Newman ore train, 17 March 1969: 90 cars behind two Alcos, Nos. 5452 and 5456; Hamersley Iron: loaded iron ore train, No. 3006 with a C628",summary mentions Hamersley ore trains; fact added
+RS-159-005,kind (fact),"diesel | Hamersley Iron Alco loco CE636R class 4041, leads two rebuilt and one non-rebuilt units",,caption does not show diesel
+RS-159-005,kind (fact added),,diesel | Diesel Traction (continued),support opened and quoted by checker
+RS-159-005,what_it_pulled,"iron ore trains (loaded train, No. 3009 with M636 No. 4046)","loaded train, No. 3009 with M636 No. 4046","caption says loaded train, not ore"
+RS-159-005,what_it_pulled (fact value),"iron ore trains (loaded train, No. 3009 with M636 No. 4046)","loaded train, No. 3009 with M636 No. 4046",match caption
+RS-159-005,summary,Comeng's Bassendean works rebuilt Hamersley Iron Alcos with a new Pilbara cab. The rebuilt locomotives worked ore trains alongside the M636 class.,Comeng's Bassendean works rebuilt Hamersley Iron Alco C636s with a Pilbara cab. Rebuilt No. 3009 is recorded on a loaded train with M636 No. 4046.,"""new"" cab and ""ore trains"" not in the facts"
+RS-159-006,other_names,Robe River 1710 class (later 9410 series),"Robe River No. 1712, later 9412",only this renumbering is shown
+RS-159-006,summary,"The Co-Co M636 worked ore trains for Robe River, Hamersley Iron and Mount Newman Mining, with Robe River ordering five from A. E. Goodwin in 1971. Rail Heritage WA lists Mount Newman No. 5499, withdrawn in 2000, among its exhibits.","Robe River, Hamersley Iron and Mount Newman Mining all used the Co-Co M636, with Robe River ordering five from A. E. Goodwin in 1971. Rail Heritage WA lists Mount Newman No. 5499, withdrawn in 2000, among its exhibits.",no fact shows Mount Newman M636s on ore trains
+RS-159-007,kind (fact),"diesel | Hamersley Iron Alco locos C628 class 2000 and C415 class 008, later renumbered to 1000",,caption does not show diesel
+RS-159-007,kind (fact added),,diesel | versatile diesel-electric utility locomotive,support opened and quoted by checker
+RS-159-007,retired (fact added),,early 1982 | This unit was retired in early 1982 and donated to Pilbara Railway Historical Society (prhs.org) in Western Australia.,support opened and quoted by checker
+RS-159-007,what_it_pulled (fact added),,ballast trains and yard shunting at Seven Mile Yard | worked ballast trains and shunted cars in the road's Seven Mile Yard,support opened and quoted by checker
+RS-159-007,retired,,early 1982,added from opened page
+RS-159-007,what_it_pulled,"Pilbara Railway Historical Society tour train, in later life","ballast trains and yard shunting at Seven Mile Yard; Pilbara Railway Historical Society tour train, in later life",added from opened page
+RS-159-007,summary,Hamersley Iron's Alco C415 was numbered 008 and later renumbered 1000. An archive caption gives its later owner as the Pilbara Railway Historical Society.,"Hamersley Iron's Alco C415, numbered 008 and later 1000, worked ballast trains and shunted cars at Seven Mile Yard. It was retired in early 1982 and went to the Pilbara Railway Historical Society.",restated from facts
+RS-159-008,kind (fact),"diesel | Hamersley Iron GE loco C36-7 class 5057, stored due to an export downturn, Seven Mile Workshops",,caption does not show diesel
+RS-159-008,kind (fact added),,diesel | Measurement and Diagnosis of the Noise from a General Electric C36-7 Diesel Electric Locomotive,support opened and quoted by checker
+RS-159-008,summary,"Two of Hamersley Iron's GE C36-7s and one Alco M636 are recorded on a 23,000 tonne train of 180 ore cars. No. 5057 was later photographed in store during an export downturn.","Two of Hamersley Iron's GE C36-7s and one Alco M636 are recorded on a 23,000 tonne train of 180 ore cars. No. 5057 was photographed in store during an export downturn.","""later"" not supported"
+RS-159-009,kind (fact),diesel | Goninan rebuild CM36-7M class 5506 named Mount Whaleback with Alco 5457 and one other,,caption does not show diesel
+RS-159-009,kind (fact added),,diesel (base model: GE C36-7) | Measurement and Diagnosis of the Noise from a General Electric C36-7 Diesel Electric Locomotive,support opened and quoted by checker
+RS-159-009,name (fact added),,CM36-7M class No. 5506 Mount Whaleback | Goninan rebuild CM36-7M class 5506 named Mount Whaleback with Alco 5457 and one other,support opened and quoted by checker
+RS-159-009,tags,goods,,no fact shows a train hauled
+RS-159-011,name (quote),"key customers throughout Australia including BHP Billiton Iron Ore, Fortescue Metals Group, Aurizon",including BHP Billiton Iron Ore,trimmed to the words confirmed
+RS-159-011,top_speed,design maximum: 113 kph,maximum: 113 kph (maker's figure),page does not say design
+RS-159-011,top_speed (fact value),design maximum: 113 kph,maximum: 113 kph (maker's figure),page does not say design
+RS-159-011,what_it_pulled (fact added),,"BHP train M02712: two SD70ACe leading | Train M02712 consisted of 2 SD70ACe type locomotives (4420, 4434) leading,",support opened and quoted by checker
+RS-159-011,what_it_pulled (fact added),,"BHP train M02712: two SD70ACe mid-train | 2 remotely-operated SD70ACe type locomotives (4472, 4440) located mid train",support opened and quoted by checker
+RS-159-011,summary,"BHP ordered its first batch of these EMD locomotives in late 2004 and ten more in 2005, from the London, Ontario plant. The maker lists 3210 kW of traction power and a nominal weight of 195 tonnes.","BHP ordered its first batch of these EMD diesels in late 2004, reported as 13 or 14 locomotives, and ten more in 2005. The maker lists 3210 kW of traction power and a nominal weight of 195 tonnes.",disagreement now mentioned; the London plant is stated only for the second order
+RS-159-011,maker,"Electro-Motive Diesel, London, Ontario plant","Electro-Motive Diesel; second order from its London, Ontario plant",plant stated for the ten-unit order only
+RS-159-011,maker (fact value),"Electro-Motive Diesel, London, Ontario plant","Electro-Motive Diesel; second order from its London, Ontario plant",same
+RS-159-012,kind (fact),"diesel | Wabtec will modernize Fortescue Metals Group's 28 C44-9W locomotives into AC44C6Ms, the companies announced on June 5.",,quote does not show diesel
+RS-159-012,kind (fact added),,diesel | While the GE AC44C6M locomotives will continue to run on diesel,support opened and quoted by checker
+RS-159-012,country (quote),before making the journey to Western Australia over the next two years for deployment at Fortescue's mining operations,before making the journey to Western Australia over the next two years,trimmed to the words confirmed
+RS-159-013,maker (quote),The locomotives were built by Downer EDI Rail and entered service in 2009.,The locomotives were built by Downer EDI Rail,page prints a footnote number after Rail
+RS-159-013,first_built (quote),The locomotives were built by Downer EDI Rail and entered service in 2009.,entered service in 2009.,page prints a footnote number earlier in the sentence
+RS-159-013,tags,goods,,no fact shows what it hauled
+RS-159-014,other_names,CSR class,,not printed on any source opened
+RS-159-014,top_speed,"second generation, design: 120 km/h",second generation: top speed 120 km/h (maker's figure),page does not say design
+RS-159-014,top_speed (fact value),"second generation, design: 120 km/h",second generation: top speed 120 km/h (maker's figure),page does not say design
+RS-159-010,record,kept,,"No page that could be opened shows the CM40-8M, or the GE Dash 8 model it is based on, to be diesel; the archive captions give only the model name."
+RS-159-015,record,kept,,The museum's pages call it a 0-4-0 hydraulic shunt locomotive and never say diesel; no other page that could be opened shows its fuel.
+RS-159-002,looks.windows_and_doors,Small square cab side window.,Cab side window in two panes; a smaller dark window with rounded corners just ahead of it.,Zoomed picture shows two panes and a second window
+RS-159-002,looks.colors_and_lettering,"Orange body, weathered, with a worn pale patch on the nose top; number 5 low at the end; round mark on the cab side.","Orange body, weathered, with a pale band round the top of the nose; number 5 low at the end; number 5 under curved lettering on the cab side.","Zoomed picture shows a full pale band and a 5 on the cab side, not a round mark"
+RS-159-003,looks.look,in service,"at Seven Mile Workshops, on transfer bogies",Caption does not say in service
+RS-159-004,looks.wheel_sizes_and_spacing,Two three-axle wheel units.,,Axles cannot be counted in the picture
+RS-159-004,looks.windows_and_doors,Front windows in a row under the number boards; sliding cab side window.,Front windows in a row under the number boards; cab side window.,Sliding action not provable
+RS-159-011,looks.lights_and_couplers,Lamps and a number board low on the nose.,Lamp and a number board on the nose.,Board is not low on the nose
+RS-159-013,looks.cab_shape,Square cab at each end; the nearer one is taller and overhangs at the top front.,Square cab at each end; the nearer one overhangs at the top front.,Greater height may only be perspective

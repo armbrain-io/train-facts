@@ -1,0 +1,4 @@
+id,country,railroad,year,cargo,from_place,to_place,distance,amount,currency,per_unit,rate_kind,summary
+RATE-558-001,Australia,Government railways (South Australia),,goods,,,,2¼d. to 2¾d.,£ s d (as printed),ton-mile,,Moving a ton of goods one mile on South Australia's government railways cost 2¼d. to 2¾d. The book is dated 1876; the page gives no year.
+RATE-558-002,Australia,Government railways (South Australia),,wheat,the Burra,Port Adelaide,100,7d.,£ s d (as printed),bushel,,A bushel of wheat rode 100 miles from the Burra to Port Adelaide for 7d. Before the railway was built it cost double. The page gives no year; the book is dated 1876.
+RATE-558-003,Australia,Government railways (South Australia),,ore,Burra Mines,Port Adelaide,,21s.,£ s d (as printed),ton,,A ton of ore went from the Burra Mines to Port Adelaide for 21s. Before the line opened it cost 35s. to 40s. to get it to a port. The page gives no year; the book is dated 1876.

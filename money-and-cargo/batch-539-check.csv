@@ -1,0 +1,4 @@
+id,field,old value,new value,reason
+SHIP-539-007,revenue,"372,265",,last digit of the income is smudged and no total confirms it
+SHIP-539-007,currency,£ (as printed),,last digit of the income is smudged and no total confirms it
+SHIP-539-007,summary,"Livestock (lebendes Vieh) on the New South Wales state railways in the year to June 30, 1897: 191,457 t, bringing in £372,265. The four kinds listed add up to less than the printed total, and the page does not say what the rest was.","Livestock (lebendes Vieh) on the New South Wales state railways in the year to June 30, 1897: 191,457 t. The income figure has a smudged digit and is left out. The four kinds listed add up to less than the printed total, and the page does not say what the rest was.",last digit of the income is smudged and no total confirms it

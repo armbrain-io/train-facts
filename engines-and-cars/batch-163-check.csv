@@ -1,0 +1,24 @@
+id,field,old value,new value,reason
+RS-163-001,railroad (quote),Isthmian Canal Commission,COMPILED BY THE SECRETARY OF THE ISTHMIAN CANAL COMMISSION,title page wording
+RS-163-002,railroad (quote),Isthmian Canal Commission,COMPILED BY THE SECRETARY OF THE ISTHMIAN CANAL COMMISSION,title page wording
+RS-163-003,railroad (quote),Isthmian Canal Commission,COMPILED BY THE SECRETARY OF THE ISTHMIAN CANAL COMMISSION,title page wording
+RS-163-004,railroad (quote),Isthmian Canal Commission,COMPILED BY THE SECRETARY OF THE ISTHMIAN CANAL COMMISSION,title page wording
+RS-163-003,other_names,Lidgerwood flat car,,name is not in the cited handbook
+RS-163-005,number_built,"all copies by maker: 7,046 in 1955-1959; 3,943 in 1960-1964; 2,567 in 1975-1979; 5,437 in 1980-1984","all copies by maker: 7,046 in 1955-1959; 3,943 in 1960-1964","1975-1984 figures removed: blank cells are lost in the text, so their column could not be proved"
+RS-163-005,summary,"Concarril delivered its first fifteen box cars in February 1955. It made 7,046 box cars in 1955-1959 and went on building them into the 1980s.","Concarril's first box car was finished in January 1954, and a first delivery of fifteen followed in February 1955. It made 7,046 box cars in 1955-1959 and 3,943 in 1960-1964.",restates remaining facts
+RS-163-006,number_built,"all copies by maker: 364 in 1960-1964; 695 in 1975-1979; 1,200 in 1980-1984",all copies by maker: 364 in 1960-1964,"1975-1984 figures removed: blank cells are lost in the text, so their column could not be proved"
+RS-163-006,summary,"Concarril's output table lists 364 hopper cars for 1960-1964. It lists 695 for 1975-1979 and 1,200 for 1980-1984.",Concarril began building hopper cars in 1961-1963. Its output table lists 364 for 1960-1964.,restates remaining facts
+RS-163-006,first_built,,1961-1963 (production began),added from second paper
+RS-163-007,number_built,"all copies by maker: 1,039 in 1960-1964; 6,604 in 1975-1979; 4,748 in 1980-1984","all copies by maker: 1,039 in 1960-1964","1975-1984 figures removed: blank cells are lost in the text, so their column could not be proved"
+RS-163-007,summary,"Concarril's output table lists 1,039 gondolas for 1960-1964. It lists 6,604 for 1975-1979 and 4,748 for 1980-1984.","Concarril began building gondolas in 1961-1963. Its output table lists 1,039 for 1960-1964.",restates remaining facts
+RS-163-007,first_built,,1961-1963 (production began),added from second paper
+RS-163-008,number_built,all copies by maker: 264 in 1960-1964; 387 in 1975-1979; 211 in 1980-1984,all copies by maker: 264 in 1960-1964,"1975-1984 figures removed: blank cells are lost in the text, so their column could not be proved"
+RS-163-008,summary,Concarril's output table lists 264 flat cars for 1960-1964. It lists 387 for 1975-1979 and 211 for 1980-1984.,Concarril began building flat cars in 1961-1963. Its output table lists 264 for 1960-1964.,restates remaining facts
+RS-163-008,first_built,,1961-1963 (production began),added from second paper
+RS-163-005,first_built,"1955 (first delivery, fifteen cars)","January 1954 (first car); 18 February 1955 (first delivery, fifteen cars)",thesis gives the first box car as January 1954
+RS-163-013,summary,The railway's 1952 booklet says 20 cabooses of this kind were built. It describes them as fully comfortable for the crew.,The railway's 1952 booklet says 20 cabooses of this kind were built. It says they had full comforts for the staff.,closer to quote
+RS-163-014,summary,These refrigerator cars were prepared at the railway's Garrido workshops in Camagüey. The booklet gives no number or size.,These refrigerator cars belonged to Ferrocarriles Consolidados de Cuba. They were prepared at the Garrido workshops in Camagüey.,dropped remark on missing data
+RS-163-015,summary,"American Car and Foundry built this special sugar cane car for the Cupey Sugar Co. at Huntington, West Virginia. The builder's sign in the photograph dates it to January 24, 1917.","American Car and Foundry built this special sugar cane car for the Cupey Sugar Co., evidently a Cuban company, at Huntington, West Virginia. The builder's sign dates it to January 24, 1917.",country is the archive's inference
+RS-163-020,summary,"Ferromex added 280 mill gondolas built by Greenbrier at Ciudad Sahagún, for more than 20 million dollars. Each can carry 100 tons.","In 2013 Ferromex announced it would add 280 mill gondolas built by Greenbrier at Ciudad Sahagún, for more than 20 million dollars. Each can carry 100 tons.","article announces, does not report delivery"
+RS-163-020,number_built,280 (one railway's order),280 ordered (one railway's order),"order, not cars built"
+RS-163-016,looks body_shape,Long low deck with upright posts and a diagonal brace along the side.,Long low deck with upright posts and diagonal braces along the side.,preview shows a brace near each end

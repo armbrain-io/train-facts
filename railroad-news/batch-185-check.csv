@@ -1,0 +1,53 @@
+id,field,old value,new value,reason
+185-002,summary,A church choir from Denver rode the first passenger train to the summit of Pikes Peak in the afternoon. A party of dignitaries had been turned back earlier that day by a rock slide.,A church choir from Denver boarded the first passenger train in the afternoon and rode it to the summit of Pikes Peak. A party of dignitaries had been turned back earlier that day by a rock slide.,"the source puts the afternoon on the boarding, not the arrival"
+185-005,how_it_ended,The famous loop above the town followed in 1884.,The loop above the town followed in 1884.,no source word for famous
+185-006,what_was_known_that_day,The line now loops over itself on a high bridge.,The narrow-gauge line between Georgetown and Silver Plume is complete.,the page does not say the loop crosses over itself
+185-006,headline_ideas,Train Crosses Over Its Own Track (new); Marvel in the Mountains (new); The Loop Is Finished (new),Loop Line Reaches Silver Plume (new); Marvel in the Mountains (new); The Loop Is Finished (new),the page does not say the loop crosses over itself
+185-008,headline_ideas,Strasburg Gets Its Charter (new); A Town Plans Its Own Road of Iron (new); Legislature Says Yes (new),Strasburg Gets Its Charter (new); A Town Plans Its Own Road of Iron (new); Pennsylvania Says Yes (new),"the page names the Commonwealth, not the legislature"
+185-010,summary,"After months of clearing waist-high weeds and repairing track, enthusiasts completed their purchase of the Strasburg Rail Road.","After the better part of a year of clearing waist-high weeds, enthusiasts completed their purchase of the Strasburg Rail Road.",track repair not confirmed on the reopened page
+185-010,what_was_known_that_day,The old line has new owners who pulled its weeds themselves.,"The old line has new owners, who cleared its weeds themselves.",wording kept to the source
+185-013,what_was_known_that_day,"More than 125,000 have ridden in a single year.","Ridership has passed 125,000.",a single year not stated in the quoted words
+185-019,headline_ideas,Rails Reach Prairie City (new); Line Pushes West (new); Eighty Miles of New Country (new),Rails Reach Prairie City (new); Line Pushes West (new); Line Pushes On to Prairie City (new),80 miles is not all new track in the source
+185-029,what_was_known_that_day,Two local businessmen now own the old railroad property.,Two businessmen now own the old railroad property.,the source does not call them local
+185-033,headline_ideas,"Horses Out, Cable In (new); Sutter Street Takes to the Cable (new); A Second Line Pulls by Rope (new)","Horses Out, Cable In (new); Sutter Street Takes to the Cable (new); Another Line Pulls by Cable (new)",no source word for second
+185-036,event_type,scandal,business,not a scandal
+185-001,record,,ok,source reopened 2027-01-01
+185-002,record,,fixed,source reopened 2027-01-01
+185-003,record,,ok,source reopened 2027-01-01
+185-004,record,,ok,source reopened 2027-01-01
+185-005,record,,fixed,source reopened 2027-01-01
+185-006,record,,fixed,source reopened 2027-01-01
+185-007,record,,ok,source reopened 2027-01-01
+185-008,record,,fixed,source reopened 2027-01-01
+185-009,record,,ok,source reopened 2027-01-01
+185-010,record,,fixed,source reopened 2027-01-01
+185-011,record,,ok,source reopened 2027-01-01
+185-012,record,,ok,source reopened 2027-01-01
+185-013,record,,fixed,source reopened 2027-01-01
+185-014,record,,ok,source reopened 2027-01-01
+185-015,record,,ok,source reopened 2027-01-01
+185-016,record,,ok,source reopened 2027-01-01
+185-017,record,,ok,source reopened 2027-01-01
+185-018,record,,ok,source reopened 2027-01-01
+185-019,record,,fixed,source reopened 2027-01-01
+185-020,record,,ok,source reopened 2027-01-01
+185-021,record,,ok,source reopened 2027-01-01
+185-022,record,,ok,source reopened 2027-01-01
+185-023,record,,ok,source reopened 2027-01-01
+185-024,record,,ok,source reopened 2027-01-01
+185-025,record,,ok,source reopened 2027-01-01
+185-026,record,,ok,source reopened 2027-01-01
+185-027,record,,ok,source reopened 2027-01-01
+185-028,record,,ok,source reopened 2027-01-01
+185-029,record,,fixed,source reopened 2027-01-01
+185-030,record,,ok,source reopened 2027-01-01
+185-031,record,,ok,source reopened 2027-01-01
+185-032,record,,ok,source reopened 2027-01-01
+185-033,record,,fixed,source reopened 2027-01-01
+185-034,record,,ok,source reopened 2027-01-01
+185-035,record,,ok,source reopened 2027-01-01
+185-036,record,,fixed,source reopened 2027-01-01
+185-037,record,,ok,source reopened 2027-01-01
+185-038,record,,ok,source reopened 2027-01-01
+185-039,record,,ok,source reopened 2027-01-01
+185-040,record,,ok,source reopened 2027-01-01
