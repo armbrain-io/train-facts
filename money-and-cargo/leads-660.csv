@@ -1,0 +1,3 @@
+link,place,what it may hold,why it matters
+https://opendata.cbs.nl/ODataApi/OData/37406/TypedDataSet,Netherlands,"Same Statistics Netherlands table: international rail freight by kind of goods, domestic freight 1990 to 1997, and state payments to Netherlands Railways (columns seen in the list, values not read)",Would fill cargo in the 1990s and state support
+https://data.overheid.nl/dataset/1184-spoorvervoer--ladinggewicht--ladingtonkilometer--treinkilometers,Netherlands,"Rail freight weight, ton-kilometers and train-kilometers from 1986 (licence CC BY 4.0, values not read)",Would carry the freight series past 1997

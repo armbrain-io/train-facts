@@ -1,0 +1,7 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Netherlands,1940s,,,"Passengers went from 95 million in 1940 to 232 million in 1943, then 56 million in 1945. The network was 3,159 km long in 1943 and 2,824 km in 1945.","A network that is overfull one year and nearly empty two years later, with less line to run on.",ACCT-660-001 ACCT-660-004 ACCT-660-006,medium
+Netherlands,1950s,,,,"Slow growth on a network that hardly changes length: 158 million passengers on 3,204 km in 1950, 187 million on 3,229 km in 1959.",ACCT-660-007 ACCT-660-016,high
+Netherlands,1960s,,,,"A network losing riders: 201 million passengers in 1961, 180 million in 1969.",ACCT-660-018 ACCT-660-026,high
+Netherlands,1970s,,,"The network length falls from 3,148 km in 1971 to 2,834 km in 1972 in this table.","Fewer but longer trips: 188 million passengers and 8,011 million passenger-kilometers in 1970, 176 million and 8,501 million in 1975.",ACCT-660-027 ACCT-660-028 ACCT-660-029 ACCT-660-032,medium
+Netherlands,1980s,,,,"Cargo mix that shifts while passengers grow: domestic petroleum traffic fell from 1,201 to 599 thousand tons between 1983 and 1989, and passengers rose from 200 to 240 million.",ACCT-660-040 ACCT-660-046 SHIP-660-003 SHIP-660-062,high
+Netherlands,1990s,,,Passengers jump from 256 million in 1990 to 330 million in 1991. The table does not explain it.,"A sudden surge in riders on the same 2,780 km of line.",ACCT-660-047 ACCT-660-048,medium
