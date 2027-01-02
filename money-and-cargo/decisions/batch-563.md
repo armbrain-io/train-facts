@@ -25,3 +25,6 @@ The brief said this book had not been used. Batches 019, 025, 360 and 420 had al
 - Nothing was found here for 1841-1845. The other books named in the brief were not reached.
 - The 1849 statistical survey of railways (railwaysunitedk00harrgoog) was not used: its catalogue page speaks of a reproduction of an original from another library, so its origin needs checking first.
 - One archive.org search was refused once by the fetch service's own limit, not by the site.
+
+## After the check
+- 115 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
