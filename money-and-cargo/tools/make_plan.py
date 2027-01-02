@@ -681,6 +681,7 @@ EXTRA += [
     ("United States", "1840", "1891", "daily pay of railway occupations and passenger rates from the same 1893 Senate report"),
     ("United States", "1840", "1891", "daily pay of other railway jobs (engineers, firemen, station and track hands) from more establishments in the same 1893 Senate report"),
     ("United States", "1840", "1891", "daily pay on other railway establishments (other states) in the same 1893 Senate report table"),
+    ("France", "2000", "2025", "rail passengers, goods, revenue per passenger-km, fares, staff and pay from government transport statistics under the open licence, thin decades"),
 ]
 
 for r, a, b, sc in EXTRA:
