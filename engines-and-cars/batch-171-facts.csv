@@ -17,6 +17,7 @@ RS-171-002,first_built,by July 1918 (works photograph of No. 23902),,,https://sa
 RS-171-002,wheel_arrangement,four axles,,,https://sachsen.museum-digital.de/object/13704?navlang=de,museum,Auf dem Werksfoto ist ein vierachsiger Feldbahnwagen neuer Bauart abgebildet.,The works photograph shows a four-axle field railway wagon of new type.
 RS-171-002,track_gauge,600 mm,mm,,https://sachsen.museum-digital.de/object/13704?navlang=de,museum,Spurweite: 600 mm,Track gauge: 600 mm
 RS-171-002,weight,2390 kg empty (tare),kg,,https://sachsen.museum-digital.de/object/13704?navlang=de,museum,Eigengewicht: 2390 kg,Tare weight: 2390 kg
+RS-171-002,name,works photograph shows wagon No. 23902,,,https://sachsen.museum-digital.de/object/13704?navlang=de,museum,Wagennummer: 23902,Wagon number: 23902
 RS-171-003,name,"Jarotschin district railway four-axle open wagon (600 mm, 1910)",,,https://sachsen.museum-digital.de/object/55197,museum,Fotografie: vierachsiger offener Güterwagen mit Bremse für Jarotschiner Kreisbahn,Photograph: four-axle open goods wagon with brake for the Jarotschin district railway
 RS-171-003,kind,freight car,,,https://sachsen.museum-digital.de/object/55197,museum,Auf dem Werksfoto ist ein vierachsiger offener Güterwagen mit Bremse für die Jarotschiner Kreisbahn,The works photograph shows a four-axle open goods wagon with brake for the Jarotschin district railway
 RS-171-003,country,Germany,,,https://sachsen.museum-digital.de/object/55197,museum,AG für Fabrikation von Eisenbahn-Material zu Görlitz,"Company for the Manufacture of Railway Material, Görlitz"
@@ -35,6 +36,7 @@ RS-171-004,first_built,by September 1916 (works photograph of No. 2327K),,,https
 RS-171-004,wheel_arrangement,four axles,,,https://sachsen.museum-digital.de/object/56368,museum,ein vierachsiger gedeckter Güterwagen der Gattung GGw mit Bremse,a four-axle covered goods wagon of class GGw with brake
 RS-171-004,track_gauge,750 mm,mm,,https://sachsen.museum-digital.de/object/56368,museum,Spurweite: 750 mm,Track gauge: 750 mm
 RS-171-004,weight,7360 kg empty (tare),kg,,https://sachsen.museum-digital.de/object/56368,museum,Eigengewicht: 7360 kg,Tare weight: 7360 kg
+RS-171-004,name,works photograph shows wagon No. 2327K,,,https://sachsen.museum-digital.de/object/56368,museum,Wagennummer: 2327K,Wagon number: 2327K
 RS-171-005,name,"Görlitz Rollbock with Görlitz weight brake (750 mm, drawing)",,,https://sachsen.museum-digital.de/object/47347,museum,Maßzeichnung eines Rollbocks mit Görlitzer Gewichtsbremse zur Beförderung normalspuriger Wagen,Dimensioned drawing of a transporter bogie with Görlitz weight brake for carrying standard-gauge wagons
 RS-171-005,kind,freight car,,,https://sachsen.museum-digital.de/object/47347,museum,Auf dem Werksfoto ist eine Maßzeichnung eines Rollbocks mit Görlitzer Gewichtsbremse,The works photograph shows a dimensioned drawing of a transporter bogie with Görlitz weight brake
 RS-171-005,country,Germany,,,https://sachsen.museum-digital.de/object/47347,museum,AG für Fabrikation von Eisenbahn-Material zu Görlitz,"Company for the Manufacture of Railway Material, Görlitz"
@@ -52,6 +54,7 @@ RS-171-006,wheel_arrangement,six axles,,,https://sachsen.museum-digital.de/objec
 RS-171-006,track_gauge,750 mm,mm,,https://sachsen.museum-digital.de/object/13440,museum,Spurweite: 750mm,Track gauge: 750 mm
 RS-171-006,weight,6350 kg empty (tare),kg,,https://sachsen.museum-digital.de/object/13440,museum,Eigengewicht: 6350 kg,Tare weight: 6350 kg
 RS-171-006,what_it_pulled,carried standard-gauge wagons,,,https://sachsen.museum-digital.de/object/13440,museum,"Fotografie: sechsachsiger Rollwagen ohne aufgeladenen Normalspurwagen, 1916","Photograph: six-axle transporter wagon without a loaded standard-gauge wagon, 1916"
+RS-171-006,name,works photograph shows wagon No. 368,,,https://sachsen.museum-digital.de/object/13440,museum,Wagennummer: 368,Wagon number: 368
 RS-171-007,name,"Görlitz three-axle Rollbock without brake (1000 mm, 1906)",,,https://sachsen.museum-digital.de/object/56486,museum,"Fotografie: dreiachsiger Görlitzer Rollbock ohne Bremse für Kleinbahn (Schrägansicht, Spurweite: 1000 mm), 1906.","Photograph: three-axle Görlitz transporter bogie without brake for light railway (oblique view, gauge 1000 mm), 1906."
 RS-171-007,kind,freight car,,,https://sachsen.museum-digital.de/object/56486,museum,ein dreiachsiger Görlitzer Rollbock ohne Bremse für die Greifenberger Kleinbahn,a three-axle Görlitz transporter bogie without brake for the Greifenberg light railway
 RS-171-007,country,Germany,,,https://sachsen.museum-digital.de/object/56486,museum,AG für Fabrikation von Eisenbahn-Material zu Görlitz,"Company for the Manufacture of Railway Material, Görlitz"
@@ -73,7 +76,7 @@ RS-171-009,kind,freight car,,,https://sachsen.museum-digital.de/object/13344,mus
 RS-171-009,country,Germany,,,https://sachsen.museum-digital.de/object/13344,museum,AG für Fabrikation von Eisenbahn-Material zu Görlitz,"Company for the Manufacture of Railway Material, Görlitz"
 RS-171-009,railroad,Royal Saxon State Railways,,,https://sachsen.museum-digital.de/object/13344,museum,Auftraggeber waren die Königlich Sächsischen Staatseisenbahnen (K. Sächs. Sts. E. B.).,The customer was the Royal Saxon State Railways
 RS-171-009,maker,AG für Fabrikation von Eisenbahn-Material zu Görlitz,,,https://sachsen.museum-digital.de/object/13344,museum,AG für Fabrikation von Eisenbahn-Material zu Görlitz,"Company for the Manufacture of Railway Material, Görlitz"
-RS-171-009,first_built,1901,,,https://sachsen.museum-digital.de/object/13344,museum,"Fotografie: zweiachsiger Rollbock der Kleinbahn mit Bremse (Spurweite: 750 mm), 1901","Photograph: two-axle transporter bogie of the light railway with brake (gauge 750 mm), 1901"
+RS-171-009,first_built,by November 1901 (works photograph),,,https://sachsen.museum-digital.de/object/13344,museum,Inventarisierung im Werksarchiv: 18.11.1901,Entered in the works archive: 18 November 1901
 RS-171-009,wheel_arrangement,two axles,,,https://sachsen.museum-digital.de/object/13344,museum,zweiachsiger Rollbock der Kleinbahn mit Bremse,two-axle transporter bogie of the light railway with brake
 RS-171-009,track_gauge,750 mm,mm,,https://sachsen.museum-digital.de/object/13344,museum,Spurweite: 750 mm,Track gauge: 750 mm
 RS-171-010,name,"Granby large-capacity mine car, 4000 l (Halstrick)",,,https://nat.museum-digital.de/object/1071505?navlang=de,museum,"Großraumwagen, Bauart Granby, der Victor Halstrick KG","Large-capacity car, Granby type, by Victor Halstrick KG"
@@ -84,31 +87,33 @@ RS-171-010,first_built,1962 (the museum's car),,,https://nat.museum-digital.de/o
 RS-171-010,wheel_arrangement,two axles,,,https://nat.museum-digital.de/object/1071505?navlang=de,museum,zwei Spurkranzradsätze mit Kegelrollenlagern und Blattfederung.,two flanged wheelsets with tapered roller bearings and leaf springs.
 RS-171-010,length,4096 mm,mm,,https://nat.museum-digital.de/object/1071505?navlang=de,museum,4096 mm,
 RS-171-010,capacity,4000 l,l,,https://nat.museum-digital.de/object/1071505?navlang=de,museum,Ganbywagen mit 4000 l Fassungsvermögen,Granby car with 4000 l capacity
-RS-171-010,survivors_today,one in the collection of the Deutsches Bergbau-Museum Bochum (checked 2 January 2027),,,https://nat.museum-digital.de/object/1071505?navlang=de,museum,"Großraumwagen, Bauart Granby, der Victor Halstrick KG","Large-capacity car, Granby type, by Victor Halstrick KG"
+RS-171-010,survivors_today,one in the collection of the Deutsches Bergbau-Museum Bochum (checked 2 January 2027),,,https://nat.museum-digital.de/object/1071505?navlang=de,museum,Objekt aus: Deutsches Bergbau-Museum Bochum,Object from: German Mining Museum Bochum
 RS-171-011,name,"Brüninghaus trough mine car, 835 l",,,https://westfalen.museum-digital.de/object/18109,museum,"Muldenförderwagen, Stahlwerke Brüninghaus","Trough mine car, Stahlwerke Brüninghaus"
 RS-171-011,kind,freight car,,,https://westfalen.museum-digital.de/object/18109,museum,Förderwagen 835 l Inhalt,"Mine car, 835 l capacity"
-RS-171-011,country,Germany,,,https://westfalen.museum-digital.de/object/18109,museum,Stahlwerke Brüninghaus,Brüninghaus steelworks
+RS-171-011,country,Germany,,,https://westfalen.museum-digital.de/object/18109,museum,Westhofen (Schwerte),Westhofen (Schwerte)
 RS-171-011,maker,"Stahlwerke Brüninghaus, Westhofen (body); Rheinstahl Eisenwerke (wheelsets)",,,https://westfalen.museum-digital.de/object/18109,museum,Stahlwerke Brüninghaus,Brüninghaus steelworks
 RS-171-011,first_built,1945-1955 (museum's dating of its car),,,https://westfalen.museum-digital.de/object/18109,museum,1945-1955,
 RS-171-011,wheel_arrangement,two axles,,,https://westfalen.museum-digital.de/object/18109,museum,zwei Spurkranzradsätze mit Kegelrollenlagern,two flanged wheelsets with tapered roller bearings
 RS-171-011,track_gauge,600 mm,mm,,https://westfalen.museum-digital.de/object/18109,museum,600 mm Spurweite,600 mm gauge
 RS-171-011,length,1650 mm,mm,,https://westfalen.museum-digital.de/object/18109,museum,1650 mm,
 RS-171-011,capacity,835 l,l,,https://westfalen.museum-digital.de/object/18109,museum,Förderwagen 835 l Inhalt,"Mine car, 835 l capacity"
-RS-171-011,survivors_today,one in the collection of the Deutsches Bergbau-Museum Bochum (checked 2 January 2027),,,https://westfalen.museum-digital.de/object/18109,museum,"Muldenförderwagen, Stahlwerke Brüninghaus","Trough mine car, Stahlwerke Brüninghaus"
+RS-171-011,survivors_today,one in the collection of the Deutsches Bergbau-Museum Bochum (checked 2 January 2027),,,https://westfalen.museum-digital.de/object/18109,museum,"Muldenförderwagen, Stahlwerke Brüninghaus :: Deutsches Bergbau-Museum Bochum","Trough mine car, Stahlwerke Brüninghaus :: German Mining Museum Bochum"
+RS-171-011,maker,Rheinstahl Eisenwerke (wheelsets),,,https://westfalen.museum-digital.de/object/18109,museum,Rheinstahl Eisenwerke,Rheinstahl ironworks
 RS-171-012,name,"Mine car with hand grips, 540 l",,,https://westfalen.museum-digital.de/object/18045,museum,Förderwagen mit Handgriffen :: Deutsches Bergbau-Museum Bochum,Mine car with hand grips :: German Mining Museum Bochum
-RS-171-012,kind,freight car,,,https://westfalen.museum-digital.de/object/18045,museum,Kasteninhalt 540 l,Body capacity 540 l
+RS-171-012,kind,freight car,,,https://westfalen.museum-digital.de/object/18045,museum,Förderwagen mit Handgriffen,Mine car with hand grips
 RS-171-012,country,Germany,,,https://westfalen.museum-digital.de/object/18045,museum,Zeche Auguste Victoria (Marl),Auguste Victoria colliery (Marl)
 RS-171-012,wheel_arrangement,two axles,,,https://westfalen.museum-digital.de/object/18045,museum,2 Achsen mit Spurkranzrädern.,2 axles with flanged wheels.
 RS-171-012,length,1210 mm,mm,,https://westfalen.museum-digital.de/object/18045,museum,1210 mm,
 RS-171-012,capacity,540 l,l,,https://westfalen.museum-digital.de/object/18045,museum,Kasteninhalt 540 l,Body capacity 540 l
 RS-171-012,survivors_today,one in the collection of the Deutsches Bergbau-Museum Bochum (checked 2 January 2027),,,https://westfalen.museum-digital.de/object/18045,museum,Förderwagen mit Handgriffen :: Deutsches Bergbau-Museum Bochum,Mine car with hand grips :: German Mining Museum Bochum
-RS-171-013,name,Pit-prop mine wagon (Holzteckel),,,https://nat.museum-digital.de/object/1067093?navlang=de,museum,"Transportwagen für Grubenholz ""Holzteckel""","Transport wagon for pit timber, ""Holzteckel"""
-RS-171-013,kind,freight car,,,https://nat.museum-digital.de/object/1067093?navlang=de,museum,"Transportwagen für Grubenholz ""Holzteckel""","Transport wagon for pit timber, ""Holzteckel"""
+RS-171-013,name,Pit-prop mine wagon (Holzteckel),,,https://nat.museum-digital.de/object/1067093?navlang=de,museum,Transportwagen für Grubenholz,Transport wagon for pit timber
+RS-171-013,kind,freight car,,,https://nat.museum-digital.de/object/1067093?navlang=de,museum,Transportwagen für Grubenholz,Transport wagon for pit timber
 RS-171-013,country,Germany,,,https://nat.museum-digital.de/object/1067093?navlang=de,museum,"Bergwerk Friedrich der Große (Steinkohlenbergwerk, Herne)","Friedrich der Große mine (coal mine, Herne)"
 RS-171-013,wheel_arrangement,two axles,,,https://nat.museum-digital.de/object/1067093?navlang=de,museum,Untergestell mit 2 Spurkranzradsätzen aus Vollscheibenrädern mit je vier runden Aussparungen,"Underframe with 2 flanged wheelsets of solid disc wheels, each with four round cut-outs"
 RS-171-013,length,1620 mm,mm,,https://nat.museum-digital.de/object/1067093?navlang=de,museum,1620 mm,
-RS-171-013,what_it_pulled,carried pit timber,,,https://nat.museum-digital.de/object/1067093?navlang=de,museum,"Transportwagen für Grubenholz ""Holzteckel""","Transport wagon for pit timber, ""Holzteckel"""
+RS-171-013,what_it_pulled,carried pit timber,,,https://nat.museum-digital.de/object/1067093?navlang=de,museum,Transportwagen für Grubenholz,Transport wagon for pit timber
 RS-171-013,survivors_today,one in the collection of the Deutsches Bergbau-Museum Bochum (checked 2 January 2027),,,https://nat.museum-digital.de/object/1067093?navlang=de,museum,Holztransportwagen :: Deutsches Bergbau-Museum Bochum,Timber transport wagon :: German Mining Museum Bochum
+RS-171-013,name,Holzteckel,,,https://nat.museum-digital.de/object/1067093?navlang=de,museum,Holzteckel,
 RS-171-014,name,Gernrode-Harzgerode Railway class Gm covered wagon (1000 mm),,,https://sachsen.museum-digital.de/object/13422,museum,zweiachsiger gedeckter Kleinbahn-Güterwagen der Gattung Gm mit Bremse,two-axle covered light railway goods wagon of class Gm with brake
 RS-171-014,kind,freight car,,,https://sachsen.museum-digital.de/object/13422,museum,zweiachsiger gedeckter Kleinbahn-Güterwagen der Gattung Gm mit Bremse,two-axle covered light railway goods wagon of class Gm with brake
 RS-171-014,country,Germany,,,https://sachsen.museum-digital.de/object/13422,museum,AG für Fabrikation von Eisenbahn-Material zu Görlitz,"Company for the Manufacture of Railway Material, Görlitz"
@@ -117,6 +122,7 @@ RS-171-014,maker,AG für Fabrikation von Eisenbahn-Material zu Görlitz,,,https:
 RS-171-014,first_built,1907 (maker's plate),,,https://sachsen.museum-digital.de/object/13422,museum,AKTIEN-GESELLSCHAFT für FABRIKATION von EISENBAHN-MATERIAL zu GOERLITZ 1907.,"COMPANY for the MANUFACTURE of RAILWAY MATERIAL, GOERLITZ 1907."
 RS-171-014,wheel_arrangement,two axles,,,https://sachsen.museum-digital.de/object/13422,museum,zweiachsiger gedeckter Kleinbahn-Güterwagen der Gattung Gm mit Bremse,two-axle covered light railway goods wagon of class Gm with brake
 RS-171-014,track_gauge,1000 mm,mm,,https://sachsen.museum-digital.de/object/13422,museum,Spurweite: 1000 mm,Track gauge: 1000 mm
+RS-171-014,name,works photograph shows wagon G.H.E. 81,,,https://sachsen.museum-digital.de/object/13422,museum,Wagennummer: G.H.E. 81,Wagon number: G.H.E. 81
 RS-171-015,name,"Bergheim district railway two-axle open wagon (1000 mm, 1896)",,,https://sachsen.museum-digital.de/object/55134?navlang=de,museum,"Fotografie: zweiachsiger offener Kleinbahn-Güterwagen (Längsansicht, Spurweite: 1000 mm), 1896.","Photograph: two-axle open light railway goods wagon (side view, gauge 1000 mm), 1896."
 RS-171-015,kind,freight car,,,https://sachsen.museum-digital.de/object/55134?navlang=de,museum,zweiachsiger offener Kleinbahn-Güterwagen,two-axle open light railway goods wagon
 RS-171-015,country,Germany,,,https://sachsen.museum-digital.de/object/55134?navlang=de,museum,AG für Fabrikation von Eisenbahn-Material zu Görlitz,"Company for the Manufacture of Railway Material, Görlitz"
@@ -130,11 +136,12 @@ RS-171-016,kind,freight car,,,https://sachsen.museum-digital.de/object/13448,mus
 RS-171-016,country,Germany,,,https://sachsen.museum-digital.de/object/13448,museum,AG für Fabrikation von Eisenbahn-Material zu Görlitz,"Company for the Manufacture of Railway Material, Görlitz"
 RS-171-016,railroad,Allgemeine Deutsche Kleinbahngesellschaft,,,https://sachsen.museum-digital.de/object/13448,museum,Auftraggeber war die Allgemeine Deutsche Kleinbahngesellschaft.,The customer was the Allgemeine Deutsche Kleinbahngesellschaft (General German Light Railway Company).
 RS-171-016,maker,AG für Fabrikation von Eisenbahn-Material zu Görlitz,,,https://sachsen.museum-digital.de/object/13448,museum,AG für Fabrikation von Eisenbahn-Material zu Görlitz,"Company for the Manufacture of Railway Material, Görlitz"
-RS-171-016,first_built,1917,,,https://sachsen.museum-digital.de/object/13448,museum,"Fotografie: zweiachsiger Muldenwagen für Kalksteintransport (Ansicht I), 1917","Photograph: two-axle trough wagon for limestone transport (view I), 1917"
+RS-171-016,first_built,by March 1917 (works photograph of No. 504),,,https://sachsen.museum-digital.de/object/13448,museum,Inventarisierung im Werksarchiv: 12.03.1917,Entered in the works archive: 12 March 1917
 RS-171-016,wheel_arrangement,two axles,,,https://sachsen.museum-digital.de/object/13448,museum,zweiachsiger Muldenwagen für Kalksteintransport,two-axle trough wagon for limestone transport
 RS-171-016,track_gauge,1000 mm,mm,,https://sachsen.museum-digital.de/object/13448,museum,Spurweite: 1000 mm,Track gauge: 1000 mm
 RS-171-016,weight,6750 kg empty (tare),kg,,https://sachsen.museum-digital.de/object/13448,museum,Eigengewicht: 6750 kg,Tare weight: 6750 kg
 RS-171-016,what_it_pulled,carried limestone,,,https://sachsen.museum-digital.de/object/13448,museum,zweiachsiger Muldenwagen für Kalksteintransport,two-axle trough wagon for limestone transport
+RS-171-016,name,works photograph shows wagon No. 504,,,https://sachsen.museum-digital.de/object/13448,museum,Wagennummer: 504,Wagon number: 504
 RS-171-017,name,"Saatzig light railways lime wagon (Kalkwagen, 1895)",,,https://sachsen.museum-digital.de/object/12779,museum,"Fotografie: zweiachsiger Kleinbahn-Güterwagen (Kalkwagen), 1895","Photograph: two-axle light railway goods wagon (lime wagon), 1895"
 RS-171-017,kind,freight car,,,https://sachsen.museum-digital.de/object/12779,museum,zweiachsiger Kleinbahn-Güterwagen (Kalkwagen),two-axle light railway goods wagon (lime wagon)
 RS-171-017,country,Germany,,,https://sachsen.museum-digital.de/object/12779,museum,AG für Fabrikation von Eisenbahn-Material zu Görlitz,"Company for the Manufacture of Railway Material, Görlitz"
@@ -144,12 +151,13 @@ RS-171-017,first_built,1895 (works photograph of No. 248),,,https://sachsen.muse
 RS-171-017,wheel_arrangement,two axles,,,https://sachsen.museum-digital.de/object/12779,museum,zweiachsiger Kleinbahn-Güterwagen (Kalkwagen),two-axle light railway goods wagon (lime wagon)
 RS-171-017,track_gauge,narrow gauge (size not stated),,,https://sachsen.museum-digital.de/object/12779,museum,Schmalspur,Narrow gauge
 RS-171-017,what_it_pulled,carried lime,,,https://sachsen.museum-digital.de/object/12779,museum,zweiachsiger Kleinbahn-Güterwagen (Kalkwagen),two-axle light railway goods wagon (lime wagon)
+RS-171-017,name,works photograph shows wagon No. 248,,,https://sachsen.museum-digital.de/object/12779,museum,Wagennummer: 248,Wagon number: 248
 RS-171-018,name,"Kolberg light railway two-axle covered wagon with brake (1000 mm, 1910)",,,https://sachsen.museum-digital.de/object/55215,museum,Fotografie: zweiachsiger gedeckter Güterwagen mit Bremse für Kolberger Kleinbahn,Photograph: two-axle covered goods wagon with brake for the Kolberg light railway
 RS-171-018,kind,freight car,,,https://sachsen.museum-digital.de/object/55215,museum,Auf dem Werksfoto ist ein zweiachsiger gedeckter Güterwagen mit Bremse,The works photograph shows a two-axle covered goods wagon with brake
 RS-171-018,country,Germany,,,https://sachsen.museum-digital.de/object/55215,museum,AG für Fabrikation von Eisenbahn-Material zu Görlitz,"Company for the Manufacture of Railway Material, Görlitz"
 RS-171-018,railroad,Kolberger Kleinbahn (K.K.B.),,,https://sachsen.museum-digital.de/object/55215,museum,Wagennummer: Kolberger Kleinbahn (K.K.B.) 142,Wagon number: Kolberg light railway (K.K.B.) 142
 RS-171-018,maker,AG für Fabrikation von Eisenbahn-Material zu Görlitz,,,https://sachsen.museum-digital.de/object/55215,museum,AG für Fabrikation von Eisenbahn-Material zu Görlitz,"Company for the Manufacture of Railway Material, Görlitz"
-RS-171-018,first_built,1910 (works photograph of No. 142),,,https://sachsen.museum-digital.de/object/55215,museum,1910,
+RS-171-018,first_built,by September 1910 (works photograph of No. 142),,,https://sachsen.museum-digital.de/object/55215,museum,Inventarisierung im Werksarchiv: 12.09.1910,Entered in the works archive: 12 September 1910
 RS-171-018,wheel_arrangement,two axles,,,https://sachsen.museum-digital.de/object/55215,museum,Auf dem Werksfoto ist ein zweiachsiger gedeckter Güterwagen mit Bremse,The works photograph shows a two-axle covered goods wagon with brake
 RS-171-018,track_gauge,1000 mm,mm,,https://sachsen.museum-digital.de/object/55215,museum,Spurweite: 1000 mm,Track gauge: 1000 mm
 RS-171-018,weight,4670 kg empty (tare),kg,,https://sachsen.museum-digital.de/object/55215,museum,Eigengewicht: 4670 kg,Tare weight: 4670 kg
@@ -165,7 +173,7 @@ RS-171-020,name,"Görlitz four-axle self-discharging wagon for Chile (762 mm, 19
 RS-171-020,kind,freight car,,,https://sachsen.museum-digital.de/object/12198,museum,vierachsiger Selbstentladewagen mit Klappenverschluss,four-axle self-discharging wagon with flap closure
 RS-171-020,country,Germany,,,https://sachsen.museum-digital.de/object/12198,museum,Waggon- und Maschinenbau-Aktiengesellschaft Görlitz (WUMAG),"Wagon and Machine Building Company, Görlitz (WUMAG)"
 RS-171-020,maker,Waggon- und Maschinenbau-Aktiengesellschaft Görlitz (WUMAG),,,https://sachsen.museum-digital.de/object/12198,museum,Waggon- und Maschinenbau-Aktiengesellschaft Görlitz (WUMAG),"Wagon and Machine Building Company, Görlitz (WUMAG)"
-RS-171-020,first_built,1924,,,https://sachsen.museum-digital.de/object/12198,museum,1924,
+RS-171-020,first_built,by October 1924 (works photograph),,,https://sachsen.museum-digital.de/object/12198,museum,Inventarisierung im Werksarchiv: 13.10.1924,Entered in the works archive: 13 October 1924
 RS-171-020,wheel_arrangement,four axles,,,https://sachsen.museum-digital.de/object/12198,museum,vierachsiger Selbstentladewagen mit Klappenverschluss,four-axle self-discharging wagon with flap closure
 RS-171-020,track_gauge,762 mm,mm,,https://sachsen.museum-digital.de/object/12198,museum,Spurweite: 762 mm,Track gauge: 762 mm
 RS-171-020,weight,19200 kg empty (tare),kg,,https://sachsen.museum-digital.de/object/12198,museum,Eigengewicht: 19200 kg,Tare weight: 19200 kg

@@ -65,3 +65,18 @@ RS-170-019,wheel_arrangement (fact added),,two axles,opened page supports it: Di
 RS-170-019,survivors_today (fact added),,"both in use on the Schafbergbahn with new bodies, checked 2 Jan 2027",opened page supports it: die Firma MZA Christian Narr in Jennbach wurde mit dem Aufbau der Wagenkästen betraut.
 RS-170-019,country (quote),Diese Wagen wurden ursprünglich 1896 von der Grazer Wagen,im planmäßigen Personenverkehr auf der Schafbergbahn,quote cut or swapped to words confirmed on the page
 RS-170-022,record,Görlitz two-axle 3rd class coach with saloon for 750 mm light railways (drawing BC24),,"design drawing only; page names no order, customer or built car"
+RS-170-010,track_gauge (quote),Werkbild der Waggonfabrik Wismar der meterspurigen Reisezugwagen für die pommerschen Kleinbahnen.,Werkbild der Waggonfabrik Wismar der meterspurigen Reisezugwagen für die pommerschen Kleinbahnen,no full stop on the page
+RS-170-010,survivors_today (quote),Dort steht er seit dem 10. Juli 1998 bei der Museumseisenbahn im Einsatz.,Dort steht er seit dem 10. Juli 1998 bei der Museumseisenbahn im Einsatz,"sentence runs on, no full stop there"
+RS-170-016,kind (quote),Vorstellwagen,VORSTELLWAGEN,printed in capitals on the sheet
+RS-170-017,kind (quote),Vorstellwagen,VORSTELLWAGEN,printed in capitals on the sheet
+RS-170-018,kind (quote),Vorstellwagen,VORSTELLWAGEN,printed in capitals on the sheet
+RS-170-019,kind (quote),Vorstellwagen,VORSTELLWAGEN,printed in capitals on the sheet
+RS-170-020,kind (quote),Vorstellwagen,VORSTELLWAGEN,printed in capitals on the sheet
+RS-170-017,railroad (quote),schafbergbahn,SCHAFBERGBAHN,printed in capitals on the sheet
+RS-170-015,length,10.700 mm over buffers,10.700 mm over buffers (table); 11.700 mm (drawing),"same sheet: table prints 10.700 mm, drawing's overall dimension prints 11.700"
+RS-170-015,length (fact added),,11.700 mm (dimension on the drawing),drawing on page 1 of the sheet
+RS-170-015,summary,"Herbrand delivered this metre gauge coach to the Düren railway in 1908, and it later ran on the Steinhude and Sylt lines. It has been buffet car 118 of the Selfkantbahn since 1973.","Herbrand delivered this metre gauge coach to the Düren railway in 1908, and it later ran on the Steinhude and Sylt lines. It has been buffet car 118 of the Selfkantbahn since 1973, and its data sheet gives two lengths, 10.700 mm in the table and 11.700 mm on the drawing.",mentions the disagreement
+RS-170-021,maker (source_link),https://sachsen.museum-digital.de/pdf/object/13164.pdf?lang=de,https://sachsen.museum-digital.de/object/13164,quote read word for word on the object page; the PDF was not opened
+RS-170-011,track_gauge,metre gauge,,"quote could not be checked word for word; the source PDF downloads instead of opening, so the fact is removed"
+RS-170-007,chimney_domes_or_roof_gear,Low roof with cable rollers standing on it for the Görlitz weight brake (page).,Low roof with a row of small upright fittings along it; the page says the Görlitz weight brake was fitted in 1991/92.,page names the brake but not cable rollers
+RS-170-007,moving_parts,Two axles; brake cable along the roof.,Two axles; Görlitz weight brake (page).,brake cable not named on the page nor clear in the picture

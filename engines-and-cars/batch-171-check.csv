@@ -1,1 +1,33 @@
 id,field,old value,new value,reason
+RS-171-001,other_names,"Brigadewagen (possible name, not on the page)",,not on the source page
+RS-171-002,name (added fact),,works photograph shows wagon No. 23902,wagon number had no fact
+RS-171-004,name (added fact),,works photograph shows wagon No. 2327K,wagon number had no fact
+RS-171-006,name (added fact),,works photograph shows wagon No. 368,wagon number had no fact
+RS-171-016,name (added fact),,works photograph shows wagon No. 504,wagon number had no fact
+RS-171-017,name (added fact),,works photograph shows wagon No. 248,wagon number had no fact
+RS-171-014,name (added fact),,works photograph shows wagon G.H.E. 81,wagon number had no fact
+RS-171-009,first_built,1901,by November 1901 (works photograph),"1901/1917/1924 in the title dates the photograph, not the building; archive entry date gives the latest date"
+RS-171-009,first_built (quote),"Fotografie: zweiachsiger Rollbock der Kleinbahn mit Bremse (Spurweite: 750 mm), 1901",Inventarisierung im Werksarchiv: 18.11.1901,full literal line from the page
+RS-171-016,first_built,1917,by March 1917 (works photograph of No. 504),"1901/1917/1924 in the title dates the photograph, not the building; archive entry date gives the latest date"
+RS-171-016,first_built (quote),"Fotografie: zweiachsiger Muldenwagen für Kalksteintransport (Ansicht I), 1917",Inventarisierung im Werksarchiv: 12.03.1917,full literal line from the page
+RS-171-020,first_built,1924,by October 1924 (works photograph),"1901/1917/1924 in the title dates the photograph, not the building; archive entry date gives the latest date"
+RS-171-020,first_built (quote),1924,Inventarisierung im Werksarchiv: 13.10.1924,full literal line from the page
+RS-171-018,first_built,1910 (works photograph of No. 142),by September 1910 (works photograph of No. 142),"1901/1917/1924 in the title dates the photograph, not the building; archive entry date gives the latest date"
+RS-171-018,first_built (quote),1910,Inventarisierung im Werksarchiv: 12.09.1910,full literal line from the page
+RS-171-009,summary,built by the Görlitz works in 1901 for the Royal Saxon State Railways. It ran on 750 mm gauge.,built by the Görlitz works for the 750 mm gauge lines of the Royal Saxon State Railways. It was photographed by November 1901.,"photograph date, not build date"
+RS-171-016,summary,in 1917 for,for,"photograph date, not build date"
+RS-171-016,summary,It weighed,Wagon No. 504 was photographed by March 1917 and weighed,"photograph date, not build date"
+RS-171-020,summary,at Görlitz in 1924. It weighed,at Görlitz. It was photographed by October 1924 and weighed,"photograph date, not build date"
+RS-171-018,summary,dates from 1910,was photographed by September 1910,"photograph date, not build date"
+RS-171-011,summary,Welded trough-shaped,Trough-shaped,no fact supports the dropped words
+RS-171-012,summary,"Steel mine car with a 540 litre box body and hand grips set over recesses in the end walls. It has two axles, is 1210 mm long, and one is in the Deutsches Bergbau-Museum Bochum.","Mine car with a 540 litre body and hand grips, running on two axles. It is 1210 mm long, and one is in the Deutsches Bergbau-Museum Bochum.",no fact supports the dropped words
+RS-171-013,summary,Small two-axle,Two-axle,no fact supports the dropped words
+RS-171-012,kind (quote),Kasteninhalt 540 l,Förderwagen mit Handgriffen,body capacity did not show the kind
+RS-171-013,name (quote),"Transportwagen für Grubenholz ""Holzteckel""",Transportwagen für Grubenholz,quote marks around Holzteckel differ by reading; cut to sure text
+RS-171-013,kind (quote),"Transportwagen für Grubenholz ""Holzteckel""",Transportwagen für Grubenholz,quote marks around Holzteckel differ by reading; cut to sure text
+RS-171-013,what_it_pulled (quote),"Transportwagen für Grubenholz ""Holzteckel""",Transportwagen für Grubenholz,quote marks around Holzteckel differ by reading; cut to sure text
+RS-171-013,name (added fact),,Holzteckel,nickname kept with its own literal word
+RS-171-010,survivors_today (quote),"Großraumwagen, Bauart Granby, der Victor Halstrick KG",Objekt aus: Deutsches Bergbau-Museum Bochum,old quote did not name the museum
+RS-171-011,survivors_today (quote),"Muldenförderwagen, Stahlwerke Brüninghaus","Muldenförderwagen, Stahlwerke Brüninghaus :: Deutsches Bergbau-Museum Bochum",old quote did not name the museum
+RS-171-011,country (quote),Stahlwerke Brüninghaus,Westhofen (Schwerte),place of making shows the country
+RS-171-011,maker (added fact),,Rheinstahl Eisenwerke (wheelsets),wheelset maker had no fact
