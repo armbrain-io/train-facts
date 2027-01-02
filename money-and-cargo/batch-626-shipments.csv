@@ -1,0 +1,8 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-626-001,Argentina,Central Argentine Railway,1912-13,,live stock,654895,tons,,,,,"Central Argentine Railway carried 654,895 tons of live stock in 1912-13. The same table gives 300,932 tons in 1902-3."
+SHIP-626-002,Argentina,Buenos Aires Great Southern Railway,1913,,potatoes,227000,tons,,,,,"Buenos Aires Great Southern Railway handled 227,000 tons of potatoes in 1913, which the report calls a normal year."
+SHIP-626-003,Argentina,Buenos Aires Great Southern Railway,1913,,general freight,2531000,tons,,,,,"Buenos Aires Great Southern Railway handled 2,531,000 tons of general freight in 1913, which the report calls a normal year."
+SHIP-626-004,Argentina,Buenos Aires Western Railway,1914-15,,live stock,7018867,head,,,,,"Buenos Aires Western Railway handled 7,018,867 head of live stock in 1914-15."
+SHIP-626-005,Argentina,Buenos Aires Western Railway,1915-16,,live stock,6781262,head,,,,,"Buenos Aires Western Railway handled 6,781,262 head of live stock in 1915-16."
+SHIP-626-006,Argentina,Buenos Aires Central Railway,1915-16,,live stock (mostly cattle and sheep),358519,head,,,,,"Buenos Aires Central Railway carried 358,519 head of live stock, mostly cattle and sheep, in 1915-16."
+SHIP-626-007,Uruguay,Central of Uruguay system,1912-13,,live stock,1346396,head,,,,,"The Central of Uruguay system handled 1,346,396 head of live stock in 1912-13."

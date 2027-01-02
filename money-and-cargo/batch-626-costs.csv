@@ -1,0 +1,13 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-626-001,Argentina,French Railway of the Province of Santa Fe,1912-13,fuel,Wood,5.50,$ m/n (as printed),ton,Wood for the railway cost $5.50 m/n per ton in 1912-13.
+COST-626-002,Argentina,French Railway of the Province of Santa Fe,1912-13,fuel,Coal,23.03,$ m/n (as printed),ton,Coal for the railway cost $23.03 m/n per ton in 1912-13.
+COST-626-003,Argentina,French Railway of the Province of Santa Fe,1913-14,fuel,Wood,6.00,$ m/n (as printed),ton,Wood for the railway cost $6.00 m/n per ton in 1913-14.
+COST-626-004,Argentina,French Railway of the Province of Santa Fe,1913-14,fuel,Coal,22.86,$ m/n (as printed),ton,Coal for the railway cost $22.86 m/n per ton in 1913-14.
+COST-626-005,Argentina,French Railway of the Province of Santa Fe,1914-15,fuel,Wood,8.00,$ m/n (as printed),ton,Wood for the railway cost $8.00 m/n per ton in 1914-15.
+COST-626-006,Argentina,French Railway of the Province of Santa Fe,1914-15,fuel,Coal,23.34,$ m/n (as printed),ton,Coal for the railway cost $23.34 m/n per ton in 1914-15.
+COST-626-007,Argentina,French Railway of the Province of Santa Fe,1915-16,fuel,Wood,9.50,$ m/n (as printed),ton,Wood for the railway cost $9.50 m/n per ton in 1915-16.
+COST-626-008,Argentina,French Railway of the Province of Santa Fe,1915-16,fuel,Coal,31.48,$ m/n (as printed),ton,Coal for the railway cost $31.48 m/n per ton in 1915-16.
+COST-626-009,Argentina,French Railway of the Province of Santa Fe,1916-17,fuel,Wood,10.50,$ m/n (as printed),ton,Wood for the railway cost $10.50 m/n per ton in 1916-17.
+COST-626-010,Argentina,French Railway of the Province of Santa Fe,1916-17,fuel,Coal,43.41,$ m/n (as printed),ton,Coal for the railway cost $43.41 m/n per ton in 1916-17.
+COST-626-011,Argentina,French Railway of the Province of Santa Fe,1917,fuel,Wood,11.50,$ m/n (as printed),ton,Wood for the railway cost $11.50 m/n per ton in July 1917. This is a figure for one month.
+COST-626-012,Argentina,French Railway of the Province of Santa Fe,1917,fuel,Coal,46.50,$ m/n (as printed),ton,Coal for the railway cost $46.50 m/n per ton in July 1917. This is a figure for one month.

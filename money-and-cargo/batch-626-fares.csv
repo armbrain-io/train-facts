@@ -1,0 +1,6 @@
+id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
+FARE-626-001,Uruguay,Central of Uruguay system,1917,,Montevideo,Rivera,,14.10,pesos,,"The passenger fare from Montevideo to Rivera was 14.10 pesos on May 31, 1917. The page does not give the class."
+FARE-626-002,Uruguay,,,,Montevideo,Rio Negro,,8.20,pesos,,"The fare from Montevideo to Rio Negro was 8.20 pesos. The report, printed in 1918, gives no date or class for this fare."
+FARE-626-003,Uruguay,Midland Uruguay Railway,,,Rio Negro,Paysandu,,5.30,pesos,,"The fare from Rio Negro to Paysandu was 5.30 pesos. The report, printed in 1918, gives no date or class for this fare."
+FARE-626-004,Uruguay,Midland Uruguay Railway,,,Rio Negro,Salto,,8,pesos,,"The fare from Rio Negro to Salto was 8 pesos. The report, printed in 1918, gives no date or class for this fare."
+FARE-626-005,Uruguay,Midland Uruguay Railway,,,Rio Negro,Fray Bentos,,9.10,pesos,,"The fare from Rio Negro to Fray Bentos was 9.10 pesos. The report, printed in 1918, gives no date or class for this fare."
