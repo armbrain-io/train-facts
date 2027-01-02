@@ -31,3 +31,6 @@
 
 - The railway tables of these two issues, as far as they were searched, have no money pages for Romania, Serbia, Bulgaria, Greece, Turkey, Uruguay, Chile or Peru. Belgium and Switzerland pages were not read.
 - Years 1896 (Sweden, Netherlands) and 1895-96 to 1897-98 (Norway) fall between the two issues. Issues 24 to 28 would fill them.
+
+## After the check
+- 78 records kept, 2 removed (ACCT-614-041 and 042 repeat ACCT-546-069 and 070); five figures with unclear digits were emptied. Title pages were then seen: 23rd Number (1885 to 1894-95) and 29th Number (1891 to 1900-01, printed 1903). `tools/build.py` must not be rerun for this batch from the old data file.
