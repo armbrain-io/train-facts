@@ -24,3 +24,6 @@ Choices:
 - Bars without printed values were not turned into numbers.
 
 Gaps: 1990 to 2012, fares, freight rates, operating costs, and passenger railway turnover. Not used because no open licence was confirmed: the 1999 parliamentary answer with passengers for 1990 to 1997, and the ministry's "Verkehr in Zahlen 2011". No site refused access.
+
+## After the check
+- 95 records kept, none removed; 2 summaries reworded. Statistik Austria asks for its name and a note that the content was edited; the README source notice says so. `tools/build.py` must not be rerun for this batch from the old data file.
