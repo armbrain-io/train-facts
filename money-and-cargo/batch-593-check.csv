@@ -1,0 +1,39 @@
+id,field,old value,new value,reason
+FARE-593-001,summary_note,,express and sleeping berth charges extra,summary states this but its page was not cited; scan n35 opened and prints it
+FARE-593-001,summary_note,,"free baggage 160 lbs. first class, 120 lbs. second class",summary states this but its page was not cited; scan n34 opened and prints it
+FARE-593-001,summary_note,,"ticket chart has columns for Japan, Korea, Manchuria and China",summary states this but its page was not cited; scan n32 opened and prints it
+FARE-593-002,summary_note,,express and sleeping berth charges extra,summary states this but its page was not cited; scan n35 opened and prints it
+FARE-593-002,summary_note,,"free baggage 160 lbs. first class, 120 lbs. second class",summary states this but its page was not cited; scan n34 opened and prints it
+FARE-593-002,summary_note,,"ticket chart has columns for Japan, Korea, Manchuria and China",summary states this but its page was not cited; scan n32 opened and prints it
+FARE-593-003,summary_note,,express and sleeping berth charges extra,summary states this but its page was not cited; scan n35 opened and prints it
+FARE-593-003,summary_note,,"free baggage 160 lbs. first class, 120 lbs. second class",summary states this but its page was not cited; scan n34 opened and prints it
+FARE-593-003,summary_note,,"ticket chart has columns for Japan, Korea, Manchuria and China",summary states this but its page was not cited; scan n32 opened and prints it
+FARE-593-004,summary_note,,express and sleeping berth charges extra,summary states this but its page was not cited; scan n35 opened and prints it
+FARE-593-004,summary_note,,"free baggage 160 lbs. first class, 120 lbs. second class",summary states this but its page was not cited; scan n34 opened and prints it
+FARE-593-004,summary_note,,"ticket chart has columns for Japan, Korea, Manchuria and China",summary states this but its page was not cited; scan n32 opened and prints it
+FARE-593-005,summary_note,,express and sleeping berth charges extra,summary states this but its page was not cited; scan n35 opened and prints it
+FARE-593-005,summary_note,,"free baggage 160 lbs. first class, 120 lbs. second class",summary states this but its page was not cited; scan n34 opened and prints it
+FARE-593-005,summary_note,,"ticket chart has columns for Japan, Korea, Manchuria and China",summary states this but its page was not cited; scan n32 opened and prints it
+FARE-593-006,summary_note,,express and sleeping berth charges extra,summary states this but its page was not cited; scan n35 opened and prints it
+FARE-593-006,summary_note,,"free baggage 160 lbs. first class, 120 lbs. second class",summary states this but its page was not cited; scan n34 opened and prints it
+FARE-593-006,summary_note,,"ticket chart has columns for Japan, Korea, Manchuria and China",summary states this but its page was not cited; scan n32 opened and prints it
+FARE-593-007,summary_note,,express and sleeping berth charges extra,summary states this but its page was not cited; scan n35 opened and prints it
+FARE-593-007,summary_note,,"free baggage 160 lbs. first class, 120 lbs. second class",summary states this but its page was not cited; scan n34 opened and prints it
+FARE-593-007,summary_note,,"ticket chart has columns for Japan, Korea, Manchuria and China",summary states this but its page was not cited; scan n32 opened and prints it
+FARE-593-008,summary_note,,express and sleeping berth charges extra,summary states this but its page was not cited; scan n35 opened and prints it
+FARE-593-008,summary_note,,"free baggage 160 lbs. first class, 120 lbs. second class",summary states this but its page was not cited; scan n34 opened and prints it
+FARE-593-008,summary_note,,"ticket chart has columns for Japan, Korea, Manchuria and China",summary states this but its page was not cited; scan n32 opened and prints it
+FARE-593-013,class (exact_quote),The trains on this line are not provided with 1st class cars. (Fare 2nd cl. ¥1.10; time required 1⅓ hrs.).,The trains on this line are not provided with 1st class cars. (Fare 2nd cl. ¥1.10; time required 1½ hrs.).,enlarged scan n132 prints 1½ hours
+FARE-593-013,amount (exact_quote),The trains on this line are not provided with 1st class cars. (Fare 2nd cl. ¥1.10; time required 1⅓ hrs.).,The trains on this line are not provided with 1st class cars. (Fare 2nd cl. ¥1.10; time required 1½ hrs.).,enlarged scan n132 prints 1½ hours
+FARE-593-013,currency (exact_quote),The trains on this line are not provided with 1st class cars. (Fare 2nd cl. ¥1.10; time required 1⅓ hrs.).,The trains on this line are not provided with 1st class cars. (Fare 2nd cl. ¥1.10; time required 1½ hrs.).,enlarged scan n132 prints 1½ hours
+FARE-593-013,distance_converted (exact_quote),The trains on this line are not provided with 1st class cars. (Fare 2nd cl. ¥1.10; time required 1⅓ hrs.).,The trains on this line are not provided with 1st class cars. (Fare 2nd cl. ¥1.10; time required 1½ hrs.).,enlarged scan n132 prints 1½ hours
+FARE-593-021,summary_note,,open only from June 1 to October 31,summary states this but its page was not cited; scan n228 opened and prints it
+FARE-593-022,summary_note,,open only from June 1 to October 31,summary states this but its page was not cited; scan n228 opened and prints it
+COST-593-027,summary_note,,the station is Ronzan,summary states this but its page was not cited; scan n165 opened and prints it
+COST-593-028,summary_note,,the station is Ronzan,summary states this but its page was not cited; scan n165 opened and prints it
+COST-593-031,summary_note,,open only from June 1 to October 31,summary states this but its page was not cited; scan n228 opened and prints it
+COST-593-032,summary_note,,open only from June 1 to October 31,summary states this but its page was not cited; scan n228 opened and prints it
+COST-593-033,summary_note,,open only from June 1 to October 31,summary states this but its page was not cited; scan n228 opened and prints it
+COST-593-034,summary_note,,open only from June 1 to October 31,summary states this but its page was not cited; scan n228 opened and prints it
+FARE-593-016,summary,"Second class by rail between Taiden (Daejeon) and Moppo (Mokpo) on the Konan Line, 161.7 miles in 8½ to 10 hours: 7.30 yen. The guide calls the trains on this line very poorly equipped and says they had no dining cars. The guide prints no date for the price; its title page is dated 1920.","Second class by rail between Taiden (Daejeon) and Moppo (Mokpo) on the Konan Line, 161.7 miles in 8½ to 10 hours: 7.30 yen. The guide calls the trains on this line very poorly equipped compared with those on the Keijo-Fusan and Keijo-Shingishu lines, and says they had no dining cars. The guide prints no date for the price; its title page is dated 1920.",page 37 makes this a comparison with two named lines
+FARE-593-017,summary,"Third class by rail between Taiden (Daejeon) and Moppo (Mokpo) on the Konan Line, 161.7 miles in 8½ to 10 hours: 4.05 yen. The guide calls the trains on this line very poorly equipped and says they had no dining cars. The guide prints no date for the price; its title page is dated 1920.","Third class by rail between Taiden (Daejeon) and Moppo (Mokpo) on the Konan Line, 161.7 miles in 8½ to 10 hours: 4.05 yen. The guide calls the trains on this line very poorly equipped compared with those on the Keijo-Fusan and Keijo-Shingishu lines, and says they had no dining cars. The guide prints no date for the price; its title page is dated 1920.",page 37 makes this a comparison with two named lines

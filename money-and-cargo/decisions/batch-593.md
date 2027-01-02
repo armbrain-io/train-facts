@@ -29,3 +29,6 @@
 - The 1913 edition was not found in one search; a copy of the guide with a umich.edu item name was not opened. No baggage charges by weight were found on the pages read.
 
 `tools/build.py` must not be rerun for this batch: one amount_conflicting fact was added by hand afterwards.
+
+## After the check
+- 79 records kept, none removed; 37 compared on enlarged crops, 42 at page size where figures were legible. `tools/build.py` must not be rerun for this batch (facts were added by hand).

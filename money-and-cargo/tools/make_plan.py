@@ -598,6 +598,7 @@ EXTRA += [
     ("Russian Empire", "1865", "1914", "passenger fares, baggage charges and everyday prices from period guidebooks"),
     ("Switzerland, Belgium and the Netherlands", "1860", "1885", "passenger fares, baggage charges and everyday prices from period guidebooks"),
     ("Korea and Manchuria", "1905", "1920", "passenger fares, baggage charges and everyday prices from period official guides"),
+    ("Siam, Malaya, Indochina and the Dutch East Indies", "1905", "1920", "passenger fares, baggage charges and everyday prices from period official guides"),
 ]
 
 for r, a, b, sc in EXTRA:
