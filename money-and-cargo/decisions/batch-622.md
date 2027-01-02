@@ -9,3 +9,6 @@
 - Left out as not fully clear on the scan, all Manchester, page 735: goods checkers, carriage department foremen and laborers, foreman platelayer, telegraph linesman, assistant shoeing smith.
 - Manchester carriage examiners are printed at $2.43 a week, far below the other men in that table. Kept as printed, with a warning in the summary.
 - Gap: neither table names a railway company or prints hours.
+
+## After the check
+- 112 records kept, none removed. The tables print US dollars; no sentence saying these tables were converted was found. A p. 754 footnote in the volume says one interview's wages "have been reduced to American currency". `tools/build.py` must not be rerun for this batch from the old data file.

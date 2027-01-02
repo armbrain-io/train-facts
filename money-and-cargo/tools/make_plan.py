@@ -627,6 +627,7 @@ EXTRA += [
     ("Burma and Ceylon", "1870", "1900", "rice prices, farm pay, railway fares and rates from the handbooks noted as leads"),
     ("Japan", "1880", "1905", "railway fares, baggage charges and everyday prices from period guidebooks"),
     ("World: railway pay", "1878", "1900", "railway employees' pay by job and country from government consular reports on labour"),
+    ("Continental Europe: railway pay", "1884", "1885", "railway employees' pay by job in continental countries from the US consular reports on labor, printed local money where given"),
 ]
 
 for r, a, b, sc in EXTRA:
