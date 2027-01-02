@@ -1,0 +1,75 @@
+id,field,old value,new value,reason
+RATE-651-001,whole row and its facts,,,not railway money or cargo
+RATE-651-002,whole row and its facts,,,not railway money or cargo
+RATE-651-003,whole row and its facts,,,not railway money or cargo
+SHIP-651-001,whole row and its facts,,,not railway money or cargo
+SHIP-651-002,whole row and its facts,,,not railway money or cargo
+SHIP-651-003,whole row and its facts,,,not railway money or cargo
+SHIP-651-004,whole row and its facts,,,not railway money or cargo
+SHIP-651-005,whole row and its facts,,,not railway money or cargo
+SHIP-651-006,whole row and its facts,,,not railway money or cargo
+SHIP-651-007,whole row and its facts,,,not railway money or cargo
+SHIP-651-008,whole row and its facts,,,not railway money or cargo
+SHIP-651-009,whole row and its facts,,,not railway money or cargo
+SHIP-651-010,whole row and its facts,,,not railway money or cargo
+SHIP-651-011,whole row and its facts,,,not railway money or cargo
+SHIP-651-012,whole row and its facts,,,not railway money or cargo
+SHIP-651-013,whole row and its facts,,,not railway money or cargo
+SHIP-651-014,whole row and its facts,,,not railway money or cargo
+SHIP-651-015,whole row and its facts,,,not railway money or cargo
+SHIP-651-016,whole row and its facts,,,not railway money or cargo
+COST-651-001,whole row and its facts,,,not railway money or cargo
+COST-651-002,whole row and its facts,,,not railway money or cargo
+COST-651-003,whole row and its facts,,,not railway money or cargo
+COST-651-004,whole row and its facts,,,not railway money or cargo
+COST-651-005,whole row and its facts,,,not railway money or cargo
+COST-651-006,whole row and its facts,,,not railway money or cargo
+COST-651-007,whole row and its facts,,,not railway money or cargo
+COST-651-008,whole row and its facts,,,not railway money or cargo
+COST-651-009,whole row and its facts,,,not railway money or cargo
+COST-651-010,whole row and its facts,,,not railway money or cargo
+COST-651-011,whole row and its facts,,,not railway money or cargo
+COST-651-013,whole row and its facts,,,not railway money or cargo
+COST-651-014,whole row and its facts,,,not railway money or cargo
+COST-651-026,whole row and its facts,,,not railway money or cargo
+COST-651-027,whole row and its facts,,,not railway money or cargo
+COST-651-028,whole row and its facts,,,not railway money or cargo
+WAGE-651-001,who_it_covers,ship and wharf labor furnished by the railway company,"shore labor for work on board ship, furnished by the railway company","page says shore labor for work on board ship, not wharf labor"
+WAGE-651-001,summary,Work loading and unloading ships at Santa Marta. The page does not say whose dollars or give a date; the book is dated 1921.,Work on board ships at Santa Marta. The page does not say whose dollars or give a date; the book is dated 1921.,wording went beyond the cited page
+WAGE-651-002,who_it_covers,ship and wharf labor furnished by the railway company,"shore labor for work on board ship, furnished by the railway company","page says shore labor for work on board ship, not wharf labor"
+WAGE-651-002,summary,Work loading and unloading ships at Santa Marta. The page does not say whose dollars or give a date; the book is dated 1921.,Work on board ships at Santa Marta. The page does not say whose dollars or give a date; the book is dated 1921.,wording went beyond the cited page
+WAGE-651-003,who_it_covers,ship and wharf labor furnished by the railway company,"shore labor for work on board ship, furnished by the railway company","page says shore labor for work on board ship, not wharf labor"
+WAGE-651-003,summary,"Work loading and unloading ships at Santa Marta. Night work, Sundays and holidays all counted as overtime (next page). The page does not say whose dollars or give a date; the book is dated 1921.","Work on board ships at Santa Marta. Night work, Sundays and holidays all counted as overtime (next page). The page does not say whose dollars or give a date; the book is dated 1921.",wording went beyond the cited page
+WAGE-651-004,who_it_covers,ship and wharf labor furnished by the railway company,"shore labor for work on board ship, furnished by the railway company","page says shore labor for work on board ship, not wharf labor"
+WAGE-651-004,summary,"Work loading and unloading ships at Santa Marta. Night work, Sundays and holidays all counted as overtime (next page). The page does not say whose dollars or give a date; the book is dated 1921.","Work on board ships at Santa Marta. Night work, Sundays and holidays all counted as overtime (next page). The page does not say whose dollars or give a date; the book is dated 1921.",wording went beyond the cited page
+WAGE-651-008,summary,"Experienced clerks checking cargo on the Cartagena wharf, regularly employed by the railway. The page does not say whose dollars or give a date; the book is dated 1921.","Experienced checking clerks at the port of Cartagena, regularly employed by the railway. The page does not say whose dollars or give a date; the book is dated 1921.",wording went beyond the cited page
+WAGE-651-009,summary,"Experienced clerks checking cargo on the Cartagena wharf, regularly employed by the railway. The page does not say whose dollars or give a date; the book is dated 1921.","Experienced checking clerks at the port of Cartagena, regularly employed by the railway. The page does not say whose dollars or give a date; the book is dated 1921.",wording went beyond the cited page
+WAGE-651-010,summary,"Experienced clerks checking cargo on the Cartagena wharf, regularly employed by the railway. The page does not say how many hours a night's wage covered. The page does not say whose dollars or give a date; the book is dated 1921.","Experienced checking clerks at the port of Cartagena, regularly employed by the railway. The page does not say how many hours a night's wage covered. The page does not say whose dollars or give a date; the book is dated 1921.",wording went beyond the cited page
+COST-651-020,summary,From the book's account of pay in Medellin. The page does not say whose dollars or give a date; the book is dated 1921.,"From the book's account of manufacturing plants in Medellin and its suburbs, which starts on the previous page. The page does not say whose dollars or give a date; the book is dated 1921.",made exact: the place is named on the page before the cited one
+COST-651-021,summary,From the book's account of pay in Medellin. The page does not say whose dollars or give a date; the book is dated 1921.,"From the book's account of manufacturing plants in Medellin and its suburbs, which starts on the previous page. The page does not say whose dollars or give a date; the book is dated 1921.",made exact: the place is named on the page before the cited one
+WAGE-651-001,per_unit exact_quote,The wharves are owned and operated by the Santa Marta Railway Co. (Ltd.).,"Chiefly West Indian labor is employed, and the regular wages are 15 cents per hour for foremen and 10 cents for laborers.",quote did not show the value; replaced with the sentence on the page that does
+WAGE-651-001,who_it_covers value,ship and wharf labor furnished by the railway company,"shore labor for work on board ship, furnished by the railway company","page says shore labor for work on board ship, not wharf labor"
+WAGE-651-002,per_unit exact_quote,The wharves are owned and operated by the Santa Marta Railway Co. (Ltd.).,"Chiefly West Indian labor is employed, and the regular wages are 15 cents per hour for foremen and 10 cents for laborers.",quote did not show the value; replaced with the sentence on the page that does
+WAGE-651-002,who_it_covers value,ship and wharf labor furnished by the railway company,"shore labor for work on board ship, furnished by the railway company","page says shore labor for work on board ship, not wharf labor"
+WAGE-651-003,who_it_covers value,ship and wharf labor furnished by the railway company,"shore labor for work on board ship, furnished by the railway company","page says shore labor for work on board ship, not wharf labor"
+WAGE-651-004,who_it_covers value,ship and wharf labor furnished by the railway company,"shore labor for work on board ship, furnished by the railway company","page says shore labor for work on board ship, not wharf labor"
+WAGE-651-005,per_unit exact_quote,Work on the ship is done by a shore crew furnished by the railway company.,The regular wage is $1.20 per day of eight hours with $0.30 per hour overtime rate during the day; $2.40 is the wage for night work.,quote did not show the value; replaced with the sentence on the page that does
+WAGE-651-006,per_unit exact_quote,Work on the ship is done by a shore crew furnished by the railway company.,The regular wage is $1.20 per day of eight hours with $0.30 per hour overtime rate during the day; $2.40 is the wage for night work.,quote did not show the value; replaced with the sentence on the page that does
+WAGE-651-008,per_unit exact_quote,A few experienced checking clerks who are employed regularly by the railway,receive $3 per day and $0.60 per hour for overtime,quote did not show the value; replaced with the sentence on the page that does
+WAGE-651-009,per_unit exact_quote,A few experienced checking clerks who are employed regularly by the railway,receive $3 per day and $0.60 per hour for overtime,quote did not show the value; replaced with the sentence on the page that does
+COST-651-016,per_unit exact_quote,Labor is plentiful in Barranquilla but not in the cotton district in the interior of Atlantico.,"Wages at that time averaged $0.80 per day for cargo handling, cartage, and similar occupations, and were increased to an average of $1.20 per day.",quote did not show the value; replaced with the sentence on the page that does
+COST-651-017,per_unit exact_quote,Labor is plentiful in Barranquilla but not in the cotton district in the interior of Atlantico.,"Wages at that time averaged $0.80 per day for cargo handling, cartage, and similar occupations, and were increased to an average of $1.20 per day.",quote did not show the value; replaced with the sentence on the page that does
+COST-651-018,per_unit exact_quote,Labor is plentiful in Barranquilla but not in the cotton district in the interior of Atlantico.,These factory employees are paid on a piecework basis and earn an average wage of 30 to 80 cents per day.,quote did not show the value; replaced with the sentence on the page that does
+COST-651-019,per_unit exact_quote,Labor is plentiful in Barranquilla but not in the cotton district in the interior of Atlantico.,These factory employees are paid on a piecework basis and earn an average wage of 30 to 80 cents per day.,quote did not show the value; replaced with the sentence on the page that does
+COST-651-022,per_unit exact_quote,The engineer or other traveler bound farther into the interior of Antioquia outfits at Medellin,Pack mules for baggage can be hired for $1 per day with equipment,quote did not show the value; replaced with the sentence on the page that does
+COST-651-023,per_unit exact_quote,The engineer or other traveler bound farther into the interior of Antioquia outfits at Medellin,"saddle mules bring $1.50 to $2.50 per day, according to size, gait, etc.",quote did not show the value; replaced with the sentence on the page that does
+COST-651-024,per_unit exact_quote,The engineer or other traveler bound farther into the interior of Antioquia outfits at Medellin,"saddle mules bring $1.50 to $2.50 per day, according to size, gait, etc.",quote did not show the value; replaced with the sentence on the page that does
+COST-651-025,per_unit exact_quote,The engineer or other traveler bound farther into the interior of Antioquia outfits at Medellin,Guides are hired for the trip and receive $0.50 per day and their food.,quote did not show the value; replaced with the sentence on the page that does
+COST-651-029,currency exact_quote,"de la Oroya á Lima, pagando flete de tercera que es el más bajo, 37 soles 76 centavos","El precio de una tonelada métrica de trigo de calidad muy inferior al que se importa de los países nombrados, es de 50 soles en la provincia de Angaraes",quote did not show the value; replaced with the sentence on the page that does
+COST-651-029,per_unit exact_quote,"de la Oroya á Lima, pagando flete de tercera que es el más bajo, 37 soles 76 centavos","El precio de una tonelada métrica de trigo de calidad muy inferior al que se importa de los países nombrados, es de 50 soles en la provincia de Angaraes",quote did not show the value; replaced with the sentence on the page that does
+COST-651-030,per_unit exact_quote,"de la Oroya á Lima, pagando flete de tercera que es el más bajo, 37 soles 76 centavos","Mientras que igual cantidad de trigo de Australía de calidad muy superior, resulta puesta en el Callao por 72 soles ó si se trae de Chile por 82 soles.",quote did not show the value; replaced with the sentence on the page that does
+COST-651-031,per_unit exact_quote,"de la Oroya á Lima, pagando flete de tercera que es el más bajo, 37 soles 76 centavos","Mientras que igual cantidad de trigo de Australía de calidad muy superior, resulta puesta en el Callao por 72 soles ó si se trae de Chile por 82 soles.",quote did not show the value; replaced with the sentence on the page that does
+COST-651-032,per_unit exact_quote,"de la Oroya á Lima, pagando flete de tercera que es el más bajo, 37 soles 76 centavos",es producido pagando el agricultor únicamente jornales de 15 á 20 centavos,quote did not show the value; replaced with the sentence on the page that does
+COST-651-033,per_unit exact_quote,"de la Oroya á Lima, pagando flete de tercera que es el más bajo, 37 soles 76 centavos",es producido pagando el agricultor únicamente jornales de 15 á 20 centavos,quote did not show the value; replaced with the sentence on the page that does
+game note Colombia 1910s,what_in_a_game_this_could_become,"Small lines can lose money while others thrive: in 1917 Puerto Wilches spent 18,839 Colombian dollars to take in 9,181, while the Northern Railway took in 402,332 and spent 139,541. Magdalena River ports can feed the railways: Girardot, called a rail point, received 24,300 metric tons and sent 32,400 in 1916.","Small lines can lose money while others thrive: in 1917 Puerto Wilches spent 18,839 Colombian dollars to take in 9,181, while the Northern Railway took in 402,332 and spent 139,541.",river tonnage rows removed: not railway money or cargo
+game note Colombia 1910s,ids_used,COST-651-016 COST-651-017 ACCT-651-005 ACCT-651-004 SHIP-651-013 SHIP-651-014,COST-651-016 COST-651-017 ACCT-651-005 ACCT-651-004,river tonnage rows removed: not railway money or cargo

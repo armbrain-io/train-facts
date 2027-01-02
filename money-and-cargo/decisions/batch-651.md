@@ -8,7 +8,7 @@
 - The same table differs from batch 337 (a Colombian book) for 1917: Antioquia revenue 895,211 here against 888,325 for the two divisions together; Cartagena revenue 307,571 against 230,511; Caldas revenue 2,141 against 7,763.15. This handbook notes that Caldas began operation in August 1917. These lines were not repeated as rows.
 - Money is as printed. Undated pay and prices leave the year empty.
 - Dock pay at Santa Marta and Cartagena is in wages because the railway company supplied the men. Other pay is in costs as everyday price. At Cartagena the page does not name the railway company that supplied the crew, so railroad is empty.
-- River tonnage, river rates and the Bogota to Barranquilla charge are not railway figures; the summaries say so and railroad is empty.
+- Check, scope rule: port charges, river tonnage, river rates, river handling and storage, the river tax and the mostly-river Bogota to Barranquilla charge were removed (35 rows) as not railway money or cargo. batch-651-check.csv lists each one.
 - Left out: coal at the mine "does not exceed $0.65" (an upper limit); the Cartagena wharfage of $0.18 (its unit is unclear); the Huancayo to Oroya rate in the Peruvian book (that line was not finished); the $1.40 Santa Marta rail fare and the steamer fares (batch 267 has the same trip).
 ## Totals checked
 - 1917 table: all seven columns add up to the printed totals, and every net figure matches. Printed operating ratios are slightly off for La Dorada, Puerto Wilches, Santa Marta and Southern; only Puerto Wilches is used here, and its summary says so.
@@ -19,3 +19,6 @@
 - Peru in 1906 and after (peruinandafterw00geppgoog and cu31924096631050) and Railway expansion in Latin America (railwayexpansio00halsgoog): archive.org's word search failed on all three, so their railway pages were not found.
 ## Gaps
 - Nothing new for Ecuador or Venezuela, and only one page for Peru. No passenger fares.
+
+## After the check
+- 39 records kept, 35 removed (river and port figures, not railway money or cargo). `tools/build.py` must not be rerun for this batch from the old data file.
