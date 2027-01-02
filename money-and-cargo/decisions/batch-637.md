@@ -29,3 +29,6 @@
 ## Gaps
 
 - No fares, railway pay or everyday shop prices, nothing after 1913, and no other state.
+
+## After the check
+- 19 records kept, none removed; 10 supporting quotes swapped. `tools/build.py` must not be rerun for this batch from the old data file.
