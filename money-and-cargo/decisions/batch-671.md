@@ -21,3 +21,6 @@
 ## Gaps
 - No freight rates or receipts were looked for after this book filled the batch. Many more fares stand on other leaves (see leads-671.csv).
 - No site refused access.
+
+## After the check
+- 121 records kept, none removed; 1 summary fix. `tools/build.py` must not be rerun for this batch from the old data file.
