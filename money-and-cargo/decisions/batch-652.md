@@ -21,3 +21,6 @@ Skipped sources:
 - No openly licensed scan of the Statistical Year Book of the Kingdom of Siam turned up in the searches made.
 
 Gaps: 1893 to 1904, everything after 1914, and all fares, freight rates, cargo and railway pay.
+
+## After the check
+- 35 records kept, 4 removed (carriage licence fees, out of scope). Title pages were found: directory 1914, handbook second edition 1913. The directory's 1914 title page prints "[All Rights Reserved.]", the publisher's own old imprint, long out of copyright, so its rows are kept. `tools/build.py` must not be rerun for this batch from the old data file.
