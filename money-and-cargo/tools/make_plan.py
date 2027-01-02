@@ -591,6 +591,7 @@ EXTRA += [
     ("Britain", "1845", "1870", "company receipts, costs, fares, freight rates and cargo from the 1857 almanac, guides and railway year books"),
     ("United Kingdom", "1870", "1895", "railway receipts, passengers, goods and everyday prices from later issues of the official Statistical Abstract"),
     ("Germany", "1878", "1910", "railway receipts, costs, goods by kind, pay and everyday prices from the official statistical yearbook and railway journal"),
+    ("Queensland, Tasmania, Western Australia and New South Wales", "1860", "1900", "railway fares, freight rates, earnings, pay and prices from colonial handbooks and year-books"),
 ]
 
 for r, a, b, sc in EXTRA:

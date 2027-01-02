@@ -31,3 +31,6 @@
 
 - No site refused access. The word search inside the volume returned a server error, so pages were found from the printed contents list.
 - The archive.org items whose names begin "per_statistisches-jahrbuch" were not opened; their rights were not checked.
+
+## After the check
+- 150 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
