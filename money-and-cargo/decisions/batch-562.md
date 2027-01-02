@@ -39,3 +39,6 @@
 - Page 25 (money by State railway) is badly scanned, so State lines have traffic but no receipts.
 - No staff numbers or pay were found on the pages opened. Pages 42 and 44 to 47 were not opened.
 - Pages 33 and 39 were not read again, as the batch was already full.
+
+## After the check
+- 133 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
