@@ -23,3 +23,6 @@
 - Tables on n380, n381 and n382 and the foot of n363 were read enlarged. The other pages were read at page size only.
 - No freight rates for goods, wages or company accounts are in the pages read.
 - No site refused the browser.
+
+## After the check
+- 73 records kept, none removed. All price pages were compared enlarged. `tools/build.py` must not be rerun for this batch from the old data file.

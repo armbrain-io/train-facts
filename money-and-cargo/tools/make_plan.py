@@ -596,6 +596,7 @@ EXTRA += [
     ("Italy, Spain and Portugal", "1848", "1877", "early southern European lines: fares, baggage and freight charges, pay and everyday prices from period guidebooks"),
     ("Italy", "1860", "1880", "early Italian fares, baggage charges and everyday prices from period guidebooks"),
     ("Russian Empire", "1865", "1914", "passenger fares, baggage charges and everyday prices from period guidebooks"),
+    ("Switzerland, Belgium and the Netherlands", "1860", "1885", "passenger fares, baggage charges and everyday prices from period guidebooks"),
 ]
 
 for r, a, b, sc in EXTRA:
