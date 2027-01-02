@@ -26,3 +26,6 @@ Passenger fares, luggage charges and everyday prices. No staff pay, accounts or 
 
 ## Gaps
 - No railway baggage charges by weight were found for Siam, Malaya or Indochina on the pages read. The Lang-bian tour carried 60 kg free (scan n238).
+
+## After the check
+- 97 records kept, none removed; 6 wording edits logged. Printed oddity: the Dutch East Indies luggage rate per kilometre is not even (0.3, then 0.125, then 0.2 cent), kept as printed. `tools/build.py` must not be rerun for this batch from the old data file.
