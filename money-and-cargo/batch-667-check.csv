@@ -1,0 +1,2 @@
+id,field,old value,new value,reason
+ACCT-667-018,operating_cost exact_quote,"Elgin, Petitcodiac and Havelock ... Total. ... 10,776 28","Elgin, Petacodiac and Havelock ... Total. ... 10,776 28",page n238 prints the name as Petacodiac; quote must match the page

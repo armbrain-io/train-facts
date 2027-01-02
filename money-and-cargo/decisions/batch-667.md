@@ -36,3 +36,6 @@
 - Lines 22 to 56 of the tables (n229, n230, n233, n234, n236, n237, n239) are not recorded; see leads-667.csv.
 - No freight rates, fares, pay or everyday prices on the pages opened. The years 1892 to 1900 are still thin.
 - No site refused access. One full-text search address for the 1901 volume failed once; its other server worked.
+
+## After the check
+- 104 records kept, none removed; 1 quote fix. `tools/build.py` must not be rerun for this batch from the old data file.
