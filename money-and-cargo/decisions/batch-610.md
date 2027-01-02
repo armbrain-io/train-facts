@@ -30,3 +30,6 @@
 - No rates, fares or pay by job were found. 1858 to 1868 and 1870 to 1875 have no new rows.
 - The average costs per train mile on page 96 are printed in very small digits and were left out.
 - No site refused the browser.
+
+## After the check
+- 86 records kept, none removed; quote wording fixes only. The title pages were seen (abstract number 10 excepted) and scans n295 and n299 were reopened. `tools/build.py` must not be rerun for this batch from the old data file.
