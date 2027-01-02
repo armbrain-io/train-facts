@@ -1,0 +1,7 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+United States,1840s,,,,Pay by role at one Massachusetts railroad in January 1848: locomotive engineers averaged 2.125 dollars a day and painters 1.295.,WAGE-675-065 WAGE-675-084,medium
+United States,1850s,,,,Pay that steps up between payrolls: locomotive engineers at one Massachusetts railroad got 2.00 dollars a day in January 1853 and 2.49 in January 1855; locomotive firemen got 1.15 and 1.34.,WAGE-675-069 WAGE-675-070 WAGE-675-048 WAGE-675-049,medium
+United States,1860s,,,Baggagemen at one Massachusetts railroad got 1.915 dollars a day in July 1864 and 2.105 in July 1866. The table does not say whether this is paper currency or gold.,A wage rise event for baggagemen.,WAGE-675-020 WAGE-675-021,medium
+United States,1870s,,,"Locomotive firemen at one Massachusetts railroad got 2.00 dollars a day in January 1875, 1.80 in January 1877 and 2.00 in January 1879.",A pay-cut event that is later reversed for firemen.,WAGE-675-056 WAGE-675-057 WAGE-675-058,medium
+United States,1880s,,,Baggagemen at one Massachusetts railroad got 2.105 dollars a day in July 1885 and 2.00 in January 1887.,Pay by role: in January 1883 baggagemen got 2.105 dollars a day and locomotive firemen 2.00.,WAGE-675-039 WAGE-675-040 WAGE-675-037 WAGE-675-061,medium
+United States,1890s,,,,Pay by role at one Massachusetts railroad in January 1891: masons averaged 2.855 dollars a day and baggagemen 2.02.,WAGE-675-076 WAGE-675-043,medium
