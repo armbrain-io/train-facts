@@ -11,3 +11,6 @@
 - Fares and the goods rate are averages in pies per mile for all Indian railways, not prices for a journey.
 - In the chemicals table, lines starred as including other gauges carry no gauge in the name.
 - No site refused access. Gaps: fares by line, wages, and most other cargoes.
+
+## After the check
+- 119 records kept, none removed or changed. `tools/build.py` must not be rerun for this batch from the old data file.
