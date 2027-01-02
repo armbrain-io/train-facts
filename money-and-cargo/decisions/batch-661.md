@@ -35,3 +35,6 @@ Gaps
 
 - No tons by commodity, fuel prices or years after 2001. See the leads file.
 - No site refused access.
+
+## After the check
+- 63 records kept, none removed; 66 wording and quote fixes. `tools/build.py` must not be rerun for this batch from the old data file.
