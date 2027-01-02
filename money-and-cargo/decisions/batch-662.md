@@ -29,3 +29,6 @@ Gaps
 
 - No revenue, costs, fares or railway pay were found in the tables read, and no goods by kind for Sweden.
 - Nothing after 1990 was added. Research stopped at the reading limit.
+
+## After the check
+- 116 records kept, none removed or changed; the checker read the back-of-book notes to the price table and nothing there changes a row. `tools/build.py` must not be rerun for this batch from the old data file.
