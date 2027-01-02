@@ -618,6 +618,7 @@ EXTRA += [
     ("New Zealand", "1860", "1879", "provincial and early government railway fares, charges, costs and pay from official handbooks and returns, a thin decade range"),
     ("British colonies", "1860", "1880", "railway length, traffic, receipts and costs by colony from the statistical abstract for the colonial possessions"),
     ("British colonies", "1881", "1900", "railway passengers, goods, receipts and costs by colony from later statistical abstracts for the colonial possessions"),
+    ("Foreign countries with few rows", "1870", "1900", "railway miles, traffic, receipts and costs by country from the statistical abstract for foreign countries"),
 ]
 
 for r, a, b, sc in EXTRA:

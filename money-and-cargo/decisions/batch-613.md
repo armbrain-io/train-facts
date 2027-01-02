@@ -28,3 +28,6 @@
 
 - 1881 to 1883 are not covered by this scan. Lengths to 1883 may be in item statisticalabst1821grea_0 (see leads).
 - South Australia's private line, 20 miles, 1894 to 1898, was seen but not read closely.
+
+## After the check
+- 107 records kept, none removed; 4 wording fixes. `tools/build.py` must not be rerun for this batch from the old data file.
