@@ -94,7 +94,7 @@ A-092,Southeastern Railway Museum,United States,"Duluth, Georgia",,Wikipedia: Li
 A-093,Southern Museum of Civil War and Locomotive History,United States,"Kennesaw, Georgia",,Wikipedia: List of railway museums; american-rails.com museums; genordell.com railroad museums,partly,1,3,newspaper piece; museum site not opened,2026-12-31
 A-094,Atlanta History Center (locomotive Texas),United States,"Atlanta, Georgia",https://atlantahistorycenter.com/,american-rails.com museums,searched,1,2,museum news release on the locomotive,2026-12-31
 A-095,Tallulah Falls Railway Museum,United States,"Dillard, Georgia",,Wikipedia: List of heritage railroads in the United States,partly,1,6,line history page; museum site not found,2027-01-02
-A-096,SAM Shortline,United States,"Cordele, Georgia",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
+A-096,SAM Shortline,United States,"Cordele, Georgia",https://www.samshortline.com/,Wikipedia: List of heritage railroads in the United States,searched,1,8,railway history page,2027-01-02
 A-097,Blue Ridge Scenic Railway,United States,"Blue Ridge, Georgia",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-098,Hawaiian Railway Society,United States,"Ewa Beach, Hawaii",https://www.hawaiianrailway.com,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States; american-rails.com museums; allabouttrains.substack.com museums,searched,1,1,,2026-12-22
 A-099,Grove Farm Plantation Museum Railroad,United States,"Lihue, Hawaii",https://grovefarm.org,Wikipedia: List of heritage railroads in the United States,partly,0,0,site search only,2026-12-22
@@ -210,7 +210,7 @@ A-208,National Museum of Transportation,United States,"St. Louis, Missouri",http
 A-209,Frisco Railroad Museum,United States,"Springfield, Missouri",,genordell.com railroad museums,not searched,0,0,,
 A-210,St. Louis Iron Mountain & Southern Railway,United States,"Jackson, Missouri",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-211,Belton Grandview & Kansas City Railroad,United States,"Belton, Missouri",https://www.beltonrailroad.org,Wikipedia: List of heritage railroads in the United States,searched,1,0,years only,2026-12-22
-A-212,Southwest Missouri Electric Railway Association,United States,"Webb City, Missouri",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
+A-212,Southwest Missouri Electric Railway Association,United States,"Webb City, Missouri",,Wikipedia: List of heritage railroads in the United States,partly,1,3,encyclopedia page; museum site not found,2027-01-02
 A-213,Harlowton Depot Museum,United States,"Harlowton, Montana",,Wikipedia: List of railway museums; american-rails.com museums,not searched,0,0,,
 A-214,Livingston Depot Center,United States,"Livingston, Montana",https://www.livingstondepot.org,Wikipedia: List of railway museums; american-rails.com museums,searched,1,0,years only,2026-12-22
 A-215,Historical Museum at Fort Missoula,United States,"Missoula, Montana",https://fortmissoulamuseum.org,american-rails.com museums,partly,0,0,site search only,2026-12-22
@@ -310,7 +310,7 @@ A-308,Northern Central Railway of York,United States,"New Freedom, Pennsylvania"
 A-309,Duquesne Incline,United States,"Pittsburgh, Pennsylvania",,Wikipedia: List of heritage railroads in the United States,searched,1,2,history page on the incline site,2026-12-31
 A-310,Wanamaker Kempton & Southern Railroad,United States,"Kempton, Pennsylvania",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-311,Friends of the Kingston Station Railroad Museum,United States,"Kingston, Rhode Island",,american-rails.com museums,not searched,0,0,,
-A-312,South Carolina Railroad Museum,United States,"Winnsboro, South Carolina",,Wikipedia: List of heritage railroads in the United States; american-rails.com museums; genordell.com railroad museums; allabouttrains.substack.com museums,not searched,0,0,,
+A-312,South Carolina Railroad Museum,United States,"Winnsboro, South Carolina",https://www.scrm.org/,Wikipedia: List of heritage railroads in the United States; american-rails.com museums; genordell.com railroad museums; allabouttrains.substack.com museums,searched,1,1,museum about page,2027-01-02
 A-313,Hub City Railroad Museum,United States,"Spartanburg, South Carolina",https://hubcityrrmuseum.org,american-rails.com museums,partly,0,0,site search only; newsletters not opened,2026-12-22
 A-314,Best Friend of Charleston Museum,United States,"Charleston, South Carolina",http://bestfriendofcharleston.org,american-rails.com museums,searched,1,0,,2026-12-22
 A-315,South Dakota State Railroad Museum,United States,"Hill City, South Dakota",https://sdsrm.org,Wikipedia: List of railway museums; american-rails.com museums; genordell.com railroad museums,partly,0,0,site search only,2026-12-22
@@ -331,7 +331,7 @@ A-329,Texas Transportation Museum,United States,"San Antonio, Texas",https://www
 A-330,Cotton Belt Depot Museum,United States,"Tyler, Texas",,Wikipedia: List of railway museums,not searched,0,0,,
 A-331,Rosenberg Railroad Museum,United States,"Rosenberg, Texas",,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-332,Texas State Railroad,United States,"Palestine, Texas",https://texasstaterailroad.net/,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States; american-rails.com museums,searched,1,2,railroad history page and magazine article,2027-01-01
-A-333,Wichita Falls Railroad Museum,United States,"Wichita Falls, Texas",,Wikipedia: List of railway museums,not searched,0,0,,
+A-333,Wichita Falls Railroad Museum,United States,"Wichita Falls, Texas",,Wikipedia: List of railway museums,partly,1,1,travel history page; museum site not found,2027-01-02
 A-334,Temple Railroad & Heritage Museum,United States,"Temple, Texas",https://templeparks.com/,allabouttrains.substack.com museums,searched,1,4,museum about page and city history,2027-01-01
 A-335,Lehnis Railroad Museum,United States,"Brownwood, Texas",,genordell.com railroad museums,not searched,0,0,,
 A-336,Austin Steam Train Association,United States,"Cedar Park, Texas",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
@@ -378,7 +378,7 @@ A-376,Rowlesburg Depot,United States,"Rowlesburg, West Virginia",,Wikipedia: Lis
 A-377,Tunnelton Depot,United States,"Tunnelton, West Virginia",,Wikipedia: List of railway museums,not searched,0,0,,
 A-378,Mon Valley Railroad Historical Society,United States,"Morgantown, West Virginia",,Wikipedia: List of railway museums,not searched,0,0,,
 A-379,Kruger Street Toy and Train Museum,United States,"Wheeling, West Virginia",,Wikipedia: List of railway museums,not searched,0,0,,
-A-380,Huntington Railroad Museum,United States,"Huntington, West Virginia",,Wikipedia: List of railway museums,not searched,0,0,,
+A-380,Huntington Railroad Museum,United States,"Huntington, West Virginia",,Wikipedia: List of railway museums,partly,1,1,public radio page; museum site not found,2027-01-02
 A-381,Cass Scenic Railroad State Park,United States,"Cass, West Virginia",,american-rails.com museums; genordell.com railroad museums,partly,1,2,public radio history note; park site not opened,2026-12-31
 A-382,Hinton Railroad Museum,United States,"Hinton, West Virginia",http://hinton.cohs.org,american-rails.com museums,searched,1,0,roundhouse building history only,2026-12-22
 A-383,East Troy Electric Railroad Museum,United States,"East Troy, Wisconsin",https://www.easttroyrr.org,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States,searched,1,3,,2026-12-22
@@ -386,7 +386,7 @@ A-384,Mid-Continent Railway Museum,United States,"North Freedom, Wisconsin",http
 A-385,National Railroad Museum,United States,"Ashwaubenon (Green Bay), Wisconsin",https://nationalrrmuseum.org/,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States; american-rails.com museums; genordell.com railroad museums; allabouttrains.substack.com museums,partly,1,1,museum about page,2026-12-31
 A-386,Riverside and Great Northern Railway,United States,"Wisconsin Dells, Wisconsin",,Wikipedia: List of railway museums; Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-387,Western Union Junction Railroad Museum,United States,"Sturtevant, Wisconsin",,Wikipedia: List of railway museums,not searched,0,0,,2026-12-22
-A-388,Osceola and St. Croix Valley Railway,United States,"Osceola, Wisconsin",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
+A-388,Osceola and St. Croix Valley Railway,United States,"Osceola, Wisconsin",,Wikipedia: List of heritage railroads in the United States,partly,1,1,encyclopedia page; museum site not opened,2027-01-02
 A-389,Wisconsin Great Northern Railroad,United States,"Trego, Wisconsin",,Wikipedia: List of heritage railroads in the United States,not searched,0,0,,
 A-390,Camp Five / Lumberjack Steam Train,United States,"Laona, Wisconsin",https://www.lumberjacksteamtrain.com/,Wikipedia: List of heritage railroads in the United States,partly,1,0,history page had no dated railroad events,2027-01-02
 A-391,Cheyenne Depot Museum,United States,"Cheyenne, Wyoming",https://www.cheyennedepotmuseum.org,Wikipedia: List of railway museums; american-rails.com museums,searched,1,0,years only,2026-12-22
