@@ -19,3 +19,6 @@
 - Not found in these tables: freight by kind of goods, fares, pay, and anything from 2002 on.
 - The CNMC rail reports and the transport ministry's annual report were found or named but not opened, and their reuse terms were not read. See leads-666.csv.
 - No site refused access.
+
+## After the check
+- 97 records kept, none removed or changed. INE's legal notice licenses its information CC BY 4.0 (the page footer label says CC BY-SA 4.0 but links to CC BY 4.0), and says the licence covers only information whose original source is INE. 86 rows here credit Renfe, FEVE, regional bodies or the transport ministry; they and earlier ine.es rows are listed in reuse-terms.csv for a check before commercial use. `tools/build.py` must not be rerun for this batch from the old data file.

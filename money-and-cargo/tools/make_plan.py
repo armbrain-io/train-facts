@@ -671,6 +671,7 @@ EXTRA += [
     ("Belgium, Portugal and Switzerland", "1970", "1999", "rail passengers, goods by kind and tonne-kilometres from European statistics with an open licence, missing decades"),
     ("Mexico", "1965", "2010", "railway freight by product, passengers, revenue, fares and pay from national statistics office historical series, thin decades"),
     ("Spain", "1990", "2025", "railway passengers, goods, revenue, costs, fares and pay from national statistics and government transport reports, thin decades"),
+    ("Canada", "1890", "1900", "railway traffic by kind of freight, receipts, expenses, rates, pay and everyday prices from Canadian year books and government reports, a thin decade"),
 ]
 
 for r, a, b, sc in EXTRA:
