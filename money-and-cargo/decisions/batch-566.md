@@ -33,3 +33,6 @@ Source: the same 1844 handbook as batch 565 (archive.org item bub_gb_StFRAAAAcAA
 ## Gaps
 
 - No goods by kind were found on these pages. No site blocked the work.
+
+## After the check
+- 144 records kept, none removed. The game note no longer gives causes for the Berlin-Potsdam swings (they sit on a page no row cites). `tools/build.py` must not be rerun for this batch from the old data file.
