@@ -11,3 +11,6 @@
 - Price ranges: a fixed price was used where one is printed; ranges are only in summaries.
 - No site refused access. One archive.org search address was too long for the fetch tool and was not retried.
 - Gaps: a word search of the guide for "luggage" gave no railway baggage charge, so there are no baggage rows. Fare tables for Jamaica, Trinidad, Cuba and other places in the same guide were not opened; see leads-596.csv.
+
+## After the check
+- 90 records kept, none removed, none changed. `tools/build.py` must not be rerun for this batch from the old data file.
