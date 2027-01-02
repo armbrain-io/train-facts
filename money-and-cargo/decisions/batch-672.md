@@ -19,3 +19,6 @@
 ## Gaps
 - Research stopped at the token limit with 70 records, below the 80 to 130 asked for. Leaves n341, n349, n370 and n372 are unread (see leads-672.csv).
 - No site refused access.
+
+## After the check
+- 70 records kept, none removed; 3 summaries fixed. `tools/build.py` must not be rerun for this batch from the old data file.
