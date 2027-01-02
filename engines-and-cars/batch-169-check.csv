@@ -1,0 +1,37 @@
+id,field,old value,new value,reason
+RS-169-001,summary,"A two-axle first and second class trailer ordered from the Germain works in November 1903. About 80 were built for city service, and No. 1836 is kept at Schepdaal.","A two-axle first and second class trailer ordered from the Germain works in November 1903. About 80 were built for city service, and No. 1836 was in the Schepdaal museum collection in 2013.","source text is dated 2013, so present tense not supported"
+RS-169-003,summary,"A Cureghem type bogie trailer built in 1952 by the vicinal railway's own Cureghem works. No. 9497, formerly 19594, is kept at Schepdaal.","A Cureghem type bogie trailer built in 1952 by the vicinal railway's own Cureghem works. No. 9497, formerly 19594, was in the Schepdaal museum collection in 2013.","source text is dated 2013, so present tense not supported"
+RS-169-004,summary,A Destelbergen type bogie trailer built in 1953 by the vicinal railway's own Destelbergen works. No. 9538 belongs to the Schepdaal collection.,A Destelbergen type bogie trailer built in 1953 by the vicinal railway's own Destelbergen works. No. 9538 was in the Schepdaal museum collection in 2013.,"source text is dated 2013, so present tense not supported"
+RS-169-005,summary,A Wemmel type trailer built in 1910 by Usine de Braine-le-Comte. No. 11620 is kept at Schepdaal.,A Wemmel type trailer built in 1910 by Usine de Braine-le-Comte. No. 11620 was in the Schepdaal museum collection in 2013.,"source text is dated 2013, so present tense not supported"
+RS-169-006,summary,A standard type bogie trailer built in 1932 by the maker Energie. No. 19219 is kept at Schepdaal.,A standard type bogie trailer built in 1932 by the maker Energie. No. 19219 was in the Schepdaal museum collection in 2013.,"source text is dated 2013, so present tense not supported"
+RS-169-007,summary,Built in 1896-1897 by Ateliers Métallurgiques de Nivelles and adapted as a royal carriage for King Leopold II. It went back to ordinary coast service until 1956 and is kept at Schepdaal.,"Built in 1896-1897 by Ateliers Métallurgiques de Nivelles and adapted as a royal carriage for King Leopold II. It went back to ordinary coast service until 1956, and was in the Schepdaal museum collection in 2013.","source text is dated 2013, so present tense not supported"
+RS-169-011,summary,A standard-gauge two-axle first and second class carriage built in 1894 by Verhaegen of Mechelen. It was last used in 1949 and is kept at Schepdaal.,A standard-gauge two-axle first and second class carriage built in 1894 by Verhaegen of Mechelen. It was last used in 1949 and was in the Schepdaal museum collection in 2013.,"source text is dated 2013, so present tense not supported"
+RS-169-012,summary,"A standard-gauge two-axle carriage of 1894 with a luggage section, built at the Germain works. C 2000 is kept at Schepdaal.","A standard-gauge two-axle carriage of 1894 with a luggage section, built at the Germain works. C 2000 was in the Schepdaal museum collection in 2013.","source text is dated 2013, so present tense not supported"
+RS-169-001,other_names,SNCV remorque 1836,,name not on the source page
+RS-169-002,other_names,baladeuse,,name not on the source page
+RS-169-003,other_names,type Kuregem,,name not on the source page
+RS-169-006,other_names,type standard,,name not on the source page
+RS-169-008,name (fact added),,Teck type,type name had no fact
+RS-169-009,wheel_arrangement,,two axles,stated on page
+RS-169-009,wheel_arrangement (fact added),,two axles,stated on page
+RS-169-013,retired (exact_quote),Toutes ont été récupérées par le CFBS en 1971/72 lors de la fin du service public sur le réseau.,Toutes ont été récupérées par le CFBS en 1971/72 lors de la fin du service public sur le réseau,"page has a comma, not a full stop"
+RS-169-017,survivors_today (exact_quote),"Après une remise en état longue et soigneuse, la voiture-salon reprend du service en 1988.","Après une remise en état longue et soigneuse, la voiture-salon reprend du service en 1988",page sentence continues after 1988
+RS-169-013,first_built,1921,1921 (railway); 1923 for BC 10501 (heritage notice),row gave only one of two conflicting dates
+RS-169-015,survivors_today (fact added),,No. 5 returned to service in 2002,2002 had no fact
+RS-169-019,first_built,1896 (line in service 11 August 1896),1896,"11 August 1896 is the opening date of the line, not of the carriage; the notice gives 1896 as year made"
+RS-169-019,first_built (value),1896 (line in service 11 August 1896),1896,"11 August 1896 is the opening date of the line, not of the carriage; the notice gives 1896 as year made"
+RS-169-019,first_built (exact_quote),mise en service le 11 août 1896,1896,"11 August 1896 is the opening date of the line, not of the carriage; the notice gives 1896 as year made"
+RS-169-019,first_built (english_translation),put into service on 11 August 1896,1896,"11 August 1896 is the opening date of the line, not of the carriage; the notice gives 1896 as year made"
+RS-169-019,summary,"A metre-gauge carriage with equal first and second class compartments and 26 seats, built by Carel Frères for the Challans to Fromentine tramway of 1896. It is 6.70 m long overall, and only the body survives.","A metre-gauge carriage with equal first and second class compartments and 26 seats, built in 1896 by Carel Frères for the Challans to Fromentine tramway. It is 6.70 m long overall, and only the body survives.",follows corrected date
+RS-169-019,name (exact_quote),Deux compartiments de dimensions égales (1ère et 2ème classe),caisse de voiture à voyageurs AB 1 ou 2 Tramways de Challans à Fromentine puis Tramways de la Vendée,notice title is the better source for the name
+RS-169-019,name (english_translation),Two compartments of equal size (1st and 2nd class),"body of passenger carriage AB 1 or 2, Challans to Fromentine tramways, later Vendée tramways",notice title is the better source for the name
+RS-169-019,survivors_today (fact added),,"at Mayet, Sarthe",location had no fact
+RS-169-019,retired,1949 (service suspended 31 December 1949),line service suspended 31 December 1949,date is for the line
+RS-169-019,retired (value),1949 (service suspended 31 December 1949),line service suspended 31 December 1949,date is for the line
+RS-169-020,first_built,1907 (put into service),first quarter of the 20th century (line opened 1907),1907 is when the line opened; the notice dates the carriage only to the first quarter of the 20th century
+RS-169-020,first_built (value),1907 (put into service),line opened 1907,1907 is when the line opened; the notice dates the carriage only to the first quarter of the 20th century
+RS-169-020,first_built (fact added),,first quarter of the 20th century,1907 is when the line opened; the notice dates the carriage only to the first quarter of the 20th century
+RS-169-020,retired,1934,1934 (line worked until),date appears to be for the line
+RS-169-020,retired (value),1934,1934 (line worked until),date appears to be for the line
+RS-169-020,survivors_today (fact added),,listed at Butry-sur-Oise,location had no fact
+RS-169-022,first_built,"1884 model; B 36 built 1896, B 73 built 1897",1896 (B 36) and 1897 (B 73); 1884 model,build dates put before the model year

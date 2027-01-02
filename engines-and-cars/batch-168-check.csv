@@ -1,0 +1,39 @@
+id,field,old value,new value,reason
+RS-168-001,name quote,"Sau 5 năm đóng mới, 13 toa tàu hạng sang mà Tập đoàn Jinxin đầu tư vẫn chưa thể khai thác","Sau 5 năm đóng mới, 13 toa tàu hạng sang",quote cut to words seen on the page
+RS-168-001,first_built quote,"Sau 5 năm đóng mới, 13 toa tàu hạng sang mà Tập đoàn Jinxin đầu tư vẫn chưa thể khai thác","Sau 5 năm đóng mới, 13 toa tàu hạng sang",quote cut to words seen on the page
+RS-168-001,summary,"Two Vietnamese works, Gia Lâm and Dĩ An, assembled these 13 luxury coaches paid for by China's Jinxin Group. In November 2023, five years after they were built, they still had no licence to run.","Two Vietnamese works, Gia Lâm and Dĩ An, assembled these 13 luxury coaches for China's Jinxin Group. In November 2023, five years after they were built, they still had no licence to run.",wording
+RS-168-003,first_built quote,"Đầu tháng 1/2025, ngành đường sắt Việt Nam sẽ đón nhận một làn gió mới.","Đầu tháng 1/2025, ngành đường sắt Việt Nam sẽ đón nhận một làn gió mới với sự ra mắt của đoàn tàu SE61/62",longer quote that names the train
+RS-168-004,summary,"Vietnam's railways presented a long-distance train with a command coach on 29 May 2026. The coach has a meeting room with 20 seats, in a train of six special-purpose coaches.","Vietnam's railways presented a special-service train with a command coach on 29 May 2026. The coach has a meeting room with 20 seats, in a train of six special-purpose coaches.","chuyên xa means special-service train, not long-distance"
+RS-168-006,what_it_pulled,made to look like the steam train of the Da Lat-Thap Cham route,tourist service at Da Lat station; they recreate the steam train of the Da Lat-Thap Cham route in the 1930s,old value gave no duty; decade was missing from facts
+RS-168-006,what_it_pulled (fact),made to look like the steam train of the Da Lat-Thap Cham route,tourist service at Da Lat station; they recreate the steam train of the Da Lat-Thap Cham route in the 1930s,old value gave no duty; decade was missing from facts
+RS-168-006,what_it_pulled quote,used to run on the Da Lat-Thap Cham route,used to run on the Da Lat-Thap Cham route in the 1930s,old value gave no duty; decade was missing from facts
+RS-168-008,what_it_pulled,"Tourist Train express, first run 18 June 1961","Tourist Train (觀光號), first run 18 June 1961",express not in the quote
+RS-168-008,what_it_pulled (fact),"Tourist Train express, first run 18 June 1961","Tourist Train (觀光號), first run 18 June 1961",express not in the quote
+RS-168-008,tags,express;preserved,passenger;preserved,no quote says express
+RS-168-008,survivors_today quote,今年3月再完成另一輛莒光號餐車改造車SP32773號，回復成1970年代觀光號白底紅色啞鈴形塗裝,回復成1970年代觀光號白底紅色啞鈴形塗裝，車籍為DC32751號的觀光號餐車,quote shows the restored car number
+RS-168-008,summary,"Dining car DC32751 belonged to Taiwan's Tourist Train, the express that first ran on 18 June 1961. It was later numbered SP32773, and the railway museum has restored it to its 1970s look.","Dining car DC32751 stands for Taiwan's Tourist Train, which first ran on 18 June 1961. It has been restored to its 1970s look from car SP32773, a converted Chu-Kuang dining car.",page does not say it was later renumbered
+RS-168-008,survivors_today (fact),,second quote for SP32773,supports summary
+RS-168-009,retired,"2020; this source says 22 March; last blue train on the 22nd, in December 2020 by the news report",2020: 22 December by a news report of that day; 22 March by trafficnews.jp,clearer statement of the conflict
+RS-168-009,retired (fact),2020; this source says 22 March,"22 March 2020, by this source",state the date as printed
+RS-168-009,retired (fact),"last blue train on the 22nd, in December 2020 by the news report",last blue train on 22 December 2020,report is dated 22 December 2020
+RS-168-009,summary,"The Japanese-built 35SPK32700 was one of Taiwan's old blue coaches and resembled Japan's Suha 44. It ended its regular work on ordinary trains of the South Link Line, where the last blue train ran in 2020.","The Japanese-built 35SPK32700 was one of Taiwan's old blue coaches and resembled Japan's Suha 44. It ended its work on ordinary trains of the South Link Line in 2020, on 22 December by a news report of that day but on 22 March by a Japanese magazine.",mentions the disagreement
+RS-168-010,first_built,2015 (service from 5 February),2015 (service set to start on 5 February),"sources are from January 2015, before the start"
+RS-168-010,first_built (fact),2015 (service from 5 February),2015 (service set to start on 5 February),"sources are from January 2015, before the start"
+RS-168-010,first_built quote,오는 29일 서울역 개통행사 후 다음달 5일부터 운행한다고,다음달 5일부터 운행한다고,"sources are from January 2015, before the start"
+RS-168-010,country quote,오는 29일 서울역 개통행사 후 다음달 5일부터 운행한다고,다음달 5일부터 운행한다고,quote cut to words seen
+RS-168-010,capacity quote,우선 1량이 9개의 온돌마루실로 구성돼 있다.,9개의 온돌마루실로 구성돼 있다,quote cut to words seen
+RS-168-010,country quote,fnnews.com,koreajoongangdaily.com,quote that shows the country
+RS-168-011,country quote,阿里山林鐵舊車廂換新裝,阿里山林鐵通車111週年慶 改裝栩悅號亮相,"replaced by the page title, seen word for word"
+RS-168-011,railroad quote,阿里山林鐵舊車廂換新裝,阿里山林鐵通車111週年慶 改裝栩悅號亮相,"replaced by the page title, seen word for word"
+RS-168-011,first_built quote,2023年12月20、21日,已於2023年12月20、21日試車完成,quote now names the test runs
+RS-168-011,summary,"The Alishan Forest Railway's Vivid Express cars are older forest railway cars refitted with large clear windows. Test runs took place on 20 and 21 December 2023, and a magazine gives 60 seats.","The Alishan Forest Railway's Vivid Express cars are older forest railway cars refitted by designers and vehicle makers. Test runs took place on 20 and 21 December 2023, and a magazine gives 60 seats.",large windows had no fact
+RS-168-012,railroad,,Federated Malay States Railways,railway named on the source page (route map caption)
+RS-168-013,railroad,,Federated Malay States Railways,railway named on the source page (route map caption)
+RS-168-012,what_it_pulled,express trains; a parlour car joined the morning express at Kuala Lumpur,express trains between Singapore and Kuala Lumpur; a parlour car joined the morning express from Penang at Kuala Lumpur,caption names the route
+RS-168-012,what_it_pulled (fact),express trains; a parlour car joined the morning express at Kuala Lumpur,a parlour car joined the morning express from Penang at Kuala Lumpur,match row
+RS-168-012,capacity,,"arm-chairs, with a refreshment bar at the end of the coach",supports the summary
+RS-168-012,summary,These buffet parlour cars had armchairs and a refreshment bar at one end. They ran in express trains in Malaya.,These buffet parlour cars had armchairs and a refreshment bar at the end of the coach. They ran in express trains between Singapore and Kuala Lumpur.,matches the caption
+RS-168-013,name quote,"the cars are divided into compartments, each of which contains one lower and one upper berth",The charge for a first-class sleeping berth is 4s. 8d.,quote that says first-class
+RS-168-014,first_built,,1946 (train ran),date sentence now seen word for word
+RS-168-014,what_it_pulled,,train on the Gyeongbu Line,seen word for word on the page
+RS-168-014,summary,The Joseon Haebangja-ho train used passenger cars made by Korean engineers at the Yeongdeungpo Workshop. The article calls them the first ones made by their hands.,The Joseon Haebangja-ho ran on the Gyeongbu Line in 1946 with passenger cars made by Korean engineers at the Yeongdeungpo Workshop. The article calls them the first ones made by their hands.,year and line added
