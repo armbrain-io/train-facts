@@ -665,6 +665,7 @@ EXTRA += [
     ("Egypt", "1895", "1929", "railway fares by class and route, inn, food, cab and guide prices from period guidebooks"),
     ("Britain", "2000", "2026", "rail freight by commodity, passenger journeys, fares income, industry costs and fare changes from the rail regulator's open statistics, thin decades"),
     ("Netherlands, Switzerland and Belgium", "1940", "2025", "railway traffic, cargo, revenue, fares and pay from national statistics offices with open licences, thin decades"),
+    ("United States", "1960", "2025", "average freight revenue per ton-mile, passenger fares, employee pay, fuel prices and traffic from federal transportation statistics, thin decades"),
 ]
 
 for r, a, b, sc in EXTRA:

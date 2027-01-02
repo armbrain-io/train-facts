@@ -16,7 +16,7 @@
 ## Money left out
 
 - Passenger revenue is labelled million euros, for years when the guilder was in use. From 1963 to 1996, in every year with figures except 1978, the domestic and international parts add up to about 2.2 times the printed total. In 1978 and 1997 they match (1997 within 1 million).
-- The source does not explain this. Only the 1997 total is recorded, with a warning. The other printed figures are quoted in the summaries, not entered as revenue.
+- The source does not explain this. No revenue is recorded. The check removed the 1997 total (1,026) because it jumps from 441 in 1996 while the parts barely move, so it is not on the same basis. The printed figures are quoted in the summaries.
 - 1978 and 1979 print the same two parts (314 and 34), so 1978 was not recorded either.
 
 ## Totals checked
@@ -34,3 +34,6 @@
 - Switzerland: no rows. Historical Statistics of Switzerland (hsso.ch) is under a non-commercial, share-alike licence, so its tables were not used. Its home page and one table page were opened by WebFetch to read the licence and contents. The Federal Statistical Office is on admin.ch, which is banned here.
 - Belgium: no rows. Statbel was not searched: the reading budget ran out on the Dutch table.
 - No fares, pay or operating costs were found in the columns read.
+
+## After the check
+- 122 records kept, none removed; the 1997 passenger revenue figure was taken out. `tools/build.py` must not be rerun for this batch from the old data file.
