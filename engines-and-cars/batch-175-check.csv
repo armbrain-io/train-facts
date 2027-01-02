@@ -1,1 +1,71 @@
 id,field,old value,new value,reason
+RS-175-001,wheel_arrangement (new fact),,4 wheels,row value had no fact for the four wheels
+RS-175-001,tags,passenger,,no fact supports it
+RS-175-001,summary,"Campbell, Whittier and Co. built the Hero for the Mount Washington railway in 1866 to Sylvester Marsh's design, with an upright boiler and a geared front axle. Wrecked in 1929 and put back together, it is displayed at the Base Station.","Campbell, Whittier and Co. built the Hero for the Mount Washington railway to Sylvester Marsh's design, and it was delivered in 1866 with a geared front axle. Wrecked in 1929 and put back together, it is displayed at the Base Station.",upright boiler is in no fact; 1866 is the delivery year
+RS-175-002,kind fact exact_quote,New Hampshire manufacturers furnished several of the locomotives used in the early operations of the railway.,"Then, as now, steam powered the mountain ascent.",quote did not show steam
+RS-175-002,tags,passenger,,no fact supports it
+RS-175-002,summary,"Walter Aiken's shop in Franklin built four-wheeled rack engines for the Mount Washington line, listed for 1869 and 1870 in a 1935 roster. An early account says the second and third engines climbed the peak in one and a quarter hours with water stops.","Walter Aiken's shop in Franklin built four-wheeled engines for the Mount Washington line, listed for 1869 and 1870 in a 1935 roster. An account dated 1868 already describes the second and third engines, climbing the peak in one and a quarter hours with water stops, so the sources disagree on dates.",mention the date disagreement
+RS-175-003,record,Green Mountain Railway engines Nos. 1 and 2,,"Same type as RS-080-024: the journal says the engine was built to the same specifications as recent Mount Washington engines by the same maker, and both became that railway's Nos. 4 and 5 in 1895, already inside that record's Manchester-built class."
+RS-175-004,first_built,,1890 (delivered),literal sentence found on the operator page
+RS-175-004,first_built (new fact),,1890 (delivered),added from opened page
+RS-175-004,name fact exact_quote,The three original steam engines were ordered from the Baldwin Locomotive Works,"Number 4 was a Vauclain compound (the first three were simple), and measured 9"" x 15"" x 22"".",quote shows simple engines
+RS-175-004,wheel_arrangement,"three axles: two forward axles rigid, rear axle on a radius bar; triple cog wheels","three axles: two forward axles rigid, rear axle on a radius bar; three double cog wheels",source says three double pinions
+RS-175-004,wheel_arrangement fact value,"three axles: two forward axles rigid, rear axle on a radius bar; triple cog wheels",three axles,each part gets its own quote
+RS-175-004,wheel_arrangement (new fact),,"two forward axles rigid, rear axle on a radius bar",added from opened page
+RS-175-004,wheel_arrangement (new fact),,three double cog wheels,added from opened page
+RS-175-004,what_it_pulled (new fact),,passenger trains with 150 seats for the first three trains in 1891,supports passenger tag
+RS-175-004,what_it_pulled,designed to push two cars weighing 21 tons,designed to push two cars weighing 21 tons; the first three steam trains of 1891 had 150 seats,supports passenger tag
+RS-175-004,survivors_today,"No. 2 on display in downtown Manitou Springs, after the redesign (checked 2027-01-02)",No. 2 on display in downtown Manitou Springs (checked 2027-01-02),page does not say it was redesigned
+RS-175-004,survivors_today fact value,"No. 2 on display in downtown Manitou Springs, after the redesign (checked 2027-01-02)",No. 2 on display in downtown Manitou Springs (checked 2027-01-02),same
+RS-175-004,tags,,preserved,supported by a fact
+RS-175-004,tags,,standard-gauge,supported by a fact
+RS-175-004,summary,Baldwin supplied three simple rack engines of 26 tons to the Pikes Peak railway. They could not do the work they were designed for and went back to the factory for redesign after No. 4 arrived.,Baldwin delivered three simple rack engines of 26 tons to the Pikes Peak railway in 1890. They could not do the work they were designed for and went back to the factory for redesign after No. 4 arrived.,delivery year added
+RS-175-005,name fact exact_quote,"In 1901, locomotive No. 5 was added and was of the same design as No. 4","Number 4 was a Vauclain compound (the first three were simple), and measured 9"" x 15"" x 22"".",quote shows the compound type
+RS-175-005,kind fact exact_quote,"In addition, the engine had a steam brake, controlled by the engineer,",A total of six locomotives were in use during the steam era,brake quote may refer to another engine
+RS-175-005,kind fact source_link,https://www.asme.org/wwwasmeorg/media/ResourceFiles/AboutASME/Who%20We%20Are/Engineering%20History/Landmarks/16-Manitou-and-Pikes-Peak-Cog-Railway.pdf,https://www.cograilway.com/about-us/cog-history/,brake quote may refer to another engine
+RS-175-005,kind fact source_type,engineering society landmark booklet,operator,brake quote may refer to another engine
+RS-175-005,tags,passenger,,no fact supports it
+RS-175-005,tags,,standard-gauge,supported by a fact
+RS-175-006,survivors_today,No. 1068 belongs to the Brünig-Dampfbahn and was renovated by 2022 (checked 2027-01-02),"No. 1068 belongs to the Brünig-Dampfbahn and was renovated by 2022; No. 1063 stands cut open in the Verkehrshaus, Lucerne (checked 2027-01-02)",second survivor stated by a cited page
+RS-175-006,survivors_today (new fact),,"No. 1063 stands cut open in the Verkehrshaus, Lucerne (2022 article, checked 2027-01-02)",added from opened page
+RS-175-006,retired fact exact_quote,wurde zusammen mit den anderen übriggebliebenen Dampflokomotiven am 15. September 1965 ausrangiert.,und zusammen mit den anderen übriggebliebenen Dampflokomotiven am 15. September 1965 ausrangiert.,literal wording
+RS-175-006,retired fact english_translation,was withdrawn together with the other remaining steam locomotives on 15 September 1965.,and withdrawn together with the other remaining steam locomotives on 15 September 1965.,literal wording
+RS-175-007,railroad fact source_link,https://jungfrau.ch/en-gb/schynige-platte/steam-trips,https://www.jungfrau.ch/en-gb/corporate/jungfrau-railways/berner-oberland-bahnen-ag/schynige-platte-railway/,old page does not name the railway; re-sourced to the operator company page
+RS-175-007,railroad fact exact_quote,the steam locomotive H 2/3 5 is not particularly fast,The Schynige Platte Railway (SPB) travels from Wilderswil up to the Schynige Platte.,old page does not name the railway; re-sourced to the operator company page
+RS-175-007,country fact source_link,https://jungfrau.ch/en-gb/schynige-platte/steam-trips,https://www.jungfrau.ch/en-gb/corporate/jungfrau-railways/berner-oberland-bahnen-ag/schynige-platte-railway/,quote names the Swiss places
+RS-175-007,country fact exact_quote,the steam locomotive H 2/3 5 is not particularly fast,The Schynige Platte Railway (SPB) travels from Wilderswil up to the Schynige Platte.,quote names the Swiss places
+RS-175-007,survivors_today fact exact_quote,"The locomotive takes things at a comfortable pace,",the ride on the steam train only takes place four times per summer,quote shows the trips
+RS-175-007,track_gauge,,800 mm,on the operator page
+RS-175-007,track_gauge (new fact),,800 mm,added from opened page
+RS-175-007,replaced_by,,electric locomotives (from 1914),on the operator page
+RS-175-007,replaced_by (new fact),,electric locomotives (from 1914),added from opened page
+RS-175-007,what_it_pulled,,pushes the cars up gradients of 25 percent at most,on the operator page; supports rack line
+RS-175-007,what_it_pulled (new fact),,pushes the cars up gradients of 25 percent at most,added from opened page
+RS-175-007,tags,,narrow-gauge,supported by a fact
+RS-175-007,summary,H 2/3 No. 5 is a steam engine of 1894 used for special trips on the Schynige Platte line. The trip up is run at a gentle pace.,"H 2/3 No. 5 is a steam engine of 1894 on the 800 mm gauge Schynige Platte Railway, where electric locomotives took over from 1914. It still runs steam trips from Wilderswil a few times each summer.",rewritten from sourced facts
+RS-175-008,kind fact exact_quote,It can be pulled by a diesel or steam locomotive.,"The Ferrovia Monte Generoso is inaugurated, which is initially used exclusively by a steam train",quote tied to the 1890 railway
+RS-175-008,country fact source_link,https://sammlung.verkehrshaus.ch/it/collection/item/133433,https://www.montegeneroso.ch/en/monte-generoso/history,maker name does not show the railway country
+RS-175-008,country fact source_type,museum,operator,maker name does not show the railway country
+RS-175-008,country fact exact_quote,der SLM Schweizerische Lokomotiv- und Maschinenfabrik.,one of Europe's oldest cog railways and the only one in the Canton of Ticino.,maker name does not show the railway country
+RS-175-008,country fact english_translation,of the SLM Swiss Locomotive and Machine Works.,,maker name does not show the railway country
+RS-175-008,tags,passenger,,no fact supports it
+RS-175-008,summary,"SLM built rack steam engines for the Monte Generoso railway, which opened in 1890. One 1890 engine still runs on special trains.","SLM built a rack steam engine, No. 1, of 1890 for the Monte Generoso railway. The railway says an 1890 engine still runs today.",opening year and special trains were in no fact
+RS-175-009,wheel_arrangement,2/3 (two driven axles of three),"B1, 2/3 (as printed by the museum)",axle explanation is not on the page
+RS-175-009,wheel_arrangement fact value,2/3 (two driven axles of three),"B1, 2/3 (as printed by the museum)",same
+RS-175-010,name,Schneebergbahn 999 (999.01 to 999.05),Schneebergbahn 999 steam rack engines (including 999.03 and 999.05),page does not print 999.01
+RS-175-010,name fact value,Schneebergbahn 999 (999.01 to 999.05),Schneebergbahn 999 steam rack engines (including 999.03 and 999.05),same
+RS-175-010,other_names,999.01 to 999.05,,not on the cited page
+RS-175-011,tags,passenger,,no fact supports it
+RS-175-011,why_replaced,an accident in 1958,followed an accident in 1958,"source says after, not because of"
+RS-175-011,why_replaced fact value,an accident in 1958,followed an accident in 1958,same
+RS-175-011,survivors_today (new fact),,No. 2 restored in 2005,2005 had no fact
+RS-175-012,first_built,,1883 (three acquired for the Drachenfelsbahn's opening),opening date read on the cited page
+RS-175-012,first_built (new fact),,1883 (three acquired for the Drachenfelsbahn's opening),added from opened page
+RS-175-012,summary,"The Drachenfelsbahn opened with three two-axle rack engines, and the neighbouring Petersbergbahn had two of the same design built by Esslingen in 1889. The Petersberg pair went out of use from about 1929.","The Drachenfelsbahn opened in 1883 with three two-axle rack engines, and the neighbouring Petersbergbahn had two of the same design built by Esslingen in 1889. The Petersberg pair went out of use from about 1929.",opening year added
+RS-175-013,record,Pilatusbahn steam rack railcar,,Duplicate of RS-153-008 (Pilatusbahn Bhm 1/2 steam rack railcar).
+RS-175-014,name fact source_link,https://www.fgc.cat/wp-content/uploads/2023/05/23.05.23-NP-BCIN-locomotores.pdf,https://govern.cat/govern/docs/2017/02/06/12/10/10faf65d-ce7b-49de-8266-37676a804143.pdf,quote shows the name
+RS-175-014,name fact source_type,operator press release,government press release,quote shows the name
+RS-175-014,name fact exact_quote,"La locomotora de vapor del cremallera MM4, propietat del Reial Automòbil Club de Catalunya (RACC) i construïda el 1892,","Va ser retirada del servei el 1956, quan feia poc que se li havia posat el número 4 i el nom Víctor Balaguer.",quote shows the name
+RS-175-014,name fact english_translation,"The rack steam locomotive MM4, owned by the Royal Automobile Club of Catalonia (RACC) and built in 1892,","It was withdrawn from service in 1956, shortly after being given the number 4 and the name Víctor Balaguer.",quote shows the name
+RS-175-010,whole record,Schneebergbahn 999 steam rack engines,,only source page returns 404; all 18 facts rested on it
+RS-175-001,wheel_arrangement,4 wheels; one pair of cylinders powering only the front axle through gears,4 wheels; one pair of cylinders powering only the front axle through gears,"quote in a PDF could not be checked word for word, so the fact is removed"
