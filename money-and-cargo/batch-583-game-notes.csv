@@ -1,0 +1,5 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Ireland,1840s,,,,"Early lines that live on passengers: in 1845 the Dublin and Drogheda took £30,758 from passengers and £5,729 from mails, merchandise and parcels.",ACCT-583-026,high
+Ireland,1850s,,,"The Industrial Exhibition in Dublin in 1853: the Dublin and Drogheda carried 641,303 passengers, against 497,395 in 1852. The almanac says the exhibition explains the higher expenses.",A big-show event that lifts passenger numbers and running costs for one year.,ACCT-583-033 ACCT-583-034,high
+Ireland,1870s,,,,"Three ticket classes: Waterford to Limerick cost 15s 3d, 11s 7d or 6s 5d in 1877. Return tickets cost less than two singles: first class Waterford to Kilkenny was 6s 4d, or 9s 6d return.",FARE-583-028 FARE-583-029 FARE-583-030 FARE-583-051 FARE-583-054,high
+Britain,1880s,,"Cattle for the Christmas market: 1,016 head went to London by the North British in December 1888, in six special trains.",,A Christmas beef rush that needs special trains and plenty of trucks.,SHIP-583-001 SHIP-583-002 SHIP-583-003,high
