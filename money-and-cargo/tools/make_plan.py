@@ -589,6 +589,7 @@ EXTRA += [
     ("Brazil", "1910", "1912", "more of the 1910 federal railway statistics: earnings, costs, cargo and average receipts by line"),
     ("Ireland and Scotland", "1845", "1890", "fares, freight rates, earnings, cargo, pay and everyday prices from period guidebooks, almanacs and railway surveys"),
     ("Britain", "1845", "1870", "company receipts, costs, fares, freight rates and cargo from the 1857 almanac, guides and railway year books"),
+    ("United Kingdom", "1870", "1895", "railway receipts, passengers, goods and everyday prices from later issues of the official Statistical Abstract"),
 ]
 
 for r, a, b, sc in EXTRA:

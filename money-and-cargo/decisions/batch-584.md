@@ -19,3 +19,6 @@
 ## Gaps
 - No fares, freight rates, wages or shipments. No railway figures before 1856.
 - No site refused access. One archive.org search address was turned down by the page reader for being too long; a shorter search replaced it.
+
+## After the check
+- 103 records kept, none removed. The title pages were opened by the check and confirm the years of both issues. `tools/build.py` must not be rerun for this batch from the old data file.
