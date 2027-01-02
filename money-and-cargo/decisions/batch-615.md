@@ -26,10 +26,13 @@
 ## Left out because a digit is broken on the scan
 
 - Belgium companies: goods income 1883.
-- Austria: passengers 1900, goods tons 1898.
-- Hungary: goods tons 1899.
-- Austria-Hungary: Mixed length 1879 and goods tons 1881; Austrian goods income 1891; Total income 1890 and 1891; Total working costs 1892.
+- Austria: passengers 1900, goods tons 1898, working costs 1898.
+- Hungary: goods tons 1899 and 1901.
+- Austria-Hungary: Mixed length 1879 and goods tons 1881; Hungarian passengers 1883; Austrian goods income 1891; Hungarian goods income 1892; Total income 1890 and 1891; Total working costs 1892.
 
 ## Gaps
 
 - Belgian companies 1885 and 1886, Spain 1890, 1891 and 1897 on, and Hungary 1888, 1889 and 1893 fall between these issues. Other issues would fill them.
+
+## After the check
+- 71 records kept, none removed; 4 figures with a broken digit emptied, 58 Belgian company quotes reworded. `tools/build.py` must not be rerun for this batch from the old data file.

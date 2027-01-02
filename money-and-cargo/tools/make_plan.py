@@ -620,6 +620,7 @@ EXTRA += [
     ("British colonies", "1881", "1900", "railway passengers, goods, receipts and costs by colony from later statistical abstracts for the colonial possessions"),
     ("Foreign countries with few rows", "1870", "1900", "railway miles, traffic, receipts and costs by country from the statistical abstract for foreign countries"),
     ("Belgium, Switzerland and South America", "1875", "1900", "railway miles, traffic, receipts and costs from further pages of the statistical abstracts for foreign countries"),
+    ("South Africa", "1870", "1900", "railway fares, freight charges, pay and everyday prices from period handbooks of the Cape, Natal and the republics"),
 ]
 
 for r, a, b, sc in EXTRA:
