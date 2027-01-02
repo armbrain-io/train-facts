@@ -1,8 +1,8 @@
-# Batch 501 - France, freight rates, 1850 to 1899
+# Batch 9001 - France, freight rates, 1850 to 1899
 
 378 rates, all French (398 before the check; 20 removed). 222 are dated: 212 in 1850-1877 and 10 road prices of 1834-1847. Of all 378, 212 have both ends filled in: 132 dated 1850-1899, 70 undated and 10 road prices before 1850. 209 of the 212 name two towns or regions; the other 3 have "any station" or several towns at one end.
 
-The batch was built in two passes. RATE-501-278 to 398 (121 rows) are a later top-up of railway rates: 93 dated 1852-1862 and 28 with no year (from a book of 1887), 52 with both ends named, 62 on the Paris-Lyon-Méditerranée or the companies that formed it.
+The batch was built in two passes. RATE-9001-278 to 398 (121 rows) are a later top-up of railway rates: 93 dated 1852-1862 and 28 with no year (from a book of 1887), 52 with both ends named, 62 on the Paris-Lyon-Méditerranée or the companies that formed it.
 
 ## Sources (all page scans on archive.org, read in the browser)
 
@@ -29,11 +29,11 @@ Added in the top-up:
 - "Du 30 au 31 mai" 1853 is read as 30 April to 31 May, because the row before ends on 29 April.
 - Rhône steamboats: every period of 1852 to 1854 is entered for the 1st class; only one high and one low period a year for the 2nd and 3rd.
 - The printed "averages" of the Rhône table are only midpoints between highest and lowest, so they were left out.
-- The coal gap 1850 to 1875 (Foville) is the difference between two average prices, not a price anyone charged. RATE-501-133 to 142 were removed in the check.
+- The coal gap 1850 to 1875 (Foville) is the difference between two average prices, not a price anyone charged. RATE-9001-133 to 142 were removed in the check.
 - Canal tolls of 1853 are the State's toll only, without the boatman's price.
 - Paris-Lyon-Méditerranée and Est rates from the reports of April 1860 are dated 1860, as the rates in force then, unless the page names another year.
 - Est prices from Paris to five cities are dated "1852-1859", as the heading prints. The last digits are faint but read as 1859 at full size; the report is of April 1860, and its text confirms the start in 1852.
-- RATE-501-371 to 398 come from Picard's price tables for the Paris-Lyon-Méditerranée, in a book of 1887. The tables have no year, so the year is empty. Another page of the same volume says that all the company's new tariffs got provisional approval in 1885, but no page says the tables show those tariffs. Only a selection of distances was entered.
+- RATE-9001-371 to 398 come from Picard's price tables for the Paris-Lyon-Méditerranée, in a book of 1887. The tables have no year, so the year is empty. Another page of the same volume says that all the company's new tariffs got provisional approval in 1885, but no page says the tables show those tariffs. Only a selection of distances was entered.
 - Monthly tariff lists print the day and month, not the year. The year comes from the same page or the next one.
 - Est, Orléans: "0,08 c." and the like are francs, as in Jacqmin.
 - 1862 rates come from a report of the Marseille chamber of commerce that sides with the Paris-Lyon-Méditerranée against the Midi. The figures may be picked to suit it.
@@ -93,13 +93,13 @@ Added in the top-up:
 Second-helper check, done on the page scans.
 
 - All 398 rows were checked against the page. Every page cited in the facts file was opened and read.
-- 62 rows were changed, 20 were removed. Every change is in batch-501-check.csv.
-- Removed: RATE-501-133 to 142 (the coal price gap, not a price for carriage), and RATE-501-075, 076, 079, 080, 083, 084, 087, 088, 091 and 092 (undated copies of the dated prices RATE-501-316 to 325; the 1868 book reprints the table of the 1860 Est report).
-- Year emptied on RATE-501-371 to 398: the tables print no year (see Choices).
-- Year added on ten road prices (RATE-501-073, 074, 077, 078, 081, 082, 085, 086, 089, 090): the 1860 Est report heads the same prices "Roulage de 1834 à 1847". They are from before 1850 and serve only as a comparison.
-- RATE-501-362 to 365: the 1 franc of handling is inside the price, not on top. Rate times distance plus 1 franc gives the printed total.
-- RATE-501-110: the page prints 9,70 for 1851, clear at full size, between 11,30 for 1845 and 7,65 for 1855. RATE-027-002 (7.70, from a 1911 yearbook) was not opened again, so the two sources still disagree.
+- 62 rows were changed, 20 were removed. Every change is in batch-9001-check.csv.
+- Removed: RATE-9001-133 to 142 (the coal price gap, not a price for carriage), and RATE-9001-075, 076, 079, 080, 083, 084, 087, 088, 091 and 092 (undated copies of the dated prices RATE-9001-316 to 325; the 1868 book reprints the table of the 1860 Est report).
+- Year emptied on RATE-9001-371 to 398: the tables print no year (see Choices).
+- Year added on ten road prices (RATE-9001-073, 074, 077, 078, 081, 082, 085, 086, 089, 090): the 1860 Est report heads the same prices "Roulage de 1834 à 1847". They are from before 1850 and serve only as a comparison.
+- RATE-9001-362 to 365: the 1 franc of handling is inside the price, not on top. Rate times distance plus 1 franc gives the printed total.
+- RATE-9001-110: the page prints 9,70 for 1851, clear at full size, between 11,30 for 1845 and 7,65 for 1855. RATE-027-002 (7.70, from a 1911 yearbook) was not opened again, so the two sources still disagree.
 - All rows for boats, ships, canals and road wagons say "not a railway" in the railroad field and name the road or water in the cargo field.
 - Small wording fixes in summaries; one translation finished; game notes corrected where they rested on removed rows, on the 1885 date or on the wrong book.
-- No amount was found wrong. Some digits are faint in the scan but readable: RATE-501-302 (6.88) and the heading year of RATE-501-316 to 325.
+- No amount was found wrong. Some digits are faint in the scan but readable: RATE-9001-302 (6.88) and the heading year of RATE-9001-316 to 325.
 - Could not verify: nothing left open among the rows kept.

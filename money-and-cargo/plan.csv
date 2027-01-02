@@ -28,10 +28,10 @@ batch,country_or_region,from_year,to_year,scope,run_order
 027,France,1830,1869,,40
 028,France,1870,1913,,6
 029,France,1914,2026,,53
-501,France,1850,1899,"Paris to the Sea: freight rates by cargo and route",500
-502,France,1850,1899,"Paris to the Sea: passenger fares and pay by job",501
-503,France,1852,1877,"Paris to the Sea: company results and traffic",502
-504,France,1850,1899,"Paris to the Sea: costs of building and running",503
+9001,France,1850,1899,"Paris to the Sea: freight rates by cargo and route",500
+9002,France,1850,1899,"Paris to the Sea: passenger fares and pay by job",501
+9003,France,1852,1877,"Paris to the Sea: company results and traffic",502
+9004,France,1850,1899,"Paris to the Sea: costs of building and running",503
 030,Germany,1835,1870,,10
 031,Germany,1871,1913,,39
 032,Germany,1914,2026,,54
