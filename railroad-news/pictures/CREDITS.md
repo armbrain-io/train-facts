@@ -26,6 +26,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Day & Son, London, Bibliothèque nationale de France, GED-1111, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Map_shewing_the_route_of_the_Galveston,_Houston_and_Henderson_rail-road._Texas_-_btv1b8440012c.jpg>
   - Saved as: files/01-028-P1 (stories 01-028, 01-037)
+- **Rand, McNally and Co. Map of the Houston and Texas Central Railway 1880 UTA.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Rand, McNally & Company, The University of Texas at Arlington Libraries Special Collections, via Wikimedia Commons, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Rand,_McNally_and_Co._Map_of_the_Houston_and_Texas_Central_Railway_1880_UTA.jpg>
+  - Saved as: files/01-032-P1 (stories 01-032, 01-038, 02-018, 02-025, 03-002, 03-003, 03-023)
 - **Galveston, Houston & Henderson (GH&H) Freight Depot -- Galveston.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Jim Evans
@@ -38,18 +44,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Asher & Adams, The University of Texas at Arlington Libraries Special Collections, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Asher_%26_Adams%27_Texas_(Eastern_Half)_1871_UTA.jpg>
   - Saved as: files/02-018-P1 (stories 02-018, 02-019, 02-023)
-- **Rand, McNally and Co. Map of the Houston and Texas Central Railway 1880 UTA.jpg**
-  - License: Public domain
-  - Rights holder: None (public domain)
-  - Credit line: Rand, McNally & Company, The University of Texas at Arlington Libraries Special Collections, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Rand,_McNally_and_Co._Map_of_the_Houston_and_Texas_Central_Railway_1880_UTA.jpg>
-  - Saved as: files/02-018-P2 (stories 02-018, 02-025)
 - **Rand, McNally and Co. Map of the Houston and Texas Central Railway 1880 UTA (Court House, Austin).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Rand, McNally and Company, University of Texas at Arlington Libraries, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Rand,_McNally_and_Co._Map_of_the_Houston_and_Texas_Central_Railway_1880_UTA_(Court_House,_Austin).jpg>
   - Saved as: files/02-019-P2 (stories 02-019, 02-022, 02-023)
+- **Asher & Adams' Texas (Eastern Half) 1871 UTA.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Asher & Adams, The University of Texas at Arlington Libraries Special Collections, via Wikimedia Commons, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Asher_%26_Adams'_Texas_(Eastern_Half)_1871_UTA.jpg>
+  - Saved as: files/02-020-P1 (stories 02-020)
 - **North-South Railway Connection, Denison, Texas.jpg**
   - License: CC0 1.0
   - Rights holder: None (public domain)
@@ -62,6 +68,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: S. H. Kress & Co. Courtesy of Special Collections, University of Houston Libraries, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Missouri-Kansas-Texas_Railroad_bridge_over_Red_River.jpg>
   - Saved as: files/02-024-P2 (stories 02-024)
+- **Sectional Map State of Texas Dallas and Tarrant Counties 1915 UTA.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Fred A. Jones and Bert Firmin, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Sectional_Map_State_of_Texas_Dallas_and_Tarrant_Counties_1915_UTA.jpg>
+  - Saved as: files/03-004-P1 (stories 03-004, 03-005, 04-008, 04-009)
 - **Texas and Pacific Passenger Station (10002148).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -79,7 +91,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (public domain)
   - Credit line: G. W. & C. B. Colton, The University of Texas at Arlington Libraries Special Collections, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:G._W._%26_C._B._Colton_%26_Co._True_Southern_Pacific_Railway_c._1881_UTA.jpg>
-  - Saved as: files/03-010-P1 (stories 03-010, 03-011, 03-013, 03-014)
+  - Saved as: files/03-010-P1 (stories 03-010, 03-011, 03-013, 03-014, 04-004, 04-005, 04-011, 05-003)
 - **SP 6053 E9A with Train 1, the Sunset, El Paso, TX on March 21, 1967 (32168106063).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -98,6 +110,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: William Henry Jackson, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Mexican_Central_Railway_train.jpg>
   - Saved as: files/03-017-P1 (stories 03-017, 70-021)
+- **Rusk Avenue looking north, Denison, Texas.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Union News Co. Courtesy of Special Collections, University of Houston Libraries, via Wikimedia Commons, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Rusk_Avenue_looking_north,_Denison,_Texas.jpg>
+  - Saved as: files/03-023-P2 (stories 03-023, 05-009)
 - **201, Fort Worth (20106804).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -152,12 +170,6 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Mistermckinney, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Historic_Downtown_McKinney.jpg>
   - Saved as: files/05-008-P1 (stories 05-008)
-- **Rusk Avenue looking north, Denison, Texas.jpg**
-  - License: Public domain
-  - Rights holder: None (public domain)
-  - Credit line: Union News Co. Courtesy of Special Collections, University of Houston Libraries, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Rusk_Avenue_looking_north,_Denison,_Texas.jpg>
-  - Saved as: files/05-009-P1 (stories 05-009)
 - **Denison July 2016 06 (The KATY Depot Event Center).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Michael Barera
@@ -284,18 +296,24 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Photog (Panoramio), CC BY 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Heartland_Flyer_at_Ardmore,_January_2003.jpg>
   - Saved as: files/08-012-P1 (stories 08-012)
+- **El Paso Ysleta Port of Entry.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Wbaron
+  - Credit line: Wbaron, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:El_Paso_Ysleta_Port_of_Entry.jpg>
+  - Saved as: files/08-013-P1 (stories 08-013)
 - **METRORail.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: judson (Flickr)
   - Credit line: judson (Flickr), CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:METRORail.jpg>
-  - Saved as: files/08-015-P1 (stories 08-015)
+  - Saved as: files/08-015-P1 (stories 08-015, 08-016)
 - **Houston Metro (40172983).jpg**
   - License: CC BY 2.0
   - Rights holder: Katherine Johnson
   - Credit line: Katherine Johnson, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Houston_Metro_(40172983).jpg>
-  - Saved as: files/08-015-P2 (stories 08-015)
+  - Saved as: files/08-015-P2 (stories 08-015, 08-016)
 - **UP844 - Flickr - pinemikey.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 2.0
   - Rights holder: Michael Martin
@@ -332,18 +350,54 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: David Rives, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Union_Pacific_Big_Boy_No._4014_in_Hearne,_Texas_-_October_2024_-_01.jpg>
   - Saved as: files/08-028-P1 (stories 08-028, 08-035)
+- **Wrecked railroad at Manassas Virginia.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: George Barnard, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Wrecked_railroad_at_Manassas_Virginia.jpg>
+  - Saved as: files/09-006-P1 (stories 09-006)
+- **Virginia, Manassas Junction - NARA - 533283.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: George N. Barnard, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Virginia,_Manassas_Junction_-_NARA_-_533283.jpg>
+  - Saved as: files/09-006-P2 (stories 09-006)
 - **Petersburg, Virginia (vicinity). Ruins of locomotive and railroad bridge across the Appomattox River LOC cwpb.01337.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Civil War Glass Negatives, Library of Congress, cwpb.01337, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Petersburg,_Virginia_(vicinity)._Ruins_of_locomotive_and_railroad_bridge_across_the_Appomattox_River_LOC_cwpb.01337.jpg>
   - Saved as: files/09-008-P1 (stories 09-008)
+- **Duffields Depot WV1.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Acroterion
+  - Credit line: Acroterion, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Duffields_Depot_WV1.jpg>
+  - Saved as: files/10-014-P1 (stories 10-014)
+- **Duffields Depot WV2.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Acroterion
+  - Credit line: Acroterion, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Duffields_Depot_WV2.jpg>
+  - Saved as: files/10-014-P2 (stories 10-014)
 - **Sankt Goarshausen, Bahnhof Nassauische Kleinbahn IMG 997.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 3.0
   - Rights holder: Motorpferd
   - Credit line: Motorpferd, CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Sankt_Goarshausen,_Bahnhof_Nassauische_Kleinbahn_IMG_997.jpg>
   - Saved as: files/100-013-P1 (stories 100-013)
+- **Debrecen vasutallomas.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Tanár
+  - Credit line: Tanár, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Debrecen_vasutallomas.jpg>
+  - Saved as: files/101-004-P1 (stories 101-004)
+- **Vasútállomás, 2016 Debrecen 0408 (28203972842).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: János Korom Dr.
+  - Credit line: János Korom Dr., CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Vas%C3%BAt%C3%A1llom%C3%A1s,_2016_Debrecen_0408_(28203972842).jpg>
+  - Saved as: files/101-004-P2 (stories 101-004)
 - **Bahnhof Falkenstein (Vogtl) Empfangsgebäude (2016).jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Aagnverglaser
@@ -356,6 +410,18 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Smiley.toerist, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Falkenstein_station_2024_6.jpg>
   - Saved as: files/101-005-P2 (stories 101-005)
+- **Schwerin Hauptbahnhof.JPG** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Busbahnhof
+  - Credit line: Busbahnhof, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Schwerin_Hauptbahnhof.JPG>
+  - Saved as: files/101-012-P1 (stories 101-012)
+- **Schwerin, Hauptbahnhof.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Jonas Rogowski
+  - Credit line: Jonas Rogowski, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Schwerin,_Hauptbahnhof.jpg>
+  - Saved as: files/101-012-P2 (stories 101-012)
 - **Bahnhof Volkmarsen.JPG** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Feuermond16
@@ -374,12 +440,78 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Peter Schmelzle, CC BY-SA 4.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:HN-sontheim-bottwartalbahn-br%C3%BCcke.JPG>
   - Saved as: files/102-015-P1 (stories 102-015)
+- **Bahnhof in Karlsruhe - LABW - Generallandesarchiv Karlsruhe S Thomas Kellner K 5, 42.jpg**
+  - License: CC BY 4.0
+  - Rights holder: Landesarchiv Baden-Württemberg
+  - Credit line: Landesarchiv Baden-Württemberg, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bahnhof_in_Karlsruhe_-_LABW_-_Generallandesarchiv_Karlsruhe_S_Thomas_Kellner_K_5,_42.jpg>
+  - Saved as: files/102-016-P1 (stories 102-016, 97-003)
+- **Der Eisenbahnhof in Carlsruhe - LABW - Generallandesarchiv Karlsruhe J-B Karlsruhe 175.jpeg**
+  - License: CC BY 4.0
+  - Rights holder: Ludwig Hoffmeister, Landesarchiv Baden-Württemberg
+  - Credit line: Ludwig Hoffmeister, Landesarchiv Baden-Württemberg, CC BY 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Der_Eisenbahnhof_in_Carlsruhe_-_LABW_-_Generallandesarchiv_Karlsruhe_J-B_Karlsruhe_175.jpeg>
+  - Saved as: files/102-016-P2 (stories 102-016, 97-003)
+- **Frankfurt Hauptbahnhof nach 1880.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Frankfurt_Hauptbahnhof_nach_1880.jpg>
+  - Saved as: files/102-017-P1 (stories 102-017)
+- **2004-08-02-8 OBERAMMERGAU-Bahnhof.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Jacquesverlaeken
+  - Credit line: Jacquesverlaeken, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:2004-08-02-8_OBERAMMERGAU-Bahnhof.jpg>
+  - Saved as: files/102-020-P1 (stories 102-020)
+- **Bahnhof Oberammergau-bjs110615-01.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Bjs
+  - Credit line: Bjs, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bahnhof_Oberammergau-bjs110615-01.jpg>
+  - Saved as: files/102-020-P2 (stories 102-020)
+- **Innsbruck, Südbahnhof mit Vereinigungsbrunnen.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: unknown, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Innsbruck,_S%C3%BCdbahnhof_mit_Vereinigungsbrunnen.jpg>
+  - Saved as: files/102-021-P1 (stories 102-021)
+- **Rottmann nach Pezolt Salzburg Bahnhof 1860.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Leopold Rottmann after Georg Pezolt, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Rottmann_nach_Pezolt_Salzburg_Bahnhof_1860.jpg>
+  - Saved as: files/102-024-P1 (stories 102-024, 50-025)
+- **Salzburg Hauptbahnhof (20190623 170409).jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Simon Legner
+  - Credit line: Simon Legner, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Salzburg_Hauptbahnhof_(20190623_170409).jpg>
+  - Saved as: files/102-024-P2 (stories 102-024, 50-025)
+- **KVG Signal Michelbach.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0 de
+  - Rights holder: MdE
+  - Credit line: MdE, CC BY-SA 3.0 de, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:KVG_Signal_Michelbach.jpg>
+  - Saved as: files/102-027-P1 (stories 102-027)
 - **Odenheim1896 Kopie.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Stricker, from Daniel Riechers, Von der Nebenbahn zur Stadtbahn, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Odenheim1896_Kopie.jpg>
   - Saved as: files/102-036-P1 (stories 102-036)
+- **Bahnhof Langlau.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0 de
+  - Rights holder: Manfred E. Fritsche
+  - Credit line: Manfred E. Fritsche, CC BY-SA 2.0 de, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bahnhof_Langlau.jpg>
+  - Saved as: files/102-037-P1 (stories 102-037)
+- **Langlau Bahnhof.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Sarus7345
+  - Credit line: Sarus7345, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Langlau_Bahnhof.jpg>
+  - Saved as: files/102-037-P2 (stories 102-037)
 - **Bv-gare-limone-piemonte1.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Remontees
@@ -410,6 +542,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Achille Mauri, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Ferrovia_Terni-Rieti-L%27Aquila_(1883)_-_stazione_di_Rieti.jpg>
   - Saved as: files/104-001-P2 (stories 104-001)
+- **Works at the St. Gotthard Tunnel, 1875 (Illustrirte Zeitung).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Jakob Adolf Honegger, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Works_at_the_St._Gotthard_Tunnel,_1875_(Illustrirte_Zeitung).jpg>
+  - Saved as: files/106-002-P1 (stories 106-002, 78-005)
 - **SBB Historic - F 111 00006 048 - Eroeffnungszug am 23 Mai 1882 in Bellinzona cropped.webp**
   - License: CC0 1.0
   - Rights holder: None (CC0)
@@ -451,13 +589,19 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Zarateman
   - Credit line: Zarateman, CC0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Redondela_-_Viaducto_de_Pontevedra_2.jpg>
-  - Saved as: files/107-001-P2 (stories 107-001)
+  - Saved as: files/107-001-P2 (stories 107-001, 107-003)
 - **Redondela, entrada del pueblo, Hauser y Menet, 1893.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
   - Credit line: Hauser y Menet, Biblioteca Nacional de España, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Redondela,_entrada_del_pueblo,_Hauser_y_Menet,_1893.jpg>
-  - Saved as: files/107-002-P1 (stories 107-002, 107-005)
+  - Saved as: files/107-002-P1 (stories 107-002, 107-003, 107-005)
+- **Estación trens Pontevedra.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Bene Riobó
+  - Credit line: Bene Riobó, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_trens_Pontevedra.jpg>
+  - Saved as: files/107-003-P3 (stories 107-003)
 - **Vilagarcia, Museo ferrocarril 23032010 02-01.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Lameiro
@@ -517,7 +661,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Enrique Íñiguez Rodríguez (Qoan)
   - Credit line: Enrique Íñiguez Rodríguez (Qoan), CC BY-SA 3.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Val%C3%A8ncia._Estaci%C3%B3_del_Grau.JPG>
-  - Saved as: files/107-021-P1 (stories 107-021)
+  - Saved as: files/107-021-P1 (stories 107-021, 107-023)
 - **Antigua estación del Norte (Valencia).jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -572,6 +716,12 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Courtesy of the Mississippi Department of Archives and History, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Grenada_Depot.jpg>
   - Saved as: files/11-012-P2 (stories 11-012)
+- **East-tennessee-bridge-burners-1861.jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: Harper's Weekly, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:East-tennessee-bridge-burners-1861.jpg>
+  - Saved as: files/11-018-P1 (stories 11-018)
 - **Paso del ferrocarril de Valparaíso a Santiago, por la ladera de un cerro pedregoso (Rowsell y Courret Hermanos, Valparaíso, Chile) HR.png**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -2047,7 +2197,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (public domain)
   - Credit line: NZASM collection, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:North-eastern_view_of_the_covered_platform_of_Park_Station_1897_-_NZASM_100.jpg>
-  - Saved as: files/168-012-P1 (stories 168-012)
+  - Saved as: files/168-012-P1 (stories 168-012, 88-011)
 - **Grand Central Terminal 1919.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -3038,6 +3188,72 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Ron Reiring, CC BY 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Topeka,_KS_Overland_Station_(511631948).jpg>
   - Saved as: files/188-037-P1 (stories 188-037)
+- **San Francisco Municipal Railway.Streetcar No 1.Ferry Building.San Francisco.CA.USA.9 10 2017.photo by Ms. Nikki Burgess.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Nikki Burgess
+  - Credit line: Nikki Burgess, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:San_Francisco_Municipal_Railway.Streetcar_No_1.Ferry_Building.San_Francisco.CA.USA.9_10_2017.photo_by_Ms._Nikki_Burgess.jpg>
+  - Saved as: files/189-001-P1 (stories 189-001)
+- **Lomita Railroad Museum.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 3.0
+  - Rights holder: Lomita
+  - Credit line: Lomita, CC BY-SA 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Lomita_Railroad_Museum.jpg>
+  - Saved as: files/189-004-P1 (stories 189-004)
+- **DSC 0534 Southern Pacific 1765.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Tracie Hall
+  - Credit line: Tracie Hall, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:DSC_0534_Southern_Pacific_1765.jpg>
+  - Saved as: files/189-004-P2 (stories 189-004)
+- **Old Greenport Station(from Platform).jpg**
+  - License: Public domain
+  - Rights holder: None (public domain)
+  - Credit line: DanTD, Public domain, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Old_Greenport_Station(from_Platform).jpg>
+  - Saved as: files/189-008-P1 (stories 189-008)
+- **Greenport LIRR Station - October 2024 - 01.jpg**
+  - License: CC0
+  - Rights holder: None (public domain)
+  - Credit line: LostplanetKD73, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Greenport_LIRR_Station_-_October_2024_-_01.jpg>
+  - Saved as: files/189-008-P2 (stories 189-008)
+- **Bay-coast-railroad-car-cape-charles.jpg**
+  - License: CC0
+  - Rights holder: None (public domain)
+  - Credit line: Wmtribe2015, CC0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Bay-coast-railroad-car-cape-charles.jpg>
+  - Saved as: files/189-012-P1 (stories 189-012)
+- **20211022 10 New York Central Museum, Elkhart, Indiana.jpg**
+  - License: CC BY 2.0
+  - Rights holder: David Wilson
+  - Credit line: David Wilson, CC BY 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:20211022_10_New_York_Central_Museum,_Elkhart,_Indiana.jpg>
+  - Saved as: files/189-017-P1 (stories 189-017, 189-019)
+- **3001 In Elkhart 2025.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: USRail1989
+  - Credit line: USRail1989, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:3001_In_Elkhart_2025.jpg>
+  - Saved as: files/189-019-P1 (stories 189-019)
+- **Galesburg Railroad Museum.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 2.0
+  - Rights holder: Peter Van den Bossche
+  - Credit line: Peter Van den Bossche, CC BY-SA 2.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Galesburg_Railroad_Museum.jpg>
+  - Saved as: files/189-020-P1 (stories 189-020)
+- **Memphis Central Station 2022a.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Antony-22
+  - Credit line: Antony-22, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Memphis_Central_Station_2022a.jpg>
+  - Saved as: files/189-023-P1 (stories 189-023)
+- **Central Station Memphis TN 2012-04-15 003.jpg**
+  - License: CC BY 3.0
+  - Rights holder: Thomas R Machnitzki
+  - Credit line: Thomas R Machnitzki, CC BY 3.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:Central_Station_Memphis_TN_2012-04-15_003.jpg>
+  - Saved as: files/189-023-P2 (stories 189-023)
 - **PSM V12 D284 The best friend 1830.jpg**
   - License: Public domain
   - Rights holder: None (public domain)
@@ -8972,18 +9188,6 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Unknown author, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Bahnhof_der_Kaiserin-Elisabeth-Bahn_-_Linz.jpg>
   - Saved as: files/50-024-P1 (stories 50-024)
-- **Rottmann nach Pezolt Salzburg Bahnhof 1860.jpg**
-  - License: Public domain
-  - Rights holder: Leopold Rottmann after Georg Pezolt
-  - Credit line: Leopold Rottmann after Georg Pezolt, Public domain, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Rottmann_nach_Pezolt_Salzburg_Bahnhof_1860.jpg>
-  - Saved as: files/50-025-P1 (stories 50-025)
-- **Salzburg Hauptbahnhof (20190623 170409).jpg** **SHARE-ALIKE**
-  - License: CC BY-SA 4.0
-  - Rights holder: Simon Legner
-  - Credit line: Simon Legner, CC BY-SA 4.0, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Salzburg_Hauptbahnhof_(20190623_170409).jpg>
-  - Saved as: files/50-025-P2 (stories 50-025)
 - **Bahnhof Brenner 20130830 EC.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Simon Legner
@@ -11846,12 +12050,6 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: Georg Specht, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:The_workers'_unrest_near_G%C3%B6schenen_at_the_St._Gotthard_Tunnel,_1875.jpg>
   - Saved as: files/78-005-P2 (stories 78-005)
-- **Works at the St. Gotthard Tunnel, 1875 (Illustrirte Zeitung).jpg**
-  - License: Public domain
-  - Rights holder: None (public domain)
-  - Credit line: Jakob Adolf Honegger, Public domain, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Works_at_the_St._Gotthard_Tunnel,_1875_(Illustrirte_Zeitung).jpg>
-  - Saved as: files/78-005-P3 (stories 78-005)
 - **Göschenen Tunnel CH-NB Photoglob-Wehrli EAD-WEHR-14767-B (cropped).webp**
   - License: Public domain
   - Rights holder: Artur Wehrli, Swiss National Library
@@ -12985,7 +13183,7 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: Mark Fischer
   - Credit line: Mark Fischer, CC BY-SA 2.0, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Bamako_Train_Station_-_Horizontal.jpg>
-  - Saved as: files/90-011-P1 (stories 90-011)
+  - Saved as: files/90-011-P1 (stories 90-011, 90-018)
 - **La gare de Thiès.jpg** **SHARE-ALIKE**
   - License: CC BY-SA 4.0
   - Rights holder: Babacar Dioum
@@ -12997,7 +13195,13 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Rights holder: None (public domain)
   - Credit line: François-Edmond Fortier, Public domain, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Thi%C3%A8s-La_Gare_(AOF).jpg>
-  - Saved as: files/90-016-P1 (stories 90-016)
+  - Saved as: files/90-016-P1 (stories 90-016, 90-017, 90-018)
+- **La gare de Thiès.jpg** **SHARE-ALIKE**
+  - License: CC BY-SA 4.0
+  - Rights holder: Babacar Dioum
+  - Credit line: Babacar Dioum, CC BY-SA 4.0, via Wikimedia Commons
+  - Page: <https://commons.wikimedia.org/wiki/File:La_gare_de_Thi%C3%A8s.jpg>
+  - Saved as: files/90-017-P2 (stories 90-017, 90-018)
 - **Articulated steam locomotive No 101 of Lagos Government Railway built by Hunslet Engine Co Ltd of Leeds in 1901.png**
   - License: Public domain
   - Rights holder: Unknown photographer
@@ -13130,18 +13334,6 @@ Every picture here is usable in the game. Show the credit line with CC BY and CC
   - Credit line: André Salles, Bibliothèque nationale de France, Société de Géographie, SG XXCM-892, via Wikimedia Commons
   - Page: <https://commons.wikimedia.org/wiki/File:Tonkin._Langson._Le_G(%C3%A9n%C3%A9ra)l_Sou_visitant_le_chemin_de_fer._A_la_gauche_du_G(%C3%A9n%C3%A9ra)l_Sou-_d%27abord_M._Bons_d%27Anty,_consul_%C3%A0_Lang-Tcheou,_ensuite_le_Cdt_Lyautey_-_(photogr.)_A._S(alles)_-_btv1b53181486t_(1_of_3).jpg>
   - Saved as: files/96-011-P3 (stories 96-011, 96-019)
-- **Der Eisenbahnhof in Carlsruhe - LABW - Generallandesarchiv Karlsruhe J-B Karlsruhe 175.jpeg**
-  - License: CC BY 4.0
-  - Rights holder: Ludwig Hoffmeister, Landesarchiv Baden-Württemberg
-  - Credit line: Ludwig Hoffmeister, Landesarchiv Baden-Württemberg, CC BY 4.0, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Der_Eisenbahnhof_in_Carlsruhe_-_LABW_-_Generallandesarchiv_Karlsruhe_J-B_Karlsruhe_175.jpeg>
-  - Saved as: files/97-003-P1 (stories 97-003)
-- **Bahnhof in Karlsruhe - LABW - Generallandesarchiv Karlsruhe S Thomas Kellner K 5, 42.jpg**
-  - License: CC BY 4.0
-  - Rights holder: Landesarchiv Baden-Württemberg
-  - Credit line: Landesarchiv Baden-Württemberg, CC BY 4.0, via Wikimedia Commons
-  - Page: <https://commons.wikimedia.org/wiki/File:Bahnhof_in_Karlsruhe_-_LABW_-_Generallandesarchiv_Karlsruhe_S_Thomas_Kellner_K_5,_42.jpg>
-  - Saved as: files/97-003-P2 (stories 97-003)
 - **Höllental, Hirschsprung- Ausblick durchs Fenster des fahrenden Salonwagens vom Führerstand - LABW - Staatsarchiv Freiburg W 134 Nr. 037023b.jpeg**
   - License: CC BY 4.0
   - Rights holder: Willy Pragher, Landesarchiv Baden-Württemberg
