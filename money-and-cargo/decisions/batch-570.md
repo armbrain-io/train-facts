@@ -23,3 +23,6 @@
 ## Gaps
 - No fares, freight rates, pay by job, fuel or everyday prices were found in the pages read; the research limit was reached. Grand Trunk and European and North American accounts are in the same book and were not read (see leads).
 - No site refused.
+
+## After the check
+- 108 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
