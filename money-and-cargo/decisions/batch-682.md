@@ -11,7 +11,7 @@
 - Where the guide prints a range for a hotel, each end is its own row and the item says which end it is.
 - Hotel letters R., L., A., B. and D. are read from the guide's key (n16). The key gives S. only as South and has no entry for pens. or déj., so those are kept as printed.
 - The preface (n11) says hotel charges and carriage fares generally have an upward tendency and calls its figures approximate.
-- Lauterbrunnen to Grindelwald over the Wengern-Alp: the fares 14 fr. 40 and 9 fr. are printed straight after the distance from Lauterbrunnen, and are recorded for that stretch. The line could also be read as the whole way from Interlaken. The circular tickets cost more than the direct fare plus these fares, which fits the first reading.
+- Fares 14 fr. 40 and 9 fr. to Grindelwald over the Wengern-Alp: the page does not establish whether they start at Interlaken or Lauterbrunnen, so the starting place and distance are empty (changed in the check).
 - The Rigi Sunday ticket does not say where it starts, so its places are empty.
 - Lucerne to Alpnach-Stad is 8½ miles on page 97 and 8 miles on page 128. Both are named in the rows.
 
@@ -23,3 +23,6 @@
 - Every price line used was read enlarged on the scan.
 - No freight rates, wages or company accounts are in the pages read. Murray's handbook was not opened.
 - No site refused the browser.
+
+## After the check
+- 104 records kept, none removed; 21 fixes, including two Wengern-Alp fares whose start point the page does not settle. `tools/build.py` must not be rerun for this batch from the old data file.
