@@ -659,6 +659,7 @@ EXTRA += [
     ("Siam (Thailand)", "1893", "1945", "railway fares, rates, traffic, receipts, costs, cargo and pay from government yearbooks, handbooks and consular reports, thin decades"),
     ("Burma (Myanmar)", "1898", "1945", "railway fares, rates, traffic, receipts, costs, cargo and pay from official administration reports, gazetteers and guidebooks, thin decades"),
     ("India", "1910", "1920", "railway earnings, working expenses, passengers, goods by commodity and rates by line from railway administration reports, a thin decade"),
+    ("India", "1911", "1912", "railway fuel costs by line, more goods by commodity and coaching traffic from the 1912 administration report, unused pages"),
 ]
 
 for r, a, b, sc in EXTRA:

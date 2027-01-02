@@ -10,3 +10,6 @@
 - Smudged figures were left out, not inferred from the totals. Rows with both figures smudged were dropped: coal for Nizam's and for Hingoli Branch and Hyderabad-Godavari Valley; raw cotton for both Bombay, Baroda and Central India lines.
 - Game notes: rupees a ton are our own division of the two printed figures.
 - Gaps: no passenger numbers, fares, average rates or other cargoes, and nothing after 1912. One search for a later report turned up only items whose year was not checked (see leads).
+
+## After the check
+- 111 records kept, none removed or changed. The coal tonnage gap of 50,000 is in the printed table itself: every figure reads clearly, so the rows stay and say the column does not add up. `tools/build.py` must not be rerun for this batch from the old data file.
