@@ -26,3 +26,6 @@
 
 - Items cu31924092555303 (Part IV, state regulation) and cu31924092554249 (Part V, taxation) are other parts of the same work and hold no rate tables that were looked at.
 - archive.org full-text search for this work failed with a server error, so pages were found from the table of contents.
+
+## After the check
+- 89 records kept, none removed; one conflicting figure added as a fact (RATE-603-046). `tools/build.py` must not be rerun for this batch (a fact was added by hand).

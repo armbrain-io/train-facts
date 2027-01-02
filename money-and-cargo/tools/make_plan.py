@@ -608,6 +608,7 @@ EXTRA += [
     ("Norway, Sweden and Denmark", "1870", "1914", "railway and steamer fares, baggage charges and everyday prices from period guidebooks"),
     ("Spain and Portugal", "1890", "1914", "railway fares, baggage charges and everyday prices from period guidebooks"),
     ("United States", "1862", "1902", "freight rates over time by cargo and route, from government reviews of freight tariffs"),
+    ("United States", "1860", "1902", "grain, cotton, lumber and other freight rates from the same government review, unread pages"),
 ]
 
 for r, a, b, sc in EXTRA:
