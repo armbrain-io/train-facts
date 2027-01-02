@@ -1,0 +1,115 @@
+id,country,railroad,year,fiscal_year_end,revenue,freight_revenue,passenger_revenue,operating_cost,net_result,currency,passengers_carried,freight_carried,route_length,summary
+ACCT-612-001,India,All railways open for traffic (British India),1870,,6213865,,,3367261,2846604,£ (as printed),18228887,,"4,833 miles","The railways of British India carried 18,228,887 passengers in 1870, season-ticket holders included. They took £6,213,865 and spent £3,367,261 on working them, leaving £2,846,604. The lines had cost £83,972,109 to build. The two issues disagree on the miles open at the end of the year: this one prints 4,833, a later one 4,775."
+ACCT-612-002,India,All railways open for traffic (British India),1871,,,,,,,,,,"5,077 miles","British India had 5,077 miles of railway open for traffic at the end of 1871."
+ACCT-612-003,India,All railways open for traffic (British India),1872,,,,,,,,,,"5,370 miles","British India had 5,370 miles of railway open for traffic at the end of 1872."
+ACCT-612-004,India,All railways open for traffic (British India),1873,,6742790,,,3557721,3185069,£ (as printed),22266080,,"5,702 miles","The railways of British India carried 22,266,080 passengers in 1873, season-ticket holders included. They took £6,742,790 and spent £3,557,721 on working them, leaving £3,185,069. The lines had cost £94,901,306 to build. The two issues disagree on the miles open at the end of the year: this one prints 5,702, a later one 5,695."
+ACCT-612-005,India,All railways open for traffic (British India),1874,,7788768,,,3831039,3957729,£ (as printed),24297879,,"6,192 miles","The railways of British India carried 24,297,879 passengers in 1874, season-ticket holders included. They took £7,788,768 and spent £3,831,039 on working them, leaving £3,957,729. The lines had cost £93,387,325 to build. The two issues disagree on the miles open at the end of the year: this one prints 6,192, a later one 6,277."
+ACCT-612-006,India,All railways open for traffic (British India),1875,,,,,,,,,,"6,519 miles","British India had 6,519 miles of railway open for traffic at the end of 1875."
+ACCT-612-007,India,All railways open for traffic (British India),1876,,,,,,,,,,"6,832 miles","British India had 6,832 miles of railway open for traffic at the end of 1876."
+ACCT-612-008,India,All railways open for traffic (British India),1877,,,,,,,,,,"7,324 miles","British India had 7,324 miles of railway open for traffic at the end of 1877."
+ACCT-612-009,India,All railways open for traffic (British India),1878,,,,,,,,,,"8,211 miles","British India had 8,211 miles of railway open for traffic at the end of 1878."
+ACCT-612-010,India,All railways open for traffic (British India),1879,,,,,,,,,,"8,484 miles","British India had 8,484 miles of railway open for traffic at the end of 1879."
+ACCT-612-011,India,All railways open for traffic (British India),1880,,,,,,,,,,"9,181 miles","British India had 9,181 miles of railway open for traffic at the end of 1880."
+ACCT-612-012,Ceylon,All railways open for traffic (Ceylon),1871,,,,,,,,,,74 miles,Ceylon had 74 miles of railway open for traffic at the end of 1871.
+ACCT-612-013,Ceylon,All railways open for traffic (Ceylon),1872,,,,,,,,,,82 miles,Ceylon had 82 miles of railway open for traffic at the end of 1872.
+ACCT-612-014,Ceylon,All railways open for traffic (Ceylon),1873,,,,,,,,,,82 miles,Ceylon had 82 miles of railway open for traffic at the end of 1873.
+ACCT-612-015,Ceylon,All railways open for traffic (Ceylon),1874,,,,,,,,,,82 miles,Ceylon had 82 miles of railway open for traffic at the end of 1874.
+ACCT-612-016,Ceylon,All railways open for traffic (Ceylon),1875,,,,,,,,,,91 miles,Ceylon had 91 miles of railway open for traffic at the end of 1875.
+ACCT-612-017,Ceylon,All railways open for traffic (Ceylon),1876,,,,,,,,,,95 miles,Ceylon had 95 miles of railway open for traffic at the end of 1876.
+ACCT-612-018,Ceylon,All railways open for traffic (Ceylon),1877,,,,,,,,,,111 miles,Ceylon had 111 miles of railway open for traffic at the end of 1877.
+ACCT-612-019,Ceylon,All railways open for traffic (Ceylon),1878,,,,,,,,,,112 miles,Ceylon had 112 miles of railway open for traffic at the end of 1878.
+ACCT-612-020,Ceylon,All railways open for traffic (Ceylon),1879,,,,,,,,,,119 miles,Ceylon had 119 miles of railway open for traffic at the end of 1879.
+ACCT-612-021,Ceylon,All railways open for traffic (Ceylon),1880,,,,,,,,,,136 miles,Ceylon had 136 miles of railway open for traffic at the end of 1880.
+ACCT-612-022,Mauritius,All railways open for traffic (Mauritius),1870,,,,,,,,,,66 miles,Mauritius had 66 miles of railway open for traffic at the end of 1870.
+ACCT-612-023,Mauritius,All railways open for traffic (Mauritius),1875,,,,,,,,,,66 miles,Mauritius had 66 miles of railway open for traffic at the end of 1875.
+ACCT-612-024,Mauritius,All railways open for traffic (Mauritius),1880,,,,,,,,,,66 miles,Mauritius had 66 miles of railway open for traffic at the end of 1880.
+ACCT-612-025,Australia,All railways open for traffic (New South Wales),1871,,,,,,,,,,344 miles,New South Wales had 344 miles of railway open for traffic at the end of 1871.
+ACCT-612-026,Australia,All railways open for traffic (New South Wales),1872,,,,,,,,,,396 miles,New South Wales had 396 miles of railway open for traffic at the end of 1872.
+ACCT-612-027,Australia,All railways open for traffic (New South Wales),1873,,484236,,,238035,246201,£ (as printed),1214023,,401 miles,"The railways of New South Wales carried 1,214,023 passengers in 1873, season-ticket holders included. They took £484,236 and spent £238,035 on working them, leaving £246,201. The lines had cost £5,019,119 to build. 401 miles were open at the end of the year."
+ACCT-612-028,Australia,All railways open for traffic (New South Wales),1874,,536575,,,257703,278872,£ (as printed),1539043,,401 miles,"The railways of New South Wales carried 1,539,043 passengers in 1874, season-ticket holders included. They took £536,575 and spent £257,703 on working them, leaving £278,872. 401 miles were open at the end of the year."
+ACCT-612-029,Australia,All railways open for traffic (New South Wales),1876,,,,,,,,,,509 miles,New South Wales had 509 miles of railway open for traffic at the end of 1876.
+ACCT-612-030,Australia,All railways open for traffic (New South Wales),1877,,,,,,,,,,643 miles,New South Wales had 643 miles of railway open for traffic at the end of 1877.
+ACCT-612-031,Australia,All railways open for traffic (New South Wales),1878,,,,,,,,,,733 miles,New South Wales had 733 miles of railway open for traffic at the end of 1878.
+ACCT-612-032,Australia,All railways open for traffic (New South Wales),1879,,,,,,,,,,736 miles,New South Wales had 736 miles of railway open for traffic at the end of 1879.
+ACCT-612-033,Australia,All railways open for traffic (Victoria),1870,,699273,,,,,£ (as printed),3666989,,274 miles,"The railways of Victoria carried 3,666,989 passengers in 1870, season-ticket holders included. They took £699,273. The table gives no working costs for this year. The two issues disagree on the miles open at the end of the year: this one prints 274, a later one 276."
+ACCT-612-034,Australia,All railways open for traffic (Victoria),1871,,,,,,,,,,329 miles,Victoria had 329 miles of railway open for traffic at the end of 1871.
+ACCT-612-035,Australia,All railways open for traffic (Victoria),1872,,,,,,,,,,377 miles,Victoria had 377 miles of railway open for traffic at the end of 1872.
+ACCT-612-036,Australia,All railways open for traffic (Victoria),1873,,857745,,,,,£ (as printed),4724047,,458 miles,"The railways of Victoria carried 4,724,047 passengers in 1873, season-ticket holders included. They took £857,745. The table gives no working costs for this year. 458 miles were open at the end of the year."
+ACCT-612-037,Australia,All railways open for traffic (Victoria),1874,,1016926,,,466516,550410,£ (as printed),5374842,,605 miles,"The railways of Victoria carried 5,374,842 passengers in 1874, season-ticket holders included. They took £1,016,926 and spent £466,516 on working them, leaving £550,410. 605 miles were open at the end of the year."
+ACCT-612-038,Australia,All railways open for traffic (Victoria),1875,,,,,,,,,,617 miles,Victoria had 617 miles of railway open for traffic at the end of 1875.
+ACCT-612-039,Australia,All railways open for traffic (Victoria),1876,,,,,,,,,,719 miles,Victoria had 719 miles of railway open for traffic at the end of 1876.
+ACCT-612-040,Australia,All railways open for traffic (Victoria),1877,,,,,,,,,,950 miles,Victoria had 950 miles of railway open for traffic at the end of 1877.
+ACCT-612-041,Australia,All railways open for traffic (Victoria),1878,,,,,,,,,,"1,052 miles","Victoria had 1,052 miles of railway open for traffic at the end of 1878."
+ACCT-612-042,Australia,All railways open for traffic (Victoria),1880,,,,,,,,,,"1,199 miles","Victoria had 1,199 miles of railway open for traffic at the end of 1880."
+ACCT-612-043,Australia,All railways open for traffic (South Australia),1870,,66173,,,87124,-20951,£ (as printed),353426,,133 miles,"The railways of South Australia carried 353,426 passengers in 1870, season-ticket holders included. They took £66,173 and spent £87,124 on working them, a shortfall of £20,951. 133 miles were open at the end of the year."
+ACCT-612-044,Australia,All railways open for traffic (South Australia),1872,,,,,,,,,,134 miles,South Australia had 134 miles of railway open for traffic at the end of 1872.
+ACCT-612-045,Australia,All railways open for traffic (South Australia),1873,,142428,,,89193,53235,£ (as printed),529362,,133 miles,"The railways of South Australia carried 529,362 passengers in 1873, season-ticket holders included. They took £142,428 and spent £89,193 on working them, leaving £53,235. This book gives 133 miles open at the end of the year; a later issue gives 202, which includes horse railways."
+ACCT-612-046,Australia,All railways open for traffic (South Australia),1874,,,,,124611,8195,£ (as printed),785359,,133 miles,"The railways of South Australia carried 785,359 passengers in 1874, season-ticket holders included. Working them cost £124,611. The net receipts printed are £8,195. This book gives 133 miles open at the end of the year; a later issue gives 234, which includes horse railways."
+ACCT-612-047,Australia,All railways open for traffic (South Australia),1876,,,,,,,,,,328 miles,South Australia had 328 miles of railway open for traffic at the end of 1876. That length includes horse railways.
+ACCT-612-048,Australia,All railways open for traffic (South Australia),1877,,,,,,,,,,328 miles,South Australia had 328 miles of railway open for traffic at the end of 1877. That length includes horse railways.
+ACCT-612-049,Australia,All railways open for traffic (South Australia),1878,,,,,,,,,,454 miles,South Australia had 454 miles of railway open for traffic at the end of 1878. That length includes horse railways.
+ACCT-612-050,Australia,All railways open for traffic (South Australia),1879,,,,,,,,,,559 miles,South Australia had 559 miles of railway open for traffic at the end of 1879. That length includes horse railways.
+ACCT-612-051,Australia,All railways open for traffic (South Australia),1880,,,,,,,,,,667 miles,South Australia had 667 miles of railway open for traffic at the end of 1880. That length includes horse railways.
+ACCT-612-052,Australia,All railways open for traffic (Western Australia),1873,,,,,,,,,,30 miles,Western Australia had 30 miles of railway open for traffic at the end of 1873.
+ACCT-612-053,Australia,All railways open for traffic (Western Australia),1874,,,,,,,,,,38 miles,Western Australia had 38 miles of railway open for traffic at the end of 1874.
+ACCT-612-054,Australia,All railways open for traffic (Western Australia),1875,,,,,,,,,,38 miles,Western Australia had 38 miles of railway open for traffic at the end of 1875.
+ACCT-612-055,Australia,All railways open for traffic (Western Australia),1876,,,,,,,,,,38 miles,Western Australia had 38 miles of railway open for traffic at the end of 1876.
+ACCT-612-056,Australia,All railways open for traffic (Western Australia),1877,,,,,,,,,,68 miles,Western Australia had 68 miles of railway open for traffic at the end of 1877.
+ACCT-612-057,Australia,All railways open for traffic (Western Australia),1878,,,,,,,,,,68 miles,Western Australia had 68 miles of railway open for traffic at the end of 1878.
+ACCT-612-058,Australia,All railways open for traffic (Western Australia),1879,,,,,,,,,,72 miles,Western Australia had 72 miles of railway open for traffic at the end of 1879.
+ACCT-612-059,Australia,All railways open for traffic (Western Australia),1880,,,,,,,,,,72 miles,Western Australia had 72 miles of railway open for traffic at the end of 1880.
+ACCT-612-060,Australia,All railways open for traffic (Tasmania),1872,,,,,,,,,,45 miles,Tasmania had 45 miles of railway open for traffic at the end of 1872.
+ACCT-612-061,Australia,All railways open for traffic (Tasmania),1873,,17093,,,13652,3441,£ (as printed),82923,,45 miles,"The railways of Tasmania carried 82,923 passengers in 1873, season-ticket holders included. They took £17,093 and spent £13,652 on working them, leaving £3,441. The lines had cost £427,946 to build. 45 miles were open at the end of the year."
+ACCT-612-062,Australia,All railways open for traffic (Tasmania),1874,,18325,,,16386,1939,£ (as printed),91264,,45 miles,"The railways of Tasmania carried 91,264 passengers in 1874, season-ticket holders included. They took £18,325 and spent £16,386 on working them, leaving £1,939. The lines had cost £427,946 to build. 45 miles were open at the end of the year."
+ACCT-612-063,Australia,All railways open for traffic (Tasmania),1875,,,,,,,,,,150 miles,Tasmania had 150 miles of railway open for traffic at the end of 1875.
+ACCT-612-064,Australia,All railways open for traffic (Tasmania),1876,,,,,,,,,,172 miles,Tasmania had 172 miles of railway open for traffic at the end of 1876.
+ACCT-612-065,Australia,All railways open for traffic (Tasmania),1877,,,,,,,,,,172 miles,Tasmania had 172 miles of railway open for traffic at the end of 1877.
+ACCT-612-066,Australia,All railways open for traffic (Tasmania),1878,,,,,,,,,,172 miles,Tasmania had 172 miles of railway open for traffic at the end of 1878.
+ACCT-612-067,Australia,All railways open for traffic (Tasmania),1879,,,,,,,,,,172 miles,Tasmania had 172 miles of railway open for traffic at the end of 1879.
+ACCT-612-068,Australia,All railways open for traffic (Tasmania),1880,,,,,,,,,,172 miles,Tasmania had 172 miles of railway open for traffic at the end of 1880.
+ACCT-612-069,New Zealand,All railways open for traffic (New Zealand),1873,,,,,,,,,,145 miles,New Zealand had 145 miles of railway open for traffic at the end of 1873.
+ACCT-612-070,New Zealand,All railways open for traffic (New Zealand),1874,,,,,,,,,,209 miles,New Zealand had 209 miles of railway open for traffic at the end of 1874.
+ACCT-612-071,New Zealand,All railways open for traffic (New Zealand),1875,,,,,,,,,,542 miles,New Zealand had 542 miles of railway open for traffic at the end of 1875.
+ACCT-612-072,New Zealand,All railways open for traffic (New Zealand),1876,,,,,,,,,,718 miles,New Zealand had 718 miles of railway open for traffic at the end of 1876.
+ACCT-612-073,New Zealand,All railways open for traffic (New Zealand),1877,,,,,,,,,,954 miles,New Zealand had 954 miles of railway open for traffic at the end of 1877.
+ACCT-612-074,New Zealand,All railways open for traffic (New Zealand),1878,,,,,,,,,,"1,070 miles","New Zealand had 1,070 miles of railway open for traffic at the end of 1878."
+ACCT-612-075,New Zealand,All railways open for traffic (New Zealand),1879,,,,,,,,,,"1,171 miles","New Zealand had 1,171 miles of railway open for traffic at the end of 1879."
+ACCT-612-076,New Zealand,All railways open for traffic (New Zealand),1880,,,,,,,,,,"1,258 miles","New Zealand had 1,258 miles of railway open for traffic at the end of 1880."
+ACCT-612-077,Australia,All railways open for traffic (Queensland),1870,,71528,,,70492,1036,£ (as printed),35853,,206 miles,"The railways of Queensland carried 35,853 passengers in 1870, season-ticket holders included. They took £71,528 and spent £70,492 on working them, leaving £1,036. The lines had cost £2,276,380 to build. 206 miles were open at the end of the year."
+ACCT-612-078,Australia,All railways open for traffic (Queensland),1871,,,,,,,,,,218 miles,Queensland had 218 miles of railway open for traffic at the end of 1871.
+ACCT-612-079,Australia,All railways open for traffic (Queensland),1872,,,,,,,,,,218 miles,Queensland had 218 miles of railway open for traffic at the end of 1872.
+ACCT-612-080,Australia,All railways open for traffic (Queensland),1873,,108200,,,81764,26436,£ (as printed),58591,,218 miles,"The railways of Queensland carried 58,591 passengers in 1873, season-ticket holders included. They took £108,200 and spent £81,764 on working them, leaving £26,436. The lines had cost £2,347,335 to build. 218 miles were open at the end of the year."
+ACCT-612-081,Australia,All railways open for traffic (Queensland),1874,,119501,,,82455,37046,£ (as printed),65377,,249 miles,"The railways of Queensland carried 65,377 passengers in 1874, season-ticket holders included. They took £119,501 and spent £82,455 on working them, leaving £37,046. The lines had cost £2,855,375 to build. 249 miles were open at the end of the year."
+ACCT-612-082,Australia,All railways open for traffic (Queensland),1875,,,,,,,,,,265 miles,Queensland had 265 miles of railway open for traffic at the end of 1875.
+ACCT-612-083,Australia,All railways open for traffic (Queensland),1876,,,,,,,,,,298 miles,Queensland had 298 miles of railway open for traffic at the end of 1876.
+ACCT-612-084,Australia,All railways open for traffic (Queensland),1877,,,,,,,,,,357 miles,Queensland had 357 miles of railway open for traffic at the end of 1877.
+ACCT-612-085,Australia,All railways open for traffic (Queensland),1878,,,,,,,,,,428 miles,Queensland had 428 miles of railway open for traffic at the end of 1878.
+ACCT-612-086,Australia,All railways open for traffic (Queensland),1879,,,,,,,,,,503 miles,Queensland had 503 miles of railway open for traffic at the end of 1879.
+ACCT-612-087,Australia,All railways open for traffic (Queensland),1880,,,,,,,,,,633 miles,Queensland had 633 miles of railway open for traffic at the end of 1880.
+ACCT-612-088,South Africa,All railways open for traffic (Natal),1875,,,,,,,,,,5 miles,Natal had 5 miles of railway open for traffic at the end of 1875.
+ACCT-612-089,South Africa,All railways open for traffic (Natal),1876,,,,,,,,,,5 miles,Natal had 5 miles of railway open for traffic at the end of 1876.
+ACCT-612-090,South Africa,All railways open for traffic (Natal),1877,,,,,,,,,,5 miles,Natal had 5 miles of railway open for traffic at the end of 1877.
+ACCT-612-091,South Africa,All railways open for traffic (Natal),1878,,,,,,,,,,5 miles,Natal had 5 miles of railway open for traffic at the end of 1878.
+ACCT-612-092,South Africa,All railways open for traffic (Natal),1879,,,,,,,,,,57 miles,Natal had 57 miles of railway open for traffic at the end of 1879.
+ACCT-612-093,South Africa,All railways open for traffic (Natal),1880,,,,,,,,,,101 miles,Natal had 101 miles of railway open for traffic at the end of 1880.
+ACCT-612-094,Canada,All railways open for traffic (Dominion of Canada),1874,,,,,,,,,,"4,002 miles","The Dominion of Canada had 4,002 miles of railway open for traffic at the end of 1874."
+ACCT-612-095,Canada,All railways open for traffic (Dominion of Canada),1875,,,,,,,,,,"4,443 miles","The Dominion of Canada had 4,443 miles of railway open for traffic at the end of 1875."
+ACCT-612-096,Canada,All railways open for traffic (Dominion of Canada),1876,,,,,,,,,,"4,929 miles","The Dominion of Canada had 4,929 miles of railway open for traffic at the end of 1876."
+ACCT-612-097,Canada,All railways open for traffic (Dominion of Canada),1878,,,,,,,,,,"5,915 miles","The Dominion of Canada had 5,915 miles of railway open for traffic at the end of 1878."
+ACCT-612-098,Canada,All railways open for traffic (Dominion of Canada),1879,,,,,,,,,,"6,256 miles","The Dominion of Canada had 6,256 miles of railway open for traffic at the end of 1879."
+ACCT-612-099,Canada,All railways open for traffic (Dominion of Canada),1880,,,,,,,,,,"6,891 miles","The Dominion of Canada had 6,891 miles of railway open for traffic at the end of 1880."
+ACCT-612-100,Jamaica,All railways open for traffic (Jamaica),1870,,,,,,,,,,25 miles,Jamaica had 25 miles of railway open for traffic at the end of 1870.
+ACCT-612-101,Jamaica,All railways open for traffic (Jamaica),1875,,,,,,,,,,25 miles,Jamaica had 25 miles of railway open for traffic at the end of 1875.
+ACCT-612-102,Jamaica,All railways open for traffic (Jamaica),1880,,,,,,,,,,25 miles,Jamaica had 25 miles of railway open for traffic at the end of 1880.
+ACCT-612-103,Trinidad,All railways open for traffic (Trinidad),1876,,,,,,,,,,16 miles,Trinidad had 16 miles of railway open for traffic at the end of 1876.
+ACCT-612-104,Trinidad,All railways open for traffic (Trinidad),1877,,,,,,,,,,16 miles,Trinidad had 16 miles of railway open for traffic at the end of 1877.
+ACCT-612-105,Trinidad,All railways open for traffic (Trinidad),1878,,,,,,,,,,16 miles,Trinidad had 16 miles of railway open for traffic at the end of 1878.
+ACCT-612-106,Trinidad,All railways open for traffic (Trinidad),1879,,,,,,,,,,16 miles,Trinidad had 16 miles of railway open for traffic at the end of 1879.
+ACCT-612-107,Trinidad,All railways open for traffic (Trinidad),1880,,,,,,,,,,16 miles,Trinidad had 16 miles of railway open for traffic at the end of 1880.
+ACCT-612-108,British Guiana,All railways open for traffic (British Guiana),1874,,,,,,,,,,20 miles,British Guiana had 20 miles of railway open for traffic at the end of 1874.
+ACCT-612-109,British Guiana,All railways open for traffic (British Guiana),1875,,,,,,,,,,21 miles,British Guiana had 21 miles of railway open for traffic at the end of 1875.
+ACCT-612-110,British Guiana,All railways open for traffic (British Guiana),1876,,,,,,,,,,21 miles,British Guiana had 21 miles of railway open for traffic at the end of 1876.
+ACCT-612-111,British Guiana,All railways open for traffic (British Guiana),1877,,,,,,,,,,21 miles,British Guiana had 21 miles of railway open for traffic at the end of 1877.
+ACCT-612-112,British Guiana,All railways open for traffic (British Guiana),1878,,,,,,,,,,21 miles,British Guiana had 21 miles of railway open for traffic at the end of 1878.
+ACCT-612-113,British Guiana,All railways open for traffic (British Guiana),1879,,,,,,,,,,21 miles,British Guiana had 21 miles of railway open for traffic at the end of 1879.
+ACCT-612-114,British Guiana,All railways open for traffic (British Guiana),1880,,,,,,,,,,21 miles,British Guiana had 21 miles of railway open for traffic at the end of 1880.
