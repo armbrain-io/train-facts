@@ -4810,3 +4810,17 @@ RS-167-017,"Kerr Stuart ""Waterloo"" 0-4-2T, EDWARD DENT and BILIAJONG",BILIAJON
 RS-167-018,MARUDU (Dick Kerr 0-4-2T),MARUDU; Dick Kerr 0-4-2T (1905),167,steam,Malaysia (then British North Borneo),British North Borneo State Railway,1900s,0-4-2T,metre gauge,narrow-gauge; tank; suburban,0,no,no,batch-167.csv
 RS-167-019,North Borneo State Railway Sentinel No. 6375,Sentinel 6375; North Borneo Sentinel,167,steam,Malaysia (then British North Borneo),British North Borneo State Railway,1920s,"four-wheeled, geared",metre gauge,narrow-gauge; shunting,0,no,no,batch-167.csv
 RS-167-020,Sarawak Government Railway 4-4-0T BULAN and BINTANG,BULAN; BINTANG; Peckett 1362 and 1363,167,steam,Malaysia (then Sarawak),Sarawak Government Railway,1910s,4-4-0T,metre gauge,narrow-gauge; tank,0,no,no,batch-167.csv
+RS-168-001,Jinxin luxury coaches,13 toa tàu hạng sang Jinxin,168,passenger car,Vietnam,,,,,passenger,0,no,yes,batch-168.csv
+RS-168-002,The Vietage by Anantara carriages,The Vietage,168,passenger car,Vietnam,,,,,passenger,0,no,no,batch-168.csv
+RS-168-003,SJourney luxury train coaches,Sjourney; SE61/SE62,168,passenger car,Vietnam,,,,,passenger,0,no,no,batch-168.csv
+RS-168-004,Vietnam Railways command coach,toa xe chỉ huy,168,passenger car,Vietnam,Vietnam Railways,,,,passenger,0,no,no,batch-168.csv
+RS-168-005,SE3/SE4 four-berth sleeping coach (2015 upgrade),toa xe 4 giường nằm SE3/SE4,168,passenger car,Vietnam,Vietnam Railways (Saigon passenger company),,,,passenger,0,no,no,batch-168.csv
+RS-168-006,Da Lat restored old coaches,Da Lat heritage coaches,168,passenger car,Vietnam,,,,,passenger,0,no,no,batch-168.csv
+RS-168-007,Ming Ri Hao (鳴日號) tourist cars,鳴日號,168,passenger car,Taiwan,Taiwan Railways Administration,,,,passenger,1,no,no,batch-168.csv
+RS-168-008,Tourist Train (觀光號) dining car DC32751,DC32751; SP32773; 觀光號餐車,168,passenger car,Taiwan,Taiwan Railways Administration,,,,passenger; preserved,0,no,no,batch-168.csv
+RS-168-009,35SPK32700 type blue coach,35SPK32700; SPK32700; 藍皮車,168,passenger car,Taiwan,Taiwan Railways Administration,,,,passenger,0,no,no,batch-168.csv
+RS-168-010,G-Train ondol room car,서해금빛열차 온돌마루실; West Gold Train; G-Train,168,passenger car,South Korea,Korail,2010s,,,passenger,0,no,no,batch-168.csv
+RS-168-011,Alishan Vivid Express (栩悅號) cars,栩悅號; Vivid Express,168,passenger car,Taiwan,Alishan Forest Railway,2020s,,,passenger,0,no,no,batch-168.csv
+RS-168-012,Malayan buffet parlour car,buffet parlour car; parlour car,168,passenger car,Malaysia (then Malaya),Federated Malay States Railways,,,,express,0,no,no,batch-168.csv
+RS-168-013,Malayan first-class sleeping car,first-class sleeping car,168,passenger car,Malaysia (then Malaya),Federated Malay States Railways,,,,express,0,no,no,batch-168.csv
+RS-168-014,Joseon Haebangja-ho (조선해방자호) cars,조선해방자호,168,passenger car,Korea,,1940s,,,passenger,0,no,no,batch-168.csv
