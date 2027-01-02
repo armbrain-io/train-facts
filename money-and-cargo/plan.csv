@@ -73,7 +73,7 @@ batch,country_or_region,from_year,to_year,scope,run_order
 072,Canada,1900,1969,thin decades,72
 073,United States,1900,1939,missing wages and fares,73
 074,Unusual cargo worldwide,1830,2026,,74
-075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",674
+075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",675
 076,United States,2000,2026,thin decades,75
 077,Britain,1990,2026,thin decades,76
 078,France,1950,2001,thin decades,77
@@ -673,3 +673,4 @@ batch,country_or_region,from_year,to_year,scope,run_order
 672,Germany,1861,1865,"railway fares on more routes of the Rhine and south-west, from the unread pages of the same 1864 guide",671
 673,United States,1852,1892,"freight rates by route, passenger rates, railway pay and prices from the Senate report on wholesale prices, wages and transportation (1893)",672
 674,United States,1840,1891,daily pay of railway occupations and passenger rates from the same 1893 Senate report,673
+675,United States,1840,1891,"daily pay of other railway jobs (engineers, firemen, station and track hands) from more establishments in the same 1893 Senate report",674

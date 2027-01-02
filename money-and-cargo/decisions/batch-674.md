@@ -21,3 +21,6 @@
 - Section hands and machinists: Table XXIII lists no such railroad jobs at Establishment No. 76.
 - Engineers, firemen, masons, carpenters, painters and baggagemen have more unused years in the same table (leaves n98 to n123).
 - No site refused a page.
+
+## After the check
+- 114 records kept, none removed or changed. `tools/build.py` must not be rerun for this batch from the old data file.
