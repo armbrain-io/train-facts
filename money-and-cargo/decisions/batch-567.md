@@ -29,3 +29,6 @@
 
 - Tanner's 1840 survey, Gerstner's German original and the American Railroad Journal were not read. Catalogue searches found journal issues, but not the two books.
 - No freight rate known to have been charged by kind of cargo was found, apart from the ice contract. No site blocked the work.
+
+## After the check
+- 150 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
