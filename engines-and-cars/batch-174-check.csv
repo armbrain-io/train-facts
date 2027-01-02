@@ -1,1 +1,23 @@
 id,field,old value,new value,reason
+RS-174-007,name exact_quote,Awarded Grand Prize at A. Y. P. Exposition.,Awarded Grand Prize at A. Y. P. Exposition,no full stop on page
+RS-174-009,name exact_quote,"CAPACITY 40,000, 60,000, 70,000 or 80,000 POUNDS","""Columbia"" Logging Truck CAPACITY 40,000, 60,000, 70,000 or 80,000 POUNDS",quote did not show the name
+RS-174-009,kind exact_quote,This design is adapted to camps where repairs to wood frames are more readily made than forged parts,"""Columbia"" Logging Truck",quote did not show the kind
+RS-174-008,name exact_quote,"(100,000 POUNDS CAPACITY. STRONGEST LOGGING TRUCK EVER BUILT.)","""Skookum Chief"" (100,000 POUNDS CAPACITY. STRONGEST LOGGING TRUCK EVER BUILT.)",quote did not show the name
+RS-174-010,name exact_quote,"The ""Rainier"" Truck stands for safety first.","""Rainier"" Logging Truck",heading shows name and kind
+RS-174-010,kind exact_quote,"The ""Rainier"" Truck stands for safety first.","""Rainier"" Logging Truck",heading shows name and kind
+RS-174-012,name exact_quote,"O. & W. Standard Low Logging Flat Car (80,000 POUNDS CAPACITY) Equipped with 'Skookum' Bunk","O. & W. Standard Low Logging Flat Car (80,000 POUNDS CAPACITY) Equipped with ""Skookum"" Bunk",page prints double quote marks
+RS-174-012,kind exact_quote,"O. & W. Standard Low Logging Flat Car (80,000 POUNDS CAPACITY) Equipped with 'Skookum' Bunk","O. & W. Standard Low Logging Flat Car (80,000 POUNDS CAPACITY) Equipped with ""Skookum"" Bunk",page prints double quote marks
+RS-174-004,name,,"Class G-2, No. 125",supports number in the name
+RS-174-004,summary,"A taller Hercules logging truck made to couple with standard railway equipment. It was 12 ft long, weighed about 18,000 lb per set and was made in a capacity of 70,000 lb per set.","A logging truck made to couple with standard railway equipment, with the top of its bunk 4 ft above the rail. It was 12 ft long over all, weighed about 18,000 lb per set and was made in a capacity of 70,000 lb per set.","""taller"" had no source wording"
+RS-174-014,railroad,,Yosemite Valley Lumber Co. (designed for),supports second name in row
+RS-174-014,name,,"incline given elsewhere in the catalogue as 8,700 ft, part at 80%",disagreement inside the catalogue kept
+RS-174-014,summary,"A 60,000 lb logging car with four bunks, designed for the Yosemite Valley Lumber Co. to work an incline 8,000 ft long with grades up to 78%. A donkey engine let the cars down on a 1 1/2 in wire rope.","A 60,000 lb logging car with four bunks, designed for the Yosemite Valley Lumber Co. and let down a steep incline on a 1 1/2 in wire rope attached to a donkey engine. The catalogue text gives the incline as 8,000 ft long with a maximum grade of 78%, but a picture caption in it says 8,700 ft with part at 80%.",mention disagreement
+RS-174-017,capacity,,4 cubic yards,literal wording now confirmed
+RS-174-017,capacity,,4 cubic yards,literal wording now confirmed
+RS-174-017,survivors_today exact_quote,donated by Rayonier in 1968.,The two cars in the collection were donated by Rayonier in 1968.,"full sentence, shows number"
+RS-174-017,survivors_today value,"cars given by Rayonier in 1968, Northwest Railway Museum (page read 2027-01-02)","two cars, Northwest Railway Museum, given by Rayonier in 1968 (page read 2027-01-02)",number of cars confirmed
+RS-174-017,survivors_today,"cars given by Rayonier in 1968, Northwest Railway Museum (page read 2027-01-02)","two cars, Northwest Railway Museum, given by Rayonier in 1968 (page read 2027-01-02)",number of cars confirmed
+RS-174-017,summary,"Side dump cars built by Seattle Car & Foundry about 1915 and used to build the logging railroads of the Polson Logging Co. Rayonier gave them to the Northwest Railway Museum in 1968, with 33 in wheels in place of the first 24 in ones.","Side dump cars with 4 cubic yard boxes, built by Seattle Car & Foundry about 1915 and used to build the logging railroads of the Polson Logging Co. Rayonier gave two of them to the Northwest Railway Museum in 1968; their 24 in wheels had been replaced with 33 in ones at some time.",date of wheel change not stated
+RS-174-018,number_built source_type,trade magazine,operator,CN own page
+RS-174-019,survivors_today exact_quote,is presently on display near the water tower.,is presently on display near the water tower as an example of steel ore cars,"page sentence does not end at ""tower"""
+RS-174-021,record,Treadwell horizontal hot metal car,,"patent design, one search found no proof it was built"
