@@ -16,3 +16,6 @@
 ## Gaps
 - Nothing was added for Tasmania or Western Australia, and there are no railway wages or shipments. Reading stopped at the usage limit.
 - No site refused access. One archive.org search address was turned down by the page reader for being too long, and the record page of the 1880 Handbook of Western Australia hit the reader's visit limit and was not tried again (it is in the leads).
+
+## After the check
+- 141 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
