@@ -32,3 +32,6 @@
 ## Gaps
 
 - No pay, no passenger fares and no state railway gross receipts were found. Nothing here covers 1902 to 1925.
+
+## After the check
+- 60 records kept, none removed; 18 summaries reworded. `tools/build.py` must not be rerun for this batch from the old data file.

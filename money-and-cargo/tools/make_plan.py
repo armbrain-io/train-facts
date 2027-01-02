@@ -643,6 +643,7 @@ EXTRA += [
     ("United States", "1879", "1881", "tonnage by kind of cargo, passengers, rolling costs and pay from the unread tables of the 1880 census railroad volume"),
     ("Australia", "1910", "1930", "railway traffic, receipts, rates, pay and everyday prices from state year books of the period, a thin decade range"),
     ("Egypt", "1870", "1925", "railway traffic, receipts, rates, cotton and other cargo, pay and everyday prices from official and consular reports, thin decades"),
+    ("New Zealand", "1960", "2010", "railway traffic, revenue, costs, fares, pay and everyday prices from official year books and annual reports, thin decades"),
 ]
 
 for r, a, b, sc in EXTRA:
