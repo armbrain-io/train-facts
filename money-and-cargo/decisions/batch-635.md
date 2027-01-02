@@ -26,3 +26,6 @@
 ## Gaps
 
 - No fuel quantities, fuel prices per ton or cord, pay for single jobs, or cargo tonnage by kind on the pages read. See leads-635.csv.
+
+## After the check
+- 97 records kept, none removed. The source scan is on the Census Bureau's own site (www2.census.gov); its folder page shows no rights or licence line. `tools/build.py` must not be rerun for this batch from the old data file.
