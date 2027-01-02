@@ -52,3 +52,6 @@
 ## Skipped
 
 - No site refused access.
+
+## After the check
+- 148 records kept, none removed. SHIP-568-019 now notes the 541.2 million pud figure from SHIP-541-068. `tools/build.py` must not be rerun for this batch from the old data file.
