@@ -23,3 +23,6 @@
 - Commerce Yearbook 1930 (commerceyearbook0001rpla) is volume 1, the United States volume; not opened.
 ## Gaps
 - Nothing new for Colombia, Peru, Venezuela or Ecuador, nothing after 1929, and no rates, fares or pay: the reading limit was spent on this one source.
+
+## After the check
+- 110 records kept, none removed; currency on 32 rows now "pesos". `tools/build.py` must not be rerun for this batch from the old data file.
