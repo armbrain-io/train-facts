@@ -1,0 +1,275 @@
+id,field,old value,new value,reason
+220-001,facts:latitude:exact_quote,,Latitude45.44362°,coordinate had no quote; added from the page
+220-001,facts:longitude:exact_quote,,Longitude4.39961°,coordinate had no quote; added from the page
+220-002,facts:latitude:exact_quote,,Latitude45.44362°,coordinate had no quote; added from the page
+220-002,facts:longitude:exact_quote,,Longitude4.39961°,coordinate had no quote; added from the page
+220-003,facts:latitude:exact_quote,,Latitude45.44362°,coordinate had no quote; added from the page
+220-003,facts:longitude:exact_quote,,Longitude4.39961°,coordinate had no quote; added from the page
+220-004,facts:latitude:exact_quote,,45.501° or 45° 30′ 4″ north,coordinate had no quote; added from the page
+220-004,facts:longitude:exact_quote,,4.3157° or 4° 18′ 57″ east,coordinate had no quote; added from the page
+220-005,facts:latitude:exact_quote,,Latitude: 43.1238,coordinate had no quote; added from the page
+220-005,facts:longitude:exact_quote,,Longitude: 5.9245,coordinate had no quote; added from the page
+220-006,facts:latitude:exact_quote,,Latitude: 43.1238,coordinate had no quote; added from the page
+220-006,facts:longitude:exact_quote,,Longitude: 5.9245,coordinate had no quote; added from the page
+220-007,facts:latitude:exact_quote,,Latitude: 43.1238,coordinate had no quote; added from the page
+220-007,facts:longitude:exact_quote,,Longitude: 5.9245,coordinate had no quote; added from the page
+220-008,latitude,43.13968,43.13972,page shows this figure
+220-008,facts:latitude:exact_quote,,43.13972° or 43° 8′ 23″ north,coordinate had no quote; added from the page
+220-008,longitude,5.84836,5.84835,page shows this figure
+220-008,facts:longitude:exact_quote,,5.84835° or 5° 50′ 54″ east,coordinate had no quote; added from the page
+220-009,latitude,47.77825,47.77845,page shows this figure
+220-009,facts:latitude:exact_quote,,47.77845° or 47° 46′ 42″ north,coordinate had no quote; added from the page
+220-009,longitude,1.62571,1.62578,page shows this figure
+220-009,facts:longitude:exact_quote,,1.62578° or 1° 37′ 33″ east,coordinate had no quote; added from the page
+220-010,facts:latitude:exact_quote,,Latitude47.90782°,coordinate had no quote; added from the page
+220-010,facts:longitude:exact_quote,,Longitude1.90472°,coordinate had no quote; added from the page
+220-011,facts:latitude:exact_quote,,Latitude47.90782°,coordinate had no quote; added from the page
+220-011,facts:longitude:exact_quote,,Longitude1.90472°,coordinate had no quote; added from the page
+220-012,facts:latitude:exact_quote,,Latitude47.24702°,coordinate had no quote; added from the page
+220-012,facts:longitude:exact_quote,,Longitude6.02187°,coordinate had no quote; added from the page
+220-013,facts:latitude:exact_quote,,Latitude47.23421°,coordinate had no quote; added from the page
+220-013,facts:longitude:exact_quote,,Longitude5.92436°,coordinate had no quote; added from the page
+220-014,facts:latitude:exact_quote,,Latitude47.24702°,coordinate had no quote; added from the page
+220-014,facts:longitude:exact_quote,,Longitude6.02187°,coordinate had no quote; added from the page
+220-015,facts:latitude:exact_quote,,Latitude: 47.3207,coordinate had no quote; added from the page
+220-015,facts:longitude:exact_quote,,Longitude: 5.0230,coordinate had no quote; added from the page
+220-016,facts:latitude:exact_quote,,Latitude47.26609°,coordinate had no quote; added from the page
+220-016,facts:longitude:exact_quote,,Longitude5.00895°,coordinate had no quote; added from the page
+220-017,facts:latitude:exact_quote,,45.19131° or 45° 11′ 29″ north,coordinate had no quote; added from the page
+220-017,facts:longitude:exact_quote,,5.7141° or 5° 42′ 51″ east,coordinate had no quote; added from the page
+220-018,facts:latitude:exact_quote,,45.19131° or 45° 11′ 29″ north,coordinate had no quote; added from the page
+220-018,facts:longitude:exact_quote,,5.7141° or 5° 42′ 51″ east,coordinate had no quote; added from the page
+220-019,facts:latitude:exact_quote,,45.19131° or 45° 11′ 29″ north,coordinate had no quote; added from the page
+220-019,facts:longitude:exact_quote,,5.7141° or 5° 42′ 51″ east,coordinate had no quote; added from the page
+220-020,facts:latitude:exact_quote,,45.77859° or 45° 46′ 43″ north,coordinate had no quote; added from the page
+220-020,facts:longitude:exact_quote,,3.10093° or 3° 6′ 3″ east,coordinate had no quote; added from the page
+220-021,facts:latitude:exact_quote,,45.77859° or 45° 46′ 43″ north,coordinate had no quote; added from the page
+220-021,facts:longitude:exact_quote,,3.10093° or 3° 6′ 3″ east,coordinate had no quote; added from the page
+220-022,latitude,45.966191,45.96619,page shows this figure
+220-022,facts:latitude:exact_quote,,"Latitude45,96619°",coordinate had no quote; added from the page
+220-022,longitude,3.160359,3.16036,page shows this figure
+220-022,facts:longitude:exact_quote,,"Longitude3,16036°",coordinate had no quote; added from the page
+220-023,latitude,48.29623,48.29622,page shows this figure
+220-023,facts:latitude:exact_quote,,Latitude48.29622°,coordinate had no quote; added from the page
+220-023,longitude,4.06495,4.06496,page shows this figure
+220-023,facts:longitude:exact_quote,,Longitude4.06496°,coordinate had no quote; added from the page
+220-024,latitude,48.29623,48.29622,page shows this figure
+220-024,facts:latitude:exact_quote,,Latitude48.29622°,coordinate had no quote; added from the page
+220-024,longitude,4.06495,4.06496,page shows this figure
+220-024,facts:longitude:exact_quote,,Longitude4.06496°,coordinate had no quote; added from the page
+220-025,facts:latitude:exact_quote,,43.52273° or 43° 31′ 22″ north,coordinate had no quote; added from the page
+220-025,facts:longitude:exact_quote,,5.44512° or 5° 26′ 42″ east,coordinate had no quote; added from the page
+220-026,facts:latitude:exact_quote,,43.52273° or 43° 31′ 22″ north,coordinate had no quote; added from the page
+220-026,facts:longitude:exact_quote,,5.44512° or 5° 26′ 42″ east,coordinate had no quote; added from the page
+220-027,facts:latitude:exact_quote,,43.52273° or 43° 31′ 22″ north,coordinate had no quote; added from the page
+220-027,facts:longitude:exact_quote,,5.44512° or 5° 26′ 42″ east,coordinate had no quote; added from the page
+220-028,facts:latitude:exact_quote,,Latitude43.6848°,coordinate had no quote; added from the page
+220-028,facts:longitude:exact_quote,,Longitude4.63224°,coordinate had no quote; added from the page
+220-029,facts:latitude:exact_quote,,Latitude43.6848°,coordinate had no quote; added from the page
+220-029,facts:longitude:exact_quote,,Longitude4.63224°,coordinate had no quote; added from the page
+220-030,facts:latitude:exact_quote,,Latitude46.98826°,coordinate had no quote; added from the page
+220-030,facts:longitude:exact_quote,,Longitude3.14993°,coordinate had no quote; added from the page
+220-031,facts:latitude:exact_quote,,Latitude46.98826°,coordinate had no quote; added from the page
+220-031,facts:longitude:exact_quote,,Longitude3.14993°,coordinate had no quote; added from the page
+220-032,facts:latitude:exact_quote,,Latitude46.98826°,coordinate had no quote; added from the page
+220-032,facts:longitude:exact_quote,,Longitude3.14993°,coordinate had no quote; added from the page
+220-033,facts:latitude:exact_quote,,Latitude46.98826°,coordinate had no quote; added from the page
+220-033,facts:longitude:exact_quote,,Longitude3.14993°,coordinate had no quote; added from the page
+220-034,facts:latitude:exact_quote,,46.78159° or 46° 46′ 54″ north,coordinate had no quote; added from the page
+220-034,facts:longitude:exact_quote,,4.84343° or 4° 50′ 36″ east,coordinate had no quote; added from the page
+220-035,facts:latitude:exact_quote,,46.78159° or 46° 46′ 54″ north,coordinate had no quote; added from the page
+220-035,facts:longitude:exact_quote,,4.84343° or 4° 50′ 36″ east,coordinate had no quote; added from the page
+220-036,facts:latitude:exact_quote,,46.3028° or 46° 18′ 10″ north,coordinate had no quote; added from the page
+220-036,facts:longitude:exact_quote,,4.82501° or 4° 49′ 30″ east,coordinate had no quote; added from the page
+220-037,facts:latitude:exact_quote,,46.3028° or 46° 18′ 10″ north,coordinate had no quote; added from the page
+220-037,facts:longitude:exact_quote,,4.82501° or 4° 49′ 30″ east,coordinate had no quote; added from the page
+220-038,facts:latitude:exact_quote,,Latitude46.4276°,coordinate had no quote; added from the page
+220-038,facts:longitude:exact_quote,,Longitude4.8751°,coordinate had no quote; added from the page
+220-039,facts:latitude:exact_quote,,46.3028° or 46° 18′ 10″ north,coordinate had no quote; added from the page
+220-039,facts:longitude:exact_quote,,4.82501° or 4° 49′ 30″ east,coordinate had no quote; added from the page
+220-040,facts:latitude:exact_quote,,Latitude47.79761°,coordinate had no quote; added from the page
+220-040,facts:longitude:exact_quote,,Longitude3.58556°,coordinate had no quote; added from the page
+220-041,facts:latitude:exact_quote,,47.96103° or 47° 57′ 40″ north,coordinate had no quote; added from the page
+220-041,longitude,3.512899,3.5129,page shows this figure
+220-041,facts:longitude:exact_quote,,3.5129° or 3° 30′ 46″ east,coordinate had no quote; added from the page
+220-042,facts:latitude:exact_quote,,Latitude44.92779°,coordinate had no quote; added from the page
+220-042,facts:longitude:exact_quote,,Longitude4.8932°,coordinate had no quote; added from the page
+220-043,facts:latitude:exact_quote,,Latitude44.92779°,coordinate had no quote; added from the page
+220-043,facts:longitude:exact_quote,,Longitude4.8932°,coordinate had no quote; added from the page
+220-044,facts:latitude:exact_quote,,Latitude44.92779°,coordinate had no quote; added from the page
+220-044,facts:longitude:exact_quote,,Longitude4.8932°,coordinate had no quote; added from the page
+220-045,facts:latitude:exact_quote,,Latitude44.92779°,coordinate had no quote; added from the page
+220-045,facts:longitude:exact_quote,,Longitude4.8932°,coordinate had no quote; added from the page
+220-046,facts:latitude:exact_quote,,"Latitude48,3194°",coordinate had no quote; added from the page
+220-046,facts:longitude:exact_quote,,"Longitude3,1265°",coordinate had no quote; added from the page
+220-047,facts:latitude:exact_quote,,"Latitude48,1979°",coordinate had no quote; added from the page
+220-047,facts:longitude:exact_quote,,"Longitude3,26753°",coordinate had no quote; added from the page
+220-048,facts:latitude:exact_quote,,"Latitude46,80781°",coordinate had no quote; added from the page
+220-048,facts:longitude:exact_quote,,"Longitude4,43048°",coordinate had no quote; added from the page
+220-049,facts:latitude:exact_quote,,"Latitude46,80781°",coordinate had no quote; added from the page
+220-049,facts:longitude:exact_quote,,"Longitude4,43048°",coordinate had no quote; added from the page
+220-050,facts:latitude:exact_quote,,"Latitude46,80781°",coordinate had no quote; added from the page
+220-050,facts:longitude:exact_quote,,"Longitude4,43048°",coordinate had no quote; added from the page
+220-051,facts:latitude:exact_quote,,"Latitude46,80781°",coordinate had no quote; added from the page
+220-051,facts:longitude:exact_quote,,"Longitude4,43048°",coordinate had no quote; added from the page
+220-052,facts:latitude:exact_quote,,Latitude44.55907°,coordinate had no quote; added from the page
+220-052,facts:longitude:exact_quote,,Longitude4.74469°,coordinate had no quote; added from the page
+220-053,facts:latitude:exact_quote,,Latitude44.55907°,coordinate had no quote; added from the page
+220-053,facts:longitude:exact_quote,,Longitude4.74469°,coordinate had no quote; added from the page
+220-001,event_date,1856-05,1856-06,"the only dated evidence is a paper of 1 June saying service ""is interrupted""; May was an inference"
+220-001,facts:event_date:exact_quote,"Mémorial de la Loire, 1er juin","On lit dans le Mémorial de la Loire, du 1er juin :",page wording of the lead-in
+220-001,facts:first_reported:exact_quote,Le service est interrompu sur le chemin de fer de la Méditerranée et sur celui de Saint-Etienne,"On lit dans le Mémorial de la Loire, du 1er juin :",old quote did not name the paper
+220-001,summary,The great flood at the end of May 1856 stopped trains on the Saint-Étienne railway as well as on the Mediterranean line. A local paper gave the news on 1 June. The day the stoppage began is not stated.,The great flood of 1856 stopped trains on the Saint-Étienne railway as well as on the Mediterranean line. A local paper gave the news on 1 June. The day the stoppage began is not stated.,matches the date evidence
+220-004,facts:place:exact_quote,,entre la nouvelle gare de Saint-Just et la bifurcation de l’ancienne ligne de Andrézieux,exact quote was missing; added from the page
+220-004,facts:country:exact_quote,,entre la nouvelle gare de Saint-Just et la bifurcation de l’ancienne ligne de Andrézieux,exact quote was missing; added from the page
+220-004,facts:first_reported:exact_quote,,"Le Mémorial de la Loire, du 17 juin, complète les renseignements que nous avons donnés hier",exact quote was missing; added from the page
+220-004,facts:event_date:exact_quote,vers sept heures vingt-huit minutes que le déraillement a eu lieu,"Le Mémorial de la Loire, du 17 juin, complète les renseignements que nous avons donnés hier","old quote gave only the hour, not the month"
+220-005,facts:event_date:exact_quote,C’est ainsi que le premier train de soldats entre en gare de Toulon en ce jour.,24 avril 1859,"old quote said only ""on this day""; this is the heading above it"
+220-006,facts:event_date:exact_quote,1862. 1er septembre. Ouverture de la ligne,1862. 1er septembre. Ouverture de la ligne Toulon–Les Arcs.,"full entry, names the line"
+220-006,facts:place:exact_quote,,1862. 1er septembre. Ouverture de la ligne Toulon–Les Arcs.,"full entry, names the line"
+220-006,facts:country:exact_quote,,1862. 1er septembre. Ouverture de la ligne Toulon–Les Arcs.,"full entry, names the line"
+220-007,facts:place:exact_quote,Trois voies sont couvertes par une halle,Le premier bâtiment est construit par l'architecte Laroze.,names what burned: the station building
+220-007,facts:country:exact_quote,Trois voies sont couvertes par une halle,Le premier bâtiment est construit par l'architecte Laroze.,names what burned: the station building
+220-007,summary,Fire destroyed the great train shed that covered three tracks at Toulon station in 1868. The day and the cause were not found.,"Fire destroyed the first station building at Toulon, the work of the architect Laroze, in 1868. A shed covered three tracks there. The day and the cause were not found.",the page says the building burned; it does not say so of the train shed
+220-007,writing-notes:period_words,halle; voies couvertes,voies couvertes,the page does not say the shed burned
+220-007,writing-notes:headline_ideas,FIRE TAKES THE STATION ROOF (new) | TOULON SHED IN ASHES (new),FIRE TAKES TOULON STATION (new) | STATION IN ASHES (new),"the page says the building burned, not the shed or roof"
+220-007,writing-notes:player_link,Pay to rebuild the shed or leave passengers in the rain.,Pay to rebuild the station or make do without one.,"the page says the building burned, not the shed"
+220-008,facts:killed:exact_quote,80 morts,200 blessés et 80 morts,fuller wording
+220-008,facts:injured:exact_quote,200 blessés,200 blessés et 80 morts,fuller wording
+220-009,facts:place:exact_quote,,"près de la gare de Beaugency, sur la ligne d’Orléans",exact quote was missing; added from the page
+220-009,facts:country:exact_quote,,"près de la gare de Beaugency, sur la ligne d’Orléans",exact quote was missing; added from the page
+220-009,facts:people_named:exact_quote,,causant la mort du mécanicien Louis TIRION/THIRION et du chauffeur François Constentin LEGRIS,exact quote was missing; added from the page
+220-009,facts:killed:exact_quote,,causant la mort du mécanicien Louis TIRION/THIRION et du chauffeur François Constentin LEGRIS,exact quote was missing; added from the page
+220-009,facts:injured:exact_quote,Quinze voyageurs ont été blessés,"Quinze voyageurs ont été blessés, mais légèrement.",full sentence
+220-009,summary,"In a storm on 19 October 1853 a late special passenger train from Bordeaux missed the stop signals near Beaugency, west of Orléans, and ran into a goods train. The driver and fireman died and fifteen passengers were hurt.","In a storm on 19 October 1853 a late special passenger train from Bordeaux missed the stop signals near Beaugency, west of Orléans, and ran into a goods train. The driver and fireman died and fifteen passengers were slightly hurt.",the page says slightly
+220-010,facts:first_reported:exact_quote,,Journal de Maine et Loire du 01/10/1866,exact quote was missing; added from the page
+220-010,facts:event_date:exact_quote,"La circulation est interrompue du côté d’Orléans, sur la ligne du Centre,","A Orléans, hier 27, à onze heures du soir, la Loire avait atteint 6m84.",old quote held no date
+220-011,facts:event_date:exact_quote,,Journée du 11 octobre 1870 :,exact quote was missing; added from the page
+220-012,facts:first_reported:exact_quote,La distance de Besançon à Dole est d'une heure et demie.,On peut lire dans le journal cité précédemment :,old quote did not concern the paper; the page earlier names L’Impartial
+220-013,facts:place:exact_quote,,sous-chef de gare de Franois,exact quote was missing; added from the page
+220-013,facts:place:source_link,https://www.victimesdurail.fr/1866-suites-judiciaires-de-laccident-de-franois-25/,https://www.franois.fr/7-la-gare-le-chemin-de-fer-a-franois-version-longue/,exact quote was missing; added from the page
+220-013,facts:country:exact_quote,,sous-chef de gare de Franois,exact quote was missing; added from the page
+220-013,facts:country:source_link,https://www.victimesdurail.fr/1866-suites-judiciaires-de-laccident-de-franois-25/,https://www.franois.fr/7-la-gare-le-chemin-de-fer-a-franois-version-longue/,exact quote was missing; added from the page
+220-013,facts:railroad:exact_quote,,ligne de Dole à Belfort,exact quote was missing; added from the page
+220-014,facts:event_date:exact_quote,,Audience du samedi 5 janvier.,exact quote was missing; added from the page
+220-014,facts:place:exact_quote,,devant le tribunal correctionnel de Besançon,exact quote was missing; added from the page
+220-014,facts:country:exact_quote,,devant le tribunal correctionnel de Besançon,exact quote was missing; added from the page
+220-014,facts:railroad:exact_quote,,Déclare la Compagnie de Paris-Lyon civilement responsable.,exact quote was missing; added from the page
+220-014,people_named,Louis-Xavier Tricot; M. Rain (presiding judge),Jean-Louis-Xavier Tricot; M. Rain (presiding judge),name as the court report prints it
+220-014,facts:people_named:exact_quote,,Présidence de M. RAIN.,exact quote was missing; added from the page
+220-013,people_named,Louis-Xavier Tricot (deputy stationmaster),Jean-Louis-Xavier Tricot (deputy stationmaster),name as the quoted court report prints it (Wikipedia: Louis-Xavier Tricot)
+220-016,facts:event_date:exact_quote,,"La Presse des 6-7 avril 1874, p. 2.",exact quote was missing; added from the page
+220-016,facts:place:exact_quote,"À 22 heures 45, quelques kilomètres avant son arrivée à","à Perrigny, le train express-poste Marseille-Lyon-Paris heurte un train de marchandises en panne de machine",old quote stopped before the place name
+220-016,facts:country:exact_quote,"À 22 heures 45, quelques kilomètres avant son arrivée à","à Perrigny, le train express-poste Marseille-Lyon-Paris heurte un train de marchandises en panne de machine",old quote stopped before the place name
+220-016,people_named,,"Édouard de Billy (passenger, killed)",the page names one of the two dead
+220-003,writing-notes:what_was_known_that_day,The wooden station had burned in part.,There had been a fire at the wooden station.,no source says how much burned
+220-017,facts:railroad:exact_quote,"Par décret du 5 décembre 1857, la Compagnie du Chemin de Fer de St Rambert à Grenoble devient",Compagnie des chemins de fer du Dauphiné,old quote stopped before the name
+220-018,facts:event_date:exact_quote,,l'inondation de grenoble lors de la crue du 2 novembre 1859,exact quote was missing; added from the page
+220-019,place,Grenoble and the Saint-Rambert-d’Albon to Rives line,Saint-Rambert-d’Albon to Rives line,the page does not put the imperial couple at Grenoble
+220-019,facts:event_date:exact_quote,07/09/1860,"Le 07/09/1860, inauguration officielle de la ligne de ligne de Saint-Rambert-d’Albon à Rives",fuller wording
+220-019,facts:place:exact_quote,,inauguration officielle de la ligne de ligne de Saint-Rambert-d’Albon à Rives,exact quote was missing; added from the page
+220-019,facts:country:exact_quote,,inauguration officielle de la ligne de ligne de Saint-Rambert-d’Albon à Rives,exact quote was missing; added from the page
+220-019,latitude,45.19131,,"coordinates were those of Grenoble station, which the page does not give as the place"
+220-019,facts:latitude,45.19131,,row removed with the emptied cell
+220-019,longitude,5.7141,,"coordinates were those of Grenoble station, which the page does not give as the place"
+220-019,facts:longitude,5.7141,,row removed with the emptied cell
+220-019,summary,"Napoléon III and Empress Eugénie were at Grenoble in September 1860, and a railway history says they inaugurated the line from Saint-Rambert on the 7th, although trains had been using it for some years.","A railway history says Napoléon III and Empress Eugénie officially inaugurated the line from Saint-Rambert-d’Albon to Rives on 7 September 1860. They came from Paris to Saint-Rambert by special train, and the inaugural train set out from there. The line had already been in use since 1856.",the page does not say they were at Grenoble
+220-020,facts:event_date:exact_quote,,"7 mai.France: ouverture de la section Saint-Germain-des-Fossés–Clermont-Ferrand, par Gannat",entry with its date and country
+220-020,facts:place:exact_quote,"ouverture de la section Saint-Germain-des-Fossés–Clermont-Ferrand, par Gannat","7 mai.France: ouverture de la section Saint-Germain-des-Fossés–Clermont-Ferrand, par Gannat",entry with its date and country
+220-020,facts:country:exact_quote,"ouverture de la section Saint-Germain-des-Fossés–Clermont-Ferrand, par Gannat","7 mai.France: ouverture de la section Saint-Germain-des-Fossés–Clermont-Ferrand, par Gannat",entry with its date and country
+220-040,facts:event_date:exact_quote,,11 août.France: ouverture de la section Laroche-Migennes-Auxerre de la ligne de Laroche-Migennes,entry with its date and country
+220-040,facts:place:exact_quote,ouverture de la section Laroche-Migennes-Auxerre de la ligne de Laroche-Migennes à Cosne,11 août.France: ouverture de la section Laroche-Migennes-Auxerre de la ligne de Laroche-Migennes,entry with its date and country
+220-040,facts:country:exact_quote,ouverture de la section Laroche-Migennes-Auxerre de la ligne de Laroche-Migennes à Cosne,11 août.France: ouverture de la section Laroche-Migennes-Auxerre de la ligne de Laroche-Migennes,entry with its date and country
+220-022,facts:event_date:exact_quote,dimanche 2 juillet,"le dimanche 2 juillet, vers 5h30 du matin",fuller wording
+220-022,facts:first_reported:exact_quote,,"Le Petit Journal, édition du 7 juillet 1871",exact quote was missing; added from the page
+220-022,facts:killed (later study):exact_quote,,"M. Guitton, entrepreneur, décédé lors de son transport à l’hôpital",exact quote was missing; added from the page
+220-023,facts:how_it_ended:exact_quote,,"Réparée sommairement, elle sert jusqu'en 1857",exact quote was missing; added from the page
+220-024,facts:event_date:exact_quote,,"Le Temps, édition du 6 octobre 1871",exact quote was missing; added from the page
+220-024,facts:first_reported:exact_quote,,"Le Temps, édition du 6 octobre 1871",exact quote was missing; added from the page
+220-024,summary,"A passenger train and an engine coming off the depot track collided at noon under the Marots bridge, close to Troyes station, in early October 1871. No passenger died. The engine driver, whom the paper blamed, was thought to be dying.","A passenger train and an engine collided at noon under the Marots bridge, close to Troyes station, in early October 1871. No passenger died. The engine driver, whom the paper blamed, was thought to be dying.",the newspaper only puts the crash at the junction with the depot line; it is Wikipedia that has the engine leaving the depot
+220-026,facts:place:exact_quote,,"Enjambant la vallée de l’Arc, au sud de la ville d’Aix-en-Provence, un viaduc se dresse.",exact quote was missing; added from the page
+220-026,facts:country:exact_quote,,"Enjambant la vallée de l’Arc, au sud de la ville d’Aix-en-Provence, un viaduc se dresse.",exact quote was missing; added from the page
+220-029,facts:people_named:exact_quote,,Antoine Pons,exact quote was missing; added from the page
+220-032,facts:people_named:exact_quote,M. le maire présenta à l’Empereur les clefs de la ville.,"C’est ainsi que Napoléon III, accompagné de son épouse Eugénie,",old quote did not name them
+220-033,facts:event_date:exact_quote,,les 22 et 23 septembre 1866,page dates the storm upstream; it gives no day for Nevers
+220-036,facts:place:exact_quote,Le train est arrivé à Mâcon,"Le train est arrivé à Mâcon, sur le trajet de la voie ferré PLM",fuller wording
+220-036,summary,"The railway came to Mâcon on 10 July 1854, when the line from Chalon to Lyon opened.",The railway came to Mâcon on 10 July 1854. A local account calls it an enormous change in the movement of people and goods.,the page opened does not mention the Chalon to Lyon line
+220-038,facts:event_date:exact_quote,"le 1er août, vers quatre heures quarante minutes","ce matin, 1er août, vers quatre heures quarante minutes",page wording
+220-038,facts:first_reported:exact_quote,,Le Petit Journal du 3 août 1867,exact quote was missing; added from the page
+220-038,facts:how_it_ended:exact_quote,,le condamna à un an de prison et 200 francs d'amende,exact quote was missing; added from the page
+220-038,facts:how_it_ended (five charged),,five track workers,row added: the other quote covers only the foreman
+220-038,facts:how_it_ended (convicted),,convicted,row added: shows the conviction
+220-041,facts:event_date:exact_quote,A six heures le pont de Laroche saute et se trouve complètement détruit,Combat de Brienon sur Armançon du 25 janvier 1871,old quote gave only the hour
+220-042,summary,"The line between Valence and Lyon opened in 1855 with no ceremony at all. The railway company gave 3,000 francs to the poor instead.","The line between Valence and Lyon opened in 1855 with no official inauguration. The railway company gave 3,000 francs to the poor instead.",the page says only that there was no official inauguration
+220-044,summary,"A young railway porter, Ange Auguste Martin, was the victim of a careless act at Valence station on 2 October 1863. The page found does not say what happened to him.","A young railway porter, Ange Auguste Martin, is named in an accident at Valence station on 2 October 1863 that the page puts down to carelessness. It does not say whose carelessness, or what happened to him.",the page does not call him the victim of someone else’s act
+220-045,facts:event_date (year),,1866,"row added: the other quote says ""that year""; 1866 is the heading above it"
+220-045,facts:people_named:exact_quote,considéré comme l'un des architectes officiels de Napoléon 3.,"Elles sont l’œuvre du même architecte, Louis-Jules Bouchot",old quote did not name him
+220-046,facts:railroad:exact_quote,,La compagnie du chemin de fer de Paris Lyon-Méditerranée nous transmet la note,exact quote was missing; added from the page
+220-046,facts:first_reported:exact_quote,"Le terrible accident a eu lieu entre Sens et Montereau, à treize kilomètres de Sens, près de Pont-sur-Yonne.","Le Petit Journal, édition du 19 septembre 1871",old quote did not name the paper
+220-046,facts:place:exact_quote,"Le terrible accident a eu lieu entre Sens et Montereau, à treize kilomètres de Sens, près de Pont-sur-Yonne.",On a transporté les morts dans l'église du hameau la Chapelle-Champigny.,old quote did not name Champigny
+220-047,facts:place:exact_quote,Audience du 20 mars.,TRIBUNAL CORRECTIONNEL DE SENS,old quote did not name the court
+220-047,facts:country:exact_quote,Audience du 20 mars.,TRIBUNAL CORRECTIONNEL DE SENS,old quote did not name the court
+220-047,facts:money:exact_quote,,le tribunal leur octroiera des indemnités allant de 12 000 à 60 000 francs,exact quote was missing; added from the page
+220-047,facts:money:source_link,https://www.victimesdurail.fr/1872-champigny-justice/,https://fr.wikipedia.org/wiki/Liste_des_accidents_ferroviaires_en_France_dans_les_ann%C3%A9es_1870,exact quote was missing; added from the page
+220-047,facts:first_reported:exact_quote,,Gazette des tribunaux : journal de jurisprudence et des débats judiciaires,"quote names the paper; its date, 25 March 1872, stands beside it on the page"
+220-047,summary,"The director of the railway company, Audibert, stood trial at Sens on 20 March 1872 over the Champigny wreck. Engineers told the court the accident was no matter of chance. That August the civil court ordered the company to pay damages in eleven cases.","The director of the railway company, Audibert, stood trial at Sens on 20 March 1872 over the Champigny wreck. The inspecting engineers had declared that it was no matter of chance. That August the civil court gave eleven judgments on claims for damages.","page: ""Les ingénieurs du contrôle""; it does not say they spoke in court, nor that all eleven claims won"
+220-047,writing-notes:headline_ideas,"RAILWAY CHIEF IN THE DOCK AT SENS (new) | “NOT CHANCE,” SAY THE ENGINEERS (new)",RAILWAY CHIEF IN THE DOCK AT SENS (new) | ENGINEERS RULE OUT CHANCE (new),quotation marks made an invented line look like real words
+220-049,summary,"During the miners’ strike at Le Creusot, in the first days of April 1870, women crowded onto the track in front of the engine that was to take three arrested women to Autun, and got them freed. A paper said later prisoners were moved by night for fear of it happening again.","During the miners’ strike at Le Creusot in April 1870, women crowded onto the track in front of the engine that was to take three arrested women to Autun, and got them freed. A paper said later prisoners were moved by night for fear of it happening again.","""first days of April"" on the page dates the spread of the strike, not this scene"
+220-049,facts:event_date:exact_quote,Aux premiers jours d'avril,"Aux premiers jours d'avril, toutes les mines sont en grève.","full sentence; it dates the strike, not the scene itself"
+220-050,facts:event_date:exact_quote,"Des trains de soldats pour le front de l'Est passaient au Creusot, et les occupants affamés demandaient des vivres.","Déjà le 3 octobre, un incident caractéristique avait révélé la sensibilité extrême de la population",old quote held no date
+220-050,summary,Troop trains bound for the eastern front came through Le Creusot at the start of October 1870 with hungry soldiers on board asking for food.,Troop trains bound for the eastern front came through Le Creusot on 3 October 1870 with hungry soldiers on board asking for food.,the page gives the day
+220-051,facts:event_date:exact_quote,,"Le 26 mars, les choses ne se passent pas exactement comme prévu.",exact quote was missing; added from the page
+220-052,facts:event_date:exact_quote,,"Le Conseil décide, ce 9 avril 1853",exact quote was missing; added from the page
+220-001,record,,fixed,sources reopened 2026-12-30
+220-002,record,,ok,sources reopened 2026-12-30
+220-003,record,,fixed,sources reopened 2026-12-30
+220-004,record,,fixed,sources reopened 2026-12-30
+220-005,record,,fixed,sources reopened 2026-12-30
+220-006,record,,fixed,sources reopened 2026-12-30
+220-007,record,,fixed,sources reopened 2026-12-30
+220-008,record,,fixed,sources reopened 2026-12-30
+220-009,record,,fixed,sources reopened 2026-12-30
+220-010,record,,fixed,sources reopened 2026-12-30
+220-011,record,,fixed,sources reopened 2026-12-30
+220-012,record,,fixed,sources reopened 2026-12-30
+220-013,record,,fixed,sources reopened 2026-12-30
+220-014,record,,fixed,sources reopened 2026-12-30
+220-015,record,,ok,sources reopened 2026-12-30
+220-016,record,,fixed,sources reopened 2026-12-30
+220-017,record,,fixed,sources reopened 2026-12-30
+220-018,record,,fixed,sources reopened 2026-12-30
+220-019,record,,fixed,sources reopened 2026-12-30
+220-020,record,,fixed,sources reopened 2026-12-30
+220-021,record,,ok,sources reopened 2026-12-30
+220-022,record,,fixed,sources reopened 2026-12-30
+220-023,record,,fixed,sources reopened 2026-12-30
+220-024,record,,fixed,sources reopened 2026-12-30
+220-025,record,,ok,sources reopened 2026-12-30
+220-026,record,,fixed,sources reopened 2026-12-30
+220-027,record,,ok,sources reopened 2026-12-30
+220-028,record,,ok,sources reopened 2026-12-30
+220-029,record,,fixed,sources reopened 2026-12-30
+220-030,record,,ok,sources reopened 2026-12-30
+220-031,record,,ok,sources reopened 2026-12-30
+220-032,record,,fixed,sources reopened 2026-12-30
+220-033,record,,fixed,sources reopened 2026-12-30
+220-034,record,,ok,sources reopened 2026-12-30
+220-035,record,,ok,sources reopened 2026-12-30
+220-036,record,,fixed,sources reopened 2026-12-30
+220-037,record,,ok,sources reopened 2026-12-30
+220-038,record,,fixed,sources reopened 2026-12-30
+220-039,record,,ok,sources reopened 2026-12-30
+220-040,record,,fixed,sources reopened 2026-12-30
+220-041,record,,fixed,sources reopened 2026-12-30
+220-042,record,,fixed,sources reopened 2026-12-30
+220-043,record,,ok,sources reopened 2026-12-30
+220-044,record,,fixed,sources reopened 2026-12-30
+220-045,record,,fixed,sources reopened 2026-12-30
+220-046,record,,fixed,sources reopened 2026-12-30
+220-047,record,,fixed,sources reopened 2026-12-30
+220-048,record,,ok,sources reopened 2026-12-30
+220-049,record,,fixed,sources reopened 2026-12-30
+220-050,record,,fixed,sources reopened 2026-12-30
+220-051,record,,fixed,sources reopened 2026-12-30
+220-052,record,,fixed,sources reopened 2026-12-30
+220-053,record,,ok,sources reopened 2026-12-30

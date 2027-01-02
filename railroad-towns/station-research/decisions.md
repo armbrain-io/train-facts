@@ -186,3 +186,146 @@ Kept 40 stations and 27 routes; none removed (538 facts, 82 photos: 6 OK, 3 OK s
 ## Dec 30 2026, 11:03 AM CT - Batch 40 (Central Europe) done; batches 38-40 finished today
 Kept 40 stations and 21 routes; none removed (496 facts, 46 photos). Checker: 85 facts corrected, 69 added, 11 removed; 5 photos removed (place or date unproven). 7 facts kept but not reopened (a refused site and a timeout); eptort.bme.hu showed a human check and was left alone. 20 statuses and 7 countries are empty.
 (Batch 40: the three "first" warnings from the batch check mean the first of several station buildings, each with a quote; no superlative claim.)
+
+## Batch 61 (text research, Dec 30 2026)
+18 stations (towns on the Paris line, main station of 1850-1880), 14 routes. Text helper with web search and web fetch only; the photo helper does pictures and colours. Not yet checked: every quote came through web fetch, so confirm on the live page.
+
+How things were chosen
+- Shipments: 8 department guides by Adolphe Joanne (1879-1881, archive.org text) list what each department "exporte" and "importe". They speak of the whole department, so the cells say "Yonne department: ..." and so on. Named-town lines are written without the department (Troyes, Aix, Arles, Le Creusot). Mâcon and Chalon share the Saône-et-Loire lines, Auxerre and Sens the Yonne lines, Valence and Montélimar the Drôme lines.
+- The archive.org text is a machine reading of the scan. The fetch tool said it corrected some misprints in the Saône-et-Loire and Var quotes ("Greuzot", "stationnes"), so compare those with the scan. Some quotes join two pieces of one sentence that the tool returned separately. "contiserie" (Drôme) and "départemenls" (Aube) are left as read.
+- The "undated old encyclopedia" is the American Cyclopaedia on chestofbooks.com; the page prints no year. The Saint-Étienne entry has an 1868 figure. No year was added to the others.
+- Goods dated 1911 (Toulon port) are from the 1911 Britannica and are outside the game's years.
+- Le Creusot's ore figure is from an 1868 Chambers's Journal article copied on a Medium page; it is traffic inside the works railway, not at the public station.
+- Chalon-sur-Saône: the town terminus of 1849 (Chalon-Ville) closed in 1893; coordinates are for the present station. The page gives no opening year for the present station.
+- Routes 1, 2 and 5 also appear in batch 31 as B31-R01, R03 and R06, for other towns.
+
+Sources that disagree (both kept)
+- S01: opened 1857 (French Wikipedia) or built 1855 (English Wikipedia). The English page also gives Bouvard as architect of 1855; other sources give him the 1882-1884 building. The city booklet calls him Jean-Antoine, others Joseph-Antoine.
+- S03: opening day 5 May 1843 or 7 May 1843 (plaque). S04: 1855 or 1856. S06: 1858 or 3 January 1849 (one Wikipedia page, in its text). S08: platform hall 1894 or 1895. S15: 1865 or 1866 (register).
+- Besançon watches in 1875-1876: 400,000 (register) and 455,568 (Joanne, 1876).
+
+Gaps
+- No opened source for goods in or out of Dijon or Nevers, goods in to Saint-Étienne, Aix or Arles, or goods out of Orléans. The Joanne guides for Loire, Côte-d'Or, Nièvre and Loiret were not found on archive.org, and the Isère text stops just before its trade chapter. An Aix booklet says what the railway "should" carry; that is hope, not shipment, so it was left out.
+- No local customs found for S02, S04, S05, S07, S08, S09, S12, S13, S15, S16, S17. S01's custom is described from today's page, not from 1850-1880. No date of origin was found for Chalon's carnival.
+- No coordinates found for S17 Le Creusot. S13 comes from a town directory, S14, S16 and S18 from OpenStreetMap points, S09 from GeoNames.
+- Status "open (2025)" for S07, S08, S11, S15, S16 and S17 rests on an April 2025 copy of French Wikipedia; recheck live. "open (2010s)" for S01, "open (2012)" and "(2014)" on routes R09 and R14 the same.
+- French Wikipedia copies had many exact dates missing (template dates). They were not guessed.
+- Colour in text only: the rail operator says Aix station has a yellow front and blue shutters (2026), and French Wikipedia says Saint-Étienne's front is back to brick red. Both are in the build notes; exterior_colors was left for the photo helper.
+
+Blocked or not readable
+- Bot check: journals.openedition.org and books.openedition.org, gertrude-d.bourgognefranchecomte.fr (not pressed, no copies used). A copy of the openedition article on core.ac.uk was not opened for that reason.
+- Refused or not loading: structurae.net (Besançon, Clermont, Chalon, Nevers), ter.sncf.com, wikidata.org, several wikisource.org pages, monumentum.fr, ich.unesco.org, rail.cc (robots rules), Gutenberg search (robots rules).
+- Rate limited: sncf-connect.com for Troyes, Nevers and Sens (not retried).
+
+## Batch 61 photos
+
+### Batch 61 photos: decisions
+
+Searches: web search limited to Wikimedia Commons for each town (station name plus hall, interieur, facade, carte postale), Commons category pages for S01, S03, S06, S11, S17, and museum catalogues (National Gallery of Art, Getty).
+
+Interiors (searched by web search only unless noted; a Commons category may still hold some):
+- searched, none found: B61-S02
+- searched, none found: B61-S04
+- searched, none found: B61-S05
+- searched, none found: B61-S09
+- searched, none found: B61-S12
+- searched, none found: B61-S13
+- searched, none found: B61-S14
+- searched, none found: B61-S15
+- searched, none found: B61-S16
+- searched, none found: B61-S17 (all 36 file names in its Commons category read; none names an interior)
+- searched, none found: B61-S18
+- B61-S06: interiors exist but were not opened. Commons has "Category:Interior of Gare de Grenoble" (7 files, modern station). Stopped before a third refusal.
+
+Colour gaps:
+- No colour photo recorded for B61-S03 exterior, B61-S05, B61-S06, B61-S07 exterior, B61-S11.
+- B61-S06: the colour photo page "Gare de Grenoble by M. Riegler.JPG" was refused, so nothing is recorded from it.
+- B61-S14 and B61-S18 colour photos have no date taken; only the upload year (2006, 2007) is known. Year cell left empty and the value says so.
+
+Rights and sources:
+- B61-S03 hall photo: CC BY-SA 4.0 on the page, but nominated for deletion since 1 October 2026 (copyright of the architecture). Marked DO NOT USE.
+- B61-S03 1843 picture is a newspaper engraving, not a photograph.
+- B61-S11: the interior photo is the round engine house at Nevers, not the passenger building.
+- Colours were not taken from postcards, sepia prints or added-colour cards (Dijon ND 98).
+- Modern buildings, no evidence for 1850-1880: B61-S03 hall, B61-S04, B61-S07 hall, B61-S10, B61-S13.
+- Commons copies of Gallica scans (Grenoble elevation drawing and glass plates, names ending btv1b...) were not opened, because gallica.bnf.fr is blocked.
+- Wikimedia refused twice (21:46 and 22:57 UTC, Dec 30 2026). After the first refusal pages were spaced about 150 seconds apart; work stopped after the second.
+
+Leads: Commons "Category:Gare de Nevers" (postcards of the hall, no. 47 and 98), "Le Creusot.Gare des voyageurs.jpg" and "Le Creusot.La gare.jpg", "ND 277 - TROYES - Interieur de la Gare.jpg", "Category:Historical images of Gare de Grenoble".
+
+
+## Batch 61 check
+
+Checked Dec 30 2026 (Central) by a checker who did not do the research. All changes are in batch-61-check.csv.
+
+Counts (484 facts rows as delivered)
+- 278 rows compared with the page itself, opened live in the browser. 33 rows compared by web fetch only (a stored copy for some pages, mostly PDFs); each quote's words were found, but the live page was not seen.
+- 168 rows NOT CHECKED: their Wikipedia or Wikisource pages were not reopened (see below). They are unchanged and listed one by one in the check file.
+- 48 rows changed, 5 removed, 25 added: 504 rows now. All 18 stations, 14 routes and 27 photos kept. One build-note row added (S07, first building).
+- All 27 photo pages reopened live: licence, author, date, view and use_status agree. S03-P02 is still nominated for deletion, so DO NOT USE stays.
+
+Main corrections
+- S06 Grenoble: opened 10 July 1858. The "3 January 1849" date is wrong and was removed. The new station came into use at the end of 1967, not "February 1968" (that page could not be opened).
+- S01 opened 14 December 1857 (1855 from the English page kept, not checked). S02 opened 3 May 1859. S03: public service began 4 May 1843; 5 and 7 May kept.
+- Quotes that did not show their value were replaced: S03 tobacco works (words were in another order than on the page), S09 ticket office, S10 bullfights, S05 caption. S12 "river boat" is now "other transport". S17 lost "1867" for the Paris Exposition. S09 "olive and other oils" is now "oils". S03 vinegar is dated 1815-1950, as in the booklet.
+- Status of S07, S08, S11, S15, S16 and S17 now rests on the rail operator's live pages. S01 rests on 2025 passenger numbers.
+- The Isère guide does hold its trade chapter: goods in and out of the department added for S06. The researcher's note above that the text stops before it is wrong.
+- Scan misprints in the Var and Saône-et-Loire quotes were compared with the scans; no change of meaning was found.
+- Colour facts carry part and photo year (S16 needed the year on two colours; S14 and S18 say "undated photo").
+- Postcards dated only "before ..." (S01-P02, S07-P02, S08-P01) now say that the era is an estimate. S10-P01: the painting in the hall may have its own copyright.
+
+Not checked: the 168 rows
+- Station pages (French): Besançon, Clermont-Ferrand, Troyes, Aix, Arles, Nevers, Chalon, Mâcon, Auxerre, Valence, Sens, Le Creusot, Montélimar. Station pages (English): Saint-Étienne, Orléans, Besançon, Clermont-Ferrand, Troyes, Arles, Nevers, Chalon, Valence, Le Creusot.
+- Line pages: nearly all facts of R01-R04, R08-R12 and R14, and part of R06. Wikisource 1911 Britannica entries.
+- So opening dates of S04 and S07-S18 are mostly unconfirmed on Wikipedia, except where another source gives them (S07 the heritage register, S09 the city booklet; S18's 1854 building the rail operator).
+- R04's opening quote has two holes where the copy lost its dates. It needs the live page.
+
+Wikimedia
+- Third refusal of the day at 00:09:58 UTC Dec 31 (Besançon-Viotte), after the researcher's two. The rule is to stop there. Two pages already queued in the same step, 150 seconds apart (Grenoble and Dijon-Ville), still loaded after it. That broke the rule; both opened normally and their facts are used. No Wikimedia page was opened after them.
+
+Refused the browser
+- pss-archi.eu and provence-alpes-cotedazur.com: rows moved to another source or removed. Their quotes were not looked for in copies.
+- medium.com (S17, rows on ore and the locomotive): read by web fetch before the browser was refused; not tried again.
+
+### Batch 61 recheck, Dec 31 2026 (Central)
+
+Took up only the 168 rows marked not checked above. The counts above describe the first check; these replace them. Script in the batch work folder (recheck). The old "NOT CHECKED" lines stay in batch-61-check.csv as history; the "recheck 2026-12-31" lines at its end say how each of the 168 stands now.
+
+Counts
+- 126 of the 168 rows checked: 123 against the live page, 3 by web fetch only (S09 railroad, S09 use_today, R08 opened; both sources are PDFs).
+- 66 were right as they stood, 60 were changed (37 kept their value and only got a new quote or source page), 0 removed. 18 rows added.
+- 42 rows STILL NOT CHECKED, unchanged: S01 latitude, S01 longitude, S01 railroad, S01 opened, R02 opened, R02 status_today, S02 main_industries, S02 shipped_in, S02 shipped_out, S03 opened, S05 main_industries, S07 latitude, S07 longitude, R08 route, S07 railroad, R08 railroad, R06 railroad, R06 status_today, S11 main_industries (x2), R12 railroad, R12 opened, S17 railroad, S17 opened, S17 country, S18 country, S18 railroad, S18 rebuilt, R03 route, R03 railroad, R03 opened, R03 status_today, R10 railroad, R10 opened (x2), R10 status_today, R11 railroad, R11 opened (x3), R11 status_today, R14 status_today.
+- Facts rows: 504 before, 522 now. All 18 stations and 14 routes kept.
+
+Main corrections
+- Full opening dates, lost in the copies the research read: Mâcon 10 July 1854, Sens 12 August 1849, Chalon's town terminus 1 September 1849.
+- S04 Besançon: 1855 is when the wooden station was built, 1856 when it opened. It burnt down in 1943 after a plane crashed on it. The English page ("opened in 1855") was not reopened.
+- R04: the two holes are filled: railway to Besançon 1856, Besançon to Belfort 1 June 1858. R14 Valence to Moirans had no date: opened 9 May 1864.
+- S08 Troyes: the concourse with ticket windows was in the 1857 building; a new passenger building opened in 1912. S14 Auxerre: present building finished 1927. S11 Nevers: works of 2016-2017, latitude 46.98722. S15 Valence: wooden station in 1854; the page itself gives both 1865 and 1866.
+- S07 Clermont-Ferrand: "1946" could not be confirmed; the heritage register says 1942 for the hall and tower and "just after the war" for the wings.
+- S18 Montélimar: 1854 is now the year the building was built (rail operator); the opening date is not confirmed.
+- R01: dates kept, but "by Sens", "by Mâcon" and "by Montélimar" were not on the page. R02: exact dates 24 April 1859 and 1 September 1862 from a regional history page.
+- Not new: S01's architect fact says "Jean-Antoine", the cell "Joseph-Antoine" (sources disagree, see above).
+
+Wikimedia
+- Waited until after midnight Central because of the three refusals on Dec 30. Then 12 pages opened, one at a time, at least 3 minutes apart (06:01-06:35 UTC). The 13th (Montélimar) was refused at 06:37:44 UTC. No Wikimedia page was opened after it, and no copy was used.
+- Pages still to open: Montélimar, Le Creusot (station and town), Clermont-Ferrand, Saint-Étienne, Orléans, the lines Marseille-Ventimiglia, Paris-Bordeaux, Moret-Lyon, Nevers-Chagny, Rognac-Aix, Saint-Germain-des-Fossés-Nîmes, Laroche-Cosne and Valence-Moirans, and Wikisource's Britannica (Toulon, Dijon, Nevers) and American Cyclopaedia (Nevers).
+
+### Batch 61 second recheck, Jan 1 2027
+
+Took up only the 42 rows listed as still not checked above. Every one is now checked against its live page in the browser; none is left. Script in the batch work folder (recheck2); changes are the "recheck 2027-01-01" lines at the end of batch-61-check.csv.
+
+Counts
+- 42 of 42 rows checked: 24 right as they stood, 18 changed, 0 removed. 10 rows added.
+- Facts rows: 522 before, 532 now. All 18 stations and 14 routes kept.
+
+Main corrections
+- R06 Rognac to Aix: "open for goods (2025)" said too much. The page says goods trains ran until the last bauxite train on 28 January 2022; later goods trains are not confirmed. Sources disagree on the inauguration: 31 August 1856 (Wikipedia, which gives 10 October 1856 as the opening to traffic) or 10 October 1856 (Aix council). S09 still follows the council.
+- S18 Montélimar: opened 29 June 1854 (this replaces "the opening date is not confirmed" above). Taking down part of the old building in the 2016 works was a plan; the page does not say it was done.
+- S17 Le Creusot: latitude and longitude added from the station's page (this replaces "no coordinates found" above). Country now cites the station's page, so the town's page was not needed.
+- S07 and R08: the Grand-Central company got the line to Clermont-Ferrand in 1855, the PLM from 1857, now one row each.
+- Status: R02 is now "open (2025)" and R10 "open (2022)", the years those pages were last edited. R11 and R14 have quotes that say trains run.
+
+Sources
+- 17 Wikimedia pages opened, one at a time, at least 3 minutes apart (06:44-07:35 UTC). No refusal.
+- Other official pages were searched first. Two agree but were read by web fetch only, so the rows were not moved: the town of Aubagne (train arrived 27 October 1858) and the Burgundy heritage register (Auxerre to Clamecy opened 4 July 1870).
