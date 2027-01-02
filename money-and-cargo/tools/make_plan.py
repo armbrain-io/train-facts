@@ -653,6 +653,7 @@ EXTRA += [
     ("Ottoman Empire (Turkey, the Levant and the Balkan lines)", "1856", "1914", "railway fares, traffic, receipts, rates, cargo, pay and prices from consular reports, guidebooks and foreign statistical abstracts, missing decades"),
     ("Russia", "1900", "1914", "railway fares by class, journey times of the period, inn, food and cab prices from period guidebooks, a thin country"),
     ("Soviet Union", "1918", "1990", "railway freight traffic by cargo, costs, receipts, tariffs and pay from US government and League of Nations publications, missing decades"),
+    ("Latin America (Colombia, Peru, Chile, Venezuela and others)", "1920", "1955", "railway traffic, receipts, costs and cargo from US Commerce yearbooks and government handbooks, thin decades"),
 ]
 
 for r, a, b, sc in EXTRA:

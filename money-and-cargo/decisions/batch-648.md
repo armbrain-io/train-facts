@@ -23,3 +23,6 @@ Traffic figures only. No freight rates, fares, pay, costs or money accounts were
 - jec.senate.gov returned an error to the fetch tool for two documents, so it was not opened in the browser.
 - archive.org item comparisonsofuni0000unit is marked access-restricted and was not opened.
 - nber.org and cia.gov results were not opened.
+
+## After the check
+- 86 records kept, none removed; summaries now say rail only. `tools/build.py` must not be rerun for this batch from the old data file.
