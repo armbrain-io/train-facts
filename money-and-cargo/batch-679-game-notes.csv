@@ -1,0 +1,4 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Ireland,1990s,,,,"A mixed freight railway: in 1997 cement was 707 thousand tonnes, mineral ores 583, beer and stout 274, beet 163 and fertiliser 150.",SHIP-679-035 SHIP-679-051 SHIP-679-017 SHIP-679-026 SHIP-679-044,high
+Ireland,2000s,,,Fertiliser fell from 96 thousand tonnes in 2000 to 15 in 2003. Cement fell from 550 thousand tonnes in 2000 to 33 in 2009.,"Cargo fades while passengers grow: freight went from 2,707 to 825 thousand tonnes between 2000 and 2007, and passengers from 31,721 to 45,511 thousand.",SHIP-679-047 SHIP-679-050 SHIP-679-038 SHIP-679-080 ACCT-679-004 ACCT-679-009,high
+Ireland,2010s,,,,"A railway with few cargoes: in 2013 mineral ores were 364 of 589 thousand tonnes, general freight 176, and wood and cork 49.",SHIP-679-087 SHIP-679-101 SHIP-679-094 ACCT-679-015,high
