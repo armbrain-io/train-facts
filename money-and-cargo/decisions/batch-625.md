@@ -14,3 +14,6 @@
 - Mismatch on page 233: the average rye and wheat prices per pood do not agree with the tons and dollars printed beside them. Both summaries say so.
 - Undated on the page, so the year is empty: the four freight rates, pumice carting and pumice workmen's pay.
 - Gap: no passenger fares and no railway staff pay were found on the pages read.
+
+## After the check
+- 105 records kept, none removed. Page 255 (scan n258) values the ruble at $0.515 without tying it to these figures. `tools/build.py` must not be rerun for this batch from the old data file.
