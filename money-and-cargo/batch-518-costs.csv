@@ -1,0 +1,5 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-518-001,Britain,Monkland Railway,,tolls,use of each inclined plane,1½,British pence,ton,Goods taken over an inclined plane paid an extra 1½ pence a ton for each incline used. The table has no date; the book was printed in 1867.
+COST-518-002,Britain,Monkland Railway,,tolls,use of any crane,4,British pence,,Using a crane to load or unload cost 4 pence. No unit is printed beside this charge. The table has no date; the book was printed in 1867.
+COST-518-003,Britain,Monkland Railway,,tolls,wharfage,1,British pence,,"Goods loaded or unloaded at a wharf or basin paid 1 penny, but coal, dross, ironstone, limestone and pig iron were excepted. No unit is printed beside this charge. The table has no date; the book was printed in 1867."
+COST-518-004,Britain,Monkland Railway,,tolls,demurrage on waggons,1s. 6d.,GBP (s d),other: 24 hours,Keeping a wagon more than 12 hours after it arrived cost 1 shilling and 6 pence for every 24 hours or part of them. Page 510 of the same return says the charge was not rigidly enforced. The table has no date; the book was printed in 1867.

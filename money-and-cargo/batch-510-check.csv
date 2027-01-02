@@ -1,0 +1,22 @@
+id,field,old value,new value,reason
+SHIP-510-012,quantity (english_translation),horned cattle ... 3 476 Stück,horned cattle ... 3 476 head,German word Stück was left untranslated; for live animals it means head
+SHIP-510-012,unit (english_translation),horned cattle ... 3 476 Stück,horned cattle ... 3 476 head,German word Stück was left untranslated; for live animals it means head
+SHIP-510-013,quantity (english_translation),pigs ... 23 039 ditto [Stück],pigs ... 23 039 ditto [head],German word Stück was left untranslated; for live animals it means head
+SHIP-510-013,unit (english_translation),horned cattle ... 3 476 Stück ... pigs ... 23 039 ditto [Stück],horned cattle ... 3 476 head ... pigs ... 23 039 ditto [head],German word Stück was left untranslated; for live animals it means head
+SHIP-510-014,quantity (english_translation),sheep and goats ... 23 450 ditto [Stück],sheep and goats ... 23 450 ditto [head],German word Stück was left untranslated; for live animals it means head
+SHIP-510-014,unit (english_translation),horned cattle ... 3 476 Stück ... sheep and goats ... 23 450 ditto [Stück],horned cattle ... 3 476 head ... sheep and goats ... 23 450 ditto [head],German word Stück was left untranslated; for live animals it means head
+SHIP-510-019,quantity (english_translation),horned cattle ... 64 700 Stück,horned cattle ... 64 700 head,German word Stück was left untranslated; for live animals it means head
+SHIP-510-019,unit (english_translation),horned cattle ... 64 700 Stück,horned cattle ... 64 700 head,German word Stück was left untranslated; for live animals it means head
+SHIP-510-020,quantity (english_translation),pigs ... 105 851 ditto [Stück],pigs ... 105 851 ditto [head],German word Stück was left untranslated; for live animals it means head
+SHIP-510-020,unit (english_translation),horned cattle ... 64 700 Stück ... pigs ... 105 851 ditto [Stück],horned cattle ... 64 700 head ... pigs ... 105 851 ditto [head],German word Stück was left untranslated; for live animals it means head
+SHIP-510-021,quantity (english_translation),sheep and goats ... 8 702 ditto [Stück],sheep and goats ... 8 702 ditto [head],German word Stück was left untranslated; for live animals it means head
+SHIP-510-021,unit (english_translation),horned cattle ... 64 700 Stück ... sheep and goats ... 8 702 ditto [Stück],horned cattle ... 64 700 head ... sheep and goats ... 8 702 ditto [head],German word Stück was left untranslated; for live animals it means head
+SHIP-510-060,quantity (english_translation),horned cattle ... 721 Stück,horned cattle ... 721 head,German word Stück was left untranslated; for live animals it means head
+SHIP-510-060,unit (english_translation),horned cattle ... 721 Stück,horned cattle ... 721 head,German word Stück was left untranslated; for live animals it means head
+SHIP-510-061,quantity (english_translation),horses ... 735 ditto [Stück],horses ... 735 ditto [head],German word Stück was left untranslated; for live animals it means head
+SHIP-510-061,unit (english_translation),horned cattle ... 721 Stück ... horses ... 735 ditto [Stück],horned cattle ... 721 head ... horses ... 735 ditto [head],German word Stück was left untranslated; for live animals it means head
+SHIP-510-062,quantity (english_translation),pigs ... 15 348 ditto [Stück],pigs ... 15 348 ditto [head],German word Stück was left untranslated; for live animals it means head
+SHIP-510-062,unit (english_translation),horned cattle ... 721 Stück ... pigs ... 15 348 ditto [Stück],horned cattle ... 721 head ... pigs ... 15 348 ditto [head],German word Stück was left untranslated; for live animals it means head
+SHIP-510-063,quantity (english_translation),sheep and goats ... 16 082 ditto [Stück],sheep and goats ... 16 082 ditto [head],German word Stück was left untranslated; for live animals it means head
+SHIP-510-063,unit (english_translation),horned cattle ... 721 Stück ... sheep and goats ... 16 082 ditto [Stück],horned cattle ... 721 head ... sheep and goats ... 16 082 ditto [head],German word Stück was left untranslated; for live animals it means head
+SHIP-510-023,summary,"7,658.1 t of grain carried by the Serbian State Railways in 1904 as imports, by way of Zaribrod.","7,658.1 t of grain carried by the Serbian State Railways in 1904 as imports, by way of Zaribrod. The printed figure is larger than the 7,148.3 tons printed for all imports at this crossing; it is kept as printed.",printed totals do not agree

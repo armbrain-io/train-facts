@@ -1,0 +1,28 @@
+route_id,route,railroad,station_ids,towns,opened,closed,status_today
+B39-R01,Warsaw-Vienna Railway,,B39-S01; B39-S02; B39-S11,Żyrardów; Skierniewice; Sosnowiec,1845-06-14 (Warsaw-Grodzisk); 1845 (to Skierniewice); 1848-04 (whole line),,"open (Warsaw-Skierniewice section, checked 2026-12-30)"
+B39-R02,Warsaw-St Petersburg railway,,B39-S06; B39-S26,Białystok; Kārsava,1860-11-08 (line as dated at Kārsava); about 1862 (Białystok),,
+B39-R03,Olita-Suwałki-Augustów-Grodno line,,B39-S04,Suwałki,1899-05-13,,
+B39-R04,Suwałki-Šeštokai line,,B39-S03,Trakiszki,,,
+B39-R05,Toruń-Wystruć main line,,B39-S08,Biesal,1873-08-15 (Ostróda-Olsztyn section),,
+B39-R06,Giżycko-Kruklanki-Węgorzewo line,,B39-S07,Węgorzewo,1905,,
+B39-R07,Kętrzyn-Węgorzewo line,,B39-S07,Węgorzewo,1907,,
+B39-R08,Poznań-Stargard line (through Krzyż),,B39-S09,Wronki,1848,,
+B39-R09,Poznań-Gniezno line,,B39-S10,Gniezno,1872,,
+B39-R10,Gniezno-Września-Jarocin-Oleśnica line,,B39-S10,Gniezno,1875,,
+B39-R11,Gniezno narrow-gauge railway,,B39-S10,Gniezno,1884,,
+B39-R12,Klaipėda-Dovilai-Laugaliai narrow-gauge line,,B39-S14,Klaipėda,,after the Second World War (tracks at Klaipėda lifted),
+B39-R13,Radviliškis-Daugavpils line,,B39-S16,Rokiškis,1873-11-01,,
+B39-R14,Klaipėda-Tilsit railway,,B39-S17,Šilutė,1875-07-01 (completed),,
+B39-R15,Kužiai-Telšiai-Kretinga line,,B39-S18; B39-S19,Plungė; Šateikiai,,,"open (Plungė, checked 2026-12-30)"
+B39-R16,Panevėžys-Anykščiai-Rubikiai narrow-gauge line,,B39-S20,Anykščiai,1899,,open (checked 2026-12-30)
+B39-R17,Gulbene-Alūksne narrow-gauge railway,,B39-S21,Gulbene,1903,,open (checked 2026-12-30)
+B39-R18,Valka-Rūjiena-Pärnu narrow-gauge line,,B39-S22,Valka,,,
+B39-R19,Moscow-Ventspils line,,B39-S23; B39-S28,Vecumnieki; Ventspils,1901-09-11 (Moscow-Krustpils and Tukums-Ventspils sections); 1904-11-11 (Krustpils-Tukums section),"2000 (passenger trains, Jelgava-Krustpils)",
+B39-R20,Riga-Pskov railway,,B39-S24; B39-S25,Sigulda; Cēsis,1889,,"open (Riga-Valga section, checked 2026-12-30)"
+B39-R21,Liepāja-Glūda line,,B39-S29,Dobele,"1927-08-15 (line opened, council page) or 1929 (whole line, 2021 article)",,open (checked 2026-12-30)
+B39-R22,Riga-Ērgļi line,,B39-S31,Ķeipene,1937,2009 (rails taken up),"demolished (rails taken up, checked 2026-12-30)"
+B39-R23,Tartu-Valga line,,B39-S33; B39-S32,Elva; Valga,,,open (checked 2026-12-30)
+B39-R24,Keila-Haapsalu line,,B39-S34,Haapsalu,1904 (first scheduled train at Haapsalu) or 1905 (line opened),1995 (last scheduled train at Haapsalu),
+B39-R25,Tallinn-Viljandi line,,B39-S35,Türi,"1900 (built, narrow gauge); 1972 (Tallinn-Türi broad gauge)",,open (checked 2026-12-30)
+B39-R26,Paldiski-Tosno line,Balti Raudtee Selts (Baltic Railway Company),B39-S39; B39-S38,Paldiski; Keila,1870 (buildings finished),,"open (Paldiski-Keila section, checked 2026-12-30)"
+B39-R27,"Peter the Great Sea Fortress railway, Sõrve-Suurupi branch",,B39-S37; B39-S36,Sõrve; Suurupi,1913,,

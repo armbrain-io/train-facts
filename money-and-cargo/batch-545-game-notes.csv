@@ -1,0 +1,4 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Peru,undated tariff in a 1908 book,"Distance and class of goods set the price per ton: first-class goods cost 0.59 soles for 3.3 km and 9.00 soles for 50 km, and third-class goods to the same last station cost 7.00.",,,"Three goods classes priced by distance, plus flat prices per piece for odd loads such as a piano in its case.",RATE-545-001 RATE-545-025 RATE-545-027 RATE-545-068,medium
+Argentina,undated table in a book first published in 1910,Skill set town pay in Buenos Aires: a decorating foreman mason got 14s a day and a mason's labourer 4s 3d.,,,Hire skilled and unskilled crews at different day rates.,COST-545-019 COST-545-022,medium
+Cuba,undated figures in an 1898 book,,,,"Plantation hands paid by the month with meals, city workers paid by the day.",COST-545-039 COST-545-041,medium

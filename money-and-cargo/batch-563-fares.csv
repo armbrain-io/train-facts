@@ -1,0 +1,4 @@
+id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
+FARE-563-001,Britain,York and North Midland Railway,,first-class,,,,2.227,British pence,mile,"York and North Midland Railway: first-class passengers paid 2.227 pence a mile. The page does not date the figure, so the year is empty."
+FARE-563-002,Britain,York and North Midland Railway,,second-class,,,,1.764,British pence,mile,"York and North Midland Railway: second-class passengers paid 1.764 pence a mile. The page does not date the figure, so the year is empty."
+FARE-563-003,Britain,York and North Midland Railway,,third-class,,,,1.323,British pence,mile,"York and North Midland Railway: third-class passengers paid 1.323 pence a mile. The page does not date the figure, so the year is empty."

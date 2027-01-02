@@ -1,0 +1,3 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-513-001,Spain,all Spanish railways (spanischen Eisenbahnen),1883,,all goods carried (Gewicht des beförderten Gutes),9497872806,kilograms,,,108394747,pesetas,"Spain's railways carried 9,497,872,806 kg of goods in 1883 and earned 108,394,747 pesetas from goods traffic. The figures refer to 7,720 km of line."
+SHIP-513-002,Spain,all Spanish railways (spanischen Eisenbahnen),1884,,all goods carried (Gewicht des beförderten Gutes),9498934679,kilograms,,,111175217,pesetas,"Spain's railways carried 9,498,934,679 kg of goods in 1884 and earned 111,175,217 pesetas from goods traffic. The figures refer to 8,253 km of line."

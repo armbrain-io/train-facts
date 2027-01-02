@@ -1,0 +1,5 @@
+id,field,old value,new value,reason
+ACCT-509-016,railroad,Lolland line (Lollandische Eisenbahn),Lolland line (Lollandsche Eisenbahn),"Page 716 prints ""Lollandsche"""
+ACCT-509-016,facts railroad value,Lolland line (Lollandische Eisenbahn),Lolland line (Lollandsche Eisenbahn),"Page 716 prints ""Lollandsche"""
+ACCT-509-016,facts railroad exact_quote,Lollandische Eisenbahn (Rechnungsjahr = Kalenderjahr) ... Betriebslänge im Jahresdurchschnitt ... Kilometer 65 65,Lollandsche Eisenbahn (Rechnungsjahr = Kalenderjahr) ... Betriebslänge im Jahresdurchschnitt ... Kilometer 65 65,"Page 716 prints ""Lollandsche"""
+ACCT-509-016,facts route_length exact_quote,Lollandische Eisenbahn (Rechnungsjahr = Kalenderjahr) ... Betriebslänge im Jahresdurchschnitt ... Kilometer 65 65,Lollandsche Eisenbahn (Rechnungsjahr = Kalenderjahr) ... Betriebslänge im Jahresdurchschnitt ... Kilometer 65 65,"Page 716 prints ""Lollandsche"""

@@ -50,3 +50,5 @@
 - A fact row with an empty quote means the detail was in the page but no exact sentence was captured. Latitude and longitude are left blank.
 - "Museum" pages here include the museum's own magazine, papers and collection stories.
 - Sites or pages that did not open are named in museums/checklist-D.csv. No site showed a bot check. "robots.txt could not be read" pages were not opened.
+
+- 2026-12-31: all 40 records rechecked against reopened sources (26 fixed, 0 removed). Some museum magazine PDFs run past 100,000 characters and only the first part, or a named later part, was read; every changed line rests on text that was read. 211-034 date kept at 28 August 1930 (newspaper of that day says "today"). Batch marked done.

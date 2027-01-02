@@ -1,0 +1,4 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Japan,1880s,,,,A town where a day labourer earns 0.160 yen a day while a koku of rice is quoted at 4.71 yen (both 1887).,COST-553-075 COST-553-001,medium
+Japan,1890s,,,Quoted rice rose from 5.56 yen a koku in 1889 to 8.21 in 1895; coal went from 4.20 to 4.90 yen a ton over the same years.,"Fuel and food prices that climb at different speeds: rice up by nearly half, coal by about a sixth, 1889 to 1895.",COST-553-002 COST-553-003 COST-553-046 COST-553-048,medium
+Japan,1900s,,,,"Three kinds of line in 1903-04: Hokkaidō-Tankō took 2,095,907 of its 2,720,540 yen from freight, Sangū took 306,267 of its 340,773 yen from passengers, and Hokkaidō spent 289,042 yen to earn 161,956.",ACCT-553-053 ACCT-553-017 ACCT-553-054,high

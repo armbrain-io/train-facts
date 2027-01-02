@@ -195,3 +195,18 @@ WAGE-107-027,whole record,,moved to COST-401-292,"general pay is an everyday pri
 WAGE-107-028,whole record,,moved to COST-401-293,"general pay is an everyday price, not railway pay"
 WAGE-107-029,whole record,,moved to COST-401-294,"general pay is an everyday price, not railway pay"
 WAGE-107-030,whole record,,moved to COST-401-295,"general pay is an everyday price, not railway pay"
+RATE-107-008,exact_quote (distance_converted),"1952 .. .. 2,875 1,904 163,946 86·1 4·21",Average length of haul (miles) 86·1,second check 450: converted distance now cites the same line as the distance it was converted from
+RATE-107-009,exact_quote (distance_converted),"1954 .. .. 3,208 1,760 152,117 86·4 5·06",Average length of haul (miles) 86·4,second check 450: converted distance now cites the same line as the distance it was converted from
+RATE-107-010,exact_quote (distance_converted),"1957 .. .. 3,012 1,506 131,396 87·3 5·50",Average length of haul (miles) 87·3,second check 450: converted distance now cites the same line as the distance it was converted from
+RATE-107-011,exact_quote (distance_converted),"1960 .. .. 3,013 1,437 136,436 94·7 5·32",Average length of haul (miles) 94·7,second check 450: converted distance now cites the same line as the distance it was converted from
+RATE-107-012,exact_quote (distance_converted),"1952 .. .. 304 475 31,050 65·4 2·35",Average length of haul (miles) 65·4,second check 450: converted distance now cites the same line as the distance it was converted from
+RATE-107-013,exact_quote (distance_converted),"1957 .. .. 391 461 29,476 64·0 3·19",Average length of haul (miles) 64·0,second check 450: converted distance now cites the same line as the distance it was converted from
+RATE-107-014,exact_quote (distance_converted),"1960 .. .. 484 561 35,846 64·0 3·25",Average length of haul (miles) 64·0,second check 450: converted distance now cites the same line as the distance it was converted from
+RATE-107-015,exact_quote (distance_converted),"1952 .. .. 115 158 10,584 67·2 2·61",Average length of haul (miles) 67·2,second check 450: converted distance now cites the same line as the distance it was converted from
+RATE-107-016,exact_quote (distance_converted),"1957 .. .. 63 81 5,181 63·8 2·92",Average length of haul (miles) 63·8,second check 450: converted distance now cites the same line as the distance it was converted from
+RATE-107-017,exact_quote (distance_converted),"1952 .. .. 423 912 74·3 67,727 1·5",Average length of haul (miles) 74·3,second check 450: converted distance now cites the same line as the distance it was converted from
+RATE-107-018,exact_quote (distance_converted),"1957 .. .. 449 734 81·7 59,968 1·8",Average length of haul (miles) 81·7,second check 450: converted distance now cites the same line as the distance it was converted from
+RATE-107-019,exact_quote (distance_converted),"1960 .. .. 287 436 86·9 37,889 1·8",Average length of haul (miles) 86·9,second check 450: converted distance now cites the same line as the distance it was converted from
+RATE-107-020,exact_quote (distance_converted),"Merchandise .. 3,829 1,868 167,481 89·6 5·49",Average length of haul (miles) 89·6,second check 450: converted distance now cites the same line as the distance it was converted from
+RATE-107-021,exact_quote (distance_converted),"Minerals .. 451 463 33,041 71·3 3·28",Average length of haul (miles) 71·3,second check 450: converted distance now cites the same line as the distance it was converted from
+RATE-107-022,exact_quote (distance_converted),"Coal and Coke .. 27 40 1,947 48·2 3·38",Average length of haul (miles) 48·2,second check 450: converted distance now cites the same line as the distance it was converted from

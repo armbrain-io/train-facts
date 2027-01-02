@@ -1,0 +1,6 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Denmark,1860s,,,,"A young state railway lives on people: in 1867/68 passengers brought 652,294 kroner and goods 280,658.",ACCT-470-001,high
+Denmark,1870s,,,"Goods carried fell from 8,453,780 Zentner in 1876/77 to 7,379,627 in 1878/79, and journeys fell from 2,835,283 to 2,521,918.","A two-year slump in which passengers and goods both shrink, then start to recover in 1879/80.",ACCT-470-010 ACCT-470-011 ACCT-470-012 ACCT-470-013,high
+Denmark,1880s,,,"Livestock fell from 882,866 animals in 1883/84 to 599,205 in 1885/86, and livestock income from 1,184,694 to 808,548 kroner.",A farm shock that cuts livestock traffic by about a third in two years.,SHIP-470-004 SHIP-470-005 SHIP-470-006,high
+Denmark,1890s,,,,"Export trains to the port: meat and bacon for England through Esbjerg went from about 630,000 to 930,000 Zentner in one year, while butter slipped from 260,000 to 230,000.",SHIP-470-021 SHIP-470-022 SHIP-470-023 SHIP-470-024,high
+Netherlands,1890s,,,,"Let each company have its own mix: in 1895 the Netherlands Central earned more from passengers (568 thousand guilders against 511), the North Brabant-German line more from goods (293 against 229).",ACCT-470-045 ACCT-470-047,high

@@ -1,0 +1,3 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Panama,1890s,,,"Net earnings fell from $409,873.37 in 1897 to $266,746.73 in 1898 while expenses changed little.","A line whose costs barely move, so a dip in income lands almost fully on profit.",ACCT-580-002 ACCT-580-003,medium
+Panama,1900s,,,"In 1901 gross earnings were $3,196,708.97, above 1900, but expenses rose more and net earnings fell to $259,590.12.","A busy year that earns less because costs grow faster; plus a pay ladder from telephone boy ($216 a year) to president ($10,000 a year), with a train master at $2,280.",ACCT-580-005 ACCT-580-006 WAGE-580-007 WAGE-580-001 WAGE-580-074,high

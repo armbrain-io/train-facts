@@ -177,6 +177,16 @@ Kept 40 stations and 20 routes; none removed (492 facts, 43 photos: 3 OK, 14 OK 
 ## Dec 29 2026, 12:11 PM CT - Batch 37 (Spain, Portugal) done; batches 35-37 finished today
 Kept 40 stations and 19 routes; none removed (510 facts, 49 photos: 2 OK, 3 OK share-alike, 44 DO NOT USE). Checker: 110 facts corrected, 52 added, 10 removed. andalucia.org and irekia-linked sources that refused the browser were not reached another way; facts were re-sourced or removed. A few PDFs were read only as stored copies. 14 stations have no country cell. Free photos are scarce without Wikimedia: a Commons pass for batches 33-34 and 36-37 is still open.
 
+## Dec 30 2026, 9:14 AM CT - Batch 38 (Nordics) done
+Kept 40 stations and 35 routes; none removed (624 facts, 33 photos: 3 OK, 7 OK share-alike, 23 DO NOT USE). Checker: 75 facts corrected, 163 added, 97 removed. Three main sources closed to us: banenor.no and digitaltmuseum showed human or robot checks, and finna.fi's robots rules disallow Claude. Bane NOR facts were re-sourced or emptied; 27 digitaltmuseum fact rows remain unchecked (one station and one route rest only on them). 9 Commons photos were not reopened by the checker (Wikimedia refused earlier today); the photo helper had viewed them.
+
+## Dec 30 2026, 10:08 AM CT - Batch 39 (Poland and Baltics) done
+Kept 40 stations and 27 routes; none removed (538 facts, 82 photos: 6 OK, 3 OK share-alike, 73 DO NOT USE). Checker: 70 facts added, about 70 corrected; 5 undated photos removed; one photo moved to DO NOT USE (licence only on a secondary site). lsm.lv and harjuelu.ee refused the browser, so 34 facts from them are kept but not reopened; zabytek.pl was under maintenance, so its quotes match stored copies only.
+
+## Dec 30 2026, 11:03 AM CT - Batch 40 (Central Europe) done; batches 38-40 finished today
+Kept 40 stations and 21 routes; none removed (496 facts, 46 photos). Checker: 85 facts corrected, 69 added, 11 removed; 5 photos removed (place or date unproven). 7 facts kept but not reopened (a refused site and a timeout); eptort.bme.hu showed a human check and was left alone. 20 statuses and 7 countries are empty.
+(Batch 40: the three "first" warnings from the batch check mean the first of several station buildings, each with a quote; no superlative claim.)
+
 ## Batch 61 (text research, Dec 30 2026)
 18 stations (towns on the Paris line, main station of 1850-1880), 14 routes. Text helper with web search and web fetch only; the photo helper does pictures and colours. Not yet checked: every quote came through web fetch, so confirm on the live page.
 

@@ -1,0 +1,9 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-456-001,Norway,Ofotbanen,1961,,iron ore (Malm),"12,710",thousand tons (tonn),,,,,"Iron ore carried on the Ofoten line of the Norwegian State Railways in 1961: 12,710 thousand tons."
+SHIP-456-002,Norway,Ofotbanen,1962,,iron ore (Malm),"13,292",thousand tons (tonn),,,,,"Iron ore carried on the Ofoten line of the Norwegian State Railways in 1962: 13,292 thousand tons."
+SHIP-456-003,Norway,Ofotbanen,1963,,iron ore (Malm),"13,692",thousand tons (tonn),,,,,"Iron ore carried on the Ofoten line of the Norwegian State Railways in 1963: 13,692 thousand tons."
+SHIP-456-004,Norway,Ofotbanen,1964,,iron ore (Malm),"16,171",thousand tons (tonn),,,,,"Iron ore carried on the Ofoten line of the Norwegian State Railways in 1964: 16,171 thousand tons."
+SHIP-456-005,Norway,Ofotbanen,1966,,iron ore (Malm),"15,403",thousand tons (tonn),,,,,"Iron ore carried on the Ofoten line of the Norwegian State Railways in 1966: 15,403 thousand tons."
+SHIP-456-006,Norway,Ofotbanen,1967,,iron ore (Malm),"17,347",thousand tons (tonn),,,"52,655",thousand kroner,"Iron ore carried on the Ofoten line of the Norwegian State Railways in 1967: 17,347 thousand tons. It brought in 52,655 thousand kroner, which works out at about 3.04 kroner a ton."
+SHIP-456-007,Norway,Ofotbanen,1968,,iron ore (Malm),"21,338",thousand tons (tonn),,,"51,775",thousand kroner,"Iron ore carried on the Ofoten line of the Norwegian State Railways in 1968: 21,338 thousand tons. It brought in 51,775 thousand kroner, which works out at about 2.43 kroner a ton."
+SHIP-456-008,Norway,Ofotbanen,1969,,iron ore (Malm),"20,198",thousand tons (tonn),,,"48,778",thousand kroner,"Iron ore carried on the Ofoten line of the Norwegian State Railways in 1969: 20,198 thousand tons. It brought in 48,778 thousand kroner, which works out at about 2.41 kroner a ton."

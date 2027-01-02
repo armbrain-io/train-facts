@@ -1,0 +1,4 @@
+id,field,old value,new value,reason
+ACCT-459-100,railroad source_link,https://archive.org/download/india.history.resource.108760/page/n152_w1000.jpg,https://archive.org/download/india.history.resource.108760/page/n153_w1000.jpg,page 141 prints the name differently; page 142 prints it as recorded
+ACCT-459-100,railroad exact_quote,"Shahdara (Delhi)-Saharanpur Light ... 6,733","Shahdara (Delhi)-Saharanpur Light ... 4,800",page 141 prints the name differently; page 142 prints it as recorded
+ACCT-459-100,revenue exact_quote,"Shahdara (Delhi)-Saharanpur Light ... 6,733","Shahdara (Delhi) Saharanpur light ... 6,733",page 141 prints the name without the hyphen and with a small l

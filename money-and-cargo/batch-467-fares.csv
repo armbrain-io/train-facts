@@ -1,0 +1,2 @@
+id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
+FARE-467-001,New Zealand,,1949,,,,,1.1738,pence (as printed),mile,"Average price of rail travel used in the official price index: 1.1738 pence a mile in the first quarter of 1949. The table says only Rail. It gives no class, ticket type or railway name. The price is a weighted average from the four chief centers; the index used February 1949 prices for this group."

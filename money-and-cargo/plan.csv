@@ -73,7 +73,7 @@ batch,country_or_region,from_year,to_year,scope,run_order
 072,Canada,1900,1969,thin decades,72
 073,United States,1900,1939,missing wages and fares,73
 074,Unusual cargo worldwide,1830,2026,,74
-075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",450
+075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",602
 076,United States,2000,2026,thin decades,75
 077,Britain,1990,2026,thin decades,76
 078,France,1950,2001,thin decades,77
@@ -449,3 +449,155 @@ batch,country_or_region,from_year,to_year,scope,run_order
 448,Middle East and South Asia,1960,2026,accounts from annual reports,447
 449,Older batches,1830,2026,third sample recheck of planned batches,448
 450,Older batches,1830,2026,sample recheck of extra batches,449
+451,Worldwide,1850,1950,unusual cargo rates and loads,450
+452,United States and Europe,1830,1950,"unusual cargo, second search",451
+453,Europe and the Americas,1830,1869,fares and pay from early guidebooks and reports,452
+454,Africa and Asia,1860,1914,fares and prices from travellers' handbooks,453
+455,Worldwide,1830,2026,best unused leads from batches 420 to 454,454
+456,"Norway, Sweden and Finland",1870,2000,"pay, fares and freight from official historical statistics",455
+457,United States,1892,1916,daily pay by job and region from national and state commission tables,456
+458,"Britain, Ireland and the British colonies",1850,1913,company accounts and traffic from dense official returns,457
+459,India and the British colonies,1875,1913,accounts and traffic from later statistical abstracts,458
+460,British colonies,1860,1913,"railway receipts, costs and traffic colony by colony from the colonial abstract",459
+461,United States,1902,1916,daily pay by job in the remaining regions and later years,460
+462,United States,1870,1900,accounts of small lines from state commission tables,461
+463,United States,1870,1910,railway pay and everyday prices from state labour bureau reports,462
+464,Latin America,1870,1940,"pay, fares and freight from official yearbooks with dense tables",463
+465,Central and southern Europe,1870,1938,company accounts and traffic from dense official tables,464
+466,"China, Japan and Korea",1890,1945,"fares, pay and traffic from guidebooks and official yearbooks",465
+467,New Zealand,1880,1990,"pay, fares, freight and everyday prices from official yearbooks",466
+468,Canada,1875,1975,"pay, accounts and traffic from year books and railway statistics",467
+469,"France, Belgium and Italy",1850,1914,"company accounts, traffic and average rates from official tables",468
+470,Netherlands and Denmark,1850,1940,"accounts, fares, rates and pay from official statistics",469
+471,Worldwide,1878,1912,"traffic, pay and rates from other volumes of a German railway journal",470
+472,"Argentina, Norway, Japan, Egypt and Serbia",1880,1912,leads in the same German railway journal,471
+473,Worldwide,1880,1914,staff pay tables and tariffs in other journal volumes,472
+474,Mexico,1880,1940,"company accounts, cargo and pay from official yearbooks",473
+475,Mexico,1896,1938,traffic and pay from historical yearbook scans of the statistics office,474
+476,Southern and East Africa,1890,1970,"pay, fares, cargo and accounts from official yearbooks and reports",475
+477,South Africa and Rhodesia,1880,1960,"pay, fares and rates from blue books and official yearbooks",476
+478,United States,1850,1900,tonnage by commodity and line from company and state reports,477
+479,United States,1870,1900,average rates and fares per mile road by road from state tables,478
+480,India,1900,1909,remaining years of the dense railway tables in the 1910 abstract,479
+481,Japan,1907,1936,"cargo, fares and pay from year books and official guides",480
+482,United States,1907,1916,daily pay by job from later national statistics volumes,481
+483,Brazil,1919,1920,remaining lines and cargo in the 1920 federal railway statistics,482
+484,Britain and Ireland,1840,1875,"company receipts, costs and traffic from early official returns",483
+485,Brazil,1919,1920,cargo by commodity still unfiled in the 1920 statistics,484
+486,United States,1830,1860,"early company and state reports: tariffs, fares, pay and running costs",485
+487,"Russia, India and China",1878,1912,cargo by commodity from journal articles and official returns,486
+488,United States,1870,1915,pay by job and prices from other states' labour bureau reports,487
+489,"France, Italy, Spain and Austria-Hungary",1878,1912,cargo by commodity and average rates from journal articles,488
+490,United States,1912,1916,daily pay by job and district in the last years of the national pay tables,489
+491,Worldwide,1830,2026,best unused leads from batches 455 to 490,490
+492,"Chile, Peru, Colombia, Ecuador and Venezuela",1870,1950,"accounts, cargo, fares and pay from official yearbooks",491
+493,South America,1915,1930,line accounts and cargo from United States commerce reports on foreign railways,492
+494,Britain,1880,1920,railway pay by grade and district from official earnings and hours inquiries,493
+495,Switzerland and Belgium,1960,2026,"fares, pay and traffic from openly licensed data and reports",494
+496,Canada,1930,1975,"pay, accounts and cargo from national railway statistics reports",495
+497,United States,1916,1950,railway pay and prices from labour statistics bulletins,496
+498,Sweden and Finland,1860,1990,"pay, fares, freight and accounts from historical official statistics",497
+499,Sweden,1870,1990,"railway pay, fares and costs from historical official statistics",498
+500,Germany,1875,1914,"staff pay by job, running costs and fares from journal volumes and state reports",499
+501,New Zealand,1860,1969,"fares, freight, pay and accounts for the thin 1860s and 1950s, from official yearbooks and early records",500
+502,Netherlands,1850,1879,"fares, freight, pay and accounts for the empty decades, from scanned books and company or state reports",501
+503,China,1870,1915,"fares, freight, pay and costs for the empty 1870s and 1880s and the early lines, from scanned books and reports",502
+504,Portugal,1870,1949,"the empty 1870s, 1920s and 1940s, from sources other than the Portuguese railway company site",503
+505,New Zealand,1950,1959,"the empty 1950s: railway fares, freight, pay, costs and accounts from official yearbooks",504
+506,"British Guiana, Malaya, Nyasaland and Iraq",1870,1939,"thin places: railway fares, freight, pay, costs and accounts from scanned colonial and government reports",505
+507,United States,1919,1970,"freight by commodity for the years with few cargo rows, from Statistical Abstract and commerce commission tables",506
+508,United States,1882,1970,"yearly averages of freight rate per ton-mile, fare per passenger-mile, employee pay and railway income for years not yet covered, from historical statistics",507
+509,Denmark,1870,1980,"goods by kind, passengers, average receipts and yearly accounts from railway journal reports",508
+510,"Serbia, Bulgaria, Romania, Uruguay, Egypt and Chile",1878,1915,"thin places: accounts, shipments, fares, freight and staff pay from railway journal reports",509
+511,"Egypt, Uruguay, Chile, Greece and Luxembourg",1880,1915,"thin places still missing: accounts, shipments, passengers, freight and pay from railway journal reports",510
+512,Austria,1870,1929,"the thin 1870s, 1900s, 1910s and 1920s: accounts, shipments, fares, freight, pay and coal from railway journal reports",511
+513,Spain,1850,1915,"thin fares, freight rates and shipments from official guides and railway journal reports",512
+514,Mexico,1873,1915,"thin fares, freight rates, shipments and pay from guidebooks, tariffs and official reports",513
+515,Netherlands,1870,1919,"thin 1870s, 1900s and 1910s: fares, freight income, shipments, pay and accounts from railway journal reports",514
+516,"Austria, Hungary and the Netherlands",1908,1919,"the thin 1910s: accounts, shipments, fares, freight, pay and coal from later journal volumes and a yearbook",515
+517,Britain and Ireland,1860,1899,"thin decades: company accounts, fares, freight, pay and coal from shareholder manuals, directories and official returns",516
+518,Britain and Ireland,1840,1867,fares and freight rates of more companies from the 1867 royal commission returns,517
+519,England,1840,1867,fares and freight rates of the large English companies from the 1867 royal commission returns,518
+520,Canada,1860,1879,"thin 1870s: company accounts, traffic by cargo, fares, freight, pay and fuel from official railway statistics",519
+521,India,1850,1869,"the thin 1850s and early 1860s: fares, freight rates, traffic by cargo, pay, coal and accounts from official railway reports",520
+522,Japan,1872,1889,"thin early years: fares, freight rates, traffic, pay, coal and accounts from scanned official yearbooks and reports",521
+523,Canada,1876,1889,"company accounts, traffic by cargo, freight, pay and fuel from later yearly railway statistics volumes",522
+524,"Italy, Austria and Spain",1850,1859,"the thin 1850s: fares, freight rates and accounts from guidebooks and reports of the decade",523
+525,"Italy, Spain and Portugal",1855,1872,fares by class and freight rates from railway guides and handbooks of the time,524
+526,Canada,1883,1889,company accounts and traffic by cargo for later years from yearly railway statistics volumes,525
+527,"Japan, China, Korea and Siam",1884,1915,fares by class and everyday travel prices from guidebooks of the time,526
+528,Ireland,1870,1899,"thin decades: rates, fares, pay, coal and company accounts from commission evidence and official returns",527
+529,France and Belgium,1900,1949,"thin decades: accounts, fares, freight, pay and coal from open official and consular reports",528
+530,Italy,1878,1910,"thin 1880s and 1890s: accounts, shipments, fares, freight, pay and coal from railway journal reports",529
+531,"Egypt, Turkey and Siam",1890,1950,"missing railway pay and everyday prices from consular, labor and government reports",530
+532,Switzerland and Norway,1878,1910,"accounts, shipments, fares, freight, staff pay and coal from railway journal reports",531
+533,Britain and Ireland,1844,1867,goods rates by class and unusual cargo for companies still missing from the 1867 royal commission returns,532
+534,Britain and Ireland,1886,1914,railway pay by job and hours from official wage inquiries and returns,533
+535,"France, Japan and the Netherlands",1890,1940,"missing railway staff pay by job from official inquiries, labor bulletins and consular reports",534
+536,Japan,1890,1915,"traffic by cargo, passengers by class, average receipts and accounts from English-language government railway reports",535
+537,Belgium,1878,1910,"accounts, shipments, fares, freight, staff pay and coal from railway journal reports",536
+538,"Bavaria, Saxony, Wuerttemberg and Baden",1878,1906,"German state lines: staff pay, coal and upkeep costs, cargo and accounts from railway journal reports",537
+539,Australia,1878,1906,"the colonies' lines: accounts, cargo, fares, freight, pay and coal from German railway journal reports",538
+540,Russia,1878,1906,"cargo, fares, freight, staff pay, coal and accounts from railway journal reports",539
+541,Russia,1878,1895,"the earlier years: cargo, fares, freight, fuel and accounts from railway journal reports",540
+542,Many countries,1878,1898,"railway staff pay, hours and coal prices from articles found through the journal's own subject index",541
+543,United States,1870,1905,"freight rates by commodity and distance, including unusual cargo, from state railroad commission reports",542
+544,India,1870,1910,"goods rates and fares by class from period guides, tariff books and rate inquiries",543
+545,"Argentina, Cuba, Peru and Colombia",1870,1940,"fares, freight rates, railway pay and everyday prices from guidebooks and government commercial reports",544
+546,"Portugal, Spain and Greece",1878,1908,"accounts, cargo, average receipts and pay from railway journal reports",545
+547,United States,1898,1906,"commission freight and passenger rates in Florida, Arkansas, Georgia and other states not yet covered",546
+548,"Japan, Netherlands, Belgium and other thin countries",1870,1900,railway pay by job and everyday prices from government wage compilations,547
+549,World,1870,1900,"remaining railway jobs (conductors, brakemen, firemen, station agents and others) from the 1900 United States wage compilation",548
+550,"Egypt, Turkey, Palestine, Syria and North Africa",1870,1914,"passenger fares, baggage and freight charges and everyday prices from period guidebooks and consular reports",549
+551,United States,1898,1906,"Florida railroad commission freight rates, passenger fare rules and earnings",550
+552,Mexico and Central America,1870,1930,"railway pay by job, fares, freight rates and everyday prices from United States consular and labor reports",551
+553,Japan,1872,1920,"railway earnings, passengers, goods, fares and prices from English and French statistical yearbooks, guidebooks and consular reports",552
+554,Japan,1905,1920,"later railway accounts, goods, prices and pay from further volumes of the financial and economic annual",553
+555,Netherlands and China,1850,1889,"gap years: Dutch fares, earnings and everyday prices from period guidebooks and journals; the Woosung railway",554
+556,"Netherlands, Denmark, Belgium, Switzerland, Romania, Serbia and Bulgaria",1878,1908,"yearly railway accounts, goods and average receipts from railway journal reports",555
+557,"Denmark, Belgium, Romania, Serbia and Bulgaria",1878,1908,"yearly railway accounts, goods, average receipts and pay from railway journal reports",556
+558,New Zealand and Australian colonies,1854,1879,"gap years: early railway accounts, fares, freight rates, pay and prices from colonial year-books and handbooks",557
+559,New Zealand,1860,1869,"the empty decade: first railway fares, freight charges, pay and everyday prices from period handbooks and guides",558
+560,"Hungary, Austria and the Balkans",1878,1908,"yearly railway accounts, goods, average receipts and pay from railway journal reports",559
+561,India,1861,1900,"coaching and goods rates, fares, cargo and railway pay from Google-scanned guides and administration reports",560
+562,India,1877,1879,"earnings, costs, passengers and staff by railway line from the yearly government railway report",561
+563,Britain and Ireland,1830,1845,"early lines: fares, tolls, freight rates, running costs, coke and rail prices and pay from period railway surveys such as Whishaw",562
+564,Britain and Ireland,1830,1842,"more early lines from Whishaw: lines not yet covered, including Scottish, Welsh and Irish ones",563
+565,"Germany, Austria, France and Belgium",1835,1855,"early continental lines: fares, freight rates, running costs, pay and traffic from period guidebooks and railway yearbooks",564
+566,Prussia and German states,1840,1855,"more early German lines from the 1844 Prussian railway handbook and later yearbooks: accounts, running costs and traffic",565
+567,United States,1830,1850,"earliest American lines: fares, freight rates, running costs, pay and traffic from period engineer surveys such as Gerstner and yearbooks",566
+568,Russian Empire,1878,1908,"railway earnings, costs, grain and other goods shipped, average receipts and pay from railway journal reports",567
+569,Italy,1878,1908,"yearly railway accounts, goods, average receipts, pay and coal from railway journal reports",568
+570,Canada,1850,1875,"early Canadian lines: fares, freight rates, accounts, pay and prices from year-books, guides and company reports",569
+571,Canada,1854,1871,Grand Trunk and other lines not yet taken from the 1871 survey of Canadian railways,570
+572,"Argentina, Brazil, Chile and Uruguay",1880,1908,"yearly railway accounts, goods, average receipts and coal from railway journal reports",571
+573,France,1878,1895,"yearly accounts of the great French companies, goods, average receipts, pay and coal from railway journal reports",572
+574,United States,1835,1865,"early American company annual reports: fares, freight rates, pay, fuel and cargo, including Southern lines",573
+575,United States,1850,1865,"wartime fare guides, the Baltimore and Ohio tariff and more Southern company reports",574
+576,China and Manchuria,1895,1920,"fares, freight rates, railway earnings, pay and everyday prices from guidebooks, consular reports and English railway reports",575
+577,"Japan, Korea and Taiwan",1910,1920,"fares, prices, pay and traffic from the official guide to Eastern Asia and yearbooks",576
+578,"Southern, East and West Africa",1875,1920,"fares, freight rates, railway earnings, pay and everyday prices from colonial handbooks and guidebooks",577
+579,Caribbean and Central America,1870,1920,"fares, freight rates, railway earnings, cargo, pay and everyday prices from handbooks, guidebooks and consular reports",578
+580,"Trinidad, British Guiana, Barbados, Costa Rica and Panama",1860,1920,"fares, freight rates, earnings, cargo, pay and prices from colonial handbooks and company guides",579
+581,"Brazil, Venezuela, Ecuador and Bolivia",1870,1920,"fares, freight rates, cargo, pay and everyday prices from guidebooks, handbooks and consular reports",580
+582,Brazil,1910,1912,"more of the 1910 federal railway statistics: earnings, costs, cargo and average receipts by line",581
+583,Ireland and Scotland,1845,1890,"fares, freight rates, earnings, cargo, pay and everyday prices from period guidebooks, almanacs and railway surveys",582
+584,Britain,1845,1870,"company receipts, costs, fares, freight rates and cargo from the 1857 almanac, guides and railway year books",583
+585,United Kingdom,1870,1895,"railway receipts, passengers, goods and everyday prices from later issues of the official Statistical Abstract",584
+586,Germany,1878,1910,"railway receipts, costs, goods by kind, pay and everyday prices from the official statistical yearbook and railway journal",585
+587,"Queensland, Tasmania, Western Australia and New South Wales",1860,1900,"railway fares, freight rates, earnings, pay and prices from colonial handbooks and year-books",586
+588,"Ceylon, Burma, Malaya and Siam",1865,1920,"fares, freight rates, railway earnings, cargo, pay and everyday prices from handbooks and guidebooks",587
+589,"Italy, Spain and Portugal",1848,1877,"early southern European lines: fares, baggage and freight charges, pay and everyday prices from period guidebooks",588
+590,Italy,1860,1880,"early Italian fares, baggage charges and everyday prices from period guidebooks",589
+591,Russian Empire,1865,1914,"passenger fares, baggage charges and everyday prices from period guidebooks",590
+592,"Switzerland, Belgium and the Netherlands",1860,1885,"passenger fares, baggage charges and everyday prices from period guidebooks",591
+593,Korea and Manchuria,1905,1920,"passenger fares, baggage charges and everyday prices from period official guides",592
+594,"Siam, Malaya, Indochina and the Dutch East Indies",1905,1920,"passenger fares, baggage charges and everyday prices from period official guides",593
+595,Ottoman Empire and the Balkans,1890,1914,"passenger fares, baggage charges and everyday prices from period guidebooks",594
+596,West Indies and Central America,1900,1922,"passenger fares, baggage charges and everyday prices from period guidebooks and handbooks",595
+597,"Jamaica, Trinidad and Cuba",1900,1922,"passenger fares, baggage charges and everyday prices from period guidebooks and handbooks",596
+598,Andean countries and Panama,1900,1924,"railway fares, freight charges, baggage and everyday prices from period handbooks",597
+599,China,1910,1924,"railway fares, baggage charges and everyday prices from period official guides",598
+600,Egypt and the Sudan,1890,1924,"railway and steamer fares, baggage charges and everyday prices from period guidebooks",599
+601,"Norway, Sweden and Denmark",1870,1914,"railway and steamer fares, baggage charges and everyday prices from period guidebooks",600
+602,Spain and Portugal,1890,1914,"railway fares, baggage charges and everyday prices from period guidebooks",601

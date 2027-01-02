@@ -1,0 +1,2 @@
+id,country,railroad,year,cargo,from_place,to_place,distance,amount,currency,per_unit,rate_kind,summary
+RATE-503-001,China,"Woosung Road Co., Limited",1876,dogs,,,,10,cents (as printed),each,published,"Flat charge for a dog, whatever the distance, in the timetable used from the re-opening of the line in December 1876."

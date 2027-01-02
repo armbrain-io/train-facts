@@ -1,0 +1,9 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-569-001,Italy,Italian railways together (italienische Eisenbahnen),1881,repairs,upkeep and guarding of the line (Unterhaltung und Bewachung der Bahn),"40,620,556",Italian lire,year,"Year total, not a unit price. All Italian railways."
+COST-569-002,Italy,Adriatic network (Adriatisches Netz),1888,repairs,upkeep of the line (Bahnunterhaltung),"12,520,400",Italian lire,year,"Year total, not a unit price. Main and second networks together."
+COST-569-003,Italy,Adriatic network (Adriatisches Netz),1888,taxes,taxes on income from business (Steuern auf die Einnahmen aus dem Gewerbebetriebe),"1,294,509",Italian lire,year,Year total paid by the Adriatic company.
+COST-569-004,Italy,Adriatic network (Adriatisches Netz),1889,repairs,upkeep of the line (Bahnunterhaltung),"12,587,034",Italian lire,year,"Year total, not a unit price. Main and second networks together."
+COST-569-005,Italy,Adriatic network (Adriatisches Netz),1889,taxes,taxes on income from business (Steuern auf die Einnahmen aus dem Gewerbebetriebe),"1,203,344",Italian lire,year,Year total paid by the Adriatic company.
+COST-569-006,Italy,Sicilian network (Sizilianisches Netz),1888/89,repairs,upkeep of the line (Bahnunterhaltung),"1,415,884",Italian lire,year,"Year total, not a unit price. Main and second networks together."
+COST-569-007,Italy,Sicilian network (Sizilianisches Netz),1889/90,repairs,upkeep of the line (Bahnunterhaltung),"1,236,089",Italian lire,year,"Year total, not a unit price. Main and second networks together."
+COST-569-008,Italy,Mediterranean network (Mittelmeernetz),,fuel,fuel (Brennstoff),29.90,Italian lire,tonne,"Price paid for fuel. The network burned 411,724 tonnes in one year. The journal says the Italian railways had to pay very high prices for fuel. The table prints no year; the same study's Overview I gives figures for 1893."

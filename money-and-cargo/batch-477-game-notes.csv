@@ -1,0 +1,6 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+South Africa,1880s,,,,"Three ticket classes: third class from Cape Town to Kimberley cost £2 13s. 11d., a third of the first class fare of £8 1s. 9d.",FARE-477-001 FARE-477-003,medium
+Mozambique (then Portuguese East Africa),1880s,,,,Dangerous cargo pays more: £3 10s. a ton for hazardous goods against £2 10s. for ordinary goods on the line from Delagoa Bay.,RATE-477-001 RATE-477-002,medium
+Northern Rhodesia (now Zambia),1920s,,,,"Goods pay for the railway: the main line took £1,162,042 from goods and £64,956 from passengers. A brand-new branch line lost money in its first 9 months.",ACCT-477-001 ACCT-477-002,high
+Northern Rhodesia (now Zambia),1930s,,,"Goods income on the main line fell from £1,162,042 in the year to September 1929 to £724,530 in the year to September 1931.",New branch lines can go either way: in its first 4 months the Nkana branch earned more than it cost and the Nchanga branch earned less.,ACCT-477-001 ACCT-477-003 ACCT-477-005 ACCT-477-006,high
+Northern Rhodesia (now Zambia),1940s,,,,"A timber company can run its own railway at a loss: the Zambesi Saw Mills line took £4,605 in 1947 and cost £31,606.",ACCT-477-008,high
