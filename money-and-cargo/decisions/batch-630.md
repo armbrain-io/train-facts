@@ -27,3 +27,6 @@
 - No station agents, trackmen or brakemen as jobs of their own: the laborers class mixes track work with many other kinds.
 - Firemen, flagmen and masons (n103 and n109) were seen but not used; see the leads file.
 - No site refused the browser.
+
+## After the check
+- 90 records kept, 2 removed: WAGE-630-041 (pay reads as 2.31½ or 2.81½) and WAGE-630-010 (blurred digit). The counts of machinists and telegraph operators above are the counts before the check. `tools/build.py` must not be rerun for this batch from the old data file.

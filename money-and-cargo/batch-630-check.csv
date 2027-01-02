@@ -1,0 +1,3 @@
+id,field,old value,new value,reason
+WAGE-630-041,row removed,,,"Image n109, road 43 machinists: the first digit after the point is blurred and reads as 3 or 8 (2.31½ or 2.81½); the other columns do not settle it"
+WAGE-630-010,(row),,,blurred digit in the pay figure; not kept as a best reading

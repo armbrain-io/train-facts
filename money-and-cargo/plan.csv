@@ -73,7 +73,7 @@ batch,country_or_region,from_year,to_year,scope,run_order
 072,Canada,1900,1969,thin decades,72
 073,United States,1900,1939,missing wages and fares,73
 074,Unusual cargo worldwide,1830,2026,,74
-075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",630
+075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",631
 076,United States,2000,2026,thin decades,75
 077,Britain,1990,2026,thin decades,76
 078,France,1950,2001,thin decades,77
@@ -629,3 +629,4 @@ batch,country_or_region,from_year,to_year,scope,run_order
 628,"Cuba, Venezuela, Nicaragua and Honduras",1905,1918,"railway traffic, receipts, fares and costs from the remaining pages of the 1918 US report on investments in Latin America",627
 629,United States,1885,1890,"railroad pay by job, hours and accident or insurance costs from the federal labor commissioner's report on railroad labor",628
 630,United States,1885,1890,"other trades in the railroad labor report: brakemen, firemen, station, track and shop pay by road or state",629
+631,British India,1860,1905,"railway traffic, receipts, costs and goods carried by year from the statistical abstract relating to British India",630
