@@ -15,3 +15,7 @@ Sites and items skipped:
 - archive.org item occupationofgerm00unit: its rights note names HathiTrust, so not used.
 - archive.org copies of CIA reading room papers: not used, because cia.gov is barred for this dataset.
 - archive.org searches by title found no copy of the survey's German transportation or German war economy reports, nor of the military governor's transportation reports. Two searches were too long for the page reader and were not run, so this is not proof that none exists.
+- Second check, 2 January 2027: all 7 figures, dates and units match printed page 13; no restrictive notice on the cover, its reverse or pages 13 and 14. 1945 kept on both rows: the text runs in order from autumn 1944, and the January passage ends at "February 1945". Season and unit quotes replaced with the sentences that show them (see batch-680-check.csv).
+
+## After the check
+- 7 records kept, none removed; 15 quote fixes. `tools/build.py` must not be rerun for this batch from the old data file.
