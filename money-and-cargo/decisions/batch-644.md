@@ -22,3 +22,6 @@
 
 ## Gaps
 - Taiwan: The Island of Formosa (1903) was found on archive.org but not read, to save usage. See the leads file.
+
+## After the check
+- 99 records kept, none removed or changed. `tools/build.py` must not be rerun for this batch from the old data file.
