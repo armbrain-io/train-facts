@@ -23,3 +23,6 @@
 
 - The Colony of Natal handbook of 1895 (colonyofnataloff00ingr, already used by batch 385): its page 48 points to tables of fares, but a text search of the scan found none.
 - No Transvaal or Orange Free State railway fares or rates were found beyond the Natal line's Harrismith figures. No railway staff pay was found.
+
+## After the check
+- 99 records kept, none removed; 20 summaries corrected. `tools/build.py` must not be rerun for this batch from the old data file.
