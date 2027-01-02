@@ -21,3 +21,6 @@
 - On the Economic Progress of New Zealand, 1869 (oneconomicprogre00hami): a text summary shows no railway, price or wage figures; not opened.
 - Otago chapter printed pages 102, 104, 105, 111, 112, 116, 118 to 121 and Canterbury page 136 were looked at: their prices and pay are undated or from the 1870s.
 - archive.org's search inside both handbook scans was broken on January 1, 2027.
+
+## After the check
+- 33 records kept, none removed. Beef, cheese, milk and pork now also carry the differing provincial-average figure from page n88, read on the scan. `tools/build.py` must not be rerun for this batch from the old data file.
