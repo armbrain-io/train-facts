@@ -565,6 +565,7 @@ EXTRA += [
     ("New Zealand and Australian colonies", "1854", "1879", "gap years: early railway accounts, fares, freight rates, pay and prices from colonial year-books and handbooks"),
     ("New Zealand", "1860", "1869", "the empty decade: first railway fares, freight charges, pay and everyday prices from period handbooks and guides"),
     ("Hungary, Austria and the Balkans", "1878", "1908", "yearly railway accounts, goods, average receipts and pay from railway journal reports"),
+    ("India", "1861", "1900", "coaching and goods rates, fares, cargo and railway pay from Google-scanned guides and administration reports"),
 ]
 
 for r, a, b, sc in EXTRA:

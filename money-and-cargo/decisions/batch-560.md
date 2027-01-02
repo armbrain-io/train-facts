@@ -12,7 +12,7 @@
 ## Choices
 
 - Austria only. Here it means the Austrian half of the monarchy. The index showed yearly reviews of Austria for years the data lacked.
-- Money is written "fl. (as printed)" and "kr. (as printed)", because the pages used print only the short forms.
+- Money is written "fl. (as printed)" and "kr. (as printed)", because the pages print only short forms, never the words in full. Some lines, including those behind RATE-560-011 to 014, add "ö. W." (1895 volume, page 116; 1897, page 77; 1898, pages 62 and 65).
 - State Railways accounts: income, expenses and surplus are for the whole network. Passengers, goods and passenger income leave out local lines run for others. Each row says so.
 - State Railways 1891 and 1893: batch 197 has accounts on another basis, so no account row was added. The 1893 report gives income 80,026,377 fl., expenses 54,996,224 fl. and surplus 25,030,153 fl. for the whole network (1895 volume, pages 114 to 116).
 - State Railways 1890: expenses only. The page used prints no income in florins.
@@ -39,3 +39,6 @@
 ## Skipped
 
 - No site refused access.
+
+## After the check
+- 133 records kept, none removed. ACCT-560-007 now also carries the differing surplus printed on page 64. Some pages print "ö. W." after fl. or kr.; currency fields were left as they were. `tools/build.py` must not be rerun for this batch from the old data file.
