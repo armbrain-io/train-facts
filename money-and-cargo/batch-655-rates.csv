@@ -1,0 +1,3 @@
+id,country,railroad,year,cargo,from_place,to_place,distance,amount,currency,per_unit,rate_kind,summary
+RATE-655-001,India,All Indian railways,1911,goods (all kinds),,,,4.73,pies,other: ton-mile,average,"All Indian railways taken together, 1911: the average rate charged for carrying a ton of goods one mile was 4.73 pies. A ton of goods went 187.44 miles on average."
+RATE-655-002,India,All Indian railways,1912,goods (all kinds),,,,4.66,pies,other: ton-mile,average,"All Indian railways taken together, 1912: the average rate charged for carrying a ton of goods one mile was 4.66 pies. A ton of goods went 199.15 miles on average."
