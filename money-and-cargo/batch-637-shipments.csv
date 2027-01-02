@@ -1,0 +1,8 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-637-001,Australia,New South Wales railways,1913,,Goods,4004712,tons,,,,,"Goods: 4,004,712 tons carried in the year ended 30 June 1913."
+SHIP-637-002,Australia,New South Wales railways,1913,,Coal and coke,7114502,tons,,,,,"Coal and coke: 7,114,502 tons carried in the year ended 30 June 1913. Another page of the handbook gives 7,090,107 tons carried by rail from collieries."
+SHIP-637-003,Australia,New South Wales railways,1913,,Live stock,547036,tons,,,,,"Live stock: 547,036 tons carried in the year ended 30 June 1913."
+SHIP-637-004,Australia,New South Wales railways,1913,,Coal and coke from collieries,7090107,tons,collieries on all lines,,,,"Coal and coke carried by rail from collieries on all lines in the year ended 30 June 1913, up 825,571 tons on the year before. The results table gives 7,114,502 tons of coal and coke in all."
+SHIP-637-005,Australia,New South Wales railways,1913,six years ended 30 June 1913,Goods and live stock,24034638,tons,,,17521050,£ (as printed),"Total for the six years ended 30 June 1913, not for one year: 24,034,638 tons, earning £17,521,050."
+SHIP-637-006,Australia,New South Wales railways,1913,six years ended 30 June 1913,Coal and coke,36765086,tons,,,2810952,£ (as printed),"Total for the six years ended 30 June 1913, not for one year: 36,765,086 tons, earning £2,810,952."
+SHIP-637-007,Australia,New South Wales railways,1913,six years ended 30 June 1913,Passengers (coaching traffic),364299225,passengers,,,14408960,£ (as printed),"Total for the six years ended 30 June 1913, not for one year: 364,299,225 passengers, earning £14,408,960. The handbook calls these earnings coaching traffic."
