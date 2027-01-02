@@ -35,3 +35,6 @@
 ## Gaps
 
 - No row covers 1860 to 1869: neither railway table used goes back before 1870.
+
+## After the check
+- 114 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
