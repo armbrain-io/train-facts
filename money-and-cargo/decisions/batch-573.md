@@ -42,3 +42,6 @@
 
 - No site refused access.
 - Two names were tidied after the build (double brackets removed).
+
+## After the check
+- 114 records kept, none removed. Average lengths for 1887-1890 also miss their printed totals. ACCT-573-054 notes the different 1890 total in ACCT-028-010. `tools/build.py` must not be rerun for this batch from the old data file.
