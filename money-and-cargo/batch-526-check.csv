@@ -1,0 +1,3 @@
+id,field,old value,new value,reason
+ACCT-526-022,route_length exact_quote,Mileage. ... 22 Kingston and Pembroke ... 112·50,Mileage. ... 22 Kingston and Pembrooke ... 112·50,Scan n973 prints the name as Pembrooke
+ACCT-526-022,train_miles exact_quote,"22 Kingston and Pembroke ... Total Train Mileage. ... 225,600","22 Kingston and Pembrooke ... Total Train Mileage. ... 225,600",Scan n973 prints the name as Pembrooke

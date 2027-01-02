@@ -1,0 +1,53 @@
+id,field,old value,new value,reason
+186-006,how_it_ended,The railroad appeared in more than 200 films.,"The railroad appeared in more than 200 films, television programs and commercials.","the source count covers films, television and commercials together"
+186-006,what_came_out_later,The line went on to appear in more than 200 films.,"The line went on to appear in more than 200 films, television programs and commercials.","the source count covers films, television and commercials together"
+186-006,record,,added quote for how_it_ended,supporting words found on recheck
+186-012,headline_ideas,"Trolleys Stop as Debts Mount (new); Company Foreclosed, Riders Stranded (new); End of the Valley Trolley (new)","Trolleys Stop as Debts Mount (new); Company Foreclosed, Cars Stop (new); End of the Valley Trolley (new)",no source says riders were stranded
+186-018,what_came_out_later,The chase became one of the best-known stories of the war.,The engine was later restored and shown at the Chicago World's Fair.,best-known not in the source
+186-021,what_came_out_later,A coroner's jury found negligence in how the switch was tended. The engine now stands in a Denver museum.,A coroner's jury found the section foreman negligent over who was put in charge of the switch. The engine now stands in a Denver museum.,wording matched to the jury finding
+186-031,summary,A group of rail fans adopted articles of incorporation at a member's home. Their club grew into a railway museum in Southern California.,A group of rail fans adopted articles of incorporation at a home in Lynwood. Their club grew into a railway museum in Southern California.,the source does not say the host was a member
+186-031,what_came_out_later,Their collection became a museum at Perris.,Their club grew into a railway museum.,Perris is not on the page
+186-032,summary,Southern Pacific steam locomotive 4449 went into service. It mostly pulled the Coast Daylight between San Francisco and Los Angeles.,Southern Pacific steam locomotive 4449 went into service. It was assigned to the Coast Daylight between San Francisco and Los Angeles.,no source word for mostly
+186-032,record,,added quote for summary,supporting words found on recheck
+186-033,what_came_out_later,All three were later restored or set for restoration.,Efforts to restore them began in 1974.,the source does not say all three were restored
+186-038,summary,"Restored steam engine 1225 made its first 17-mile passenger trip, from Owosso to St. Charles.","Restored steam engine 1225 made its first 17-mile passenger trip, between Owosso and St. Charles.",the source gives no direction
+186-001,record,,ok,source reopened 2027-01-01
+186-002,record,,ok,source reopened 2027-01-01
+186-003,record,,ok,source reopened 2027-01-01
+186-004,record,,ok,source reopened 2027-01-01
+186-005,record,,ok,source reopened 2027-01-01
+186-006,record,,fixed,source reopened 2027-01-01
+186-007,record,,ok,source reopened 2027-01-01
+186-008,record,,ok,source reopened 2027-01-01
+186-009,record,,ok,source reopened 2027-01-01
+186-010,record,,ok,source reopened 2027-01-01
+186-011,record,,ok,source reopened 2027-01-01
+186-012,record,,fixed,source reopened 2027-01-01
+186-013,record,,ok,source reopened 2027-01-01
+186-014,record,,ok,source reopened 2027-01-01
+186-015,record,,ok,source reopened 2027-01-01
+186-016,record,,ok,source reopened 2027-01-01
+186-017,record,,ok,source reopened 2027-01-01
+186-018,record,,fixed,source reopened 2027-01-01
+186-019,record,,ok,source reopened 2027-01-01
+186-020,record,,ok,source reopened 2027-01-01
+186-021,record,,fixed,source reopened 2027-01-01
+186-022,record,,ok,source reopened 2027-01-01
+186-023,record,,ok,source reopened 2027-01-01
+186-024,record,,ok,source reopened 2027-01-01
+186-025,record,,ok,source reopened 2027-01-01
+186-026,record,,ok,source reopened 2027-01-01
+186-027,record,,ok,source reopened 2027-01-01
+186-028,record,,ok,source reopened 2027-01-01
+186-029,record,,ok,source reopened 2027-01-01
+186-030,record,,ok,source reopened 2027-01-01
+186-031,record,,fixed,source reopened 2027-01-01
+186-032,record,,fixed,source reopened 2027-01-01
+186-033,record,,fixed,source reopened 2027-01-01
+186-034,record,,ok,source reopened 2027-01-01
+186-035,record,,ok,source reopened 2027-01-01
+186-036,record,,ok,source reopened 2027-01-01
+186-037,record,,ok,source reopened 2027-01-01
+186-038,record,,fixed,source reopened 2027-01-01
+186-039,record,,ok,source reopened 2027-01-01
+186-040,record,,ok,source reopened 2027-01-01

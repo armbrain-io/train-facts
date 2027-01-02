@@ -1,0 +1,19 @@
+id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
+FARE-533-001,Britain,North-eastern Railway,1864,first class single,,,,2.10,British pence,mile,A first class single ticket cost 2.10 pence a mile in 1864. The form asked for the average rate.
+FARE-533-002,Britain,North-eastern Railway,1864,second class single,,,,1.5,British pence,mile,A second class single ticket cost 1.5 pence a mile in 1864. The form asked for the average rate.
+FARE-533-003,Britain,North-eastern Railway,1864,third and fourth class single,,,,0.85,British pence,mile,A third and fourth class single ticket cost 0.85 pence a mile in 1864. The form asked for the average rate.
+FARE-533-004,Britain,North Staffordshire Railway,1848,first class single,,,,2.01,British pence,mile,A first class single ticket cost 2.01 pence a mile in 1848. The form asked for the average rate.
+FARE-533-005,Britain,North Staffordshire Railway,1850,first class single,,,,2.01,British pence,mile,A first class single ticket cost 2.01 pence a mile in 1850. The form asked for the average rate.
+FARE-533-006,Britain,North Staffordshire Railway,1865,first class single,,,,2.00,British pence,mile,A first class single ticket cost 2.00 pence a mile in 1865. The form asked for the average rate.
+FARE-533-007,Britain,North Staffordshire Railway,1848,second class single,,,,1.50,British pence,mile,A second class single ticket cost 1.50 pence a mile in 1848. The form asked for the average rate.
+FARE-533-008,Britain,North Staffordshire Railway,1850,second class single,,,,1.50,British pence,mile,A second class single ticket cost 1.50 pence a mile in 1850. The form asked for the average rate.
+FARE-533-009,Britain,North Staffordshire Railway,1865,second class single,,,,1.49,British pence,mile,A second class single ticket cost 1.49 pence a mile in 1865. The form asked for the average rate.
+FARE-533-010,Britain,North Staffordshire Railway,1848,third class single,,,,0.99,British pence,mile,A third class single ticket cost 0.99 pence a mile in 1848. The form asked for the average rate.
+FARE-533-011,Britain,North Staffordshire Railway,1850,third class single,,,,0.99,British pence,mile,A third class single ticket cost 0.99 pence a mile in 1850. The form asked for the average rate.
+FARE-533-012,Britain,North Staffordshire Railway,1865,third class single,,,,0.99,British pence,mile,A third class single ticket cost 0.99 pence a mile in 1865. The form asked for the average rate.
+FARE-533-013,Britain,Glasgow and South-western Railway,1865,first class single,,,,1.82,British pence,mile,A first class single ticket cost 1.82 pence a mile in 1865. The form asked for the average rate.
+FARE-533-014,Britain,Glasgow and South-western Railway,1865,second class single,,,,1.35,British pence,mile,A second class single ticket cost 1.35 pence a mile in 1865. The form asked for the average rate.
+FARE-533-015,Britain,Glasgow and South-western Railway,1865,third class single,,,,.90,British pence,mile,A third class single ticket cost 0.90 pence a mile in 1865. The form asked for the average rate.
+FARE-533-016,Ireland,Belfast and County Down Railway,1865,first class single,,,,1.56,British pence,mile,A first class single ticket cost 1.56 pence a mile in 1865. The form asked for the average rate.
+FARE-533-017,Ireland,Belfast and County Down Railway,1865,second class single,,,,1.12,British pence,mile,A second class single ticket cost 1.12 pence a mile in 1865. The form asked for the average rate.
+FARE-533-018,Ireland,Belfast and County Down Railway,1865,third class single,,,,0.72,British pence,mile,A third class single ticket cost 0.72 pence a mile in 1865. The form asked for the average rate.

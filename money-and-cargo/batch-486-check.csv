@@ -1,0 +1,9 @@
+id,field,old value,new value,reason
+FARE-486-008,summary,"Passenger charge for the whole trip between York and Wrightsville, 12.5 miles, in either direction.","Passenger charge for the whole trip between York and Wrightsville, 12.5 miles, in either direction. The per-mile fare printed in the same report, 4 4/10 cents, would give 55 cents.",note the conflict between the two printed York to Wrightsville fares
+WAGE-486-007,job quote,"Attendants at Water Station, ... January. ... 6 ... 30 00",Attendants at Water Station. ... January. ... 6 ... 30 00,page prints a period
+WAGE-486-007,amount quote,"Attendants at Water Station, ... January. ... 6 ... 30 00",Attendants at Water Station. ... January. ... 6 ... 30 00,page prints a period
+WAGE-486-007,who_it_covers quote,"Number. Attendants at Water Station, ... January. ... 6 ... 30 00",Number. Attendants at Water Station. ... January. ... 6 ... 30 00,page prints a period
+WAGE-486-026,job quote,"Attendants at Water Station, ... January. ... 4 ... 25 00",Attendants at Water Station. ... January. ... 4 ... 25 00,page prints a period
+WAGE-486-026,amount quote,"Attendants at Water Station, ... January. ... 4 ... 25 00",Attendants at Water Station. ... January. ... 4 ... 25 00,page prints a period
+WAGE-486-026,who_it_covers quote,"Number. Attendants at Water Station, ... January. ... 4 ... 25 00",Number. Attendants at Water Station. ... January. ... 4 ... 25 00,page prints a period
+game-notes 1840s,shocks,Salaries of five officers and clerks were cut in April 1842.,Salaries of officers and clerks were cut in April 1842; five of the cuts are filed here.,"page shows seven salaries cut from April 1842, not five"

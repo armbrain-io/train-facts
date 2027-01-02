@@ -1,0 +1,4 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-583-001,Britain,North British,1888,"December, for the Christmas market",cattle,1016,head,,London,,,Six special trains made up of 96 trucks took these cattle to London for the Christmas market.
+SHIP-583-002,Britain,Caledonian,1889,Christmas,cattle,1048,head,,,,,Carried in 187 trucks. The author says the East and West Coast routes took the Christmas traffic turn and turn about.
+SHIP-583-003,Britain,Midland,1889,Christmas,cattle,334,head,,,,,"Carried in 58 trucks, on top of the Caledonian's share for Christmas 1889."

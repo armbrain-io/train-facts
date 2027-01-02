@@ -1,0 +1,36 @@
+id,field,old value,new value,reason
+ACCT-474-008,year exact_quote,"1884 18,343 11,427 64 6,043 813 32,921 87 44,349 51","1884 18,343 $ 11,427 64 6,043 813 $ 32,921 87 $ 44,349 51",the page prints dollar signs on the first row of the table
+ACCT-474-008,revenue exact_quote,"1884 18,343 11,427 64 6,043 813 32,921 87 44,349 51","1884 18,343 $ 11,427 64 6,043 813 $ 32,921 87 $ 44,349 51",the page prints dollar signs on the first row of the table
+ACCT-474-008,passenger_revenue exact_quote,"1884 18,343 11,427 64 6,043 813 32,921 87 44,349 51","1884 18,343 $ 11,427 64 6,043 813 $ 32,921 87 $ 44,349 51",the page prints dollar signs on the first row of the table
+ACCT-474-008,passengers_carried exact_quote,"1884 18,343 11,427 64 6,043 813 32,921 87 44,349 51","1884 18,343 $ 11,427 64 6,043 813 $ 32,921 87 $ 44,349 51",the page prints dollar signs on the first row of the table
+ACCT-474-019,year exact_quote,"1883 39,688 4,022 44 10,813 000 5,564 91 9,587 35","1883 39,688 $ 4,022 44 10,813 000 $ 5,564 91 $ 9,587 35",the page prints dollar signs on the first row of the table
+ACCT-474-019,revenue exact_quote,"1883 39,688 4,022 44 10,813 000 5,564 91 9,587 35","1883 39,688 $ 4,022 44 10,813 000 $ 5,564 91 $ 9,587 35",the page prints dollar signs on the first row of the table
+ACCT-474-019,passenger_revenue exact_quote,"1883 39,688 4,022 44 10,813 000 5,564 91 9,587 35","1883 39,688 $ 4,022 44 10,813 000 $ 5,564 91 $ 9,587 35",the page prints dollar signs on the first row of the table
+ACCT-474-019,passengers_carried exact_quote,"1883 39,688 4,022 44 10,813 000 5,564 91 9,587 35","1883 39,688 $ 4,022 44 10,813 000 $ 5,564 91 $ 9,587 35",the page prints dollar signs on the first row of the table
+ACCT-474-023,year exact_quote,"1888 99,504 5,123 13 ...... ...... ...... 5,123 13","1888 99,504 $ 5,123 13 ...... ...... ...... $ 5,123 13",the page prints dollar signs on the first row of the table
+ACCT-474-023,revenue exact_quote,"1888 99,504 5,123 13 ...... ...... ...... 5,123 13","1888 99,504 $ 5,123 13 ...... ...... ...... $ 5,123 13",the page prints dollar signs on the first row of the table
+ACCT-474-023,passenger_revenue exact_quote,"1888 99,504 5,123 13 ...... ...... ...... 5,123 13","1888 99,504 $ 5,123 13 ...... ...... ...... $ 5,123 13",the page prints dollar signs on the first row of the table
+ACCT-474-023,passengers_carried exact_quote,"1888 99,504 5,123 13 ...... ...... ...... 5,123 13","1888 99,504 $ 5,123 13 ...... ...... ...... $ 5,123 13",the page prints dollar signs on the first row of the table
+ACCT-474-026,year exact_quote,"1882 6,851 1,905 53 1,658 614 2,847 76 4,753 29","1882 6,851 $ 1,905 53 1,658 614 $ 2,847 76 $ 4,753 29",the page prints dollar signs on the first row of the table
+ACCT-474-026,revenue exact_quote,"1882 6,851 1,905 53 1,658 614 2,847 76 4,753 29","1882 6,851 $ 1,905 53 1,658 614 $ 2,847 76 $ 4,753 29",the page prints dollar signs on the first row of the table
+ACCT-474-026,passenger_revenue exact_quote,"1882 6,851 1,905 53 1,658 614 2,847 76 4,753 29","1882 6,851 $ 1,905 53 1,658 614 $ 2,847 76 $ 4,753 29",the page prints dollar signs on the first row of the table
+ACCT-474-026,passengers_carried exact_quote,"1882 6,851 1,905 53 1,658 614 2,847 76 4,753 29","1882 6,851 $ 1,905 53 1,658 614 $ 2,847 76 $ 4,753 29",the page prints dollar signs on the first row of the table
+ACCT-474-037,year exact_quote,1886 ...... 263 01 ...... ...... 526 00 789 01,1886 ...... $ 263 01 ...... ...... $ 526 00 $ 789 01,the page prints dollar signs on the first row of the table
+ACCT-474-037,revenue exact_quote,1886 ...... 263 01 ...... ...... 526 00 789 01,1886 ...... $ 263 01 ...... ...... $ 526 00 $ 789 01,the page prints dollar signs on the first row of the table
+ACCT-474-037,passenger_revenue exact_quote,1886 ...... 263 01 ...... ...... 526 00 789 01,1886 ...... $ 263 01 ...... ...... $ 526 00 $ 789 01,the page prints dollar signs on the first row of the table
+ACCT-474-037,currency exact_quote,"Total ...... $2,050 23 ...... ...... $4,648 77 $6,699 00","Total ...... 2,050 23 ...... ...... $4,648 77 $6,699 00",no dollar sign is printed before this total
+ACCT-474-038,currency exact_quote,"Total ...... $2,050 23 ...... ...... $4,648 77 $6,699 00","Total ...... 2,050 23 ...... ...... $4,648 77 $6,699 00",no dollar sign is printed before this total
+ACCT-474-045,year exact_quote,"1887 42,812 7,280 38 2,729 000 3,954 64 11,235 02","1887 42,812 $ 7,280 38 2,729 000 $ 3,954 64 $ 11,235 02",the page prints dollar signs on the first row of the table
+ACCT-474-045,revenue exact_quote,"1887 42,812 7,280 38 2,729 000 3,954 64 11,235 02","1887 42,812 $ 7,280 38 2,729 000 $ 3,954 64 $ 11,235 02",the page prints dollar signs on the first row of the table
+ACCT-474-045,passenger_revenue exact_quote,"1887 42,812 7,280 38 2,729 000 3,954 64 11,235 02","1887 42,812 $ 7,280 38 2,729 000 $ 3,954 64 $ 11,235 02",the page prints dollar signs on the first row of the table
+ACCT-474-045,passengers_carried exact_quote,"1887 42,812 7,280 38 2,729 000 3,954 64 11,235 02","1887 42,812 $ 7,280 38 2,729 000 $ 3,954 64 $ 11,235 02",the page prints dollar signs on the first row of the table
+ACCT-474-049,year exact_quote,"1891 4,582 3,181 70 5,307 750 5,968 12 9,149 82","1891 4,582 $ 3,181 70 5,307 750 $ 5,968 12 $ 9,149 82",the page prints dollar signs on the first row of the table
+ACCT-474-049,revenue exact_quote,"1891 4,582 3,181 70 5,307 750 5,968 12 9,149 82","1891 4,582 $ 3,181 70 5,307 750 $ 5,968 12 $ 9,149 82",the page prints dollar signs on the first row of the table
+ACCT-474-049,passenger_revenue exact_quote,"1891 4,582 3,181 70 5,307 750 5,968 12 9,149 82","1891 4,582 $ 3,181 70 5,307 750 $ 5,968 12 $ 9,149 82",the page prints dollar signs on the first row of the table
+ACCT-474-049,passengers_carried exact_quote,"1891 4,582 3,181 70 5,307 750 5,968 12 9,149 82","1891 4,582 $ 3,181 70 5,307 750 $ 5,968 12 $ 9,149 82",the page prints dollar signs on the first row of the table
+RATE-474-004,currency exact_quote,De 1 á 100 kilómetros ... $ 0 04 $ 4 00 $ 4 00,De 1 á 200 kilómetros ... $ 0 06 $ 12 00 $ 12 00,the quoted line belonged to another class; now the first line of this class
+RATE-474-004,currency english_translation,From 1 to 100 kilometers ... $ 0 04 $ 4 00 $ 4 00,From 1 to 200 kilometers ... $ 0 06 $ 12 00 $ 12 00,matches the corrected quote
+RATE-474-009,currency exact_quote,De 1 á 100 kilómetros ... $ 0 04 $ 4 00 $ 4 00,De 1 á 100 kilómetros ... $ 0 06 $ 6 00 $ 6 00,the quoted line belonged to another class; now the first line of this class
+RATE-474-009,currency english_translation,From 1 to 100 kilometers ... $ 0 04 $ 4 00 $ 4 00,From 1 to 100 kilometers ... $ 0 06 $ 6 00 $ 6 00,matches the corrected quote
+RATE-474-014,currency exact_quote,De 1 á 100 kilómetros ... $ 0 04 $ 4 00 $ 4 00,De 1 á 100 kilómetros ... $ 0 16 $ 16 00 $ 16 00,the quoted line belonged to another class; now the first line of this class
+RATE-474-014,currency english_translation,From 1 to 100 kilometers ... $ 0 04 $ 4 00 $ 4 00,From 1 to 100 kilometers ... $ 0 16 $ 16 00 $ 16 00,matches the corrected quote

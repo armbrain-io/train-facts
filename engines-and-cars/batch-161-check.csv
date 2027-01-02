@@ -1,0 +1,71 @@
+id,field,old value,new value,reason
+RS-161-001,summary,A saloon-type passenger car made in Brussels in 1866 and now kept in the national transport museum at Ruse. The region was under the Ottoman Empire when it was built.,"A passenger car called ""Sultanie"", made in Brussels in 1866. It is kept in the national transport museum at Ruse, Bulgaria.","""saloon-type"" and the Ottoman Empire note rest on no source"
+RS-161-003,summary,"A car made in Breslau in 1911 for Prince Boris, later Boris III of Bulgaria. It is kept in the national transport museum at Ruse.","A car made in Breslau in 1911 for Boris III of Bulgaria, whom the museum list calls knyaz (prince). It is kept in the national transport museum at Ruse.",summary said more than the facts support
+RS-161-005,summary,"Three royal saloons made in Germany in 1938-1939 for King Boris III, Queen Joanna and Prince Kiril of Bulgaria. They now form part of the Korona Express charter train.","Three royal saloons made in Germany in 1938-1939, intended for King Boris III, Queen Joanna and Prince Kiril of Bulgaria. BDZ still runs carriages of the Korona Express train they belong to.",charter use not in facts
+RS-161-005,maker (quote),"built in Kassel, Germany, with serial number 052-7.","built in Kassel, Germany, with serial number 052-7",punctuation matched to the page
+RS-161-006,name (quote),"was later incorporated into the ""Korona Express"" train set.",was later incorporated into the “Korona Express” train set.,punctuation matched to the page
+RS-161-006,maker (quote),"manufactured in 1940 by ""Linke-Hofmann Werke"" in Breslau, Germany, for the Iranian Shah.","manufactured in 1940 by “Linke-Hofmann Werke” in Breslau, Germany, for the Iranian Shah.",punctuation matched to the page
+RS-161-006,first_built (quote),"manufactured in 1940 by ""Linke-Hofmann Werke"" in Breslau, Germany, for the Iranian Shah.","manufactured in 1940 by “Linke-Hofmann Werke” in Breslau, Germany, for the Iranian Shah.",punctuation matched to the page
+RS-161-008,name (quote),"the largest of our ""Korona"" passenger carriages",the largest of our “Korona” passenger carriages,punctuation matched to the page
+RS-161-008,designer (quote),"based on the drawings and design specifications of the company ""Linke-Hofmann-Werke"" of Germany",based on the drawings and design specifications of the company “Linke-Hofmann-Werke” of Germany,punctuation matched to the page
+RS-161-008,kind (quote),"It features an office, a 24-seat passenger compartment, and a 16-seat passenger compartment.","It features an office, a 24-seat passenger compartment, and a 16-seat passenger compartment",punctuation matched to the page
+RS-161-008,capacity (quote),"It features an office, a 24-seat passenger compartment, and a 16-seat passenger compartment.","It features an office, a 24-seat passenger compartment, and a 16-seat passenger compartment",punctuation matched to the page
+RS-161-010,summary,"Four third-class 760 mm gauge carriages made by the Kopřivnice works and delivered in 1926, each like No. 502 with 27 wooden seats. No. 502 survives in the museum train at Septemvri.","Four passenger carriages for the 760 mm gauge, all built by Koprivnicka vozovka and delivered in 1926. No. 502, with 27 third-class seats, is the only survivor and belongs to the museum train kept at Septemvri.","""each like No. 502 with 27 wooden seats"" not supported; seats given for No. 502 only"
+RS-161-011,summary,"Eight second- and third-class 760 mm gauge carriages made in Bautzen and delivered in 1941. No. 558, with 38 seats, survives in the museum train at Septemvri.","Eight passenger carriages for the 760 mm gauge, made in Bautzen and delivered in 1941. No. 558, with 6 second-class and 32 third-class seats, is the only survivor and belongs to the museum train kept at Septemvri.",classes are given for No. 558 only
+RS-161-012,number_built (fact added),,fifth coach: House of His Majesty,the other quote stops at four coaches
+RS-161-014,summary,"A heritage train of four coaches made at an unnamed factory in Austria in 1885. It is stored with other Romanian heritage trains, in better condition than the Călugăreni train.",A train of four coaches made at an unnamed factory in Austria in 1885. It is kept in a CFR shed near Mogoșoaia and is reported as somewhat better preserved than other trains there.,summary said more than the facts support
+RS-161-014,country (quote),Trenurile aparțin unei companii a Ministerului Transporturilor aflată în faliment.,Am găsit cele trei trenuri garate într-o remiză CFR de lângă Mogoșoaia.,old quote did not show the country
+RS-161-015,summary,"A family of 200 km/h coaches made by Astra of Arad from 1996, with 50 delivered to the Romanian railways. Versions include seated coaches, a dining car and a sleeping car.","A family of coaches built by Astra of Arad from 1996 under Corail and De Dietrich licence, with a maximum speed of 200 km/h. Fifty were delivered to the Romanian railways; first-class coaches seat 58 and second-class coaches 84.",dining and sleeping versions have no fact
+RS-161-018,number_built (fact added),,later extended,"""later extended"" had no quote"
+RS-161-018,number_built (fact value),"first 9 coaches, later extended",first 9 coaches,split into two facts
+RS-161-018,summary,"The Yugoslav presidential train of Josip Broz Tito, whose first nine coaches entered traffic in February 1959. They were made at Goša in Smederevska Palanka and Boris Kidrič in Maribor, and can now be hired for events.","The Yugoslav presidential train of Josip Broz Tito, whose first nine coaches entered traffic in February 1959 and which was later extended. Four were made by Goša and five by Boris Kidrič in Maribor; another source counts 18 coaches in two trains.",sources disagree on the number of coaches; now stated
+RS-161-019,survivors_today (fact added),,in the narrow gauge museum at Požega (checked 2027-01-01),old quote did not name the museum
+RS-161-019,survivors_today,in the museum at Požega (checked 2027-01-01),in the narrow gauge museum at Požega (checked 2027-01-01),matches new quote
+RS-161-020,first_built,1984 (coaches later rebuilt),1984 (original coaches; date of rebuild not stated),makes clear which date it is
+RS-161-020,first_built (fact value),1984 (coaches later rebuilt),1984 (original coaches; date of rebuild not stated),same
+RS-161-020,maker (fact value),"TŽV Gredelj, Zagreb (rebuild)",Zagreb (works location),quote shows the city only
+RS-161-020,maker (fact added),,TŽV Gredelj (rebuild),page footer names the maker
+RS-161-021,first_built,1976/77 (coaches later rebuilt),1976/77 (original coaches; date of rebuild not stated),makes clear which date it is
+RS-161-021,first_built (fact value),1976/77 (coaches later rebuilt),1976/77 (original coaches; date of rebuild not stated),same
+RS-161-021,maker (fact value),"TŽV Gredelj, Zagreb (rebuild)",Zagreb (works location),quote shows the city only
+RS-161-021,maker (fact added),,TŽV Gredelj (rebuild),page footer names the maker
+RS-161-022,first_built,1980-1985 (coaches later rebuilt),1980-1985 (original coaches; date of rebuild not stated),makes clear which date it is
+RS-161-022,first_built (fact value),1980-1985 (coaches later rebuilt),1980-1985 (original coaches; date of rebuild not stated),same
+RS-161-022,maker (fact value),"TŽV Gredelj, Zagreb (rebuild)",Zagreb (works location),quote shows the city only
+RS-161-022,maker (fact added),,TŽV Gredelj (rebuild),page footer names the maker
+RS-161-023,first_built,1984 (coaches later rebuilt),1984 (original coaches; date of rebuild not stated),makes clear which date it is
+RS-161-023,first_built (fact value),1984 (coaches later rebuilt),1984 (original coaches; date of rebuild not stated),same
+RS-161-023,maker (fact value),"TŽV Gredelj, Zagreb (rebuild)",Zagreb (works location),quote shows the city only
+RS-161-023,maker (fact added),,TŽV Gredelj (rebuild),page footer names the maker
+RS-161-024,first_built,1980 (coaches later rebuilt),1980 (original coaches; date of rebuild not stated),makes clear which date it is
+RS-161-024,first_built (fact value),1980 (coaches later rebuilt),1980 (original coaches; date of rebuild not stated),same
+RS-161-024,maker (fact value),"TŽV Gredelj, Zagreb (rebuild)",Zagreb (works location),quote shows the city only
+RS-161-024,maker (fact added),,TŽV Gredelj (rebuild),page footer names the maker
+RS-161-020,country (quote),HŽ Regulations (Croatian Railways).,HŽ Regulations (Croatian Railways),punctuation matched to the page
+RS-161-020,first_built (quote),Y coach type manufactured in 1984 year.,manufactured in 1984 year,punctuation matched to the page
+RS-161-020,top_speed (quote),The maximum permitted speed of coach is 160km/h.,The maximum permitted speed of coach is 160km/h,punctuation matched to the page
+RS-161-020,capacity (quote),divided in nine compartments with six seats.,divided in nine compartments with six seats,punctuation matched to the page
+RS-161-021,length (quote),of type Y UIC 567 1 (24.5m length),Y UIC 567 1 (24.5m length),punctuation matched to the page
+RS-161-022,first_built (quote),built by reconstruction and modernization of B and AB coaches manufactured in 1980.-1985.,reconstruction and modernization of B and AB coaches manufactured in 1980.-1985,punctuation matched to the page
+RS-161-022,name (quote),Putnički vagon 2. razreda Bee,Bee 2nd class passenger coach,was the browser title; now the page heading
+RS-161-023,name (quote),Putnički kušet vagon 2. razreda,Bcee 2nd class couchette car,was the browser title; now the page heading
+RS-161-023,first_built (quote),has been built by reconstruction and modernization of Y coach type manufactured in 1984 year,Y coach type manufactured in 1984 year,trimmed to the words confirmed
+RS-161-023,top_speed (quote),The maximum permitted speed of coach is 160 km/h,maximum permitted speed of coach is 160 km/h,trimmed to the words confirmed
+RS-161-023,kind (quote),"divided in 9 compartments with 6 beds, 1 personnel compartment",divided in 9 compartments with 6 beds,trimmed to the words confirmed
+RS-161-003,looks.interior_layout,Two large round ceiling lamps in line with a fan hung on a rod between them.,Two large round ceiling lamps in line with a fan hung on a rod between them; three clock dials in a row above the end doorway.,dials clearly visible in the picture
+RS-161-011,pictures.P01.description,Side of a blue-green coach with eight or so wide windows and small end doors.,Side of a blue-green coach with a row of wide windows and narrower end windows or doors.,"""eight or so"" not confirmed when counted on the page"
+RS-161-011,looks.windows_and_doors,Wide windows with rounded corners; a door at each end of the side.,Wide windows with rounded corners; narrower openings at each end of the side.,small picture does not prove both end openings are doors
+RS-161-011,looks.wheel_sizes_and_spacing,,Two-axle bogies near each end.,running gear visible when the page is scrolled
+RS-161-011,pictures.decisions,"The running gear was behind the cookie notice, so it is not described.",,running gear seen clear of the notice
+RS-161-015,pictures.P01.description,"First-class coach at a platform, whole side and one end seen at an angle.","First-class coach at a platform, side seen at an angle from one end.",the coach end itself is hidden by the next coach
+RS-161-015,looks.windows_and_doors,"Row of square-cornered dark windows, some with a top light; one door at each end.","Row of square-cornered dark windows, some with a top light; door at the near end.",far-end door not distinguishable
+RS-161-020,pictures.decisions,,page not reopened: on 1 January 2027 the checker met an automatic visitor check on tzv-gredelj.hr and left it.,"bot check; licence, view and notes could not be rechecked; stays DO NOT USE"
+RS-161-020,looks.confidence,high,low,"page not reopened, notes not rechecked against the picture"
+RS-161-021,pictures.decisions,,page not reopened: on 1 January 2027 the checker met an automatic visitor check on tzv-gredelj.hr and left it.,"bot check; licence, view and notes could not be rechecked; stays DO NOT USE"
+RS-161-021,looks.confidence,medium,low,"page not reopened, notes not rechecked against the picture"
+RS-161-022,pictures.decisions,,page not reopened: on 1 January 2027 the checker met an automatic visitor check on tzv-gredelj.hr and left it.,"bot check; licence, view and notes could not be rechecked; stays DO NOT USE"
+RS-161-022,looks.confidence,medium,low,"page not reopened, notes not rechecked against the picture"
+RS-161-023,pictures.decisions,,page not reopened: on 1 January 2027 the checker met an automatic visitor check on tzv-gredelj.hr and left it.,"bot check; licence, view and notes could not be rechecked; stays DO NOT USE"
+RS-161-023,looks.confidence,high,low,"page not reopened, notes not rechecked against the picture"
+RS-161-024,pictures.decisions,,page not reopened: on 1 January 2027 the checker met an automatic visitor check on tzv-gredelj.hr and left it.,"bot check; licence, view and notes could not be rechecked; stays DO NOT USE"
+RS-161-024,looks.confidence,medium,low,"page not reopened, notes not rechecked against the picture"

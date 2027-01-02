@@ -1,0 +1,3 @@
+id,field,old value,new value,reason
+COST-542-001,record,,,removed: the value of all coal used in a whole country is not a railway running cost or a price
+COST-542-002,record,,,removed: the value of all coal used in a whole country is not a railway running cost or a price

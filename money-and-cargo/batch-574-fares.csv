@@ -1,0 +1,8 @@
+id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
+FARE-574-001,United States,Richmond and Danville Railroad,1862,local passenger,,,,3.59,cents (as printed),mile,"Average for the year ending September 30, 1862. The report says the average fell because of the many furlough tickets sold."
+FARE-574-002,United States,Richmond and Danville Railroad,1862,through passenger,,,,3.90,cents (as printed),mile,"Average for the year ending September 30, 1862. The report says through rates had been raised to match local rates."
+FARE-574-003,United States,Richmond and Danville Railroad,1862,Government passenger,,,,2.00,cents (as printed),mile,"Average for the year ending September 30, 1862. The report calls Government travel half rate travel."
+FARE-574-004,United States,Richmond and Danville Railroad,1862,passenger (all kinds together),,,,2.99,cents (as printed),mile,"Average for the year ending September 30, 1862. The printed figures give this average only if the hospital train is left out."
+FARE-574-005,United States,Richmond and Danville Railroad,1862,average of all passengers,,,,1.69,$ (as printed),other: passenger,"Average for the year ending September 30, 1862. The year before it was $1.70."
+FARE-574-006,United States,Richmond and Danville Railroad,1862,hospital train for the sick,Richmond,Danville,,2,$ (as printed),other: mile run by the train,"Paid for a train that carried the sick to and from the hospitals for several months. It ran 7,587 miles and brought in $15,174. The charge was for the train, not for each person."
+FARE-574-007,United States,Petersburg Railroad,1862,troops,,,,2,cents (as printed),mile,"Rate charged for carrying troops, as stated in the company report dated February 20, 1862."

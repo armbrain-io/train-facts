@@ -1,0 +1,27 @@
+id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
+FARE-519-001,Britain,South-eastern Railway,1848,first class single,,,,2.70,British pence,mile,A first class single ticket cost 2.70 pence a mile in 1848. The form asked for the average rate.
+FARE-519-002,Britain,South-eastern Railway,1853,first class single,,,,2.37,British pence,mile,A first class single ticket cost 2.37 pence a mile in 1853. The form asked for the average rate.
+FARE-519-003,Britain,South-eastern Railway,1865,first class single,,,,1.96,British pence,mile,A first class single ticket cost 1.96 pence a mile in 1865. The form asked for the average rate.
+FARE-519-004,Britain,South-eastern Railway,1848,first class express single,,,,2.95,British pence,mile,A first class express single ticket cost 2.95 pence a mile in 1848. The form asked for the average rate.
+FARE-519-005,Britain,South-eastern Railway,1853,first class express single,,,,2.89,British pence,mile,A first class express single ticket cost 2.89 pence a mile in 1853. The form asked for the average rate.
+FARE-519-006,Britain,South-eastern Railway,1865,first class express single,,,,2.34,British pence,mile,A first class express single ticket cost 2.34 pence a mile in 1865. The form asked for the average rate.
+FARE-519-007,Britain,South-eastern Railway,1848,second class single,,,,1.97,British pence,mile,A second class single ticket cost 1.97 pence a mile in 1848. The form asked for the average rate.
+FARE-519-008,Britain,South-eastern Railway,1853,second class single,,,,1.73,British pence,mile,A second class single ticket cost 1.73 pence a mile in 1853. The form asked for the average rate.
+FARE-519-009,Britain,South-eastern Railway,1865,second class single,,,,1.39,British pence,mile,A second class single ticket cost 1.39 pence a mile in 1865. The form asked for the average rate.
+FARE-519-010,Britain,South-eastern Railway,1853,second class express single,,,,2.43,British pence,mile,A second class express single ticket cost 2.43 pence a mile in 1853. The form asked for the average rate.
+FARE-519-011,Britain,South-eastern Railway,1865,second class express single,,,,1.70,British pence,mile,A second class express single ticket cost 1.70 pence a mile in 1865. The form asked for the average rate.
+FARE-519-012,Britain,South-eastern Railway,1848,third class single,,,,0.97,British pence,mile,A third class single ticket cost 0.97 pence a mile in 1848. The form asked for the average rate.
+FARE-519-013,Britain,South-eastern Railway,1853,third class single,,,,0.91,British pence,mile,A third class single ticket cost 0.91 pence a mile in 1853. The form asked for the average rate.
+FARE-519-014,Britain,South-eastern Railway,1865,third class single,,,,0.83,British pence,mile,A third class single ticket cost 0.83 pence a mile in 1865. The form asked for the average rate.
+FARE-519-015,Britain,Midland Railway,1850,first class single,,,,3,British pence,mile,A first class single ticket cost 3 pence a mile in 1850. The form asked for the average rate.
+FARE-519-016,Britain,Midland Railway,1850,second class single,,,,2,British pence,mile,A second class single ticket cost 2 pence a mile in 1850. The form asked for the average rate.
+FARE-519-017,Britain,Midland Railway,1850,third class single,,,,1,British pence,mile,A third class single ticket cost 1 penny a mile in 1850. The form asked for the average rate.
+FARE-519-018,Britain,London and North-western Railway,1842,first class single,,,,3.348,British pence,mile,A first class single ticket cost 3.348 pence a mile in 1842. The form asked for the average rate. The company put 1842 figures in the column headed 1840.
+FARE-519-019,Britain,London and North-western Railway,1850,first class single,,,,2.170,British pence,mile,A first class single ticket cost 2.170 pence a mile in 1850. The form asked for the average rate.
+FARE-519-020,Britain,London and North-western Railway,1865,first class single,,,,2.22,British pence,mile,A first class single ticket cost 2.22 pence a mile in 1865. The form asked for the average rate.
+FARE-519-021,Britain,London and North-western Railway,1842,second class single,,,,2.411,British pence,mile,A second class single ticket cost 2.411 pence a mile in 1842. The form asked for the average rate. The company put 1842 figures in the column headed 1840.
+FARE-519-022,Britain,London and North-western Railway,1850,second class single,,,,1.420,British pence,mile,A second class single ticket cost 1.420 pence a mile in 1850. The form asked for the average rate.
+FARE-519-023,Britain,London and North-western Railway,1865,second class single,,,,1.70,British pence,mile,A second class single ticket cost 1.70 pence a mile in 1865. The form asked for the average rate.
+FARE-519-024,Britain,London and North-western Railway,1842,third class single,,,,1.312,British pence,mile,A third class single ticket cost 1.312 pence a mile in 1842. The form asked for the average rate. The company put 1842 figures in the column headed 1840.
+FARE-519-025,Britain,London and North-western Railway,1850,third class single,,,,.953,British pence,mile,A third class single ticket cost 0.953 pence a mile in 1850. The form asked for the average rate.
+FARE-519-026,Britain,London and North-western Railway,1865,third class single,,,,.95,British pence,mile,A third class single ticket cost 0.95 pence a mile in 1865. The form asked for the average rate.

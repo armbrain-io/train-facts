@@ -1,0 +1,10 @@
+id,country,railroad,year,class,from_place,to_place,distance,amount,currency,per_unit,summary
+FARE-486-001,United States,Baltimore and Susquehanna,1845,,Baltimore,York,,3.5,US cents,mile,"General fare charged on the two roads between Baltimore and York, 3 1/2 cents a mile. No class of carriage is named."
+FARE-486-002,United States,Baltimore and Susquehanna,1845,,York,Wrightsville,,4.4,US cents,mile,"Fare charged by the Baltimore and Susquehanna over a third company's road. The through table of the same report prints 50 cents for these 12 1/2 miles, which is less than 4 4/10 cents a mile would give."
+FARE-486-003,United States,Baltimore and Susquehanna,1845,,Wrightsville,Columbia,,12.5,US cents,ticket,"Fare over the Columbia bridge, charged for each passenger."
+FARE-486-004,United States,Baltimore and Susquehanna,1845,,Baltimore,Columbia,75,2.625,US dollars,ticket,"Passenger charge for the whole trip between Baltimore and Columbia, 75 miles, in either direction."
+FARE-486-005,United States,Baltimore and Susquehanna,1845,,Baltimore,Wrightsville,70,2.50,US dollars,ticket,"Passenger charge for the whole trip between Baltimore and Wrightsville, 70 miles, in either direction."
+FARE-486-006,United States,Baltimore and Susquehanna,1845,,Baltimore,York,57,2.00,US dollars,ticket,"Passenger charge for the whole trip between Baltimore and York, 57 miles, in either direction."
+FARE-486-007,United States,Baltimore and Susquehanna,1845,,York,Columbia,17.5,0.625,US dollars,ticket,"Passenger charge for the whole trip between York and Columbia, 17.5 miles, in either direction."
+FARE-486-008,United States,Baltimore and Susquehanna,1845,,York,Wrightsville,12.5,0.50,US dollars,ticket,"Passenger charge for the whole trip between York and Wrightsville, 12.5 miles, in either direction. The per-mile fare printed in the same report, 4 4/10 cents, would give 55 cents."
+FARE-486-009,United States,Baltimore and Susquehanna,1845,Emigrant passengers,Baltimore,Wrightsville,,1,US dollars,ticket,"Emigrants bound for Pittsburg rode in freight trains or baggage cars for $1, against $2.50 in the ordinary passenger column of the same report."

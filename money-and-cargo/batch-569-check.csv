@@ -1,0 +1,6 @@
+id,field,old value,new value,reason
+COST-569-008,item,locomotive fuel (Brennstoff),fuel (Brennstoff),"page 942 says only fuel, not locomotive fuel"
+COST-569-009,(whole row),,,"page 942: the second digit of the Sicilian fuel price is smudged and can be read 28,70 or 23,70; nothing else on the page settles it; row removed"
+game-notes Italy 1890s,what_drove_prices,Fuel was dear: 29.90 lire a tonne on the Mediterranean network and 28.70 on the Sicilian in a study whose accounts are for 1893.,Fuel was dear: 29.90 lire a tonne on the Mediterranean network in a study whose accounts are for 1893.,Sicilian price removed as unreadable
+game-notes Italy 1890s,what_in_a_game_this_could_become,A country that pays a lot for fuel has costly trains. New lines do not always bring more income.,Fuel can be dear to buy in this country. New lines do not always bring more income.,no listed row shows that fuel price made trains costly
+game-notes Italy 1890s,ids_used,ACCT-569-027 ACCT-569-028 ACCT-569-030 ACCT-569-031 ACCT-569-032 COST-569-008 COST-569-009,ACCT-569-027 ACCT-569-028 ACCT-569-030 ACCT-569-031 ACCT-569-032 COST-569-008,COST-569-009 removed

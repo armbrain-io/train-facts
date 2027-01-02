@@ -1,0 +1,2 @@
+id,field,old value,new value,reason
+game-notes Romania,what_in_a_game_this_could_become,"Two rival cab types at the station, each with a starting price and a price for added distance.","Two rival cab types in the city, each with a starting price and a price for added distance.",Scan n856 prints these cab prices for the city; nothing places the metered cabs or motor taxis at the station.

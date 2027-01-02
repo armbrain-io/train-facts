@@ -1,0 +1,11 @@
+id,field,old value,new value,reason
+ACCT-523-018,operating_cost (exact_quote),"Halifax and Cape Breton Ry. and Coal Co. ... 80,338 14","Halifax and Cape Breton Railway and Coal Co. ... 80,338 14","Scan n245 prints ""Railway"" in full"
+ACCT-523-028,operating_cost (source_link),https://archive.org/download/sessional810s1883cana/page/n245_w1300.jpg,https://archive.org/download/sessional810s1883cana/page/n246_w1300.jpg,"The expense line for this railway is printed on scan n246, not n245"
+SHIP-523-076,railroad (exact_quote),37 South-Eastern,37 South Eastern,Scan n241 prints the name without a hyphen
+SHIP-523-076,quantity (exact_quote),"37 South-Eastern ... Flour. Barrels. 36,224 ... Tons. 3,622","37 South Eastern ... Flour. Barrels. 36,224 ... Tons. 3,622",Scan n241 prints the name without a hyphen
+SHIP-523-076,unit (exact_quote),"37 South-Eastern ... Flour. Barrels. 36,224 ... Tons. 3,622","37 South Eastern ... Flour. Barrels. 36,224 ... Tons. 3,622",Scan n241 prints the name without a hyphen
+SHIP-523-077,railroad (exact_quote),37 South-Eastern,37 South Eastern,Scan n241 prints the name without a hyphen
+SHIP-523-077,quantity (exact_quote),"37 South-Eastern ... Grain. Bushels. 500,000 ... Tons. 12,683","37 South Eastern ... Grain. Bushels. 500,000 ... Tons. 12,683",Scan n241 prints the name without a hyphen
+SHIP-523-077,unit (exact_quote),"37 South-Eastern ... Grain. Bushels. 500,000 ... Tons. 12,683","37 South Eastern ... Grain. Bushels. 500,000 ... Tons. 12,683",Scan n241 prints the name without a hyphen
+SHIP-523-078,railroad (exact_quote),37 South-Eastern,37 South Eastern,Scan n241 prints the name without a hyphen
+SHIP-523-079,railroad (exact_quote),37 South-Eastern,37 South Eastern,Scan n241 prints the name without a hyphen

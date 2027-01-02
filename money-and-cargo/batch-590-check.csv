@@ -1,0 +1,19 @@
+id,field,old value,new value,reason
+FARE-590-008,exact_quote (class),"in 59 min.; fares 3 fr., 1 fr. 80 c., 90 c.; in summer 9 trains daily, in winter fewer.","in 59 min.; fares 3 fr., 1 fr. ... c., 90 c.; in summer 9 trains daily, in winter fewer.","first digit of the second fare is broken on the scan, so it is no longer quoted"
+FARE-590-008,exact_quote (amount),"in 59 min.; fares 3 fr., 1 fr. 80 c., 90 c.; in summer 9 trains daily, in winter fewer.","in 59 min.; fares 3 fr., 1 fr. ... c., 90 c.; in summer 9 trains daily, in winter fewer.","first digit of the second fare is broken on the scan, so it is no longer quoted"
+FARE-590-008,exact_quote (currency),"in 59 min.; fares 3 fr., 1 fr. 80 c., 90 c.; in summer 9 trains daily, in winter fewer.","in 59 min.; fares 3 fr., 1 fr. ... c., 90 c.; in summer 9 trains daily, in winter fewer.","first digit of the second fare is broken on the scan, so it is no longer quoted"
+FARE-590-008,exact_quote (per_unit),"in 59 min.; fares 3 fr., 1 fr. 80 c., 90 c.; in summer 9 trains daily, in winter fewer.","in 59 min.; fares 3 fr., 1 fr. ... c., 90 c.; in summer 9 trains daily, in winter fewer.","first digit of the second fare is broken on the scan, so it is no longer quoted"
+FARE-590-009,exact_quote (class),"in 59 min.; fares 3 fr., 1 fr. 80 c., 90 c.; in summer 9 trains daily, in winter fewer.","in 59 min.; fares 3 fr., 1 fr. ... c., 90 c.; in summer 9 trains daily, in winter fewer.","first digit of the second fare is broken on the scan, so it is no longer quoted"
+FARE-590-009,exact_quote (amount),"in 59 min.; fares 3 fr., 1 fr. 80 c., 90 c.; in summer 9 trains daily, in winter fewer.","in 59 min.; fares 3 fr., 1 fr. ... c., 90 c.; in summer 9 trains daily, in winter fewer.","first digit of the second fare is broken on the scan, so it is no longer quoted"
+FARE-590-009,exact_quote (currency),"in 59 min.; fares 3 fr., 1 fr. 80 c., 90 c.; in summer 9 trains daily, in winter fewer.","in 59 min.; fares 3 fr., 1 fr. ... c., 90 c.; in summer 9 trains daily, in winter fewer.","first digit of the second fare is broken on the scan, so it is no longer quoted"
+FARE-590-009,exact_quote (per_unit),"in 59 min.; fares 3 fr., 1 fr. 80 c., 90 c.; in summer 9 trains daily, in winter fewer.","in 59 min.; fares 3 fr., 1 fr. ... c., 90 c.; in summer 9 trains daily, in winter fewer.","first digit of the second fare is broken on the scan, so it is no longer quoted"
+FARE-590-030,exact_quote (from_place),NAPLES. Steamboats.,Steamboats. NAPLES.,page heading quoted in the order printed
+FARE-590-031,exact_quote (from_place),NAPLES. Steamboats.,Steamboats. NAPLES.,page heading quoted in the order printed
+FARE-590-032,exact_quote (from_place),NAPLES. Steamboats.,Steamboats. NAPLES.,page heading quoted in the order printed
+FARE-590-033,exact_quote (from_place),NAPLES. Steamboats.,Steamboats. NAPLES.,page heading quoted in the order printed
+FARE-590-034,exact_quote (from_place),NAPLES. Steamboats.,Steamboats. NAPLES.,page heading quoted in the order printed
+FARE-590-035,exact_quote (from_place),NAPLES. Steamboats.,Steamboats. NAPLES.,page heading quoted in the order printed
+FARE-590-036,exact_quote (from_place),NAPLES. Steamboats.,Steamboats. NAPLES.,page heading quoted in the order printed
+FARE-590-037,exact_quote (from_place),NAPLES. Steamboats.,Steamboats. NAPLES.,page heading quoted in the order printed
+FARE-590-038,exact_quote (from_place),NAPLES. Steamboats.,Steamboats. NAPLES.,page heading quoted in the order printed
+FARE-590-039,exact_quote (from_place),NAPLES. Steamboats.,Steamboats. NAPLES.,page heading quoted in the order printed
