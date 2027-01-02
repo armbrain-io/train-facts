@@ -1,0 +1,3 @@
+id,field,old value,new value,reason
+RATE-673-134,whole record,,"added: New York, Lake Erie and Western R. R., 1866, 2.43 US cents per ton-mile",2.43 is clearly legible on page 616 in the sharper PDF scan; it disagrees with RATE-004-002 (1.712)
+GAME-NOTE 1860s,what_in_a_game_this_could_become,A rate board where the price of a New York to Detroit haul can fall steeply within one year.,A rate board that lists a dated price for each cargo on the New York to Detroit haul.,"the two listed New York to Detroit rows are different cargoes, so they do not show one price falling"
