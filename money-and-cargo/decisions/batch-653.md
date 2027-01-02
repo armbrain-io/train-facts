@@ -10,3 +10,6 @@
 - No 3rd or intermediate class figure is printed for Burma. The 1st class figure is on a page not opened.
 - Skipped: Burma Gazetteer, Mandalay District, Vol. A, 1928 (burma-gazetteer-mandalay-district-vol-a-1928): the one page opened says "Original from Harvard University", so nothing was used. Report on the Administration of Burma 1925-26 (in.ernet.dli.2015.104850): its item record says "In_copyright", so it was not used.
 - Gaps: no goods by kind, no total receipts or working costs, no railway pay, and nothing after 1912 were found within the reading limit.
+
+## After the check
+- 74 records kept, none removed; 33 year quotes corrected. `tools/build.py` must not be rerun for this batch from the old data file.

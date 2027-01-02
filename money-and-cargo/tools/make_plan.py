@@ -658,6 +658,7 @@ EXTRA += [
     ("Peru, Colombia, Venezuela and Ecuador", "1895", "1940", "railway fares, rates, traffic, receipts, cargo and pay from consular reports and trade handbooks, thin countries"),
     ("Siam (Thailand)", "1893", "1945", "railway fares, rates, traffic, receipts, costs, cargo and pay from government yearbooks, handbooks and consular reports, thin decades"),
     ("Burma (Myanmar)", "1898", "1945", "railway fares, rates, traffic, receipts, costs, cargo and pay from official administration reports, gazetteers and guidebooks, thin decades"),
+    ("India", "1910", "1920", "railway earnings, working expenses, passengers, goods by commodity and rates by line from railway administration reports, a thin decade"),
 ]
 
 for r, a, b, sc in EXTRA:
