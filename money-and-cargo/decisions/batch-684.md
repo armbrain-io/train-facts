@@ -26,3 +26,6 @@
 - No tram prices and no luggage charges are on the pages used.
 - The Wellcome scan of the 1910 edition (b24886440) was not used: its details page points to an "In Copyright" statement.
 - No site refused the browser.
+
+## After the check
+- 92 records kept, none removed; 1 game note fix. `tools/build.py` must not be rerun for this batch from the old data file.

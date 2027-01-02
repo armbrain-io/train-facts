@@ -689,6 +689,7 @@ EXTRA += [
     ("Switzerland", "1850", "1900", "railway fares by class and route, mountain railway prices, inn and food prices from period guidebooks, a thin country"),
     ("Spain", "1895", "1914", "railway fares by class and route, journey times, inn, food and cab prices from period guidebooks, a thin decade"),
     ("Belgium and the Netherlands", "1860", "1914", "railway fares by class and route, journey times, inn, food and cab prices from period guidebooks"),
+    ("New Zealand", "1996", "2025", "rail freight, passengers, fares, operating revenue and costs and pay from government transport and statistics publications under open licences, thin decades"),
 ]
 
 for r, a, b, sc in EXTRA:
