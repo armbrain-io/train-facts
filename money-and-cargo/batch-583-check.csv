@@ -1,0 +1,14 @@
+id,field,old value,new value,reason
+FARE-583-019,to_place exact_quote,Waterford and Limerick.,11 1 8 5 4 8 Limerick Jn,The old quote was the table heading; the new one is the line of the table that names the station
+FARE-583-020,to_place exact_quote,Waterford and Limerick.,11 1 8 5 4 8 Limerick Jn,The old quote was the table heading; the new one is the line of the table that names the station
+FARE-583-021,to_place exact_quote,Waterford and Limerick.,11 1 8 5 4 8 Limerick Jn,The old quote was the table heading; the new one is the line of the table that names the station
+FARE-583-028,to_place exact_quote,Waterford and Limerick.,15 3 11 7 6 5 Limerick 300 arr,The old quote was the table heading; the new one is the line of the table that names the station
+FARE-583-029,to_place exact_quote,Waterford and Limerick.,15 3 11 7 6 5 Limerick 300 arr,The old quote was the table heading; the new one is the line of the table that names the station
+FARE-583-030,to_place exact_quote,Waterford and Limerick.,15 3 11 7 6 5 Limerick 300 arr,The old quote was the table heading; the new one is the line of the table that names the station
+FARE-583-051,to_place exact_quote,WATERFORD & CENTRAL IRELAND & KILKENNY JUNCTION.,6 4 4 6 2 7 9 6 6 9 Kilkenny 301,The old quote was the table heading; the new one is the line of the table that names the station
+FARE-583-052,to_place exact_quote,WATERFORD & CENTRAL IRELAND & KILKENNY JUNCTION.,6 4 4 6 2 7 9 6 6 9 Kilkenny 301,The old quote was the table heading; the new one is the line of the table that names the station
+FARE-583-053,to_place exact_quote,WATERFORD & CENTRAL IRELAND & KILKENNY JUNCTION.,6 4 4 6 2 7 9 6 6 9 Kilkenny 301,The old quote was the table heading; the new one is the line of the table that names the station
+FARE-583-054,to_place exact_quote,WATERFORD & CENTRAL IRELAND & KILKENNY JUNCTION.,6 4 4 6 2 7 9 6 6 9 Kilkenny 301,The old quote was the table heading; the new one is the line of the table that names the station
+FARE-583-055,to_place exact_quote,WATERFORD & CENTRAL IRELAND & KILKENNY JUNCTION.,6 4 4 6 2 7 9 6 6 9 Kilkenny 301,The old quote was the table heading; the new one is the line of the table that names the station
+COST-583-001,,,,removed: the blotchy scan leaves the digits only a best reading and nothing on the page cross-checks them
+COST-583-008,,,,removed: the blotchy scan leaves the digits only a best reading and nothing on the page cross-checks them

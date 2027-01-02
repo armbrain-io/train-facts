@@ -588,6 +588,7 @@ EXTRA += [
     ("Brazil, Venezuela, Ecuador and Bolivia", "1870", "1920", "fares, freight rates, cargo, pay and everyday prices from guidebooks, handbooks and consular reports"),
     ("Brazil", "1910", "1912", "more of the 1910 federal railway statistics: earnings, costs, cargo and average receipts by line"),
     ("Ireland and Scotland", "1845", "1890", "fares, freight rates, earnings, cargo, pay and everyday prices from period guidebooks, almanacs and railway surveys"),
+    ("Britain", "1845", "1870", "company receipts, costs, fares, freight rates and cargo from the 1857 almanac, guides and railway year books"),
 ]
 
 for r, a, b, sc in EXTRA:

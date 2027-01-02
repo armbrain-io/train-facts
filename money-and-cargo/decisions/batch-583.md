@@ -21,3 +21,6 @@
 - No pay by job and no shop prices: none were found in the pages read. Scotland has five rows only.
 - The Thom's 1857 scan has no searchable text, so its price pages were not located.
 - No site refused access.
+
+## After the check
+- 145 records kept, 2 removed (COST-583-001 and 008: blotchy digits with nothing to check them against). `tools/build.py` must not be rerun for this batch from the old data file.
