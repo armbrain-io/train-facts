@@ -26,3 +26,6 @@
 
 - archive.org item abroadwithjane00martgoog is catalogued as General Order No. 27 to June 30, 1919, but the page opened was from a different book, so it was not used.
 - No open archive.org scan of the 1918 Eight-Hour Commission or Railroad Wage Commission reports turned up in the searches made.
+
+## After the check
+- 106 records kept, none removed; 2 game note wording fixes. `tools/build.py` must not be rerun for this batch from the old data file.

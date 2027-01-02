@@ -1,0 +1,3 @@
+id,field,old value,new value,reason
+game-note-1,what_in_a_game_this_could_become,A pay order that lifts the lower paid crew jobs by a larger share than the engineers.,A pay order that lifts a low paid freight brakeman by a larger share than a passenger engineer.,listed IDs cover only these two jobs
+game-note-2,what_drove_prices,"The same job had many pay classes: the December 1915 table has freight conductors at $2.31, $4.24 and $7.09 a day.","The same job had several pay classes: the December 1915 table has freight conductors at $2.31, $4.24 and $7.09 a day.","listed IDs show three classes, not many"

@@ -610,6 +610,7 @@ EXTRA += [
     ("United States", "1862", "1902", "freight rates over time by cargo and route, from government reviews of freight tariffs"),
     ("United States", "1860", "1902", "grain, cotton, lumber and other freight rates from the same government review, unread pages"),
     ("United States", "1912", "1920", "train service pay, hours and earnings from federal commission reports on the eight-hour day and wartime wages"),
+    ("United States", "1918", "1920", "shop, track, clerk, telegrapher and station pay from federal railroad administration wage orders"),
 ]
 
 for r, a, b, sc in EXTRA:
