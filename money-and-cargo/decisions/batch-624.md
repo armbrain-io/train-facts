@@ -11,3 +11,6 @@
 - Farm pay: only the men's half-year range is used. The line on women and girls ("females from $31.64; girls to $43.80") is incomplete in print and was left out.
 - Left out to keep the batch small: dry goods, soap, starch, sirup, condensed milk, household servants, city staff, shipyard, seamen and coal mine pay.
 - Sites that refused: none. Frankfort, Breslau and the other German towns were not searched for prices in this batch.
+
+## After the check
+- 122 records kept, none removed; 71 pay summaries reworded. `tools/build.py` must not be rerun for this batch from the old data file.
