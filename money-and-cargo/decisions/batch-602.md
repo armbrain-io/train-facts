@@ -14,7 +14,7 @@
 - Spanish money is recorded as pesetas and céntimos because page n18 explains "p." and the 100 céntimos. Portuguese money stays "rs. (as printed)" because no page read spells it out.
 - "_words" is set where a fare is printed as "18 p. 25": the decimal point is ours, the quote is as printed.
 - Route fares are printed without class names, so class is "first/second/third of the three fares printed".
-- Monforte to Vigo and Lisbon to Oporto are also in batches 350 and 295 from other editions. They are kept because the figures differ, and the class field names the edition.
+- Monforte to Vigo and Lisbon to Oporto are also in batches 350 and 295 from other editions. They are kept because the figures differ. The summary names the edition; the class field holds only the class.
 - Miles printed with a half are in the summary, not in the distance field.
 - The guide calls Lisbon's lifts and inclined railways by one heading, so the class says "lift or inclined railway".
 - Lisbon cab hire by the hour is printed at the same price for the old town and the suburbs. Only the old-town rows are recorded.
@@ -33,3 +33,6 @@
 ## Gaps
 
 - No freight rates, pay or accounts were read. Fares north of Oporto and many Spanish routes in this edition remain (see leads).
+
+## After the check
+- 92 records kept, none removed; 33 fixes logged. The 2000 km distance on FARE-602-001/002 has one smudged digit, kept because the page also prints 1240 miles. `tools/build.py` must not be rerun for this batch from the old data file.
