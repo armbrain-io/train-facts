@@ -11,3 +11,6 @@
 - Left out: specie rate and extra luggage rates (small fractions unclear), carpenters' pay at Accra (broken digits), tea (fraction in the unit unclear), Edam cheese (average above its own maximum), tinned milk (8d a dozen looks inconsistent with the other prices), rice and salt by bag (bag sizes and prices not clearly matched).
 - Gaps: no goods tonnage by kind and no passenger numbers on the railway pages read. The accounts pages do not say whether the year is calendar or financial. No yearly series for 1898 to 1930.
 - Sites refused: none. Ferry tolls on page 26 of the Gold Coast book were not recorded.
+
+## After the check
+- 104 records kept, none removed; 37 summaries edited, no figures changed. `tools/build.py` must not be rerun for this batch from the old data file.

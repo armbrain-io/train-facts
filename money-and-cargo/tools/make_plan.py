@@ -646,6 +646,7 @@ EXTRA += [
     ("New Zealand", "1960", "2010", "railway traffic, revenue, costs, fares, pay and everyday prices from official year books and annual reports, thin decades"),
     ("Russia", "1860", "1913", "railway traffic, receipts, costs, cargo, rates and everyday prices from British and US government reports of the period, a thin country"),
     ("Nigeria and Gold Coast", "1898", "1930", "railway traffic, receipts, costs, cargo and pay from colonial reports and statistical abstracts of the period, thin countries"),
+    ("Ottoman Empire and Greece", "1856", "1922", "railway fares, traffic, receipts, cargo, pay and everyday prices from period guidebooks and government reports, thin decades"),
 ]
 
 for r, a, b, sc in EXTRA:
