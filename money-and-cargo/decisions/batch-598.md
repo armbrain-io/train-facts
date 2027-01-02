@@ -13,3 +13,6 @@
 - Earlier batches hold other figures for some of these lines: a La Guaira to Caracas fare of 12.50 bolivars in a 1922 guide (batch 267) and Panama Railroad average receipts for 1913 and 1914 (batch 241). They differ in date or kind, and both stay.
 - A Guide to South America, 1915 (guidetosouthamer00hirsrich) was checked by word search only: six hits for "fares". Not used.
 - No site refused access. One archive.org word search was rate limited and worked on the second try.
+
+## After the check
+- 41 records kept, none removed; quote and proof fixes logged. `tools/build.py` must not be rerun for this batch from the old data file.
