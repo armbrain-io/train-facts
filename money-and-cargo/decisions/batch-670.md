@@ -23,3 +23,6 @@
 ## Gaps
 - Nothing found for the Deutsche Reichsbahn (East Germany), fares, tariffs, passenger numbers or tonnes by kind of goods. The 1970s have one row (1970) and the 1980s three.
 - Looked at by page summary only and not used: 7/4839, 7/1045, 10/1899, 10/3745.
+
+## After the check
+- 104 records kept, none removed; pages 1 and 121 of IV/840 were reopened and confirmed; 4 summaries lost an unsupported sentence. DIP terms allow commercial reuse with the Drucksache number named, changes marked and a note that the data are free at https://dip.bundestag.de. They also say machine-controlled access must use the DIP API, so dserver.bundestag.de is not used again in this job. `tools/build.py` must not be rerun for this batch from the old data file.

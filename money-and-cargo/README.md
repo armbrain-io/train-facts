@@ -38,6 +38,7 @@ Record IDs are `RATE`, `FARE`, `WAGE`, `COST`, `ACCT` or `SHIP`, then batch and 
 - Rows cited to the Office of Rail and Road contain public sector information licensed under the Open Government Licence v3.0.
 - Rows cited to Statistics Netherlands (CBS) table 37406 use data licensed CC BY 4.0 (source: CBS); figures were selected and translated.
 - Rows cited to INEGI use INEGI information under its terms of free use (credit: INEGI, Estadísticas históricas de México 2009; figures were selected, translated and reformatted, and INEGI does not endorse this dataset).
+- Rows cited to German Bundestag printed papers (Bundestags-Drucksachen; the number is in each source link) use figures selected and translated from those papers. The data are available free of charge at https://dip.bundestag.de.
 
 ## One scale
 

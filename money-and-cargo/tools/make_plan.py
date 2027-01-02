@@ -675,6 +675,7 @@ EXTRA += [
     ("Canada", "1891", "1891", "Grand Trunk, Canadian Pacific and the smaller lines not yet taken from the 1891 railway statistics: accounts, cargo and pay"),
     ("Canada", "1892", "1900", "yearly railway totals, traffic by kind, receipts, costs and everyday prices from the Statistical Year-Book of Canada, a thin decade"),
     ("Germany", "1950", "1990", "Deutsche Bundesbahn and Reichsbahn traffic, cargo, revenue, costs, fares, tariffs and pay from official federal documents, missing decades"),
+    ("Germany", "1850", "1865", "railway fares by class and route, receipts, inn and food prices from period guidebooks and railway statistics, a thin decade"),
 ]
 
 for r, a, b, sc in EXTRA:

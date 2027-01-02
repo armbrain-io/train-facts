@@ -73,7 +73,7 @@ batch,country_or_region,from_year,to_year,scope,run_order
 072,Canada,1900,1969,thin decades,72
 073,United States,1900,1939,missing wages and fares,73
 074,Unusual cargo worldwide,1830,2026,,74
-075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",670
+075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",671
 076,United States,2000,2026,thin decades,75
 077,Britain,1990,2026,thin decades,76
 078,France,1950,2001,thin decades,77
@@ -669,3 +669,4 @@ batch,country_or_region,from_year,to_year,scope,run_order
 668,Canada,1891,1891,"Grand Trunk, Canadian Pacific and the smaller lines not yet taken from the 1891 railway statistics: accounts, cargo and pay",667
 669,Canada,1892,1900,"yearly railway totals, traffic by kind, receipts, costs and everyday prices from the Statistical Year-Book of Canada, a thin decade",668
 670,Germany,1950,1990,"Deutsche Bundesbahn and Reichsbahn traffic, cargo, revenue, costs, fares, tariffs and pay from official federal documents, missing decades",669
+671,Germany,1850,1865,"railway fares by class and route, receipts, inn and food prices from period guidebooks and railway statistics, a thin decade",670
