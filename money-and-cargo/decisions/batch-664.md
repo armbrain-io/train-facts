@@ -45,3 +45,6 @@
 ## Reuse terms
 - Eurostat's copyright page (https://ec.europa.eu/eurostat/help/copyright-notice) was read through a page-reading tool, which worked from a stored copy of 18 October 2026: reuse for commercial or non-commercial purposes is authorised if the source is acknowledged. Its limit for Switzerland is about foreign trade data by commodity, not rail data.
 - Sites refused: none. Sites on the do-not-open list were not opened.
+
+## After the check
+- 84 records kept, none removed; goods-train rows now say gross train work, not cargo carried. `tools/build.py` must not be rerun for this batch from the old data file.
