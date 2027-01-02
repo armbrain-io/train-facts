@@ -4791,3 +4791,13 @@ RS-166-015,Mikani (Mika 2),미카니형; ミカニ; 미카2; Mika 2,166,steam,Ko
 RS-166-016,Pureo type (Prairie tank),푸러; 푸러형; 프레; 프레형; 프레리형; Pureo; Pure; Prairie tank,166,steam,Korea,Gyeongbu Railway and the temporary military railway,,2-6-2 tank,,tank,0,no,no,batch-166.csv
 RS-166-017,Pureha,프레하; 푸러8; Pureha; プレハ,166,steam,Korea,"Gyeongin Line, Chosen railways",,,,,0,no,no,batch-166.csv
 RS-166-018,Sori type (Consolidation),소리; 소리형; Sori 1,166,steam,Korea,,,,,,0,no,no,batch-166.csv
+RS-181-001,"Paris-Lyon Crampton (later PLM 1 to 30, plus 10 more of 1864)",,181,steam,France,"Chemin de fer de Paris à Lyon, then Paris-Lyon-Méditerranée (PLM)",1850s,,,express; passenger; standard-gauge,0,no,no,batch-181.csv
+RS-181-002,Stephenson long-boiler passenger engine (1845 model) on French lines,,181,steam,France,Nord; Paris-Strasbourg (among others),1840s,,,passenger,0,no,no,batch-181.csv
+RS-181-003,PLM Bourbonnais 0-6-0,,181,steam,France,"Paris-Lyon and neighbouring companies, then Paris-Lyon-Méditerranée (PLM)",1850s,0-6-0 (French 030),,goods; standard-gauge; numerous,0,no,no,batch-181.csv
+RS-181-004,Nord Outrance (2.821 to 2.911 and 2.201 to 2.212),,181,steam,France,Chemins de fer du Nord,1870s,"2-4-0, then 4-4-0",,express; passenger,0,no,no,batch-181.csv
+RS-181-005,PLM 241 A (4-8-2),,181,steam,France,Paris-Lyon-Méditerranée (PLM),1920s,"4-8-2 (241, Mountain)",,express; mountain; compound; numerous,0,no,no,batch-181.csv
+RS-181-006,Chapelon Pacific (PO 3566 and 3701 to 3721; Nord 231 E),,181,steam,France,Paris-Orléans (PO); Nord,1920s,"4-6-2 (231, Pacific)",,express; passenger; compound,0,no,no,batch-181.csv
+RS-181-007,SNCF BB 67000,,181,diesel,France,SNCF,1960s,Bo'Bo' (as printed),"1,435 mm",mixed-traffic; diesel-electric; numerous; standard-gauge,0,no,no,batch-181.csv
+RS-181-008,"Paris-Lyon passenger engine, 1846 type",,181,steam,France,Chemin de fer de Paris à Lyon,1840s,,,passenger,0,no,no,batch-181.csv
+RS-182-001,"American type 4-4-0 (eight-wheeler, the general type)",,182,steam,United States,,1830s,4-4-0,,passenger; mixed-traffic; numerous,0,no,yes,batch-182.csv
+RS-182-002,"Consolidation (2-8-0 type, from the first engine Consolidation of 1866)",,182,steam,United States,Lehigh Valley Railroad (first engine),1860s,2-8-0,,goods; numerous,0,no,no,batch-182.csv
