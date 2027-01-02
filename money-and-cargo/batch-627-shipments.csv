@@ -1,0 +1,7 @@
+id,country,railroad,year,season,cargo,quantity,unit,from_place,to_place,revenue,currency,summary
+SHIP-627-001,Chile,"Antofagasta & Bolivia Railway, Chilean section",1915,,nitrate,814955,tons,,,,,"The Chilean section carried 814,955 tons of nitrate in 1915. The two port figures in the same sentence add up to 831,967 tons, which is more than this printed total."
+SHIP-627-002,Chile,"Antofagasta & Bolivia Railway, Chilean section",1915,,nitrate,459838,tons,,Antofagasta,,,"459,838 tons of nitrate went to the port of Antofagasta in 1915. Together with the Mejillones figure this is more than the printed total of 814,955 tons."
+SHIP-627-003,Chile,"Antofagasta & Bolivia Railway, Chilean section",1915,,nitrate,372129,tons,,Mejillones,,,"372,129 tons of nitrate went to the port of Mejillones in 1915. Together with the Antofagasta figure this is more than the printed total of 814,955 tons."
+SHIP-627-004,Chile,"Antofagasta & Bolivia Railway, Chilean section",1915,,copper ore,51497,tons,,,,,"The Chilean section carried 51,497 tons of copper ore in 1915, an increase of 3,391 tons over 1914."
+SHIP-627-005,Peru,Peruvian Central (Oroya) Railway,1915-16,,minerals,311038,tons,,,,,"The Peruvian Central Railway handled 311,038 tons of minerals, part of its 552,743 tons of freight in 1915-16."
+SHIP-627-006,Peru,Trujillo Railway,1915-16,,sugar,104883,tons,,,,,"The Trujillo Railway carried 104,883 tons of sugar in 1915-16. The report calls sugar its principal commodity."
