@@ -33,3 +33,6 @@
 - Browser calls were meant to go one at a time. Once, a page load and two zooms were sent in one step. No site refused.
 
 - Thinned before the check: the hourly table has a step for every cent from 10 to 49 and names no job. Only the 10, 15, 20, 25, 30, 35, 40, 45 and 49 cent classes are kept; 62 rows were removed and are listed in batch-606-check.csv.
+
+## After the check
+- 40 records kept, 62 removed by thinning; 2 wording fixes. `tools/build.py` must not be rerun for this batch from the old data file.
