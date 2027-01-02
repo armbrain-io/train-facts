@@ -10,3 +10,6 @@
 - Nyasaland freight: only the note on class A names a ton. Classes B and C say "by weight only", so per_unit is empty for them. Amounts are printed as 63/5 with no money heading; they are read as shillings and pence, and the currency quote cites the facing page 229, where the same railway's fares are headed £ s. d.
 - Left out: the other second and third class fares in Nyasaland, freight between inland stations, machila (hammock) rates, and the transport companies' table on page 231, which mixes river, road and rail.
 - No site refused.
+
+## After the check
+- 110 records kept, none removed; 29 wording edits. Nyasaland amounts printed like 63/5 are read as shillings and pence from the facing page and page 227, not from a printed heading. `tools/build.py` must not be rerun for this batch (facts were re-cited by hand).
