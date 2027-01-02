@@ -22,3 +22,6 @@
 - archive.org railways-of-south-america-part-ii: batch 057 already rejected this upload; not opened.
 ## Gaps
 - Nothing for Argentina, and no rates, fares, pay or costs.
+
+## After the check
+- 121 records kept, none removed; 1 game note fix. `tools/build.py` must not be rerun for this batch from the old data file.

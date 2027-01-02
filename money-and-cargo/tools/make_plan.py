@@ -655,6 +655,7 @@ EXTRA += [
     ("Soviet Union", "1918", "1990", "railway freight traffic by cargo, costs, receipts, tariffs and pay from US government and League of Nations publications, missing decades"),
     ("Latin America (Colombia, Peru, Chile, Venezuela and others)", "1920", "1955", "railway traffic, receipts, costs and cargo from US Commerce yearbooks and government handbooks, thin decades"),
     ("Argentina and Chile", "1913", "1930", "railway cargo by kind, traffic, receipts and rates from US Commerce handbooks on South American railways, thin decade"),
+    ("Peru, Colombia, Venezuela and Ecuador", "1895", "1940", "railway fares, rates, traffic, receipts, cargo and pay from consular reports and trade handbooks, thin countries"),
 ]
 
 for r, a, b, sc in EXTRA:
