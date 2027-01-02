@@ -138,3 +138,8 @@ Claim as in spec.md run notes. Keep your progress.csv row's time fresh at least 
 - lsm.lv, harjuelu.ee and bazakolejowa.pl refused the browser on Dec 30: do not reopen them by any route.
 - iispp.npu.cz (403) and sita.sk refused the browser on Dec 30: do not reopen them by any route.
 - eptort.bme.hu showed a human check on Dec 30: do not open it by any route.
+- lostinplovdiv.com refused the browser on Jan 1: do not reopen it by any route. Stop Wikimedia loads the moment one is refused; never queue a second load in the same step.
+- Refused on Jan 1, do not reopen by any route: novaekonomija.rs, danas.rs, montenegrina.net, infrakos.com, visit.chisinau.md, evz.ro.
+- armyinform.com.ua (robot check) and koda.gov.ua (refused) on Jan 1: do not reopen them by any route.
+- internationalsteam.co.uk (robot check) and archives.saltresearch.org (request blocked) on Jan 1: do not reopen them by any route.
+- lebanonuntravelled.com and jhr.gov.jo showed verification pages on Jan 1: do not reopen them by any route.

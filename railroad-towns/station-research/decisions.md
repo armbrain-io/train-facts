@@ -186,3 +186,15 @@ Kept 40 stations and 27 routes; none removed (538 facts, 82 photos: 6 OK, 3 OK s
 ## Dec 30 2026, 11:03 AM CT - Batch 40 (Central Europe) done; batches 38-40 finished today
 Kept 40 stations and 21 routes; none removed (496 facts, 46 photos). Checker: 85 facts corrected, 69 added, 11 removed; 5 photos removed (place or date unproven). 7 facts kept but not reopened (a refused site and a timeout); eptort.bme.hu showed a human check and was left alone. 20 statuses and 7 countries are empty.
 (Batch 40: the three "first" warnings from the batch check mean the first of several station buildings, each with a quote; no superlative claim.)
+
+## Jan 1 2027, 8:33 AM CT - Rechecks (no batches ran Dec 31: usage limit)
+Batch 33: 7 Wikipedia pages reopened live; a few values corrected, 3 facts added, none removed; 6 pages still to do. historicplaces.ca and pc.gc.ca still time out (batches 23 and 24 unchecked there). The Aargau register is still closed, so batch 35's held facts stay held.
+
+## Jan 1 2027, 9:07 AM CT - Batch 41 (Southeast Europe) done
+Kept 40 stations and 25 routes; none removed (514 facts, 33 photos: 5 OK, 3 OK share-alike, 25 DO NOT USE). Checker: about 69 facts corrected, 48 added, 10 removed; 2 Slovenian postcards moved to DO NOT USE (portal limits use to non-commercial). 13 facts on refused sites kept but not reopened. Wikimedia: the photo helper's fifth page load was already queued when the fourth was refused; that page was not used.
+
+## Jan 1 2027, 9:59 AM CT - Batch 42 (European Russia, Ukraine, Belarus) done
+Kept 40 stations and 30 routes; none removed (547 facts, 62 photos). Checker: 66 facts corrected, 70 added, 9 removed; 1 photo removed. 47 facts kept but not seen live (timeouts, connection failures). Mariupol and Kostiantynivka are recorded under the internationally recognised country (Ukraine), with the dispute noted. 22 statuses empty.
+
+## Jan 1 2027, 10:38 AM CT - Batch 43 (Turkey and Middle East) done; batches 41-43 finished today
+Kept 39 stations and 9 routes; 1 station removed (B43-S25 Dabaa: its only source showed a verification page). 324 facts, 36 photos (13 OK, 1 OK share-alike, 22 DO NOT USE). Checker: about 135 facts corrected, 43 removed, 23 added; 5 photos removed. internationalsteam.co.uk showed a robot check: its facts were re-sourced or removed. Note for artists: B43-S19-P01 (Semakh, 1918, marked OK) may show fallen soldiers.

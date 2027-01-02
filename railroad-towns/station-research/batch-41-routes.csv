@@ -1,0 +1,26 @@
+route_id,route,railroad,station_ids,towns,opened,closed,status_today
+B41-R01,Bohinj line (Bohinjska proga),,B41-S01; B41-S02; B41-S03; B41-S04,Nova Gorica; Kanal; Podbrdo; Most na Soči,1906,,
+B41-R02,Ljubljana-Trieste railway,,B41-S05,Divača,,,
+B41-R03,Divača-Pula and Rovinj railway,,B41-S05,Divača,1876 (completed),,
+B41-R04,Rijeka-Karlovac railway,,B41-S07,Rijeka,,,
+B41-R05,"Samobor railway (Samoborček), Zagreb-Samobor",,B41-S09,Zagreb,1901-01-16,1979-12-31,
+B41-R06,"Parenzana narrow-gauge railway, Trieste-Poreč",,B41-S10; B41-S11; B41-S12,Buje; Grožnjan; Motovun,1902,1935,
+B41-R07,Doboj-Simin Han narrow-gauge railway,Yugoslav State Railways (from 1946),B41-S13,Lukavac,1886-04-29 (construction finished),by the early second half of the 20th century,
+B41-R08,Metković-Mostar narrow-gauge railway,,B41-S14,Mostar,1885-06-13,,
+B41-R09,Gabela-Zelenika narrow-gauge railway,,B41-S15,Hum,1901-07,1976,
+B41-R10,Stalać-Užice narrow-gauge railway,,B41-S17,Užice,1912,1969 (narrow-gauge trains at Užice ended),
+B41-R11,"Šargan Eight, Mokra Gora-Šargan Vitasi",Railway Museum of Serbia,B41-S18,Mokra Gora,1925-01-25; 2003-09-01 (reopened),1974 (reopened 2003),open as a museum and tourist line (2025)
+B41-R12,Szeged-Subotica railway,,B41-S19,Palić,1869,,
+B41-R13,Bar-Virpazar narrow-gauge railway (0.75 m),Compagnia di Antivari,B41-S20,Virpazar,1908-11-02,1959,dismantled (source of 2024)
+B41-R14,Thessaloniki-Skopje-Mitrovica railway,,B41-S22; B41-S24,Ferizaj; Veles,1873,,
+B41-R15,Pristina-Peja railway,"Franco-British company (extension of the network, 1931-1936)",B41-S21,Pristina,about 1936-1937 (line to Peja begun),,the only line operating in Kosovo (2022)
+B41-R16,"Pelion railway, Volos-Milies (60 cm gauge)",Thessaly Railways,B41-S27; B41-S28; B41-S29,Volos; Ano Lechonia; Milies,1896 (to Lechonia); 1903 (to Milies); 1996 (Ano Lechonia-Milies reopened),1971,Ano Lechonia-Milies open for tourists (checked 2027-01-01)
+B41-R17,Kryoneri-Messolonghi-Agrinio railway,North-Western Greece Railway (SBDE),B41-S30,Messolonghi,1890-03-15 (Messolonghi-Agrinio); 1891 (to Kryoneri),1970-10,
+B41-R18,Ruse-Varna railway,company of the Barkley brothers,B41-S31,Ruse,1866,,
+B41-R19,Septemvri-Dobrinishte narrow-gauge railway (760 mm),,B41-S34,Avramovo,1926-08-01 (opening section); 1943-03-03 (Belitsa-Bansko); 1945-12-09 (to Dobrinishte),,open (checked 2027-01-01)
+B41-R20,Pitești-Curtea de Argeș railway,,B41-S35,Curtea de Argeș,1898-11-27,,
+B41-R21,Arad-Alba Iulia-Teiuș railway,,B41-S36,Teiuș,1871-11-20 (Alba Iulia-Teiuș section),,
+B41-R22,Pașcani-Iași railway,Lemberg-Czernowitz railway company,B41-S37,Iași,1870-06-09,,
+B41-R23,Iași-Ungheni railway,,B41-S37; B41-S40,Iași; Ungheni,1876 (joined to the Russian railways),,
+B41-R24,Brăila-Bucharest railway,,B41-S38,Brăila,1870-12-23 (provisional); 1872-09,,
+B41-R25,Chișinău-Cornești-Ungheni railway,,B41-S39; B41-S40,Chișinău; Ungheni,1873 (Chișinău-Cornești),,

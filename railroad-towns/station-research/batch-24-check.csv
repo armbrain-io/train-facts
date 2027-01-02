@@ -89,3 +89,4 @@ B24-S11,build notes 1900-1945 / floors,"two in the centre, one in the wings (thi
 B24-S16,build notes 1946-1979 / photo_ids_seen,B24-S16-P02; B24-S16-P04,B24-S16-P02,photo removed
 B24-S14,leads,(none),Ingenium 39894,"possible Jasper interior, not confirmed as the station"
 batch 24,source_link (pc.gc.ca and historicplaces.ca),heritage register facts,(kept),"both sites timed out in the live browser (not a block), so these were not reopened live; most quotes matched stored copies, but pc.gc.ca 152, 1983, 2069 and 2080 and historicplaces.ca 7778 and 4471 were not re-read"
+batch 24,source_link (pc.gc.ca and historicplaces.ca),heritage register facts,(kept),"pc.gc.ca 152 and 2014 (twice each) and historicplaces.ca 6492 (twice) and 8900 (once), the last two cited in batch 23, timed out again on 2027-01-01 (connection timeout, no refusal or human check); the other pages were not tried. Facts kept, still not reopened live"

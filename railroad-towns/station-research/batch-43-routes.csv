@@ -1,0 +1,10 @@
+route_id,route,railroad,station_ids,towns,opened,closed,status_today
+B43-R01,Hejaz Railway (Damascus-Medina),Hejaz Railway,B43-S09; B43-S10; B43-S24; B43-S26; B43-S27; B43-S28; B43-S29; B43-S30; B43-S31; B43-S40; B43-S32,Damascus; Damascus; Amman; Ma'an; Tabuk; Al-Mu'azzam; Hegra (near AlUla); AlUla; Hadiyah; Al-Buwayr; Medina,1908 (work began 1900),,
+B43-R02,Valley Railway (Haifa-Semakh-Deraa),Hejaz Railway (branch),B43-S22; B43-S20; B43-S19,"Haifa; Kfar Yehoshua; Semakh (Tzemach), near the Sea of Galilee",1906 (regular service),"1951 (Valley Train, officially closed)",
+B43-R03,Jaffa-Jerusalem railway,Société du Chemin de Fer Ottoman de Jaffa à Jérusalem et Prolongements,B43-S17; B43-S18,Jaffa (Tel Aviv-Yafo); Jerusalem,1892-09-26,,
+B43-R04,Beirut-Rayak-Damascus line,,B43-S12; B43-S13,Beirut; Rayak,1895-08-03,1976 (last Beirut-Rayak train),
+B43-R05,Tripoli-Homs line,,B43-S14,Tripoli,1911-06,First World War (rails torn up),
+B43-R06,İzmir-Aydın railway,Ottoman Railway Company,B43-S03; B43-S05,İzmir; Çamlık (Selçuk),1858 (Alsancak station in service),,
+B43-R07,Trans-Iranian Railway (Caspian Sea-Persian Gulf),,B43-S36; B43-S37; B43-S38,Tehran; Bandar Gaz; Qom,1938 (fully; works began 1927),,open (checked 2027-01-01)
+B43-R08,Berlin-Baghdad railway,,B43-S11,Aleppo,,,
+B43-R09,Haramain high-speed railway (Makkah-Jeddah-KAEC-Madinah),,B43-S33,Medina,,,
