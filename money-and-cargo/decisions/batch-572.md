@@ -39,3 +39,6 @@
 ## Skipped
 
 - No site refused access.
+
+## After the check
+- 130 records kept, none removed. ACCT-572-042 now also notes the differing 1892 goods total. `tools/build.py` must not be rerun for this batch from the old data file.
