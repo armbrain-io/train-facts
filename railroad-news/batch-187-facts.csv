@@ -33,7 +33,6 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 187-020,event_date,1871-07-29,,1871,https://essexsteamtrain.com/about/history/,company,"The first ceremonial train run over the 45 mile line took place on July 29, 1871.",
 187-020,how_it_ended,The official opening followed in August.,,1871,https://essexsteamtrain.com/about/history/,company,"on August 24, 1871, the Connecticut Valley Railroad finally declared an official opening.",
 187-021,event_date,1871-08-24,,1871,https://essexsteamtrain.com/about/history/,company,"on August 24, 1871, the Connecticut Valley Railroad finally declared an official opening.",
-187-021,how_it_ended,The last train ran over the valley in 1968.,,1871,https://essexsteamtrain.com/about/history/,company,In 1968 the New Haven was no longer a railroad with the last train run over the Valley in March 1968.,
 187-022,event_date,1968-03,,1968,https://essexsteamtrain.com/about/history/,company,In 1968 the New Haven was no longer a railroad with the last train run over the Valley in March 1968.,
 187-022,how_it_ended,Excursion trains began in 1971.,,1968,https://essexsteamtrain.com/about/history/,company,the first train of the new Valley Railroad steamed from Essex to Deep River and has been steaming ever since.,
 187-023,event_date,1971-07-29,,1971,https://essexsteamtrain.com/about/history/,company,(100 years to the day of the first ceremonial run),
@@ -69,3 +68,5 @@ id,field,value,unit,year,source_link,source_type,exact_quote,english_translation
 187-039,summary,"Restored steam locomotive No. 819 went back into service, more than thirty years after it was retired.",,1986,https://encyclopediaofarkansas.net/entries/arkansas-railroad-museum-3371/,website,The locomotive had been retired and donated to the City of Pine Bluff in 1955.,
 187-040,event_date,1965,,1965,https://ymsprr.com/about/,company,"In 1965, Rudy purchased the first Shay locomotive, the #10",
 187-040,summary,Rudy Stauffer bought the Shay logging locomotive No. 10 and several logging cars to start a steam line near Yosemite.,,1965,https://ymsprr.com/about/,company,tons of spare parts from an old lumbering operation,
+187-021,how_it_ended,The New Haven's last train ran there in 1968.,,1871,https://essexsteamtrain.com/about/history/,company,In 1968 the New Haven was no longer a railroad with the last train run over the Valley in March 1968.,
+187-029,how_it_ended,Two of its locomotives and most of its cars went on to Edaville in Massachusetts.,,1941,https://transportationhistory.org/2026/04/07/1947-the-completion-of-a-pioneering-tourist-railroad-in-massachusetts,website,obtained two locomotives and most of the passenger and freight cars for the line,
