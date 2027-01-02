@@ -1,0 +1,4 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Britain,1850s,,,,"Grain prices that move a lot between years: a quarter of British wheat averaged 74s 8d in 1855 and 43s 9d in 1859, while oats moved from 27s 5d to 23s 2d.",COST-584-001 COST-584-005 COST-584-031 COST-584-035,high
+Britain,1860s,,In 1868 British wheat averaged 73s 9d a quarter in May and 49s 11d in December.,,"A growing network: lines in England and Wales went from 7,583 miles and £23,472,946 of traffic receipts in 1860 to 10,773 miles and £34,698,985 in 1869. Working expenses rose from £11,258,104 to £17,504,308.",COST-584-050 COST-584-057 ACCT-584-005 ACCT-584-013,high
+Ireland,1860s,,,,"A smaller network where costs rise faster than income: receipts went from £1,368,447 in 1860 to £1,987,979 in 1869, and working expenses from £623,136 to £1,029,618.",ACCT-584-031 ACCT-584-038,high
