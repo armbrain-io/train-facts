@@ -1,0 +1,57 @@
+id,country,railroad,year,kind,item,amount,currency,per_unit,summary
+COST-662-001,Sweden,,1984,fuel,heating oil no. 1 (Eldningsolja nr 1),2686.00,kr (as printed),cubic meter,"Heating oil no. 1 cost 2,686.00 kr a cubic meter in Sweden in mid-December 1984. This is a consumer price, not a railway one."
+COST-662-002,Sweden,,1985,fuel,heating oil no. 1 (Eldningsolja nr 1),2912.00,kr (as printed),cubic meter,"Heating oil no. 1 cost 2,912.00 kr a cubic meter in Sweden in mid-December 1985. This is a consumer price, not a railway one."
+COST-662-003,Sweden,,1986,fuel,heating oil no. 1 (Eldningsolja nr 1),1691.00,kr (as printed),cubic meter,"Heating oil no. 1 cost 1,691.00 kr a cubic meter in Sweden in mid-December 1986. This is a consumer price, not a railway one."
+COST-662-004,Sweden,,1987,fuel,heating oil no. 1 (Eldningsolja nr 1),1919.00,kr (as printed),cubic meter,"Heating oil no. 1 cost 1,919.00 kr a cubic meter in Sweden in mid-December 1987. This is a consumer price, not a railway one."
+COST-662-005,Sweden,,1988,fuel,heating oil no. 1 (Eldningsolja nr 1),2294.00,kr (as printed),cubic meter,"Heating oil no. 1 cost 2,294.00 kr a cubic meter in Sweden in mid-December 1988. This is a consumer price, not a railway one."
+COST-662-006,Sweden,,1989,fuel,heating oil no. 1 (Eldningsolja nr 1),2803.00,kr (as printed),cubic meter,"Heating oil no. 1 cost 2,803.00 kr a cubic meter in Sweden in mid-December 1989. This is a consumer price, not a railway one."
+COST-662-007,Sweden,,1990,fuel,heating oil no. 1 (Eldningsolja nr 1),3876.00,kr (as printed),cubic meter,"Heating oil no. 1 cost 3,876.00 kr a cubic meter in Sweden in mid-December 1990. This is a consumer price, not a railway one."
+COST-662-008,Sweden,,1984,fuel,"petrol, leaded 93 octane (Bensin, blyad 93 oktan)",4.50,kr (as printed),liter,Leaded 93-octane petrol cost 4.50 kr a liter in Sweden in mid-December 1984.
+COST-662-009,Sweden,,1985,fuel,"petrol, leaded 93 octane (Bensin, blyad 93 oktan)",4.60,kr (as printed),liter,Leaded 93-octane petrol cost 4.60 kr a liter in Sweden in mid-December 1985.
+COST-662-010,Sweden,,1986,fuel,"petrol, unleaded (Bensin, oblyad)",3.86,kr (as printed),liter,Unleaded petrol cost 3.86 kr a liter in Sweden in mid-December 1986.
+COST-662-011,Sweden,,1987,fuel,"petrol, unleaded (Bensin, oblyad)",4.04,kr (as printed),liter,Unleaded petrol cost 4.04 kr a liter in Sweden in mid-December 1987.
+COST-662-012,Sweden,,1988,fuel,"petrol, unleaded (Bensin, oblyad)",4.40,kr (as printed),liter,Unleaded petrol cost 4.40 kr a liter in Sweden in mid-December 1988.
+COST-662-013,Sweden,,1989,fuel,"petrol, unleaded (Bensin, oblyad)",4.49,kr (as printed),liter,Unleaded petrol cost 4.49 kr a liter in Sweden in mid-December 1989.
+COST-662-014,Sweden,,1990,fuel,"petrol, unleaded (Bensin, oblyad)",6.47,kr (as printed),liter,Unleaded petrol cost 6.47 kr a liter in Sweden in mid-December 1990.
+COST-662-015,Sweden,,1984,everyday price,household electricity (Elström),0.42,kr (as printed),kilowatt-hour,"Electricity cost 0.42 kr a kilowatt-hour in Sweden in mid-December 1984, for a home using 2,000 kWh a year."
+COST-662-016,Sweden,,1985,everyday price,household electricity (Elström),0.43,kr (as printed),kilowatt-hour,"Electricity cost 0.43 kr a kilowatt-hour in Sweden in mid-December 1985, for a home using 2,000 kWh a year."
+COST-662-017,Sweden,,1986,everyday price,household electricity (Elström),0.43,kr (as printed),kilowatt-hour,"Electricity cost 0.43 kr a kilowatt-hour in Sweden in mid-December 1986, for a home using 2,000 kWh a year."
+COST-662-018,Sweden,,1987,everyday price,household electricity (Elström),0.44,kr (as printed),kilowatt-hour,"Electricity cost 0.44 kr a kilowatt-hour in Sweden in mid-December 1987, for a home using 2,000 kWh a year."
+COST-662-019,Sweden,,1988,everyday price,household electricity (Elström),0.46,kr (as printed),kilowatt-hour,"Electricity cost 0.46 kr a kilowatt-hour in Sweden in mid-December 1988, for a home using 2,000 kWh a year."
+COST-662-020,Sweden,,1989,everyday price,household electricity (Elström),0.51,kr (as printed),kilowatt-hour,"Electricity cost 0.51 kr a kilowatt-hour in Sweden in mid-December 1989, for a home using 2,000 kWh a year."
+COST-662-021,Sweden,,1990,everyday price,household electricity (Elström),0.66,kr (as printed),kilowatt-hour,"Electricity cost 0.66 kr a kilowatt-hour in Sweden in mid-December 1990, for a home using 2,000 kWh a year."
+COST-662-022,Sweden,,1984,everyday price,car mechanic's work (Bilmontörsarbete),290.20,kr (as printed),hour,An hour of a car mechanic's work cost the customer 290.20 kr in Sweden in mid-December 1984.
+COST-662-023,Sweden,,1985,everyday price,car mechanic's work (Bilmontörsarbete),307.00,kr (as printed),hour,An hour of a car mechanic's work cost the customer 307.00 kr in Sweden in mid-December 1985.
+COST-662-024,Sweden,,1986,everyday price,car mechanic's work (Bilmontörsarbete),341.10,kr (as printed),hour,An hour of a car mechanic's work cost the customer 341.10 kr in Sweden in mid-December 1986.
+COST-662-025,Sweden,,1987,everyday price,car mechanic's work (Bilmontörsarbete),361.70,kr (as printed),hour,An hour of a car mechanic's work cost the customer 361.70 kr in Sweden in mid-December 1987.
+COST-662-026,Sweden,,1988,everyday price,car mechanic's work (Bilmontörsarbete),420.10,kr (as printed),hour,An hour of a car mechanic's work cost the customer 420.10 kr in Sweden in mid-December 1988.
+COST-662-027,Sweden,,1989,everyday price,car mechanic's work (Bilmontörsarbete),503.90,kr (as printed),hour,An hour of a car mechanic's work cost the customer 503.90 kr in Sweden in mid-December 1989.
+COST-662-028,Sweden,,1990,everyday price,car mechanic's work (Bilmontörsarbete),573.90,kr (as printed),hour,An hour of a car mechanic's work cost the customer 573.90 kr in Sweden in mid-December 1990.
+COST-662-029,Sweden,,1984,everyday price,"soft wheat and rye loaf (Mjukt, vete och rågsikt)",7.71,kr (as printed),other: 550 g,A 550 g loaf of soft wheat and rye bread cost 7.71 kr in Sweden in mid-December 1984.
+COST-662-030,Sweden,,1985,everyday price,"soft wheat and rye loaf (Mjukt, vete och rågsikt)",8.34,kr (as printed),other: 550 g,A 550 g loaf of soft wheat and rye bread cost 8.34 kr in Sweden in mid-December 1985.
+COST-662-031,Sweden,,1986,everyday price,"soft wheat and rye loaf (Mjukt, vete och rågsikt)",8.62,kr (as printed),other: 550 g,A 550 g loaf of soft wheat and rye bread cost 8.62 kr in Sweden in mid-December 1986.
+COST-662-032,Sweden,,1987,everyday price,"soft wheat and rye loaf (Mjukt, vete och rågsikt)",9.32,kr (as printed),other: 550 g,A 550 g loaf of soft wheat and rye bread cost 9.32 kr in Sweden in mid-December 1987.
+COST-662-033,Sweden,,1988,everyday price,"soft wheat and rye loaf (Mjukt, vete och rågsikt)",10.35,kr (as printed),other: 550 g,A 550 g loaf of soft wheat and rye bread cost 10.35 kr in Sweden in mid-December 1988.
+COST-662-034,Sweden,,1989,everyday price,"soft wheat and rye loaf (Mjukt, vete och rågsikt)",11.47,kr (as printed),other: 550 g,A 550 g loaf of soft wheat and rye bread cost 11.47 kr in Sweden in mid-December 1989.
+COST-662-035,Sweden,,1990,everyday price,"soft wheat and rye loaf (Mjukt, vete och rågsikt)",12.81,kr (as printed),other: 550 g,A 550 g loaf of soft wheat and rye bread cost 12.81 kr in Sweden in mid-December 1990.
+COST-662-036,Sweden,,1984,everyday price,"milk, 3% fat (Mjölk)",4.00,kr (as printed),liter,Milk with 3% fat cost 4.00 kr a liter in Sweden in mid-December 1984.
+COST-662-037,Sweden,,1985,everyday price,"milk, 3% fat (Mjölk)",4.28,kr (as printed),liter,Milk with 3% fat cost 4.28 kr a liter in Sweden in mid-December 1985.
+COST-662-038,Sweden,,1986,everyday price,"milk, 3% fat (Mjölk)",4.47,kr (as printed),liter,Milk with 3% fat cost 4.47 kr a liter in Sweden in mid-December 1986.
+COST-662-039,Sweden,,1987,everyday price,"milk, 3% fat (Mjölk)",4.83,kr (as printed),liter,Milk with 3% fat cost 4.83 kr a liter in Sweden in mid-December 1987.
+COST-662-040,Sweden,,1988,everyday price,"milk, 3% fat (Mjölk)",5.11,kr (as printed),liter,Milk with 3% fat cost 5.11 kr a liter in Sweden in mid-December 1988.
+COST-662-041,Sweden,,1989,everyday price,"milk, 3% fat (Mjölk)",5.43,kr (as printed),liter,Milk with 3% fat cost 5.43 kr a liter in Sweden in mid-December 1989.
+COST-662-042,Sweden,,1990,everyday price,"milk, 3% fat (Mjölk)",5.51,kr (as printed),liter,Milk with 3% fat cost 5.51 kr a liter in Sweden in mid-December 1990.
+COST-662-043,Sweden,,1984,everyday price,butter (Smör),28.22,kr (as printed),kilogram,Butter cost 28.22 kr a kilogram in Sweden in mid-December 1984.
+COST-662-044,Sweden,,1985,everyday price,butter (Smör),30.58,kr (as printed),kilogram,Butter cost 30.58 kr a kilogram in Sweden in mid-December 1985.
+COST-662-045,Sweden,,1986,everyday price,butter (Smör),32.88,kr (as printed),kilogram,Butter cost 32.88 kr a kilogram in Sweden in mid-December 1986.
+COST-662-046,Sweden,,1987,everyday price,butter (Smör),35.68,kr (as printed),kilogram,Butter cost 35.68 kr a kilogram in Sweden in mid-December 1987.
+COST-662-047,Sweden,,1988,everyday price,butter (Smör),37.72,kr (as printed),kilogram,Butter cost 37.72 kr a kilogram in Sweden in mid-December 1988.
+COST-662-048,Sweden,,1989,everyday price,butter (Smör),36.84,kr (as printed),kilogram,Butter cost 36.84 kr a kilogram in Sweden in mid-December 1989.
+COST-662-049,Sweden,,1990,everyday price,butter (Smör),36.54,kr (as printed),kilogram,Butter cost 36.54 kr a kilogram in Sweden in mid-December 1990.
+COST-662-050,Sweden,,1984,everyday price,coffee (Kaffe),53.92,kr (as printed),kilogram,Coffee cost 53.92 kr a kilogram in Sweden in mid-December 1984.
+COST-662-051,Sweden,,1985,everyday price,coffee (Kaffe),55.24,kr (as printed),kilogram,Coffee cost 55.24 kr a kilogram in Sweden in mid-December 1985.
+COST-662-052,Sweden,,1986,everyday price,coffee (Kaffe),68.48,kr (as printed),kilogram,Coffee cost 68.48 kr a kilogram in Sweden in mid-December 1986.
+COST-662-053,Sweden,,1987,everyday price,coffee (Kaffe),46.34,kr (as printed),kilogram,Coffee cost 46.34 kr a kilogram in Sweden in mid-December 1987.
+COST-662-054,Sweden,,1988,everyday price,coffee (Kaffe),52.12,kr (as printed),kilogram,Coffee cost 52.12 kr a kilogram in Sweden in mid-December 1988.
+COST-662-055,Sweden,,1989,everyday price,coffee (Kaffe),46.10,kr (as printed),kilogram,Coffee cost 46.10 kr a kilogram in Sweden in mid-December 1989.
+COST-662-056,Sweden,,1990,everyday price,coffee (Kaffe),42.18,kr (as printed),kilogram,Coffee cost 42.18 kr a kilogram in Sweden in mid-December 1990.
