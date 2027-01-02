@@ -15,3 +15,6 @@
 ## Gaps
 - No railway pay, freight rates, fares or shipments were added: reading stopped at the usage limit. Page n411 (miles open by colony, 1873 to 1882) was read but not recorded.
 - No site refused access. One archive.org search address was turned down by the page reader for being too long.
+
+## After the check
+- 105 records kept, none removed. The title page was found (scan n10): Victorian Year-Book for 1883-4, Melbourne, 1884. The text with the price table says "the same three periods" as the pay text, which says 1882 where headings say 1883. `tools/build.py` must not be rerun for this batch from the old data file.
