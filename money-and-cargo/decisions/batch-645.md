@@ -10,7 +10,7 @@
 - All years are calendar years.
 - The pay figures are averages of pay credited under the railroad retirement law, not wage rates. Pay above $300 in any month was left out of the count, and each row says so.
 - Table 4 gives two averages for each job: everyone, and only people with 12 months of service. Both are kept as separate rows.
-- The article prints "Male Negroes" and "Negroes". The rows say Black men or Black employees and keep the printed word in the coverage field or quote.
+- The article prints "Male Negroes" and "Negroes". The rows use those printed words, and "Other" for everyone else, because they are the source's own labels.
 - The article never prints the country name on the pages opened. The country quote is a passage that places the railroads in the northeast, California and Oregon.
 - Engineers are printed together with conductors, and firemen with brakemen, so they are not split.
 - The book says changes in the goods, grades, cities and stores priced make the food series not fully comparable over time.
@@ -33,3 +33,6 @@
 - ssa.gov showed "temporarily unavailable" once, when "?n=2" was added to the address. The plain address worked before and after.
 - archive.org: some search addresses were refused by the page reader as too long or failed. Nothing was opened there.
 - Not opened, as instructed: fraser.stlouisfed.org. A 1949 Occupational Outlook Handbook scan (archive.org, University of Michigan item) was not opened either, as it may be a HathiTrust copy.
+
+## After the check
+- 85 records kept, none removed; 118 wording changes. `tools/build.py` must not be rerun for this batch from the old data file.
