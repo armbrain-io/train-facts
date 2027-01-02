@@ -18,3 +18,6 @@
 ## Skipped
 - archive.org text search failed for the Keeling item, so its later route pages were not searched for prices.
 - No site refused the browser.
+
+## After the check
+- 98 records kept, none removed; one item wording fix. `tools/build.py` must not be rerun for this batch from the old data file.
