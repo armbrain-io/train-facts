@@ -1,0 +1,3 @@
+id,country,railroad,year,fiscal_year_end,revenue,freight_revenue,passenger_revenue,operating_cost,net_result,currency,passengers_carried,freight_carried,route_length,summary
+ACCT-678-001,Austria,"Average freight rail company (H492 Eisenbahnverkehr, Güter)",2017,,100441810,,,,,euros,,,,"Average turnover per freight rail company in Austria, 2017 statistics: 100441810 euros, with 364 people working in each company on average. This is an average, not one company's accounts."
+ACCT-678-002,Austria,"Average freight rail company (H492 Eisenbahnverkehr, Güter)",2022,,56809280,,,,,euros,,,,"Average turnover per freight rail company in Austria, 2022 statistics: 56809280 euros, with 91 people working in each company on average. This is an average, not one company's accounts."
