@@ -27,3 +27,6 @@
 
 - No new train costs or pay: batch 635 covers the summary figures. Tables VI and VII and the tables by single railroad were not read. See leads-635.csv and leads-636.csv.
 - No site refused access.
+
+## After the check
+- 98 records kept, none removed, none changed. `tools/build.py` must not be rerun for this batch from the old data file.
