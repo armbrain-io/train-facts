@@ -3,11 +3,11 @@ Usage: python3 game-content/database/test_db.py
 
 Fails if the build is wrong or if game content points at a record that does not exist.
 Other faults in the research data are printed as DATA WARNING lines and do not fail."""
-import csv, datetime, glob, json, os, re, shutil, sqlite3, sys, tempfile, unittest
+import contextlib, csv, datetime, glob, io, json, os, re, shutil, sqlite3, sys, tempfile, unittest
 
 sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import build_db
+import build_db, search
 gc = build_db.gc
 REAL_ROOT = gc.ROOT
 GAME_TABLES = ("cards", "card_choices", "articles", "storylines", "storyline_chapters", "findings")
@@ -300,6 +300,56 @@ class BrokenData(Base):
         for _ in range(2):              # the second build replaces the first
             build_db.build(os.path.join(folder, "x.db"))
         self.assertEqual(os.listdir(folder), ["x.db"])
+
+
+class WordSearch(Base):
+    @classmethod
+    def setUpClass(cls):
+        tmp = tempfile.TemporaryDirectory()
+        cls.addClassCleanup(tmp.cleanup)
+        r = tmp.name
+        write(r, "railroad-news/batch-01.csv", HEAD + "01-001,1852,Erie,Passenger fares fell\n"
+              "01-002,1853,Erie,Freight only\n01-003,1854,O'Hara 100% Line,a_b\n")
+        write(r, "railroad-news/progress/batch-01.csv", "status\ndone\n")
+        write(r, "engines-and-cars/batch-01.csv", "id,name\nE1,Fares car for the passenger\n")
+        cls.start(r)
+
+    def ids(self, text, **options):
+        return {t: [r["id"] for r in rows] for t, rows in search.search(self.con, text, **options).items()}
+
+    def test_every_word_in_any_order_or_column(self):
+        both = {"engines_and_cars_events": ["E1"], "railroad_news_events": ["01-001"]}
+        self.assertEqual(self.ids("passenger fares"), both)
+        self.assertEqual(self.ids("FARES passenger"), both)
+        self.assertEqual(self.ids("fares Erie 1852"), {"railroad_news_events": ["01-001"]})
+        self.assertEqual(self.ids("passenger zeppelin"), {})
+
+    def test_signs_are_plain_text(self):
+        only = {"railroad_news_events": ["01-003"]}
+        for text in ("O'Hara line", "100% line", "a_b line"):
+            self.assertEqual(self.ids(text, tables=["railroad_news_events"]), only, text)
+        for text in ('fares "', "e%e fares", "f_res"):
+            self.assertEqual(self.ids(text, tables=["engines_and_cars_events"]), {}, text)
+
+    def test_folder_name_is_not_a_find(self):
+        self.assertEqual(self.ids("engines passenger"), {})
+
+    def test_options(self):
+        self.assertEqual(self.ids("passenger fares", checked=True), {"railroad_news_events": ["01-001"]})
+        self.assertEqual(self.ids("erie", limit=1), {"railroad_news_events": ["01-001"]})
+        for bad in (dict(text="erie", tables=["nope"]), dict(text="  ")):
+            with self.assertRaises(ValueError):
+                self.ids(**bad)
+
+    def test_command(self):
+        def run(*args):
+            with contextlib.redirect_stdout(io.StringIO()) as out, contextlib.redirect_stderr(io.StringIO()):
+                return search.main(["--db", self.db, *args]), out.getvalue()
+        want = "railroad_news_events\t01-001\t"
+        for args in (("passenger fares", "--checked"), ("passenger", "fares", "--checked")):
+            code, out = run(*args)
+            self.assertEqual((code, out[:len(want)], out.count("\n")), (0, want, 1))
+        self.assertEqual(run("zeppelin"), (1, ""))
 
 
 class EmptyRepository(unittest.TestCase):
