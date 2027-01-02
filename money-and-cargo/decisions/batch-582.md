@@ -31,3 +31,6 @@
 
 ## Gaps
 - Staff pay and fuel were not read. The index lists staff on pages 78 to 81, fuel use on pages 106 to 109 and spending by kind on pages 122 to 127.
+
+## After the check
+- 147 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
