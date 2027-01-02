@@ -35,3 +35,6 @@ RS-169-020,retired,1934,1934 (line worked until),date appears to be for the line
 RS-169-020,retired (value),1934,1934 (line worked until),date appears to be for the line
 RS-169-020,survivors_today (fact added),,listed at Butry-sur-Oise,location had no fact
 RS-169-022,first_built,"1884 model; B 36 built 1896, B 73 built 1897",1896 (B 36) and 1897 (B 73); 1884 model,build dates put before the model year
+RS-169-017,looks:interior_layout,Saloon with buttoned dark leather seats along both sides,"Saloon with sofas along both sides, buttoned dark leather seats and pale patterned backs","Interior picture shows pale patterned backs, leather on the seats only"
+RS-169-019,looks:body_shape,Short straight box with a platform recess at each end.,Short straight box with flat end walls; the open end platforms named in the notice are not in the picture.,Picture shows a flat end wall and no platform or recess
+RS-169-022,looks:chimney_domes_or_roof_gear,"Low roof with a raised strip along the side, running out over the platforms on thin posts.",Low roof running out over the platforms on thin posts; narrow lined band above the windows.,"The strip is a band on the body side, not on the roof"
