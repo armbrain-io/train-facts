@@ -22,3 +22,7 @@
 
 - 1960 to 1990 and 1996 to 2010 are not covered. The 1972 Yearbook was too large for the browser to read: one picture of its contents page came back and nothing else. This is a reading failure, not a refusal by the site. Nothing from it was used.
 - No railway revenue, operating cost, goods by kind, fares or railway pay was found in the parts read.
+
+## After the check
+- 85 records kept, none removed or changed. `tools/build.py` must not be rerun for this batch from the old data file.
+- Left for a recheck: section 23.3 of the 1996 yearbook prints company profit for years to 30 June 1993-1995, which could fill net_result in ACCT-639-001 to 003.
