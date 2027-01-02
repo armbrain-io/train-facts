@@ -1,0 +1,6 @@
+id,country,railroad,year,cargo,from_place,to_place,distance,amount,currency,per_unit,rate_kind,summary
+RATE-588-001,Burma,Burma,1886,Food-grains,,,,7.98,Indian pies,ton-mile,,On 31 December 1886 the Burma railway's rate for food-grains was 7.98 pies a ton for each mile.
+RATE-588-002,Burma,Burma,1886,Coal,,,,7.98,Indian pies,ton-mile,,On 31 December 1886 the Burma railway's rate for coal was 7.98 pies a ton for each mile.
+RATE-588-003,Burma,Burma,1886,1st class goods,,,,12.27,Indian pies,ton-mile,,On 31 December 1886 the Burma railway's rate for 1st class goods was 12.27 pies a ton for each mile.
+RATE-588-004,Burma,Burma,1886,2nd class goods,,,,15.34,Indian pies,ton-mile,,On 31 December 1886 the Burma railway's rate for 2nd class goods was 15.34 pies a ton for each mile.
+RATE-588-005,Burma,Burma,1886,3rd class goods,,,,19.95,Indian pies,ton-mile,,On 31 December 1886 the Burma railway's rate for 3rd class goods was 19.95 pies a ton for each mile.
