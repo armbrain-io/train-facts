@@ -12,3 +12,6 @@
 - Left out: the H. Princiar room price in Bucharest (smudged figure), the Cetinje cigarette price (the page does not say what the para was worth), and the Belgrade cab and tram fares that batch 278 already has from an older guide.
 - No site refused access.
 - Gaps: no railway baggage tariff was found on the pages read; baggage rows are for cabs and porters.
+
+## After the check
+- 100 records kept, none removed; one game note wording edit logged. `tools/build.py` must not be rerun for this batch from the old data file.
