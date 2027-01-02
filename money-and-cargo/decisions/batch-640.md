@@ -33,3 +33,6 @@
 - Iron received by each railway, and grain at Batoum and Genichesk, were left out to keep the batch small.
 - The archive.org word search inside books was failing. Two archive.org catalogue searches worked poorly or were refused as too long. No US or British report was opened.
 - No passenger fares, railway pay, receipts or working costs were found on the pages read.
+
+## After the check
+- 106 records kept, none removed; 12 summaries had a grammar fix. `tools/build.py` must not be rerun for this batch from the old data file.
