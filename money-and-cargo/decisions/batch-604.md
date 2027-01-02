@@ -27,3 +27,6 @@ Rate records and 4 game notes, all read on the page image on January 2, 2027.
 
 - Lumber and bituminous coal were not reached. No table title seen in the contents names lumber.
 - Two archive.org pages were slow to load but did load. No site refused access.
+
+## After the check
+- 140 records kept, none removed; 82 summaries trimmed. Three table titles read "Freight Rates Charged"; rate_kind is still left empty because "charged" does not say published, paid after rebates, or average. Scan n84 calls the lake-and-rail figures "quotations of the prevailing rates". `tools/build.py` must not be rerun for this batch from the old data file.
