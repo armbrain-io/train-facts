@@ -20,3 +20,6 @@
 - Station agents, section foremen, trackmen, switchmen and clerks: none on the pages read. Batch 674 notes that the report's Table XXIII lists ten jobs at this establishment, with no section hands or machinists.
 - Unused years remain for engineers (leaves n110, n112, n113), firemen (n113, n115), carpenters, masons and painters.
 - No site refused a page.
+
+## After the check
+- 92 records kept, none removed; 1 heading quote fixed. `tools/build.py` must not be rerun for this batch from the old data file.
