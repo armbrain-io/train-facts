@@ -73,7 +73,7 @@ batch,country_or_region,from_year,to_year,scope,run_order
 072,Canada,1900,1969,thin decades,72
 073,United States,1900,1939,missing wages and fares,73
 074,Unusual cargo worldwide,1830,2026,,74
-075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",592
+075,Australia,1900,1989,"Bureau of Statistics yearbooks, after the site returns on 3 January 2027",593
 076,United States,2000,2026,thin decades,75
 077,Britain,1990,2026,thin decades,76
 078,France,1950,2001,thin decades,77
@@ -591,3 +591,4 @@ batch,country_or_region,from_year,to_year,scope,run_order
 590,Italy,1860,1880,"early Italian fares, baggage charges and everyday prices from period guidebooks",589
 591,Russian Empire,1865,1914,"passenger fares, baggage charges and everyday prices from period guidebooks",590
 592,"Switzerland, Belgium and the Netherlands",1860,1885,"passenger fares, baggage charges and everyday prices from period guidebooks",591
+593,Korea and Manchuria,1905,1920,"passenger fares, baggage charges and everyday prices from period official guides",592

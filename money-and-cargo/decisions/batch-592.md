@@ -24,3 +24,6 @@
 - Fare and town pages n99, n109, n112, n186, n307 and n388 were read enlarged. Pages n29, n36, n37, n50 and n67 were read at page size only.
 - No freight rates, wages or company accounts are in the pages read.
 - No site refused the browser.
+
+## After the check
+- 95 records kept, none removed. All cited pages were compared enlarged. In hotel lines "W." is read as wine although the guide key lists it only as West; the three affected rows say so. `tools/build.py` must not be rerun for this batch from the old data file.
