@@ -29,3 +29,6 @@ Source: one book only, the 1844 handbook of the Prussian railways (archive.org i
 
 - Nothing was added for Austria or France, and Belgium appears only in trips to and from Cologne and Aachen. See leads-565.csv.
 - No site blocked the work.
+
+## After the check
+- 148 records kept, 2 removed (repeats of batch 164 fares). The scan has no printed title page; the 1844 date comes from the archive.org listing. `tools/build.py` must not be rerun for this batch from the old data file.
