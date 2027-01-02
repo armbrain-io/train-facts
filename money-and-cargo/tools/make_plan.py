@@ -651,6 +651,7 @@ EXTRA += [
     ("Korea and Taiwan", "1899", "1939", "railway fares, traffic, receipts, costs, cargo, pay and everyday prices from government annual reports and guidebooks in English, thin countries"),
     ("United States", "1930", "1970", "railway pay by job and hours, with fares and everyday prices of the same years, from federal government reports, missing wages"),
     ("Ottoman Empire (Turkey, the Levant and the Balkan lines)", "1856", "1914", "railway fares, traffic, receipts, rates, cargo, pay and prices from consular reports, guidebooks and foreign statistical abstracts, missing decades"),
+    ("Russia", "1900", "1914", "railway fares by class, journey times of the period, inn, food and cab prices from period guidebooks, a thin country"),
 ]
 
 for r, a, b, sc in EXTRA:

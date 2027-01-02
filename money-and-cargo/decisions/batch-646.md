@@ -25,3 +25,6 @@
 
 ## Scope
 - The 65 Smyrna port quay dues rows were removed before the check: they are port charges, not railway costs or everyday prices.
+
+## After the check
+- 1 record kept, 65 removed (port quay dues, out of scope); 1 game note wording fix. `tools/build.py` must not be rerun for this batch from the old data file.
