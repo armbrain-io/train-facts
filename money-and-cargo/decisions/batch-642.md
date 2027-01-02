@@ -21,3 +21,6 @@ One source: Baedeker's Greece, 1889, first English edition, archive.org item 037
 - No freight rates, cargo, railway pay or receipts were found in the pages read. There were no tables with totals to add up.
 
 - The 1889 title page prints the publisher's "All rights reserved". That is the old imprint on a book first published in 1889, long out of copyright, and the scan is marked public domain, so the rows are kept.
+
+## After the check
+- 93 records kept, none removed; 70 quote and wording changes. `tools/build.py` must not be rerun for this batch from the old data file.
