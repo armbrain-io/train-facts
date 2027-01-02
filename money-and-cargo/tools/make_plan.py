@@ -625,6 +625,7 @@ EXTRA += [
     ("Mexico", "1881", "1910", "railway fares, baggage charges and everyday prices from period guidebooks"),
     ("Ceylon and Burma", "1865", "1914", "railway fares, freight rates, receipts, pay and everyday prices from period handbooks"),
     ("Burma and Ceylon", "1870", "1900", "rice prices, farm pay, railway fares and rates from the handbooks noted as leads"),
+    ("Japan", "1880", "1905", "railway fares, baggage charges and everyday prices from period guidebooks"),
 ]
 
 for r, a, b, sc in EXTRA:
