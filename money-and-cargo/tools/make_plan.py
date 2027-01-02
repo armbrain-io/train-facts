@@ -613,6 +613,7 @@ EXTRA += [
     ("United States", "1918", "1920", "shop, track, clerk, telegrapher and station pay from federal railroad administration wage orders"),
     ("World: thin countries", "1880", "1920", "railway freight rates by cargo from US consular or trade reports on countries with few rows"),
     ("East and West Africa", "1895", "1924", "railway fares, freight rates and everyday prices from period colonial handbooks and guides"),
+    ("Nigeria and Nyasaland", "1905", "1924", "railway fares, freight rates and everyday prices from period colonial handbooks"),
 ]
 
 for r, a, b, sc in EXTRA:
