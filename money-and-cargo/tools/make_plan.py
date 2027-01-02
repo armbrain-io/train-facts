@@ -605,6 +605,7 @@ EXTRA += [
     ("Andean countries and Panama", "1900", "1924", "railway fares, freight charges, baggage and everyday prices from period handbooks"),
     ("China", "1910", "1924", "railway fares, baggage charges and everyday prices from period official guides"),
     ("Egypt and the Sudan", "1890", "1924", "railway and steamer fares, baggage charges and everyday prices from period guidebooks"),
+    ("Norway, Sweden and Denmark", "1870", "1914", "railway and steamer fares, baggage charges and everyday prices from period guidebooks"),
 ]
 
 for r, a, b, sc in EXTRA:

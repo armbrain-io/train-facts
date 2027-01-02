@@ -27,3 +27,6 @@
 
 ## Gaps
 - No pay, accounts or shipments were looked for. Sudan has one row (telegrams).
+
+## After the check
+- 100 records kept, none removed, none changed. FARE-600-012/013 (Alexandria-Cairo, francs) and FARE-059-031 (piastres) are the same trip, priced separately on two pages; both kept. `tools/build.py` must not be rerun for this batch from the old data file.
