@@ -30,3 +30,6 @@
 - No Seaboard and Roanoke company report was read. Its fares come from the guide.
 - No pay, yearly accounts or shipments were found in these two sources.
 - No site refused access.
+
+## After the check
+- 138 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
