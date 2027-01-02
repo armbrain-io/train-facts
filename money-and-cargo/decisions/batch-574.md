@@ -32,3 +32,6 @@
 ## Gaps
 
 - No cotton bales, South Carolina, Georgia or Baltimore and Ohio figures were reached. They are in the leads where an open scan was found.
+
+## After the check
+- 137 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

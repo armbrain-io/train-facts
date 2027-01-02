@@ -579,6 +579,7 @@ EXTRA += [
     ("Argentina, Brazil, Chile and Uruguay", "1880", "1908", "yearly railway accounts, goods, average receipts and coal from railway journal reports"),
     ("France", "1878", "1895", "yearly accounts of the great French companies, goods, average receipts, pay and coal from railway journal reports"),
     ("United States", "1835", "1865", "early American company annual reports: fares, freight rates, pay, fuel and cargo, including Southern lines"),
+    ("United States", "1850", "1865", "wartime fare guides, the Baltimore and Ohio tariff and more Southern company reports"),
 ]
 
 for r, a, b, sc in EXTRA:
