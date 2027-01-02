@@ -20,3 +20,6 @@ Passenger fares and everyday prices only. No freight rates, railway pay, company
 
 ## Gaps
 - Warsaw town prices, Moscow hotels and trams, and St. Petersburg tram services 10 and above were not taken.
+
+## After the check
+- 106 records kept, none removed; 18 fixes. `tools/build.py` must not be rerun for this batch from the old data file.
