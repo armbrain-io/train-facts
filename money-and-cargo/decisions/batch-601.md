@@ -10,7 +10,7 @@
 - Where the page prints fares with no class beside them, the class field says "first of two fares" and so on.
 - Steamers are in fares, with the company in the class field and "not a train" in the summary.
 - The five Malmö to Lund fares are kept in printed order: the page does not say which train or class each belongs to.
-- In the cab table, "1 kr. 50 -" repeats the ø. printed above it; the quote shows [ø.].
+- In the cab table, "1 kr. 50 -" repeats the ø. printed above it; the quote keeps the dash as printed.
 
 ## Left out
 - Excess baggage charges: the page read (n24) gives only a free allowance (50-70 lbs. usually free), no price.
@@ -22,3 +22,6 @@
 - Danish railway fares were not looked for here (batch 261 has some). No pay, accounts or shipments were looked for.
 - Sites refused: none.
 - Built through a small wrapper outside the repo that adds "ø." and "ö." as money marks; the shared script was not changed.
+
+## After the check
+- 100 records kept, none removed; 39 small fixes logged. `tools/build.py` must not be rerun for this batch from the old data file.
