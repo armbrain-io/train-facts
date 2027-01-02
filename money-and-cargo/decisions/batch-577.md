@@ -29,3 +29,6 @@
 - Earnings and traffic for Korea, Japan and Taiwan in these years were not looked for beyond one text search for "receipts" in the guide, which found nothing. Earlier batches hold many such rows.
 
 `tools/build.py` must not be rerun for this batch: two amount_conflicting facts were added by hand afterwards.
+
+## After the check
+- 123 records kept, none removed (112 Korea, 11 Taiwan). `tools/build.py` must not be rerun for this batch from the old data file.
