@@ -569,6 +569,7 @@ EXTRA += [
     ("India", "1877", "1879", "earnings, costs, passengers and staff by railway line from the yearly government railway report"),
     ("Britain and Ireland", "1830", "1845", "early lines: fares, tolls, freight rates, running costs, coke and rail prices and pay from period railway surveys such as Whishaw"),
     ("Britain and Ireland", "1830", "1842", "more early lines from Whishaw: lines not yet covered, including Scottish, Welsh and Irish ones"),
+    ("Germany, Austria, France and Belgium", "1835", "1855", "early continental lines: fares, freight rates, running costs, pay and traffic from period guidebooks and railway yearbooks"),
 ]
 
 for r, a, b, sc in EXTRA:

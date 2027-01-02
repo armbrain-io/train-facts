@@ -27,3 +27,6 @@ Batches 019, 025, 360, 420 and 563 already used this book. Each page was checked
 - Manchester and Leeds page 323 was read, but it holds only building costs and estimates, so nothing was taken.
 - Nothing was found here for 1830-1837 or 1841-1842.
 - No site refused access.
+
+## After the check
+- 111 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
