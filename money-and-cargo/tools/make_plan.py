@@ -633,6 +633,7 @@ EXTRA += [
     ("South America", "1905", "1918", "railway fares, freight rates, traffic, receipts and pay from US government trade and consular reports"),
     ("Chile, Peru, Colombia, Central America and the West Indies", "1905", "1918", "railway traffic, receipts, fares and costs from unread pages of the 1918 US report on investments in Latin America"),
     ("Cuba, Venezuela, Nicaragua and Honduras", "1905", "1918", "railway traffic, receipts, fares and costs from the remaining pages of the 1918 US report on investments in Latin America"),
+    ("United States", "1885", "1890", "railroad pay by job, hours and accident or insurance costs from the federal labor commissioner's report on railroad labor"),
 ]
 
 for r, a, b, sc in EXTRA:
