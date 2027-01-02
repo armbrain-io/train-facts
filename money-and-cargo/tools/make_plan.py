@@ -583,6 +583,7 @@ EXTRA += [
     ("China and Manchuria", "1895", "1920", "fares, freight rates, railway earnings, pay and everyday prices from guidebooks, consular reports and English railway reports"),
     ("Japan, Korea and Taiwan", "1910", "1920", "fares, prices, pay and traffic from the official guide to Eastern Asia and yearbooks"),
     ("Southern, East and West Africa", "1875", "1920", "fares, freight rates, railway earnings, pay and everyday prices from colonial handbooks and guidebooks"),
+    ("Caribbean and Central America", "1870", "1920", "fares, freight rates, railway earnings, cargo, pay and everyday prices from handbooks, guidebooks and consular reports"),
 ]
 
 for r, a, b, sc in EXTRA:
