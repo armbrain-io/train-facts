@@ -18,3 +18,6 @@
 - Hand-book of British Guiana (1893), British Guiana and its resources (1895), Industrial Trinidad (1903) and Costa Rica and her future (1889) were only checked through machine summaries of part of their text. Those showed no railway fares, rates or earnings; see leads-580.csv for what they may hold.
 - archive.org's search inside the books gave errors.
 - Otis's Panama Railroad guide (1861 and 1862 Google scans) was skipped because other editions of it are already used in earlier batches.
+
+## After the check
+- 91 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
