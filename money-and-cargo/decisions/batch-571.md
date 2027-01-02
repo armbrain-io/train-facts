@@ -25,3 +25,6 @@
 ## Gaps
 - No fares, published freight rates, pay or fuel prices were found in the pages read. The Grand Trunk tables print no money figures before 1866.
 - No site refused.
+
+## After the check
+- 134 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

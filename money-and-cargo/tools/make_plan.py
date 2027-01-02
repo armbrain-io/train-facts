@@ -576,6 +576,7 @@ EXTRA += [
     ("Italy", "1878", "1908", "yearly railway accounts, goods, average receipts, pay and coal from railway journal reports"),
     ("Canada", "1850", "1875", "early Canadian lines: fares, freight rates, accounts, pay and prices from year-books, guides and company reports"),
     ("Canada", "1854", "1871", "Grand Trunk and other lines not yet taken from the 1871 survey of Canadian railways"),
+    ("Argentina, Brazil, Chile and Uruguay", "1880", "1908", "yearly railway accounts, goods, average receipts and coal from railway journal reports"),
 ]
 
 for r, a, b, sc in EXTRA:
