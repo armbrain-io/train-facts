@@ -28,3 +28,6 @@
 
 - No railway pay, no 1860s figures and no earnings by line were added.
 - The guidebooks named in the brief (Murray, Newman, Caine) were not opened.
+
+## After the check
+- 147 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.
