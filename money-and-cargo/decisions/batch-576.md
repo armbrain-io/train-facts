@@ -23,3 +23,6 @@
 - South Manchuria Railway handbook of information, 1913 (archive.org): public domain mark on the item, but the pages are stamped "Original from University of Michigan". One page was opened, nothing used.
 - Official Guide to Eastern Asia, vol. 4, China (archive.org item b-17-e.-asia-guide-book-vol.-4-china-wm): licence is non-commercial, no derivatives. Not opened.
 - A second copy of the guide on archive.org with a umich.edu item name: not opened.
+
+## After the check
+- 143 records kept, none removed. ACCT-576-009 shares passenger and tonnage figures with ACCT-103-050, which dates them 1917; both kept and flagged. `tools/build.py` must not be rerun for this batch from the old data file.

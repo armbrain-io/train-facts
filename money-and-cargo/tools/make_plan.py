@@ -581,6 +581,7 @@ EXTRA += [
     ("United States", "1835", "1865", "early American company annual reports: fares, freight rates, pay, fuel and cargo, including Southern lines"),
     ("United States", "1850", "1865", "wartime fare guides, the Baltimore and Ohio tariff and more Southern company reports"),
     ("China and Manchuria", "1895", "1920", "fares, freight rates, railway earnings, pay and everyday prices from guidebooks, consular reports and English railway reports"),
+    ("Japan, Korea and Taiwan", "1910", "1920", "fares, prices, pay and traffic from the official guide to Eastern Asia and yearbooks"),
 ]
 
 for r, a, b, sc in EXTRA:
