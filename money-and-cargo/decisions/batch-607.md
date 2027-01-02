@@ -15,3 +15,6 @@
 - Passenger fares on the same pages (see leads-607.csv).
 ## Sites
 - The archive.org word search for lumbermarketswe00commgoog gave a server error, so that book was not read. No site refused a page read. Two long archive.org search addresses were rejected by the page fetcher for length.
+
+## After the check
+- 101 records kept, none removed; 7 wording fixes. `tools/build.py` must not be rerun for this batch from the old data file.
