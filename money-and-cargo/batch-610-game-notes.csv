@@ -1,0 +1,3 @@
+country,decade,what_drove_prices,seasonal_swings,shocks,what_in_a_game_this_could_become,ids_used,confidence
+Netherlands,1860s,,,,"Coal as the backbone load: 5,379,738 of the Dutch Rhine railway's 10,642,412 Zoll-Centner in operating year 1869 was coal and coke arriving from other railways. Firing its locomotives cost 83,523 thalers, more than repairing them (58,409).",SHIP-610-011 SHIP-610-016 COST-610-040 COST-610-046,high
+Netherlands,1870s,,,,"Busier but not much richer: from 1877 to 1879 goods on the Dutch State Railways grew from 1,432,243 to 1,985,761 tons, while goods income only went from 3,549,993 to 3,951,749 guilders. A player line could fill up with cargo that pays less per ton.",ACCT-610-003 ACCT-610-007,high
