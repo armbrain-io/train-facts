@@ -25,3 +25,6 @@
 - No hours, days worked or related costs: the pages read do not print them.
 - Images n91, n92 and n94 (baggagemasters, baggagemen, blacksmiths, brakemen) were seen but not used; see the leads file.
 - No site refused the browser.
+
+## After the check
+- 108 records kept, 5 removed for an unclear last digit: WAGE-629-063, 088, 094, 100, 104 (engineers on roads 18, 46, 52; enginemen on roads 3, 16). Weighted averages of the printed figures do not match the printed conductor and engineer averages (2.645 against 2.63, 3.202 against 3.22½); no cause found. `tools/build.py` must not be rerun for this batch from the old data file.

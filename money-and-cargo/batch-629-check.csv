@@ -1,0 +1,6 @@
+id,field,old value,new value,reason
+WAGE-629-063,row removed,,,"Printed average rate not clear in the scan when enlarged: last digit could be 3 or 8. engineers, road number 18."
+WAGE-629-088,row removed,,,"Printed average rate not clear in the scan when enlarged: last digit could be 6 or 0. engineers, road number 46."
+WAGE-629-094,row removed,,,"Printed average rate not clear in the scan when enlarged: last digit could be 9 or 0. engineers, road number 52."
+WAGE-629-100,row removed,,,"Printed average rate not clear in the scan when enlarged: last whole-cent digit could be 9 or 0. enginemen, road number 3."
+WAGE-629-104,row removed,,,"Printed average rate not clear in the scan when enlarged: last whole-cent digit could be 6 or 0. enginemen, road number 16."
