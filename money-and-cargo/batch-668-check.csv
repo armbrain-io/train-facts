@@ -1,3 +1,5 @@
 id,field,old value,new value,reason
 ACCT-668-019,net_result,,left out,"page n236 prints a net loss of 803 10, but earnings of 26,000 00 less costs of 26,863 10 make 863 10"
 ACCT-668-032,revenue,,left out,"page n237 appears to print 587,595 33, but the four earnings columns add to 587,596 33"
+ACCT-668-027,summary,"The Salisbury and Harvey earned $12,976.27, with $8,547.70 from freight and $2,830.21 from passengers. Running it cost $11,351.77, which left $1,624.50. It carried 5,188 passengers and 14,958 tons of freight. Its trains ran 37,584 miles. The year ended June 30, 1891.","The Salisbury and Harvey earned $12,976.27, with $8,547.70 from freight and $2,830.21 from passengers. Running it cost $11,351.77, which left $1,624.50. It carried 5,188 passengers and 14,958 tons of freight. Its trains ran 37,584 miles. Another table in the same report marks the freight tonnage ""For six months"". The year ended June 30, 1891.","page n234 remark on line 47 reads For six months beside the 14,958 tons"
+ACCT-668-027,source_note,,freight tonnage marked for six months,"page n234 remark on line 47 reads For six months beside the 14,958 tons"

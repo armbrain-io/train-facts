@@ -673,6 +673,7 @@ EXTRA += [
     ("Spain", "1990", "2025", "railway passengers, goods, revenue, costs, fares and pay from national statistics and government transport reports, thin decades"),
     ("Canada", "1890", "1900", "railway traffic by kind of freight, receipts, expenses, rates, pay and everyday prices from Canadian year books and government reports, a thin decade"),
     ("Canada", "1891", "1891", "Grand Trunk, Canadian Pacific and the smaller lines not yet taken from the 1891 railway statistics: accounts, cargo and pay"),
+    ("Canada", "1892", "1900", "yearly railway totals, traffic by kind, receipts, costs and everyday prices from the Statistical Year-Book of Canada, a thin decade"),
 ]
 
 for r, a, b, sc in EXTRA:
