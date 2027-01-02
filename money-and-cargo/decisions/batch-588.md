@@ -2,7 +2,7 @@
 
 ## Sources used
 - Ferguson's Ceylon Directory for 1920-21 (archive.org): rail tonnage by cargo, scan pages n75 and n76. Title page opened (scan page n43). The archive's record prints no licence or rights line; the pages carry only "Digitized by Google".
-- Jennings' Guide (archive.org, marked public domain): Perak State Railways single fares, scan page n59. The year 1900 in the source label comes from the archive's record and from batch 265; the title page was not reopened here. The fare table has no date, so year is empty.
+- Jennings' Guide (archive.org, marked public domain): Perak State Railways single fares, scan page n59. The title page (scan page n7) prints 1900. The fare table has no date, so year is empty.
 - Administration Report on Railways in India, volume for 1884-85 to 1890 (archive.org; the record prints no licence or rights line): Burma fares and goods rates on 31 December 1886, scan pages n321 and n322.
 
 ## Choices
@@ -20,3 +20,6 @@
 
 ## Gaps
 - No Siam rows, no railway accounts, no pay and no everyday prices in this batch.
+
+## After the check
+- 150 records kept, none removed. `tools/build.py` must not be rerun for this batch from the old data file.

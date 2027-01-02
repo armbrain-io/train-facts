@@ -593,6 +593,7 @@ EXTRA += [
     ("Germany", "1878", "1910", "railway receipts, costs, goods by kind, pay and everyday prices from the official statistical yearbook and railway journal"),
     ("Queensland, Tasmania, Western Australia and New South Wales", "1860", "1900", "railway fares, freight rates, earnings, pay and prices from colonial handbooks and year-books"),
     ("Ceylon, Burma, Malaya and Siam", "1865", "1920", "fares, freight rates, railway earnings, cargo, pay and everyday prices from handbooks and guidebooks"),
+    ("Italy, Spain and Portugal", "1848", "1877", "early southern European lines: fares, baggage and freight charges, pay and everyday prices from period guidebooks"),
 ]
 
 for r, a, b, sc in EXTRA:
